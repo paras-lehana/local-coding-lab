@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify HotRod KV sizing through 128K.** Replayed
+2,823 conditions per environment through the compiled policy and
+state sizing. Preserve the effective residency count, actual host
+pin allocation and occupied input in each weighted run.
+[Windows KV replay](../reports/2026-12-14-hotrod-windows-kv-policy-replay.md)
+
 **14 December · qualify the occupied HotRod HTTP frontend.**
 All eight long-history HTTP requests reproduced the stock vectors.
 A renewed window completed the separate reasoning/final SSE check and

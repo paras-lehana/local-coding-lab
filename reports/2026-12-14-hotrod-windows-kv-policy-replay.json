@@ -1,0 +1,2078 @@
+{
+  "outcome": "complete",
+  "native_generation_requests": 0,
+  "jobs": {
+    "compile": {
+      "schema": "windows-job-stage-v1",
+      "status": "exited",
+      "started_utc": "2026-12-14T13:56:27.697949+00:00",
+      "argv_sha256": "f27e46da9f8e85cd4c404e799b2c7c47497e71171fef2e3ecf2c8eac26534623",
+      "environment_sha256": "e87ac3daffb3a9a260079a5f2015dfcc9e1567e7ab8005088d93945abe3770cc",
+      "limits_requested": {
+        "flags": 8968,
+        "process_bytes": 402653184,
+        "job_bytes": 536870912,
+        "active_process_limit": 16
+      },
+      "deadline_seconds": 70,
+      "cleanup_deadline_seconds": 15,
+      "resumed": true,
+      "memory_limit_hit": "not-inferred-without-limit-notification",
+      "runtime_or_model_hash_verified_here": false,
+      "global_resource_admission_checked_here": false,
+      "cleanup_errors": [],
+      "limits_before_create": {
+        "flags": 8968,
+        "process_bytes": 402653184,
+        "job_bytes": 536870912,
+        "active_process_limit": 16,
+        "peak_process_bytes": 0,
+        "peak_job_bytes": 0
+      },
+      "created_pid": 97716,
+      "limits_before_resume": {
+        "flags": 8968,
+        "process_bytes": 402653184,
+        "job_bytes": 536870912,
+        "active_process_limit": 16,
+        "peak_process_bytes": 1576960,
+        "peak_job_bytes": 1576960
+      },
+      "resume_requested": true,
+      "resume_previous_suspend_count": 1,
+      "exit_code": 0,
+      "limits_at_cleanup": {
+        "flags": 8968,
+        "process_bytes": 402653184,
+        "job_bytes": 536870912,
+        "active_process_limit": 16,
+        "peak_process_bytes": 156880896,
+        "peak_job_bytes": 172826624
+      },
+      "job_termination_requested": true,
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "wall_seconds_including_cleanup": 4.9689999999827705
+    },
+    "normal": {
+      "schema": "windows-job-stage-v1",
+      "status": "exited",
+      "started_utc": "2026-12-14T13:56:32.733688+00:00",
+      "argv_sha256": "a535b27ee839a4d1bc90aaad110a3e0d6efa236b0a85c9d8bdc323152c2f0392",
+      "environment_sha256": "bbabcc4e35a91e05b9bbd73a0974e2d240e9450a4a4f336094c38cfc0a81313a",
+      "limits_requested": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16
+      },
+      "deadline_seconds": 20,
+      "cleanup_deadline_seconds": 15,
+      "resumed": true,
+      "memory_limit_hit": "not-inferred-without-limit-notification",
+      "runtime_or_model_hash_verified_here": false,
+      "global_resource_admission_checked_here": false,
+      "cleanup_errors": [],
+      "limits_before_create": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 0,
+        "peak_job_bytes": 0
+      },
+      "created_pid": 48772,
+      "limits_before_resume": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 393216,
+        "peak_job_bytes": 393216
+      },
+      "resume_requested": true,
+      "resume_previous_suspend_count": 1,
+      "exit_code": 0,
+      "limits_at_cleanup": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 1196032,
+        "peak_job_bytes": 1974272
+      },
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "wall_seconds_including_cleanup": 1.172000000020489
+    },
+    "main-off": {
+      "schema": "windows-job-stage-v1",
+      "status": "exited",
+      "started_utc": "2026-12-14T13:56:33.961804+00:00",
+      "argv_sha256": "a535b27ee839a4d1bc90aaad110a3e0d6efa236b0a85c9d8bdc323152c2f0392",
+      "environment_sha256": "9f989e7d42e8cef9de3bb4e05905c589b98d6127d540fe93cc88471fa66e107c",
+      "limits_requested": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16
+      },
+      "deadline_seconds": 20,
+      "cleanup_deadline_seconds": 15,
+      "resumed": true,
+      "memory_limit_hit": "not-inferred-without-limit-notification",
+      "runtime_or_model_hash_verified_here": false,
+      "global_resource_admission_checked_here": false,
+      "cleanup_errors": [],
+      "limits_before_create": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 0,
+        "peak_job_bytes": 0
+      },
+      "created_pid": 65680,
+      "limits_before_resume": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 393216,
+        "peak_job_bytes": 393216
+      },
+      "resume_requested": true,
+      "resume_previous_suspend_count": 1,
+      "exit_code": 0,
+      "limits_at_cleanup": {
+        "flags": 8968,
+        "process_bytes": 100663296,
+        "job_bytes": 134217728,
+        "active_process_limit": 16,
+        "peak_process_bytes": 1196032,
+        "peak_job_bytes": 1933312
+      },
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "wall_seconds_including_cleanup": 1.125
+    }
+  },
+  "controls": {
+    "normal": {
+      "historical_streaming_counts": {
+        "65536-fp16": 308,
+        "65536-int8": 332,
+        "65536-q4_0": 332,
+        "65536-k8v4": 332,
+        "131072-fp16": 0,
+        "131072-int8": 304,
+        "131072-q4_0": 332,
+        "131072-k8v4": 328
+      },
+      "log_sha256": "4ed9bf831de296cd80c9d73d4493802c1d7d443f9ee158e13f9cd08129897a96",
+      "sizing_controls": [
+        {
+          "condition": "shape-65536-0--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 587202560,
+            "device_qsa_state_bytes": 689991456,
+            "host_kv_bytes_with_padding": 1342187520,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 419430400,
+            "device_qsa_state_bytes": 521809696,
+            "host_kv_bytes_with_padding": 1342187520,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 419430400,
+            "device_qsa_state_bytes": 521809696,
+            "host_kv_bytes_with_padding": 1342187520,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 587202560,
+            "device_qsa_state_bytes": 689991456,
+            "host_kv_bytes_with_padding": 1342187520,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 302776320,
+            "device_qsa_state_bytes": 405565856,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 216268800,
+            "device_qsa_state_bytes": 318648736,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 216268800,
+            "device_qsa_state_bytes": 318648736,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 302776320,
+            "device_qsa_state_bytes": 405565856,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 165150720,
+            "device_qsa_state_bytes": 267940256,
+            "host_kv_bytes_with_padding": 377497600,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 117964800,
+            "device_qsa_state_bytes": 220344736,
+            "host_kv_bytes_with_padding": 377497600,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 117964800,
+            "device_qsa_state_bytes": 220344736,
+            "host_kv_bytes_with_padding": 377497600,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 165150720,
+            "device_qsa_state_bytes": 267940256,
+            "host_kv_bytes_with_padding": 377497600,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 233963520,
+            "device_qsa_state_bytes": 336753056,
+            "host_kv_bytes_with_padding": 534784000,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 167116800,
+            "device_qsa_state_bytes": 269496736,
+            "host_kv_bytes_with_padding": 534784000,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 167116800,
+            "device_qsa_state_bytes": 269496736,
+            "host_kv_bytes_with_padding": 534784000,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 233963520,
+            "device_qsa_state_bytes": 336753056,
+            "host_kv_bytes_with_padding": 534784000,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 419430400,
+            "device_qsa_state_bytes": 623128352,
+            "host_kv_bytes_with_padding": 2684364800,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 419430400,
+            "device_qsa_state_bytes": 623128352,
+            "host_kv_bytes_with_padding": 2684364800,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 587202560,
+            "device_qsa_state_bytes": 791310112,
+            "host_kv_bytes_with_padding": 2684364800,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 302776320,
+            "device_qsa_state_bytes": 506884512,
+            "host_kv_bytes_with_padding": 1384130560,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 216268800,
+            "device_qsa_state_bytes": 419967392,
+            "host_kv_bytes_with_padding": 1384130560,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 216268800,
+            "device_qsa_state_bytes": 419967392,
+            "host_kv_bytes_with_padding": 1384130560,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 302776320,
+            "device_qsa_state_bytes": 506884512,
+            "host_kv_bytes_with_padding": 1384130560,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 165150720,
+            "device_qsa_state_bytes": 369258912,
+            "host_kv_bytes_with_padding": 754984960,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 117964800,
+            "device_qsa_state_bytes": 321663392,
+            "host_kv_bytes_with_padding": 754984960,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 117964800,
+            "device_qsa_state_bytes": 321663392,
+            "host_kv_bytes_with_padding": 754984960,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 165150720,
+            "device_qsa_state_bytes": 369258912,
+            "host_kv_bytes_with_padding": 754984960,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 233963520,
+            "device_qsa_state_bytes": 438071712,
+            "host_kv_bytes_with_padding": 1069557760,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 167116800,
+            "device_qsa_state_bytes": 370815392,
+            "host_kv_bytes_with_padding": 1069557760,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 5120,
+            "device_kv_payload_bytes": 167116800,
+            "device_qsa_state_bytes": 370815392,
+            "host_kv_bytes_with_padding": 1069557760,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 32768,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 233963520,
+            "device_qsa_state_bytes": 438071712,
+            "host_kv_bytes_with_padding": 1069557760,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "vram-free-zero",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 10737418240,
+            "free_vram_bytes": 0,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 7168,
+            "device_kv_payload_bytes": 302776320,
+            "device_qsa_state_bytes": 405565856,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "no-query-vram",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 10737418240,
+            "free_vram_bytes": 0,
+            "total_vram_bytes": 0
+          },
+          "sizes": {
+            "resident_decision": 32768,
+            "allocation_mode": 1,
+            "logical_pages": 16384,
+            "gpu_page_slots": 8192,
+            "device_kv_payload_bytes": 346030080,
+            "device_qsa_state_bytes": 449024416,
+            "host_kv_bytes_with_padding": 692070400,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "no-query-ram",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": -1,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        }
+      ],
+      "one_byte_boundaries_verified": 24
+    },
+    "main-off": {
+      "historical_streaming_counts": {
+        "65536-fp16": 0,
+        "65536-int8": 0,
+        "65536-q4_0": 0,
+        "65536-k8v4": 0,
+        "131072-fp16": 0,
+        "131072-int8": 0,
+        "131072-q4_0": 0,
+        "131072-k8v4": 0
+      },
+      "log_sha256": "b8a8ee9f1ad123ea5cded416d2218f58784ddd14c82dd26904777d284a38458c",
+      "sizing_controls": [
+        {
+          "condition": "shape-65536-0--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-0-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 0,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 1342177280,
+            "device_qsa_state_bytes": 1443530976,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-1-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-2-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 2,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 377487360,
+            "device_qsa_state_bytes": 478841696,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3--1",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-0",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-8192",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-20480",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-65536-3-28672",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 3,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 534773760,
+            "device_qsa_state_bytes": 636128096,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-0-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 0,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 2684354560,
+            "device_qsa_state_bytes": 2887026912,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-1-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 1,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1384120320,
+            "device_qsa_state_bytes": 1586793312,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-2-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 2,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 754974720,
+            "device_qsa_state_bytes": 957647712,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3--1",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-0",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 0,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-8192",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 8192,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 8192,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-20480",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 20480,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 20480,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "shape-131072-3-28672",
+          "inputs": {
+            "context_positions": 131072,
+            "format_index": 3,
+            "resident_requested": 28672,
+            "available_host_ram_bytes": 4293332992,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 32768,
+            "gpu_page_slots": 32768,
+            "device_kv_payload_bytes": 1069547520,
+            "device_qsa_state_bytes": 1272220512,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "vram-free-zero",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 10737418240,
+            "free_vram_bytes": 0,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 28672,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "no-query-vram",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": 10737418240,
+            "free_vram_bytes": 0,
+            "total_vram_bytes": 0
+          },
+          "sizes": {
+            "resident_decision": 32768,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        },
+        {
+          "condition": "no-query-ram",
+          "inputs": {
+            "context_positions": 65536,
+            "format_index": 1,
+            "resident_requested": -1,
+            "available_host_ram_bytes": -1,
+            "free_vram_bytes": 7138705408,
+            "total_vram_bytes": 10737418240
+          },
+          "sizes": {
+            "resident_decision": 0,
+            "allocation_mode": 0,
+            "logical_pages": 16384,
+            "gpu_page_slots": 16384,
+            "device_kv_payload_bytes": 692060160,
+            "device_qsa_state_bytes": 793414496,
+            "host_kv_bytes_with_padding": 0,
+            "windows_grows_host_kv": 0
+          }
+        }
+      ],
+      "one_byte_boundaries_verified": 24
+    }
+  },
+  "first_entry": {
+    "utc_unix": 1797256587.090062,
+    "ram_available_bytes": 4769509376,
+    "commit_available_bytes": 14929653760,
+    "disk_free_bytes": 13503152128
+  },
+  "initial_combined_stream_receipt_sha256": "bf41035f069bfcf20aeffdd3442128c8adaa03b7d722fc0089e506dffe54bfcb",
+  "source_sha256": {
+    "src/program/generate.cpp": "f64b73cddcb68349ad3d24745818e89cf9df90af0a8204ee0006f3c53c506812",
+    "src/core/layer.cpp": "903c5b18c6cd6dc75c92ec671ceedb4fbe3ee203755f36810e32aeed884f55f7",
+    "src/kernels/cuda/kv_stream.cu": "cf871df1a78a7bf5aad9e5007ea52369919d7739c36b2304cefffaf0f5b2108b",
+    "include/strata/core/layout.hpp": "f0cb5d231b376f01eef62b28b33a7d8c073eb24667f18355f79b6998741d6524",
+    "include/strata/core/geometry.hpp": "82c8ea2a845a556e4df15ec3eb0400fb6b0cbf8d0b80844bb1522c15d8e6034a",
+    "include/strata/kernels/kv_stream.hpp": "cd9a38b45a1c283c538439f90a7e3886a8f3591cbc5b32b2da2b0fa629dcc67f",
+    "include/strata/kernels/kv_q8.hpp": "7c70db0cbc1726e244b7085a319e1f0be5c8a3a415a6b0de7db7d0cdbe70e26e",
+    "include/strata/kernels/kv_q4.hpp": "f6e35e2764934c0c4949f2651513dc9a90c5b4cf764c92916de4b0ea9a80a22d",
+    "include/strata/kernels/qsa.hpp": "87c02222284f842fcecb46a422b119af769c72c3914edc8da5b2ee782456dc74"
+  },
+  "witness_sha256": "1173946d5fa19f775af7ba5d3885866ea253264d26d4a239ef4ae528d168de99",
+  "generator_sha256": "faa7f4d333bab0569f10e8e6410b174cb2051ddcd02aeb5e672959a03761220e",
+  "controller_sha256": "401f8fccbebe1c63b21ff931d8455f06838e23b76ffc343ea41c2b28e5e80f27",
+  "geometry": [
+    40,
+    10,
+    16,
+    2,
+    256,
+    64,
+    4,
+    128,
+    4,
+    4
+  ],
+  "metadata_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+  "historical_samples_sha256": "dcd8c1bdee2211d3c8d5a1007ff8ee15d8624f1bc37e36bb9fe44c08b2578b29",
+  "historical_samples_count": 332,
+  "latest_historical_sample": {
+    "time": 1797256535.6330757,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 3.9984779357910156,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 13.651252746582031,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6808.0,
+    "gpu_c": 36.88,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47",
+    "disk_free_bytes": 13504618496,
+    "admissible": false
+  },
+  "case_input_sha256": "e18356c214442c313f32a3111024e370ca19b8fcfbd4068e084255f73dc5cb0c",
+  "replayed_conditions": 2823,
+  "helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "binary_sha256": "dfebbf7a7282b15677b211233a695d9d656c62bb459ec8acfbbb1b81f2e9dfd1",
+  "binary_imports": [
+    "KERNEL32.dll",
+    "MSVCP140.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "format_indices": [
+    "fp16",
+    "int8",
+    "q4_0",
+    "k8v4"
+  ],
+  "source_revision": "e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+  "unmodified_private_result_sha256": "113c88d998b3a7197e9df3b815e6d531fd9c04a1f04622469f696662f2f380a6",
+  "scope": "Compiled HotRod Windows residency policy, page geometry and QSA byte formulas. Replayed observed RAM and VRAM data through stand-in hardware queries. Zero GPU allocations, weights or generation."
+}

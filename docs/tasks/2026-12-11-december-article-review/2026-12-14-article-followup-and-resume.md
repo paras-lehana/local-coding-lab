@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · replay effective Windows KV placement.** The
+compiled HotRod policy streamed 128K INT8 on 304 of 332 recorded
+samples and used full VRAM residency on the remainder. Confirm effective
+placement before scoring. Compare INT8, K8V4 and Q4_0 at the same context
+and resident budget. Keep 20,480 positions as a separate transfer study.
+[Windows KV replay and memory estimates](../../../reports/2026-12-14-hotrod-windows-kv-policy-replay.md)
+
 **Latest 14 December · replay occupied prompts over HotRod HTTP.**
 All eight exact archived JSON bodies reached the scripted engine with
 identical stock token vectors. Both oversized output requests were

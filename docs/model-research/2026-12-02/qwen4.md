@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · qualify effective HotRod KV placement.** The compiled
+Windows policy put 128K INT8 in host streaming mode on 304 of 332
+recorded samples. At lower available RAM it produced a full VRAM
+allocation estimate. A separate environment override control proved
+that the auto decision and effective layer placement can differ.
+[Exact placement and byte-count replay](../../../reports/2026-12-14-hotrod-windows-kv-policy-replay.md)
+
 **14 December · match the request at the HTTP engine boundary.**
 HotRod's real template and tokenizer reproduced all eight stock
 vectors from the frozen 64K and 128K JSON packets. Its answer-room

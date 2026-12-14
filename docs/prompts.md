@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · replay the actual Windows KV placement policy.**
+The long-context comparison now accounts for automatic placement
+changes as available RAM varies. The compiled replay matched the
+byte calculation and placement decisions in both environments.
+Native memory and quality remain open.
+[Placement evidence and next matched tests](../reports/2026-12-14-hotrod-windows-kv-policy-replay.md)
+
 **14 December · check long-context delivery through HotRod HTTP.**
 The stock request bodies and HotRod's actual tokenizer produced
 identical vectors. The scripted replies confirmed SSE delivery and
