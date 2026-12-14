@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · verify Bolt's full learned head against BF16.**
+The installed Q8_0 output differed by at most 0.53% relative L2 on three
+merged-feature examples. Dario and AtomicChat have identical full Q8_0
+payloads. Continue the queued canvas encode with the installed AtomicChat
+package and preserve the BF16/F32 comparison as its own condition.
+[Native precision and byte receipts](../../../reports/2026-12-15-bolt74-projector-mlp-precision.md)
+
 **15 December · verify Bolt's native image resize and queue the next model.**
 Native preprocessing reproduced 312 and 903 merged positions for the frozen
 screenshots. The default used 2,090 positions for the larger tiled input

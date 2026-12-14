@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · run the complete learned Bolt projector head.**
+Streamed NVIDIA's BF16/F32 norm and both matrices against the installed
+Q8_0 head. All three feature vectors retained the 16 highest-magnitude
+output channels. The complete Dario and AtomicChat tensor payloads matched,
+so the two packages share a numerical condition.
+[Precision comparison](../reports/2026-12-15-bolt74-projector-mlp-precision.md)
+
 **15 December · run Bolt's exact screenshot preprocessor.**
 Verified the 312- and 903-position frozen images in the pinned native
 resizer. The tiled canvas used 2,090 positions by default and 2,223 with

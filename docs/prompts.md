@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · test a second projector precision within current RAM.**
+While the full encoder waits, streamed the exact BF16 reference tensors
+through GGML and compared the complete learned output head with Q8_0.
+Verified the full Dario and AtomicChat Q8_0 payloads against their publisher
+hashes before treating them as equivalent weights.
+[Bolt precision results](../reports/2026-12-15-bolt74-projector-mlp-precision.md)
+
 **15 December · test Bolt's image resize while waiting for encoder RAM.**
 Replayed both frozen PNGs and a tiled version at both flag settings with
 the exact native image preprocessor. Added a serial Qwen3 Q4 follow-up

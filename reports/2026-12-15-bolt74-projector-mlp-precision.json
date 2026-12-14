@@ -1,0 +1,181 @@
+{
+  "scope": "Full learned Bolt projector head precision and bitwise comparison of the two Q8_0 projector packages.",
+  "checkpoint": "NVIDIA Nemotron 3.5 Bolt 74B-A9B",
+  "input_interface": "Three deterministic 5120-channel synthetic inputs after spatial patch merge.",
+  "execution_steps": [
+    "RMS normalization with 1e-5 epsilon",
+    "learned 5120-to-20480 projection",
+    "squared ReLU",
+    "learned 20480-to-4096 projection"
+  ],
+  "head_comparison": {
+    "outcome": "complete",
+    "exit_code": 0,
+    "probe_source_sha256": "ecf5babf5f8ab76ea7a5f54659a45a28a5b324297206c2ba03264298c8839317",
+    "projector_registry_sha256": "4a2dbed2105526cbf003f1ec52c477e27775104927461e33ff0a2ec98c6e1644",
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "job_sha256": "f9686cd844da92bdd2b6b9ba175a4498efb3b23df6221d04a7a199ef2853a92e",
+    "process_log_sha256": "66fd39706333bb19fde291e020286ab9544d1db0c522c4fd4812b1be5f4c9bbb",
+    "peak_job_commit_bytes": 64585728,
+    "wall_seconds": 41.25,
+    "inputs_f32_sha256": "cf62cea8fcedb668600abc356a6dbef09b3f2eaa0df4bf60f27f7c770786e17c",
+    "normalization_sha256": "364cd000a51527245cb1b7dcb974faf4124890d53c6d3337b3c08c274c4203f9",
+    "labels": [
+      "sine",
+      "seeded-uniform",
+      "sparse"
+    ],
+    "layers": [
+      {
+        "official": {
+          "name": "mm.model.mlp.1.weight",
+          "rows": 20480,
+          "type": 30,
+          "offset": 50496,
+          "bytes": 209715200,
+          "tensor_bytes_sha256": "b31ec15dbad490dfa18d16140dee06c0fee9a3f68e7f99ed26f91778c44bc1b7"
+        },
+        "q8": {
+          "name": "mm.model.mlp.1.weight",
+          "rows": 20480,
+          "type": 8,
+          "offset": 44512,
+          "bytes": 111411200,
+          "tensor_bytes_sha256": "70a30502a2b62356955f26abf8d39fe8116ac32c4c9364c6cfcc00b493d01771"
+        },
+        "results": {
+          "sine": {
+            "relative_l2": 0.009941829504714731,
+            "cosine": 0.9999505812833956,
+            "max_absolute_error": 0.2328643798828125,
+            "negative_sign_agreement": 1.0,
+            "top16_absolute_overlap": 16
+          },
+          "seeded-uniform": {
+            "relative_l2": 0.009130816960486492,
+            "cosine": 0.9999590189585231,
+            "max_absolute_error": 0.33022308349609375,
+            "negative_sign_agreement": 1.0,
+            "top16_absolute_overlap": 16
+          },
+          "sparse": {
+            "relative_l2": 0.006076671086512361,
+            "cosine": 0.9999815476883477,
+            "max_absolute_error": 0.2783660888671875,
+            "negative_sign_agreement": 1.0,
+            "top16_absolute_overlap": 16
+          }
+        }
+      },
+      {
+        "official": {
+          "name": "mm.model.mlp.3.weight",
+          "rows": 4096,
+          "type": 30,
+          "offset": 209765696,
+          "bytes": 167772160,
+          "tensor_bytes_sha256": "fb67872a129a37121cb2739d1b22560563ed022854d8cce6e98e62daedff361d"
+        },
+        "q8": {
+          "name": "mm.model.mlp.3.weight",
+          "rows": 4096,
+          "type": 8,
+          "offset": 877786592,
+          "bytes": 89128960,
+          "tensor_bytes_sha256": "d1f2c328cda0a7ad6ce1815ea0e2d08f383f7ea6ad27134a59c77bf9bc308455"
+        },
+        "results": {
+          "sine": {
+            "relative_l2": 0.005322049807376404,
+            "cosine": 0.9999858391230666,
+            "max_absolute_error": 0.5028591156005859,
+            "negative_sign_agreement": 0.9970703125,
+            "top16_absolute_overlap": 16
+          },
+          "seeded-uniform": {
+            "relative_l2": 0.004681691560285451,
+            "cosine": 0.9999901202888681,
+            "max_absolute_error": 0.7343673706054688,
+            "negative_sign_agreement": 0.997802734375,
+            "top16_absolute_overlap": 16
+          },
+          "sparse": {
+            "relative_l2": 0.0031330279364218862,
+            "cosine": 0.9999951596729552,
+            "max_absolute_error": 0.6040420532226562,
+            "negative_sign_agreement": 0.998291015625,
+            "top16_absolute_overlap": 16
+          }
+        }
+      }
+    ],
+    "official_output_sha256": "0ecdea971f89140fc49e24386f7e8730839a77a73e7afe4519fa71522434fd3f",
+    "q8_output_sha256": "16863958b23e78d0a0b8dc2684f0d7e6f68b3042019422d0242cd00fa85ec3bf",
+    "native_generation_requests": 0,
+    "owned_job_empty": true,
+    "owned_process_exited": true
+  },
+  "dario_head": {
+    "outcome": "complete",
+    "exit_code": 0,
+    "job_sha256": "9e95dc81409a032f2b55193d951da7f4075029f1726b41c42e3b1f8628ac603e",
+    "log_sha256": "466e9cb67dde7f19d2773aa18ebb9d876f94e079bd63dbf03badd8e61f3c40f1",
+    "wall_seconds": 25.15600000001723,
+    "peak_job_commit_bytes": 25976832,
+    "artifact_sha256_from_publisher": "6c3e1d3564feb071ea26777cc5eced70db5f58e37ed6c58c9057069a36e02439",
+    "full_mlp_bytes_equal": true,
+    "tensors": [
+      {
+        "name": "mm.model.mlp.0.weight",
+        "offset": 24000,
+        "bytes": 20480,
+        "tensor_sha256": "364cd000a51527245cb1b7dcb974faf4124890d53c6d3337b3c08c274c4203f9",
+        "equal_to_installed_q8": true
+      },
+      {
+        "name": "mm.model.mlp.1.weight",
+        "offset": 44480,
+        "bytes": 111411200,
+        "tensor_sha256": "70a30502a2b62356955f26abf8d39fe8116ac32c4c9364c6cfcc00b493d01771",
+        "equal_to_installed_q8": true
+      },
+      {
+        "name": "mm.model.mlp.3.weight",
+        "offset": 877786560,
+        "bytes": 89128960,
+        "tensor_sha256": "d1f2c328cda0a7ad6ce1815ea0e2d08f383f7ea6ad27134a59c77bf9bc308455",
+        "equal_to_installed_q8": true
+      }
+    ],
+    "owned_job_empty": true,
+    "owned_process_exited": true
+  },
+  "q8_complete_payload": {
+    "outcome": "complete",
+    "exit_code": 0,
+    "job_sha256": "4960ff2fc5edd36a6a28f2de99e4dcd4ab2f540913adad0135af1bc9c9999066",
+    "log_sha256": "aff30305834be9e61227c61b1eaa2bec5b7fc669619a9fae0ea2a57ed85faeea",
+    "wall_seconds": 97.76600000000326,
+    "peak_job_commit_bytes": 34095104,
+    "tensor_count": 391,
+    "tensor_descriptors_equal": true,
+    "different_raw_metadata_keys": [
+      "general.name"
+    ],
+    "atomicchat_data_offset": 24032,
+    "dario_data_offset": 24000,
+    "payload_bytes_compared": 966891520,
+    "first_payload_difference_offset": null,
+    "full_payload_bytes_equal": true,
+    "atomicchat_payload_sha256": "4bb8dbc60872afc10855fdd69cdc19cf77a268736f06ea3b5a4b8345eaf961dc",
+    "dario_payload_sha256": "4bb8dbc60872afc10855fdd69cdc19cf77a268736f06ea3b5a4b8345eaf961dc",
+    "atomicchat_full_sha256": "f0543497720ecce0ef9b01a7d6d92a1133f6e9077c533423e7d67fe7743ec544",
+    "dario_full_sha256": "6c3e1d3564feb071ea26777cc5eced70db5f58e37ed6c58c9057069a36e02439",
+    "whole_file_digests_match_publishers": true,
+    "native_generation_requests": 0,
+    "owned_job_empty": true,
+    "owned_process_exited": true
+  },
+  "numerical_disposition": "The two Q8_0 projector packages represent one tensor and execution-metadata condition under this pinned runtime.",
+  "weighted_full_image_encoder_runs": 0
+}

@@ -1,5 +1,14 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**15 December · compare the complete BF16 and Q8_0 projector head.**
+Native CPU RMS normalization and two matrix layers returned 0.31%–0.53%
+relative L2 error at the output on three authored inputs. Each retained
+all 16 largest absolute output channels. The two Q8_0 packages have identical
+descriptors for all 391 tensors and all 966,891,520 payload bytes match.
+Treat them as one numerical weight condition. The actual screenshot encoder
+remains queued.
+[Native precision and exact ranges](../../../reports/2026-12-15-bolt74-projector-mlp-precision.md)
+
 **15 December · verify both frozen images in the native preprocessor.**
 Actual pixel resize and normalization reproduced **312** canvas positions
 and **903** diagnostics positions. A larger tiled canvas used **2,090** by

@@ -1,5 +1,11 @@
 # Bolt 74B vision projector precision and compatibility
 
+**15 December follow-up.** The Windows CPU now has a complete learned
+head comparison using NVIDIA's BF16/F32 reference ranges and the installed
+Q8_0 package. All three full output vectors retained the same 16 largest
+absolute channels. The follow-up also verified identical Dario and
+AtomicChat tensor payloads. [Complete precision and payload results](2026-12-15-bolt74-projector-mlp-precision.md)
+
 **Installed.** The AtomicChat projector is on E: and passed full-file
 SHA-256 verification. Lossless compression recovered **491.45 MiB**
 across **325** historical evidence files. Every original file kept
