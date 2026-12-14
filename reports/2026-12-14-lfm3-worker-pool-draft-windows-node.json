@@ -1,0 +1,167 @@
+{
+  "scope": "Run the exact complete fence from an output-truncated LFM3 Q4 worker-pool reply using the frozen Node checks.",
+  "prior_draft_report_sha256": "5216976b8ccf42a25227fcee46fd2f4a6c544d519621c0f25c7b5555182efac7",
+  "candidate_sha256": "8e85b8cac7107b32fc85ef8be360b9cfb1f454a32a15890c68f3d49ac30d1851",
+  "node_release_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+  "launcher_sha256": "61f878042f2710e60498c5a18791fc367668ceddb5f80e855fee9d05eb8cf7d9",
+  "model_requests": 0,
+  "outcome": "complete",
+  "staging": {
+    "logical_bytes": 91380224,
+    "allocated_bytes": 91380224,
+    "disk_free_before": 13521670144,
+    "disk_free_after": 13430288384,
+    "sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088"
+  },
+  "isolation": {
+    "node": "v24.14.0",
+    "read": "EPERM",
+    "write": "EPERM",
+    "network": "ETIMEDOUT",
+    "positive_loopback_before_and_after": true,
+    "child_connection_observed": false,
+    "unchanged_outside_marker": true,
+    "receipt_sha256": "a348c507bb8866568c0997b6ad944f8f47d7d94ae51183793ada1c0a9d9655f8"
+  },
+  "reference": {
+    "verdict": {
+      "passed": 11,
+      "total": 11,
+      "checks": [
+        {
+          "label": "empty",
+          "passed": true
+        },
+        {
+          "label": "invalid 0",
+          "passed": true
+        },
+        {
+          "label": "invalid -1",
+          "passed": true
+        },
+        {
+          "label": "invalid 1.5",
+          "passed": true
+        },
+        {
+          "label": "invalid NaN",
+          "passed": true
+        },
+        {
+          "label": "invalid Infinity",
+          "passed": true
+        },
+        {
+          "label": "order and bounded parallelism",
+          "passed": true
+        },
+        {
+          "label": "synchronous results",
+          "passed": true
+        },
+        {
+          "label": "sync throw preserved",
+          "passed": true
+        },
+        {
+          "label": "no task starts after observed failure",
+          "passed": true
+        },
+        {
+          "label": "no unhandled rejections",
+          "passed": true
+        }
+      ]
+    },
+    "receipt_sha256": "a18cfc15f1bab3deb05adb8219372000b11d49911c8989ed4d0859c6455c17cf",
+    "peak_working_set_bytes": 33824768,
+    "active_job_processes_after": 0,
+    "profile_removed": true
+  },
+  "unhandled_control": {
+    "verdict": {
+      "passed": 1,
+      "total": 2,
+      "checks": [
+        {
+          "label": "no task starts after observed failure",
+          "passed": true
+        },
+        {
+          "label": "no unhandled rejections",
+          "passed": false,
+          "error": "Error: AUTHORED_UNHANDLED"
+        }
+      ]
+    },
+    "receipt_sha256": "3d447527258aa9fed62ca81cacd55c70c6167ffc1fc1fc28ffeba22d7d3ec64a",
+    "peak_working_set_bytes": 33607680,
+    "active_job_processes_after": 0,
+    "profile_removed": true
+  },
+  "draft": {
+    "verdict": {
+      "passed": 6,
+      "total": 11,
+      "checks": [
+        {
+          "label": "empty",
+          "passed": false,
+          "error": "Error: Expected [], got undefined"
+        },
+        {
+          "label": "invalid 0",
+          "passed": true
+        },
+        {
+          "label": "invalid -1",
+          "passed": true
+        },
+        {
+          "label": "invalid 1.5",
+          "passed": true
+        },
+        {
+          "label": "invalid NaN",
+          "passed": true
+        },
+        {
+          "label": "invalid Infinity",
+          "passed": true
+        },
+        {
+          "label": "order and bounded parallelism",
+          "passed": false,
+          "error": "Error: Expected [70,11,52,23,84,35], got undefined"
+        },
+        {
+          "label": "synchronous results",
+          "passed": false,
+          "error": "Error: Expected [2,4,6], got undefined"
+        },
+        {
+          "label": "sync throw preserved",
+          "passed": false,
+          "error": "Error: wrong rejection"
+        },
+        {
+          "label": "no task starts after observed failure",
+          "passed": false,
+          "error": "Error: wrong first failure"
+        },
+        {
+          "label": "no unhandled rejections",
+          "passed": true
+        }
+      ]
+    },
+    "receipt_sha256": "b8f66cb2430920cb717d215224167a08e7af7f532bae9d4ee4188bcf635ff697",
+    "peak_working_set_bytes": 33710080,
+    "active_job_processes_after": 0,
+    "profile_removed": true
+  },
+  "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+  "staged_binary_released": true,
+  "disk_free_after_cleanup": 13521616896
+}

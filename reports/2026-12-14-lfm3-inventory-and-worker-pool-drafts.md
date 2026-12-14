@@ -26,7 +26,9 @@ limit it returned undefined without invoking the callback. Empty
 input, ordered bounded execution, synchronous results, error
 propagation and stopping new work after failure all failed. The ten
 other visible blocks lacked an independent `mapLimit` definition.
-The process-level unhandled-rejection case remains open.
+A later Windows Node replay scored the same fence **6/11**. The
+process saw no unhandled rejections, and the callback still never
+ran. [Exact Node checks](2026-12-14-lfm3-worker-pool-draft-windows-node.md)
 
 The authored reference passed all inventory checks and all ten
 worker-pool assertions. The two inventory runs used bounded WASI

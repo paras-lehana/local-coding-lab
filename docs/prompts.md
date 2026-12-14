@@ -9435,3 +9435,18 @@ a replacement that re-polls transient activity and recognizes a clean
 arm deferral. Seven authored controls passed, and the live replacement
 kept waiting through the first arm's short runway. No inference started.
 [Evidence](../reports/2026-12-14-build-storage-recovery-and-gap-repoll.md)
+
+
+## 2026-12-14 — Close the LFM3 Q6 early window and run the saved Q4 draft in Node
+
+Continued the research plan with apps open. The smaller native case
+ended its early window after 139 samples with 4.40 GiB peak RAM and zero
+requests. Retained the stock Qwen4, HotRod and Bolt order. Storage
+compaction recovered 47.27 MiB across four inactive, hash-verified
+binaries. An initial staging retry stopped at the reserve, and the
+preallocated replay succeeded. Node v24.14.0 graded the unchanged
+LFM3 draft at 6/11 with an 11/11 authored control and a calibrated
+unhandled-rejection hook. Updated the article crosslinks and model
+report. The original Q4 final and the Q6 file answer stay pending.
+[Admission](../reports/2026-12-14-lfm3-q6-stock-ple-window.md) ·
+[Windows Node results](../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)

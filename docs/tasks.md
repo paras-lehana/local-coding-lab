@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · close the early LFM3 Q6 file-grounding window.**
+The observer logged 139 prelaunch samples and a 4.40 GiB RAM peak.
+The window closed at stock Qwen4's 27-minute runway cutoff with zero
+requests. The isolated Node retry completed the Q4 draft check at
+6/11. Valid limits returned undefined before starting any callback.
+The weighted queue preserves stock Qwen4, HotRod and Bolt vision.
+[Verified closure](../reports/2026-12-14-lfm3-q6-stock-ple-window.md) ·
+[Node verdicts](../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
 **14 December · measure native HotRod lookup on varied history.**
 The exact 49,510-token input took 424,694 repeat reads with 131,072 cache
 rows and 351,442 with 262,144. A matched repeated-history control needed
@@ -7766,6 +7775,7 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 | Item | Deferred on | Status | Reason |
 |---|---|---|---|
+| LFM3 Q6 eager-three-tool and eight native coding comparisons |2026-12-14|Pending a fresh owned slot|The Q6 observation closed below 5 GiB available RAM. The Q4 archival grading completed. Run the original and source-only coding prompts with matched 3,072/4,096-token budgets after the registered weighted work. [Exact closeout](../reports/2026-12-14-lfm3-q6-stock-ple-window.md)|
 | Native Windows Tandem v0.6.0, Qwen4 recurrence and December rank follow-ups |2026-12-11|Source preflight complete, measurements pending|Maintain the owned serial queue. Verify disk/build and GPU admission before the engine arm. Require the actual editor save, changed-rule read and same-budget grades. [Exact plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)|
 | Dhir native context/cache and common coding |2026-12-02|Small diagnostic coverage done3Dec; larger arms pending|CPU Q4/Q8 and GPUQ4 common4fail; context through8K complete then12Kdeadline. Dhir5 matched16K f16/q8 reported; q8partial. Full12/held-out and remaining precision controls are still separate |
 | Dhir CUDA runtime and actual GPU comparison |2026-12-02|Done3Dec for Q4 qualification/quality; Q8 resource-stopped|Pinned runtime installed and device-qualified; Q4fast but0/4common tasks. Q8commit-floorstop; revised gates retain later settings as unrun |

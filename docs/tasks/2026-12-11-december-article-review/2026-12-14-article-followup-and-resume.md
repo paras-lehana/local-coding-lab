@@ -2,6 +2,15 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · close the LFM3 Q6 early window.** Available RAM
+peaked at 4.40 GiB over 139 samples. The six-file case still needs an
+admitted run. The observer returned at the stock window's 27-minute
+cutoff. Stock Qwen4 remains first, then HotRod and Bolt vision.
+The archived Q4 worker-pool draft scored 6/11 in Windows Node and
+never launched a callback. These checks leave the measured ranks intact.
+[Admission](../../../reports/2026-12-14-lfm3-q6-stock-ple-window.md) ·
+[Node verdicts](../../../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
 **Latest 14 December · measure the varied 64K lookup workload.** The
 native 131,072- and 262,144-row arms completed on the exact varied input.
 The latter reduced repeat reader submissions by 17.2%. The uncached

@@ -1,0 +1,214 @@
+{
+  "captured_at": "2026-12-14T17:52:31.553611+05:30",
+  "finder": "LFM3 Q6 eager-three-tool six-file grounding while stock Qwen4 waits",
+  "scope_hashes": {
+    "plan.json": "11586933dddfe81d918f4bae2850666f9da70b2e0b819e03fca2693620494ec9",
+    "preflight.json": "e3bc93570950e31f37ccecb242425417070e122d5ef7b7cecaf741785704f741",
+    "resource-controls.json": "7028c6b6c5ef8ceb8efb4f7c3874dba6322058704e75a01b50d3c551f0f94117",
+    "waiting.json": "1b5ddd7e1c56afe7502ee41c0795dcebe619d30baae36c9c181959cb55749ffc",
+    "samples.jsonl": "ea9f502a636896a6c0372b791709d0799bb4644a18a406435905ebfe2098d07a",
+    "result.json": "ee75a51c1d0b4edbac19e69c0c09a6dd039bb4536f57578c090454461a2ceceb"
+  },
+  "plan": {
+    "operator_sha256": "1902a8bc7c57180c9f257ed049a075b2bcc6b9c6ba7fb26c66bdb7d167200017",
+    "lease_helper_sha256": "65537a16ae20d574c64594f093173cc7a8858b59c91ce24b4b97242629048eb8",
+    "head": {
+      "pid": 56528,
+      "born": 1797210036.6867049,
+      "marker_sha256": "c19ee9d6f91939a8b985986ee748525193236a7ca3b39f60beadaaf2bcf14b81",
+      "plan_sha256": "0dd589c492326e401a6a4a5df4407aa04e94c0644333b51f60f4bb344580e70c",
+      "script_sha256": "9d787dc0eb16e4591e50ecfd2c58b25809f5a2c488f511a22ba9f2866e446ae4",
+      "predecessor_closure_sha256": "f3ecfa20c164f9ed9288cc63f156c12d1014d48712a96e78029d91f5306e0f41",
+      "earliest_admission_deadline": 1797252519.68656
+    },
+    "review": {
+      "review_sha256": "00704c1fc8c548931bdae63fcbaace91b631bd124bb6627be1f8fcb1172a5e5c",
+      "prior_sealed_setup_sha256": "378ebbcb14d9c4f148875abdf74eba03f6c171395c9a7a25da1215fd5cf5805f",
+      "prior_result_sha256": "5f264cb4706da1372330ec1b6ff1a0cc1c44844247df827bf5697297f539a86d",
+      "retained_transfer_sha256": "5ce2902f14c0d6f3cc97cb48bcb45c276f06759e3f5face490a8157d658bba79",
+      "expected_opening_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "weights": {
+        "filename": "LFM3-1.7B-Q6_K.gguf",
+        "bytes": 1427638304,
+        "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+        "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+      },
+      "entry_and_stop_limits": {
+        "load_min_ram_free_gib": 5.0,
+        "load_min_commit_available_gib": 12,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_ram_free_gib": 3,
+        "stop_min_commit_available_gib": 1.0,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "review_origin_utc": "2026-12-13T14:55:29.880429+00:00"
+    },
+    "lower_ram_gib": 5.0,
+    "upper_ram_gib": 6.0,
+    "disk_floor_bytes": 13421772800,
+    "owned_job_limit_seconds": 1500,
+    "one_frozen_case_deadline_seconds": 1200,
+    "scope": "eager-3",
+    "max_observe_seconds": 7200
+  },
+  "preflight": {
+    "plan_sha256": "11586933dddfe81d918f4bae2850666f9da70b2e0b819e03fca2693620494ec9",
+    "initial_head_state": {
+      "remaining_seconds": 2471.1950364112854,
+      "head_first_entry_gib": 7.0
+    },
+    "boundary_controls": 5,
+    "same_authored_opening": {
+      "original_cold_request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "mocked_read_count": 6
+    },
+    "user_apps_closed": 0,
+    "native_requests": 0
+  },
+  "authored_controls": {
+    "plan_sha256": "11586933dddfe81d918f4bae2850666f9da70b2e0b819e03fca2693620494ec9",
+    "prior_quiet_terminal_sha256": "dce19f72e2d183278281a0bdccf9d6a056b65371670aac9d2a2d850d26b1faab",
+    "prelaunch_controls_passed": 7,
+    "reuse_review_without_launch": true,
+    "native_requests": 0
+  },
+  "first_sample": {
+    "available_ram_bytes": 4046782464,
+    "available_commit_bytes": 14058307584,
+    "time": "2026-12-14T17:37:36.996482+05:30",
+    "head_status": "head-prelaunch",
+    "head": {
+      "remaining_seconds": 2462.690579175949,
+      "head_first_entry_gib": 7.0
+    },
+    "ready": false,
+    "disk_free_bytes": 13474267136
+  },
+  "last_sample": {
+    "available_ram_bytes": 3924697088,
+    "available_commit_bytes": 13805531136,
+    "time": "2026-12-14T17:51:39.068780+05:30",
+    "head_status": "head-prelaunch",
+    "head": {
+      "remaining_seconds": 1620.6182782649994,
+      "head_first_entry_gib": 7.0
+    },
+    "ready": false,
+    "disk_free_bytes": 13511733248
+  },
+  "terminal": {
+    "outcome": "capacity-or-priority-deferred",
+    "reason": "head-runway-too-short",
+    "counts": {
+      "head-prelaunch": 139
+    },
+    "peak_available_ram_bytes": 4720975872,
+    "native_requests": 0
+  },
+  "peak_available_commit_bytes": 14963838976,
+  "samples_at_ram_floor": 0,
+  "samples_at_commit_floor": 116,
+  "stock_owner_at_capture": {
+    "pid": 56528,
+    "alive_and_childless": true,
+    "normal_admission_markers": 0,
+    "predecessor_closed_sha256": "f3ecfa20c164f9ed9288cc63f156c12d1014d48712a96e78029d91f5306e0f41",
+    "first_entry_ram_gib": 7,
+    "available_ram_bytes": 4615872512,
+    "free_disk_bytes": 13512040448
+  },
+  "archive_worker_pool_staging_retry": {
+    "stage_result_sha256": "5ea206261d1bec2e6dfe834c8e820b7fff9886fdca402a227c41ee01fc3eee5f",
+    "stop_sha256": "202429b51538df4b59f0c60e30d1bd89e97ec6228e122be35ac7c6bf9744acd5",
+    "result": {
+      "scope": "Run the exact complete fence from an output-truncated LFM3 Q4 worker-pool reply using the frozen Node checks.",
+      "prior_draft_report_sha256": "5216976b8ccf42a25227fcee46fd2f4a6c544d519621c0f25c7b5555182efac7",
+      "candidate_sha256": "8e85b8cac7107b32fc85ef8be360b9cfb1f454a32a15890c68f3d49ac30d1851",
+      "node_release_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+      "launcher_sha256": "61f878042f2710e60498c5a18791fc367668ceddb5f80e855fee9d05eb8cf7d9",
+      "model_requests": 0,
+      "outcome": "staging-deferred",
+      "staged_binary_released": true,
+      "disk_free_after_cleanup": 13511766016
+    },
+    "stop": {
+      "bytes_written": 54525952,
+      "allocated_bytes": 34238464,
+      "affordable_current_block": false,
+      "disk_free_bytes": 13422788608,
+      "measured_host_resources": {
+        "utc_unix": 1797250706.4566157,
+        "ram_available_bytes": 4222423040,
+        "commit_available_bytes": 14379110400,
+        "disk_free_bytes": 13422788608
+      }
+    },
+    "new_grading_processes": 0,
+    "new_named_assertions": 0,
+    "compression_receipts": {
+      "2026-12-14-cold-qwen36-rebase-allocation-for-lfm3-grading.json": "7acfe4a67acb638c623d34a08ade05db3b794887c4233dd33052c666d286c629",
+      "2026-12-14-cold-strata-vision-allocation-for-lfm3-grading.json": "52010faa1fbf0a879ccd0c2b99f8aef81805cf6f1131f22099aedeea1de203ac"
+    },
+    "files": [
+      {
+        "relative_path": "build-rebase-trial/strata-q36.exe",
+        "logical_bytes": 73561088,
+        "sha256_before": "601e2f46a4bf398ecbe3ded3955c40c31200cf51f7ed1ca480d08f3757f8deb5",
+        "sha256_after": "601e2f46a4bf398ecbe3ded3955c40c31200cf51f7ed1ca480d08f3757f8deb5",
+        "same_file_identity": true,
+        "file_links": 1,
+        "allocated_bytes_before": 73561088,
+        "allocated_bytes_after": 53018624,
+        "allocated_bytes_reclaimed": 20542464,
+        "elapsed_seconds_exclusive_handle": 0.844
+      },
+      {
+        "relative_path": "strata-engine-0.1.59-cuda13/strata-vision.exe",
+        "logical_bytes": 108197888,
+        "sha256_before": "70505162453e255d55bd01c635f5114704d18ccc1bfefa21ab691b3c1c7c5964",
+        "sha256_after": "70505162453e255d55bd01c635f5114704d18ccc1bfefa21ab691b3c1c7c5964",
+        "same_file_identity": true,
+        "file_links": 1,
+        "allocated_bytes_before": 108197888,
+        "allocated_bytes_after": 98508800,
+        "allocated_bytes_reclaimed": 9689088,
+        "elapsed_seconds_exclusive_handle": 1.359
+      },
+      {
+        "relative_path": "strata-engine-0.1.50-cuda13/strata-vision.exe",
+        "logical_bytes": 108209152,
+        "sha256_before": "24f099dd569ea39c1263761f35da319f2253b0d1279105da6130e0e00bdbf8a6",
+        "sha256_after": "24f099dd569ea39c1263761f35da319f2253b0d1279105da6130e0e00bdbf8a6",
+        "same_file_identity": true,
+        "file_links": 1,
+        "allocated_bytes_before": 108209152,
+        "allocated_bytes_after": 98525184,
+        "allocated_bytes_reclaimed": 9683968,
+        "elapsed_seconds_exclusive_handle": 1.359
+      }
+    ],
+    "reclaimed_allocation_bytes": 39915520
+  },
+  "archive_worker_pool_completion": {
+    "report_sha256": "4ad84f983f3a533e7b2c057107e2ad9bca0b44699cfc756432934683b7aeb3eb",
+    "additional_archived_dll_receipt_sha256": "4927f91d0814f1c33e80f90172e33318bdaef7bd710478596d91a9703a606e98",
+    "additional_archived_dll": {
+      "relative_path": "gpu/ggml-cuda.dll",
+      "logical_bytes": 225634304,
+      "sha256_before": "c88b665c440e84e176f38e8a42c9953acd4a21f4d21a38866ad673efaa804b6d",
+      "sha256_after": "c88b665c440e84e176f38e8a42c9953acd4a21f4d21a38866ad673efaa804b6d",
+      "same_file_identity": true,
+      "file_links": 1,
+      "allocated_bytes_before": 225634304,
+      "allocated_bytes_after": 215986176,
+      "allocated_bytes_reclaimed": 9648128,
+      "elapsed_seconds_exclusive_handle": 2.953
+    },
+    "reclaimed_total_allocation_bytes": 49563648,
+    "minimum_staging_disk_free_bytes": 13430288384,
+    "native_inference_requests": 0,
+    "appcontainer_processes": 4,
+    "all_jobs_closed_and_profiles_removed": true
+  }
+}

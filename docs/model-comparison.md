@@ -1,5 +1,12 @@
 # Current model comparison
 
+**14 December · replay LFM3 Q4's worker-pool draft in Windows Node.**
+The unchanged draft scored **6/11**. Its five limit checks passed.
+All valid limits returned undefined without a callback. The process
+saw no unhandled rejection. The original model reply reached its
+output cap and still has no final-answer score.
+[Frozen verdicts and control](../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
 **14 December · Python inventory transactions.**
 2 of 16 graded deployments passed all eighteen stages in
 both modes. The check counts rejection behavior, exact balances and

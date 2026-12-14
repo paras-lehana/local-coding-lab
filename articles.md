@@ -227,6 +227,19 @@ actual latency and coding quality remain open.
 
 Read ten supplied articles in full and the Strata article supplied in the message. Numbers in the second column belong to the cited author or publisher. The third column records what we measured here or could verify from the implementation. The last column gives the test that could change a deployment decision. [Campaign status, ranking and run order](docs/tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md#12-december-status-and-changes-from-the-articles)
 
+**14 December · Windows checks from the article proposals.** HotRod's
+native lookup reader needed zero repeat reads on a repeated 49K-token
+input, but 351,442 on a varied input of similar length with 262,144
+cache rows. Compare cold, repeated and edited histories before drawing
+conclusions from a large advertised context. LFM3's fast greeting
+also has a concrete coding counterexample. Its saved worker-pool
+draft validates limits, then starts no callback. Stock Qwen4 still
+leads the linked-rule and saved-edit tests. Its changed-rule edit,
+Copilot save and matched Windows engine tests remain open.
+[Current plan](docs/tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) ·
+[Variations in lookup cost](reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md) ·
+[Node replay](reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
 
 **Publisher corrections.** Qwen Cloud now lists the hosted 35B model mentioned
 in “Will Qwen 435B Run on Your PC?” The article's no-hosted-API statement was

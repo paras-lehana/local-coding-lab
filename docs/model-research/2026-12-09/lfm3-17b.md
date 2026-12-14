@@ -1,5 +1,20 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · repeat admission for the Q6 six-file case.** The
+8K CPU f16 profile with a 1 GiB working-set ceiling collected 139
+samples while stock Qwen4 waited. The 4.40 GiB peak left the 5.0 GiB
+entry condition unmet. The classifier ended the window at Qwen4's
+27-minute cutoff. The Q6 linked-source verdict and the eight native
+inventory and worker-pool comparisons stay open.
+[Exact limits and closure](../../../reports/2026-12-14-lfm3-q6-stock-ple-window.md)
+
+**14 December · execute the archived Q4 worker-pool draft in Node.**
+The exact block scored **6/11**. It validates limits, then returns
+undefined for valid work. The process hook detected an authored
+unhandled rejection. The draft produced none because it started no
+callbacks. The original 3,072-token reply remains output-limited.
+[Windows Node evidence](../../../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
 **14 December · grade completed Q4 invoice and JavaScript replies.**
 The three invoice replies scored 9/15, 8/15 and 9/15 on the frozen
 checks and 0/5 each on the held-out totals and helper contract. The
