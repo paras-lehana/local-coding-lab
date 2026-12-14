@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · pin the Tandem comparison settings.** Compared the two
+upstream commits after v0.6.0 and verified the eviction rule, arena trim,
+prefill lending and older Qwen4 draft checksum in source. The Windows
+comparison now requires proof that each policy actually ran.
+[Source settings and planned measurements](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md#tandem-and-the-small-model-follow-ups)
+
 **14 December · reclaim a compiler archive and close the compact event window.**
 The pinned LLVM-MinGW ZIP released **181.86 MiB** after checksum and runtime
 dependency checks. All **327** extracted driver files kept their hashes.

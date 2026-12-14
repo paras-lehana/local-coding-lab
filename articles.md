@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · verify Tandem's comparison settings in source.** The newer
+release adds frequency-based eviction and a 512 MiB default trim value for
+the exclusive prefill arena. v0.6.1 introduced adaptive slot lending.
+The release also identifies the older MTP head by checksum. Test the
+individual settings within v0.7.0 and keep the same-GGUF stock comparison
+separate. The speed figures in the article still need a matched Windows run.
+[Pinned settings and required measurements](docs/tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md#tandem-and-the-small-model-follow-ups)
+
 **14 December · pin how Qwen4's Windows KV cache uses RAM.**
 On the installed HotRod source, the INT8 attention payload at 128K is
 **1,320 MiB**. The optional pinned host copy is allocated for the whole

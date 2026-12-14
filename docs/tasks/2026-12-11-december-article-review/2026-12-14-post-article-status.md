@@ -90,6 +90,22 @@ prompt bytes and GPU/RAM entry conditions for the draft-off experiments.
 | Draft | Same verified draft artifact at depth zero and one supported fixed depth, then compare draft versions if both are supported | Accepted versus attempted tokens, bytes, complete-code accuracy and total time. |
 | SSD | Windows mapped path, then Linux direct reads when independently qualified | Fresh first turn, warm follow-up and process restart with correct source delivery. |
 
+The publisher's comparison has two commits beyond v0.6.0. Keep the v0.6.1
+lending fix distinct from v0.7.0 changes to frequency eviction, arena size,
+CUDA kernels and the draft head. One flag can isolate a policy within v0.7.0.
+The full release comparison still needs both binaries. GitHub lists the
+v0.7.0 source tag. The release-asset endpoint returned 404. The linked local
+Windows pair is still v0.6.0. Build the pinned v0.7.0
+source in a qualified Windows build window.
+[Exact release diff](https://github.com/ewhacc/tandem.cpp/compare/4220f7f5322e760306500abdfc9b26d0bab0a046...e3c76c5b21c74beb215fbae27c4e229fa22587e4)
+
+| Setting on the v0.7.0 build | Matched test and evidence needed |
+|---|---|
+| Default eviction and `LLAMA_MOE_VRAM_RULE=lru` | Hold GPU expert capacity and CPU-share mode fixed. The default frequency policy has an additional condition on its frequency-load value. Confirm the active policy and cache counters before crediting a gain. [Policy source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L420-L438) |
+| Default arena trim and `LLAMA_MOE_ARENA_TRIM=0` | The source uses 512 MiB by default and applies it in the exclusive arena path. Keep the same routing policy and capture whether trimming actually ran, peak prefill allocation and occupied context. [Trim source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L3863-L3888) |
+| Default prefill lending and a fixed `LLAMA_MOE_LEND_KEEP` | Match the requested and effective GPU cache. At 4K, near 16K and then near 32K, record the retained slots and actual allocation outcome. [Lending source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L6198-L6216) |
+| Draft off, then one fixed draft depth | Record the loaded MTP file SHA-256 and accepted/attempted tokens. The launcher flags the SHA-256 of the older 5 December head. Test head revisions as a second comparison at equal depth. [Launcher pins](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/tandem-run.py#L54-L70) |
+
 The Inkling publisher's current 5.4 GB text build is pinned at
 `c01757b7d4d203673df142b123dbe1869e7c63ec`. Its measurements report 150/164
 versus 160/164 for BF16 on high-effort HumanEval. It now documents CUDA,
