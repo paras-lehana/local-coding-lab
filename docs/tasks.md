@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · queue the low-memory event coding control.**
+The installed Qwen3 0.6B Q4 rendered the same 341-token input as Q8.
+Separate bounded Windows renderer and tokenizer Jobs confirmed the full
+vector after a 12 GiB commit wait expired. The real Q4 event collector
+keeps the proven resource limits and observes after Tandem closed.
+[Verified packet and active scope](../reports/2026-12-15-qwen3-q4-event-ready.md)
+
 **15 December · run Tandem v0.7.0 Windows cache controls.**
 The exact release policy passed 20 controlled cases. Default fetch retained
 the recurring experts during a cold scan. The optional expert arena is

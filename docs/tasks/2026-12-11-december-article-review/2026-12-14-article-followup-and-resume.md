@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · validate Qwen3 Q4 and open the event coding window.**
+The two installed Qwen3 weights share the complete event input token vector.
+The Q4 event observer verified the Tandem retry closed at its commit gate.
+It now checks for entry and yields to HotRod if its native arm is ready. The Q4 model reuses its
+4.75 GiB available RAM, 8 GiB available commit and 0.75 GiB resident cap.
+No event code grade has arrived. [Exact packet and handoff](../../../reports/2026-12-15-qwen3-q4-event-ready.md)
+
 **15 December · qualify Tandem v0.7.0 cache policies on Windows.**
 The immutable release source was staged and five policy configurations
 passed the four synthetic route traces. The Windows optional expert arena

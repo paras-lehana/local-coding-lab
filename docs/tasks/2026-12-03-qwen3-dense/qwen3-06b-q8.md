@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December · match the Q4 and Q8 event-reconciliation input.**
+The exact 341-token event input matched across both weight files under the
+b11838 CPU tokenizer. The Q4 case is queued using the previously measured
+b13016 CPU profile. Grade the twelve frozen behavior groups after a complete
+reply. Compare Q8 coding on the same generation runtime when it fits.
+[Quantization and admission record](../../../reports/2026-12-15-qwen3-q4-event-ready.md)
+
 **14 December · replay the seven targeted Indic cases.** JSON object mode
 made all five previously fenced replies valid objects. Two were fully
 correct and three still missed facts. A 192-token cap completed both

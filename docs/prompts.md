@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · advance the frozen event benchmark during the HotRod wait.**
+Verified the existing Q4 artifact and the exact rendered prompt. A smaller
+vocabulary-only replay cleared the earlier commit constraint. The weighted
+Q4 window uses the earlier compact profile and an exact recoverable handoff.
+[Preflight and pending behavior score](../reports/2026-12-15-qwen3-q4-event-ready.md)
+
 **15 December · continue the matched Tandem plan while HotRod waits.**
 Compiled the published cache policy on Windows and compared stock fetch,
 LRU, numeric frequency and floor rounding. The same probe exercised the

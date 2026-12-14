@@ -1,0 +1,97 @@
+{
+  "schema": "event-reconciliation-q4-exact-input-and-lease-v1",
+  "date": "2026-12-15",
+  "scope": "Qualified Q4_K_M with the exact Q8_0 event token vector, then registered one native coding case.",
+  "model": {
+    "filename": "Qwen3-0.6B-Q4_K_M.gguf",
+    "bytes": 396705472,
+    "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+    "repo": "unsloth/Qwen3-0.6B-GGUF",
+    "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+    "url": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/50968a4468ef4233ed78cd7c3de230dd1d61a56b/Qwen3-0.6B-Q4_K_M.gguf"
+  },
+  "q8_tokenizer_receipt_sha256": "41cac34b37e24abb6e8b2f1f6049e82117c42d6a2bd898e24d3416b436e43e67",
+  "prompt_sha256": "949c7af8f9fee9714c28bb12a3a3896e1aff2c498767ddc58168ed2c6b2e3618",
+  "exact_event_input": {
+    "render_sha256": "e1ddbd0882b5264099496f0aba7fd22e5a083a311b74762880fc5b7bba602d25",
+    "token_vector_sha256": "235af6fcbd0845afa658e1a6f812c7216ab75b517d72a3f772f8133a05986db1",
+    "tokens": 341,
+    "headroom_after_output_and_margin": 555
+  },
+  "quantized_input_scope": "Exact b11838 native CPU vocabulary and original renderer across Q4 and Q8.",
+  "original_heavier_preflight": {
+    "checks": 150,
+    "eligible_checks": 0,
+    "available_commit_floor_bytes": 12884901888,
+    "highest_available_commit_bytes": 12752687104,
+    "result_sha256": "0b2d4f805d81a6e0bf622d30529fe7618c2b4330b0e3018ac594f8f3f4641035",
+    "native_jobs": 0
+  },
+  "single_process_replay": {
+    "result_sha256": "38d0512a24058c16c8e6fdc9450b3080464cb2db00dbf2245bdbfc002631b44e",
+    "stages": {
+      "renderer": {
+        "receipt_sha256": "9218baea9e09f88ca59a6a7360dbf83d41f3e8d463ea07f9cb82f12d8c1cd12c",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_commit_bytes": 3543040,
+        "wall_seconds": 0.20300000003771856
+      },
+      "q4_tokenizer": {
+        "receipt_sha256": "ce4e7bf44a3c87ae60295af7d5c7369ccbd4761e13f9ef604c11f30f44702324",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_commit_bytes": 66031616,
+        "wall_seconds": 0.4529999999795109
+      }
+    }
+  },
+  "native_registration": {
+    "plan_sha256": "496b698614bba9cc82093db9899140ebf76de00b23e02ce28c2f5c582010e6b3",
+    "waiting_sha256": "9bb86b6d9b08b7897b9355666d3e6d73e0f9d67d679fd8ec1ac9763cb9a2393a",
+    "controls_passed": 8,
+    "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+    "gpu_layers": 0,
+    "slot_tokens": 2048,
+    "parallel_slots": 1,
+    "reasoning": "off",
+    "threads": 4,
+    "batch": 16,
+    "ubatch": 16,
+    "kv_key": "q8_0",
+    "kv_value": "q8_0",
+    "kv_device": "cpu",
+    "resident_cap_gib": 0.75,
+    "entry_band_gib": [
+      4.75,
+      5.1
+    ],
+    "commit_floor_gib": 8,
+    "disk_reserve_bytes": 13421772800,
+    "case_output_cap": 1024,
+    "case_timeout_seconds": 90,
+    "job_timeout_seconds": 180,
+    "samples_at_capture": 80,
+    "eligible_at_capture": 0,
+    "last_sample": {
+      "available_ram_bytes": 4738498560,
+      "available_commit_bytes": 12639305728,
+      "time": "2026-12-15T01:31:06.375258+05:30",
+      "tandem_released": true,
+      "eligible": false
+    },
+    "weighted_requests_at_capture": 0
+  },
+  "grade_at_capture": null,
+  "rank_updated": false,
+  "tandem_retry_closeout": {
+    "outcome": "capacity-deferred-before-compiler",
+    "checks": 958,
+    "eligible_checks": 0,
+    "peak_available_commit_bytes": 13119778816,
+    "entry_commit_floor_gib": 12.25,
+    "admission_sha256": "79d716cc175e73440b82759a0f3477c65fa364eeb7cca7908a6a1c9884c6f28d",
+    "compiler_job_created": false,
+    "session_exit_code": 0
+  }
+}

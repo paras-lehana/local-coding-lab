@@ -25,3 +25,6 @@ python -B -m unittest discover -s tests -p test_event_reconciliation_fixture.py 
 
 The [preflight receipt](../../../reports/2026-12-14-event-reconciliation-fixture-preflight.json)
 pins the prompt, checker, authored controls and compact tokenizer result.
+
+The [Q4 tokenizer replay](../../../reports/2026-12-15-qwen3-q4-event-ready.md) verifies the
+same prompt and token vector as Q8 and records the compact native case.
