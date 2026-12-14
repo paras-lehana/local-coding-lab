@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**14 December · complete a compact CPU retry-rule comparison.** Qwen3
+0.6B Q4_K_M finished all three supplied-source cases. Both available-rule
+answers missed the citation and all five timing values. The absent case
+recognized abstention and failed the required literal format. Its
+owned Job closed cleanly. Q8 lost the first final RAM check and yielded
+on the second attempt. Both Q8 attempts sent zero requests. LFM3's
+single-token batch deferred at admission, and the queued inventory and
+worker-pool comparison took the slot and began its admission checks.
+[Exact native replies and grades](../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
+
 **14 December · register the first HotRod native Qwen4 request.** The
 observer follows LFM3 and the stock alias comparison. The contained
 readiness rehearsal returned exact READY at safe headroom and blocked

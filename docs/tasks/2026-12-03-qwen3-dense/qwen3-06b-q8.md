@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**14 December · complete three native Lantern retry-rule cases on Q4.**
+The compact CPU profile returned full replies for a current policy,
+a recovered replacement, and a missing policy. Both positive answers
+missed exact citations and timing values. The missing case abstained
+in fenced JSON and failed the exact literal. Q8's first entry window
+closed before engine startup. Its matched retry yielded to LFM3 with
+zero requests. Keep the same inputs for the next available side window.
+[Native replies and grading](../../../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
+
 **13 December · matched Q4 and Q8 final-answer test.** All four
 answers carried the same six file bodies and resolved **3/9 facts**.
 Only Q8 with a requested schema earned a grounded citation, **1/8**

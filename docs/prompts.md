@@ -1,5 +1,57 @@
 # Prompt log — Local Coding Lab
 
+**14 December · run the compact native retry-rule contrast.**
+
+#### A. Business summary
+
+The compact Q4 model recognized when there was no active policy. It
+confused the actual timing rules in both cases with an available policy.
+
+#### B. Technical summary
+
+Ran the exact compact 2K CPU profile on three supplied-source requests
+from the frozen Lantern fixture. Verified the prompt and answer hashes
+and rebuilt the text and token counts from native stream events. The
+Windows Job closed after three stopped replies, with unchanged event
+history. The first Q8 attempt lost its final RAM check before engine
+creation. The retry yielded to the LFM3 queue with zero requests.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Q4 native responses | Complete | Three stopped replies printed in the verified report |
+| Available policies | Failed | Both citations and all ten delay values wrong |
+| Missing policy | Partial | Semantic abstention with the wrong literal format |
+| Q8 matched comparison | Pending | First window missed the final check. The retry yielded to LFM3. |
+| IDE save and recovery | Pending | Supplied-source measurement only |
+
+#### D. Additional findings
+
+Q4 took 2.890 to 4.140 seconds per request. The lower-RAM side test
+preserved the higher-priority LFM3 observer without closing any apps.
+
+#### E. Pending items
+
+Finish the Q8 run at the same settings. Reconcile the new rows after
+all compared native receipts close, and keep the actual IDE benchmark
+with live reads and saved changes separate.
+
+#### F. Agent suggestions
+
+Use this compact model for transport checks. Require exact paths and
+calculated values before trusting it with retry-policy edits.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — compact retry-policy check
+
+- The Q4 model answered all three requests.
+- It gave the wrong rule and retry delays in both available-policy cases.
+- Both Q8 entries ended before inference. The matched trial remains open.
+```
+
 **14 December · register HotRod's first full Qwen4 request.**
 
 #### A. Business summary
