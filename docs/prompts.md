@@ -4,17 +4,17 @@
 
 #### A. Business summary
 
-The compact Q4 model recognized when there was no active policy. It
-confused the actual timing rules in both cases with an available policy.
+Both compact quants recognized when there was no active policy. Both
+confused the timing rules and their sources when a rule was available.
 
 #### B. Technical summary
 
 Ran the exact compact 2K CPU profile on three supplied-source requests
 from the frozen Lantern fixture. Verified the prompt and answer hashes
 and rebuilt the text and token counts from native stream events. The
-Windows Job closed after three stopped replies, with unchanged event
-history. The first Q8 attempt lost its final RAM check before engine
-creation. The retry yielded to the LFM3 queue with zero requests.
+Windows Jobs each closed after three stopped replies, with unchanged
+event history. The first Q8 attempt lost its final RAM check. The
+second yielded to LFM3. The third delivered the matched Q8 replies.
 
 #### C. Pointer status
 
@@ -23,19 +23,19 @@ creation. The retry yielded to the LFM3 queue with zero requests.
 | Q4 native responses | Complete | Three stopped replies printed in the verified report |
 | Available policies | Failed | Both citations and all ten delay values wrong |
 | Missing policy | Partial | Semantic abstention with the wrong literal format |
-| Q8 matched comparison | Pending | First window missed the final check. The retry yielded to LFM3. |
+| Q8 matched comparison | Complete | Three native stops, zero exact passes, slower in each case |
 | IDE save and recovery | Pending | Supplied-source measurement only |
 
 #### D. Additional findings
 
-Q4 took 2.890 to 4.140 seconds per request. The lower-RAM side test
-preserved the higher-priority LFM3 observer without closing any apps.
+Q4 took 2.890 to 4.140 seconds per request. Q8 took 3.875 to 5.484
+seconds and cited a missing policy on recovery. Both side tests
+preserved the higher-priority LFM3 observer. Apps stayed open.
 
 #### E. Pending items
 
-Finish the Q8 run at the same settings. Reconcile the new rows after
-all compared native receipts close, and keep the actual IDE benchmark
-with live reads and saved changes separate.
+Adopt the six sealed cases into the canonical tables and finish the
+actual IDE benchmark with live reads and saved changes.
 
 #### F. Agent suggestions
 
@@ -47,9 +47,9 @@ calculated values before trusting it with retry-policy edits.
 ```text
 Local Coding Lab — compact retry-policy check
 
-- The Q4 model answered all three requests.
-- It gave the wrong rule and retry delays in both available-policy cases.
-- Both Q8 entries ended before inference. The matched trial remains open.
+- Each quant answered all three requests.
+- Both gave the wrong rule and retry delays in both available-policy cases.
+- Q8 was slower on each case. Both CPU Jobs closed cleanly.
 ```
 
 **14 December · register HotRod's first full Qwen4 request.**

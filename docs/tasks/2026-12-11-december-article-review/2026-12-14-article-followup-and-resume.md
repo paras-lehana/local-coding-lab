@@ -2,12 +2,12 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
-**Latest 14 December · LFM3 advanced and compact Q4 answered.** The
+**Latest 14 December · LFM3 advanced and both compact quants answered.** The
 aligned-batch observer deferred before a request. Its inventory and
 worker-pool successor is sampling for the first arm. The compact Q4
-model used a lower-memory window and finished three supplied-source
-cases, missing the policy paths and timing calculations. The matched
-Q8 comparison remains open. Stock Qwen4 and HotRod retain their order.
+and Q8 used separate lower-memory windows to finish six supplied-source
+requests. Both missed the policy paths and delay calculations. Q8 took
+longer on every paired request. Stock Qwen4 and HotRod retain their order.
 [Native answers and queue disposition](../../../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
 
 **14 December · native continuation.** The first HotRod Qwen4 observer

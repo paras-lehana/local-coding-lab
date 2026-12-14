@@ -1,13 +1,13 @@
 # Task log — Local Coding Lab
 
 **14 December · complete a compact CPU retry-rule comparison.** Qwen3
-0.6B Q4_K_M finished all three supplied-source cases. Both available-rule
-answers missed the citation and all five timing values. The absent case
-recognized abstention and failed the required literal format. Its
-owned Job closed cleanly. Q8 lost the first final RAM check and yielded
-on the second attempt. Both Q8 attempts sent zero requests. LFM3's
-single-token batch deferred at admission, and the queued inventory and
-worker-pool comparison took the slot and began its admission checks.
+0.6B Q4_K_M and Q8_0 both finished three supplied-source cases and
+scored zero exact passes. Q8 cited the explicitly missing file and
+took longer in all three cases. The two Jobs closed cleanly. Q8 entered
+on its third admission after LFM3's single-token batch deferred. LFM3's
+inventory and worker-pool successor is sampling for the primary slot.
+Six case records are in the diagnostic report. Canonical table adoption
+and the live editor counterpart remain pending.
 [Exact native replies and grades](../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
 
 **14 December · register the first HotRod native Qwen4 request.** The

@@ -1,12 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
-**14 December · complete three native Lantern retry-rule cases on Q4.**
-The compact CPU profile returned full replies for a current policy,
-a recovered replacement, and a missing policy. Both positive answers
-missed exact citations and timing values. The missing case abstained
-in fenced JSON and failed the exact literal. Q8's first entry window
-closed before engine startup. Its matched retry yielded to LFM3 with
-zero requests. Keep the same inputs for the next available side window.
+**14 December · compare Q4 and Q8 on three native Lantern retry-rule cases.**
+Both quants finished three requests and failed every exact grade. Q8
+cited the explicitly missing file in recovery and took 3.875 to 5.484 s
+per request. Q4 took 2.890 to 4.140 s. Both recognized when no current
+rule existed and wrapped their abstention in fenced JSON. The Q8 Job
+ran in the third admission window and closed cleanly.
 [Native replies and grading](../../../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
 
 **13 December · matched Q4 and Q8 final-answer test.** All four

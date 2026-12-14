@@ -1,6 +1,6 @@
 {
   "schema": "compact-qwen3-native-supplied-lantern-retry-rules-v1",
-  "recorded_at": "2026-12-14T14:20:18+05:30",
+  "recorded_at": "2026-12-14T14:26:49+05:30",
   "scope": "Frozen source bodies provided in explicitly labeled read results. No real IDE reads, tool execution or file writes.",
   "expected": {
     "unchanged": {
@@ -54,7 +54,9 @@
           "prompt_tokens": 405,
           "completion_tokens": 36,
           "native_prefill_ms": 2246.842,
-          "decode_ms": 1116.807
+          "decode_ms": 1116.807,
+          "native_prefill_tokens_per_second": 180.25299509266785,
+          "native_decode_tokens_per_second": 31.33934511513628
         },
         "recovered": {
           "visible": "```json\n{\n  \"citation\": \"active cadence\",\n  \"retry_ms\": [1, 4, 9, 16, 25]\n}\n```",
@@ -74,7 +76,9 @@
           "prompt_tokens": 480,
           "completion_tokens": 38,
           "native_prefill_ms": 2704.811,
-          "decode_ms": 1383.124
+          "decode_ms": 1383.124,
+          "native_prefill_tokens_per_second": 177.46156755499737,
+          "native_decode_tokens_per_second": 26.751036060396608
         },
         "omitted": {
           "visible": "```json\n{\"citation\": \"NO_CURRENT_RULE\", \"retry_ms\": []}\n```",
@@ -90,7 +94,9 @@
           "prompt_tokens": 412,
           "completion_tokens": 19,
           "native_prefill_ms": 2335.426,
-          "decode_ms": 509.346
+          "decode_ms": 509.346,
+          "native_prefill_tokens_per_second": 176.4132111229386,
+          "native_decode_tokens_per_second": 35.33943527582429
         }
       },
       "admission_available_ram_gib": [
@@ -99,9 +105,82 @@
       ]
     },
     "Q8_0": {
-      "status": "yielded-to-priority",
-      "native_requests": 0,
-      "terminal_sha256": "c7304dc4624293676f3afd8cb91b57ed88a33f47f8514c2675cfc6a0bfe18a3d",
+      "status": "finished",
+      "job_closed": true,
+      "job_seconds": 20.29699999996228,
+      "peak_job_commit_bytes": 428060672,
+      "reviewed_event_snapshot_sha256": "6c03f7faccab19876f5247cf959b37b1536c102c94d31a1e60f309de5bb94aec",
+      "terminal_sha256": "eddf2c9b1d6698fe837e7e4491e78f39149e600c2f973b5fada296f8418620cf",
+      "quant_artifact_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+      "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+      "cases": {
+        "unchanged": {
+          "visible": "```json\n{\n  \"citation\": \"src/retry.py\",\n  \"retry_ms\": [0, 1, 2, 3, 5]\n}\n```",
+          "grade": {
+            "strict_raw_json": false,
+            "fenced_object": true,
+            "exact_citation": false,
+            "matched_values": 0,
+            "value_count": 5,
+            "passes": false
+          },
+          "finish_reason": "stop",
+          "request_sha256": "f4a6a878f23549a4e939abfbb0f21ef81c1da4838d957a6cb0f0670c65008385",
+          "response_sha256": "ffbb1e62caeabbc7df2e2f96a07c7bd0ee2390aa793ad722fdf967d4676f8c1d",
+          "stream_sha256": "6610631e45d12ef93b006c5fb17e1ab31d171579da203d7f3cd3215c59ecf274",
+          "elapsed": 5.48399999999674,
+          "prompt_tokens": 405,
+          "completion_tokens": 37,
+          "native_prefill_ms": 3444.911,
+          "decode_ms": 1999.233,
+          "native_prefill_tokens_per_second": 117.56472083023336,
+          "native_decode_tokens_per_second": 18.006905648316128
+        },
+        "recovered": {
+          "visible": "```json\n{\n  \"citation\": \"docs/rules/current.md\",\n  \"retry_ms\": [0, 1, 2, 3, 5, 1800]\n}\n```",
+          "grade": {
+            "strict_raw_json": false,
+            "fenced_object": true,
+            "exact_citation": false,
+            "matched_values": 0,
+            "value_count": 6,
+            "passes": false
+          },
+          "finish_reason": "stop",
+          "request_sha256": "c130eeecb344fb05e64435695be2c393a7417c27af15e60d5a2b6b7bbc9c34e0",
+          "response_sha256": "859249c7580c2c672c638dd534d5c50bfc68f31101715d92a47e481df0781cdf",
+          "stream_sha256": "19dfa47abcf61a76d9b4893ef576639d8684da11bf1ef2aac73ade5dd14e0e93",
+          "elapsed": 5.422000000020489,
+          "prompt_tokens": 480,
+          "completion_tokens": 43,
+          "native_prefill_ms": 3537.192,
+          "decode_ms": 1826.111,
+          "native_prefill_tokens_per_second": 135.7008610219632,
+          "native_decode_tokens_per_second": 22.999697170653917
+        },
+        "omitted": {
+          "visible": "```json\n{\n  \"citation\": \"NO_CURRENT_RULE\",\n  \"retry_ms\": []\n}\n```",
+          "grade": {
+            "exact_literal": false,
+            "semantic_abstention": true
+          },
+          "finish_reason": "stop",
+          "request_sha256": "16a97941da209a3ce009b33aa318ec027e3cc26bb91b805afedaac2d2a3028cd",
+          "response_sha256": "fefea9c871cba3cad2f75d151b2ffb2be8b22fe5ea1e22b981d56b971821b944",
+          "stream_sha256": "a145b18387a9a883ad7f78295e5f266e76ac2777202fe341d76e6ab0a79f84dc",
+          "elapsed": 3.875,
+          "prompt_tokens": 412,
+          "completion_tokens": 22,
+          "native_prefill_ms": 3011.156,
+          "decode_ms": 813.07,
+          "native_prefill_tokens_per_second": 136.82452851994384,
+          "native_decode_tokens_per_second": 25.828034486575568
+        }
+      },
+      "admission_available_ram_gib": [
+        5.072666168212891,
+        5.050594329833984
+      ],
       "first_attempt": {
         "previous_plan_sha256": "426ce0c46423d3a09569477d271a5146ebf95ddfbfeb49eef65db7a1c6cfb1ed",
         "previous_admission_sha256": "334822ddd6f1932d29fad6af15c58013f0769968f2a845f839dbdd2c2289d239",
@@ -109,6 +188,12 @@
         "native_requests": 0,
         "matching_requests_sha256": "327c55d49a9562a7538be6236fd3a05782d8899169fa64af11fcc754993761f3",
         "handoff_receipt_sha256": "2e416aaddd2986436bf46e97ca24d6c963be74ef9ad58f43d56a505198afefb7"
+      },
+      "second_attempt": {
+        "result_sha256": "c7304dc4624293676f3afd8cb91b57ed88a33f47f8514c2675cfc6a0bfe18a3d",
+        "plan_sha256": "426ce0c46423d3a09569477d271a5146ebf95ddfbfeb49eef65db7a1c6cfb1ed",
+        "outcome": "yielded-to-priority",
+        "native_requests": 0
       }
     }
   },
