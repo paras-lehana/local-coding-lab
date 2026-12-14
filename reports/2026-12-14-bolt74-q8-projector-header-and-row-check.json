@@ -1,0 +1,477 @@
+{
+  "scope": "Pinned projector headers and sampled tensor rows; exact installed text quant retained.",
+  "official_reference_sha256": "c118c7e395af1cd523ed99516cafe3c0a15677df696a9bf36aa83bb00b3169f4",
+  "artifacts": {
+    "official": {
+      "name": "official",
+      "repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "file_bytes": 1733692736,
+      "full_sha256": "0ee891eadc7bf0cae6289b249c74eb1ef420534351f6ef8b64d49f0ca6a926b0",
+      "prefix_bytes": 65536,
+      "prefix_sha256": "f8b0bd845515fdb144d38662bad27eaeba3c3db8ba63d2c11dc5b9b51edcb27f",
+      "content_range": "bytes 0-65535/1733692736",
+      "tensor_count": 519,
+      "descriptor_geometry": {
+        "equal_names": 519,
+        "same_named_shape_differences": [],
+        "official_split_descriptors_replaced": 0,
+        "fused_descriptors": 0,
+        "effective_position_shape": [
+          1280,
+          16384
+        ]
+      },
+      "tensor_types_by_ggml_id": {
+        "0": 325,
+        "30": 194
+      },
+      "same_named_type_transitions_from_official": {
+        "0->0": 325,
+        "30->30": 194
+      },
+      "gguf_type": 39,
+      "multimodal_fields": {
+        "clip.projector_type": "nemotron_omni",
+        "clip.has_vision_encoder": true,
+        "clip.vision.projection_dim": 4096,
+        "clip.vision.image_size": 512,
+        "clip.vision.patch_size": 16,
+        "clip.vision.embedding_length": 1280,
+        "clip.vision.feed_forward_length": 5120,
+        "clip.vision.block_count": 32,
+        "clip.vision.attention.head_count": 16,
+        "clip.vision.image_mean": [
+          0.48145467042922974,
+          0.45782750844955444,
+          0.40821072459220886
+        ],
+        "clip.vision.image_std": [
+          0.2686295509338379,
+          0.2613025903701782,
+          0.27577710151672363
+        ],
+        "clip.vision.attention.layer_norm_epsilon": 9.999999974752427e-07,
+        "clip.use_gelu": true,
+        "clip.vision.projector.scale_factor": 2,
+        "clip.vision.nemotron_omni": true,
+        "clip.vision.image_min_pixels": 262144,
+        "clip.vision.image_max_pixels": 3407872
+      },
+      "multimodal_metadata_differences": {},
+      "tensor_table_bytes": 30016,
+      "minimum_free_bytes_with_reserve": 15155465536,
+      "additional_bytes_needed_at_snapshot": 1213951296
+    },
+    "atomicchat-q8": {
+      "name": "atomicchat-q8",
+      "repo": "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "revision": "c97139a87ff245eab583c457f411101ba11dd906",
+      "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+      "url": "https://huggingface.co/AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/resolve/c97139a87ff245eab583c457f411101ba11dd906/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+      "file_bytes": 966915552,
+      "full_sha256": "f0543497720ecce0ef9b01a7d6d92a1133f6e9077c533423e7d67fe7743ec544",
+      "prefix_bytes": 65536,
+      "prefix_sha256": "59c161231c2f370ef674c9efd2a2f8edc96d61b6d88c2230aa28944fddb266ff",
+      "content_range": "bytes 0-65535/966915552",
+      "tensor_count": 391,
+      "descriptor_geometry": {
+        "equal_names": 327,
+        "same_named_shape_differences": [
+          "v.position_embd.weight"
+        ],
+        "official_split_descriptors_replaced": 192,
+        "fused_descriptors": 64,
+        "effective_position_shape": [
+          1280,
+          16384
+        ]
+      },
+      "tensor_types_by_ggml_id": {
+        "0": 261,
+        "8": 130
+      },
+      "same_named_type_transitions_from_official": {
+        "0->0": 229,
+        "30->8": 98
+      },
+      "gguf_type": 7,
+      "multimodal_fields": {
+        "clip.has_vision_encoder": true,
+        "clip.vision.projection_dim": 4096,
+        "clip.vision.image_size": 512,
+        "clip.vision.patch_size": 16,
+        "clip.vision.embedding_length": 1280,
+        "clip.vision.feed_forward_length": 5120,
+        "clip.vision.block_count": 32,
+        "clip.vision.attention.head_count": 16,
+        "clip.vision.image_mean": [
+          0.48145467042922974,
+          0.45782750844955444,
+          0.40821072459220886
+        ],
+        "clip.vision.image_std": [
+          0.2686295509338379,
+          0.2613025903701782,
+          0.27577710151672363
+        ],
+        "clip.projector_type": "nemotron_omni",
+        "clip.vision.attention.layer_norm_epsilon": 9.999999974752427e-07,
+        "clip.use_gelu": true,
+        "clip.vision.projector.scale_factor": 2,
+        "clip.vision.image_min_pixels": 262144,
+        "clip.vision.image_max_pixels": 3407872
+      },
+      "multimodal_metadata_differences": {
+        "clip.vision.nemotron_omni": {
+          "official": true,
+          "this": null
+        }
+      },
+      "tensor_table_bytes": 24032,
+      "minimum_free_bytes_with_reserve": 14388688352,
+      "additional_bytes_needed_at_snapshot": 447174112
+    },
+    "dario-q8": {
+      "name": "dario-q8",
+      "repo": "darioooooo0o/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+      "revision": "b739f8c7c5484413ae3e55e6da8383f0f2570cee",
+      "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+      "url": "https://huggingface.co/darioooooo0o/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/resolve/b739f8c7c5484413ae3e55e6da8383f0f2570cee/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+      "file_bytes": 966915520,
+      "full_sha256": "6c3e1d3564feb071ea26777cc5eced70db5f58e37ed6c58c9057069a36e02439",
+      "prefix_bytes": 65536,
+      "prefix_sha256": "38486b45237948fe650bb1c27c8a2255f61827ddf085dd0927a865900736c8b3",
+      "content_range": "bytes 0-65535/966915520",
+      "tensor_count": 391,
+      "descriptor_geometry": {
+        "equal_names": 327,
+        "same_named_shape_differences": [
+          "v.position_embd.weight"
+        ],
+        "official_split_descriptors_replaced": 192,
+        "fused_descriptors": 64,
+        "effective_position_shape": [
+          1280,
+          16384
+        ]
+      },
+      "tensor_types_by_ggml_id": {
+        "0": 261,
+        "8": 130
+      },
+      "same_named_type_transitions_from_official": {
+        "0->0": 229,
+        "30->8": 98
+      },
+      "gguf_type": 7,
+      "multimodal_fields": {
+        "clip.has_vision_encoder": true,
+        "clip.vision.projection_dim": 4096,
+        "clip.vision.image_size": 512,
+        "clip.vision.patch_size": 16,
+        "clip.vision.embedding_length": 1280,
+        "clip.vision.feed_forward_length": 5120,
+        "clip.vision.block_count": 32,
+        "clip.vision.attention.head_count": 16,
+        "clip.vision.image_mean": [
+          0.48145467042922974,
+          0.45782750844955444,
+          0.40821072459220886
+        ],
+        "clip.vision.image_std": [
+          0.2686295509338379,
+          0.2613025903701782,
+          0.27577710151672363
+        ],
+        "clip.projector_type": "nemotron_omni",
+        "clip.vision.attention.layer_norm_epsilon": 9.999999974752427e-07,
+        "clip.use_gelu": true,
+        "clip.vision.projector.scale_factor": 2,
+        "clip.vision.image_min_pixels": 262144,
+        "clip.vision.image_max_pixels": 3407872
+      },
+      "multimodal_metadata_differences": {
+        "clip.vision.nemotron_omni": {
+          "official": true,
+          "this": null
+        }
+      },
+      "tensor_table_bytes": 24000,
+      "minimum_free_bytes_with_reserve": 14388688320,
+      "additional_bytes_needed_at_snapshot": 447174080
+    }
+  },
+  "pinned_runtime_source_witness": {
+    "mtmd-graph.cpp": "a2c2d5b5e2c8aea911cb942bd96d8edf2e9365c4163e685e4ab7cd2bf9b41762",
+    "mtmd-model.cpp": "64900bf0c6d31cf68bb7fd800db236c1df18e546b0c5b51a9be9367141c53320",
+    "models/nemotron-omni.cpp": "6c8c311e959cda2b8d09f1bb6c00a52d708199e2a0f5e7607e07adbcd7727824"
+  },
+  "tensor_row_ranges": [
+    {
+      "label": "layer-0-q",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.0.attn_q.weight",
+          "row": 0,
+          "type": 30,
+          "offset_bytes": 380835136,
+          "bytes": 2560,
+          "sha256": "0fa78cdadde5f8e52e7d61f91931d4ded12f3eeb59455ddd9b8842091cb50bcc"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 0,
+          "type": 8,
+          "offset_bytes": 113216992,
+          "bytes": 1360,
+          "sha256": "bbc11133b125b4f9be6058f2317dbc00feb7372dd0bf10b4dd3fe274a989f6cb",
+          "cosine": 0.9999817461637415,
+          "relative_l2_error": 0.006042328912762343
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 0,
+          "type": 8,
+          "offset_bytes": 113216960,
+          "bytes": 1360,
+          "sha256": "bbc11133b125b4f9be6058f2317dbc00feb7372dd0bf10b4dd3fe274a989f6cb",
+          "cosine": 0.9999817461637415,
+          "relative_l2_error": 0.006042328912762343
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "layer-0-k",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.0.attn_k.weight",
+          "row": 0,
+          "type": 30,
+          "offset_bytes": 384111936,
+          "bytes": 2560,
+          "sha256": "17556965b49a95280fe7170c48835365987ddf53320e7206415b7cf565043734"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 1280,
+          "type": 8,
+          "offset_bytes": 114957792,
+          "bytes": 1360,
+          "sha256": "3fe652cdf1624a2c8259f03ddbde06ad80a3b0e76258c5800bd4ec180ccd8f91",
+          "cosine": 0.9999819439139256,
+          "relative_l2_error": 0.006010292231610253
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 1280,
+          "type": 8,
+          "offset_bytes": 114957760,
+          "bytes": 1360,
+          "sha256": "3fe652cdf1624a2c8259f03ddbde06ad80a3b0e76258c5800bd4ec180ccd8f91",
+          "cosine": 0.9999819439139256,
+          "relative_l2_error": 0.006010292231610253
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "layer-0-v",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.0.attn_v.weight",
+          "row": 0,
+          "type": 30,
+          "offset_bytes": 387388736,
+          "bytes": 2560,
+          "sha256": "055e88d7dd9b0ca0f8b886f71aba6cdff82f15a49a0606a9f5373d6a588063c3"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 2560,
+          "type": 8,
+          "offset_bytes": 116698592,
+          "bytes": 1360,
+          "sha256": "e267a330834a4635cb8c60f2b1c19a9e9fa18b1c58c76a192b912a1314e5af2b",
+          "cosine": 0.9999827927099726,
+          "relative_l2_error": 0.005867605140661372
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.0.attn_qkv.weight",
+          "row": 2560,
+          "type": 8,
+          "offset_bytes": 116698560,
+          "bytes": 1360,
+          "sha256": "e267a330834a4635cb8c60f2b1c19a9e9fa18b1c58c76a192b912a1314e5af2b",
+          "cosine": 0.9999827927099726,
+          "relative_l2_error": 0.005867605140661372
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "layer-31-q",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.31.attn_q.weight",
+          "row": 511,
+          "type": 30,
+          "offset_bytes": 1366847296,
+          "bytes": 2560,
+          "sha256": "0c2cf1693bd697ef744b91705f3d95b86981d11aa718484dda862c3f7d39c5a5"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 511,
+          "type": 8,
+          "offset_bytes": 637815952,
+          "bytes": 1360,
+          "sha256": "8f27ba89ec58dafc51057d3465c4560fed9a56662ff0a8df7e649189acd98376",
+          "cosine": 0.9999834143866926,
+          "relative_l2_error": 0.00576007301436073
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 511,
+          "type": 8,
+          "offset_bytes": 637815920,
+          "bytes": 1360,
+          "sha256": "8f27ba89ec58dafc51057d3465c4560fed9a56662ff0a8df7e649189acd98376",
+          "cosine": 0.9999834143866926,
+          "relative_l2_error": 0.00576007301436073
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "layer-31-k",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.31.attn_k.weight",
+          "row": 511,
+          "type": 30,
+          "offset_bytes": 1370124096,
+          "bytes": 2560,
+          "sha256": "1b16a86f4a5a3827204cb594e4d496f8342131e9670ae06ae2e9ab9c60f27094"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 1791,
+          "type": 8,
+          "offset_bytes": 639556752,
+          "bytes": 1360,
+          "sha256": "71e6eef2ab917c8f598a2e964f27ac4ccf5887c9812509612e2a5d60f7e28d79",
+          "cosine": 0.9999666522788517,
+          "relative_l2_error": 0.008174295323420011
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 1791,
+          "type": 8,
+          "offset_bytes": 639556720,
+          "bytes": 1360,
+          "sha256": "71e6eef2ab917c8f598a2e964f27ac4ccf5887c9812509612e2a5d60f7e28d79",
+          "cosine": 0.9999666522788517,
+          "relative_l2_error": 0.008174295323420011
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "layer-31-v",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.blk.31.attn_v.weight",
+          "row": 511,
+          "type": 30,
+          "offset_bytes": 1373400896,
+          "bytes": 2560,
+          "sha256": "eb90faecccdc3ab4a2f376829e34e38b831b1e75d56bfc7e91418d41e696ecb6"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 3071,
+          "type": 8,
+          "offset_bytes": 641297552,
+          "bytes": 1360,
+          "sha256": "62b9b891314146af6b2eaf1febdb64d9f89a32f2f9cf5f4fc2b46cb44f63e42e",
+          "cosine": 0.9999843444716731,
+          "relative_l2_error": 0.005595805318575947
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.blk.31.attn_qkv.weight",
+          "row": 3071,
+          "type": 8,
+          "offset_bytes": 641297520,
+          "bytes": 1360,
+          "sha256": "62b9b891314146af6b2eaf1febdb64d9f89a32f2f9cf5f4fc2b46cb44f63e42e",
+          "cosine": 0.9999843444716731,
+          "relative_l2_error": 0.005595805318575947
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    },
+    {
+      "label": "position-table",
+      "rows": [
+        {
+          "package": "official",
+          "tensor": "v.position_embd.weight",
+          "row": 4095,
+          "type": 0,
+          "offset_bytes": 1662908736,
+          "bytes": 5120,
+          "sha256": "669b0b0d954da3a410ff990d1e3920a086735b81e7268c19957fba6343dc8903"
+        },
+        {
+          "package": "atomicchat-q8",
+          "tensor": "v.position_embd.weight",
+          "row": 4095,
+          "type": 0,
+          "offset_bytes": 807002592,
+          "bytes": 5120,
+          "sha256": "669b0b0d954da3a410ff990d1e3920a086735b81e7268c19957fba6343dc8903",
+          "cosine": 1.0,
+          "relative_l2_error": 0.0
+        },
+        {
+          "package": "dario-q8",
+          "tensor": "v.position_embd.weight",
+          "row": 4095,
+          "type": 0,
+          "offset_bytes": 807002560,
+          "bytes": 5120,
+          "sha256": "669b0b0d954da3a410ff990d1e3920a086735b81e7268c19957fba6343dc8903",
+          "cosine": 1.0,
+          "relative_l2_error": 0.0
+        }
+      ],
+      "q8_witness_bytes_equal": true
+    }
+  ],
+  "storage_reserve_bytes": 13421772800,
+  "snapshot_free_bytes": 13941514240,
+  "full_projector_downloads": 0,
+  "inference_requests": 0
+}

@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**14 December · install and qualify sampled Q8_0 projector rows.**
+AtomicChat's pinned projector saves about 731 MiB versus NVIDIA
+BF16/F32. The installed file passed full verification. Six real
+fused Q/K/V rows passed a matmul on the pinned CPU libraries, and
+all nine frozen screenshot packets retain their hashes. Full image
+encoding and the NVIDIA precision control remain open.
+[Projector pins and CPU results](../../../reports/2026-12-14-bolt74-q8-projector-header-and-row-check.md)
+
 **14 December ? replay the TTL cache at three capacities.**
 The official QAD CPU reply with thinking off passed all nine larger-cache
 checks. Its 16 inserts used 8,320 traced lines at capacity 512, tied for the
@@ -116,5 +124,5 @@ E: reported **5.37 GiB** available. The normal text-only transfer threshold is *
 | Native qualification and literals | 2K CPU f16 passed exact English and Hindi literals. [Literal receipts](../../../reports/2026-12-12-bolt74-official-text-first-native-literals.json) | Repeat literals for any precision, engine or GPU profile before heavier work. |
 | Instructions and coding | Thinking-off SQLite delivered a bare final and has source review. The supplied-rule and omission cases are registered on the same runtime. [SQLite source review](../../../reports/2026-12-12-bolt74-frozen-sql-off-first-source-review.json) | Finish all seven active cases and isolate each reviewed complete SQL answer. Run the six actual file reads, independent Python and TypeScript probes, and a fresh-rule replay with verified tool return bytes. |
 | Precision and occupied context | One 2K and one 4K f16 profile show **16 and 32 MiB** of attention KV and **164.69 MiB** of recurrent state in both. Off and on ran at the same **2.5 GiB** process ceiling. [Allocation and RAM samples](../../../reports/2026-12-12-bolt74-sql-residency-and-grade-queue.json) | Hold the context and tool packet fixed for a matched alternative quant, then test actual occupied input, edited-prefix freshness and supported KV options. Keep GPU admission independent. |
-| Editor and advertised multimodality | The text checkpoint passed native qualification. The exact projector and its supported architecture have a header receipt. [Projector preflight](../../../reports/2026-12-11-bolt74-official-text-projector-preflight.json) | Grade a real saved edit and changed linked rule. After the text baseline, verify projector fit and test screenshot present, omitted and replaced. Test the separate LiLiCorr draft only after its no-draft control. |
+| Editor and advertised multimodality | Text passed native qualification. The installed Q8_0 projector and six sampled CPU rows passed verification. [Installation and row check](../../../reports/2026-12-14-bolt74-q8-projector-installation.json) | Grade a real saved edit and changed linked rule. Qualify full Q8_0 vision with the pinned text weights and test screenshot present, omitted and replaced. Repeat on NVIDIA BF16/F32. Test LiLiCorr after its no-draft control. |
 | Deployment and disposition | Installed text weights are in an active research cohort. | Complete the open checks or record explicit fit and unsupported dispositions before review. Preserve exact restore information and published evidence for any later storage rotation. |

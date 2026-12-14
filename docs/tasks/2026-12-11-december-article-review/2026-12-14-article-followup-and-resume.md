@@ -2,6 +2,21 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · the queue passed from LFM3 to stock Qwen4.**
+The LFM3 request set remains open after a capacity deferral with
+zero requests. Stock Qwen4 read the terminal receipt and owns the
+next admission. HotRod follows, then the registered Bolt Q8_0 vision
+effort sweep.
+[Current serial handoff](../../../reports/2026-12-14-bolt74-q8-projector-installation.json)
+
+**Latest 14 December · install Bolt's Q8_0 projector.** Lossless
+compaction recovered 491.45 MiB across historical evidence files.
+The roughly 967 MB projector passed full-file verification and
+six sampled native CPU weight rows. All nine screenshot packets
+are hash-verified. Start with thinking off when the model is
+admitted, then compare against NVIDIA BF16/F32 when it fits.
+[Projector transfer and CPU check](../../../reports/2026-12-14-bolt74-q8-projector-header-and-row-check.md)
+
 **Latest 14 December · verify the 64K and 128K packets.** All eight
 native template and vocabulary passes reproduced the frozen render
 hashes. The full 128K-slot prompt has 98,332 IDs. Its dedicated
@@ -88,8 +103,8 @@ working set. No observer was stopped.
 
 ## Resume in order
 
-1. **Existing LFM3 reservation.** The Q4 one-token batch observer is sampling. The recorded sample had 4.47 GiB RAM available against 5.25 GiB required, 13.84 GiB available commit and 6,147 MiB free VRAM. Ollama reported zero loaded models. Verify the observer and terminal receipts before switching engines. Preserve the aligned-suffix and two-file format successors. Record a capacity deferral as an unrun case.
-2. **First HotRod Qwen4 reply.** After the serial handoff and fresh GPU and memory admission, run the sealed literal with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. Compare direct PLE with mmap afterward. Measure actual disk and memory placement.
+1. **Stock Qwen4 lookup admission.** Its observer verified the LFM3 closure. Run the ordinary and alias-backed comparison under a matched profile. Preserve the eight LFM3 inventory and worker-pool requests for a fresh admitted window.
+2. **HotRod and Bolt vision.** After stock Qwen4 and fresh GPU and memory admission, run HotRod's sealed literal with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The Bolt Q8_0 vision cohort follows HotRod in the current queue. Compare direct PLE with mmap in the later matched HotRod controls.
 3. **Stock Qwen4 editor and context.** Run the changed-rule reread and second live save in dedicated VS Code. Reopen the deferred 12,267-token cache pair with exact delivery, one 16K slot and q8 KV. Run cold, repeat, changed-middle and omitted-source arms. Record allocated KV, occupied tokens, RAM, commit and dedicated/shared VRAM at ready and after every turn. Extend to occupied 32K, 64K and 128K when preceding lengths finish correctly. Pair INT8 with K8V4 and Q4_0 on HotRod after its INT8 baseline.
 4. **Precision and Swift.** Complete the ordinary versus alias-backed native short test before rotating donor weights. Compare stock Q4/Q5/Q6 with the same loader, table, context, seed and rendered effort. Run stock/Swift Q4 separately with the same quant recipe as closely as the publishers allow, first with drafting off and then with each checkpoint's verified draft head. Require six-source facts and citations, independent code tests and a saved edit. Record truncation.
 5. **Tandem, Strata and Flash.** Use the existing stock/Tandem same-GGUF pair with cache off and matched viable cache bytes. Test automatic slot lending separately. Log disk reads and prefill as well as decode. On verified Strata packs run exact routes and drafting off first, then match draft depth. Compare Flash stock medium/xhigh and the two-pass overlay on the same quant, then run the real saved edit. Record exact blockers for unrun 10 GiB settings.

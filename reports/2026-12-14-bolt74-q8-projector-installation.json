@@ -1,0 +1,159 @@
+{
+  "scope": "Lossless archive compaction, pinned full projector installation, and frozen vision request checks.",
+  "archive_compaction": {
+    "verified_files": 325,
+    "bytes_recovered_from_allocation": 515320731,
+    "volume_free_bytes_before": 13940441088,
+    "volume_free_bytes_before_transfer": 14456020992,
+    "first_pass_receipt_sha256": "0f2697f7635a7ca063a9a8e99f9e7da9805372d9f7f4909429b103deeada5f4c",
+    "second_pass_receipt_sha256": "f5dc8892e1979a4474b8dd29559e38ab5debc739cc448daf8bedb8cb742ba230",
+    "preserved_all_original_file_hashes": true,
+    "model_files_deleted": 0
+  },
+  "installed_projector": {
+    "repo": "AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF",
+    "revision": "c97139a87ff245eab583c457f411101ba11dd906",
+    "filename": "mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+    "url": "https://huggingface.co/AtomicChat/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-GGUF/resolve/c97139a87ff245eab583c457f411101ba11dd906/mmproj-NVIDIA-Nemotron-3.5-Bolt-74B-A9B-Q8_0.gguf",
+    "file_bytes": 966915552,
+    "full_sha256": "f0543497720ecce0ef9b01a7d6d92a1133f6e9077c533423e7d67fe7743ec544",
+    "prefix_sha256": "59c161231c2f370ef674c9efd2a2f8edc96d61b6d88c2230aa28944fddb266ff"
+  },
+  "full_transfer_sha256_verified": true,
+  "full_transfer_receipt_sha256": "6b01051cddd2145d0b97302f7fae2a432ae3ff5bc210fa956f1eb1a9ea3d3f52",
+  "final_volume_free_bytes": 13488828416,
+  "preserved_disk_reserve_bytes": 13421772800,
+  "resume_offsets_bytes": [
+    943718400,
+    964689920
+  ],
+  "vision_plan": {
+    "existing_fixture_sha256": "48a20da035910feaa8f106287f457763dea656708299285c694edb204e566f01",
+    "verified_payload_sha256": {
+      "omitted": {
+        "off": "e63335734d9809674d63e2658e0894e3c36c48a17dfa586cf1e5df71fc01843a",
+        "on": "b19418a914f1740c3cb57f7c78a66990b632e9151dc99a355b0ec4d3ab9d7589",
+        "efficient": "617a0b2bd55b6d77a69de8520998096678e04e5cef7340ee00af21805558f8d7"
+      },
+      "diagnostics": {
+        "off": "d9faf6553487f431313cfcf2a05ae85223969622d0935327a67c17ab94a83fff",
+        "on": "b60577956aac402973d8ffb9edc411baeaa5e5d39a87f7463c42d0821547b13d",
+        "efficient": "54c9f6c0b126d712b9d3f74edf98773c7f899c9aa459cc4fdb01b745ea7747da"
+      },
+      "canvas-replacement": {
+        "off": "b45b4a6e0238cbc168039104528ee97bef83a4111b8751455372d0043870d6b5",
+        "on": "02ceae2d4964b6828fa561027db771380c805b731a1e6261260222d4d5e9d74d",
+        "efficient": "a75632f918fef8fd8b2314c80ea4bf52297e3ccbcf8f94ceea94248733570d1e"
+      }
+    },
+    "first_effort": "off",
+    "first_cases": [
+      "omitted",
+      "diagnostics",
+      "canvas-replacement"
+    ],
+    "media_placement": "CPU",
+    "planned_context_slot_tokens": 4096,
+    "whole_prompt_seconds": 1200,
+    "status": "queued-behind-hotrod",
+    "registered_plan_sha256": "331258578b689e1083a03b5e16dd9f6b605038db6ef3e00b8ab4318bc1404e61",
+    "waiting_receipt_sha256": "c4be2dab3bdd0468e8fe7c08dfe5d3bcc1c3955df8e6b009d7390ebafb9a50dd",
+    "registered_after": "Qwen4 HotRod native literal",
+    "memory_floors": {
+      "load_min_ram_free_gib": 8.625,
+      "load_min_commit_available_gib": 13,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "native_generation_requests": 0,
+  "real_projector_row_cpu_control": {
+    "artifact_sha256_from_full_transfer": "f0543497720ecce0ef9b01a7d6d92a1133f6e9077c533423e7d67fe7743ec544",
+    "transfer_receipt_sha256": "6b01051cddd2145d0b97302f7fae2a432ae3ff5bc210fa956f1eb1a9ea3d3f52",
+    "source_range_sha256": "4a2dbed2105526cbf003f1ec52c477e27775104927461e33ff0a2ec98c6e1644",
+    "pinned_cpu_libraries": {
+      "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+      "ggml-cpu-haswell.dll": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+    },
+    "rows": [
+      {
+        "label": "layer-0-q",
+        "sha256": "bbc11133b125b4f9be6058f2317dbc00feb7372dd0bf10b4dd3fe274a989f6cb"
+      },
+      {
+        "label": "layer-0-k",
+        "sha256": "3fe652cdf1624a2c8259f03ddbde06ad80a3b0e76258c5800bd4ec180ccd8f91"
+      },
+      {
+        "label": "layer-0-v",
+        "sha256": "e267a330834a4635cb8c60f2b1c19a9e9fa18b1c58c76a192b912a1314e5af2b"
+      },
+      {
+        "label": "layer-31-q",
+        "sha256": "8f27ba89ec58dafc51057d3465c4560fed9a56662ff0a8df7e649189acd98376"
+      },
+      {
+        "label": "layer-31-k",
+        "sha256": "71e6eef2ab917c8f598a2e964f27ac4ccf5887c9812509612e2a5d60f7e28d79"
+      },
+      {
+        "label": "layer-31-v",
+        "sha256": "62b9b891314146af6b2eaf1febdb64d9f89a32f2f9cf5f4fc2b46cb44f63e42e"
+      }
+    ],
+    "lfm3_waiting_receipt_sha256": "fb33bf785a82401c288585fb0ad0fbbc53fe86e97ec1b0e8d30149086d89ff58",
+    "native_control": {
+      "packed_weight_bytes": 8160,
+      "cpu_threads": 1,
+      "exact_float_reference": [
+        -0.00820547342300415,
+        -0.10294216871261597,
+        -0.23900604248046875,
+        -0.3187955617904663,
+        -0.0624387264251709,
+        0.46954357624053955,
+        0.008197367191314697,
+        -0.0011778473854064941,
+        -0.016764521598815918,
+        -0.013168185949325562,
+        -0.0009891390800476074,
+        0.0072901248931884766
+      ],
+      "native": [
+        -0.008204996585845947,
+        -0.10293588042259216,
+        -0.23899143934249878,
+        -0.31877613067626953,
+        -0.06243491917848587,
+        0.4695148468017578,
+        0.008196866139769554,
+        -0.0011777753243222833,
+        -0.01676349900662899,
+        -0.013167382217943668,
+        -0.000989078776910901,
+        0.00728967972099781
+      ],
+      "maximum_absolute_error": 2.872943878173828e-05,
+      "singleton_position_recognized_as_matrix": true
+    },
+    "generation_requests": 0,
+    "receipt_sha256": "c264d4b153039080d120da981220edbaf043fdcf623249db737c3e2061fa4074"
+  },
+  "lfm3_to_qwen4_handoff": {
+    "disposition": "capacity-deferred",
+    "native_requests": 0,
+    "admission_samples": 596,
+    "individually_eligible_samples": 3,
+    "consecutive_eligible_sample_pairs": 0,
+    "peak_available_ram_gib": 5.358619689941406,
+    "required_available_ram_gib": 5.25,
+    "schedule_slots_remaining": 8,
+    "samples_sha256": "bff1dfbd21c202211b3bb0395d5a8aa9de60fb617e80fc04431007c65d9a4f91",
+    "terminal_sha256": "62da01e87b6318a63b3bf1568d5e92244bc2498cd2d175f8310b7c0049f0d3e1",
+    "successor_closure_read_sha256": "f3ecfa20c164f9ed9288cc63f156c12d1014d48712a96e78029d91f5306e0f41"
+  }
+}

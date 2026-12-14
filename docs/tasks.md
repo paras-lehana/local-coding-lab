@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · advance from LFM3 to the stock Qwen4 lookup comparison.**
+LFM3 closed after 596 samples with zero requests. Three samples met
+admission individually. None were consecutive. Stock Qwen4 verified
+the closure and took the next admission slot. The installed Bolt
+vision worker is queued after HotRod.
+[Exact serial handoff](../reports/2026-12-14-bolt74-q8-projector-installation.json)
+
+**14 December · install a smaller Bolt 74B vision projector.**
+The AtomicChat Q8_0 file passed the full SHA-256 check and kept the
+12.5 GiB reserve. Lossless archive compression recovered 491.45 MiB.
+The pinned CPU kernel passed a matmul over six exact weight rows,
+and nine existing screenshot payloads retain their hashes. Native
+image encoding still needs an admitted model run.
+[Transfer and CPU evidence](../reports/2026-12-14-bolt74-q8-projector-header-and-row-check.md)
+
 **14 December · verify the Qwen4 packets above the short-context input limit.**
 All eight native template and CPU tokenizer runs reproduced the frozen
 source and render hashes. The exact 98,332-ID vector passes the 128K

@@ -1,5 +1,64 @@
 # Prompt log — Local Coding Lab
 
+**14 December · reduce the disk gate for the Bolt 74B vision trial.**
+
+#### A. Business summary
+
+The smaller vision encoder offers a way to add screenshot tests to
+the installed Bolt 74B text model. It is installed with the disk
+reserve intact.
+
+#### B. Technical summary
+
+Verified both pinned Q8_0 headers and seven tensor rows per file
+against the pinned official projector. Fusion changes 192 split
+Q/K/V descriptors to 64. Six sampled attention rows matched their
+expected official rows within 0.82% relative L2 error. Both Q8_0
+files matched the sampled position row exactly.
+Lossless compression recovered 491.45 MiB from 325 archived
+evidence files. The full transfer resumed after two guard stops.
+The pinned CPU kernel then passed a matmul using the six installed
+weight rows.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Q8_0 artifact selection | Header and samples checked | Exact publisher revisions, file hashes, and range hashes |
+| Q8_0 installation | Full hash verified | 966,915,552 bytes on E: with 12.56 GiB free |
+| Native CPU row witness | Complete | 12 values within 2.88 × 10⁻⁵ of direct dot products |
+| Vision workflow | Open | Use the existing omitted, diagnostics and replacement images |
+| Vision launch | Queued | Registered after HotRod with the 4K CPU profile and nine packet hashes |
+| LFM3 inventory and worker pool | Deferred | 596 samples, zero consecutive eligible pairs, zero requests |
+| Precision comparison | Open | Hold text weights, effort, placement and packets fixed |
+
+#### D. Additional findings
+
+The pinned native CPU graph has a fused Q/K/V branch and reshapes
+the position table from its leading dimensions.
+Stock Qwen4 verified LFM3's terminal receipt and now holds admission.
+
+#### E. Pending items
+
+Run the nine hash-verified native screenshot cases at fresh model
+admission, beginning with the thinking-off omitted, diagnostics and
+replacement cases.
+
+#### F. Agent suggestions
+
+Keep the faster-to-stage projector separate from the official
+precision baseline in the matrix.
+
+#### G. Manager Copy Block
+
+```text
+The smaller pinned Bolt projector saves about 731 MiB and is installed.
+The native CPU kernel passed all six sampled weight rows.
+Full image inference is the next vision milestone.
+```
+
+[Exact artifact and row evidence](../reports/2026-12-14-bolt74-q8-projector-header-and-row-check.md)
+
 **14 December · unblock exact verification of larger Qwen4 prompts.**
 
 #### A. Business summary
