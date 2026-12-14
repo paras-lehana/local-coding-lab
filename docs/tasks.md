@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · compare Bonsai's plain and MTP files during the queue wait.**
+Used pinned GGUF ranges to decode matching ternary and F32 samples across
+all three plain formats. Each of the 15 MTP tensors had a matching sample.
+The six Windows counter samples also distinguish regular editor memory
+from the two exact lab observers. [Measured formats, RAM and next runs](../reports/2026-12-14-bonsai-three-packing-byte-witness.md)
+
 **14 December · pin the Tandem comparison settings.** Compared the two
 upstream commits after v0.6.0 and verified the eviction rule, arena trim,
 prefill lending and older Qwen4 draft checksum in source. The Windows

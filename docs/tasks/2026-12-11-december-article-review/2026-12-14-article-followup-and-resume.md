@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**23:09 IST · verify Bonsai packings during the admission wait.** Exact
+bounded reads covered the three plain packings and their three MTP versions.
+The sampled plain weights decode identically and each embedded draft tensor
+has a matching sample. This supports matched runtime and draft-depth
+experiments. LFM3 remains in its first admission window and HotRod is live
+behind it. [Samples, next tests and host counters](../../../reports/2026-12-14-bonsai-three-packing-byte-witness.md)
+
 **22:47 IST · compact event window closed.** Qwen3 0.6B Q8 had zero native
 requests after 250 samples. LFM3 Q4 `original-3072` is still waiting at
 its 5.25 GiB RAM floor. HotRod has a live successor that verifies LFM3's

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · verify the Bonsai under-6-GB packing claim on actual data.**
+The PTQ1_0, PQ2_0 and Q2_0 samples agree after decoding, including scale and
+sign. Four sampled backbone ranges and one range in each of the 15 draft
+tensors match in the corresponding MTP comparison. The benchmark should
+compare runtime and allocation with matched inputs and hold the draft file
+fixed when changing depth. [Sample evidence and experiment order](reports/2026-12-14-bonsai-three-packing-byte-witness.md)
+
 **14 December · verify Tandem's comparison settings in source.** The newer
 release adds frequency-based eviction and a 512 MiB default trim value for
 the exclusive prefill arena. v0.6.1 introduced adaptive slot lending.

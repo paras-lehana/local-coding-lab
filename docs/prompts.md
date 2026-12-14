@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · keep the model campaign moving within the available RAM.**
+The active goal calls for safe resource recovery and autonomous benchmark
+progress. Compared actual Bonsai byte ranges and recorded the resulting
+runtime/packing split. Verified the finished read-only checks and the
+continued LFM3/HotRod reservations. [Evidence and remaining trials](../reports/2026-12-14-bonsai-three-packing-byte-witness.md)
+
 **14 December · recover safe space and advance the serial comparison.**
 The owner asked for autonomous testing with safe resource recovery.
 Verified that the two apparent HotRod model copies share allocation with

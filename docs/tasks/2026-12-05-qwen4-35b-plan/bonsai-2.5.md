@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**14 December · compare actual weight bytes across the six packings.**
+The three plain files match on all 6,144 decoded ternary weights and 2,048
+F32 values sampled per comparison. Each MTP package preserves four sampled
+backbone ranges. All 15 draft tensors have a byte-identical sample across
+the three MTP packages. The Hadamard metadata matches across all six.
+Use one Q2_0 file for stock versus Prism, then one PTQ1_0-MTP file for the
+depth comparison. [Range evidence and RTX 3080 matrix](../../../reports/2026-12-14-bonsai-three-packing-byte-witness.md)
+
 **14 December ? replay the TTL cache at three capacities.**
 The GPU30 PTQ1_0 reply passed all nine larger-cache checks. Its 16 inserts
 used 8,320 traced lines at capacity 512, tied for the lowest among the
