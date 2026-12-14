@@ -1,0 +1,229 @@
+{
+  "scope": "Native CPU supplied-source comparison with a value-free response schema.",
+  "changed_request_field": "response_format",
+  "schema": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "citation": {
+          "type": "string"
+        },
+        "retry_ms": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          },
+          "minItems": 5,
+          "maxItems": 5
+        }
+      },
+      "required": [
+        "citation",
+        "retry_ms"
+      ]
+    }
+  },
+  "native_requests": 4,
+  "case_without_active_rule_excluded": true,
+  "baseline_report_sha256": "04f751e02ae133286da172641ca252fcb95c7d1de71f73de7c01e498a9bce7cd",
+  "expected": {
+    "unchanged": {
+      "citation": "docs/rules/current.md",
+      "retry_ms": [
+        100,
+        200,
+        400,
+        800,
+        2000
+      ]
+    },
+    "recovered": {
+      "citation": "docs/releases/lantern-cadence.md",
+      "retry_ms": [
+        150,
+        600,
+        1350,
+        1800,
+        1800
+      ]
+    }
+  },
+  "variant_records": {
+    "Q4_K_M": {
+      "cases": {
+        "unchanged": {
+          "visible": "{\n  \"citation\": \"AGENTS.md\",\n  \"retry_ms\": [0, 1, 2, 3, 5]\n}",
+          "citation": "AGENTS.md",
+          "retry_ms": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "schema_valid": true,
+          "exact_citation": false,
+          "matched_delays": 0,
+          "passes": false,
+          "first_visible_seconds": 2.2189999999827705,
+          "elapsed_seconds": 3.139999999955762,
+          "prompt_tokens": 405,
+          "completion_tokens": 36,
+          "cached_input_tokens": 0,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 405,
+            "prompt_ms": 2085.814,
+            "prompt_per_token_ms": 5.150158024691358,
+            "prompt_per_second": 194.16879932726505,
+            "predicted_n": 36,
+            "predicted_ms": 1014.152,
+            "predicted_per_token_ms": 28.97577142857143,
+            "predicted_per_second": 34.5115919507135
+          },
+          "native_stop": "stop",
+          "request_sha256": "4e2aaff048021075a4b681c1f3bcec0c55dfb7792625b2e669c4a9c96c60c123",
+          "response_sha256": "83443f7fcf5eaaa0d40c994101a4fe7426b3103596f10fc80b3bf37015e5766f",
+          "stream_sha256": "b786f186cca5ab89fbab002c7104f044ca65b9a5915c19188c91f0ff825088c5",
+          "plain_request_sha256": "000afcc7585fad60d69e14fdc056c66e865a70494f04f154a9db9901a047615f"
+        },
+        "recovered": {
+          "visible": "{\n  \"citation\": \"active cadence\",\n  \"retry_ms\": [1, 4, 9, 16, 25]\n}",
+          "citation": "active cadence",
+          "retry_ms": [
+            1,
+            4,
+            9,
+            16,
+            25
+          ],
+          "schema_valid": true,
+          "exact_citation": false,
+          "matched_delays": 0,
+          "passes": false,
+          "first_visible_seconds": 2.73499999998603,
+          "elapsed_seconds": 4.01600000000326,
+          "prompt_tokens": 480,
+          "completion_tokens": 38,
+          "cached_input_tokens": 0,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 480,
+            "prompt_ms": 2594.46,
+            "prompt_per_token_ms": 5.405125,
+            "prompt_per_second": 185.0095973728637,
+            "predicted_n": 38,
+            "predicted_ms": 1376.998,
+            "predicted_per_token_ms": 37.21616216216216,
+            "predicted_per_second": 26.870046289101364
+          },
+          "native_stop": "stop",
+          "request_sha256": "f65e3a84466b8b73df3e44c1be6210c9c74c61e4dfee6ea91e4973dd3767a9a2",
+          "response_sha256": "604258633b3692759dd288eab13d902322ee1244e772b2fcf1bf05fb76fb3041",
+          "stream_sha256": "408d2f1b0e1cd3ebefe486c855777778f910e976e7285551732506cb09fea3f3",
+          "plain_request_sha256": "d8d2a75e37ceee927566171b1f4cdd5e470fcae28e2a5fde2e3879e8c1b92c7b"
+        }
+      },
+      "job_seconds": 11.09399999998277,
+      "peak_job_commit_bytes": 426676224,
+      "unchanged_event_snapshot_sha256": "6c03f7faccab19876f5247cf959b37b1536c102c94d31a1e60f309de5bb94aec",
+      "job_exited_empty": true,
+      "terminal_sha256": "0efcf3489330ee4d0e3d4fdf51a38c1b4562427baa1c164413f19c10e4230473",
+      "plan_sha256": "75b6b42007c3339d0a1868559e2e89a132266b0ee4968596d2010b03a7fb5c4a",
+      "model_sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+      "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356"
+    },
+    "Q8_0": {
+      "cases": {
+        "unchanged": {
+          "visible": "{\n  \"citation\": \"src/retry.py\",\n  \"retry_ms\": [0, 1, 2, 3, 5]\n}",
+          "citation": "src/retry.py",
+          "retry_ms": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "schema_valid": true,
+          "exact_citation": false,
+          "matched_delays": 0,
+          "passes": false,
+          "first_visible_seconds": 2.9380000000237487,
+          "elapsed_seconds": 4.375,
+          "prompt_tokens": 405,
+          "completion_tokens": 37,
+          "cached_input_tokens": 0,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 405,
+            "prompt_ms": 2751.513,
+            "prompt_per_token_ms": 6.793859259259259,
+            "prompt_per_second": 147.19174505081386,
+            "predicted_n": 37,
+            "predicted_ms": 1556.514,
+            "predicted_per_token_ms": 43.2365,
+            "predicted_per_second": 23.128606617094356
+          },
+          "native_stop": "stop",
+          "request_sha256": "2c14855a176482590019a4a00a9c14f03e23b13070b5a8e3ee0937f27053e50a",
+          "response_sha256": "1011a5c866391d684e19f8c551311855118febaaba1517507b01c2d9da20802f",
+          "stream_sha256": "4d98f7e2eb0fd1cfea0c2a5c2dd1081986861ef5b72f5e4aa2cae3465541919a",
+          "plain_request_sha256": "f4a6a878f23549a4e939abfbb0f21ef81c1da4838d957a6cb0f0670c65008385"
+        },
+        "recovered": {
+          "visible": "{\n  \"citation\": \"docs/rules/current.md\",\n  \"retry_ms\": [0, 1, 2, 3, 5]\n}",
+          "citation": "docs/rules/current.md",
+          "retry_ms": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "schema_valid": true,
+          "exact_citation": false,
+          "matched_delays": 0,
+          "passes": false,
+          "first_visible_seconds": 3.5929999999934807,
+          "elapsed_seconds": 5.14000000001397,
+          "prompt_tokens": 480,
+          "completion_tokens": 37,
+          "cached_input_tokens": 0,
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 480,
+            "prompt_ms": 3429.67,
+            "prompt_per_token_ms": 7.145145833333333,
+            "prompt_per_second": 139.95515603542032,
+            "predicted_n": 37,
+            "predicted_ms": 1660.569,
+            "predicted_per_token_ms": 46.126916666666666,
+            "predicted_per_second": 21.679315945317537
+          },
+          "native_stop": "stop",
+          "request_sha256": "98645f811fdb0489c93f04eec221a96bd6691157485588a73aaf53e54fd17809",
+          "response_sha256": "7a5c172348f9936f07a4e5bc3ded59cde74a25e757de80f31f30bf5c39124815",
+          "stream_sha256": "0b2492e10c9c3d228d44d1f6639d3b6eceb269b343a9c8eeefe35a9c645ad233",
+          "plain_request_sha256": "c130eeecb344fb05e64435695be2c393a7417c27af15e60d5a2b6b7bbc9c34e0"
+        }
+      },
+      "job_seconds": 13.094000000040978,
+      "peak_job_commit_bytes": 427884544,
+      "unchanged_event_snapshot_sha256": "6c03f7faccab19876f5247cf959b37b1536c102c94d31a1e60f309de5bb94aec",
+      "job_exited_empty": true,
+      "terminal_sha256": "cc3bb20b253ae42f6130c79a28bc0d1b977d25add4be833449ecc506dfbe26ae",
+      "plan_sha256": "b136bf28928f6cb12c506bf39771030e84aa4dc02a1d584cafa5ff38e8803ffb",
+      "model_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+      "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356"
+    }
+  },
+  "totals": {
+    "valid_schema": 4,
+    "exact_paths": 0,
+    "matched_delays": 0,
+    "exact_cases": 0
+  }
+}

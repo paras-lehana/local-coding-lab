@@ -2,6 +2,12 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · run both compact schema variants.** After a
+fresh lower-RAM window opened, Qwen3 Q4 and Q8 completed both requests
+each. The schema fixed the JSON output in four of four cases. All four
+active paths and all 20 correct delays were missed. LFM3 retains the
+next native reservation. [Matched schema results](../../../reports/2026-12-14-compact-qwen3-lantern-schema.md)
+
 **Latest 14 December · close the compact schema wait.** Both Qwen3
 quant variants ended admission with zero requests. The archived stock
 Qwen3.6 server and core DLL match their pins. The missing weight still
@@ -82,4 +88,4 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current published totals are **58 trained checkpoints with a response, 2,397 sealed attempts, 1,897 configurations and zero fully closed expanded checklists**. The latest three entries replay both LFM3 merge alternatives and the Qwen4 reference under the frozen JavaScript checks. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+Current published totals are **58 trained checkpoints with a response, 2,401 sealed attempts, 1,901 configurations and zero fully closed expanded checklists**. The four newest entries are the matched compact schema requests. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)

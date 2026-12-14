@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**14 December · constrain the Lantern output.** Both Q8 and both Q4
+replies passed the five-integer JSON schema. Q8 took 4.375–5.140 s
+compared with 3.140–4.016 s for Q4. All four missed the active paths
+and all 20 required delays. The Q8 recovery still cited the missing
+primary file. This supports using constrained output for parsing,
+with a separate source and policy check. [Matched native results](../../../reports/2026-12-14-compact-qwen3-lantern-schema.md)
+
 **14 December · compare Q4 and Q8 on three native Lantern retry-rule cases.**
 Both quants finished three requests and failed every exact grade. Q8
 cited the explicitly missing file in recovery and took 3.875 to 5.484 s

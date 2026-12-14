@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · score the matched Lantern JSON schema runs.**
+The matrix contains **2,401 sealed attempts across 1,901 configurations**.
+All **2,397** prior seals remain valid. The four new native rows use a
+separate schema-shape column alongside exact citation and delay accuracy.
+Earlier rows record the new field as `not-tried`.
+[Current tables](../reports/2026-12-14-experiment-tables-lantern-schema-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-lantern-schema-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-compact-qwen3-lantern-schema-adoption.json)
+
 **14 December · replay both LFM3 merge alternatives and the Qwen4 reference.**
 The matrix contains **2,397 sealed attempts across 1,897 configurations**.
 Both LFM3 source alternatives have individual verdicts. The LFM3 row

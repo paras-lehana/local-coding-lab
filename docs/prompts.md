@@ -1,5 +1,46 @@
 # Prompt log — Local Coding Lab
 
+**14 December · repeat the compact schema pair when memory permits.**
+
+#### A. Business summary
+
+Qwen3 0.6B can deliver parseable JSON under the tested schema. Its
+retry-policy answers still need a verified source and behavior check.
+
+#### B. Technical summary
+
+Both pinned quants replayed the same 405- and 480-token prompts. Only
+`response_format` changed. No native editor tools were sent.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Q4 positive-rule pair | Complete | 2/2 schema, 0/2 citations, 0/10 delays |
+| Q8 positive-rule pair | Complete | 2/2 schema, 0/2 citations, 0/10 delays |
+| Absent-rule case | Excluded | This fixture expects a plain literal |
+
+#### D. Additional findings
+
+Both Jobs closed with the same before and after Windows event capture.
+
+#### E. Pending items
+
+The original LFM3 reservation and its Qwen4 backend successors are queued.
+
+#### F. Agent suggestions
+
+Keep exact schema, source and numeric-behavior grades separate.
+
+#### G. Manager Copy Block
+
+```text
+Four native responses passed the schema and failed every policy fact.
+Q4 finished each matched case faster than Q8.
+```
+
+[Matched evidence](../reports/2026-12-14-compact-qwen3-lantern-schema.md)
+
 **14 December · make room for the next pinned history comparison.**
 
 #### A. Business summary

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · test schema-constrained retry rules on both compact quants.**
+The capacity retry dispatched four native requests with identical prompts
+and a five-integer JSON response schema. Both Q4 and Q8 delivered valid
+objects. Every citation and delay was wrong. All four requests ended
+normally and both Jobs closed empty. [Wire and correctness results](../reports/2026-12-14-compact-qwen3-lantern-schema.md)
+
 **14 December · reclaim published table space and verify exact restore pins.**
 Compressed 1,077 committed table pages in place and verified all Git
 blobs and file identities afterward. Recovered 367.71 MiB of allocation.

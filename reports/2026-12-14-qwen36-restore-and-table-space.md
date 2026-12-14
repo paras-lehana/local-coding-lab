@@ -44,5 +44,6 @@ compact trials use the existing lower-RAM window and yield to LFM3's
 reservation. Both typed arms closed after 160 admission samples each.
 Q4 stayed outside the required window. Q8 had 151 outside-window
 samples and nine samples where admission could not be verified.
-Neither launched or sent a prompt. The schema's effect on format and
-rule accuracy remains open. [Original Lantern responses](2026-12-14-compact-qwen3-lantern-retry-native.md)
+Neither launched or sent a prompt in that window. A subsequent window
+admitted both quants. Each returned valid JSON and missed the policy
+answers in both cases. [Completed schema comparison](2026-12-14-compact-qwen3-lantern-schema.md)
