@@ -1,13 +1,27 @@
 # Task log — Local Coding Lab
 
+**14 December · remove the HotRod waiter's false engine classification.**
+The Strata-named interpreter caused the earlier LFM3 idle check to count
+the HotRod waiter as an engine. The lab archived its waiting receipt
+and relaunched the same HotRod plan under the neutral Python launcher.
+The idle check reported zero engines. LFM3's next sampled RAM remained
+below admission. [Verified handoff](../reports/2026-12-14-hotrod-observer-interpreter-handoff.json)
+
+**14 December · adopt six native Lantern cases.** Both compact quants
+now have case-specific configurations with exactly matched native
+inputs and independent correctness fields. The rebuilt Markdown and
+CSV tables preserve all 2,385 prior attempt seals. The live editor
+retry and saved policy change remain open.
+[Experiment tables and adoption](experiment-matrix.md)
+
 **14 December · complete a compact CPU retry-rule comparison.** Qwen3
 0.6B Q4_K_M and Q8_0 both finished three supplied-source cases and
 scored zero exact passes. Q8 cited the explicitly missing file and
 took longer in all three cases. The two Jobs closed cleanly. Q8 entered
 on its third admission after LFM3's single-token batch deferred. LFM3's
 inventory and worker-pool successor is sampling for the primary slot.
-Six case records are in the diagnostic report. Canonical table adoption
-and the live editor counterpart remain pending.
+The diagnostic report preserves all six replies. The live editor
+counterpart remains pending.
 [Exact native replies and grades](../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
 
 **14 December · register the first HotRod native Qwen4 request.** The

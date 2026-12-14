@@ -10,6 +10,12 @@ requests. Both missed the policy paths and delay calculations. Q8 took
 longer on every paired request. Stock Qwen4 and HotRod retain their order.
 [Native answers and queue disposition](../../../reports/2026-12-14-compact-qwen3-lantern-retry-native.md)
 
+**14 December · correct the idle check for the queued HotRod launch.**
+The Strata-named Python interpreter caused a false engine classification.
+The same HotRod plan now waits under neutral Python. The idle check
+reported zero engines after the handoff. LFM3 continues sampling for
+its original 5.25 GiB floor. [Interpreter handoff](../../../reports/2026-12-14-hotrod-observer-interpreter-handoff.json)
+
 **14 December · native continuation.** The first HotRod Qwen4 observer
 is now registered behind the queued stock alias comparison. Both controlled
 Windows Job rehearsals closed, including the failed resource check after
@@ -62,4 +68,4 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current published totals are **58 trained checkpoints with a response, 2,385 sealed attempts, 1,891 configurations and zero fully closed expanded checklists**. The [measured ranks](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task) retain their own fixtures and caveats.
+Current published totals are **58 trained checkpoints with a response, 2,391 sealed attempts, 1,897 configurations and zero fully closed expanded checklists**. Six compact Lantern cases have been added to the canonical table. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)

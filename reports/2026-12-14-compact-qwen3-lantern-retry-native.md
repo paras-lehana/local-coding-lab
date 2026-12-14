@@ -7,6 +7,7 @@ current source and calculate five retry delays, or return the exact
 missing-rule literal. This API diagnostic made no editor saves and
 executed no file tools. [Frozen Lantern source](../benchmarks/plans/failed-read-v1.json)
 · [Verified requests, response bytes and wire results](2026-12-14-compact-qwen3-lantern-retry-native.json)
+· [Canonical table adoption](2026-12-14-compact-qwen3-lantern-matrix-adoption.json)
 
 | Rule state | Expected | Q4_K_M result | Q8_0 result | Prompt tokens | Q4 / Q8 output tokens | Q4 / Q8 wall |
 |---|---|---|---|---:|---:|---:|

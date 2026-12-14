@@ -7,6 +7,14 @@ for the exact predecessor's terminal evidence and an empty inference slot.
 The first native request has yet to reach the engine.
 [Registration and rehearsal receipt](2026-12-14-hotrod-native-literal-registered.json)
 
+The later admission check found that the Strata-named Python wrapper
+was classified as a running engine while its HotRod observer was waiting.
+The lab archived its receipt, closed the owned idle observer and relaunched
+the same plan from the neutral Python environment. The idle check then
+reported zero engines, and all three queue positions retained their order.
+The subsequent LFM3 sample had 4.71 GiB available against its 5.25 GiB
+floor. [Interpreter handoff and live admission sample](2026-12-14-hotrod-observer-interpreter-handoff.json)
+
 A one-time working-set trim touched only the idle HotRod observer. Its
 sampled resident size dropped from **33.54 MiB** to **12 KiB** after two
 seconds. Its private commit stayed at **23.45 MiB**, and the same observer

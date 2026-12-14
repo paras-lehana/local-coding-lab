@@ -24,6 +24,8 @@ second yielded to LFM3. The third delivered the matched Q8 replies.
 | Available policies | Failed | Both citations and all ten delay values wrong |
 | Missing policy | Partial | Semantic abstention with the wrong literal format |
 | Q8 matched comparison | Complete | Three native stops, zero exact passes, slower in each case |
+| Canonical tables | Complete | Six case rows, 2,385 previous seals preserved |
+| Serial queue idle check | Corrected | HotRod's interpreter name had caused an idle waiter to count as a loaded engine |
 | IDE save and recovery | Pending | Supplied-source measurement only |
 
 #### D. Additional findings
@@ -31,11 +33,13 @@ second yielded to LFM3. The third delivered the matched Q8 replies.
 Q4 took 2.890 to 4.140 seconds per request. Q8 took 3.875 to 5.484
 seconds and cited a missing policy on recovery. Both side tests
 preserved the higher-priority LFM3 observer. Apps stayed open.
+The HotRod waiter subsequently moved to the neutral Python environment
+with its plan hash intact. The queue's idle check then counted zero engines.
 
 #### E. Pending items
 
-Adopt the six sealed cases into the canonical tables and finish the
-actual IDE benchmark with live reads and saved changes.
+Finish the IDE counterpart with live reads and saved changes. LFM3 still
+needs 5.25 GiB of available RAM before it can start the next arm.
 
 #### F. Agent suggestions
 

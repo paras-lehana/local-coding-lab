@@ -1,0 +1,34 @@
+{
+  "schema": "hotrod-pending-observer-interpreter-handoff-v1",
+  "recorded_at": "2026-12-14T14:39:31+05:30",
+  "cause": "The Python command-line idle classifier treats a Strata-named environment path as an engine.",
+  "classification": {
+    "verified_idle_wrapper_before": 1,
+    "engine_processes_after": 0,
+    "loopback_idle_after": true
+  },
+  "observer": {
+    "native_plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+    "original_marker_sha256": "21de409d8bd18ac1170a7f5b3f233b4acd03a70656d7a01b29134ac69516de89",
+    "replacement_marker_sha256": "2971394a94decb578f2f3e79cee10d0744cffb6470ec0da1131d44c80623c700",
+    "base_interpreter_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "archived_handoff_sha256": "c0b0813d0d930ed8c6a2200c3cd66ab96189dfefa004bb2d51b7d49e435df377",
+    "previous_processes_exited": true
+  },
+  "predecessor_order": [
+    "LFM3 inventory and worker pool",
+    "Stock Qwen4 ordinary and lookup alias",
+    "HotRod Qwen4 first response"
+  ],
+  "user_app_closures": 0,
+  "native_requests_during_handoff": 0,
+  "live_lfm3_sample_after_handoff": {
+    "observer_phase": "original-3072 admission",
+    "available_ram_gib": 4.713275909423828,
+    "required_ram_gib": 5.25,
+    "available_commit_gib": 14.29815673828125,
+    "dedicated_vram_free_mib": 6136.0,
+    "admissible": false,
+    "sample_local_time": "2026-12-14T14:39:23+05:30"
+  }
+}
