@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify the compact Inkling GGUF ladder.** Verified three
+bounded headers and the publisher's three matching KV allocations. All
+three original coding samples reached 700 tokens without complete code.
+The 32K file is the first ladder candidate for a small native slot after
+disk and memory admission. [Header evidence and Windows case order](../reports/2026-12-14-inkling-mini-8gb-ladder-windows-preflight.md)
+
 **14 December · verify Bonsai's complete MTP layer and exact reconstruction.**
 All 15 full draft tensor spans match in three publisher files. The installed
 plain PTQ1_0 backbone plus header and draft ranges reproduced the MTP hash

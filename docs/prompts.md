@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue with a compact native Inkling candidate.** Checked
+published Windows data, reconstructed physical expert placement from the
+three exact header ranges and inspected the archived code delivery. The
+next portable trial now distinguishes model packing, actual occupancy and
+reasoning budget. [Evidence and next native comparison](../reports/2026-12-14-inkling-mini-8gb-ladder-windows-preflight.md)
+
 **14 December · qualify Bonsai's exact MTP data without another installed copy.**
 The waiting benchmark queue kept its resource requirements. Verified all
 draft tensor data across the three formats, reproduced the official PTQ1_0

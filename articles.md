@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · check a portable Inkling alternative to LookAtMyQuant.**
+Three smaller GGUFs have published Windows fit results. Our header reads
+confirmed the original expert scales and Q2_0 expert-down tensors. The
+released examples all reached the coding output limit, so check exact
+final delivery with a verified reasoning ceiling before extending context.
+[Primary sources, memory checks and recommended test order](reports/2026-12-14-inkling-mini-8gb-ladder-windows-preflight.md)
+
 **14 December · verify the complete draft behind Bonsai's speed comparison.**
 Prism's three draft-enabled formats share the complete 238,983,168-byte
 draft payload. The installed PTQ1_0 backbone reproduces the exact publisher

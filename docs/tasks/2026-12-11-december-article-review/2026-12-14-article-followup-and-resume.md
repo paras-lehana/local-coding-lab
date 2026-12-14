@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**23:42 IST · add the compact Inkling GGUF ladder.** All three pinned
+headers preserve the expert scales. The publisher's 32K, 48K and 64K
+KV allocations agree with the existing cache projection. The archived
+code samples reached their output ceiling. Begin with the 32K file at
+a 2K slot and a verified reasoning limit after disk and load admission.
+[Measured layout, placement estimate and planned first cases](../../../reports/2026-12-14-inkling-mini-8gb-ladder-windows-preflight.md)
+
 **23:27 IST · verify the full Bonsai draft and the MTP upgrade path.** The
 three packs share the entire draft payload. Hashing the installed PTQ1_0
 backbone and the publisher ranges reproduced the exact MTP file checksum.

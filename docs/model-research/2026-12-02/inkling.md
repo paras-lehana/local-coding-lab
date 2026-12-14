@@ -1,5 +1,14 @@
 # Inkling 2: requested Small and separate Mini
 
+**14 December · qualify the three compact Windows GGUF layouts.** The
+32K, 48K and 64K packages retain all **40** source expert scales, with
+**24** Q2_0 expert-down tensors each. The prior cache projection agrees
+with the publisher's Windows allocations at all three contexts. All
+three archived coding responses reached the 700-token limit. The 32K
+file had the lowest measured divergence and is the first candidate at
+a separate, small context and a verified reasoning ceiling.
+[Files, delivery outcomes and RTX 3080 placement](../../../reports/2026-12-14-inkling-mini-8gb-ladder-windows-preflight.md)
+
 **13 December · pin the revised 5.4 GB pack.** Publisher revision
 `c01757b7d4d203673df142b123dbe1869e7c63ec` changes all **24** packed layer
 files and about **5.35 GB** of large-file payload. The vision file is

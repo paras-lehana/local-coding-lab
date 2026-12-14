@@ -49,57 +49,67 @@ def read_value(stream: BinaryIO, kind: int, retain: bool) -> Any:
 
 def inspect(path: Path, total_bytes: int | None = None, *,
             include_tokenizer_scalars: bool = False) -> dict:
-    """Optionally retain tokenizer scalars, never vocabulary/merge arrays.
+    """Inspect a local GGUF file or a saved bounded header."""
+    with path.open('rb') as stream:
+        return inspect_stream(stream, path.stat().st_size, total_bytes,
+                              include_tokenizer_scalars=include_tokenizer_scalars)
+
+
+def inspect_stream(stream: BinaryIO, available_bytes: int,
+                   total_bytes: int | None = None, *,
+                   include_tokenizer_scalars: bool = False) -> dict:
+    """Read metadata and tensor descriptors from a seekable binary prefix.
 
     The optional fields expose BOS/EOS/EOT IDs and tokenizer policies for
     qualification. They do not establish vocabulary or tokenizer equivalence.
-    The default output remains unchanged for existing evidence collectors.
+    The declared full size can exceed the prefix size for range inspection.
     """
-    with path.open('rb') as stream:
-        if stream.read(4) != b'GGUF':
-            raise ValueError('Not a GGUF file')
-        version = read_number(stream, 'I')
-        if version not in (2, 3):
-            raise ValueError('Unsupported GGUF version')
-        tensors, count = read_number(stream, 'Q'), read_number(stream, 'Q')
-        if count > 10000:
-            raise ValueError('Unexpected metadata count')
-        result = {'gguf_version': version, 'tensor_count': tensors}
-        for _ in range(count):
-            key = read_value(stream, 8, True)
-            kind = read_number(stream, 'I')
-            keep = (not key.startswith('tokenizer.') or 'chat_template' in key
-                    or (include_tokenizer_scalars and kind != 9))
-            value = read_value(stream, kind, keep)
-            if keep:
-                result[key] = value
-        if stream.tell() > path.stat().st_size:
-            raise ValueError('Metadata extends beyond available bytes')
-        result['metadata_end_bytes'] = stream.tell()
-        if tensors > 100000:
-            raise ValueError('Unexpected tensor count')
-        inventory = []
-        for _ in range(tensors):
-            name = read_value(stream, 8, True)
-            dimensions = read_number(stream, 'I')
-            if dimensions > 8:
-                raise ValueError('Unexpected tensor dimensions')
-            shape = [read_number(stream, 'Q') for _ in range(dimensions)]
-            kind, offset = read_number(stream, 'I'), read_number(stream, 'Q')
-            inventory.append({'name': name, 'shape': shape, 'type': kind, 'offset': offset})
-        alignment = result.get('general.alignment', 32)
-        data_start = (stream.tell()+alignment-1)//alignment*alignment
-        result['tensor_data_start'] = data_start
-        if total_bytes is not None:
-            ordered = sorted(inventory, key=lambda item: item['offset'])
-            for i, item in enumerate(ordered):
-                end = ordered[i+1]['offset'] if i+1 < len(ordered) else total_bytes-data_start
-                item['storage_span_bytes'] = end-item['offset']
-                if item['storage_span_bytes'] < 0:
-                    raise ValueError('Tensor inventory exceeds declared file size')
-            result['tensor_storage_note'] = 'Spans include alignment padding; not runtime allocation measurements.'
-        result['tensors'] = inventory
-        return result
+    if stream.read(4) != b'GGUF':
+        raise ValueError('Not a GGUF file')
+    version = read_number(stream, 'I')
+    if version not in (2, 3):
+        raise ValueError('Unsupported GGUF version')
+    tensors, count = read_number(stream, 'Q'), read_number(stream, 'Q')
+    if count > 10000:
+        raise ValueError('Unexpected metadata count')
+    result = {'gguf_version': version, 'tensor_count': tensors}
+    for _ in range(count):
+        key = read_value(stream, 8, True)
+        kind = read_number(stream, 'I')
+        keep = (not key.startswith('tokenizer.') or 'chat_template' in key
+                or (include_tokenizer_scalars and kind != 9))
+        value = read_value(stream, kind, keep)
+        if keep:
+            result[key] = value
+    if stream.tell() > available_bytes:
+        raise ValueError('Metadata extends beyond available bytes')
+    result['metadata_end_bytes'] = stream.tell()
+    if tensors > 100000:
+        raise ValueError('Unexpected tensor count')
+    inventory = []
+    for _ in range(tensors):
+        name = read_value(stream, 8, True)
+        dimensions = read_number(stream, 'I')
+        if dimensions > 8:
+            raise ValueError('Unexpected tensor dimensions')
+        shape = [read_number(stream, 'Q') for _ in range(dimensions)]
+        kind, offset = read_number(stream, 'I'), read_number(stream, 'Q')
+        inventory.append({'name': name, 'shape': shape, 'type': kind, 'offset': offset})
+    if stream.tell() > available_bytes:
+        raise ValueError('Tensor directory extends beyond available bytes')
+    alignment = result.get('general.alignment', 32)
+    data_start = (stream.tell()+alignment-1)//alignment*alignment
+    result['tensor_data_start'] = data_start
+    if total_bytes is not None:
+        ordered = sorted(inventory, key=lambda item: item['offset'])
+        for i, item in enumerate(ordered):
+            end = ordered[i+1]['offset'] if i+1 < len(ordered) else total_bytes-data_start
+            item['storage_span_bytes'] = end-item['offset']
+            if item['storage_span_bytes'] < 0:
+                raise ValueError('Tensor inventory exceeds declared file size')
+        result['tensor_storage_note'] = 'Spans include alignment padding; not runtime allocation measurements.'
+    result['tensors'] = inventory
+    return result
 
 
 def main() -> None:

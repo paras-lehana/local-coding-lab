@@ -1,6 +1,7 @@
 """Verify tokenizer qualification reads without loading model tensors."""
 from __future__ import annotations
 
+from io import BytesIO
 from pathlib import Path
 import struct
 import tempfile
@@ -74,6 +75,22 @@ class TokenizerMetadataTests(unittest.TestCase):
             path.write_bytes(inert_header()[:-1])
             with self.assertRaisesRegex(ValueError, 'Truncated GGUF string'):
                 gguf_metadata.inspect(path, include_tokenizer_scalars=True)
+
+    def test_bounded_stream_uses_declared_full_size_for_tensor_spans(self) -> None:
+        """A range need only contain the header, with a complete directory."""
+        base = inert_header()
+        header = (base[:8] + struct.pack('<Q', 1) + base[16:]
+                  + gguf_string('blk.0.ffn_down_exps.weight')
+                  + struct.pack('<I2QIQ', 2, 64, 128, 42, 0))
+        data_start = (len(header) + 31) // 32 * 32
+        original_size = data_start + 128 * 18
+        result = gguf_metadata.inspect_stream(
+            BytesIO(header), len(header), original_size)
+        self.assertEqual(result['tensor_data_start'], data_start)
+        self.assertEqual(result['tensors'][0]['storage_span_bytes'], 128 * 18)
+        with self.assertRaisesRegex(ValueError, 'Tensor directory extends'):
+            gguf_metadata.inspect_stream(
+                BytesIO(header), len(header) - 1, original_size)
 
 
 if __name__ == '__main__':
