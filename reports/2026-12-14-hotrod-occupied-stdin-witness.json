@@ -1,0 +1,280 @@
+{
+  "outcome": "complete",
+  "native_generation_requests": 0,
+  "source_sha256": "f64b73cddcb68349ad3d24745818e89cf9df90af0a8204ee0006f3c53c506812",
+  "packet_report_sha256": "a3dc33b5d082fdeb3e35e186236a5772a128bbfe7beca758cd8892803f2d0145",
+  "results": {
+    "65536": {
+      "job": {
+        "schema": "windows-job-stage-v1",
+        "status": "exited",
+        "started_utc": "2026-12-14T13:32:18.359904+00:00",
+        "argv_sha256": "cad262f53a2509beac46fc3d5d04febee402f4e7c3c945f9090972ddb32a45d0",
+        "environment_sha256": "d082c5b1ec75352471f0dcb395cc611d9afa0f3d6263012c24baecbc5756c053",
+        "limits_requested": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16
+        },
+        "deadline_seconds": 20,
+        "cleanup_deadline_seconds": 15,
+        "resumed": true,
+        "memory_limit_hit": "not-inferred-without-limit-notification",
+        "runtime_or_model_hash_verified_here": false,
+        "global_resource_admission_checked_here": false,
+        "cleanup_errors": [],
+        "limits_before_create": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 0,
+          "peak_job_bytes": 0
+        },
+        "created_pid": 89004,
+        "limits_before_resume": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 512000,
+          "peak_job_bytes": 512000
+        },
+        "resume_requested": true,
+        "resume_previous_suspend_count": 1,
+        "exit_code": 0,
+        "limits_at_cleanup": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 14405632,
+          "peak_job_bytes": 18276352
+        },
+        "job_termination_requested": true,
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "wall_seconds_including_cleanup": 0.2970000000204891
+      },
+      "cases": [
+        {
+          "label": "cold",
+          "tokens": 49123,
+          "wire_line_bytes": 267657,
+          "wire_line_sha256": "8340d9ef26b41a9c54859bac825c85b260bc8ee7a4f88eba9863b90be823440e",
+          "parsed_vector_sha256": "ab2f7d887759956ff0881b1f508f3415ee3f44ab31d430b247bdf0d57f401133",
+          "checkpoint": 1
+        },
+        {
+          "label": "repeat",
+          "tokens": 49123,
+          "wire_line_bytes": 267657,
+          "wire_line_sha256": "8340d9ef26b41a9c54859bac825c85b260bc8ee7a4f88eba9863b90be823440e",
+          "parsed_vector_sha256": "ab2f7d887759956ff0881b1f508f3415ee3f44ab31d430b247bdf0d57f401133",
+          "checkpoint": 1
+        },
+        {
+          "label": "middle-edit",
+          "tokens": 49123,
+          "wire_line_bytes": 267657,
+          "wire_line_sha256": "c5027afbfae91b579e5ee75a27a9409c6d10cb38a86d0cdb895b5e6e14086d78",
+          "parsed_vector_sha256": "e43d5e853d094ac8aaa263b020988bd90964788793b6d1798bd79db77c165098",
+          "checkpoint": 1
+        },
+        {
+          "label": "omitted-history",
+          "tokens": 67,
+          "wire_line_bytes": 334,
+          "wire_line_sha256": "f510a1e29fbdee7b023cb35d7542db31e9a5cceab45aca78c2da6a4f0d70026c",
+          "parsed_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+          "checkpoint": 0
+        }
+      ],
+      "outcome": "complete",
+      "wire_bytes": 803420,
+      "wire_sha256": "67ec156cdc98da4e2435a664716fb808209c5d27c7cbbb87ccbc095622eb81d1",
+      "reply_sha256": "642c0caae6c202574109f417b3b20d1b8bbedf8f0518338c937ba6870508c6c3",
+      "validated_controls": 6,
+      "accepted_maximum_output_for_one_token": 65527,
+      "unterminated_final_line": true
+    },
+    "131072": {
+      "job": {
+        "schema": "windows-job-stage-v1",
+        "status": "exited",
+        "started_utc": "2026-12-14T13:32:18.856932+00:00",
+        "argv_sha256": "62f6cb90659ac8617337c60b77601d8ede74753b3a9005b8195bba74c6b02cd3",
+        "environment_sha256": "d082c5b1ec75352471f0dcb395cc611d9afa0f3d6263012c24baecbc5756c053",
+        "limits_requested": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16
+        },
+        "deadline_seconds": 20,
+        "cleanup_deadline_seconds": 15,
+        "resumed": true,
+        "memory_limit_hit": "not-inferred-without-limit-notification",
+        "runtime_or_model_hash_verified_here": false,
+        "global_resource_admission_checked_here": false,
+        "cleanup_errors": [],
+        "limits_before_create": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 0,
+          "peak_job_bytes": 0
+        },
+        "created_pid": 101288,
+        "limits_before_resume": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 516096,
+          "peak_job_bytes": 516096
+        },
+        "resume_requested": true,
+        "resume_previous_suspend_count": 1,
+        "exit_code": 0,
+        "limits_at_cleanup": {
+          "flags": 8968,
+          "process_bytes": 134217728,
+          "job_bytes": 201326592,
+          "active_process_limit": 16,
+          "peak_process_bytes": 15925248,
+          "peak_job_bytes": 22306816
+        },
+        "job_termination_requested": true,
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "wall_seconds_including_cleanup": 0.2970000000204891
+      },
+      "cases": [
+        {
+          "label": "cold",
+          "tokens": 98332,
+          "wire_line_bytes": 536068,
+          "wire_line_sha256": "b8cac261d489237bbe6b53350d272f2bacb957a118b61eb167219e97cb319adf",
+          "parsed_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "checkpoint": 1
+        },
+        {
+          "label": "repeat",
+          "tokens": 98332,
+          "wire_line_bytes": 536068,
+          "wire_line_sha256": "b8cac261d489237bbe6b53350d272f2bacb957a118b61eb167219e97cb319adf",
+          "parsed_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "checkpoint": 1
+        },
+        {
+          "label": "middle-edit",
+          "tokens": 98332,
+          "wire_line_bytes": 536068,
+          "wire_line_sha256": "289bbea6da65c3d11c3b555ddbb5a6968f529f679592069f061852e00cb5578b",
+          "parsed_vector_sha256": "2b34c05e305d3074058f1feded38be6b0bd5ad80a6b16d5917c88bca7f2643a0",
+          "checkpoint": 1
+        },
+        {
+          "label": "omitted-history",
+          "tokens": 67,
+          "wire_line_bytes": 334,
+          "wire_line_sha256": "f510a1e29fbdee7b023cb35d7542db31e9a5cceab45aca78c2da6a4f0d70026c",
+          "parsed_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+          "checkpoint": 0
+        }
+      ],
+      "outcome": "complete",
+      "wire_bytes": 1608655,
+      "wire_sha256": "212433ac546abd6de1242bde2a13db3daaeb97921563bf22df026b6dafa69660",
+      "reply_sha256": "07c67eb8b97a1764f75846a6b61d2f4e84455c0fda31c12b0931f31ecd20ec2b",
+      "validated_controls": 6,
+      "accepted_maximum_output_for_one_token": 131063,
+      "unterminated_final_line": true
+    }
+  },
+  "first_entry": {
+    "utc_unix": 1797255132.9847426,
+    "ram_available_bytes": 4707196928,
+    "commit_available_bytes": 14774816768,
+    "disk_free_bytes": 13509079040
+  },
+  "witness_source_sha256": "ec3874c904f09ce0512c96b186326680a6b249341c0aab038e74df68f6d0f7cd",
+  "vocabulary_report_sha256": "ea37357942172fb0da66cfea0b11e1e7e0b19b93b1604bd1c7b4d511d57f039e",
+  "vocabulary_size": 248320,
+  "compile_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "build": {
+    "schema": "windows-job-stage-v1",
+    "status": "exited",
+    "started_utc": "2026-12-14T13:32:13.044672+00:00",
+    "argv_sha256": "e04641e2fde13aa1d7e3e81274e84ec358a89a6283347b99b7929cb20a41f9e3",
+    "environment_sha256": "ec96034a9b68d3014694f11aa79abf5d740635adc26380cfa32b6c5004dac4d2",
+    "limits_requested": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 536870912,
+      "active_process_limit": 16
+    },
+    "deadline_seconds": 70,
+    "cleanup_deadline_seconds": 15,
+    "resumed": true,
+    "memory_limit_hit": "not-inferred-without-limit-notification",
+    "runtime_or_model_hash_verified_here": false,
+    "global_resource_admission_checked_here": false,
+    "cleanup_errors": [],
+    "limits_before_create": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 536870912,
+      "active_process_limit": 16,
+      "peak_process_bytes": 0,
+      "peak_job_bytes": 0
+    },
+    "created_pid": 96636,
+    "limits_before_resume": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 536870912,
+      "active_process_limit": 16,
+      "peak_process_bytes": 1572864,
+      "peak_job_bytes": 1572864
+    },
+    "resume_requested": true,
+    "resume_previous_suspend_count": 1,
+    "exit_code": 0,
+    "limits_at_cleanup": {
+      "flags": 8968,
+      "process_bytes": 402653184,
+      "job_bytes": 536870912,
+      "active_process_limit": 16,
+      "peak_process_bytes": 112398336,
+      "peak_job_bytes": 162353152
+    },
+    "job_termination_requested": true,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "wall_seconds_including_cleanup": 5.171999999962281
+  },
+  "binary_sha256": "20825135986e2046cfecba13d4549cf05e84de8cea189384e32f6338146da445",
+  "binary_imports": [
+    "KERNEL32.dll",
+    "MSVCP140.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "executed_generator_sha256": "12c96560fd82714d4032e5fa3bb40e6ab5f553d2e9dbb19fe52cf877c860f0e",
+  "published_generator_sha256": "1e2f122798a26bf18e89fc7af0dfb56c8c3b23eeeebb8b8d1a997967e4b7c005",
+  "controller_sha256": "fb975f48f89f5de6e9d8be673f2b1f9f93644a0849b84e03fcb8a075551563d2",
+  "scope": "Source-extracted Windows stdin thread, text GEN parser and context/vocabulary guards. Zero model forward passes. Compiled CPU-only with native stdin pipe.",
+  "source_revision": "e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+  "initial_preflight": "Stopped before compilation because the generic GGUF inspector suppresses the tokenizer array. The replay uses the frozen native vocabulary-only witness for the identical first shard."
+}

@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify exact text delivery before a weighted run.**
+The December article review calls for comparable cold, repeated and
+edited history inputs. The replay preserved the eight frozen stock
+Qwen4 token vectors and tested the Windows parser's output allowance.
+The omitted-history packets remained 67 tokens each. No new model
+answer enters the rank. [Evidence](../reports/2026-12-14-hotrod-occupied-stdin-witness.md)
+
 **14 December · compare cache capacities on the varied source history.**
 
 Verified the same varied tokens at two admitted cache sizes and with no

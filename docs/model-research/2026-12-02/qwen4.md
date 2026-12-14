@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · verify the exact 64K and 128K token vectors.** The
+pinned HotRod text input code returned all IDs from all eight frozen
+packets through a real Windows pipe. The longest request carried
+98,332 IDs. Exact boundary controls passed at both sizes. Quality and
+KV residency still need the weighted trials.
+[Windows input evidence](../../../reports/2026-12-14-hotrod-occupied-stdin-witness.md)
+
 **14 December · queue three matched weighted HotRod lookup arms.**
 The installed parser accepted direct, mapped with prefetch and
 mapped demand reads. Authored transport controls withheld the

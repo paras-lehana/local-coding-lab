@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**Latest 14 December · HotRod first, then Bolt and LFM3.** The Windows
+HotRod input code accepted the frozen 64K and 128K packets and rejected
+the out-of-bounds controls. Its first weighted literal is sampling for
+admission. Bolt 74B vision, LFM3 coding and the matched HotRod weighted
+lookup arms follow. The transport test adds no model-quality points.
+[Current cursor](2026-12-14-article-followup-and-resume.md)
+
 **Latest 14 December · advance the reader and coding diagnostics.**
 The varied HotRod lookup comparison completed at three cache sizes.
 The exact LFM3 Q4 worker-pool draft passed 6/11 Windows Node checks.

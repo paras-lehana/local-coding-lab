@@ -96,6 +96,13 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**14 December · verify the long Qwen4 input path.** The pinned HotRod
+Windows parser preserved the exact 49,123- and 98,332-token vectors
+from the cold, repeated and edited source histories. This clears the
+native pipe step for the article's prefill and runtime comparisons.
+Full model grading and KV measurement still require weighted runs.
+[Exact pipe evidence](reports/2026-12-14-hotrod-occupied-stdin-witness.md)
+
 The compiled Windows CPU loader later accepted the published Swift Q4
 directory with the installed stock lookup. It found 912 tensor descriptors
 and matched the 11-token stock witness. Repeating without a table produced

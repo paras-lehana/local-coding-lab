@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · qualify HotRod's exact long Windows input.**
+The source-extracted stdin reader returned all IDs across eight cases
+including the 98,332-token / 536,068-byte request. Both slot limits
+rejected the one-token overflow. Zero forward passes were run. Keep
+the occupied 64K/128K weighted requests open after the literal and
+lookup-mode controls. [Native pipe and context guards](../../../reports/2026-12-14-hotrod-occupied-stdin-witness.md)
+
 **Latest 14 December · qualify all three weighted HotRod lookup commands.**
 The installed parser and readiness replay passed with mapped experts
 and fixed slot, artifacts and literal bytes. The live comparison now

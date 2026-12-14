@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · replay the long packets through HotRod's Windows reader.**
+The production text input code compiled in a small CPU Job. Both
+pipe replays passed, including the 536,068-byte line and exact
+context limits. Use the same frozen inputs after weighted HotRod
+readiness qualifies. [Native result and reproducible witness](../reports/2026-12-14-hotrod-occupied-stdin-witness.md)
+
 **14 December · check a safe RAM window for the LFM3 file case.**
 The observer took 105 samples over 210 seconds. Available RAM peaked
 at 4.417 GiB. The one-time trim of three idle lab waiters requires
