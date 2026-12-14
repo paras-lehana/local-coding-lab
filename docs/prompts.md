@@ -9472,3 +9472,27 @@ process, terminal records and native Job closures. Eight mocked
 captures and six authored handoff controls passed. Both observers
 were live at verification. No inference was dispatched.
 [Registration](../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)
+
+
+## 2026-12-14 — Compare mapped and direct HotRod lookup under the same Windows limit
+
+Continued the pending Windows reader comparison using the fixed varied
+49,510-token inputs, one executable, the same Windows working-set limit
+and independent ggml verification. Prefetched mapping took 11.84 s
+across the three lookup phases against 129.45 s direct. The second
+mapped mode is a warmer-order observation. An independent GGUF header
+scan confirmed 109 expert projections in the lookup shard. Four
+argument controls and three empty owned Jobs were verified. Weighted
+generation and editor checks remain in the native queue.
+[Timing, memory and artifact evidence](../reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
+
+## 2026-12-14 — Hand stock admission to HotRod and reopen the smaller Q6 window
+
+Verified stock Qwen4's 597-sample terminal at a 4.914 GiB available
+RAM peak. Its ordinary-table Job never loaded. HotRod accepted the
+exact terminal and began admission. Reused the unchanged LFM3 Q6
+file test in a separate observer with eight prelaunch controls,
+five boundary checks and six authored tool returns. Verified both
+live processes and zero native requests at registration.
+[Exact queue transition](../reports/2026-12-14-hotrod-admission-and-lfm3-file-handoff.md)

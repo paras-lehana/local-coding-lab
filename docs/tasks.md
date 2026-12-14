@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · pass the weighted slot from stock Qwen4 to HotRod.**
+Stock Qwen4 closed at 597 samples and 4.914 GiB peak available RAM.
+HotRod verified the terminal and began sampling. The reviewed LFM3
+Q6 file request can use a 5 to under 6 GiB window with HotRod still
+prelaunch and 27 minutes of runway. Both observers were live at verification.
+[Exact handoff](../reports/2026-12-14-hotrod-admission-and-lfm3-file-handoff.md)
+
+**14 December · compare HotRod direct and mapped lookup.**
+The exact varied 49,510-token packets took 129.45 s across three
+direct phases and 11.84 s with normal mapped prefetch. The demand
+pass ran second with a potentially warmer Windows cache. An independent
+GGUF directory read located 109 expert projections on the lookup shard.
+Keep that shared-shard dependency in the weighted A/B.
+[Native lookup comparison](../reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
 **14 December · complete the 32,768-row HotRod lookup comparison.**
 The exact varied 49,510-token job reproduced 493,749 cold submissions
 and completed repeat and edit at 492,422 and 492,439. Its full Job

@@ -241,6 +241,15 @@ Copilot save and matched Windows engine tests remain open.
 [Variations in lookup cost](reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md) ·
 [Node replay](reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
 
+**14 December · compare the Windows mapping path.** The same build
+completed three varied-history phases in 11.84 s with mapped
+prefetch and 129.45 s with direct lookup and 131,072 cache rows.
+Mapped lookup peaked at about 384 MiB of working set versus 62.39 MiB
+for direct. Windows kept its file cache and the lookup shard shares
+109 expert projections. Test full-model wall time and memory before
+promoting the mapped profile.
+[Native reader measurements and limits](reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
 
 **Publisher corrections.** Qwen Cloud now lists the hosted 35B model mentioned
 in “Will Qwen 435B Run on Your PC?” The article's no-hosted-API statement was

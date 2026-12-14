@@ -2,6 +2,20 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · HotRod takes the weighted slot.** Stock Qwen4
+closed its first admission window after 597 samples with a 4.914 GiB
+peak. HotRod began sampling after verifying that closure. LFM3's exact
+six-file Q6 case has an observer for the narrower 5 to under 6 GiB
+prelaunch window. The stock alias and precision arms need a fresh slot.
+[Verified handoff](../../../reports/2026-12-14-hotrod-admission-and-lfm3-file-handoff.md)
+
+**Latest 14 December · compare direct and mapped lookup.** A single
+build served the varied 49,510-token history in three fresh Windows
+Jobs. Prefetched mapping took 11.84 s across three phases against
+129.45 s direct. Keep the expert route mapped in the first weighted
+A/B because the lookup shard also contains 109 expert projections.
+[Measured scope, memory and shard layout](../../../reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
 **Latest 14 December · register the LFM3 coding successor.** The live
 order is stock Qwen4, HotRod, Bolt 74B vision and then the eight Q4
 inventory and worker-pool requests. Each LFM3 arm keeps its original
@@ -173,8 +187,8 @@ working set. No observer was stopped.
 
 ## Resume in order
 
-1. **Stock Qwen4 lookup admission.** Its observer verified the LFM3 closure. Run the ordinary and alias-backed comparison under a matched profile. Preserve the eight LFM3 inventory and worker-pool requests for a fresh admitted window.
-2. **HotRod and Bolt vision.** After stock Qwen4 and fresh GPU and memory admission, run HotRod's sealed literal with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The Bolt Q8_0 vision cohort follows HotRod in the current queue. Compare direct PLE with mmap in the later matched HotRod controls.
+1. **Stock Qwen4 lookup admission deferred.** The first ordinary-table arm ended at 597 samples without admission. Retain ordinary and alias-backed replies for a matched window after the active queue.
+2. **HotRod and Bolt vision.** HotRod now owns weighted admission. Run its sealed literal with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The Bolt Q8_0 vision cohort follows HotRod, then the eight LFM3 Q4 coding requests. The LFM3 Q6 file case can use the smaller early window when HotRod's state permits. Compare direct PLE with mmap in the later matched weighted HotRod controls.
 3. **Stock Qwen4 editor and context.** Run the changed-rule reread and second live save in dedicated VS Code. Reopen the deferred 12,267-token cache pair with exact delivery, one 16K slot and q8 KV. Run cold, repeat, changed-middle and omitted-source arms. Record allocated KV, occupied tokens, RAM, commit and dedicated/shared VRAM at ready and after every turn. Extend to occupied 32K, 64K and 128K when preceding lengths finish correctly. Pair INT8 with K8V4 and Q4_0 on HotRod after its INT8 baseline.
 4. **Precision and Swift.** Complete the ordinary versus alias-backed native short test before rotating donor weights. Compare stock Q4/Q5/Q6 with the same loader, table, context, seed and rendered effort. Run stock/Swift Q4 separately with the same quant recipe as closely as the publishers allow, first with drafting off and then with each checkpoint's verified draft head. Require six-source facts and citations, independent code tests and a saved edit. Record truncation.
 5. **Tandem, Strata and Flash.** Use the existing stock/Tandem same-GGUF pair with cache off and matched viable cache bytes. Test automatic slot lending separately. Log disk reads and prefill as well as decode. On verified Strata packs run exact routes and drafting off first, then match draft depth. Compare Flash stock medium/xhigh and the two-pass overlay on the same quant, then run the real saved edit. Record exact blockers for unrun 10 GiB settings.

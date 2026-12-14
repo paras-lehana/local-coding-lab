@@ -1,0 +1,327 @@
+{
+  "scope": "Pinned HotRod Windows CPU reader on exact varied 64K prompt vectors.",
+  "plan": {
+    "question": "Does unlocked mapping merit a full-model follow-up for varied instruction history?",
+    "decision": "Advance a mapped arm if all rows agree, the process stays within the verified resident limit, and total lookup wall falls by at least 10 percent against the observed direct 131072 arm.",
+    "base_plan_sha256": "3dcd6b7ee5698a7de90765c4a161bbb1ec7a98b93e18d3288b7e72f2d0a00f2e",
+    "source_sha256": "5c02a9b4d510fdb383016fdf2337f88550cc86061c287571707d71dbaaf684e0",
+    "controller_sha256": "763f4c71e781b0f962f2c965788b0793cad8cdf252e28da5436315eeb684db35",
+    "job_helper_sha256": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+    "compile_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+    "working_set_control_sha256": "cfee37685dd7bb505f78ddb5f21fb3518bf305993715951421e0f104b2d657cd",
+    "working_set_cap_bytes": 402653184,
+    "sampled_reference": {
+      "stride": 127,
+      "start": 24625,
+      "end": 24631,
+      "verified_rows_per_phase": 6334,
+      "tokens": 49510
+    },
+    "inputs_sha256": {
+      "cold": "112da32b2cdd2ee6055c96ab47230a72797be11c32e55169043006eefbebc004",
+      "middle-edit": "62993509767bfabd23c0976410f635dad3322b32ba7eddb59de84b3b8f5732ba"
+    },
+    "baseline_sha256": "0d2189ec5a7467cc91681c22a54d31b671cd0d9b9f3d5db23e319e0cb43eccf2",
+    "same_link_dependencies": {
+      "ngram.cpp.obj": "4c4fee75960c37166cbd469fd4c98f859e8efa6dddf8e07e382bee6e3fc05daa",
+      "ple_reader.cpp.obj": "37db767b96efcbc1d18742345a6898dcddbc6503175fb80625b6e6c33a481aa3",
+      "direct_file.cpp.obj": "c4e25365d8f833c23290feffb0eba6b4af025ed811e0f2a8c4e823e3539f03ad",
+      "strata_core.lib": "e3cc4dfa03d98545db8b3776f7a806066f796dd1690b485f19e30e91efd8d184",
+      "ggml-base.lib": "62206c17e5a727ddc7b9e781f8786119c243e97fad9c14d69a82a53e35760e25"
+    },
+    "start_RAM_bytes": 4429185024,
+    "start_commit_bytes": 14227079168,
+    "deadline_utc_unix": 1797252504.68656,
+    "arms": [
+      [
+        "mapped-prefetch",
+        "--mmap",
+        true
+      ],
+      [
+        "mapped-demand",
+        "--mmap-no-prefetch",
+        false
+      ]
+    ],
+    "native_generation_requests": 0
+  },
+  "mapped_plan_sha256": "cbcf772dbf4ff4e20d3f834119390b7bae4bb228a94c44440b15e3832ca57b39",
+  "mapped_result_sha256": "d6741bb7d3cd62af272520c0dcb74aea45940bb551a432c5c071dce7743bdba7",
+  "direct_control_plan_sha256": "179678c51990e438923a45c73289536a3781d78da1d5db18998374a3700a3581",
+  "direct_control_result_sha256": "30f9cd729d6b29882fd9e663a326486c222354033f605d8613508cb35f50d08b",
+  "prior_direct_witness_sha256": "a3e13cc71777f778abe74a1daa1185ade3a40fdea68c90032e7796cb550c9eb3",
+  "same_executable_sha256": "6d37c560a41aacd8b78b392d5e5dcea632bc8e948ef93bb8ccc279fc971f0b06",
+  "compile_receipt_sha256": "c590d839d9c85ffa32ab53c1230ea7c528126a49deb92ad5888efab666462bbc",
+  "cuda_imports": false,
+  "controls_sha256": "bf58736f02fd2bcbf508c29d0866b3011815819dfc0e9564230781dad97a9f5b",
+  "argument_controls": {
+    "both-mapping-flags": {
+      "message": "Unknown or repeated lookup option",
+      "log_sha256": "76ca0b2d19f62163b93d0a6b1e580f543ab8c983b248758fb7ab65d37c05fe3f",
+      "receipt_sha256": "c636845e62008684c56bcd1a9d1085d027f4297df7b0bbb3a0dcf14181220f10",
+      "exit_code": 1,
+      "owned_job_empty": true
+    },
+    "mapping-with-row-cache": {
+      "message": "Mapped lookup uses the OS cache and requires CACHE_ROWS=0",
+      "log_sha256": "25f68d3e3e75d91ef568231d9f5280b8d89fd58f734289ae2f1fe0b2b4ecaa8d",
+      "receipt_sha256": "855e2bc943d5a62b239984a4db3c0a6c48a0aede05a6ac69ac0d657ae9476506",
+      "exit_code": 1,
+      "owned_job_empty": true
+    },
+    "duplicate-reference": {
+      "message": "Unknown or repeated lookup option",
+      "log_sha256": "76ca0b2d19f62163b93d0a6b1e580f543ab8c983b248758fb7ab65d37c05fe3f",
+      "receipt_sha256": "cbd3e00731acbe921e3992267e71f3a54e46e9bac54142806fdab22aafd66c0d",
+      "exit_code": 1,
+      "owned_job_empty": true
+    },
+    "original-direct-argument-order": {
+      "message": "Could not read a nonempty token vector",
+      "log_sha256": "9ceb28c3d1a09927a5f90e15f1f6c455064e4e36c5b0e03091fc64d85b0c599e",
+      "receipt_sha256": "925f969a016bfbe5d94f21b51377c590660920ecf08de5d768e9291f8338969e",
+      "exit_code": 1,
+      "owned_job_empty": true
+    }
+  },
+  "layout_scan_sha256": "57fb73b1d11af20948df82b17e442ed0d17117815aa22755028dcf846b73587d",
+  "shards": [
+    {
+      "shard": 1,
+      "tensor_count": 0,
+      "lookup": null,
+      "expert_projection_count": 0,
+      "expert_projection_storage_span_bytes": 0,
+      "expert_layer_ids": []
+    },
+    {
+      "shard": 2,
+      "tensor_count": 118,
+      "lookup": {
+        "offset_in_file": 302031424,
+        "shape": [
+          128,
+          160003584
+        ]
+      },
+      "expert_projection_count": 109,
+      "expert_projection_storage_span_bytes": 16458448896,
+      "expert_layer_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ]
+    },
+    {
+      "shard": 3,
+      "tensor_count": 764,
+      "lookup": null,
+      "expert_projection_count": 11,
+      "expert_projection_storage_span_bytes": 1660944384,
+      "expert_layer_ids": [
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "arm_order": [
+    "mapped-prefetch",
+    "mapped-demand",
+    "direct-131072"
+  ],
+  "phase_wall_reduction_vs_direct_percent": {
+    "mapped-prefetch": 90.8514,
+    "mapped-demand": 96.1354
+  },
+  "arms": {
+    "mapped-prefetch": {
+      "entry": {
+        "utc_unix": 1797252151.3696249,
+        "ram_available_bytes": 5206142976,
+        "commit_available_bytes": 15285448704,
+        "disk_free_bytes": 13515014144
+      },
+      "phases": {
+        "cold": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 7716.71,
+          "wall_ms": 7901.27
+        },
+        "repeat": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 1972.56,
+          "wall_ms": 1982.19
+        },
+        "edited": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 6006,
+          "gather_ms": 1947.36,
+          "wall_ms": 1959.61
+        }
+      },
+      "total_phase_wall_ms": 11843.07,
+      "owned_job_wall_seconds": 12.203000000037719,
+      "owned_job_peak_commit_bytes": 163737600,
+      "observed_working_set_peak_bytes": 402657280,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "sampled_page_faults_latest": 1310867,
+      "process_memory_samples": 46,
+      "cmd_sha256": "0c940ed409dd9155fd1b9a0936742d7a247e7458f1ca2f8e9ec1ace62bf248d2",
+      "native_log_sha256": "831bf677f8b1a87c50f02c1fcd5b4dd9480898df6af4d44876d9fb9176dca58d",
+      "owned_job_receipt_sha256": "09be7d00394d318db5f96339a95226f56350fbcaf4abf104310b97fcafee9c22",
+      "empty_owned_job": true
+    },
+    "mapped-demand": {
+      "entry": {
+        "utc_unix": 1797252167.6961706,
+        "ram_available_bytes": 5119606784,
+        "commit_available_bytes": 15247724544,
+        "disk_free_bytes": 13514465280
+      },
+      "phases": {
+        "cold": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 1650.65,
+          "wall_ms": 1737.5
+        },
+        "repeat": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 1610.82,
+          "wall_ms": 1620.99
+        },
+        "edited": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 6006,
+          "gather_ms": 1632.88,
+          "wall_ms": 1644.26
+        }
+      },
+      "total_phase_wall_ms": 5002.75,
+      "owned_job_wall_seconds": 5.3439999999827705,
+      "owned_job_peak_commit_bytes": 163741696,
+      "observed_working_set_peak_bytes": 402657280,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "sampled_page_faults_latest": 1319327,
+      "process_memory_samples": 21,
+      "cmd_sha256": "e12e79ee4f98d682947abb6bd6054c47e1513c62e9f04dac10f9d9d44f99fdd8",
+      "native_log_sha256": "f6a6c4193feb12721f8d6ddcc72ec5a115fe88de6076c5237e0a1d5b4d267115",
+      "owned_job_receipt_sha256": "306c55b0f4a46d95fcfd09baa90000de555a179559c2d7c97513e936c914cc69",
+      "empty_owned_job": true
+    },
+    "direct-131072": {
+      "entry": {
+        "utc_unix": 1797252218.2972224,
+        "ram_available_bytes": 4802502656,
+        "commit_available_bytes": 15227912192,
+        "disk_free_bytes": 13514420224
+      },
+      "phases": {
+        "cold": {
+          "phase": "cold",
+          "tokens": 49510,
+          "sampled_values_verified": 810752,
+          "distinct_sampled_reference_rows_retained": 5918,
+          "rows_used": 131071,
+          "new_direct_read_submissions": 436454,
+          "cumulative_aligned_mb_rounded": 1816.0,
+          "cumulative_row_hit_pct_rounded": 36.3,
+          "gather_ms": 43528.7,
+          "wall_ms": 43605.0
+        },
+        "repeat": {
+          "phase": "repeat",
+          "tokens": 49510,
+          "sampled_values_verified": 810752,
+          "distinct_sampled_reference_rows_retained": 5918,
+          "rows_used": 131071,
+          "new_direct_read_submissions": 424694,
+          "cumulative_aligned_mb_rounded": 3583.2,
+          "cumulative_row_hit_pct_rounded": 37.3,
+          "gather_ms": 42984.1,
+          "wall_ms": 42990.3
+        },
+        "edited": {
+          "phase": "edited",
+          "tokens": 49510,
+          "sampled_values_verified": 810752,
+          "distinct_sampled_reference_rows_retained": 6006,
+          "rows_used": 131071,
+          "new_direct_read_submissions": 425090,
+          "cumulative_aligned_mb_rounded": 5352.0,
+          "cumulative_row_hit_pct_rounded": 37.5,
+          "gather_ms": 42849.2,
+          "wall_ms": 42856.7
+        }
+      },
+      "total_phase_wall_ms": 129452.0,
+      "owned_job_wall_seconds": 129.59399999998277,
+      "owned_job_peak_commit_bytes": 155521024,
+      "observed_working_set_peak_bytes": 65417216,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "sampled_page_faults_latest": 134129,
+      "process_memory_samples": 490,
+      "cmd_sha256": "cd77f13962971d3a3f92a4a4b24bbea08c7c1982cf5a56ded7c4f056d03b25c8",
+      "native_log_sha256": "2122938fff7a97519cdb0107266a1512d6f4bbd7ce2636f48eaa6e05730f385f",
+      "owned_job_receipt_sha256": "ccf8bff2498ff4425e2e4f7b1fd714b7aec248309a035257f133d789a8d58187",
+      "empty_owned_job": true
+    }
+  },
+  "native_generation_requests": 0,
+  "OS_file_cache_reset": false
+}

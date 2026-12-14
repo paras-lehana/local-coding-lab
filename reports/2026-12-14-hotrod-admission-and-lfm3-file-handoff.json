@@ -1,0 +1,144 @@
+{
+  "captured_at": "2026-12-14T18:21:16.807164+05:30",
+  "stock": {
+    "outcome": "capacity-deferred",
+    "terminal_sha256": "db9c7759bd87ecf3c36b249bf79ced401d5e694529d23e4aed34a3021eac8d42",
+    "ordinary_admission_sha256": "a81e59e73897fab2aeb59271e4e1e98e5c8b0af23dc126419e33e47de4ac088c",
+    "admission_samples": 597,
+    "peak_ram_gib": 4.913990020751953,
+    "floor_ram_gib": 7,
+    "first_sample": {
+      "time": 1797245322.7894537,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 3.7217178344726562,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 12.332328796386719,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6057.0,
+      "gpu_c": 46.59,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "last_sample": {
+      "time": 1797252521.2578151,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 4.417388916015625,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 14.19015884399414,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6823.0,
+      "gpu_c": 37.25,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "native_requests": 0
+  },
+  "hotrod": {
+    "owner": {
+      "pid": 79196,
+      "born": 1797239276.8782623,
+      "marker_sha256": "2971394a94decb578f2f3e79cee10d0744cffb6470ec0da1131d44c80623c700",
+      "plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+      "script_sha256": "79a1b212a55f248666372a7fafc162bcd2c10aadb7ce30158217537318edc433",
+      "predecessor_closure_sha256": "4ba4c0390a3f0e08afd07f2179305c0b8f47ae94528d01433a6238639dcdac17",
+      "earliest_admission_deadline": 1797259740.244983
+    },
+    "stock_release_sha256": "4ba4c0390a3f0e08afd07f2179305c0b8f47ae94528d01433a6238639dcdac17",
+    "last_sample_at_capture": {
+      "time": 1797252673.037205,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 4.698223114013672,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 13.950820922851562,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6756.0,
+      "gpu_c": 37.06,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "disk_free_bytes": 13519466496,
+      "admissible": false
+    },
+    "admission_samples_at_capture": 12
+  },
+  "lfm3": {
+    "marker_sha256": "bbf8347fa52afc73eae3aff169aece25637c5b1d021c5905961097f87f1275d7",
+    "preflight_sha256": "7f37acc385ece29f3f33c394ca2d552bfe73597001739dc7ee9e13e5b10ace09",
+    "resource_controls_sha256": "12630b509e4441a35253f1c77e7e9452a36fa39cb8656d422a35d73012e2fa4a",
+    "plan": {
+      "operator_sha256": "e913d0d2bd88f18d126354eb905be4c7458743ef5e61e4dba97e98cfc534a216",
+      "lease_helper_sha256": "65537a16ae20d574c64594f093173cc7a8858b59c91ce24b4b97242629048eb8",
+      "head": {
+        "pid": 79196,
+        "born": 1797239276.8782623,
+        "marker_sha256": "2971394a94decb578f2f3e79cee10d0744cffb6470ec0da1131d44c80623c700",
+        "plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+        "script_sha256": "79a1b212a55f248666372a7fafc162bcd2c10aadb7ce30158217537318edc433",
+        "predecessor_closure_sha256": "4ba4c0390a3f0e08afd07f2179305c0b8f47ae94528d01433a6238639dcdac17",
+        "earliest_admission_deadline": 1797259740.244983
+      },
+      "review": {
+        "review_sha256": "00704c1fc8c548931bdae63fcbaace91b631bd124bb6627be1f8fcb1172a5e5c",
+        "prior_sealed_setup_sha256": "378ebbcb14d9c4f148875abdf74eba03f6c171395c9a7a25da1215fd5cf5805f",
+        "prior_result_sha256": "5f264cb4706da1372330ec1b6ff1a0cc1c44844247df827bf5697297f539a86d",
+        "retained_transfer_sha256": "5ce2902f14c0d6f3cc97cb48bcb45c276f06759e3f5face490a8157d658bba79",
+        "expected_opening_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+        "weights": {
+          "filename": "LFM3-1.7B-Q6_K.gguf",
+          "bytes": 1427638304,
+          "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+        },
+        "entry_and_stop_limits": {
+          "load_min_ram_free_gib": 5.0,
+          "load_min_commit_available_gib": 12,
+          "load_min_vram_free_mib": 1024,
+          "stop_min_ram_free_gib": 3,
+          "stop_min_commit_available_gib": 1.0,
+          "stop_min_vram_free_mib": 400,
+          "stop_gpu_c": 84
+        },
+        "review_origin_utc": "2026-12-13T14:55:29.880429+00:00"
+      },
+      "lower_ram_gib": 5.0,
+      "upper_ram_gib": 6.0,
+      "disk_floor_bytes": 13421772800,
+      "owned_job_limit_seconds": 1500,
+      "one_frozen_case_deadline_seconds": 1200,
+      "scope": "eager-3",
+      "max_observe_seconds": 7200
+    },
+    "preflight": {
+      "plan_sha256": "6cca7317f75d87b7196526cd391d53fcb415aa9da31bd9f9aa2c8bc9bbc4f3d9",
+      "initial_head_state": {
+        "remaining_seconds": 7104.823405981064,
+        "head_first_entry_gib": 7,
+        "last_head_sample_time": 1797252624.7477582
+      },
+      "boundary_controls": 5,
+      "same_authored_opening": {
+        "original_cold_request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+        "mocked_read_count": 6
+      },
+      "user_apps_closed": 0,
+      "native_requests": 0
+    },
+    "controls": {
+      "plan_sha256": "6cca7317f75d87b7196526cd391d53fcb415aa9da31bd9f9aa2c8bc9bbc4f3d9",
+      "prior_quiet_terminal_sha256": "ee75a51c1d0b4edbac19e69c0c09a6dd039bb4536f57578c090454461a2ceceb",
+      "prelaunch_controls_passed": 8,
+      "reuse_review_without_launch": true,
+      "native_requests": 0
+    },
+    "waiting": {
+      "pid": 96960,
+      "born": 1797252643.1890552,
+      "head_pid": 79196,
+      "plan_sha256": "6cca7317f75d87b7196526cd391d53fcb415aa9da31bd9f9aa2c8bc9bbc4f3d9",
+      "native_requests": 0
+    },
+    "native_requests": 0
+  }
+}

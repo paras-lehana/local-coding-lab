@@ -1,5 +1,14 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · compare mapped and direct lookup on varied history.**
+The same-build HotRod reader measured 129.45 s with direct lookup
+and 11.84 s with prefetched mapping across the three exact phases.
+The mapped process occupied about 384 MiB at peak versus 62.39 MiB
+for direct. Every sampled value matched. The lookup shard also holds
+109 expert projections, so retain the mapped expert route during
+the first full-model lookup A/B.
+[Native Windows lookup comparison](../../../reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
 **14 December · current local Qwen4-35B evidence.** Stock Q4_K_M
 high/512 leads linked instructions and the verified Continue edit.
 On HotRod's varied 49,510-token history, increasing lookup capacity

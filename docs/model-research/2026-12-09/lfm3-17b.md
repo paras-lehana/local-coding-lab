@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · reopen the Q6 file case in HotRod's waiting window.**
+The same reviewed 8K CPU f16 request can start with 5 to under 6 GiB
+available RAM while HotRod stays prelaunch and has sufficient runway.
+The new observer verified the prior zero-request closure and kept
+the 1 GiB working-set ceiling. [Live admission and controls](../../../reports/2026-12-14-hotrod-admission-and-lfm3-file-handoff.md)
+
 **14 December · queue the four Q4 coding arms behind Bolt 74B.**
 The exact inventory and worker-pool prompts, quant, caps and sampler
 match the prior setup. Registration replayed the eight requests

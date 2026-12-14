@@ -175,16 +175,33 @@ void replay(kernels::PleTable& table, const char* label, const std::vector<int32
 }  // namespace
 
 int main(int argc, char** argv) {
-    const bool sampled = argc == 7 && std::string_view(argv[6]) == "--sample-reference";
-    if (argc != 6 && !sampled) {
-        std::cerr << "usage: hotrod_qwen4_ple_stream FIRST_SHARD COLD_TOKENS EDIT_TOKENS CHUNK CACHE_ROWS [--sample-reference]\n";
+    if (argc < 6) {
+        std::cerr << "usage: hotrod_qwen4_ple_stream FIRST_SHARD COLD_TOKENS EDIT_TOKENS CHUNK CACHE_ROWS "
+                     "[--sample-reference] [--mmap | --mmap-no-prefetch]\n";
         return 2;
     }
     try {
+        bool sampled = false;
+        auto mode = kernels::PleIo::Direct;
+        bool prefetch = true;
+        for (int i = 6; i < argc; ++i) {
+            const std::string_view option(argv[i]);
+            if (option == "--sample-reference" && !sampled) {
+                sampled = true;
+            } else if ((option == "--mmap" || option == "--mmap-no-prefetch") && mode == kernels::PleIo::Direct) {
+                mode = kernels::PleIo::Mmap;
+                prefetch = option == "--mmap";
+            } else {
+                throw std::runtime_error("Unknown or repeated lookup option");
+            }
+        }
         const size_t chunk = number(argv[4]);
         const auto cache = number(argv[5]);
         if ((chunk != 128 && chunk != 512) || (cache != 0 && cache != 32768 && cache != 131072 && cache != 262144)) {
             throw std::runtime_error("Chunk or cache outside tested bounds");
+        }
+        if (mode == kernels::PleIo::Mmap && cache != 0) {
+            throw std::runtime_error("Mapped lookup uses the OS cache and requires CACHE_ROWS=0");
         }
         const auto cold = read_tokens(argv[2]);
         const auto edited = read_tokens(argv[3]);
@@ -209,26 +226,31 @@ int main(int argc, char** argv) {
         const auto constants = read_constants(model.meta(), tensor->shape[1]);
         const auto base = model.shard(shard).data_start() + tensor->offset;
         kernels::PleIoOptions options;
+        options.mode = mode;
         options.max_inflight = 64;
         options.cache_rows = cache;
+        kernels::ple_prefetch_enable(prefetch);
         kernels::PleTable table;
         std::string error;
         if (!table.open(path, error, options)) {
             throw std::runtime_error(error);
         }
-        if (table.mode() != kernels::PleIo::Direct || table.locked() || table.rows() != tensor->shape[1] ||
+        if (table.mode() != mode || table.locked() || table.rows() != tensor->shape[1] ||
             table.dim() != width || std::string(table.format()) != "IQ4_NL") {
-            throw std::runtime_error("Native table differs from the intended direct-read arm");
+            throw std::runtime_error("Native table differs from the intended lookup mode");
         }
         std::cout << "table shard=" << shard + 1 << " offset=" << base << " rows=" << table.rows()
                   << " chunk=" << chunk << " cache=" << cache << '\n';
+        if (mode == kernels::PleIo::Mmap) {
+            std::cout << "mapped prefetch=" << kernels::ple_prefetch_enabled() << " locked=" << table.locked() << '\n';
+        }
         if (sampled) {
             std::cout << "reference stride=" << verification.stride << " edit_start=" << edit_start
                       << " edit_end=" << edit_end << '\n';
         }
         ReferenceRows reference(path, base);
         replay(table, "cold", cold, constants, chunk, verification, reference);
-        if (cache != 0) {
+        if (cache != 0 || mode == kernels::PleIo::Mmap) {
             replay(table, "repeat", cold, constants, chunk, verification, reference);
             replay(table, "edited", edited, constants, chunk, verification, reference);
         }
