@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · check mapped lookup order before disabling prefetch.**
+Demand-first stopped at 32 seconds with no complete logged phase.
+Prefetch then completed all three phases in 9.43 s. The following
+demand run completed in 5.27 s on the same files. Keep prefetch for
+full-model qualification. [Order control and cleanup](../reports/2026-12-14-hotrod-qwen4-mapped-order-check.json)
+
 **14 December · pass the weighted slot from stock Qwen4 to HotRod.**
 Stock Qwen4 closed at 597 samples and 4.914 GiB peak available RAM.
 HotRod verified the terminal and began sampling. The reviewed LFM3

@@ -1,0 +1,120 @@
+{
+  "scope": "Order diagnostic for the same varied Windows table lookup.",
+  "same_executable_sha256": "6d37c560a41aacd8b78b392d5e5dcea632bc8e948ef93bb8ccc279fc971f0b06",
+  "original_comparison_sha256": "f4c8e500229bba7ec40e82a56c3956a10540f43029ddebb2443a96b0ef0ae282",
+  "cache_reset_between_processes": false,
+  "arm_records": {
+    "demand-first": {
+      "receipt_sha256": "a5af2742312767cc98c0ce4eab9b3447b30d94e6095bef1f3883d2cec56852ea",
+      "plan_sha256": "23df35362441f80eccd3268f24db56d3700f23e717c29c5c5ba654bd6129a159",
+      "raw_scope_sha256": "a738c186985ed95bf91c27b39d25cd0406c4138543e84cb903063ee41a90a8ed",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "job_status": "deadline",
+      "job_closed_empty": true,
+      "wall_with_cleanup_seconds": 32.17099999997299,
+      "deadline_seconds": 32,
+      "complete_logged_phases": 0,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "entry": {
+        "utc_unix": 1797252810.9927802,
+        "ram_available_bytes": 5159710720,
+        "commit_available_bytes": 15094870016,
+        "disk_free_bytes": 13518786560
+      }
+    },
+    "prefetch": {
+      "receipt_sha256": "a21ae7404ab6c195f9302889cc66c89f8509fb5bc15a281a4a52fd0aab4d35f4",
+      "plan_sha256": "60c52fa113fd86105d108149131a7459f4f175131e714fa31bbfab8f418572f9",
+      "raw_scope_sha256": "9f022a43cb9d80e04587ea946ef58df2d5f471715c80fb677d9ba92a3d0666ea",
+      "log_sha256": "49e0aa812f3811cff8f447b3bd9e3f09be38f5710d0d6b264c53d72167564273",
+      "job_status": "exited",
+      "job_closed_empty": true,
+      "wall_with_cleanup_seconds": 9.875,
+      "deadline_seconds": 90,
+      "complete_logged_phases": 3,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "entry": {
+        "utc_unix": 1797252902.08376,
+        "ram_available_bytes": 4846116864,
+        "commit_available_bytes": 14967181312,
+        "disk_free_bytes": 13518163968
+      },
+      "phase_data": {
+        "cold": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 4993.26,
+          "wall_ms": 5136.4
+        },
+        "repeat": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 2159.81,
+          "wall_ms": 2171.19
+        },
+        "edited": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 6006,
+          "gather_ms": 2111.1,
+          "wall_ms": 2124.46
+        }
+      },
+      "total_phase_wall_seconds": 9.432049999999998
+    },
+    "demand": {
+      "receipt_sha256": "8426ce85c4c7a7341a93324474e5fb801e4c584716a44d75bdae743789749d68",
+      "plan_sha256": "60c52fa113fd86105d108149131a7459f4f175131e714fa31bbfab8f418572f9",
+      "raw_scope_sha256": "9f022a43cb9d80e04587ea946ef58df2d5f471715c80fb677d9ba92a3d0666ea",
+      "log_sha256": "43278a8b8ee6c4771885ecd100d185de610f62fe26145fe6bed213a7ae842d17",
+      "job_status": "exited",
+      "job_closed_empty": true,
+      "wall_with_cleanup_seconds": 5.6560000000172295,
+      "deadline_seconds": 90,
+      "complete_logged_phases": 3,
+      "working_set": {
+        "image": "ple-modes.exe",
+        "minimum": 4194304,
+        "maximum": 402653184,
+        "flags": 6
+      },
+      "entry": {
+        "utc_unix": 1797252915.1118574,
+        "ram_available_bytes": 4886548480,
+        "commit_available_bytes": 15050633216,
+        "disk_free_bytes": 13517889536
+      },
+      "phase_data": {
+        "cold": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 1708.14,
+          "wall_ms": 1797.38
+        },
+        "repeat": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 5918,
+          "gather_ms": 1742.85,
+          "wall_ms": 1754.31
+        },
+        "edited": {
+          "verified_values": 810752,
+          "distinct_reference_rows": 6006,
+          "gather_ms": 1706.52,
+          "wall_ms": 1719.5
+        }
+      },
+      "total_phase_wall_seconds": 5.271190000000001
+    }
+  },
+  "native_generation_requests": 0
+}

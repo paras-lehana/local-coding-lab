@@ -9496,3 +9496,14 @@ file test in a separate observer with eight prelaunch controls,
 five boundary checks and six authored tool returns. Verified both
 live processes and zero native requests at registration.
 [Exact queue transition](../reports/2026-12-14-hotrod-admission-and-lfm3-file-handoff.md)
+
+
+## 2026-12-14 — Check demand-first lookup and repeat the mapped pair
+
+Kept the source files, binary and 384 MiB working-set limit fixed.
+The demand-first Job ended at its 32-second deadline before a
+complete logged phase. A subsequent prefetched run took 9.43 s
+across all three phases and its demand successor took 5.27 s.
+All owned Jobs closed empty. Reused the normal Windows prefetch
+setting as the candidate for a full-model A/B.
+[Order comparison](../reports/2026-12-14-hotrod-qwen4-mapped-order-check.json)

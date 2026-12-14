@@ -5,9 +5,7 @@ all three phases with a **384 MiB** Windows working-set limit. The
 same-build direct comparison took **129.45 s** across the three
 phases. Prefetched mapping took **11.84 s**, a **90.9%** reduction on
 these observed file-cache conditions. It merits a full-model comparison.
-Start with the normal Windows prefetch setting for that comparison.
-Repeat the two mapped modes in both orders before deciding whether
-to disable the hint.
+Keep the normal Windows prefetch setting for that comparison.
 
 | Reader | First pass | Exact repeat | Middle edit | Owned Job wall | Peak working set |
 |---|---:|---:|---:|---:|---:|
@@ -31,6 +29,14 @@ page-fault counters include faults that a resident page can satisfy.
 Direct-mode submission counts and mapped-mode page faults use
 different units. Full-model prefill, occupied KV, token generation
 and saved edits have separate pending checks.
+
+The order check started with demand faults in a fresh Job. At its
+**32-second** short deadline it had logged no complete phase. The Job
+closed empty. A later prefetched process completed all three phases
+in **9.43 s**, and the demand process that followed completed in
+**5.27 s**. The follow-up preserved the exact inputs, binary and
+working-set limit. Windows retained its cache between runs.
+[Exact order-control receipts](2026-12-14-hotrod-qwen4-mapped-order-check.json)
 
 The lookup table and **109 of 120 routed expert projections** share
 shard two in this exact GGUF split. Those expert tensor spans total
