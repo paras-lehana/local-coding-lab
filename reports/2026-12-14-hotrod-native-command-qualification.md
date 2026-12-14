@@ -59,3 +59,8 @@ expert manifest describes **16.875 GiB** of routed weights. This value
 describes the complete byte layout. Process RAM, VRAM, cold disk reads,
 KV allocation, first visible token and quality will come from the native
 run. Keep the prior plan revisions and their receipts during that run.
+
+The later [lookup I/O witness](2026-12-14-hotrod-qwen4-ple-io-witness.md)
+loaded real table rows from the installed shards and compared the frozen
+prompt's rows with ggml. It confirms lookup correctness in direct and
+mapped modes before the native run.

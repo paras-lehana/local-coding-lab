@@ -1,0 +1,113 @@
+{
+  "schema": "hotrod-qwen4-ple-io-witness-v1",
+  "status": "lookup-io-and-reference-match-native-model-reply-pending",
+  "native_model_requests": 0,
+  "jobs": [
+    {
+      "receipt_sha256": "c82ccffa4677c40f9a2d98f2f7f61b0d91f5f004c2877f6e3b0be9fb97c826e5",
+      "exit_code": 11,
+      "wall_seconds": 4.952999999979511,
+      "owned_job_empty": true,
+      "peak_job_commit_bytes": 143552512
+    },
+    {
+      "receipt_sha256": "d9617816df37a071fc9331bb7e96708ac4a8572313354b759af4dd68002f4822",
+      "exit_code": 0,
+      "wall_seconds": 7.0939999999827705,
+      "owned_job_empty": true,
+      "peak_job_commit_bytes": 207708160
+    }
+  ],
+  "model_shard": 2,
+  "table_offset_bytes": 302031424,
+  "table_row_count": 160003584,
+  "values_per_row": 128,
+  "row_bytes": 72,
+  "format": "IQ4_NL",
+  "prompt_tokens": 28,
+  "direct_inflight": 64,
+  "direct_cache_rows": [
+    131072,
+    0
+  ],
+  "mapped_table_locked": false,
+  "reference_buffered_reads_before_timing": true,
+  "trials": {
+    "direct-first": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 40.68,
+      "all_values_equal_ggml": true,
+      "cumulative_reader_rows": 448,
+      "cumulative_cache_hit_percent": 0.0,
+      "cumulative_file_read_requests": 408,
+      "reader_report": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6116 us p99 7386 us, blocked 40.477 ms total (submit 1.359 ms), cache 408/131072 rows"
+    },
+    "direct-repeat": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 0.0559,
+      "all_values_equal_ggml": true,
+      "cumulative_reader_rows": 896,
+      "cumulative_cache_hit_percent": 50.0,
+      "cumulative_file_read_requests": 408,
+      "reader_report": "ple io: 896 rows, 50.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6116 us p99 7386 us, blocked 40.477 ms total (submit 1.359 ms), cache 408/131072 rows"
+    },
+    "zero-cache-first": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 40.0692,
+      "all_values_equal_ggml": true,
+      "cumulative_reader_rows": 448,
+      "cumulative_cache_hit_percent": 0.0,
+      "cumulative_file_read_requests": 408,
+      "reader_report": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6154 us p99 6884 us, blocked 39.816 ms total (submit 1.384 ms), cache 0/0 rows"
+    },
+    "zero-cache-repeat": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 40.7967,
+      "all_values_equal_ggml": true,
+      "cumulative_reader_rows": 896,
+      "cumulative_cache_hit_percent": 0.0,
+      "cumulative_file_read_requests": 816,
+      "reader_report": "ple io: 896 rows, 0.0% row-cache hits, 816 SSD reads (3.4 MB), read p50 6168 us p99 7288 us, blocked 80.378 ms total (submit 2.867 ms), cache 0/0 rows"
+    },
+    "mmap-first": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 1.4272,
+      "all_values_equal_ggml": true
+    },
+    "mmap-repeat": {
+      "rows": 448,
+      "values": 57344,
+      "gather_ms": 0.1313,
+      "all_values_equal_ggml": true
+    }
+  },
+  "source_sha256": "00f31caae02ba897d315d06f6946a7d195ab27d86c3a0405d1447a3927dce47f",
+  "token_file_sha256": "ecd0f8bfee643a0f505e2677aac1e81e96aa6d40ab623f0454fa9f1bb49575a8",
+  "production_objects_sha256": {
+    "ngram.cpp.obj": "4c4fee75960c37166cbd469fd4c98f859e8efa6dddf8e07e382bee6e3fc05daa",
+    "ple_reader.cpp.obj": "37db767b96efcbc1d18742345a6898dcddbc6503175fb80625b6e6c33a481aa3",
+    "direct_file.cpp.obj": "c4e25365d8f833c23290feffb0eba6b4af025ed811e0f2a8c4e823e3539f03ad"
+  },
+  "witness_exe_sha256": "aa1339cf9d255547a623c7a181693efc36ed692188743c79c7605c77090714af",
+  "witness_imports": [
+    "MSVCP140.dll",
+    "KERNEL32.dll",
+    "VCRUNTIME140.dll",
+    "VCRUNTIME140_1.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll"
+  ],
+  "ram_available_before_witness_bytes": 4160499712
+}

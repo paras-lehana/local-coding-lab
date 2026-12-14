@@ -1,5 +1,64 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the native queue and verify Qwen4 table reads.**
+Advance the comparisons with the existing resource floors and check
+which part of the HotRod startup can run in the live LFM3 waiting window.
+
+#### A. Business summary
+
+The Windows engine can read the installed Qwen4 lookup rows correctly.
+It reused those rows on an identical repeat without issuing new direct
+reads. The result supports the next engine test and leaves model ranks
+unchanged.
+
+#### B. Technical summary
+
+The production HotRod table reader matched the independent ggml
+reference on 57,344 values in each of six gathers. With a 131,072-row
+cache, the repeat fell to 0.0559 ms from a 40.680 ms first gather.
+The no-cache repeat took 40.797 ms. Buffered reference reads preceded
+the mapped control. The first compiler attempt used the wrong ggml
+include directory. The corrected Windows Job passed and closed cleanly
+at 198.09 MiB peak commit.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Qwen4 table I/O | Verified | Exact pinned prompt and six matching gathers |
+| Native HotRod reply | Pending | Requires full engine admission |
+| LFM3 batch-one | In admission | Existing native slot retained |
+
+#### D. Additional findings
+
+The HotRod row cache holds lookup weights. Its hits are separate from
+attention KV and conversation snapshot reuse.
+
+#### E. Pending items
+
+Run the first admitted engine reply, then measure a fresh model
+process with direct and mapped lookup under the same settings. Keep
+the existing LFM3 admission owner and review completed arms as they close.
+
+#### F. Agent suggestions
+
+Compare repeat and changed-input workflows in the live editor. Record
+the actual saved file, read count and full task time for each setting.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Qwen4 lookup validation advanced
+
+What's done
+- The Windows engine read the installed Qwen4 lookup values correctly against an independent reference.
+- It reused the same values without another direct storage read when the test input was repeated. Full model replies still need a live engine run.
+
+Suggested next steps
+- Verify the first complete model reply, then use the same editor task to measure storage, response time and code correctness.
+- Include both an unchanged request and a changed instruction to see which cache settings help real work.
+```
+
 **14 December · continue the local model plan and check the first HotRod command.**
 Use the frozen prompt, keep the same hardware and ownership checks, and
 continue model comparisons in their registered order.

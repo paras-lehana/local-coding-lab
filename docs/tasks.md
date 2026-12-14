@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · read actual Qwen4 lookup rows through HotRod on Windows.**
+All six gathers matched **57,344** ggml reference values. The direct
+row cache removed **408** reads from the exact repeat. The mapped
+control followed buffered reference reads. This advances the
+artifact's lookup validation while LFM3 samples for its next native arm.
+[Lookup modes and exact receipt](../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md)
+
 **14 December · close the LFM3 invoice admission window and advance.**
 The natural output hit its **3,072-token** cap. Generic JSON closed
 before loading after **597** samples. Four individually met admission,

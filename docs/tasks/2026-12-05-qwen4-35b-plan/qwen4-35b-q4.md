@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify Qwen4's actual HotRod table reads.** The CPU
+witness resolved all lookup indices for the frozen prompt using the
+model's own constants. Direct with row cache, direct without and
+unlocked mapping matched all **57,344** reference values per gather.
+Cached direct took **40.680 ms** first and **0.0559 ms** on exact repeat.
+The native model has yet to load in this engine.
+[Lookup evidence](../../../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md)
+
 **14 December · verify HotRod's exact serve flags and production expert layout.**
 The first two command revisions remain as parser and source evidence.
 The third plan uses a zero-expert-cache serve loop with the same

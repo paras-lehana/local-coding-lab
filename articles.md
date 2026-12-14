@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · measure the Qwen4 lookup cache independently of inference.**
+The actual HotRod direct reader needed **408** reads for the frozen
+prompt's first gather. Its repeat needed zero with the row cache,
+and 408 with the cache disabled. All values matched ggml. This
+confirms a benefit from weight-row reuse and leaves the claims on
+conversation cache and end-to-end latency for native trials.
+[Windows lookup timings and comparison conditions](reports/2026-12-14-hotrod-qwen4-ple-io-witness.md)
+
 **14 December · test the HotRod deployment claim against the Windows build.**
 The pinned Qwen4 fork accepts the corrected serve arguments. Its production
 layout reader resolves all **120** expert projections, including one layer
