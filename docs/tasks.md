@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · run the passive guard check behind the exact new LFM3 owner.**
+Rebound the existing low-RAM diagnostic window to the verified LFM3
+prelaunch receipt. Both process inventories found the two timed native-name
+fixtures and returned zero engine matches after their exits. The live QAD
+comparison has priority at its **5.25 GiB** floor.
+[Native process controls and handoff](../reports/2026-12-14-windows-native-inventory-after-lfm3-handoff.json)
+
 **14 December · advance the native queue to LFM3.**
 Both Qwen4 12,267-token cache arms closed before load. Each had **478**
 samples. The four-checkpoint arm peaked at **4.13 GiB** and the zero-checkpoint

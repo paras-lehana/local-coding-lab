@@ -28,6 +28,18 @@ The shadow is qualified for a passive pre-lease probe with the tested
 Python signature and empty Ollama inventory. The actual trial keeps the
 existing guard, available-RAM and commit checks, and exclusive lease.
 The live shadow ran below the next inference admission. Both timed
-fixtures and their launchers exited normally. A native executable match and access-denied
-process identity still merit a separate live proof before changing the
-authoritative admission path.
+fixtures and their launchers exited normally.
+## Native-name follow-up after the LFM3 handoff
+
+A follow-up copied a benign timed fixture under the names
+`llama-bench.exe` and `strata-q36.exe`. Both inventories matched each
+fixture's exact live process identity. The broader scan includes both
+names. The narrower existing single-server check also rejected the
+Strata name. Both timed fixtures then exited and the broad scan returned
+zero matches. The in-process samples took **3.8–4.3 ms** compared with
+**1.51–1.77 s** for WMI. This passed under the verified LFM3 prelaunch
+owner with the same 3.35–4.75 GiB diagnostic window.
+Access-denied process identity remains an open qualification for any
+change to the authoritative admission path.
+[Native-name observations](2026-12-14-windows-native-inventory-after-lfm3-handoff.json)
+· [Exact LFM3 handoff](2026-12-14-qwen4-cache-to-lfm3-verified-release.json)

@@ -1,0 +1,38 @@
+{
+  "owner_pins": {
+    "lfm3_handoff_sha256": "0998cbe023669ce3714d2890bf2d63bf5726df1e22b1c15dc1f65a2d5c43efb6",
+    "lfm3_ticket_sha256": "40af57e2dab7f2a741ed6ca5bd20aecb7db94a16e264c724edd00acdf874b870"
+  },
+  "native_inference_requests": 0,
+  "windows_shadow_only": true,
+  "arms": {
+    "llama-bench.exe": {
+      "wmi_seconds": 1.770507,
+      "in_process_seconds": 0.004279,
+      "matching_engine_process_ids_and_creation_times": true,
+      "recognized_engine_count": 1,
+      "ollama_process_count": 1,
+      "status": "observed",
+      "confirmed_exact_fixture_pid": true,
+      "narrow_production_check_rejected": false
+    },
+    "strata-q36.exe": {
+      "wmi_seconds": 1.508709,
+      "in_process_seconds": 0.003762,
+      "matching_engine_process_ids_and_creation_times": true,
+      "recognized_engine_count": 1,
+      "ollama_process_count": 1,
+      "status": "observed",
+      "confirmed_exact_fixture_pid": true,
+      "narrow_production_check_rejected": true
+    }
+  },
+  "closed_fixture_control": {
+    "wmi_seconds": 1.557156,
+    "in_process_seconds": 0.00311,
+    "matching_engine_process_ids_and_creation_times": true,
+    "recognized_engine_count": 0,
+    "ollama_process_count": 1,
+    "ollama_loaded_models": 0
+  }
+}
