@@ -1,0 +1,94 @@
+{
+  "schema": "local-coding-lab-article-followup-v1",
+  "date": "2026-12-14",
+  "scope": "Windows installed HotRod artifact closure, Swift publisher range, and contemporaneous LFM3 admission observation",
+  "hotrod": {
+    "plan_sha256": "77ec39eab52c863086ef0984b5d37aeeec83f4f4494da41bf13d4639a23fb1d0",
+    "argv_sha256": "5932c068249fd7b344811fb37bef89c787952f87487043519dd5b9e10ef8fa30",
+    "wire_sha256": "be440890d25fd1575fc322a07ac186dd57c4d30620d07ffba290553556d1ed3c",
+    "runtime_receipt_sha256": "5a221cbde6e350544e62e1aa996a95aa79ee656298066534db2d5764018311b3",
+    "third_shard_receipt_sha256": "0eb4ac460ebdefb33a9e4492606548df1c896b14cfb7865939c50e23be664f1e",
+    "second_shard_receipt_sha256": "f2a055c6334f8226a28e49176e80a188c0e1f3ea7eac59bf6709dfa217b5a0fd",
+    "all_artifacts_unchanged_since_reads": true,
+    "hardlinks_verified": 2,
+    "tokenizer_files_rechecked": 5,
+    "verified_files": 14,
+    "total_verified_bytes": 33917194967,
+    "shards": [
+      {
+        "file": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "bytes": 10948032,
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+      },
+      {
+        "file": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "bytes": 27989660224,
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+      },
+      {
+        "file": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "bytes": 4897230240,
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+      }
+    ],
+    "second_shard_read": {
+      "seconds": 21.780999999959022,
+      "job_wall_seconds": 22.18699999997625,
+      "peak_job_commit_bytes": 24965120,
+      "owned_job_empty": true
+    }
+  },
+  "swift": {
+    "revision": "660ec6cb76afef682697c24d03c331ee2d9c0d05",
+    "trunk": {
+      "filename": "Q4_K_M/Swift-Qwen4-35B-A3B-Q4_K_M-00001-of-00002.gguf",
+      "publisher_bytes": 23664328672,
+      "publisher_sha256": "0ff258f1acaa79f95d713c1e2b9fdb20bbe8d149ec5928cb4d30a5882916961a",
+      "prefix_bytes": 12582912,
+      "prefix_sha256": "4abd2906742b5e3b57aeac7be81f647dea6c4d04a5eeb0861369ac7c5a7b42a6",
+      "architecture": "qwen4exp",
+      "trunk_tensors": 911,
+      "draft_block_tensors": 30,
+      "tensor_directory_end_aligned": 11006432,
+      "chat_template_sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+    },
+    "same_publisher_lookup_as_stock": {
+      "bytes": 11520258240,
+      "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4"
+    },
+    "reference_table_sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "minimum_free_bytes_if_local_table_qualifies": 37086101472,
+    "minimum_free_bytes_with_separate_table": 48606359712,
+    "free_volume_bytes": 13680074752,
+    "native_swift_requests": 0,
+    "stock_template_control": {
+      "compared_trunk": "Unsloth UD-Q4_K_XL",
+      "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+      "same_template_bytes": true,
+      "sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78"
+    }
+  },
+  "read_resume_control": {
+    "bytes": 499102832,
+    "first_slice_bytes": 67108864,
+    "distinct_processes": true,
+    "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f",
+    "changed_expected_hash_refused": true,
+    "altered_state_refused": true,
+    "used_for_model_shard": false
+  },
+  "lfm3_q4_batch_1": {
+    "sample_unix_seconds": 1797235304.0300574,
+    "available_ram_gib": 4.469692230224609,
+    "available_commit_gib": 13.837516784667969,
+    "free_vram_mib": 6147.0,
+    "disk_free_bytes": 13680074752,
+    "admissible": false,
+    "entry_available_ram_gib": 5.25
+  },
+  "native_hotrod_model_requests": 0,
+  "weight_downloads": 0,
+  "idle_engine_inventory": {
+    "ollama_loaded_models": 0
+  }
+}

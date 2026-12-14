@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · close HotRod's installed artifact checks.** All three
+GGUF shards have fresh full hashes tied to the frozen launch. The first
+HotRod request follows the LFM3 reservation. Swift's Q4_K_M directory and
+shared lookup are verified at artifact level. Current task ranks have no
+new native result to add.
+[Article decisions, gates and resume cursor](2026-12-14-article-followup-and-resume.md)
+
 **14 December · verify the third HotRod shard and size Windows KV.**
 The third installed shard matched before the resource guard stopped
 the read of shard two. The retry preserves the completed checks and

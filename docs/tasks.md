@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · reread the December articles and close HotRod's artifact checks.**
+All eleven reviews now feed the same resume order. The last GGUF shard
+passed its full SHA-256 in **21.781 s**. Swift's Q4_K_M trunk header has
+**911** tensor descriptors and its lookup hash matches stock Unsloth Q4.
+LFM3 retains the active admission slot.
+[Article decisions, rankings and next experiments](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **14 December · verify the third Qwen4 shard and quantify the Windows KV policy.**
 The third shard matched its SHA-256. The read-only Job then stopped
 during the larger second shard. Verified cleanup and registered a

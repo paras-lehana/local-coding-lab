@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · close HotRod's exact artifact checks.** The final shard passed
+its complete SHA-256 in **21.781 s**. The current runtime and pack file
+identities, two hardlinks and five tokenizer files match the frozen literal
+plan. The Swift Q4_K_M publisher trunk also passed a bounded header read and
+shares stock Unsloth's IQ4_NL lookup hash. The alias-backed loader route needs
+a native reply before the lookup can be reused. HotRod and Swift have no
+new inference scores.
+[Exact checks](../../../reports/2026-12-14-article-followup-artifact-closure.json)
+
 **14 December · verify another shard and size the cache on this engine.**
 The third shard passed its full hash before the guard stopped the larger
 read. The source-based INT8 ladder is **20.63 MiB** at 2K and **1,320 MiB**

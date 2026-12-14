@@ -96,6 +96,12 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**14 December follow-up.** All eleven articles have an updated summary and a
+test decision for the RTX 3080. HotRod's first model request now has a verified
+installed pack. Swift Qwen4's Q4_K_M trunk header passed a bounded read, and its
+IQ4_NL lookup shard has the same publisher hash as stock Unsloth Qwen4.
+[Article-by-article decisions and resume order](docs/tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **14 December · Strata launch identity and disk cost.** The faster-than-Ollama
 article's one-command launch is convenient for a first install. During a
 matched settings sweep, a Windows Strata 0.2.30 user reported a **38.2 GB**

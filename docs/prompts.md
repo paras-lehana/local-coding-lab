@@ -1,5 +1,63 @@
 # Prompt log — Local Coding Lab
 
+**14 December · review the December articles and advance the plan.**
+
+#### A. Business summary
+
+The eleven articles now have an updated reading table. Qwen4 remains the
+strongest measured option for the linked-instruction and saved-edit workflow.
+The first Windows HotRod run has a verified package. Swift Qwen4 is a
+separate candidate for the same workflow.
+
+#### B. Technical summary
+
+The final GGUF shard passed full SHA-256. Bound 14 installed files, two
+hardlinks, five tokenizer hashes and the 28-token request. A bounded 12 MiB
+publisher range yielded Swift's 911 trunk descriptors. The IQ4_NL lookup
+shard has the same publisher hash as stock Unsloth Q4. A segmented read
+control reproduced its pinned CUDA library digest. The successful model
+shard check used a direct unbuffered read.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Eleven article summaries | Updated | Findings, workstation implications and experiment order |
+| Qwen4 and 435B title | Reviewed | The article describes the released Qwen4-35B-A3B |
+| Reasoning and Swift | Header verified | Paired live effort tests and table-reuse loader check open |
+| Strata, Tandem and Flash | Active plan | HotRod artifacts verified, native cases open |
+| Bonsai and Inkling | Reviewed | Existing native grades preserved, pack comparisons planned |
+| Leader and checklist status | Updated | Task-specific ranks and gated run order |
+| Resume campaign | Active | LFM3 observer retains priority |
+
+#### D. Additional findings
+
+If the native alias-backed loader passes, the lookup reuse avoids a
+10.73 GiB duplicate. The observed 12.74 GiB free is below Swift's 34.54 GiB
+trunk-only requirement including reserve.
+
+#### E. Pending items
+
+Finish the native handoffs, HotRod's literal, the editor reread and saved
+edit, occupied-context/KV tests, and the model and engine sweeps. The 58
+expanded checklists retain open entries.
+
+#### F. Agent suggestions
+
+Use Qwen4 high/512 for the existing reference. Run low and xhigh on the
+same workload and compare time to a correct saved result. Measure matched
+GGUF runtime controls before comparing tuned Strata packs.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — December reading and experiment update
+
+- Eleven articles reviewed. Qwen4 still leads the verified repository-file and saved-edit workflow.
+- The installed HotRod package passed its full file checks and awaits native admission.
+- Next comparisons cover model precision and effort, Swift, Tandem/Strata, context memory, Inkling and Bonsai.
+```
+
 **14 December · recover the interrupted Qwen4 read and quantify context memory.**
 Follow the live shard observer and keep the native inference queue intact.
 
