@@ -1,5 +1,13 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**15 December · replay the loop controls on the original long chat.**
+The signed Windows frontend passed all nine publisher tests. The original
+51,534-token request rendered identically at the mock engine for explicit
+depths 1, 2 and 1, and an unsupported depth returned HTTP 400. The native
+CLI accepted the two-pass flags in its model-free help path. The full
+model still needs admission and a verified cache boundary.
+[Loopback receipt and limits](../../../reports/2026-12-15-flash-loop-frontend-replay.md)
+
 **15 December · verify the upstream Windows loop route.** The signed
 0.1.79 CUDA 13 archive contains the adapter CLI and request-depth strings
 in `strata.exe`. Its alternate `strata-q4-lite.exe` lacks these strings.

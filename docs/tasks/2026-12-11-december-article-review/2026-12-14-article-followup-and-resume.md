@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**15 December · verify the Flash-Next frontend depth control.** The
+signed Windows Control bundle passed nine tests and forwarded the same
+archived long-chat input with explicit depths 1, 2 and 1. An unsupported
+depth stopped before the mocked engine. The main Windows CLI accepted
+the two-pass flags while HotRod kept its weighted reservation.
+[Exact replay evidence](../../../reports/2026-12-15-flash-loop-frontend-replay.md)
+
 **15 December · advance the queue to HotRod.** LFM3 Q4 closed after
 596 samples and zero launches. HotRod verified both LFM3 terminals and
 started sampling for its direct lookup arm. Four inactive files retained

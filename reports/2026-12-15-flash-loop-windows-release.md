@@ -43,6 +43,11 @@ answers establish the control before attributing any difference to deeper
 reasoning. Increase occupied context and test DFlash2 after the matched
 coding run. [Current loop controls](https://github.com/Niko1221/Strata/blob/68d642db54d4e41054f74ff09d9d173dbcaa446d/docs/LOOPED_ADAPTER.md#L15-L30)
 
+The signed Windows frontend has since delivered the archived long prompt
+byte-identically to a mock engine at depths 1, 2 and 1. Its nine upstream
+tests passed. Native cache reuse and model output remain open.
+[Exact loopback replay](2026-12-15-flash-loop-frontend-replay.md)
+
 The former Q2 GGUF shards require **74.36 GiB** with the lab reserve.
 Adding the published engine's installed size and adapter raises the
 lower bound to **75.78 GiB**, before repacking and client scratch. E:
@@ -53,9 +58,9 @@ still requires the full source weights and fresh RAM/VRAM admission.
 The standalone CLI staging attempts reached the existing **12.5 GiB**
 volume floor and removed their partial files. The final byte-preserving
 compression reclaimed another **31.35 MiB** after the second attempt.
-E: then had **12.77 GiB** free. The CLI remains uninstalled pending a
-fresh admission window. Both existing cuBLAS DLLs passed the new manifest
-hashes and can share storage with an eventual CLI stage.
+E: then had **12.77 GiB** free. A later staging window recovered more
+space and installed the verified main executable and its pinned DLLs.
+[Installation and runtime controls](2026-12-15-flash-loop-frontend-replay.md)
 
 LFM3 Q4's first arm finished **596** waiting samples without a launch.
 Its peak was **4.22 GiB** available RAM against the **5.25 GiB** entry

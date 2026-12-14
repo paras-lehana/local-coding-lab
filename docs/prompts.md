@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · check the Flash-Next test packets before loading it.**
+Staged the signed frontend and used the exact archived long-chat request
+to verify that loop depth arrives independently of the prompt and budgets.
+Captured the closing Windows Job and kept the weighted HotRod reservation.
+[Matched replay](../reports/2026-12-15-flash-loop-frontend-replay.md)
+
 **15 December · continue Flash-Next with the current Windows release.**
 Read the official binaries and adapter as bounded streams. Bound the
 test to a single model artifact and distinguish a loaded depth-one

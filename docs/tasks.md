@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · replay Flash-Next loop depth on a real archived input.**
+Nine tests against the signed Windows frontend passed. Three accepted
+requests at 1, 2 and 1 passes delivered identical prompt bytes to the
+mocked engine. The out-of-range depth returned HTTP 400. The installed
+native CLI accepted its loop flags on the model-free help path.
+[Loopback evidence](../reports/2026-12-15-flash-loop-frontend-replay.md)
+
 **15 December · verify the Windows Flash-Next loop release.** Matched
 the full publisher adapter and signed engine package. The loop route is
 in the main executable. The exact comparison now includes a loaded
