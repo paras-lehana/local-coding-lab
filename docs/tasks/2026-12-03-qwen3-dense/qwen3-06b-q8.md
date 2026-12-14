@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December · advance the compact event queue to Q8.**
+Q4 closed at 4.744 GiB available RAM against a 4.75 GiB launch minimum.
+The Q8 event window now uses the proven b11838 CPU profile and retains
+its 4.4375 GiB RAM and 13 GiB available commit checks. A standalone successor
+waits for both earlier zero-load terminals, then uses the original 4.25 GiB
+RAM and 2.25 GiB commit checks. The earlier matching
+prompt remains frozen across quants. Native event grades are pending.
+[Exact wait and active successor](../../../reports/2026-12-15-js-merge-reapplication.md)
+
 **15 December · match the Q4 and Q8 event-reconciliation input.**
 The exact 341-token event input matched across both weight files under the
 b11838 CPU tokenizer. The Q4 case is queued using the previously measured

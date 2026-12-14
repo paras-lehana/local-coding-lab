@@ -45,3 +45,21 @@ The separate [TTL clock-boundary module](ttl_clock_boundaries.py) checks
 fractional ticks, exact large-integer expiry, eviction and replacement
 on reviewed implementations in the isolated Python guest.
 [Example results and controls](../../../reports/2026-12-14-ttl-clock-boundaries.md)
+
+## Reapplying JavaScript settings
+
+The [six application checks](merge_reapplication.js) supplement the frozen
+`js_merge` prompt. Keep the original score and record the supplemental
+verdicts separately. Use the exact reviewed source from a terminal reply.
+Each selected check runs in its own bounded QuickJS context. An interruption
+or guest failure leaves that assertion unscored.
+
+With the pinned QuickJS 0.32.0 packages installed, pass the
+[standalone bridge](../../../experiments/coding/merge_reapplication_quickjs.cjs)
+a JSON packet containing `fixture` (the check source as a string), `setup`
+(the `js_merge` evaluator's guest setup string), `labels` (the selected check
+names), and `arms` (deployment names mapped to reviewed source strings).
+The second argument points to the installs' `node_modules` directory. The
+campaign runs the bridge in a bounded host Job and keeps the exact packet and
+JSON Lines output in ignored local storage.
+[Validated packet and all verdicts](../../../reports/2026-12-15-js-merge-reapplication.md)

@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · compare ordinary JavaScript settings across repeated merges.**
+Qwen4 Q4 was the only perfect reply among 37 exact archived deployments.
+The QuickJS replay also identified repeated recursive work at overlapping
+depth. The RAM reclaim observer waited for a narrow interval and measured
+4.328 GiB available RAM at peak, so it sent no trim request.
+[Correctness and memory results](../../../reports/2026-12-15-js-merge-reapplication.md)
+
 **15 December · run the event quality controls in Windows WASI.**
 The original checker returned 12/12 on the reference and 7/12 on the
 last-arrival mutant. The packet reports load errors and console writes

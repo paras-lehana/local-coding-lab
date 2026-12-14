@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December · use the native wait for a broader real-code comparison.**
+Kept Q4 and HotRod in their serial windows. Used exact saved merge answers
+to test reapplication, Unicode keys, mutable aliases and depth. Preserved
+missing verdicts from guest interruptions. [Results](../reports/2026-12-15-js-merge-reapplication.md)
+
 **15 December · prepare an exact, isolated grade for the pending event reply.**
 Pinned the existing checker and reviewed bytes. Tested the packet through
 actual Windows WASI with five authored inputs and checked that host Python

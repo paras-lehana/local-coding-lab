@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · compare archived JavaScript settings merges across calls.**
+All 37 exact archived replies have observations on the six post-review
+checks. Thirty-two have complete scores. Qwen4 Q4 was the only 6/6 reply.
+A depth ladder traced four interruptions to two implementations that
+visit the same shared child twice. The bounded RAM reclaim observer
+saw no near-floor interval. [Results and exact controls](../reports/2026-12-15-js-merge-reapplication.md)
+
 **15 December · qualify the portable event grader.**
 The Windows WASI packet passed five authored controls. It separated 12/12
 behavior, a last-arrival defect, syntax and missing-function errors, and

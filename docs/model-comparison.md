@@ -1,5 +1,12 @@
 # Current model comparison
 
+**15 December · apply consecutive settings overrides to archived JavaScript answers.**
+Qwen4 35B Q4 passed **6/6**. Qwen3.5 9B Q4 cap 1024 and Qwen3 4B
+Thinking Q6 cap 512 passed **4/6** each. Both Phi-4-mini Q4 replies passed
+**3/6**. Four deep-case interruptions map to two distinct implementations
+with repeated recursive calls. Thirty-two of 37 deployments have full
+new scores. [Every model result](../reports/2026-12-15-js-merge-reapplication.md)
+
 **14 December · replay LFM3 Q4's worker-pool draft in Windows Node.**
 The unchanged draft scored **6/11**. Its five limit checks passed.
 All valid limits returned undefined without a callback. The process
