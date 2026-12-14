@@ -10,6 +10,12 @@ Quality ranks use actual replies or saved edits. The current ledger contains
 configurations**. All 58 expanded checklists have remaining cases.
 [Methodology](../../methodology.md) · [Coverage](../../experiment-matrix.md)
 
+**22:47 IST update.** The Bolt vision window closed below its RAM floor, and
+the compact event fallback also closed without a request. LFM3 Q4 is live
+in admission, with HotRod queued after it. Safe archive recovery raised
+E: to **12.72 GiB free**. The earlier model quality ranks still apply.
+[Current queue and disk evidence](../../../reports/2026-12-14-hotrod-storage-and-compact-terminal.md)
+
 ## Eleven articles reviewed
 
 | Article | What it says | Decision for the 3080 |

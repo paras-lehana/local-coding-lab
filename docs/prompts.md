@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · recover safe space and advance the serial comparison.**
+The owner asked for autonomous testing with safe resource recovery.
+Verified that the two apparent HotRod model copies share allocation with
+Qwen4, then reclaimed one publisher-pinned compiler archive. The compact
+event observer closed below its entry floors. LFM3 Q4 and HotRod retained
+their recorded priority and limits. [Exact disk and admission results](../reports/2026-12-14-hotrod-storage-and-compact-terminal.md)
+
 **14 December · continue the compact event case during the LFM3 wait.**
 The owner requested continuous work with the apps open. Checked the exact
 native watcher identities, retained the compact case and resource limits,

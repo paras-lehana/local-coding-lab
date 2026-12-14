@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**22:47 IST · compact event window closed.** Qwen3 0.6B Q8 had zero native
+requests after 250 samples. LFM3 Q4 `original-3072` is still waiting at
+its 5.25 GiB RAM floor. HotRod has a live successor that verifies LFM3's
+terminal before attempting the direct and mapped lookup matrix. E: has
+12.72 GiB free after reclaiming the verified LLVM-MinGW release ZIP.
+The Qwen4 Q6 transfer and the event coding score remain open.
+[Current storage and admission receipt](../../../reports/2026-12-14-hotrod-storage-and-compact-terminal.md)
+
 **Latest 14 December · preserve LFM3's slot and watch for a compact event run.**
 The previous exact Qwen3 CPU case can run only when its own RAM and commit
 checks pass below LFM3's load floor. The disposable Windows restoration

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · reclaim a compiler archive and close the compact event window.**
+The pinned LLVM-MinGW ZIP released **181.86 MiB** after checksum and runtime
+dependency checks. All **327** extracted driver files kept their hashes.
+Qwen4 shares two model shards with HotRod through NTFS hard links. The compact
+event observer closed after **250** samples and zero requests. LFM3 Q4 and
+the HotRod lookup successor remain live. The Qwen4 Q6 trunk transfer still
+needs additional qualified disk space and same-table native validation.
+[Disk and admission evidence](../reports/2026-12-14-hotrod-storage-and-compact-terminal.md)
+
 **14 December · offer the compact event test an LFM3 prelaunch window.**
 The exact earlier event packet now has a bounded observer at the unchanged
 4.4375 GiB startup check. LFM3 keeps priority. A disposable Windows process
