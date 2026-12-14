@@ -117,14 +117,28 @@ private:
     std::unordered_map<uint32_t, Row> rows;
 };
 
+struct Verification {
+    size_t stride;
+    size_t edit_start;
+    size_t edit_end;
+
+    bool includes(size_t row, size_t total) const {
+        const size_t token = row / kernels::PLE_N_HEADS;
+        return row % stride == 0 || row + 1 == total || (token >= edit_start && token < edit_end);
+    }
+};
+
 void replay(kernels::PleTable& table, const char* label, const std::vector<int32_t>& tokens,
-            const kernels::PleConsts& constants, size_t chunk, ReferenceRows& reference) {
+            const kernels::PleConsts& constants, size_t chunk, const Verification& verification,
+            ReferenceRows& reference) {
     std::vector<uint32_t> rows(chunk * kernels::PLE_N_HEADS);
     std::vector<float> observed(rows.size() * width);
     std::array<int32_t, kernels::NGRAM_SIZE - 1> previous;
     previous.fill(kernels::TOKEN_NULL);
     Clock::duration gather_time{};
     const auto begin = Clock::now();
+    const size_t total_rows = tokens.size() * kernels::PLE_N_HEADS;
+    size_t verified = 0;
     for (size_t position = 0; position < tokens.size(); position += chunk) {
         const auto count = std::min(chunk, tokens.size() - position);
         for (size_t i = 0; i < count; ++i) {
@@ -140,15 +154,19 @@ void replay(kernels::PleTable& table, const char* label, const std::vector<int32
         }
         gather_time += Clock::now() - start;
         for (size_t i = 0; i < count * kernels::PLE_N_HEADS; ++i) {
+            if (!verification.includes(position * kernels::PLE_N_HEADS + i, total_rows)) {
+                continue;
+            }
             const auto& expected = reference.at(rows[i]);
             if (!std::equal(expected.begin(), expected.end(), observed.data() + i * width)) {
                 throw std::runtime_error("Native lookup row differs from independent ggml reference");
             }
+            ++verified;
         }
     }
     using Milliseconds = std::chrono::duration<double, std::milli>;
     std::cout << label << " tokens=" << tokens.size() << " verified_values="
-              << tokens.size() * kernels::PLE_N_HEADS * width << " reference_rows=" << reference.size()
+              << verified * width << " reference_rows=" << reference.size()
               << " gather_ms=" << Milliseconds(gather_time).count()
               << " wall_ms=" << Milliseconds(Clock::now() - begin).count() << '\n'
               << label << ' ' << table.io_report() << std::endl;
@@ -157,14 +175,15 @@ void replay(kernels::PleTable& table, const char* label, const std::vector<int32
 }  // namespace
 
 int main(int argc, char** argv) {
-    if (argc != 6) {
-        std::cerr << "usage: hotrod_qwen4_ple_stream FIRST_SHARD COLD_TOKENS EDIT_TOKENS CHUNK CACHE_ROWS\n";
+    const bool sampled = argc == 7 && std::string_view(argv[6]) == "--sample-reference";
+    if (argc != 6 && !sampled) {
+        std::cerr << "usage: hotrod_qwen4_ple_stream FIRST_SHARD COLD_TOKENS EDIT_TOKENS CHUNK CACHE_ROWS [--sample-reference]\n";
         return 2;
     }
     try {
         const size_t chunk = number(argv[4]);
         const auto cache = number(argv[5]);
-        if ((chunk != 128 && chunk != 512) || (cache != 0 && cache != 32768 && cache != 131072)) {
+        if ((chunk != 128 && chunk != 512) || (cache != 0 && cache != 32768 && cache != 131072 && cache != 262144)) {
             throw std::runtime_error("Chunk or cache outside tested bounds");
         }
         const auto cold = read_tokens(argv[2]);
@@ -172,6 +191,13 @@ int main(int argc, char** argv) {
         if (edited.size() != cold.size() || cold == edited) {
             throw std::runtime_error("Expected a size-matched edit");
         }
+        const auto edit_start = static_cast<size_t>(std::mismatch(cold.begin(), cold.end(), edited.begin()).first - cold.begin());
+        const auto suffix = static_cast<size_t>(std::mismatch(cold.rbegin(), cold.rend(), edited.rbegin()).first - cold.rbegin());
+        const auto edit_end = std::min(cold.size(), cold.size() - suffix + kernels::NGRAM_SIZE - 1);
+        if (sampled && edit_end - edit_start > 64) {
+            throw std::runtime_error("The edited window exceeds the sampled reference budget");
+        }
+        const Verification verification{sampled ? size_t{127} : size_t{1}, edit_start, edit_end};
         const auto model = strata::GgufModel::open(argv[1]);
         size_t shard = 0;
         const auto* tensor = model.find("per_layer_token_embd.weight", &shard);
@@ -196,11 +222,15 @@ int main(int argc, char** argv) {
         }
         std::cout << "table shard=" << shard + 1 << " offset=" << base << " rows=" << table.rows()
                   << " chunk=" << chunk << " cache=" << cache << '\n';
+        if (sampled) {
+            std::cout << "reference stride=" << verification.stride << " edit_start=" << edit_start
+                      << " edit_end=" << edit_end << '\n';
+        }
         ReferenceRows reference(path, base);
-        replay(table, "cold", cold, constants, chunk, reference);
+        replay(table, "cold", cold, constants, chunk, verification, reference);
         if (cache != 0) {
-            replay(table, "repeat", cold, constants, chunk, reference);
-            replay(table, "edited", edited, constants, chunk, reference);
+            replay(table, "repeat", cold, constants, chunk, verification, reference);
+            replay(table, "edited", edited, constants, chunk, verification, reference);
         }
         return 0;
     } catch (const std::exception& error) {

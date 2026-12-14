@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · measure native HotRod lookup on varied history.**
+The exact 49,510-token input took 424,694 repeat reads with 131,072 cache
+rows and 351,442 with 262,144. A matched repeated-history control needed
+zero. The uncached arm matched 610,875 cold submissions. All varied
+phases checked fixed row samples and every edit-affected row. The
+32,768-row retries yielded a complete cold phase before the RAM floor
+and then stopped before any phase at the commit floor. The repeat and
+edit remain open. [Measured lookup evidence](../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+
 **14 December · freeze a more varied 64K source-history control.**
 The native tokenizer counted 49,510 input tokens while preserving all
 three original fact files and the middle edit. The varied background

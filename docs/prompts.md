@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**14 December · compare cache capacities on the varied source history.**
+
+Verified the same varied tokens at two admitted cache sizes and with no
+row cache. The larger cache reduced native repeat submissions by 17.2%.
+All returned edit-affected lookup rows matched the independent reference.
+The 32,768-row retries confirmed the cold lookup result before the RAM
+floor. The next retry reached the commit floor. Both Jobs emptied, and
+stock Qwen4 retains the primary slot for generation.
+[Measured settings and exact input pins](../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+
 **14 December · calibrate a varied source-history counterpart.**
 
 Verified four native tokenizer runs with zero text weights. The varied

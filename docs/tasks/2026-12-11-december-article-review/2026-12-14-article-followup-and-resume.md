@@ -2,7 +2,15 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
-**Latest 14 December · prepare a varied 64K history at matched size.** The
+**Latest 14 December · measure the varied 64K lookup workload.** The
+native 131,072- and 262,144-row arms completed on the exact varied input.
+The latter reduced repeat reader submissions by 17.2%. The uncached
+cold count matched the forecast. The 32,768-row varied arm has a complete
+cold result from one retry, with repeat and edit pending after the RAM and
+commit stops. Stock Qwen4 retains priority for generation.
+[Matched native results](../../../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+
+**14 December · prepare a varied 64K history at matched size.** The
 native tokenizer measured 49,510 input tokens against 49,123 on the
 repeated archive. Distinct lookup rows rose from 5,056 to 388,349. The
 same three fact files, zero and false values, region edit and omission
