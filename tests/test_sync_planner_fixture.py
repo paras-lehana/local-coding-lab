@@ -79,6 +79,46 @@ def score(phase, validator, planner):
 class FixtureStagingTests(unittest.TestCase):
     """Verify frozen delivery and actual stage-file replacement."""
 
+    def test_stage_retries_only_a_transient_windows_publish_error(self):
+        """Publish exact files after one simulated Windows sharing failure."""
+        with tempfile.TemporaryDirectory() as directory:
+            workspace = Path(directory) / "workspace"
+            rename = Path.rename
+            held = PermissionError("simulated Windows directory lock")
+            held.winerror = 5
+            calls = []
+
+            def retry(source, target):
+                calls.append(target)
+                if len(calls) == 1:
+                    raise held
+                return rename(source, target)
+
+            with patch.object(Path, "rename", retry):
+                receipt = fixture.stage(workspace)
+            self.assertEqual(calls, [workspace, workspace])
+            self.assertEqual(fixture.digest((workspace / "CLAUDE.md").read_bytes()),
+                             receipt["files"]["CLAUDE.md"])
+
+    def test_stage_preserves_a_destination_created_during_retry(self):
+        """Leave a concurrent workspace and its contents intact."""
+        with tempfile.TemporaryDirectory() as directory:
+            workspace = Path(directory) / "workspace"
+            marker = workspace / "other-actor.txt"
+            held = PermissionError("simulated Windows directory lock")
+            held.winerror = 32
+
+            def existing_destination(source, target):
+                target.mkdir()
+                marker.write_bytes(b"independent workspace")
+                raise held
+
+            with patch.object(Path, "rename", existing_destination), \
+                    self.assertRaises(FileExistsError):
+                fixture.stage(workspace)
+            self.assertEqual(marker.read_bytes(), b"independent workspace")
+            self.assertFalse((workspace / "CLAUDE.md").exists())
+
     def test_materialized_workspace_hides_future_and_grader_files(self):
         with tempfile.TemporaryDirectory() as directory:
             workspace = Path(directory) / "workspace"

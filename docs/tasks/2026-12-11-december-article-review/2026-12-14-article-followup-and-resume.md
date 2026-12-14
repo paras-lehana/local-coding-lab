@@ -2,6 +2,20 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · Bolt closes and LFM3 begins checking admission.**
+Bolt 74B vision closed before load after 590 samples with a 4.89 GiB RAM
+peak against 8.625 GiB required. LFM3 verified the receipt and started the
+original 3,072-token arm. Its initial sample was 3.76 GiB available against
+5.25 GiB required. Both Bolt vision efforts stay open for a future window.
+[Verified queue handoff](../../../reports/2026-12-14-bolt74-vision-to-lfm3-release.json)
+
+**Latest 14 December · verify Windows WASI package grading.** The authored
+sync captures passed 11 initial behavior groups and the revised policy
+group, with two test-discovery controls per phase. The stale-policy case
+failed the intended group. Both bounded Jobs closed. This verifies the
+Windows route before any native candidate answer is graded.
+[Isolated results and limits](../../../reports/2026-12-14-sync-planner-wasi-package.md)
+
 **Latest 14 December · qualify the two-phase collector.** The complete
 synthetic HTTP flow verifies source ranges, before/after saves, a preserved
 conversation and current rule reads. The isolated grader entry point mounts

@@ -1,5 +1,21 @@
 # Prompt log — Local Coding Lab
 
+**14 December · preserve the closed Bolt window and advance LFM3.** The
+live observer completed its Bolt reservation with zero loads. Verified
+its exact terminal receipt and the next observer's first admission sample.
+The continuation also corrected a transient Windows fixture publish error
+and confirmed both sync revisions in Windows WASI.
+[Queue handoff](../reports/2026-12-14-bolt74-vision-to-lfm3-release.json)
+· [Isolation control](../reports/2026-12-14-sync-planner-wasi-package.md)
+
+**14 December · verify grading during the Bolt admission window.**
+The owner asked to continue the active comparison. The existing frozen
+sync grader passed both authored source revisions inside Windows WASI,
+including the original import layout and test discovery. Preserved both
+resource attempts and the unchanged guest packet. The native queue kept
+its current reservations.
+[Verification and remaining scope](../reports/2026-12-14-sync-planner-wasi-package.md)
+
 **14 December · continue toward an actual two-phase score.** The owner
 asked to keep running the existing plan and advance without waiting for
 approval. Verified the sync collector over two linked loopback turns,

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "scope": "Pinned Windows WASI authored package and test-discovery witness",
+  "fixture_id": "sync-planner-v1",
+  "same_exact_stdin_across_attempts": true,
+  "fixture_manifest_sha256": "59f2b7038a7b3ea850dc2d735510fd0c3eab6dbfcdff959a06ae2b7926daf1ad",
+  "frozen_behavior_sha256": "a7c54055e6ab3837f8df77771ea05793315cc4e6b9fde677b8638a01c4538ebc",
+  "guest_entrypoint_sha256": "4c6b230d6130932aa94d6ad109efde3bc22ee87beaed47693692a26d63869a27",
+  "authored_controls_sha256": "34ea3b7c183fc4833b694ed7a0864f0247dfbc635f2c7a02d0567850f78c2553",
+  "wasi_runtime_pins_sha256": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+  "first_attempt": {
+    "terminal_receipt_sha256": "f9e0fc04f376397bfb00992fc0eabc4aeb658f5c21f705956cb954e11464d6f2",
+    "operator_sha256": "6e53da6f4cd1b8c921c555328839f1125ce8765d667e2881f8678620c91ee953",
+    "guest_stdio_sha256": {
+      "authored-package.stdin": "da7f55b4db84a795e99595a70ea00e8202551083ec19c24c0b40800638ac1afd",
+      "guest.json": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest.stderr": "be8eaf9924829bd451dd9c6fc855ab26aa3693676d7f815eb5ccb54b147a6b2f"
+    },
+    "exit_code": 1,
+    "owned_job_empty": true,
+    "requested_process_cap_bytes": 268435456,
+    "requested_job_cap_bytes": 402653184,
+    "peak_process_bytes": 254296064,
+    "peak_job_bytes": 289505280,
+    "wall_seconds_including_cleanup": 9.047000000020489,
+    "disposition": "host WASI allocator failed to allocate 16 MiB"
+  },
+  "retry": {
+    "terminal_receipt_sha256": "4f1e2a66260a407af3b2a7d428ea04a4840027582c3b39c38196bec37b0ed432",
+    "operator_sha256": "a063dc871c93004e7d8fb99abf446ab7053f9e55de9c23f7c0863a040c66c8c3",
+    "guest_stdio_sha256": {
+      "authored-package.stdin": "da7f55b4db84a795e99595a70ea00e8202551083ec19c24c0b40800638ac1afd",
+      "guest.json": "547cf91a4d4ed8201eba48420968a3c9de13f78688fba0adb88b43d780e4a6c7",
+      "guest.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "exit_code": 0,
+    "owned_job_empty": true,
+    "requested_process_cap_bytes": 369098752,
+    "requested_job_cap_bytes": 402653184,
+    "peak_process_bytes": 353181696,
+    "peak_job_bytes": 387088384,
+    "wall_seconds_including_cleanup": 4.452999999979511
+  },
+  "guest_preopened_directories": 0,
+  "host_network_inherited": false,
+  "host_environment_inherited": false,
+  "pin_guest_memory_bytes": 134217728,
+  "guest_timeout_seconds": 8,
+  "guest_fuel_limit": 3900000000,
+  "authored_behavior_groups": {
+    "phase_1": {
+      "pass": 11,
+      "total": 11
+    },
+    "phase_2": {
+      "pass": 1,
+      "total": 1
+    }
+  },
+  "authored_test_discovery_counts": {
+    "phase_1": 2,
+    "phase_2": 2
+  },
+  "stale_revision_rejected": true,
+  "empty_test_suite_passed": false,
+  "guest_boundary_checks": {
+    "unmapped_root": "FileNotFoundError",
+    "unmapped_file": "FileNotFoundError",
+    "network": "OSError"
+  },
+  "native_model_requests": 0,
+  "graded_candidate_responses": 0,
+  "linux_namespace_exercised": false
+}

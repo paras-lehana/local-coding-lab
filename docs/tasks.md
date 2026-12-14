@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**14 December · advance the weighted queue from Bolt to LFM3.** Bolt 74B
+closed before load after 590 checks. Its 4.89 GiB RAM peak stayed below
+8.625 GiB. The LFM3 successor verified the exact terminal receipt and
+started admission for `original-3072` at 3.76 GiB available versus the
+5.25 GiB floor. The repaired Windows staging controls passed in the full
+611-test suite. [Verified handoff](../reports/2026-12-14-bolt74-vision-to-lfm3-release.json)
+· [Staging and isolation evidence](../reports/2026-12-14-sync-planner-wasi-package.md)
+
+**14 December · close the Windows sync-grading control.** The pinned WASI
+runtime passed both authored contract revisions with real package imports.
+The unchanged guest packet passed after raising its per-process cap within
+the original Job limit. The stale-policy and empty-test negatives behaved
+as intended. The native queue remained live.
+[Guest results and memory measurements](../reports/2026-12-14-sync-planner-wasi-package.md)
+
 **14 December · qualify API capture and the sync-planner grader.**
 The loopback controls preserve the saved first edit and verify the changed
 runtime read in phase two. A modified archived request, truncated streams

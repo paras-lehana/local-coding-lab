@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import stat
+import time
 from pathlib import Path, PurePosixPath
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
@@ -65,6 +66,23 @@ def prompt(phase: int) -> str:
     return pinned_file(FIXTURE, name, sha256).decode("utf-8")
 
 
+def publish_stage(staging: Path, workspace: Path) -> None:
+    """Allow a brief Windows lock to clear while preserving an existing target."""
+    waits = (0, 0.025, 0.05, 0.1, 0.2)
+    for attempt, delay in enumerate(waits, 1):
+        if delay:
+            time.sleep(delay)
+        if workspace.exists() or workspace.is_symlink():
+            raise FileExistsError(workspace)
+        try:
+            staging.rename(workspace)
+        except PermissionError as error:
+            if getattr(error, "winerror", None) not in (5, 32, 33) or attempt == len(waits):
+                raise
+        else:
+            return
+
+
 def stage(workspace: Path) -> dict:
     """Materialize only phase-one files in a fresh workspace."""
     manifest = fixture_manifest()
@@ -79,7 +97,7 @@ def stage(workspace: Path) -> dict:
             path = regular_workspace_path(staging, name)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(content)
-        staging.rename(workspace)
+        publish_stage(staging, workspace)
     return {"phase": 1, "files": manifest["workspace_files"]}
 
 
