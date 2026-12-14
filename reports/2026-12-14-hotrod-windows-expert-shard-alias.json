@@ -1,0 +1,156 @@
+{
+  "plan": {
+    "decision": "A same-inode alias retains the penalty if both of its runs exceed their paired bare reads by 25 percent and the other-file alias remains within 25 percent of bare.",
+    "prior_sha256": "0b3e0c69c71896c4052c43ef3d3aec7da073eef53ff67bf04710084e08d5139f",
+    "binary_sha256": "e50ff7203585f549c415140a1ef155c70893e614699744860024e9cb6820d17a",
+    "exact_windows_sha256": "91ad47aace71d90c0bd358400565f831f34be74faffd50a30a1587744f9fc000",
+    "native_hotrod_argv_sha256": "5932c068249fd7b344811fb37bef89c787952f87487043519dd5b9e10ef8fa30",
+    "same_alias_matches_original_file_identity": true,
+    "other_alias_is_a_different_inode": true,
+    "same_shard": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "same_existing_alias": "embd.bin",
+    "other_existing_alias": "extra.bin",
+    "order": [
+      "bare",
+      "same-original",
+      "same-alias",
+      "other-alias",
+      "other-alias",
+      "same-alias",
+      "same-original",
+      "bare"
+    ],
+    "app_cache_reset": false,
+    "generation_requests": 0
+  },
+  "plan_sha256": "d5a3f402ccbc30b083b5cd2201b330c89b674318af6a2856d352978dffce5055",
+  "result_sha256": "a5ad549889cca318b673f283c9a06a3b3fbaf3872246384cf04af7dcedb39a77",
+  "same_window_fingerprint": "6c415e5970f5cb01",
+  "arms": [
+    {
+      "mode": "bare",
+      "log_sha256": "c44cbd3f160446d44a37323756b89945da51ff06814929e4a2cda2e195d5b41d",
+      "measurement": {
+        "open_ms": 0.0897,
+        "read_ms": 6.9508,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "4d490bbc6cf97d229fce622d5454efc785a44ff8ad7f51bfc4bde6114a816e0b"
+    },
+    {
+      "mode": "same-original",
+      "log_sha256": "5da06846d8227b3610f938c0a3f4c6160f9be1810adf62cd28fb2f28fe6d2a0f",
+      "measurement": {
+        "open_ms": 0.0698,
+        "read_ms": 17.611,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "40bb12b5e979e1ded23dfda4cf7f4afb6147272533fd076d1a3033fe5423787d"
+    },
+    {
+      "mode": "same-alias",
+      "log_sha256": "750269b7bc02794990f2a8957cccb8810d332dabeca2199d2f08953fc66dccc0",
+      "measurement": {
+        "open_ms": 0.0618,
+        "read_ms": 17.2735,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "b87c49e18d8498423a50f9e49a62bdca6ec098f016643970cb64c291431714d8"
+    },
+    {
+      "mode": "other-alias",
+      "log_sha256": "99da03a54b4f5f85192ec7e3c6712bd7151f0d6841814e72102f1b8139790567",
+      "measurement": {
+        "open_ms": 0.049,
+        "read_ms": 6.8623,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "eb90ec37e270aedb645894709fc8497abc89812f88bf76b0d553dc17dcb07b1c"
+    },
+    {
+      "mode": "other-alias",
+      "log_sha256": "3f276d22d04874ff1f7345f3a2c03c31061052a7e7a35c1808040551be85d746",
+      "measurement": {
+        "open_ms": 0.0489,
+        "read_ms": 7.4929,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "a43e37166d0c3f39c6d43de520bf5bad1cd3d10fa639d19e1f6afa64614f19f3"
+    },
+    {
+      "mode": "same-alias",
+      "log_sha256": "bccabb5355ccd14ffa317fb8aaa085e6f33bf55492eccc8b0a69b521dcd40ee8",
+      "measurement": {
+        "open_ms": 0.0424,
+        "read_ms": 13.6201,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "d988636704e8e4a3315e42ed91ef807e37ee6f93ae77e439fe77a55bdfe908b2"
+    },
+    {
+      "mode": "same-original",
+      "log_sha256": "3b5678d5d345b5168ff879ec6d50402a0d6e407a3065c8929c1a3c075ea740c6",
+      "measurement": {
+        "open_ms": 0.0544,
+        "read_ms": 14.3466,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "1bbbb48f021e72bc9e443625f12bfaabae82410bd4f5436a253fe32bc4943948"
+    },
+    {
+      "mode": "bare",
+      "log_sha256": "1b440ec474c46bc2d32e4604088133bfa59d90282dc549f69f9e19fd85e68e44",
+      "measurement": {
+        "open_ms": 0.0525,
+        "read_ms": 5.8232,
+        "fingerprint": "6c415e5970f5cb01"
+      },
+      "owned_job_empty": true,
+      "receipt_sha256": "72e5f6708691d5f372f4a6ae9d6f8ac961e19683901a9466083291449b38bbb2"
+    }
+  ],
+  "paired_blocks": [
+    {
+      "read_ms": {
+        "bare": 6.9508,
+        "same-original": 17.611,
+        "same-alias": 17.2735,
+        "other-alias": 6.8623
+      },
+      "ratios": {
+        "same_alias_over_bare": 2.4851096276687574,
+        "same_original_over_bare": 2.5336651896184614,
+        "other_alias_over_bare": 0.9872676526442999,
+        "same_alias_over_other_alias": 2.517158970024627
+      },
+      "same_alias_threshold_passed": true,
+      "other_alias_within_threshold": true
+    },
+    {
+      "read_ms": {
+        "other-alias": 7.4929,
+        "same-alias": 13.6201,
+        "same-original": 14.3466,
+        "bare": 5.8232
+      },
+      "ratios": {
+        "same_alias_over_bare": 2.3389373540321476,
+        "same_original_over_bare": 2.4636969363923615,
+        "other_alias_over_bare": 1.2867323808215414,
+        "same_alias_over_other_alias": 1.8177341216351481
+      },
+      "same_alias_threshold_passed": true,
+      "other_alias_within_threshold": false
+    }
+  ],
+  "same_shard_alias_penalty_observed_in_both_blocks": true,
+  "prespecified_combined_decision_passed": false,
+  "native_generation_requests": 0
+}

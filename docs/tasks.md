@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**14 December · reproduce the Windows same-shard expert-read penalty.**
+All twelve measured jobs read 48 identical 512 KiB windows and matched
+an independent buffered fingerprint. Depth 48 took a median 13.82 ms
+with a same-file view versus 6.10 ms bare and 6.20 ms with a sibling
+view. Keep mapped and unbuffered expert routes as separate weighted
+controls. [Exact measurements](../reports/2026-12-14-hotrod-windows-expert-shard-overlap.md)
+
+**14 December · check the existing HotRod hardlinks.**
+The same-file alias retained the depth-48 slowdown at 2.49× and
+2.34× bare. The second different-file alias exceeded its 25% control
+tolerance, so the combined repeat criterion remains open. All
+eight Jobs matched the earlier byte fingerprint and closed empty.
+[Hardlink timings](../reports/2026-12-14-hotrod-windows-expert-shard-alias.json)
+
 **14 December · check mapped lookup order before disabling prefetch.**
 Demand-first stopped at 32 seconds with no complete logged phase.
 Prefetch then completed all three phases in 9.43 s. The following

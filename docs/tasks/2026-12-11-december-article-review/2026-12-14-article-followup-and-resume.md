@@ -2,6 +2,22 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · measure shared-shard expert-read interference.**
+An unlocked view of the lookup shard slowed the matched depth-48
+expert-window reads by 2.16–2.34× versus bare and sibling-shard
+controls. The first weighted lookup A/B keeps mapped experts fixed.
+Repeat with unbuffered experts as a separate configuration.
+[Native Windows I/O evidence](../../../reports/2026-12-14-hotrod-windows-expert-shard-overlap.md)
+The same-file pack hardlink also retained the slowdown in both
+orders. Its sibling control missed the tolerance in one order.
+[Exact alias controls](../../../reports/2026-12-14-hotrod-windows-expert-shard-alias.json)
+
+At 18:37 IST, HotRod's 94 admission samples had reached peaks of
+4.73 GiB available RAM and 6,840 MiB free VRAM. The first weighted
+profile requires 7 GiB and 7,000 MiB respectively. Windows reported
+4.56 GiB available RAM, including 4.54 GiB on the reclaimable standby
+list. Both the HotRod and LFM3 observers were still live.
+
 **Latest 14 December · HotRod takes the weighted slot.** Stock Qwen4
 closed its first admission window after 597 samples with a 4.914 GiB
 peak. HotRod began sampling after verifying that closure. LFM3's exact

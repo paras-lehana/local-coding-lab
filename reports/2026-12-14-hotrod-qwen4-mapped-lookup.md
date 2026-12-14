@@ -48,6 +48,11 @@ expert-read time, actual host and device memory, and exact saved-edit
 grades before changing the recommended setup.
 [Pinned runtime source](https://github.com/sangharshadhyeta/Strata-HotRod/blob/e7de63f2f414c92acfd33ae74932b7ee993a1b0d/src/program/generate.cpp#L10215-L10226)
 
+The separate expert-read witness reproduced a **2.16–2.34×** penalty
+at queue depth 48 when a view of the same shard was held open. A view
+of the sibling shard stayed close to the bare condition. Depth one
+showed no penalty in the observed runs. [Same-shard Windows controls](2026-12-14-hotrod-windows-expert-shard-overlap.md)
+
 The [reader witness](../experiments/strata/hotrod_qwen4_ple_stream.cpp)
 uses the production reader with the same pinned IQ4_NL table, chunks
 of 512 tokens and the recorded cold and edited vectors. With a verified

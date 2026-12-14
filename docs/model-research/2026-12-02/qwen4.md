@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · reproduce the shared-shard expert-read cost.** A
+4 KiB view of the Qwen4 lookup shard slowed its 48-wide unbuffered
+expert-read batch by 2.16–2.34×. A view of its sibling shard was
+within 2.1% of the corresponding bare runs. This verifies a Windows
+storage constraint for the planned lookup/expert placement matrix.
+[Exact windows and paired reads](../../../reports/2026-12-14-hotrod-windows-expert-shard-overlap.md)
+
 **14 December · compare mapped and direct lookup on varied history.**
 The same-build HotRod reader measured 129.45 s with direct lookup
 and 11.84 s with prefetched mapping across the three exact phases.

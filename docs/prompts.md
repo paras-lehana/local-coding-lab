@@ -9507,3 +9507,26 @@ across all three phases and its demand successor took 5.27 s.
 All owned Jobs closed empty. Reused the normal Windows prefetch
 setting as the candidate for a full-model A/B.
 [Order comparison](../reports/2026-12-14-hotrod-qwen4-mapped-order-check.json)
+
+
+## 2026-12-14 — Measure shared-shard interference in Windows expert reads
+
+While the weighted observers waited, compiled a bounded Windows
+witness using HotRod's unbuffered and overlapped read flags. A
+buffered reference and twelve measured jobs covered the same 48
+windows. Queue depth 48 took a median 13.82 ms with a view of
+the same shard versus 6.10 ms bare and 6.20 ms with a sibling
+view. Two reverse-order blocks exceeded the 25% threshold.
+Preserved mapped experts for the first full-model lookup test.
+[Exact offsets and receipts](../reports/2026-12-14-hotrod-windows-expert-shard-overlap.md)
+
+
+## 2026-12-14 — Test the actual NTFS aliases in the same expert read path
+
+Reused the existing pack hardlinks, exact 48 windows and native
+binary. The same-file alias took 2.49× and 2.34× bare across two
+orders. The different-file alias's second control was 28.7% above
+bare, missing the 25% combined criterion. No model files or links
+were modified. Every Job reproduced the same byte fingerprint and
+closed cleanly. A weighted side-by-side is still needed.
+[Alias evidence](../reports/2026-12-14-hotrod-windows-expert-shard-alias.json)
