@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · measure HotRod's cache with full instruction prompts.**
+The 1,044-token inline and 1,676-token tool-return vectors plus the
+original control produced **67,190,784** values matching ggml. At
+131,072 cached rows, both exact repeats submitted zero reads and
+each edited repeat submitted 40. The native slot remained with LFM3.
+[Counters, memory and decision](../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md#six-file-instruction-prompts)
+
 **14 December · verify Swift Qwen4 in the compiled CPU loader.** The
 header-only Swift trunk rejected a missing split. With the exact
 installed IQ4_NL lookup alias, the same loader registered **912** tensor

@@ -72,3 +72,40 @@ Keep depth 64 for the first native run, then compare depths on full
 instruction prefill. Include a cache between 512 and 131,072 if the
 longer workload shows memory pressure. This Job passed in **7.859 s**
 with **198.42 MiB** peak commit, and generated no model tokens.
+
+## Six-file instruction prompts
+
+The same production reader gathered the exact pinned Qwen4 tokens for
+two presentations of six files. The inline form had **1,044 tokens**.
+The numbered tool-return form had **1,676**. It ran the original
+28-token control again, and all **67,190,784** values across 30
+gathers matched independent ggml decoding.
+[Pinned input vectors](2026-12-12-six-file-token-cost-and-repeat-control.json)
+· [Exact lookup measurements](2026-12-14-hotrod-qwen4-instruction-ple-cache.json)
+
+| Row capacity | Inline repeat | Inline edit | Numbered repeat | Numbered edit |
+|---:|---:|---:|---:|---:|
+| 0 | 13,006 | 13,006 | 16,703 | 16,703 |
+| 8,192 | 4,960 | 4,984 | 8,560 | 8,587 |
+| 32,768 | 47 | 87 | 187 | 226 |
+| 131,072 | 0 | 40 | 0 | 40 |
+
+The counts are new direct read submissions, with all four capacities at
+depth 64. Each exact repeat used the same tokens, and one changed token
+altered 40 row positions in each prompt. At 131,072 rows the repeats
+took **2.94 ms** and **4.54 ms**, and the edits took **7.08 ms** and
+**7.53 ms**. The first passes still took **1.37 s** and **1.72 s**.
+
+Keep **131,072** for the first native HotRod comparison. Its row
+payload, keys and replacement counters use about **9.52 MiB** on the
+host, compared with **2.38 MiB** at 32,768, before reader queues and
+output buffers. The eight-way cache can evict individual sets even
+when total occupancy is below capacity. Full model prefill and actual
+SSD device reads require separate measurements. The witnesses ran
+CPU-only while LFM3 retained its admission slot.
+[Pinned row-cache implementation](https://github.com/sangharshadhyeta/Strata-HotRod/blob/e7de63f2f414c92acfd33ae74932b7ee993a1b0d/src/ngram/ple_reader.cpp#L35-L74)
+
+The [witness](../experiments/strata/hotrod_qwen4_ple_check.cpp) accepts
+a verified comma-separated token file plus `--prefill` for the
+128–2,048-token diagnostic. It compares direct table gathers before
+and after a middle-token edit, with no language-model decode.

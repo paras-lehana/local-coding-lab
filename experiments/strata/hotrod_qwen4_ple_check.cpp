@@ -10,6 +10,7 @@
 #include <fstream>
 #include <iostream>
 #include <iterator>
+#include <span>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -47,14 +48,18 @@ PleConsts read_constants(const strata::GgufFile& metadata, uint64_t rows) {
     return constants;
 }
 
-std::vector<int32_t> prompt_tokens(std::istream& input) {
+std::vector<int32_t> prompt_tokens(std::istream& input, bool instruction_prompt) {
     std::vector<int32_t> tokens;
     std::string field;
     while (std::getline(input, field, ',')) {
-        tokens.push_back(static_cast<int32_t>(std::stoi(field)));
+        const int token = std::stoi(field);
+        if (token < 0 || token >= 248320 || tokens.size() == 2048) {
+            throw std::runtime_error("token ID or prompt length outside the Qwen4 witness bounds");
+        }
+        tokens.push_back(static_cast<int32_t>(token));
     }
-    if (tokens.size() != 28) {
-        throw std::runtime_error("expected the frozen 28-token prompt");
+    if (instruction_prompt ? tokens.size() < 128 : tokens.size() != 28) {
+        throw std::runtime_error("unexpected prompt length for the selected witness");
     }
     return tokens;
 }
@@ -133,9 +138,8 @@ void compare(const std::string& shard, const char* first, const char* second,
 
 void tune(const std::string& shard, const std::vector<uint32_t>& rows,
           const std::vector<float>& expected, const std::vector<uint32_t>& changed_rows,
-          const std::vector<float>& changed_expected) {
-    constexpr std::array depths{64, 256, 16};
-    constexpr std::array cache_sizes{131072, 0, 512, 128};
+          const std::vector<float>& changed_expected, std::span<const int> depths,
+          std::span<const int> cache_sizes) {
     for (const int depth : depths) {
         for (const int cache_size : cache_sizes) {
             PleIoOptions options;
@@ -157,10 +161,12 @@ void tune(const std::string& shard, const std::vector<uint32_t>& rows,
 }  // namespace
 
 int main(int argc, char** argv) {
-    if (argc != 3 && (argc != 4 || std::string(argv[3]) != "--tune")) {
-        std::cerr << "usage: hotrod_qwen4_ple_check FIRST_GGUF_SHARD TOKENS_FILE [--tune]\n";
+    const std::string mode = argc == 4 ? argv[3] : "";
+    if (argc != 3 && (argc != 4 || (mode != "--tune" && mode != "--prefill"))) {
+        std::cerr << "usage: hotrod_qwen4_ple_check FIRST_GGUF_SHARD TOKENS_FILE [--tune|--prefill]\n";
         return 2;
     }
+    const bool instruction_prompt = mode == "--prefill";
     try {
         const auto model = strata::GgufModel::open(argv[1]);
         size_t shard = 0;
@@ -173,13 +179,19 @@ int main(int argc, char** argv) {
         const auto base = model.shard(shard).data_start() + tensor->offset;
         const auto count = tensor->shape[1];
         std::ifstream prompt(argv[2]);
-        auto tokens = prompt_tokens(prompt);
+        auto tokens = prompt_tokens(prompt, instruction_prompt);
         const auto constants = read_constants(model.meta(), count);
         const auto rows = prompt_rows(tokens, constants);
         const auto expected = ggml_reference(path, base, rows, 128);
         std::cout << "table shard=" << shard + 1 << " offset=" << base << " rows=" << count << '\n';
         if (argc == 4) {
-            tokens[16] = tokens[17];
+            const size_t middle = instruction_prompt ? tokens.size() / 2 : 16;
+            const auto replacement = std::find_if(tokens.begin() + middle + 1, tokens.end(),
+                                                  [&](int32_t token) { return token != tokens[middle]; });
+            if (replacement == tokens.end()) {
+                throw std::runtime_error("missing distinct replacement token");
+            }
+            tokens[middle] = *replacement;
             const auto changed_rows = prompt_rows(tokens, constants);
             size_t different = 0;
             for (size_t i = 0; i < rows.size(); ++i) {
@@ -188,8 +200,17 @@ int main(int argc, char** argv) {
             if (different == 0) {
                 throw std::runtime_error("the middle-token replacement changed no lookup rows");
             }
-            std::cout << "middle-edit token_index=16 changed_rows=" << different << '\n';
-            tune(path, rows, expected, changed_rows, ggml_reference(path, base, changed_rows, 128));
+            std::cout << "middle-edit token_index=" << middle << " changed_rows=" << different << '\n';
+            const auto edited = ggml_reference(path, base, changed_rows, 128);
+            if (instruction_prompt) {
+                constexpr std::array depths{64};
+                constexpr std::array cache_sizes{0, 8192, 32768, 131072};
+                tune(path, rows, expected, changed_rows, edited, depths, cache_sizes);
+            } else {
+                constexpr std::array depths{64, 256, 16};
+                constexpr std::array cache_sizes{131072, 0, 512, 128};
+                tune(path, rows, expected, changed_rows, edited, depths, cache_sizes);
+            }
             return 0;
         }
         PleIoOptions options;

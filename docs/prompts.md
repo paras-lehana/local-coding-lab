@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**14 December · test HotRod lookup reuse on real instruction lengths.**
+
+#### A. Business summary
+
+A larger Qwen4 lookup cache handled repeats and a changed token with
+fewer reads on two full six-file prompts. Keep the planned larger
+setting for the first model benchmark.
+
+#### B. Technical summary
+
+Reused the installed HotRod reader, two exact Qwen4 token vectors, and
+the original 28-token control. Verified 67,190,784 values against ggml
+over 30 gathers. Compared four row capacities at depth 64, keeping
+input and edit fixed within each file-delivery format.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Full six-file lookup length | Measured | 1,044 and 1,676 input tokens |
+| Repeat and changed token | Measured | 0 and 40 new reads at 131,072 cache rows |
+| LFM3 native reservation | Live below the load floor | Verified owner and fresh retained samples |
+| Full HotRod and editor trials | Pending | The CPU table witness generated no model tokens |
+
+#### D. Additional findings
+
+The 32,768-row cache missed on both repeats despite apparent spare
+capacity. The implementation replaces entries within eight-way sets.
+The planned cache's payload and indexing use about 9.52 MiB host memory.
+
+#### E. Pending items
+
+Run the admitted HotRod request and matched source/changed-rule model
+trials. Keep lookup timing apart from complete model prefill.
+
+#### F. Agent suggestions
+
+Use depth 64 and 131,072 rows for the first native result. Compare a
+lower row count only under measured host pressure at the same proof inputs.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Qwen4 instruction lookup
+
+- The planned HotRod cache eliminated repeat reads on both six-file prompts.
+- Real model prefill and generated answers remain in the native queue.
+```
+
 **14 December · qualify the Swift Qwen4 fixed-table loader.**
 
 #### A. Business summary

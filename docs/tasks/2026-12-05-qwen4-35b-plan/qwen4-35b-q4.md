@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · compare HotRod lookup cache sizes on the six-file prompts.**
+The 131,072-row cache submitted zero new reads for either exact repeat
+and 40 per middle edit. The 32,768-row control submitted 47 and 187
+new reads on the two exact repeats. The larger row cache uses about
+9.52 MiB before reader buffers. Keep it for the first native trial.
+[Exact six-file lookup comparison](../../../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md#six-file-instruction-prompts)
+
 **14 December · verify Swift Q4 with the installed stock lookup.** The
 compiled Windows CPU loader accepted the exact Swift Q4_K_M directory
 with the NTFS alias to the existing lookup. It registered **912** tensor
