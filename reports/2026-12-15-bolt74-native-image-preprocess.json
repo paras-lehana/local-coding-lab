@@ -1,0 +1,174 @@
+{
+  "scope": "Exact Windows MTMD PNG decoding, resize and normalization using installed Bolt Q8_0 GGUF metadata.",
+  "profile": {
+    "source_sha256": "5cbde9ff5e344c944f3d96e7e77a2950975421152d9446735a89bab2e81b1dd2",
+    "upstream_image_source_sha256": "17b0814d3ea5e8826ec85c94852ff31d47902ddc3862083938ef2f4531df4141",
+    "stb_source_sha256": "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020",
+    "ggml_imp_sha256": "00061d5da8fc473529fc12e66eeefb9b0582e0f097d3bc2a7d18a07151fcf86f",
+    "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+    "projector_sha256_from_install": "f0543497720ecce0ef9b01a7d6d92a1133f6e9077c533423e7d67fe7743ec544",
+    "canvas_png_sha256": "571707a61bce0224016ed6338d2ad1286fbb1f51568616366d4d92e7fbaee941",
+    "canvas_request_sha256": "b45b4a6e0238cbc168039104528ee97bef83a4111b8751455372d0043870d6b5",
+    "diagnostics_png_sha256": "3bd8d19d564deca65f20cf45a4593344cdbd2a3c4f923ced3ebb3c5ef0eecd29",
+    "diagnostics_request_sha256": "d9faf6553487f431313cfcf2a05ae85223969622d0935327a67c17ab94a83fff"
+  },
+  "outcome": "preprocessed",
+  "stage_receipts": {
+    "compile-witness": {
+      "sha256": "f079d1be367208353bb3e81d5dc378f0e15fead130c242ccb68d27a896b7c784",
+      "exit": 0,
+      "peak_job_bytes": 117129216
+    },
+    "compile-upstream": {
+      "sha256": "31bc1b3aa9b2b9aa6cfe32fc897aa07611a0de737285fe22dc7e57e09295e11d",
+      "exit": 0,
+      "peak_job_bytes": 120094720
+    },
+    "link": {
+      "sha256": "458e455b31dbdf4417c077c6e978ed8da36817c5d36a43adc2be387130a68b1f",
+      "exit": 0,
+      "peak_job_bytes": 14163968
+    },
+    "native": {
+      "sha256": "13184aaeab7713bf8e7dcab36cb54d8f2769f8ae5bdd2b6407af53a372f0ada3",
+      "exit": 0,
+      "peak_job_bytes": 47394816
+    }
+  },
+  "rows": [
+    {
+      "case": "canvas-replacement",
+      "actual_input_width": 390,
+      "actual_input_height": 844,
+      "requested_max_image_tokens": -1,
+      "effective_max_image_tokens": 2116,
+      "resized_width": 384,
+      "resized_height": 832,
+      "merged_grid_positions": 312,
+      "normalized_rgb_values": 958464
+    },
+    {
+      "case": "diagnostics",
+      "actual_input_width": 1360,
+      "actual_input_height": 670,
+      "requested_max_image_tokens": -1,
+      "effective_max_image_tokens": 2116,
+      "resized_width": 1376,
+      "resized_height": 672,
+      "merged_grid_positions": 903,
+      "normalized_rgb_values": 2774016
+    },
+    {
+      "case": "tiled-canvas",
+      "actual_input_width": 1824,
+      "actual_input_height": 1248,
+      "requested_max_image_tokens": -1,
+      "effective_max_image_tokens": 2116,
+      "resized_width": 1760,
+      "resized_height": 1216,
+      "merged_grid_positions": 2090,
+      "normalized_rgb_values": 6420480
+    },
+    {
+      "case": "canvas-replacement",
+      "actual_input_width": 390,
+      "actual_input_height": 844,
+      "requested_max_image_tokens": 1024,
+      "effective_max_image_tokens": 3328,
+      "resized_width": 384,
+      "resized_height": 832,
+      "merged_grid_positions": 312,
+      "normalized_rgb_values": 958464
+    },
+    {
+      "case": "diagnostics",
+      "actual_input_width": 1360,
+      "actual_input_height": 670,
+      "requested_max_image_tokens": 1024,
+      "effective_max_image_tokens": 3328,
+      "resized_width": 1376,
+      "resized_height": 672,
+      "merged_grid_positions": 903,
+      "normalized_rgb_values": 2774016
+    },
+    {
+      "case": "tiled-canvas",
+      "actual_input_width": 1824,
+      "actual_input_height": 1248,
+      "requested_max_image_tokens": 1024,
+      "effective_max_image_tokens": 3328,
+      "resized_width": 1824,
+      "resized_height": 1248,
+      "merged_grid_positions": 2223,
+      "normalized_rgb_values": 6829056
+    }
+  ],
+  "executable_sha256": "a951f159a246587965ca9d8be2865961875cd5d4d26c6881748496d6fe350f4f",
+  "native_log_sha256": "c070663f49e58fe5b5827f7cad0a08fc5cf208bf9ebf8847263b93338848cd18",
+  "native_encoder_requests": 0,
+  "native_wall_seconds_including_cleanup": 0.2970000000204891,
+  "native_weight_tensors_loaded": 0,
+  "native_generation_requests": 0,
+  "next_q4": {
+    "state": "registered-after-bolt-image",
+    "plan_sha256": "a351a73ae70bad352b3420f180944af89dff7164cd7343e7542ae6f0aec17c9e",
+    "original_q4_plan_sha256": "496b698614bba9cc82093db9899140ebf76de00b23e02ce28c2f5c582010e6b3",
+    "case_deadline_seconds": 90,
+    "requires_confirmed_predecessor_exit": true
+  },
+  "safe_ram_checks": {
+    "q4_waiting_controller": {
+      "plan_sha256": "a351a73ae70bad352b3420f180944af89dff7164cd7343e7542ae6f0aec17c9e",
+      "ticket_sha256": "ab5de79efa6077999b9a86e872a0ff651a0faaa18796de957cb5185e79f60785",
+      "before": {
+        "host_available_bytes": 4359360512,
+        "observer_resident_bytes": 41914368,
+        "observer_private_commit_bytes": 30556160
+      },
+      "after": [
+        {
+          "host_available_bytes": 4359364608,
+          "observer_resident_bytes": 0,
+          "observer_private_commit_bytes": 30556160,
+          "seconds": 0.0
+        },
+        {
+          "host_available_bytes": 4339089408,
+          "observer_resident_bytes": 0,
+          "observer_private_commit_bytes": 30556160,
+          "seconds": 0.296
+        },
+        {
+          "host_available_bytes": 4360974336,
+          "observer_resident_bytes": 0,
+          "observer_private_commit_bytes": 30556160,
+          "seconds": 1.015
+        },
+        {
+          "host_available_bytes": 4506005504,
+          "observer_resident_bytes": 1130496,
+          "observer_private_commit_bytes": 30556160,
+          "seconds": 4.0
+        },
+        {
+          "host_available_bytes": 4577849344,
+          "observer_resident_bytes": 1130496,
+          "observer_private_commit_bytes": 30556160,
+          "seconds": 9.0
+        }
+      ],
+      "trim_calls": 1,
+      "closed_processes": 0,
+      "controller_still_waiting": true,
+      "raw_receipt_sha256": "d722751be152a38a88ae03a6284eadb34a9c44eadcf335e01f1cf273a9fbb2e8"
+    },
+    "bolt_encoder_observer": {
+      "outcome": "near-gate-window-missed",
+      "checks": 399,
+      "trims": 0,
+      "peak_host_bytes": 4765569024,
+      "queue_plan_sha256": "ba5d2e5279a1292b1dab526aa47d34c28fb06a5516a9530181338fcfb1626e80",
+      "raw_receipt_sha256": "21abea4dccd42c5cb1095ad886060e7680a25966517a6d56e2e0c991f0215414"
+    }
+  }
+}

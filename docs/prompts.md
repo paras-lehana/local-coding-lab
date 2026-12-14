@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · test Bolt's image resize while waiting for encoder RAM.**
+Replayed both frozen PNGs and a tiled version at both flag settings with
+the exact native image preprocessor. Added a serial Qwen3 Q4 follow-up
+under its established resource profile.
+[Windows evidence](../reports/2026-12-15-bolt74-native-image-preprocess.md)
+
 **15 December · verify the generated event code in the isolated guest.**
 Reviewed the exact Qwen3 Q8 reply, preserved the function inside its fence,
 and ran the existing twelve-group checker. Kept syntax, source delivery,

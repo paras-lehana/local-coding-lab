@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**15 December · verify both frozen images in the native preprocessor.**
+Actual pixel resize and normalization reproduced **312** canvas positions
+and **903** diagnostics positions. A larger tiled canvas used **2,090** by
+default and **2,223** when explicitly passed 1,024. Keep the default for
+the queued projector embedding pass.
+[Six native image results](../../../reports/2026-12-15-bolt74-native-image-preprocess.md)
+
 **15 December · prepare the CPU projector-only image check.** The pinned
 Windows image probe compiled, linked and verified 23 runtime exports. The
 higher-cap fit retry collected 107 samples and stayed 35.8 MiB below its

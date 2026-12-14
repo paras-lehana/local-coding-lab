@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**15 December · run Bolt's exact screenshot preprocessor.**
+Verified the 312- and 903-position frozen images in the pinned native
+resizer. The tiled canvas used 2,090 positions by default and 2,223 with
+explicit 1,024. Canvas image encoding still has the active slot. The
+matched Qwen3 Q4 event run waits behind it. A trim reduced the sleeping
+Q4 observer's resident memory by 38.89 MiB with identical private commit.
+[Six native resize results](../reports/2026-12-15-bolt74-native-image-preprocess.md)
+
 **15 December · grade the first native event reconciliation reply.**
 HotRod and the borrowed Q8 observer closed with zero launches. Standalone
 Qwen3 0.6B Q8 then finished the exact event prompt in 23.984 seconds.

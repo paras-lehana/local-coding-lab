@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · verify Bolt's native image resize and queue the next model.**
+Native preprocessing reproduced 312 and 903 merged positions for the frozen
+screenshots. The default used 2,090 positions for the larger tiled input
+against 2,223 with explicit 1,024. The actual projector encoder retains the
+current slot. The Qwen3 Q4 event trial verifies the encoder's process and
+Job closure before observing its unchanged RAM and commit requirements.
+[Preprocessing receipt and queue](../../../reports/2026-12-15-bolt74-native-image-preprocess.md)
+
 **15 December · close the HotRod direct window and grade Qwen3 Q8.**
 The direct arm stopped with zero requests. Both prior observers exited.
 The standalone CPU Q8 job took the next qualifying window and scored 1/12

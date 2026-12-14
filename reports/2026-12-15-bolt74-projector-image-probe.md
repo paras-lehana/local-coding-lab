@@ -39,3 +39,7 @@ CPU compute entry. Treat that zero as an unmeasured compute cost for the
 custom setting. The corrected fit results establish byte estimates and
 the discrepancy in effective limits. The separate encoder Job is queued
 to measure a real forward pass.
+
+The pinned image preprocessor later reproduced both estimated grids on the
+frozen PNGs. A larger tiled input demonstrated that the explicit flag also
+increases the positions used for actual pixels. [Native image resize](2026-12-15-bolt74-native-image-preprocess.md)
