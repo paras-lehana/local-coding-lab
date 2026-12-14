@@ -1,5 +1,9 @@
 # Qwen3 0.6B Q4 matches the frozen event input
 
+**Follow-up.** This Q4 window ended with zero requests. The serial standalone
+Q8 profile later produced a complete reply and scored 1/12 on the exact
+event task. [Q8 comparison and handoff](2026-12-15-qwen3-q8-event-result.md)
+
 The installed Q4_K_M file rendered the same event-reconciliation prompt as
 Q8_0 and produced the same **341 token IDs** in the native CPU tokenizer.
 Both vocabulary jobs used llama.cpp b11838. The Q4 file's SHA-256 matched

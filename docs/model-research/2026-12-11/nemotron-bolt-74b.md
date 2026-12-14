@@ -1,5 +1,16 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**15 December · prepare the CPU projector-only image check.** The pinned
+Windows image probe compiled, linked and verified 23 runtime exports. The
+higher-cap fit retry collected 107 samples and stayed 35.8 MiB below its
+12 GiB available-commit floor. A later fit call used 1.38 GiB of peak Job
+commit before the helper rejected the host-only buffer's null device key.
+The corrected helper measured a **1,211.69 MiB** default reservation.
+The native engine reported **2,116** default and **3,328** for explicit
+1,024. Start the queued canvas encode with the default. The 74B screenshot
+answers and grades remain open.
+[Build and admission evidence](../../../reports/2026-12-15-bolt74-projector-image-probe.md)
+
 **14 December · install and qualify sampled Q8_0 projector rows.**
 AtomicChat's pinned projector saves about 731 MiB versus NVIDIA
 BF16/F32. The installed file passed full verification. Six real

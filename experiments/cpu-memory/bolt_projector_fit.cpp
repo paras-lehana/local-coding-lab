@@ -68,17 +68,27 @@ int main(int argc, const char * argv[]) {
             if (memory.backend_mem_usage.empty() || memory.image_max_tokens <= 0) {
                 throw std::runtime_error("The projector did not produce a fit estimate");
             }
-            size_t bytes = 0;
+            size_t cpu_reservation = 0;
+            size_t host_reservation = 0;
+            size_t cpu_devices = 0;
             for (const auto & [device, reservation] : memory.backend_mem_usage) {
-                if (!device || device_type(device) != GGML_BACKEND_DEVICE_TYPE_CPU) {
+                // The pinned ggml CPU buffer type has a null device pointer.
+                if (!device) {
+                    host_reservation += reservation;
+                    continue;
+                }
+                if (device_type(device) != GGML_BACKEND_DEVICE_TYPE_CPU) {
                     throw std::runtime_error("The projector reported a non-CPU reservation");
                 }
-                bytes += reservation;
+                cpu_reservation += reservation;
+                ++cpu_devices;
             }
             std::cout << "{\"requested_max_image_tokens\":" << image_limit
                       << ",\"effective_max_image_tokens\":" << memory.image_max_tokens
-                      << ",\"vision_reservation_bytes\":" << bytes
-                      << ",\"cpu_devices\":" << memory.backend_mem_usage.size()
+                      << ",\"vision_reservation_bytes\":" << cpu_reservation + host_reservation
+                      << ",\"explicit_cpu_reservation_bytes\":" << cpu_reservation
+                      << ",\"host_reservation_without_device_bytes\":" << host_reservation
+                      << ",\"cpu_devices\":" << cpu_devices
                       << ",\"uses_non_causal_attention\":"
                       << (memory.use_non_causal ? "true" : "false") << "}\n";
         }

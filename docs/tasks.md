@@ -1,5 +1,18 @@
 # Task log — Local Coding Lab
 
+**15 December · grade the first native event reconciliation reply.**
+HotRod and the borrowed Q8 observer closed with zero launches. Standalone
+Qwen3 0.6B Q8 then finished the exact event prompt in 23.984 seconds.
+The isolated grade was 1/12. Native and grading Jobs both closed.
+[Settings and failure analysis](../reports/2026-12-15-qwen3-q8-event-result.md)
+
+**15 December · verify the Bolt 74B image probe.** Rebuilt against the
+pinned Windows CPU runtime. Separate compiler and linker Jobs produced
+the executable and all 23 DLL exports matched. The higher-cap fit request
+initially deferred after 107 samples. A later retry fixed the null host
+device accounting and measured a 1,211.69 MiB default reservation. The
+canvas encoder awaits admission. [Build and fit evidence](../reports/2026-12-15-bolt74-projector-image-probe.md)
+
 **15 December · compare archived JavaScript settings merges across calls.**
 All 37 exact archived replies have observations on the six post-review
 checks. Thirty-two have complete scores. Qwen4 Q4 was the only 6/6 reply.

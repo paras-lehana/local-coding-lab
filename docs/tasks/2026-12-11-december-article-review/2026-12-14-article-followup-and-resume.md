@@ -1,5 +1,21 @@
 # December article follow-up and experiment cursor
 
+**15 December · close the HotRod direct window and grade Qwen3 Q8.**
+The direct arm stopped with zero requests. Both prior observers exited.
+The standalone CPU Q8 job took the next qualifying window and scored 1/12
+on the 341-token event prompt after a complete reply. Keep the matched Q4
+score open. The later Bolt 74B projector operations use the new idle window.
+[Native event result](../../../reports/2026-12-15-qwen3-q8-event-result.md)
+
+**15 December · build the Bolt 74B projector-only image probe.**
+The pinned CPU DLL interface passed the export check. The enlarged fit
+probe initially missed its commit window. The corrected fit later reported
+**1,211.69 MiB** for the default limit. The frozen 390 × 844 canvas under
+that default now waits on **4.6 GiB physical RAM / 12 GiB commit**. Measure
+actual positions, boundary markers and finite output before the larger
+screenshot or the joint 74B deployment.
+[Build and capacity evidence](../../../reports/2026-12-15-bolt74-projector-image-probe.md)
+
 **15 December · compare ordinary JavaScript settings across repeated merges.**
 Qwen4 Q4 was the only perfect reply among 37 exact archived deployments.
 The QuickJS replay also identified repeated recursive work at overlapping

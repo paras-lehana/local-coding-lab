@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**15 December · add the standalone Qwen3 0.6B Q8_0 event case.** One
+complete native result is recorded separately from the sealed ledger below.
+Thinking off, 2K context, CPU mmap and q8_0 KV produced valid fenced Python
+in 23.984 seconds. The isolated WASI checker measured 1/12 behavior groups
+and recorded eleven errors. The matched Q4 group awaits a generated answer.
+[Exact settings, score and hashes](../reports/2026-12-15-qwen3-q8-event-result.md)
+
 **14 December · add two matched Qwen3 Indic settings.** The current ledger
 has **2,404 sealed attempts across 1,904 configurations**, retaining all
 2,402 previous seals. JSON object mode yielded five valid objects and

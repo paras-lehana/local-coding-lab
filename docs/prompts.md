@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**15 December · verify the generated event code in the isolated guest.**
+Reviewed the exact Qwen3 Q8 reply, preserved the function inside its fence,
+and ran the existing twelve-group checker. Kept syntax, source delivery,
+behavior and timing separate in the report. [Result](../reports/2026-12-15-qwen3-q8-event-result.md)
+
+**15 December · advance the vision checklist while the native queue waits.**
+Used the smaller frozen screenshot and vocabulary-only artifact to build a
+probe for real image positions and embeddings. Preserved the original fit
+and full-model admission thresholds. [Bolt 74B probe](../reports/2026-12-15-bolt74-projector-image-probe.md)
+
 **15 December · use the native wait for a broader real-code comparison.**
 Kept Q4 and HotRod in their serial windows. Used exact saved merge answers
 to test reapplication, Unicode keys, mutable aliases and depth. Preserved
