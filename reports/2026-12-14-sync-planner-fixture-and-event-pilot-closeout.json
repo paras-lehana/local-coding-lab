@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-14",
+  "fixture_id": "sync-planner-v1",
+  "fixture_manifest_sha256": "59f2b7038a7b3ea850dc2d735510fd0c3eab6dbfcdff959a06ae2b7926daf1ad",
+  "behavior_grader_sha256": "a7c54055e6ab3837f8df77771ea05793315cc4e6b9fde677b8638a01c4538ebc",
+  "source_grader_sha256": "869d20a7f5d64db119ea057a91cb2ec76d52333b8b87098a3dbd4ffeefd16fb7",
+  "staging_helper_sha256": "90335a4872d6baa10cbfcffd87b60e42864e21328352d9c5d705437fcb21ed2e",
+  "linux_sandbox_adapter_sha256": "888267fd41df6e95684998ae82d700531d073199f18427f59f5fc315be7df5ef",
+  "authored_control_suite_sha256": "e7d8842330358e2649758828179e605e07d9f840ccaacf3069d1a8c9fd72d358",
+  "wasi_authored_receipt_sha256": "0fbc9576a8f657bdab6ba074821160f03eba5d7fb08a4b32199c626b97134828",
+  "wasi_run_receipt_sha256": "b758b12cd4a000d984faecb3a659730ba22c7afff79e4545ed60993492f71bcf",
+  "wasi_wall_seconds": 3.734,
+  "wasi_boundary_checks": {
+    "host_directory": "FileNotFoundError",
+    "host_file": "FileNotFoundError",
+    "network_socket": "OSError"
+  },
+  "authored_behavior_groups_by_phase": {
+    "1": 11,
+    "2": 1
+  },
+  "starter_failed_group_count": 9,
+  "staging_and_wire_proof_sha256": "565d3b20a1ae897429b4d848ce37b88daf73a70d8e409c39b8a54ffc09f3dcff",
+  "phase_source_citation_pairs": {
+    "phase_1": 8,
+    "phase_2": 8
+  },
+  "runtime_worker_slots": [
+    2,
+    4
+  ],
+  "late_runtime_range_start": 17,
+  "missing_source": "docs/deployment.md",
+  "candidate_source_edit_preserved": true,
+  "stale_runtime_control_rejected": true,
+  "two_phase_model_requests": 0,
+  "model_behavior_score": null,
+  "event_pilot_closeout": {
+    "outcome": "capacity-or-priority-deferred",
+    "native_requests": 0,
+    "samples": 250,
+    "eligible_samples": 0,
+    "peak_available_ram_bytes": 4639059968,
+    "unchanged_native_floor_gib": 4.25,
+    "startup_observation_gib": 4.4375,
+    "terminal_sha256": "95dfe6fb76f4ac36ff52725e7323c0eef11325dce164c7aeb71916d1b29af7f5",
+    "sample_stream_sha256": "2bba7174198035b13adb20bb7acd8111db38cccaf0525bb55f8479268729b670"
+  }
+}

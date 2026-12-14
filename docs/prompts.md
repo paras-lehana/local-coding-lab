@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · advance the phased source benchmark during admission waits.**
+The owner asked to continue the full plan. The original and revised sync
+workspaces now have frozen prompts, independent behavior groups and an
+auditable transition. The earlier event pilot reached its RAM timeout.
+[Measured closeout and authored controls](../reports/2026-12-14-sync-planner-fixture-and-event-pilot-closeout.json)
+
 **14 December · complete the next held-out fixture during RAM admission waits.**
 The owner asked to keep working through the plan. The versioned-event task
 now has a frozen model prompt, twelve behavior groups, and verified WASI

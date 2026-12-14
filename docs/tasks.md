@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · close the event pilot and qualify the two-phase planner.**
+The event pilot issued zero requests in 250 samples. The new sync planner
+fixture stages two pinned contract revisions and preserves model edits
+between turns. Authored controls pass all twelve behavior groups and expose
+wrong revision behavior, stale citations and fabricated read or test claims.
+[Fixture evidence and admission closeout](../reports/2026-12-14-sync-planner-fixture-and-event-pilot-closeout.json)
+
 **14 December · implement the planned held-out event reconciliation task.**
 The reference passes 12/12 groups. Both host and WASI checks catch five
 deliberate defects, including last-write-wins and permanent tombstones.

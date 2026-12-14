@@ -37,6 +37,11 @@ file. The process namespace is isolated; the host network namespace is not
 shared. Only the system runtime and selected source files are bound read-only.
 The candidate cannot see the rest of your checkout, Windows drives or home.
 
+The [two-phase synchronization fixture](../benchmarks/checks/sync-planner-v1/README.md)
+uses a separate `scripts.run_sync_planner_isolated` entry point with the same
+namespace and process limits. It mounts the two reviewed source modules and
+the two test scripts. Score each phase from its own saved implementation.
+
 Each process has a 20-second wall limit, 10-second CPU limit, 512 MiB address
 space, capped descriptors/processes and 1 MiB per captured output file. Review
 the saved return codes and unittest output; a generated test can fail while

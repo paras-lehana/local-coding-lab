@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · close event admission and freeze the two-phase planner.**
+The compact event pilot closed at 250 samples with zero eligible launches and
+4.32 GiB peak available RAM. The original Bolt vision reservation continues.
+The new planner fixture tests two-file edits, changed-rule rereads and source
+claims. Its authored reference passed eleven initial groups and one revised
+policy group. Candidate runs still need a fresh native window.
+[Sync fixture evidence and pilot closeout](../../../reports/2026-12-14-sync-planner-fixture-and-event-pilot-closeout.json)
+
 **Latest 14 December · advance after the LFM3 review window.** The fresh Q6
 review deferred with **4.22 GiB** available at peak against **4.65 GiB**.
 The event reconciliation compact pilot verified the closeout and began
