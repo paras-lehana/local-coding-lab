@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify the linked HotRod kernel library.**
+The archive contains the complete replayed Windows object. The commit
+guard closed the resumed build with **57** alternate targets pending.
+Two smaller Jobs then left **33**. The exact Q4 model run awaits the
+complete executable.
+[Linked object and resource measurements](../../../reports/2026-12-14-hotrod-windows-kernel-library-and-commit-stop.md)
+
 **14 December · rebuild the HotRod Windows CUDA object.**
 Independent verification recovered the exact **9,771,632-byte** device
 image from the new COFF object. The alternate Ninja graph consumed that

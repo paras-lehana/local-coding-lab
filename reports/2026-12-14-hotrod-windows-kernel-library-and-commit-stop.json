@@ -1,0 +1,83 @@
+{
+  "schema": "local-coding-lab-hotrod-windows-kernels-library-v1",
+  "kernel_library": {
+    "bytes": 60997090,
+    "sha256": "7ac40bc2c7e61dddeb5a6d0691d0b4ed52daa6b4f05f06db10161dadb12ef0ef",
+    "archive_members": 57,
+    "exact_replay_object": {
+      "payload_offset": 42844566,
+      "bytes": 15602220,
+      "sha256": "d1537e373b0d1c36a8748ab8f739694c5bcda0d825d178179428225d3d66f382"
+    }
+  },
+  "resumed_build": {
+    "result_sha256": "1960e1d63941cc8190efd3728cbae25e64be7f17461faedf16aa8015b6c8af4f",
+    "job_closed": true,
+    "elapsed_seconds": 581.5469999999623,
+    "alternate_remaining_steps": 57,
+    "original_remaining_steps": 59,
+    "initial_pending_steps": 85,
+    "stop_reason": "available-commit",
+    "last_available_ram_bytes": 4455575552,
+    "last_available_commit_bytes": 12763697152,
+    "peak_job_commit_bytes": 1443504128,
+    "observed_commit_owners": [
+      {
+        "image": "cmd.exe",
+        "private_commit_bytes": 5767168
+      },
+      {
+        "image": "conhost.exe",
+        "private_commit_bytes": 1265664
+      },
+      {
+        "image": "ninja.exe",
+        "private_commit_bytes": 7876608
+      },
+      {
+        "image": "cl.exe",
+        "private_commit_bytes": 1375723520
+      }
+    ],
+    "process_cap_refusals": 0
+  },
+  "independent_small_object_batch": {
+    "plan_sha256": "4cac9497d6743a90e6a9651aa7032c7661980916eb14e211e46c1c95d378469b",
+    "planned_targets": 6,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "0294590031a930c8a6ad16537f4c701ba99b2cb6fa2ff25b7fa7923f26df1103",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 17.29700000002049,
+      "peak_job_commit_bytes": 280842240,
+      "minimum_available_ram_bytes": 4987842560,
+      "remaining_steps": 51
+    }
+  },
+  "remaining_small_objects": {
+    "plan_sha256": "f46d79ae1cd6375339274569b47efffa8a2ff6f9da87b43eec6db2de28bc3dcc",
+    "planned_targets": 18,
+    "disk_admission_bytes": 13690208256,
+    "result": {
+      "sha256": "3e0aeca4e0dd9556ac3e6596ef49f471b06a456b33b895362451b68156753d33",
+      "closed": true,
+      "status": "exited",
+      "stop_reason": null,
+      "exit": 0,
+      "elapsed_seconds": 44.70299999997951,
+      "peak_job_commit_bytes": 268156928,
+      "minimum_available_ram_bytes": 4723519488,
+      "remaining_steps": 33
+    }
+  },
+  "independent_cuda_objects": {
+    "plan_sha256": "4e3850379584dd080908d7399d43f85fbb9f2a9d1e71fcd86ec24043bed60a0e",
+    "planned_targets": 21,
+    "disk_admission_bytes": 13958643712,
+    "result": null
+  },
+  "native_model_requests": 0
+}

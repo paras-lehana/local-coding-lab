@@ -6,27 +6,31 @@ result before advancing the next profile.
 
 #### A. Business summary
 
-The remaining HotRod build can reuse a verified CUDA object. Its first
-pass finished fourteen targets before a compiler control stopped the Job.
+The Windows build linked its CUDA kernel library. A separate inspection
+verified the full replayed object inside it. The full engine build is open.
 
 #### B. Technical summary
 
 The host replay embedded the full **9,771,632-byte** `sm_86` image in
-x86-64 COFF. An alternate Ninja manifest started with **99** targets from
-the original **100**. The resumed build started with **85**.
+x86-64 COFF. The alternate graph started at **99** pending targets, reached
+**85** after its first stopped Job, and reached **57** in the next Job.
+The system commit guard closed that Job at **11.89 GiB** available. Two
+independent C++ batches then completed **24** targets and left **33**.
 
 #### C. Pointer status
 
 | Pointer | Status | Evidence |
 |---|---|---|
 | Use available memory safely | Done for this checkpoint | Physical RAM, commit and disk guard retained |
-| Complete HotRod comparison | Partial | The bound CUDA object is verified. The executable and native answers are pending. |
+| Complete HotRod comparison | Partial | The exact CUDA object is in the linked library. The executable and native answers are pending. |
 | Advance structured LFM3 arms | Partial | Generic JSON is sampling with priority over compilation. |
 
 #### D. Additional findings
 
 The new cap check distinguishes short-lived exiting processes on the same
 owned process handle. It records refusals and retains the system watchdog.
+The smaller batches retained the release compile flags. The next Job
+selects 21 CUDA and library targets while leaving the large C++ file open.
 
 #### E. Pending items
 
@@ -41,11 +45,12 @@ and llama.cpp tests once native Windows execution is qualified.
 #### G. Manager Copy Block
 
 ```text
-The recovered CUDA object passed byte verification and advanced the Windows
-build. LFM3's structured arms and the HotRod inference comparison remain open.
+The recovered CUDA object passed byte verification inside the linked library.
+LFM3's structured arms and the HotRod inference comparison remain open.
 ```
 
-[Evidence and resource limits](../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
+[Replay and resource limits](../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
+· [Linked kernel library](../reports/2026-12-14-hotrod-windows-kernel-library-and-commit-stop.md)
 
 **14 December · limit compiler residency and verify the LFM3 launch.**
 Test safe RAM limits on owned compiler processes and follow the next

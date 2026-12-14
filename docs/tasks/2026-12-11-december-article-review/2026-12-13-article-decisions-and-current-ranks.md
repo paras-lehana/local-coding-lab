@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · link the HotRod CUDA kernel library.**
+The resumed Windows build completed twenty-eight targets and preserved
+the exact replayed object inside the linked archive. The Job stopped on
+available commit. Two smaller C++ batches left **33** targets. The full
+executable and native replies remain open.
+[Kernel library and stopping threshold](../../../reports/2026-12-14-hotrod-windows-kernel-library-and-commit-stop.md)
+
 **14 December · verify the retained HotRod Windows object.**
 An independent byte scan verified the full CUDA device image inside
 the new host object. The alternate Ninja build reached **85** pending

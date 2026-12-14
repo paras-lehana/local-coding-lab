@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · link and read back the Windows CUDA kernel library.**
+The resumed build completed twenty-eight targets. The archive contains
+the complete replayed object. Available commit fell to **11.89 GiB**
+and stopped the Job with **57** alternate targets pending. Two smaller
+C++ batches finished **24** targets and left **33**. The independent CUDA
+batch has started. LFM3 keeps native launch priority.
+[Archived object and stopping threshold](../reports/2026-12-14-hotrod-windows-kernel-library-and-commit-stop.md)
+
 **14 December · rebuild the retained HotRod CUDA object.**
 The Windows COFF object contains the exact **9,771,632-byte** device
 image. The alternate Ninja graph used that object and compiled fourteen
