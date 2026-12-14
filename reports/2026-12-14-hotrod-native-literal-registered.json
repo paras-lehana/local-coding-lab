@@ -1,0 +1,79 @@
+{
+  "schema": "hotrod-registered-native-cold-literal-v1",
+  "recorded_at": "2026-12-14T14:02:44+05:30",
+  "plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+  "waiting_receipt_sha256": "21de409d8bd18ac1170a7f5b3f233b4acd03a70656d7a01b29134ac69516de89",
+  "exact_registered_predecessor": "Qwen4 ordinary and NTFS alias short-response comparison after LFM3",
+  "predecessor_waiting_receipt_sha256": "c19ee9d6f91939a8b985986ee748525193236a7ca3b39f60beadaaf2bcf14b81",
+  "predecessor_plan_sha256": "0dd589c492326e401a6a4a5df4407aa04e94c0644333b51f60f4bb344580e70c",
+  "verified_observer_live": true,
+  "native_requests": 0,
+  "native_admission_values": {
+    "load_min_ram_free_gib": 7,
+    "load_min_commit_available_gib": 12,
+    "load_min_vram_free_mib": 7000,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 12,
+    "stop_min_vram_free_mib": 1024,
+    "stop_gpu_c": 84
+  },
+  "native_job_deadline_seconds": 600,
+  "native_commit_caps_gib": {
+    "process_commit_gib": 3,
+    "job_commit_gib": 4
+  },
+  "operator_sha256": "79a1b212a55f248666372a7fafc162bcd2c10aadb7ce30158217537318edc433",
+  "collector_sha256": "e192aa82be800ac23647d211a13d5928e19a3f5ebb702ba7bc291784e35a92b9",
+  "command_sha256": "5932c068249fd7b344811fb37bef89c787952f87487043519dd5b9e10ef8fa30",
+  "frozen_input_plan_sha256": "77ec39eab52c863086ef0984b5d37aeeec83f4f4494da41bf13d4639a23fb1d0",
+  "reviewed_stopping_events": 25,
+  "read_only_system_comparison_sha256": "6c03f7faccab19876f5247cf959b37b1536c102c94d31a1e60f309de5bb94aec",
+  "admission_rehearsal_receipt_sha256": "b0f142ac671a3cef2aec951e1c6bbc14a2e459cbc88f93a6d9e14d4d90acf8ce",
+  "controlled_cpu_only_cases": {
+    "accept": {
+      "wall_seconds": 1.797000000020489,
+      "return_code": 0,
+      "peak_job_commit_bytes": 187674624,
+      "empty_owned_job": true,
+      "pre_send_permit": true,
+      "observed_request_frames": true,
+      "visible": "READY",
+      "refusal": null,
+      "reply_sha256": "01071d9104ecab54bbc37650400d40ba4e1a5d7be55da5c14716648dceef0308",
+      "stream_sha256": "e44b380a9f09984d1e1582aa6fe19e81a8123cc14a9666c27aa0dbcca860012f"
+    },
+    "refuse": {
+      "wall_seconds": 1.7040000000270084,
+      "return_code": 1,
+      "peak_job_commit_bytes": 188489728,
+      "empty_owned_job": true,
+      "pre_send_permit": false,
+      "observed_request_frames": false,
+      "visible": null,
+      "refusal": "ram_free_gib below 3 or unavailable",
+      "reply_sha256": "85e274273c79c8b9d2b23919c342515d26015c0dad6d08a48eb9f0b0c7f6f684",
+      "stream_sha256": "eca5544b981e7a13e5f12743c7f71391b30242b42327dbbf32b12af1b867c78c"
+    }
+  },
+  "normalized_engine_overrides": {
+    "STRATA_LA_LEARN": "0",
+    "STRATA_LEARN_PROFILE": "0",
+    "STRATA_PREFILL_CPU_SHARE": "0"
+  },
+  "passive_observer_trim": {
+    "recorded_at": "2026-12-14T14:04:25+05:30",
+    "waiting_marker_sha256": "21de409d8bd18ac1170a7f5b3f233b4acd03a70656d7a01b29134ac69516de89",
+    "before": {
+      "working_set_bytes": 35168256,
+      "private_commit_bytes": 24588288
+    },
+    "after": {
+      "working_set_bytes": 12288,
+      "private_commit_bytes": 24588288
+    },
+    "same_passive_observer": true,
+    "native_dispatch_started": false,
+    "processes_terminated": 0,
+    "source_receipt_sha256": "0637fe70139633c032e6dfff3a8e45496d07dd8d9a8450ea8ea5b5eac2581caa"
+  }
+}

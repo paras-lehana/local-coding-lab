@@ -1,5 +1,56 @@
 # Prompt log — Local Coding Lab
 
+**14 December · register HotRod's first full Qwen4 request.**
+
+#### A. Business summary
+
+The first HotRod request will follow the running experiments. The
+launcher now checks headroom at the point where the model would receive
+the prompt.
+
+#### B. Technical summary
+
+Added an optional pre-send callback to the HotRod collector. Bound the
+observer to the existing stock table-alias runner and its terminal
+receipts, the frozen request and the 25 previously reviewed stopping
+records. The Windows Job rehearsals loaded the installed tokenizer and
+sent the frozen request only on the permitted branch.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Launch order | Registered | Exact observer, position and plan hashes |
+| Pre-send resource check | Rehearsed | Healthy reply and low-RAM refusal |
+| Window cleanup | Verified | Both rehearsal Jobs closed and emptied |
+| Native HotRod request | Pending admission | Existing LFM3 and stock alias scopes retain priority |
+
+#### D. Additional findings
+
+The controller clears inherited tuning overrides and disables adaptive
+learning and CPU prefill share for the first native measurement. The
+frozen command and 28-token request stay intact.
+
+#### E. Pending items
+
+Verify the exact predecessor closure, meet the memory and graphics
+thresholds, and score the first actual engine reply.
+
+#### F. Agent suggestions
+
+Use this baseline before varying the prefill CPU share, learner and
+lookup placement. Archive any interrupted stage with its actual
+deadline and hardware event outcome.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — HotRod launch queued
+
+- The exact first model test is waiting behind the running tests.
+- The controlled readiness replay verified successful delivery and a low-memory stop before sending the prompt.
+```
+
 **14 December · test HotRod lookup reuse on real instruction lengths.**
 
 #### A. Business summary

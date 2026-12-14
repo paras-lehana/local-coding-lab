@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · queue the first HotRod native request.** The observer
+is live behind the existing stock alias comparison. Its owned
+rehearsals verify the same frozen input reaches the stand-in with safe
+headroom and that a low-RAM transition after readiness blocks the
+request. No new model score was recorded.
+[Verified observer and rehearsal](../../../reports/2026-12-14-hotrod-native-literal-registered.md)
+
 **14 December · compare HotRod lookup cache sizes on the six-file prompts.**
 The 131,072-row cache submitted zero new reads for either exact repeat
 and 40 per middle edit. The 32,768-row control submitted 47 and 187

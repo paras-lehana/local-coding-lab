@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**14 December · native continuation.** The first HotRod Qwen4 observer
+is now registered behind the queued stock alias comparison. Both controlled
+Windows Job rehearsals closed, including the failed resource check after
+readiness that withheld the first prompt. Use the observer's current receipt
+before starting another native scope.
+[Verified registration and resource contract](../../../reports/2026-12-14-hotrod-native-literal-registered.md)
+
 **Later 14 December · compiled Swift metadata comparison.** The missing
 split control exited 4. Adding the existing lookup through the NTFS alias
 made the same CPU loader register **912** tensor descriptors and reproduce

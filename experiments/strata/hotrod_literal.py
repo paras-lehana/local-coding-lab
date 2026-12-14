@@ -87,6 +87,8 @@ def collect_literal(
     wire: bytes,
     wire_sha256: str,
     decode_tokens: Callable[[list[int]], str],
+    *,
+    before_request: Callable[[Mapping[str, str]], None] | None = None,
 ) -> dict:
     """Record effective settings and a single request. The owner enforces the wall deadline."""
     if sha256(wire).hexdigest() != wire_sha256:
@@ -94,6 +96,8 @@ def collect_literal(
     startup = monotonic()
     info = _startup(output, transcript)
     ready_seconds = monotonic() - startup
+    if before_request is not None:
+        before_request(info)
     start = monotonic()
     input_stream.write(wire)
     input_stream.flush()
@@ -148,6 +152,8 @@ def run_owned_literal(
     wire: bytes,
     wire_sha256: str,
     decode_tokens: Callable[[list[int]], str],
+    *,
+    before_request: Callable[[Mapping[str, str]], None] | None = None,
 ) -> dict:
     """Run the selected engine inside the caller's already admitted Windows Job."""
     kernel = ctypes.WinDLL("kernel32", use_last_error=True)
@@ -169,7 +175,10 @@ def run_owned_literal(
         ) as child:
             assert child.stdout is not None and child.stdin is not None
             try:
-                result = collect_literal(child.stdout, child.stdin, transcript, wire, wire_sha256, decode_tokens)
+                result = collect_literal(
+                    child.stdout, child.stdin, transcript, wire, wire_sha256, decode_tokens,
+                    before_request=before_request,
+                )
                 child.stdin.close()
                 result["exit_code"] = child.wait(timeout=8)
                 result["literal_pass"] = result["literal_pass"] and result["exit_code"] == 0

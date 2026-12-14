@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · register the first HotRod native Qwen4 request.** The
+observer follows LFM3 and the stock alias comparison. The contained
+readiness rehearsal returned exact READY at safe headroom and blocked
+all request bytes when the test RAM sample fell below its running
+floor. Both Jobs emptied. Verified all 25 reviewed stopping records.
+[Registration and resource checks](../reports/2026-12-14-hotrod-native-literal-registered.md)
+
 **14 December · measure HotRod's cache with full instruction prompts.**
 The 1,044-token inline and 1,676-token tool-return vectors plus the
 original control produced **67,190,784** values matching ggml. At

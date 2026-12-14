@@ -64,6 +64,21 @@ class HotRodLiteralTest(unittest.TestCase):
                                    lambda ids: "READY")
         self.assertEqual(outbound.getvalue(), b"")
 
+    def test_failed_readiness_check_sends_nothing(self):
+        outbound = BytesIO()
+        transcript = BytesIO()
+
+        def refuse_after_ready(settings):
+            self.assertEqual(outbound.getvalue(), b"")
+            self.assertEqual(transcript.getvalue(), INFO + READY)
+            self.assertEqual(settings["vram_free_mib"], "3528")
+            raise hotrod.ProtocolError("memory changed after startup")
+
+        with self.assertRaisesRegex(hotrod.ProtocolError, "memory changed"):
+            hotrod.collect_literal(BytesIO(INFO + READY), outbound, transcript, WIRE, DIGEST,
+                                   lambda ids: "READY", before_request=refuse_after_ready)
+        self.assertEqual(outbound.getvalue(), b"")
+
     def test_incomplete_wrong_and_stale_frames_are_rejected(self):
         controls = {
             "lost-ready": (INFO, "incomplete"),
