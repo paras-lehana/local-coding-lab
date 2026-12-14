@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**14 December · pin four archived worker-pool liveness diagnostics.**
+Qwen4 capped CPU passed **8/10**, Qwen3.5 9B CPU and Gemma 3 4B QAT
+passed **7/10** each, and Qwen3 1.7B Q6 passed **6/10**. Each remained
+pending on the bounded-parallelism case. Four independent checklist pins
+preserve the original missing-verdict results.
+[Individual verdicts](../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+· [Checklist evidence](../reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json)
+
 **14 December · pin real Node settlement for four model identities.**
 Flint's original IQ3 reply confirmed **3/3**. Qwen4 CPU Q4 passed **1/3**,
 and Coder 14B Q4 and Qwen3 8B Q4 each passed **0/3**. The model checklists

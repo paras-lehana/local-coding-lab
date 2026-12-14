@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · Windows worker-pool liveness.**
+The capped Q4 CPU worker-pool reply passed **8/10** individual Windows
+Node checks. Bounded parallelism and synchronous results stayed pending.
+The first-failure check passed without an unhandled rejection. The unmodified full suite exited without a verdict.
+[Exact conditions and outcomes](../../../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+
 **14 December · verify potential rotation rollback.**
 Pinned restore URLs for Bolt 74B, Sarvam 30B and Sarvam-M each returned a
 matching 4 KiB GGUF prefix and the exact catalog LFS digest and length.

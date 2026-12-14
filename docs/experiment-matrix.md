@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · locate four archived JavaScript liveness failures.**
+The matrix contains **2,369 sealed attempts across 1,891 configurations**,
+with all **2,365** prior seals preserved. The original frozen evaluations
+of these four archived worker pools exited without a verdict. Ten bounded
+assertions per reply now show which cases passed, failed or stayed pending.
+[Current tables](../reports/2026-12-14-experiment-tables-windows-named-liveness-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-windows-named-liveness-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-worker-pool-windows-named-liveness-adoption.json)
+
 **14 December · confirm settlement with real Node timers.**
 The matrix contains **2,365 sealed attempts across 1,891 configurations**,
 with all **2,361** prior seals preserved. Four exact archived replies

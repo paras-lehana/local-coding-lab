@@ -1,5 +1,65 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the campaign while the native queue observes RAM.**
+Locate the defects behind the four archived worker pools with missing
+verdicts and measure the benefit of releasing an owned idle working set.
+
+#### A. Business summary
+
+Qwen4 handled more isolated cases than the other three, but all four
+worker pools stalled on bounded parallelism. LFM3 remains queued at
+its measured load threshold.
+
+#### B. Technical summary
+
+Four unchanged frozen runs exited without a verdict. All **40** named
+cases returned a result under the separate 250 ms liveness harness.
+The four scores are **8/10**, **7/10**, **7/10** and **6/10**. The
+isolated Node Jobs observed candidate-specific unhandled rejections.
+A single owned observer trim lowered its measured working set by
+**39.58 MiB** at 13 seconds. LFM3 recorded **131** samples with a
+**3.97 GiB** peak before this review, below its **5.25 GiB** floor.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Research and next experiment order | Reviewed | Eleven article decisions in the December plan |
+| Four original worker-pool results | Verified | Full suite exited without a verdict in each case |
+| Forty timed cases and four model reports | Recorded | Separate metrics and preserved ledger seals |
+| LFM3 package comparison and editor follow-ups | Pending | Serial queue and original admission checks |
+
+#### D. Additional findings
+
+Qwen4 passed the first-failure condition. Gemma kept starting tasks
+after failure, and the two smaller Qwen replies surfaced unhandled
+rejections in that path.
+
+#### E. Pending items
+
+LFM3 awake cache, raw tools and invoice formats, compact Qwen context,
+Qwen4 changed-rule editor saves and occupied context, high-precision
+rotation, and matched stock/Tandem/Strata rows remain open.
+
+#### F. Suggestions
+
+Retain Qwen4 Q4 for linked instructions and verified Continue work,
+with Qwen3.5 9B as the faster linked-source comparison. Keep Flint's
+separate full frozen coding and real-timer results visible in the
+ranking.
+
+#### G. Manager Copy Block
+
+```text
+Four archived coding answers received verified failure diagnostics on
+Windows. The case level results, model reports and comparison table are
+updated. The installed LFM3 profile is queued for the next native run,
+pending physical memory admission.
+```
+
+[Named-case report](../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+· [Current ranks and next experiments](tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+
 **14 December · continue the model checklists while the native queue waits.**
 Confirm real-timer worker-pool behavior, reduce the cost of checking
 whether an inference slot is empty, and verify restore sources for the

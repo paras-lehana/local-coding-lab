@@ -1,5 +1,11 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**14 December · Windows worker-pool liveness.**
+The GPU16K Q6 reply with the 512-token cap passed **6/10** individual
+Windows Node checks. Four checks stayed pending, including synchronous
+throw and first failure. Node observed the error escaping in both cases. The unmodified full suite exited without a verdict.
+[Exact conditions and outcomes](../../../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+
 **14 December · supplemental weighted scheduling.**
 Q6 thinking off produced 0/5 correct returned profits and preserved 0/5 inputs.
 Q6 reasoning cap 512 produced 0/3 correct returned profits and preserved 0/5 inputs.

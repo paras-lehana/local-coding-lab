@@ -1,5 +1,13 @@
 # December articles, current leaders and next experiments
 
+**14 December · isolate four more archived worker-pool answers.**
+Qwen4 capped CPU passed **8/10** timed named checks. Qwen3.5 9B CPU and
+Gemma 3 4B QAT each passed **7/10**, and Qwen3 1.7B Q6 passed **6/10**.
+All four had a pending bounded-parallelism case. These are independent
+diagnostics on four replies with no original frozen suite verdict. Flint
+still leads the separate real-timer settlement test at **3/3**.
+[Exact diagnostic results](../../../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+
 **14 December · the native queue has advanced to LFM3.**
 The two Qwen4 12K checkpoint arms closed before load after **478**
 samples each. The LFM3 observer verified the terminal records and
@@ -161,7 +169,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,365 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,369 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

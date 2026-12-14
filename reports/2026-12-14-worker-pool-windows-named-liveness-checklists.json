@@ -1,0 +1,78 @@
+{
+  "kind": "exact Windows timed worker-pool checklist evidence",
+  "result": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-windows-named-liveness.json",
+    "evidence_sha256": "42a3931868f9f1dc27815616ac39b0916c9a1ef32459ddc70ddf31f5160b3cd6"
+  },
+  "matrix_adoption": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-windows-named-liveness-adoption.json",
+    "evidence_sha256": "6c1493ee48d8dcc851087c63d570ad9ea5b3959ad85b069b252b2517cdf030cc"
+  },
+  "updated_model_checklists": {
+    "M17": {
+      "prior_coding_evidence": {
+        "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
+        "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+      },
+      "native_response_sha256": "b2d0caa452a063bf60b33090868106b317c25ac0403523213b9cba87e9b76d18",
+      "ledger_attempt": {
+        "configuration_id": "dec3-qwen9-cont-coding-b-js_pool",
+        "attempt_id": "dec3-qwen9-cont-coding-b-js_pool.windows-node-named-liveness",
+        "seal": "98a5e340822e2b2e9fca28a00f610269d5f3eb8e09aac742e9b5355d14b2c5b3"
+      },
+      "timed_checks_passed": 7,
+      "timed_checks_scored": 10,
+      "liveness_deadlines": 2,
+      "first_failure_process_unhandled": true
+    },
+    "M50": {
+      "prior_coding_evidence": {
+        "evidence_reference": "reports/2026-12-14-gemma-dependency-depth-recovery.json",
+        "evidence_sha256": "c897d5d70e4bad3375227d8492711a1e24aa0faf98a524a783863ee25c299731"
+      },
+      "native_response_sha256": "fc26e6faf48c5c54f9f23005654a288f315be99c870fbcdb41a6d20aff9b1ae7",
+      "ledger_attempt": {
+        "configuration_id": "gemma3-4b-it-qat-q4_0-community.gpu35-js-pool-frozen",
+        "attempt_id": "gemma3-4b-it-qat-q4_0-community.gpu35-js-pool-frozen.windows-node-named-liveness",
+        "seal": "984b5f954da4adbf80db46e48f980cbf6a04dbb21ea3fc778abdee8245e9523f"
+      },
+      "timed_checks_passed": 7,
+      "timed_checks_scored": 10,
+      "liveness_deadlines": 2,
+      "first_failure_process_unhandled": false
+    },
+    "M51": {
+      "prior_coding_evidence": {
+        "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
+        "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+      },
+      "native_response_sha256": "65341b5d2dc53eee6b196c334e050e3abba2c70b8515add681b550d7712237d2",
+      "ledger_attempt": {
+        "configuration_id": "dec3-qwen3-17b-q6-on-cap512-coding-js_pool",
+        "attempt_id": "dec3-qwen3-17b-q6-on-cap512-coding-js_pool.windows-node-named-liveness",
+        "seal": "f6390e2b33ee264a723087b453f6c06259dec0532035e81d1c389b15d066f2d8"
+      },
+      "timed_checks_passed": 6,
+      "timed_checks_scored": 10,
+      "liveness_deadlines": 4,
+      "first_failure_process_unhandled": true
+    },
+    "M53": {
+      "prior_coding_evidence": {
+        "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
+        "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
+      },
+      "native_response_sha256": "a1c6c909b5236a4dba5bef93d5c31b0026d5b21b268e442e64ebc2774fbcc7f1",
+      "ledger_attempt": {
+        "configuration_id": "qwen4-35b-a3b-ggml.confined-review-cpu-js_pool",
+        "attempt_id": "qwen4-35b-a3b-ggml.confined-review-cpu-js_pool.windows-node-named-liveness",
+        "seal": "55b662291c8590b2141de78b0e2b6510c401567fff098d4218cf68648534a80a"
+      },
+      "timed_checks_passed": 8,
+      "timed_checks_scored": 10,
+      "liveness_deadlines": 2,
+      "first_failure_process_unhandled": false
+    }
+  },
+  "new_model_requests": 0
+}

@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**14 December · reproduce four silent worker-pool suites and isolate forty conditions.**
+Four exact archived replies again gave no original-suite verdict under
+Windows Node. The timed individual scores are **8/10**, **7/10**,
+**7/10** and **6/10**. All four timed out on bounded parallelism. The four
+new grading attempts preserve all **2,365** prior seals.
+[Exact conditions and outcomes](../reports/2026-12-14-worker-pool-windows-named-liveness.md)
+
+**14 December · measure an owned waiting process under memory pressure.**
+One trim reduced the LFM3 observer's measured working set from
+**45.51 MiB** to **5.93 MiB** at 13 seconds. Private commit held at
+**42.11 MiB**. Available host memory rose briefly and then fell below
+its initial sample. The observer continued to collect admission samples.
+[Working-set and host measurements](../reports/2026-12-14-lfm3-owned-observer-working-set-trim.json)
+
 **14 December · run the passive guard check behind the exact new LFM3 owner.**
 Rebound the existing low-RAM diagnostic window to the verified LFM3
 prelaunch receipt. Both process inventories found the two timed native-name
