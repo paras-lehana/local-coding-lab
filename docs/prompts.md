@@ -9530,3 +9530,16 @@ bare, missing the 25% combined criterion. No model files or links
 were modified. Every Job reproduced the same byte fingerprint and
 closed cleanly. A weighted side-by-side is still needed.
 [Alias evidence](../reports/2026-12-14-hotrod-windows-expert-shard-alias.json)
+
+
+## 2026-12-14 — Register the weighted HotRod lookup matrix after LFM3
+
+Held the installed Q4_K_M files, mapped experts, INT8 slot and
+exact literal fixed. The installed parser accepted all three
+lookup commands with CUDA hidden. Three authored positive
+transcripts sent the exact request and four mismatches withheld it.
+Superseded the prelaunch-only observer to add an immediate
+pre-spawn memory check and retain clean incorrect replies before
+advancing. Verified the new observer and both LFM3 predecessors.
+No native requests were dispatched.
+[Sealed preflight and live queue](../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md)

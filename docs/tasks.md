@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · queue weighted HotRod lookup controls after LFM3.**
+Three hardware-disabled parser Jobs passed. Three authored
+transcripts delivered the exact frozen literal and four mismatches
+withheld it. The live observer uses the same Q4_K_M weights and
+mapped experts in all three modes, with a fresh memory check
+before spawn. [Exact registration](../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md)
+
 **14 December · reproduce the Windows same-shard expert-read penalty.**
 All twelve measured jobs read 48 identical 512 KiB windows and matched
 an independent buffered fingerprint. Depth 48 took a median 13.82 ms

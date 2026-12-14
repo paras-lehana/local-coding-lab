@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · queue three matched weighted HotRod lookup arms.**
+The installed parser accepted direct, mapped with prefetch and
+mapped demand reads. Authored transport controls withheld the
+request on four startup mismatches. The native observer follows
+the current Bolt and LFM3 queue and retains the existing RAM and
+VRAM thresholds. [Exact preflight and request](../../../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md)
+
 **14 December · reproduce the shared-shard expert-read cost.** A
 4 KiB view of the Qwen4 lookup shard slowed its 48-wide unbuffered
 expert-read batch by 2.16–2.34×. A view of its sibling shard was
