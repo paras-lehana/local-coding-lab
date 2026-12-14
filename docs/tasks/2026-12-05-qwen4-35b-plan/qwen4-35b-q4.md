@@ -1,5 +1,20 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify potential rotation rollback.**
+Pinned restore URLs for Bolt 74B, Sarvam 30B and Sarvam-M each returned a
+matching 4 KiB GGUF prefix and the exact catalog LFS digest and length.
+The Bolt plus Sarvam-M projection leaves **5.63 GiB** for Q4,
+**2.50 GiB** for Q5 or **0.48 GiB** for Q6 above the 12.5 GiB reserve,
+using the existing lookup table. The shared-table native result and
+donor dependency eligibility still decide rotation.
+[Restore checks and fresh projection](../../../reports/2026-12-14-qwen4-rotation-restore-verification.json)
+
+**14 December · confirm the capped Q4 worker-pool behavior with real timers.**
+The CPU q8 KV answer passed **1/3**. The error path waits for running
+workers, and the success path leaves its settlement promise pending.
+The process monitor recorded zero unhandled rejections on this fixture.
+[Exact real-time comparison](../../../reports/2026-12-14-worker-pool-settlement-real-node.md)
+
 **14 December · validate the external table route before a model load.**
 The compiled loader treated the original marked filename as a regular numbered
 split. An explicit NTFS stream for the same file reached the PLE override and

@@ -1,0 +1,46 @@
+{
+  "kind": "windows-live-process-inventory-shadow",
+  "sample_owner_pins": {
+    "waiting_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+    "editor_closeout_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+    "new_owner_receipt_sha256": "78df1ddb7860914c022ac8a103f6ded01f8f113e57214b8445554da488518e9d"
+  },
+  "native_model_requests": 0,
+  "actual_guard_replaced": false,
+  "scope": "Live inert Python processes with positive and negative signatures. No model argument or server socket.",
+  "rows": {
+    "neutral_command": {
+      "wmi_seconds": 1.546202,
+      "in_process_seconds": 0.004791,
+      "matching_engine_process_ids_and_creation_times": true,
+      "recognized_engine_count": 0,
+      "ollama_process_count": 1,
+      "models_in_ollama": 0,
+      "would_defer_pre_lease": false,
+      "state": "observed",
+      "fixture": "neutral-command",
+      "active_fixture_identity_verified": true,
+      "available_ram_before_bytes": 4046684160
+    },
+    "known_python_signature": {
+      "wmi_seconds": 1.562729,
+      "in_process_seconds": 0.003868,
+      "matching_engine_process_ids_and_creation_times": true,
+      "recognized_engine_count": 2,
+      "ollama_process_count": 1,
+      "would_defer_pre_lease": true,
+      "state": "observed",
+      "fixture": "known-python-signature",
+      "active_fixture_identity_verified": true,
+      "available_ram_before_bytes": 3899129856
+    }
+  },
+  "closed_fixture_control": {
+    "wmi_seconds": 1.48783,
+    "in_process_seconds": 0.003541,
+    "matching_engine_process_ids_and_creation_times": true,
+    "recognized_engine_count": 0,
+    "ollama_process_count": 1,
+    "models_in_ollama": 0
+  }
+}

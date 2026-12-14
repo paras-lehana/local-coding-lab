@@ -1,0 +1,74 @@
+{
+  "schema": "real-node-worker-pool-settlement-model-checklists-v1",
+  "source": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node.json",
+    "evidence_sha256": "a585f4f75ba18965ad3593569c1527056227e1493af96333004b90ccc00d68ef"
+  },
+  "matrix_adoption": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-adoption.json",
+    "evidence_sha256": "f82b715dd9777e5900af24776b27cf4f1f443945bc4dd5c22b17aa1a000a1c36"
+  },
+  "checklist_updates": {
+    "M02": {
+      "profile": "Original UD-IQ3_XXS",
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-archive-schedule-overlap-wasi.json",
+        "evidence_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67"
+      },
+      "ledger_evidence": {
+        "configuration_id": "flint-iq3xxs-gpukv64-20261023-js_pool",
+        "attempt_id": "flint-iq3xxs-gpukv64-20261023-js_pool.windows-node-real-settlement",
+        "seal": "bbad9c35f8c0fa5bef443d2623903cc60300493f73f77f89e567b80297a918c5"
+      },
+      "real_node_settlement_passed": 3,
+      "tests": 3,
+      "unhandled_rejection_observed": false
+    },
+    "M32": {
+      "profile": "Q4 GPU37",
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-worker-pool-windows-checklist-evidence.json",
+        "evidence_sha256": "6e14fdd3b4cc4500084551483e2a447c95bd9847ad91d1f46c3a84f28055dde8"
+      },
+      "ledger_evidence": {
+        "configuration_id": "dec5-m32-tail-js_pool",
+        "attempt_id": "dec5-m32-tail-js_pool.windows-node-real-settlement",
+        "seal": "b19e210e9667f4ef9745b1b281145e3983b4f7b97526e65abfe8e0e45f6cc1e0"
+      },
+      "real_node_settlement_passed": 0,
+      "tests": 3,
+      "unhandled_rejection_observed": false
+    },
+    "M36": {
+      "profile": "Q4",
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-coder-fim-isolated-equality.json",
+        "evidence_sha256": "3af5fc15b2891f3b707d6be65b7dad7c831ce4a58eac0212f8676046ee2b844e"
+      },
+      "ledger_evidence": {
+        "configuration_id": "qwen25-coder-14b-official-q4-k-m.dec10-coder14-js-js_pool",
+        "attempt_id": "qwen25-coder-14b-official-q4-k-m.dec10-coder14-js-js_pool.windows-node-real-settlement",
+        "seal": "fb8101e72923ef3aaeb82994af20bb3f6b853151520a8eb29f1929e0eacb632c"
+      },
+      "real_node_settlement_passed": 0,
+      "tests": 3,
+      "unhandled_rejection_observed": false
+    },
+    "M53": {
+      "profile": "Q4 CPU q8 KV reasoning cap 512",
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
+        "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+      },
+      "ledger_evidence": {
+        "configuration_id": "qwen4-35b-a3b-ggml.dec09-cpu-capped-js-js_pool",
+        "attempt_id": "qwen4-35b-a3b-ggml.dec09-cpu-capped-js-js_pool.windows-node-real-settlement",
+        "seal": "f32581500e20bd2957ea813ff5d6625a21022b0becf2ced7b9757e638606ac23"
+      },
+      "real_node_settlement_passed": 1,
+      "tests": 3,
+      "unhandled_rejection_observed": false
+    }
+  },
+  "new_model_requests": 0
+}

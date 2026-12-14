@@ -90,7 +90,7 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "Original Flint UD-IQ3_XXS passed 11 of 12 frozen coding tasks. The CSV task reached its output cap. Its exact worker-pool implementation also passed all three separate virtual-time settlement checks. Supplemental weighted scheduling: Original UD-IQ3_XXS returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs.",
+        "common_coding": "Original Flint UD-IQ3_XXS passed 11 of 12 frozen coding tasks. The CSV task reached its output cap. Its exact worker-pool implementation also passed all three separate virtual-time settlement checks. Supplemental weighted scheduling: Original UD-IQ3_XXS returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs. Real-timer Windows Node settlement: Original UD-IQ3_XXS passed 3/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
@@ -103,8 +103,8 @@
       "evidence_reference": "reports/2026-11-10-flint-native72-completion.json",
       "checklist_evidence": {
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-archive-schedule-overlap-wasi.json",
-          "evidence_sha256": "e07fe8cb1ee16a5e42c3939a814e8e453be39421a28e375f4f096e4fc14aed67"
+          "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
+          "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
         }
       }
     },
@@ -1648,7 +1648,7 @@
         "artifact_identity": "Q4_K_M, Q6_K and restored Q8_0 are installed and full-hash verified. The Q4 header matches 320 tensor names and shapes and the tokenizer records across all three.",
         "native_response": "Q4_K_M and Q8_0 CPU0 greeting and supplied-context responses were observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
-        "common_coding": "Q4 delivered ten frozen replies and did not pass a whole task. The archived Q8 pool returned three passes among nine bounded verdicts. The Infinity guest CPU interruption preceded a cleanup assertion and the case has no verdict. The original native Node grade remains unset. Supplemental weighted scheduling: CPU Q8 returned 0 correct profits in 5 numerical verdicts and preserved 3 of five inputs. CPU Q8 passed 0/4 complete dependency-scale cases.",
+        "common_coding": "Q4 delivered ten frozen replies and did not pass a whole task. The archived Q8 pool returned three passes among nine bounded verdicts. The Infinity guest CPU interruption preceded a cleanup assertion and the case has no verdict. Windows Node confirmed 3/9 independently scored cases. The first-rejection behavior failed, the process rejection monitor passed for that scenario, and Infinity hit the V8 heap limit. The original combined-suite grade remains unset. Supplemental weighted scheduling: CPU Q8 returned 0 correct profits in 5 numerical verdicts and preserved 3 of five inputs. CPU Q8 passed 0/4 complete dependency-scale cases.",
         "long_context": "Q4 and Q8 have native 1,029-token controls. Q4 recovered facts but missed strict paths. The separate 0.75 GiB resident 4,125-token Q4 rung closed without inference after 297 samples and no consecutive passing pair. The original 36 Q4/Q6/Q8 cases subsequently deferred without a model request after 474 samples peaked at 4.91 GiB available. Those context cases remain unfinished.",
         "useful_precision_and_settings": "Q6/Q8 matched Indic admission deferred. CPU Q4 is measured at 16K, q8_0 KV and thinking off. The exact 4,096-output replay deferred after 480 samples reached a 4.37 GiB peak against its 6 GiB floor. The TypeScript and JavaScript requests remain pending.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
@@ -1673,8 +1673,8 @@
           "evidence_sha256": "3a2145a504b96ab534f5fcd9c0d1c4cd3420dabf382512fecf0202ab5f159369"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-worker-pool-quiescence-and-interrupt.json",
-          "evidence_sha256": "0703073f6ac2923a1245700975de10fb07ec20951f16f2c56db5fffdac21d252"
+          "evidence_reference": "reports/2026-12-14-worker-pool-windows-checklist-evidence.json",
+          "evidence_sha256": "6e14fdd3b4cc4500084551483e2a447c95bd9847ad91d1f46c3a84f28055dde8"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-14-compact-context-terminal-and-active-output-window.json",
@@ -1976,7 +1976,7 @@
         "artifact_identity": "Exact Q4 and Q6 weights, headers and shared template verified before retirement. Quantizer conversion-input parity remains unverified.",
         "native_response": "Exact greetings and supplied context observed in CPU and CUDA conditions. The linked short baseline is CPU 4K.",
         "actual_file_grounding": "Six native files produced 5/9 facts and 3/8 grounded citations. The later thinking-on reply made zero reads. Fresh changed-file retrieval is unproved.",
-        "common_coding": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with fenced replies. The exact Q4 worker pool passed two of ten bounded checks. Empty and NaN remained pending with no virtual timer or queued promise job. Its original Node verdict remains unset. Supplemental weighted scheduling: GPU37 Q4 returned 3 correct profits in 3 numerical verdicts and preserved 0 of five inputs. GPU37 Q4 passed 1/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 CPU16K thinking off 5/5, Q4 GPU37 native thinking 5/5, Q6 GPU28 native thinking 5/5.",
+        "common_coding": "Q4 and Q6 native-thinking TTL/LRU each passed 34 behavior checks with fenced replies. The exact Q4 worker pool passed two of ten bounded checks. Empty and NaN remained pending with no virtual timer or queued promise job. Windows Node confirmed 2/8 independently scored cases. The first-rejection behavior failed, the process rejection monitor passed for that scenario, and empty input and NaN produced no verdict. The original combined-suite grade remains unset. Supplemental weighted scheduling: GPU37 Q4 returned 3 correct profits in 3 numerical verdicts and preserved 0 of five inputs. GPU37 Q4 passed 1/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 CPU16K thinking off 5/5, Q4 GPU37 native thinking 5/5, Q6 GPU28 native thinking 5/5. Real-timer Windows Node settlement: Q4 GPU37 passed 0/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture.",
         "long_context": "The 29,666-token supplied-source replay passed seven facts, six mappings, the changed rule and omission. Cache page attribution, 128K input and actual editor file retention remain open.",
         "useful_precision_and_settings": "Measured Q4 and Q6, thinking on/off, CPU/GPU use and cache placement. Placement and cache precision change in the 29K contrast. There is no isolated Q4-to-Q6 quality attribution.",
         "model_specific_usp": "Observed native thinking and tools. Eight Indic responses delivered with 3/6 strict deterministic checks. Separate translation and code diagnostics do not produce an overall Indic score.",
@@ -1999,8 +1999,8 @@
           "evidence_sha256": "a9cb7ee4f42fed3e38507e2cd4118f4a5d63bf37804fbc4fba50f3f67d4656bd"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
-          "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+          "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
+          "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-05-qwen3-8b-q4-ws4p5-gpuq4kv-context29k-replay.json",
@@ -2276,7 +2276,7 @@
         "artifact_identity": "verified-full-local-sha",
         "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
         "actual_file_grounding": "native-six-file-case-zero-reads-and-zero-grounded-citations",
-        "common_coding": "The Q4 CPU invoice implementation passed 14/15, and the inventory fix passed 10/10. The interval answer changed inputs in 59 cases after returning the right intervals. The 12-task collection spans 6 and 8.5 GiB working-set ceilings and the FIM and TTL/LRU results retain separate settings. Separate CSV boundary checks on exact archived sources: Qwen2.5-Coder 14B Q4 1/32. Supplemental weighted scheduling: 8.5 GiB Q4 CPU returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs. CPU Q4 passed 0/4 complete dependency-scale cases. The exact raw-FIM insertion passed 4/10 isolated held-out equality cases.",
+        "common_coding": "The Q4 CPU invoice implementation passed 14/15, and the inventory fix passed 10/10. The interval answer changed inputs in 59 cases after returning the right intervals. The 12-task collection spans 6 and 8.5 GiB working-set ceilings and the FIM and TTL/LRU results retain separate settings. Separate CSV boundary checks on exact archived sources: Qwen2.5-Coder 14B Q4 1/32. Supplemental weighted scheduling: 8.5 GiB Q4 CPU returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs. CPU Q4 passed 0/4 complete dependency-scale cases. The exact raw-FIM insertion passed 4/10 isolated held-out equality cases. Real-timer Windows Node settlement: Q4 passed 0/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture.",
         "long_context": "1,039 actual tokens completed on 4K f16 and q8_0 with 1,038-token repeat reuse and fenced answers; higher occupancy pending",
         "useful_precision_and_settings": "matched f16 and q8_0 CPU cache tests; 6 GiB live Q4 coding and an earlier 8.5 GiB qualification; higher weight precision pending",
         "model_specific_usp": "The exact Hindi path and raw fill-in-the-middle format were verified. The 14B returned the 7B's algorithm under identical native input and passed 6/11 isolated checks. An accepted editor completion remains open.",
@@ -2289,8 +2289,8 @@
       "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json",
       "checklist_evidence": {
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-coder-fim-isolated-equality.json",
-          "evidence_sha256": "3af5fc15b2891f3b707d6be65b7dad7c831ce4a58eac0212f8676046ee2b844e"
+          "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
+          "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
         },
         "seeds_and_held_out": {
           "evidence_reference": "reports/2026-12-14-inventory-transaction-holdout-wasi.json",
@@ -3301,7 +3301,7 @@
         "artifact_identity": "done: all three GGUFs verified and loaded",
         "native_response": "done: guarded cold and repeated READY, plus exact CPU greetings at both 4 and 6 GiB working-set ceilings",
         "actual_file_grounding": "Six exact file sources, 9/9 facts and 8/8 citations. With all six paths supplied up front, Qwen4 still read the root, both linked instructions, then the policies in order. A root-only opener is staged. Live changed-rule delivery remains open.",
-        "common_coding": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline. Separate CSV boundary checks on exact archived sources: Qwen4 35B Q4, high/512 12/32. Supplemental weighted scheduling: Four-expert Q4 high returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs. Four-expert Q4 high passed 4/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 experts4 high/512 3/5.",
+        "common_coding": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline. Separate CSV boundary checks on exact archived sources: Qwen4 35B Q4, high/512 12/32. Supplemental weighted scheduling: Four-expert Q4 high returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs. Four-expert Q4 high passed 4/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 experts4 high/512 3/5. Real-timer Windows Node settlement: Q4 CPU q8 KV reasoning cap 512 passed 1/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture.",
         "long_context": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open. The exact 12,267-token four-checkpoint versus zero-checkpoint comparison is staged behind the current Continue run. It preserves the original runtime, four calibrated inputs and 10 GiB entry floor.",
         "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
@@ -3319,8 +3319,8 @@
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
-          "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+          "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
+          "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-qwen4-12267-after-editor-registration.json",

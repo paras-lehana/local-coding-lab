@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · confirm settlement with real Node timers.**
+The matrix contains **2,365 sealed attempts across 1,891 configurations**,
+with all **2,361** prior seals preserved. Four exact archived replies
+reproduced all twelve virtual-time verdicts. The new score, per-check
+results and process-event observation occupy separate columns.
+[Current tables](../reports/2026-12-14-experiment-tables-real-settlement-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-real-settlement-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-worker-pool-settlement-real-node-adoption.json)
+
 **14 December · grade two archived worker pools in confined Windows Node.**
 The matrix contains **2,361 sealed attempts across 1,891 configurations**
 and preserves all **2,359** prior attempt seals. Windows Node returned

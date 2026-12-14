@@ -1,5 +1,31 @@
 # Task log — Local Coding Lab
 
+**14 December · verify rollback sources for the next Qwen4 quant sweep.**
+All three potential donor artifacts matched pinned publisher sizes and LFS
+SHA-256 values. Read a bounded **4 KiB** from each remote restore URL and
+verified byte equality with each local file. At the current disk reading,
+the Bolt and Sarvam-M route would leave **0.48 GiB** above reserve for the
+Q6 trunk when reusing the qualified table. Native alias parity and donor
+dependency checks precede any rotation.
+[Restore-path verification](../reports/2026-12-14-qwen4-rotation-restore-verification.json)
+
+**14 December · confirm four archived worker pools with real timers.**
+Flint passed **3/3**, Qwen4 **1/3**, and Coder 14B and Qwen3 8B **0/3**.
+All twelve candidate verdicts and the twelve authored checks matched the
+virtual-time comparison. The new Node process-event column is alongside
+the original frozen grades. Added four ledger attempts and refreshed the
+model pins.
+[Live timer and isolation receipts](../reports/2026-12-14-worker-pool-settlement-real-node.md)
+
+**14 December · verify the lighter pre-lease process inventory.**
+Live positive and neutral fixtures, including the interpreter shim, matched
+WMI engine identities and creation times. A single scan took **3.5–4.8 ms**
+in-process and **1.49–1.56 s** through WMI. Keep the existing guard at launch.
+The private provisional-table compression recovered **28.46 MiB** with
+all **84** file digests verified. The closed Windows Node staging copy
+was removed as well.
+[Live process controls](../reports/2026-12-14-windows-prelease-inventory-live-shadow.md)
+
 **14 December · qualify a low-RAM route to the two archived Node grades.**
 Rechecked all live native thresholds and found zero admissions across
 275 Qwen4 samples. Qualified a confined Windows Node runner with an

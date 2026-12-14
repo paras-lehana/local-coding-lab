@@ -1,5 +1,12 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**14 December · confirm worker-pool settlement in Windows Node.**
+The archived Q4 answer passed **0/3**, matching the virtual-time grade.
+It settles before a replacement worker completes and loses a null
+rejection. The process monitor observed zero unhandled rejections in
+these three cases.
+[Exact real-time comparison](../../../reports/2026-12-14-worker-pool-settlement-real-node.md)
+
 **14 December · test the archived CSV parser on longer inputs.**
 The implementation scored **0/8**. It returned three rows for the 28 KB
 quoted field when supplied in one chunk and 614 rows under uneven chunks.

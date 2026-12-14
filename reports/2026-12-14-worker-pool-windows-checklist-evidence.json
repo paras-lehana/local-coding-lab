@@ -1,0 +1,46 @@
+{
+  "schema": "local-coding-lab-archived-windows-node-model-checklists-v1",
+  "source": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-native-windows-results.json",
+    "evidence_sha256": "14f996e901fb47589c991a78705d63c7b5f426f978690ce4a6ad1e376f4941f1"
+  },
+  "ledger_adoption": {
+    "evidence_reference": "reports/2026-12-14-worker-pool-native-windows-adoption.json",
+    "evidence_sha256": "e74ce94add702e9fd40c09c39695991a882df3ab7910dac7e97a43d6aea9527e"
+  },
+  "updated_model_checklists": {
+    "M27": {
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-worker-pool-quiescence-and-interrupt.json",
+        "evidence_sha256": "0703073f6ac2923a1245700975de10fb07ec20951f16f2c56db5fffdac21d252"
+      },
+      "linked_ledger_attempt": {
+        "configuration_id": "dec4-m27-cpu0-full12-js-pool-root-ab-a",
+        "selected_attempt": "dec4-m27-cpu0-full12-js-pool-root-ab-a.archived-worker-pool-windows-node",
+        "attempt_sha256": "88f8781b4d55b303cfed2f4ad87e2e3f3a6da70cf9d57c36a73add3e28cb4697"
+      },
+      "bounded_windows_node_passed": 3,
+      "bounded_windows_node_scored": 9,
+      "first_rejection_behavior": false,
+      "no_unhandled_in_tested_scenario": true,
+      "full_frozen_grade": null
+    },
+    "M32": {
+      "prior_checklist_pin": {
+        "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
+        "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+      },
+      "linked_ledger_attempt": {
+        "configuration_id": "dec5-m32-tail-js_pool",
+        "selected_attempt": "dec5-m32-tail-js_pool.archived-worker-pool-windows-node",
+        "attempt_sha256": "b8941c5f06376ed076e5f28a008548a70089c7f0a60f799f3809833445b0e104"
+      },
+      "bounded_windows_node_passed": 2,
+      "bounded_windows_node_scored": 8,
+      "first_rejection_behavior": false,
+      "no_unhandled_in_tested_scenario": true,
+      "full_frozen_grade": null
+    }
+  },
+  "new_model_requests": 0
+}

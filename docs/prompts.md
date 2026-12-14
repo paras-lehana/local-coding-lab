@@ -1,5 +1,72 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the model checklists while the native queue waits.**
+Confirm real-timer worker-pool behavior, reduce the cost of checking
+whether an inference slot is empty, and verify restore sources for the
+Qwen4 precision rotation.
+
+#### A. Business summary
+
+Flint passed all three real-timer worker-pool cases. Qwen4 passed one.
+Coder 14B and Qwen3 8B failed all three. The four checklists now show
+what each emitted implementation can safely be trusted to do on this
+fixture. The shared-table precision experiment has three verified
+restore sources for potential donor weights.
+
+#### B. Technical summary
+
+Windows Node reproduced all twelve archived QuickJS verdicts and all
+twelve authored controls under AppContainer and Job isolation. Four
+ledger attempts preserve the 2,361 earlier seals. The scanner shadow
+matched the production WMI inventory on live positive and neutral
+fixtures. The in-process scan took 3.5–4.8 ms versus 1.49–1.56 s for WMI.
+Compressed 84 preserved files with matching hashes, and removed the
+closed 91,380,224-byte Node staging copy. Pinned Hub metadata and 4 KiB
+HTTP ranges matched each of the three restore candidates. The matrix,
+model checklists, model reports and task plan carry the added evidence.
+
+#### C. Pointer status
+
+| # | Pointer | Status | Evidence |
+|---|---|---|---|
+| 1 | Continue model comparisons | Partial | Four real Node grades and six refreshed model evidence chains |
+| 2 | Recover headroom safely | Partial | Live inventory timing, exact-copy cleanup and reversible compression |
+| 3 | Advance the precision sweep | Partial | Three rollback sources and current Q6 storage projection |
+
+#### D. Additional findings
+
+Qwen4 waits for running workers in its error path and leaves a separate
+promise pending on success. Flint's pass across the same three tests
+provides an exact comparison on asynchronous code.
+
+#### E. Pending items
+
+The active Qwen4 cache arm, LFM3 package matrix, shared-table inference
+parity, higher quantization, live editor and engine comparisons retain
+their respective floors and results requirements.
+
+#### F. Suggestions
+
+Use source-grounded Qwen4 and the verified Flint concurrency results
+for their measured tasks. Compare Qwen4 precision with the lookup fixed.
+Retain the authoritative inventory immediately before an engine launch
+and use the lighter inventory for a passive probe.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — checked concurrency and prepared precision comparisons
+
+What's done
+- Confirmed the concurrency behavior in four archived coding answers on Windows. Flint passed all three checks.
+- Verified a faster way to inspect whether a model process is already running.
+- Checked the sources needed to restore three large model files before any disk rotation.
+
+Suggested next steps
+- Run the pending context and precision comparisons when the workstation has enough available memory.
+- Keep separate rankings for following linked project instructions and for executing difficult asynchronous code.
+```
+
 **14 December · reread the article decisions and verify the next native gates.**
 Keep the eleven reviews connected to current ranks, confirm what the workstation
 can run, and advance the two pending worker-pool grader cases without competing

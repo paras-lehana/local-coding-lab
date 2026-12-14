@@ -1,5 +1,14 @@
 # December article review and experiment decisions
 
+**14 December · confirm coding behavior with real timers and qualify the lighter pre-lease scan.**
+Flint's original IQ3 answer passed **3/3** settlement checks and Qwen4
+CPU Q4 passed **1/3**. Coder 14B and Qwen3 8B passed **0/3**. This preserves
+Qwen4's linked-rule and saved-edit lead while distinguishing Flint's
+stronger result on the archived concurrency task. The live scanner
+shadow agreed with WMI before and after owned fixture exits.
+[Real-time coding results](../../../reports/2026-12-14-worker-pool-settlement-real-node.md)
+· [Pre-lease inventory](../../../reports/2026-12-14-windows-prelease-inventory-live-shadow.md)
+
 **14 December · check the current Windows headroom and remaining Node grades.**
 The Qwen4 control logged **275** samples with no admissions and a **4.16 GiB**
 peak. The early LFM3 Q6 lane still requires **5 GiB**. Almost all currently

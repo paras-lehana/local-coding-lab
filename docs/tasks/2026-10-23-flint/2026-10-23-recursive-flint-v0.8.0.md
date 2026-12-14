@@ -1,5 +1,11 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**14 December · confirm the original IQ3 worker pool with real timers.**
+The same archived UD-IQ3_XXS reply passed **3/3** in confined Windows Node,
+including rejection while a peer stayed pending. The process monitor saw
+zero unhandled rejections during these checks.
+[Four-deployment comparison](../../../reports/2026-12-14-worker-pool-settlement-real-node.md)
+
 **14 December · supplemental weighted scheduling.** The original UD-IQ3_XXS scheduling reply preserved all five inputs and returned every exact profit. The 512-job overlap case took 2,565 observed Python line events.
 [Five isolated cases and original verdicts](../../../reports/2026-12-14-archive-schedule-overlap-wasi.md)
 
