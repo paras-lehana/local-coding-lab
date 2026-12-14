@@ -313,6 +313,13 @@ then measures reuse, time to visible output, edited-rule accuracy and
 the omission check.
 [Live registration](../../../reports/2026-12-13-qwen4-12267-checkpoint-live-queue.json)
 
+**14 December · verify the larger occupied packets.** The original
+64K and 128K packets rendered to 49,123 and 98,332 tokens with the
+native template and zero-tensor tokenizer. Both preserve the exact
+67-token omitted-source case. The edited line leaves 24,470 and
+49,076 candidate reuse tokens. Full-weight generation and actual
+KV residency remain open. [64K and 128K controls](../../../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

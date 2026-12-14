@@ -1,5 +1,13 @@
 # RAM, VRAM, quantization and context
 
+**14 December · calibrate the occupied 64K and 128K Qwen4 inputs.**
+The two full inputs occupy 49,123 and 98,332 tokens. The middle
+edit can reuse at most 24,470 and 49,076 prefix tokens. The native
+tokenizer needed at most 123.23 MiB of working set. A full-weight
+trial still has to measure allocator capacity, page residency,
+fresh prefill and the final rule answer.
+[Exact packets and remaining controls](../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
+
 **14 December · observe storage allocation and drive headroom separately.**
 Prism's idle CUDA DLL occupied **301.33 MiB**
 less after lossless compression, while volume-wide free space dropped

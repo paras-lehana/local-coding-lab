@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**14 December · unblock exact verification of larger Qwen4 prompts.**
+
+#### A. Business summary
+
+The lab can now verify the prepared 64K and 128K-slot prompts and
+reject an altered instruction before the long coding inference starts.
+
+#### B. Technical summary
+
+Replayed eight archived prompt bodies with the pinned renderer and
+zero-tensor CPU tokenizer. Added a packet verifier that binds the
+observed single-slot size, render and token-vector hashes, and remaining
+space for output. Four regressions cover the large vector, invalid slot,
+insufficient reply reserve, and altered bytes.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| 64K occupied prompt | Verified input | 49,123 tokens, 24,470 matching prefix tokens after edit |
+| 128K occupied prompt | Verified input | 98,332 tokens, 49,076 matching prefix tokens after edit |
+| Weighted trials | Queued by prerequisite | 12K checkpoints, then the occupied 32K control |
+| RAM cleanup | Audited | Only the owned waiting processes and installed controls were found; no process changes |
+
+#### D. Additional findings
+
+Every repeated vector is identical. Both omitted cases have the same
+67-token vector. The first renderer call omitted two required helper
+fields. The corrected call reproduced the original hash.
+
+#### E. Pending items
+
+Collect native memory and model answers subject to the existing
+serial admission.
+
+#### F. Agent suggestions
+
+Use the observed single-slot capacity and sealed vector before
+dispatching a larger payload.
+
+#### G. Manager Copy Block
+
+```text
+Prepared and verified Qwen4's 49,123- and 98,332-token prompts.
+Runtime memory and correctness at those sizes still require generation.
+```
+
+[Occupied prompt proof](../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
+
 **14 December · repeat the compact schema pair when memory permits.**
 
 #### A. Business summary

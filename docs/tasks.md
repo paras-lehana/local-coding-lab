@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · verify the Qwen4 packets above the short-context input limit.**
+All eight native template and CPU tokenizer runs reproduced the frozen
+source and render hashes. The exact 98,332-ID vector passes the 128K
+packet verifier with a 1,024-token output reserve and 128-token margin.
+The edited rule and omission remain staged for weighted generation.
+[Exact packet proof and replay order](../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
+
 **14 December · test schema-constrained retry rules on both compact quants.**
 The capacity retry dispatched four native requests with identical prompts
 and a five-integer JSON response schema. Both Q4 and Q8 delivered valid

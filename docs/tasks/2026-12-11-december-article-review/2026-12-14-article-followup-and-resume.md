@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · verify the 64K and 128K packets.** All eight
+native template and vocabulary passes reproduced the frozen render
+hashes. The full 128K-slot prompt has 98,332 IDs. Its dedicated
+verifier allows that exact vector within the declared slot and
+output reserve. Both weighted context arms remain open behind the
+12K checkpoint and occupied 32K controls.
+[Exact context packets](../../../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
+
 **Latest 14 December · run both compact schema variants.** After a
 fresh lower-RAM window opened, Qwen3 Q4 and Q8 completed both requests
 each. The schema fixed the JSON output in four of four cases. All four
