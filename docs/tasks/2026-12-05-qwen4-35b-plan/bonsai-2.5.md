@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**14 December · verify the complete draft and the PTQ1_0 upgrade.** All
+15 complete draft tensor spans match across the three MTP files. The
+installed plain PTQ1_0 backbone and publisher ranges reproduced the
+entire PTQ1_0-MTP GGUF checksum through a streaming check. Use `none`
+for the plain baseline and distinguish a loaded head with generation
+drafts blocked from the one-token and three-token arms.
+[Complete payload proof and exact trial settings](../../../reports/2026-12-14-bonsai-complete-mtp-draft-and-controls.md)
+
 **14 December · compare actual weight bytes across the six packings.**
 The three plain files match on all 6,144 decoded ternary weights and 2,048
 F32 values sampled per comparison. Each MTP package preserves four sampled

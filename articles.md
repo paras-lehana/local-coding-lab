@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · verify the complete draft behind Bonsai's speed comparison.**
+Prism's three draft-enabled formats share the complete 238,983,168-byte
+draft payload. The installed PTQ1_0 backbone reproduces the exact publisher
+MTP checksum with its header and ranged draft. Use the same verified MTP
+file for the explicit plain, head-loaded and active-draft controls.
+[Complete payload and source checks](reports/2026-12-14-bonsai-complete-mtp-draft-and-controls.md)
+
 **14 December · verify the Bonsai under-6-GB packing claim on actual data.**
 The PTQ1_0, PQ2_0 and Q2_0 samples agree after decoding, including scale and
 sign. Four sampled backbone ranges and one range in each of the 15 draft

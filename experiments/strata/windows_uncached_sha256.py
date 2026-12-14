@@ -1,5 +1,6 @@
 """Hash an installed Windows model or runtime file with bounded unbuffered reads."""
 
+from collections.abc import Callable
 from contextlib import contextmanager
 import ctypes as C
 from ctypes import wintypes as W
@@ -68,8 +69,14 @@ def _read(api, handle, address, count: int):
         raise OSError(f"short read while hashing: requested {count}, read {observed.value}")
 
 
-def hash_installed_file(file: Path) -> dict:
-    """Hash whole aligned sectors directly, and read the final partial sector separately."""
+def hash_installed_file(
+    file: Path, *, consume: Callable[[int, memoryview], None] | None = None
+) -> dict:
+    """Hash aligned sectors and pass their offsets to an optional consumer.
+
+    The consumer receives a read-only view of the current chunk, including
+    any final partial sector. The view is valid only until it returns.
+    """
     api = _kernel()
     file = file.resolve(strict=True)
     with _reader(api, file, FILE_FLAG_NO_BUFFERING) as handle:
@@ -88,17 +95,21 @@ def hash_installed_file(file: Path) -> dict:
         try:
             if address % alignment:
                 raise OSError("read buffer failed the file sector alignment")
-            data = memoryview((C.c_ubyte * CHUNK_BYTES).from_address(address)).cast("B")
+            data = memoryview((C.c_ubyte * CHUNK_BYTES).from_address(address)).cast("B").toreadonly()
             digest = sha256()
             for offset in range(0, direct, CHUNK_BYTES):
                 count = min(CHUNK_BYTES, direct - offset)
                 _read(api, handle, address, count)
                 digest.update(data[:count])
+                if consume is not None:
+                    consume(offset, data[:count])
             if tail:
                 with _reader(api, file, 0) as buffered:
                     _checked(api.SetFilePointerEx(buffered, direct, None, 0))
                     _read(api, buffered, address, tail)
                     digest.update(data[:tail])
+                    if consume is not None:
+                        consume(direct, data[:tail])
         finally:
             _checked(api.VirtualFree(address, 0, 0x8000))
     return {"sha256": digest.hexdigest(), "bytes": actual_size.value,

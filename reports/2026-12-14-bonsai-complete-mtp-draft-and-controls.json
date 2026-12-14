@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-14",
+  "draft_receipt_sha256": "a393ba1f213a31b2c21998fc952772e18d25fe96e8c2bc64979cc41b3615059c",
+  "reconstruction_receipt_sha256": "c7eb7db0142dfdbd94942a55557727897b7513cde8fecd700c8417be5676fa04",
+  "full_draft": {
+    "publisher_revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+    "prior_range_receipt_sha256": "54d4de0790421cce25883441bbd646b152cb5e1653346d148dc6198ac60123a7",
+    "requests": {
+      "PTQ1_0": {
+        "file": {
+          "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+          "bytes": 6232818944,
+          "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+        },
+        "start_byte": 5993835776,
+        "stop_byte_exclusive": 6232818944,
+        "bytes": 238983168,
+        "suffix_sha256": "ba49a88fc1129bd625f8bc91770487ad9d604a8f6f5f7bf3e6c71171fef2fbb9",
+        "range_count": 15,
+        "elapsed_seconds": 89.479,
+        "tensor_spans": [
+          {
+            "name": "blk.64.attn_k.weight",
+            "bytes": 2949120,
+            "offset": 5993835776,
+            "sha256": "cdd8b8082b2c2b2bc7e1557291823a4ee588605b2380a7c37fa115b5bb1b7235"
+          },
+          {
+            "name": "blk.64.attn_k_norm.weight",
+            "bytes": 1024,
+            "offset": 5996784896,
+            "sha256": "17ea71d79ea38c13bb2de8af590b188c389f5fea3433108144a4da1a97c572dc"
+          },
+          {
+            "name": "blk.64.attn_norm.weight",
+            "bytes": 20480,
+            "offset": 5996785920,
+            "sha256": "c37183e116d660ddaea35559eba5a8d6a643ac76c7b079883d7f6c1e899bde0d"
+          },
+          {
+            "name": "blk.64.attn_output.weight",
+            "bytes": 17694720,
+            "offset": 5996806400,
+            "sha256": "c00d5f1ef7b5f07bee92c1989ccfb9baf1a03ac8ff46ed78a82f209ff6b32b00"
+          },
+          {
+            "name": "blk.64.attn_q.weight",
+            "bytes": 35389440,
+            "offset": 6014501120,
+            "sha256": "dbe8d867c3fb95fb590c9ea5272f0c4ef285d9339ebe5b935b9eb6ec9487bab1"
+          },
+          {
+            "name": "blk.64.attn_q_norm.weight",
+            "bytes": 1024,
+            "offset": 6049890560,
+            "sha256": "6314567d4193717ead2fb632d7f5deff70774faa23d1c6683510b0f9fb8ab36e"
+          },
+          {
+            "name": "blk.64.attn_v.weight",
+            "bytes": 2949120,
+            "offset": 6049891584,
+            "sha256": "3c7dd97bfae6359f6e772bad00d4cdd1f311ff6c3045e4b818f89d9ff6c3fbac"
+          },
+          {
+            "name": "blk.64.ffn_down.weight",
+            "bytes": 50135040,
+            "offset": 6052840704,
+            "sha256": "b174ddee4b2a52a20a4ed2390bf3894f693360e80079cc3ab82e702592203c75"
+          },
+          {
+            "name": "blk.64.ffn_gate.weight",
+            "bytes": 50135040,
+            "offset": 6102975744,
+            "sha256": "524c80a883abdf6870608702fde73862a13eff0c18977fa687cb3bb0e13737a3"
+          },
+          {
+            "name": "blk.64.ffn_up.weight",
+            "bytes": 50135040,
+            "offset": 6153110784,
+            "sha256": "e300ccbdc706d4e46acc424306d354bff6bd66ac2f83f3e0b338aae9d99096dc"
+          },
+          {
+            "name": "blk.64.nextn.eh_proj.weight",
+            "bytes": 29491200,
+            "offset": 6203245824,
+            "sha256": "252eb14f385e15821021c921a274a5ac5e19a11ab1feb61ad48e07eb4be6e4ad"
+          },
+          {
+            "name": "blk.64.nextn.enorm.weight",
+            "bytes": 20480,
+            "offset": 6232737024,
+            "sha256": "7873cfc65509c27d69595b1468bf6839eb9c90961cc5adb6c8559c004c58664a"
+          },
+          {
+            "name": "blk.64.nextn.hnorm.weight",
+            "bytes": 20480,
+            "offset": 6232757504,
+            "sha256": "a81e908eee532aae2c88d736dbe36b343bb19ccc9d609483011605742f7dad06"
+          },
+          {
+            "name": "blk.64.nextn.shared_head_norm.weight",
+            "bytes": 20480,
+            "offset": 6232777984,
+            "sha256": "9015cccc09d03901b8abb5c54885404aa874d923c142f6c5d4a83ae721d212a4"
+          },
+          {
+            "name": "blk.64.post_attention_norm.weight",
+            "bytes": 20480,
+            "offset": 6232798464,
+            "sha256": "281e05fcc615febcc9f259911166630bb7a5518a033628451c4dd1ef9ea10d8b"
+          }
+        ]
+      },
+      "PQ2_0": {
+        "file": {
+          "filename": "Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf",
+          "bytes": 7492338944,
+          "sha256": "ededc9fc0a8a6a8dd30914d107b2d2ce7674d789f1d05a1a481f240609aa6c23"
+        },
+        "start_byte": 7253355776,
+        "stop_byte_exclusive": 7492338944,
+        "bytes": 238983168,
+        "suffix_sha256": "ba49a88fc1129bd625f8bc91770487ad9d604a8f6f5f7bf3e6c71171fef2fbb9",
+        "range_count": 15,
+        "elapsed_seconds": 103.91,
+        "tensor_spans": [
+          {
+            "name": "blk.64.attn_k.weight",
+            "bytes": 2949120,
+            "offset": 7253355776,
+            "sha256": "cdd8b8082b2c2b2bc7e1557291823a4ee588605b2380a7c37fa115b5bb1b7235"
+          },
+          {
+            "name": "blk.64.attn_k_norm.weight",
+            "bytes": 1024,
+            "offset": 7256304896,
+            "sha256": "17ea71d79ea38c13bb2de8af590b188c389f5fea3433108144a4da1a97c572dc"
+          },
+          {
+            "name": "blk.64.attn_norm.weight",
+            "bytes": 20480,
+            "offset": 7256305920,
+            "sha256": "c37183e116d660ddaea35559eba5a8d6a643ac76c7b079883d7f6c1e899bde0d"
+          },
+          {
+            "name": "blk.64.attn_output.weight",
+            "bytes": 17694720,
+            "offset": 7256326400,
+            "sha256": "c00d5f1ef7b5f07bee92c1989ccfb9baf1a03ac8ff46ed78a82f209ff6b32b00"
+          },
+          {
+            "name": "blk.64.attn_q.weight",
+            "bytes": 35389440,
+            "offset": 7274021120,
+            "sha256": "dbe8d867c3fb95fb590c9ea5272f0c4ef285d9339ebe5b935b9eb6ec9487bab1"
+          },
+          {
+            "name": "blk.64.attn_q_norm.weight",
+            "bytes": 1024,
+            "offset": 7309410560,
+            "sha256": "6314567d4193717ead2fb632d7f5deff70774faa23d1c6683510b0f9fb8ab36e"
+          },
+          {
+            "name": "blk.64.attn_v.weight",
+            "bytes": 2949120,
+            "offset": 7309411584,
+            "sha256": "3c7dd97bfae6359f6e772bad00d4cdd1f311ff6c3045e4b818f89d9ff6c3fbac"
+          },
+          {
+            "name": "blk.64.ffn_down.weight",
+            "bytes": 50135040,
+            "offset": 7312360704,
+            "sha256": "b174ddee4b2a52a20a4ed2390bf3894f693360e80079cc3ab82e702592203c75"
+          },
+          {
+            "name": "blk.64.ffn_gate.weight",
+            "bytes": 50135040,
+            "offset": 7362495744,
+            "sha256": "524c80a883abdf6870608702fde73862a13eff0c18977fa687cb3bb0e13737a3"
+          },
+          {
+            "name": "blk.64.ffn_up.weight",
+            "bytes": 50135040,
+            "offset": 7412630784,
+            "sha256": "e300ccbdc706d4e46acc424306d354bff6bd66ac2f83f3e0b338aae9d99096dc"
+          },
+          {
+            "name": "blk.64.nextn.eh_proj.weight",
+            "bytes": 29491200,
+            "offset": 7462765824,
+            "sha256": "252eb14f385e15821021c921a274a5ac5e19a11ab1feb61ad48e07eb4be6e4ad"
+          },
+          {
+            "name": "blk.64.nextn.enorm.weight",
+            "bytes": 20480,
+            "offset": 7492257024,
+            "sha256": "7873cfc65509c27d69595b1468bf6839eb9c90961cc5adb6c8559c004c58664a"
+          },
+          {
+            "name": "blk.64.nextn.hnorm.weight",
+            "bytes": 20480,
+            "offset": 7492277504,
+            "sha256": "a81e908eee532aae2c88d736dbe36b343bb19ccc9d609483011605742f7dad06"
+          },
+          {
+            "name": "blk.64.nextn.shared_head_norm.weight",
+            "bytes": 20480,
+            "offset": 7492297984,
+            "sha256": "9015cccc09d03901b8abb5c54885404aa874d923c142f6c5d4a83ae721d212a4"
+          },
+          {
+            "name": "blk.64.post_attention_norm.weight",
+            "bytes": 20480,
+            "offset": 7492318464,
+            "sha256": "281e05fcc615febcc9f259911166630bb7a5518a033628451c4dd1ef9ea10d8b"
+          }
+        ]
+      },
+      "Q2_0": {
+        "file": {
+          "filename": "Ternary-Bonsai-2.5-27B-Q2_0-mtp.gguf",
+          "bytes": 7912178944,
+          "sha256": "b0f83de8481c3200c529aef5fb495dbfedf2a4a3f017f7a3ea0a69c67be1d306"
+        },
+        "start_byte": 7673195776,
+        "stop_byte_exclusive": 7912178944,
+        "bytes": 238983168,
+        "suffix_sha256": "ba49a88fc1129bd625f8bc91770487ad9d604a8f6f5f7bf3e6c71171fef2fbb9",
+        "range_count": 15,
+        "elapsed_seconds": 104.375,
+        "tensor_spans": [
+          {
+            "name": "blk.64.attn_k.weight",
+            "bytes": 2949120,
+            "offset": 7673195776,
+            "sha256": "cdd8b8082b2c2b2bc7e1557291823a4ee588605b2380a7c37fa115b5bb1b7235"
+          },
+          {
+            "name": "blk.64.attn_k_norm.weight",
+            "bytes": 1024,
+            "offset": 7676144896,
+            "sha256": "17ea71d79ea38c13bb2de8af590b188c389f5fea3433108144a4da1a97c572dc"
+          },
+          {
+            "name": "blk.64.attn_norm.weight",
+            "bytes": 20480,
+            "offset": 7676145920,
+            "sha256": "c37183e116d660ddaea35559eba5a8d6a643ac76c7b079883d7f6c1e899bde0d"
+          },
+          {
+            "name": "blk.64.attn_output.weight",
+            "bytes": 17694720,
+            "offset": 7676166400,
+            "sha256": "c00d5f1ef7b5f07bee92c1989ccfb9baf1a03ac8ff46ed78a82f209ff6b32b00"
+          },
+          {
+            "name": "blk.64.attn_q.weight",
+            "bytes": 35389440,
+            "offset": 7693861120,
+            "sha256": "dbe8d867c3fb95fb590c9ea5272f0c4ef285d9339ebe5b935b9eb6ec9487bab1"
+          },
+          {
+            "name": "blk.64.attn_q_norm.weight",
+            "bytes": 1024,
+            "offset": 7729250560,
+            "sha256": "6314567d4193717ead2fb632d7f5deff70774faa23d1c6683510b0f9fb8ab36e"
+          },
+          {
+            "name": "blk.64.attn_v.weight",
+            "bytes": 2949120,
+            "offset": 7729251584,
+            "sha256": "3c7dd97bfae6359f6e772bad00d4cdd1f311ff6c3045e4b818f89d9ff6c3fbac"
+          },
+          {
+            "name": "blk.64.ffn_down.weight",
+            "bytes": 50135040,
+            "offset": 7732200704,
+            "sha256": "b174ddee4b2a52a20a4ed2390bf3894f693360e80079cc3ab82e702592203c75"
+          },
+          {
+            "name": "blk.64.ffn_gate.weight",
+            "bytes": 50135040,
+            "offset": 7782335744,
+            "sha256": "524c80a883abdf6870608702fde73862a13eff0c18977fa687cb3bb0e13737a3"
+          },
+          {
+            "name": "blk.64.ffn_up.weight",
+            "bytes": 50135040,
+            "offset": 7832470784,
+            "sha256": "e300ccbdc706d4e46acc424306d354bff6bd66ac2f83f3e0b338aae9d99096dc"
+          },
+          {
+            "name": "blk.64.nextn.eh_proj.weight",
+            "bytes": 29491200,
+            "offset": 7882605824,
+            "sha256": "252eb14f385e15821021c921a274a5ac5e19a11ab1feb61ad48e07eb4be6e4ad"
+          },
+          {
+            "name": "blk.64.nextn.enorm.weight",
+            "bytes": 20480,
+            "offset": 7912097024,
+            "sha256": "7873cfc65509c27d69595b1468bf6839eb9c90961cc5adb6c8559c004c58664a"
+          },
+          {
+            "name": "blk.64.nextn.hnorm.weight",
+            "bytes": 20480,
+            "offset": 7912117504,
+            "sha256": "a81e908eee532aae2c88d736dbe36b343bb19ccc9d609483011605742f7dad06"
+          },
+          {
+            "name": "blk.64.nextn.shared_head_norm.weight",
+            "bytes": 20480,
+            "offset": 7912137984,
+            "sha256": "9015cccc09d03901b8abb5c54885404aa874d923c142f6c5d4a83ae721d212a4"
+          },
+          {
+            "name": "blk.64.post_attention_norm.weight",
+            "bytes": 20480,
+            "offset": 7912158464,
+            "sha256": "281e05fcc615febcc9f259911166630bb7a5518a033628451c4dd1ef9ea10d8b"
+          }
+        ]
+      }
+    },
+    "full_suffix_equal_across_formats": true,
+    "tensor_storage_spans_equal_across_formats": {
+      "blk.64.attn_k.weight": true,
+      "blk.64.attn_k_norm.weight": true,
+      "blk.64.attn_norm.weight": true,
+      "blk.64.attn_output.weight": true,
+      "blk.64.attn_q.weight": true,
+      "blk.64.attn_q_norm.weight": true,
+      "blk.64.attn_v.weight": true,
+      "blk.64.ffn_down.weight": true,
+      "blk.64.ffn_gate.weight": true,
+      "blk.64.ffn_up.weight": true,
+      "blk.64.nextn.eh_proj.weight": true,
+      "blk.64.nextn.enorm.weight": true,
+      "blk.64.nextn.hnorm.weight": true,
+      "blk.64.nextn.shared_head_norm.weight": true,
+      "blk.64.post_attention_norm.weight": true
+    },
+    "completed_tensor_bytes_received": 716949504,
+    "lfm3_before": {
+      "time": 1797270575.898954,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 1.9527587890625,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 9.990009307861328,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6417.0,
+      "gpu_c": 45.91,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "disk_free_bytes": 13656170496,
+      "admissible": false
+    },
+    "lfm3_after": {
+      "time": 1797270684.7015214,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 2.2812156677246094,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 10.462936401367188,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6466.0,
+      "gpu_c": 45.34,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "disk_free_bytes": 13656170496,
+      "admissible": false
+    },
+    "models_loaded": 0,
+    "native_requests": 0,
+    "weight_bytes_written": 0
+  },
+  "ptq1_0_file_reconstruction": {
+    "plain_publisher_file": {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+      "bytes": 5993834848,
+      "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+    },
+    "mtp_publisher_file": {
+      "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "source_revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+    "source_trunk_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+    "identical_backbone_tensor_descriptors": 851,
+    "old_data_offset": 11120992,
+    "new_data_offset": 11121920,
+    "downloaded_mtp_header_range_bytes": 16777216,
+    "reconstructed_file_header_bytes": 11121920,
+    "reused_local_backbone_bytes": 5982713856,
+    "downloaded_draft_payload_bytes": 238983168,
+    "entire_draft_sha256": "ba49a88fc1129bd625f8bc91770487ad9d604a8f6f5f7bf3e6c71171fef2fbb9",
+    "reconstructed_file_sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431",
+    "uncached_read": {
+      "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+      "bytes": 5993834848,
+      "unbuffered_bytes": 5993834496,
+      "buffered_tail_bytes": 352,
+      "logical_sector_bytes": 512,
+      "buffer_alignment_bytes": 4096
+    },
+    "max_direct_read_bytes_per_second": 335544320,
+    "local_read_elapsed_seconds": 17.865,
+    "min_available_ram_bytes": 1612255232,
+    "min_available_commit_bytes": 9699557376,
+    "read_only_min_ram_bytes": 1610612736,
+    "read_only_min_commit_bytes": 8589934592,
+    "output_weight_file_written": false,
+    "native_requests": 0
+  },
+  "range_programs_sha256": {
+    "verify_bonsai_complete_draft.py": "398a3642bfe465a2dbd209a211d9a3745ad348e01733605c749c1a68603188af",
+    "verify_bonsai_mtp_reconstructed_checksum.py": "42fd6eef1794099e8e4a84fdca122caadd0b5f1ad3e90a16856c6ea52aea7bba"
+  },
+  "launcher_controls": {
+    "prism_source_commit": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+    "source_sha256": {
+      "tools/server/server-context.cpp": "052a723472a0361787a38c5ae926e8ecb50495cae86c154feceb6bdcde7b1735",
+      "common/speculative.cpp": "31c5472bcdb44f24281362ae82a6d82d7a7de556c5250862e543ab745ee3fbd5",
+      "common/common.cpp": "c5e24ff95a0c7bdec5817ca8f1b86009d7baf98c860901e41b5e9ba4931a5339",
+      "src/models/qwen35.cpp": "7836a151145aad443f6d7a648821770ea8d7024d8ff260d35a53cf4723b2ff43"
+    },
+    "ordinary_draft_off": [
+      "--spec-type",
+      "none"
+    ],
+    "loaded_no_generation_drafts": [
+      "--spec-type",
+      "draft-mtp",
+      "--spec-draft-n-max",
+      "1",
+      "--spec-draft-depth-max",
+      "1"
+    ],
+    "prompt_must_exceed_tokens": 1,
+    "hold_draft_window_fixed_across_loaded_arms": true,
+    "active_draft_token_caps": [
+      1,
+      3
+    ],
+    "active_draft_depth_max": 0,
+    "native_validated": false
+  },
+  "stock_separate_drafter_raw_storage_floor": {
+    "components": {
+      "existing_token_embedding_bytes": 278118400,
+      "existing_output_projection_bytes": 278118400,
+      "existing_output_norm_bytes": 20480,
+      "complete_draft_payload_bytes": 238983168
+    },
+    "total_bytes": 795240448,
+    "includes_gguf_header": false,
+    "native_validated": false
+  },
+  "native_requests": 0
+}

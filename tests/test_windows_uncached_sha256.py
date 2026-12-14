@@ -38,6 +38,29 @@ class WindowsUncachedHashTest(unittest.TestCase):
                     self.assertEqual(details["unbuffered_bytes"], 0)
                     self.assertEqual(details["buffered_tail_bytes"], len(payload))
 
+    def test_consumer_receives_offsets_and_partial_sector_in_order(self):
+        payload = bytes(range(256)) * 16384 + b"fragmented payload" * 300
+        payload_start = reader.CHUNK_BYTES - 41
+        consumed = 0
+        digest = sha256()
+
+        def consume(offset: int, data: memoryview) -> None:
+            nonlocal consumed
+            self.assertEqual(offset, consumed)
+            self.assertTrue(data.readonly)
+            digest.update(data[max(0, payload_start - offset):])
+            consumed += len(data)
+
+        with TemporaryDirectory() as work:
+            path = Path(work) / "offset-aware-read.bin"
+            path.write_bytes(payload)
+            details = reader.hash_installed_file(path, consume=consume)
+
+        self.assertGreater(details["buffered_tail_bytes"], 0)
+        self.assertEqual(consumed, len(payload))
+        self.assertEqual(details["sha256"], sha256(payload).hexdigest())
+        self.assertEqual(digest.hexdigest(), sha256(payload[payload_start:]).hexdigest())
+
 
 if __name__ == "__main__":
     unittest.main()

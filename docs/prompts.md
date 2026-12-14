@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · qualify Bonsai's exact MTP data without another installed copy.**
+The waiting benchmark queue kept its resource requirements. Verified all
+draft tensor data across the three formats, reproduced the official PTQ1_0
+MTP checksum from the local backbone and publisher ranges, and checked the
+distinct runtime controls for no drafting and a loaded head.
+[Reconstruction evidence and test order](../reports/2026-12-14-bonsai-complete-mtp-draft-and-controls.md)
+
 **14 December · keep the model campaign moving within the available RAM.**
 The active goal calls for safe resource recovery and autonomous benchmark
 progress. Compared actual Bonsai byte ranges and recorded the resulting

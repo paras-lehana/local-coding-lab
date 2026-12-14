@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · verify Bonsai's complete MTP layer and exact reconstruction.**
+All 15 full draft tensor spans match in three publisher files. The installed
+plain PTQ1_0 backbone plus header and draft ranges reproduced the MTP hash
+without writing another model file. The uncached reader now exposes chunk
+offsets for the exact reconstruction. [Full hashes and next controls](../reports/2026-12-14-bonsai-complete-mtp-draft-and-controls.md)
+
 **14 December · compare Bonsai's plain and MTP files during the queue wait.**
 Used pinned GGUF ranges to decode matching ternary and F32 samples across
 all three plain formats. Each of the 15 MTP tensors had a matching sample.
