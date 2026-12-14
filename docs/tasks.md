@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · test compact Inkling CPU offload math.** The installed
+b13016 CPU runtime matched an independently decoded reference in all
+24 operator cases. Exact weights and original scales came from the 32K,
+48K and 64K packs. The Job closed while LFM3 and HotRod still waited.
+[Native result and remaining load criteria](../reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+
 **14 December · qualify the compact Inkling GGUF ladder.** Verified three
 bounded headers and the publisher's three matching KV allocations. All
 three original coding samples reached 700 tokens without complete code.

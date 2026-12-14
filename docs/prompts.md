@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · test Inkling placement without another large download.**
+Used bounded publisher ranges to check the actual Q2_0 row data, expert
+selection and F32 scales on Windows. The check used a small owned CPU Job
+while weighted admission remained closed.
+[Result and next model runs](../reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+
 **14 December · continue with a compact native Inkling candidate.** Checked
 published Windows data, reconstructed physical expert placement from the
 three exact header ranges and inspected the archived code delivery. The

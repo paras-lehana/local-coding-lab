@@ -10,6 +10,13 @@ Quality ranks use actual replies or saved edits. The current ledger contains
 configurations**. All 58 expanded checklists have remaining cases.
 [Methodology](../../methodology.md) · [Coverage](../../experiment-matrix.md)
 
+**23:56 IST update.** The compact Inkling 32K, 48K and 64K GGUFs passed
+24 bounded expert-kernel checks on the Windows CPU. The 32K variant is
+first at one 2K slot once disk and memory qualify. Bonsai's matching
+packing samples and complete draft-payload check also passed.
+[Inkling results](../../../reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+· [Bonsai results](../../../reports/2026-12-14-bonsai-complete-mtp-draft-and-controls.md)
+
 **22:47 IST update.** The Bolt vision window closed below its RAM floor, and
 the compact event fallback also closed without a request. LFM3 Q4 is live
 in admission, with HotRod queued after it. Safe archive recovery raised

@@ -2,6 +2,12 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**23:56 IST · execute the compact Inkling expert operator.** The CPU
+backend handled real expert weights and scales from all three packs
+in 24 checks. The bounded Windows Job closed in 0.41 s. The 32K file
+remains first for mixed placement, and the benchmark queue keeps its
+weighted admission order. [Exact ranges and numeric results](../../../reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+
 **23:42 IST · add the compact Inkling GGUF ladder.** All three pinned
 headers preserve the expert scales. The publisher's 32K, 48K and 64K
 KV allocations agree with the existing cache projection. The archived

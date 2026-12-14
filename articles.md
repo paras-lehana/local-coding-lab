@@ -298,6 +298,15 @@ for direct. Windows kept its file cache and the lookup shard shares
 promoting the mapped profile.
 [Native reader measurements and limits](reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
 
+**14 December · test the portable Inkling alternative.** The 32K, 48K
+and 64K GGUFs preserve the original expert scales and use different
+choices for other tensors. On Windows, the installed CPU backend
+reproduced the reference dot products for the sampled Q2_0 rows across
+all three files. This supports a mixed-placement trial on the 3080.
+Full-model behavior for the compact packs and the separate 5.4 GB
+runtime still needs live grading.
+[CPU control and exact ranges](reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+
 
 **Publisher corrections.** Qwen Cloud now lists the hosted 35B model mentioned
 in “Will Qwen 435B Run on Your PC?” The article's no-hosted-API statement was

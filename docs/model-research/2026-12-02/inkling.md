@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**14 December · verify the Windows CPU expert operator.** All three compact
+packs matched the independent dot product on real Q2_0 rows with the original
+expert scales. The probe compared two physical layers, two input paths and
+an exact masked slot. The 32K pack stays first for a mixed-placement run.
+CUDA placement and code delivery still need the loaded model.
+[Native operator results](../../../reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
+
 **14 December · qualify the three compact Windows GGUF layouts.** The
 32K, 48K and 64K packages retain all **40** source expert scales, with
 **24** Q2_0 expert-down tensors each. The prior cache projection agrees
