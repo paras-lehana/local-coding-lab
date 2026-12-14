@@ -43,6 +43,11 @@ in 0.844 s with a synthetic decoder. Model execution and native
 token detokenization were outside the scope.
 [Recorded pipe cases](2026-12-14-lfm3-invoice-format-admission-terminal.json)
 
+The first transport check was superseded by the
+[source-shaped Windows pipe control](2026-12-14-hotrod-qwen4-owned-literal-pipeline.md).
+It handles the native `INFO`, cold prefill frames and emitted EOS while
+keeping the same frozen request, command and tokenization.
+
 ## Reproduce the CPU layout witness
 
 Compile the [witness](../experiments/strata/hotrod_native_layout_check.cpp)

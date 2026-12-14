@@ -1,5 +1,64 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the HotRod first-reply path during LFM3 admission.**
+Run concrete Windows launch controls without changing the frozen prompt
+or taking the next native slot from the current observer.
+
+#### A. Business summary
+
+The readiness and reply checks now account for the Windows engine's
+actual message format. They distinguish an exact answer with a clean
+exit from clipped output and plausible text followed by an error.
+
+#### B. Technical summary
+
+The earlier simulated parser refused startup `INFO` and cold
+`RESUME` frames. The revised collector validates effective settings
+before sending the sealed prompt. It preserves EOS in raw evidence,
+uses the installed tokenizer for displayed text, and validates the
+terminal counters. Seven controls ran inside a Windows Job. The
+corrected run closed at 157.22 MiB peak Job commit in 2.062 s.
+All 562 offline unit tests and all three PowerShell script parses passed.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Owned HotRod transport | Verified in controls | Seven real pipe exchanges with a simulated child and installed tokenizer |
+| HotRod native reply | Pending | Requires the serial handoff and native admission |
+| LFM3 Q4 batch-one | In admission | Current observer retains the slot |
+
+#### D. Additional findings
+
+The engine delivers a special end token in the raw stream. The
+collector retains this evidence and excludes only that terminal ID
+when decoding the visible answer.
+
+#### E. Pending items
+
+Complete the bounded silent-child control when admission permits,
+then use the new collector for the first native HotRod run after the
+existing queue.
+
+#### F. Agent suggestions
+
+Require clean closure and the exact visible reply before taking
+the new runtime into an instruction-heavy quality and performance
+comparison.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Windows model reply checks advanced
+
+What's done
+- Verified that the test collector handles the engine's startup messages and exact answer formatting.
+- It now distinguishes a clean reply from truncated output and from a process failure after the answer appears. The new checks used the installed model's tokenizer.
+
+Suggested next steps
+- Complete the first real reply through this engine, then compare runtimes on correct saved edits and total task time.
+```
+
 **14 December · continue the native queue and verify Qwen4 table reads.**
 Advance the comparisons with the existing resource floors and check
 which part of the HotRod startup can run in the live LFM3 waiting window.

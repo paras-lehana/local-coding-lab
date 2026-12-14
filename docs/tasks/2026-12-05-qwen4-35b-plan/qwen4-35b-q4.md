@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · qualify the HotRod reply collector.** The corrected
+collector checks the effective serve settings, accepts the cold
+prefill frames, keeps EOS in the raw token stream and grades the exact
+visible body with the installed tokenizer. Seven Windows pipe controls
+passed. GPU inference remains pending.
+[Exact launch transport evidence](../../../reports/2026-12-14-hotrod-qwen4-owned-literal-pipeline.md)
+
 **14 December · verify Qwen4's actual HotRod table reads.** The CPU
 witness resolved all lookup indices for the frozen prompt using the
 model's own constants. Direct with row cache, direct without and

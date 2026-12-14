@@ -1,0 +1,146 @@
+{
+  "schema": "hotrod-qwen4-owned-literal-pipeline-control-v1",
+  "status": "native-source-frames-replayed-through-windows-pipes",
+  "native_model_requests": 0,
+  "uses_synthetic_child": true,
+  "uses_installed_tokenizer": true,
+  "plan_v3_sha256": "77ec39eab52c863086ef0984b5d37aeeec83f4f4494da41bf13d4639a23fb1d0",
+  "request_wire_sha256": "be440890d25fd1575fc322a07ac186dd57c4d30620d07ffba290553556d1ed3c",
+  "collector_source_sha256": "04fe8f83f81d845b9f64ad948a091acdd4693bd1f51911869c9701de21b2661b",
+  "job_receipt_sha256": "f2309cd48a63323bd055b96c997f5b3a21abbd996edc3777ec7acfb55a334d5c",
+  "owned_job_empty": true,
+  "exit_code": 0,
+  "wall_seconds": 2.0619999999762513,
+  "peak_job_commit_bytes": 164855808,
+  "old_checker_rejections": [
+    {
+      "reason": "different startup banner",
+      "bytes_sent": 0
+    },
+    {
+      "reason": "unexpected line in cold transaction",
+      "bytes_sent": 149
+    }
+  ],
+  "ready_token_ids": [
+    44061
+  ],
+  "cases": {
+    "match": {
+      "exit_code": 0,
+      "finish": "stop",
+      "literal_pass": true,
+      "token_ids": [
+        44061,
+        248046
+      ],
+      "visible_token_ids": [
+        44061
+      ],
+      "visible": "READY",
+      "stop_token": 248046,
+      "prefill_progress": [
+        [
+          27,
+          27
+        ]
+      ],
+      "captured_stdout_sha256": "131a5971c194fa4bc2aedd796b45aba0ee6b379b8d88f008e552c21780dcadb6",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    },
+    "length": {
+      "exit_code": 0,
+      "finish": "length",
+      "literal_pass": false,
+      "token_ids": [
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061
+      ],
+      "visible_token_ids": [
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061,
+        44061
+      ],
+      "visible": "READYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADYREADY",
+      "stop_token": null,
+      "prefill_progress": [
+        [
+          27,
+          27
+        ]
+      ],
+      "captured_stdout_sha256": "bc9d28160312ae577a6b078792864573f5a235f050041047939ab4e5bda1e987",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    },
+    "nonzero-after-valid": {
+      "exit_code": 17,
+      "finish": "stop",
+      "literal_pass": false,
+      "token_ids": [
+        44061,
+        248046
+      ],
+      "visible_token_ids": [
+        44061
+      ],
+      "visible": "READY",
+      "stop_token": 248046,
+      "prefill_progress": [
+        [
+          27,
+          27
+        ]
+      ],
+      "captured_stdout_sha256": "131a5971c194fa4bc2aedd796b45aba0ee6b379b8d88f008e552c21780dcadb6",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    },
+    "wrong-cache": {
+      "protocol_error": "unexpected effective native settings",
+      "captured_stdout_sha256": "1fcbb68759613bf49a49137bd71f3ac0eaa53569eb21c54c4926a1082f38fba1",
+      "captured_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "native-error": {
+      "protocol_error": "native engine reported a request error",
+      "captured_stdout_sha256": "b73bd902fa61f3f3ed442a106dfce769c1d8d10225e7f75405b8c64aeb663ee4",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    },
+    "truncated": {
+      "protocol_error": "EOF or incomplete native line",
+      "captured_stdout_sha256": "6c598875951a9bc14fde71f6a633d914bc604f082648dc645817ee12ef221a0a",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    },
+    "tail-after-eos": {
+      "protocol_error": "unexpected token or token after EOS",
+      "captured_stdout_sha256": "95f9b76c7f2700cef128e55a681369da36d8b25be3ea32279b9cbb3a25ac07ab",
+      "captured_stderr_sha256": "45672d6a90e189fae3660dfa698122efe31fe9268e1b44389400724e7ddeba57"
+    }
+  },
+  "blocked_read_deadline_control": null
+}

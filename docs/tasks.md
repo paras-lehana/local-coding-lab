@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · validate HotRod's real framing through Windows pipes.**
+The source emits startup settings and prefill-status frames. Its token
+stream includes EOS. The revised collector preserves those frames,
+validates effective settings, and uses the installed Qwen4 tokenizer.
+Seven contained transport controls passed. The native model Job still
+follows the current admission sequence.
+[Protocol and control results](../reports/2026-12-14-hotrod-qwen4-owned-literal-pipeline.md)
+
 **14 December · sweep HotRod lookup cache sizes and I/O depth.**
 Twelve settings and thirty-six reference-matching gathers covered first,
 repeat and one middle-token edit. With 131,072 cached rows, the repeat
