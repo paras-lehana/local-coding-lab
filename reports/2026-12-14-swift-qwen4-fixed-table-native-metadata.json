@@ -1,0 +1,82 @@
+{
+  "recorded_at": "2026-12-14T13:41:00+05:30",
+  "scope": "compiled CPU vocabulary-only loader, no weights or generation",
+  "input_receipt_sha256": "dfe7e1891ad5c52db4290104f72a1639723bf8aa55d7f331ef09387048353d3e",
+  "route_sha256": "ea37357942172fb0da66cfea0b11e1e7e0b19b93b1604bd1c7b4d511d57f039e",
+  "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "operator_sha256": "85c874fa0134f1d5e099527fd3d8071543259009762c404b24480c8d49822d58",
+  "probe_sha256": "d08594a36d8adac4a973573980089969443c6fcbf47597a82f0dad1013b8ca0c",
+  "cpu_loader_sha256": "026369598b542db67eb42969f8b80674e66b9496bb8810ec1127c8d2984a7c9f",
+  "two_start_samples": [
+    1797235847.4641328,
+    1797235859.5339444
+  ],
+  "start": {
+    "utc_unix": 1797235859.7481782,
+    "ram_available_bytes": 4582522880,
+    "commit_available_bytes": 15057489920,
+    "disk_free_bytes": 13685870592
+  },
+  "cuda_visible_devices": "-1",
+  "native_requests": 0,
+  "sparse_fixture": {
+    "logical_bytes": 23664328672,
+    "physical_bytes": 11010048,
+    "step_limit_bytes": 67108864,
+    "written_directory_bytes": 11006432,
+    "directory_sha256": "53a22700ad8f7524bbc917cda0a24c14a93e620e6ce04350579d875068a796dc"
+  },
+  "passed": true,
+  "temporary_fixture_removed": true,
+  "installed_donor_unchanged": true,
+  "schema": "qwen4-swift-compiled-windows-vocab-only-v1",
+  "raw_receipt_sha256": "9bd82f5bd52b40a440b1a8125f67ef9ae6610d225083810f278d157fb24a4d7d",
+  "runs": {
+    "missing-table": {
+      "log_sha256": "4a89a09516c26a6c28217df78e7a0ac5a58413948e9c8bf6acab024f5f2f8cbb",
+      "vocab_only": false,
+      "added_external_table": false,
+      "missing_split": true,
+      "tensor_count": null,
+      "matching_witness": false,
+      "exit_code": 4,
+      "owned_job_empty": true,
+      "wall_seconds": 0.26500000001396984,
+      "peak_job_commit_bytes": 36274176,
+      "argv_sha256": "1ddb370e22b5e05b367a5f5cbe5a1165f0d231251c41c2e2e4d26fc70975132a"
+    },
+    "fixed-table": {
+      "log_sha256": "50c4905dbb9a146502f0397c20636b2ea9eda68e39dbd6260e6189530daa1646",
+      "vocab_only": true,
+      "added_external_table": true,
+      "missing_split": false,
+      "tensor_count": 912,
+      "matching_witness": true,
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.625,
+      "peak_job_commit_bytes": 124727296,
+      "argv_sha256": "06b263202b0b5e8375e448cafa77fcc0f46e2e15ee11acf2cdcf68480b86e80a"
+    }
+  },
+  "live_lfm3_sample_window": {
+    "sample_count": 417,
+    "admissions": 0,
+    "required_ram_gib": 5.25,
+    "peak_ram_gib": 4.992511749267578,
+    "last_sample": "2026-12-14T13:42:00+05:30",
+    "last_ram_gib": 4.7484130859375,
+    "last_commit_gib": 13.978565216064453,
+    "last_vram_free_mib": 6126.0
+  },
+  "complete_swift_trunk_downloaded": false,
+  "weight_tensor_values_loaded": false,
+  "later_idle_memory_check": {
+    "sample_unix": 1797236052.9606907,
+    "available_ram_gib": 3.742156982421875,
+    "vram_free_mib": 6146,
+    "three_observer_working_sets_bytes_sum": 59523072,
+    "ollama_loaded_models": 0,
+    "processes_terminated": 0
+  }
+}

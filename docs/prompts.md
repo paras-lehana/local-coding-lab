@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**14 December · qualify the Swift Qwen4 fixed-table loader.**
+
+#### A. Business summary
+
+The Windows loader successfully read the candidate's directory with the
+existing Qwen4 lookup. This advances the plan to test Swift without a second
+10.73 GiB lookup copy. A weighted trial still needs room for the new trunk.
+
+#### B. Technical summary
+
+Compared a pinned Swift Q4_K_M sparse header with and without the
+NTFS alias. The positive CPU vocabulary-only control matched 11 stock
+token IDs and registered 912 descriptors. The missing-split control
+exited 4. Used the existing Windows Job, stored only 10.50 MiB of
+metadata and removed the temporary file.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Swift table route | Metadata verified | Exact alias and matching vocabulary |
+| Fixture cleanup | Verified | Both Jobs empty, donor unchanged |
+| Native LFM3 queue | Live below load floor | 417 samples, 4.99 GiB peak |
+| Swift weighted trial | Pending | Full trunk transfer and native replies still required |
+
+#### D. Additional findings
+
+The successful Job closed in 0.625 s at 118.95 MiB peak commit.
+The temporary logical file size did not become physical usage.
+
+#### E. Pending items
+
+Complete the queued weighted alias comparison on stock Qwen4, then
+revalidate storage for the Q5/Q6 and Swift trunk comparisons.
+
+#### F. Agent suggestions
+
+Keep the matched table fixed, use exact delivery and drafting off for
+the first stock and Swift runs, then compare verified code and saved edits.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Swift lookup check
+
+- The Windows loader accepted Swift's directory with the existing Qwen4 lookup.
+- The temporary file was removed. Model quality and the full weight load are pending.
+```
+
 **14 December · review the December articles and advance the plan.**
 
 #### A. Business summary

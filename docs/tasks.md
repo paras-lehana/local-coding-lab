@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · verify Swift Qwen4 in the compiled CPU loader.** The
+header-only Swift trunk rejected a missing split. With the exact
+installed IQ4_NL lookup alias, the same loader registered **912** tensor
+descriptors and reproduced all **11** witness token IDs. Windows
+removed the 10.50 MiB sparse fixture after both Jobs closed.
+[Loader and cleanup evidence](../reports/2026-12-14-swift-qwen4-fixed-table-native-metadata.json)
+
 **14 December · reread the December articles and close HotRod's artifact checks.**
 All eleven reviews now feed the same resume order. The last GGUF shard
 passed its full SHA-256 in **21.781 s**. Swift's Q4_K_M trunk header has

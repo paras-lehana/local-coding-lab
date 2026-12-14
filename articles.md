@@ -96,6 +96,12 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+The compiled Windows CPU loader later accepted the published Swift Q4
+directory with the installed stock lookup. It found 912 tensor descriptors
+and matched the 11-token stock witness. Repeating without a table produced
+the expected missing split error. This qualifies the vocabulary-only path.
+[Swift native metadata and cleanup](reports/2026-12-14-swift-qwen4-fixed-table-native-metadata.json)
+
 **14 December follow-up.** All eleven articles have an updated summary and a
 test decision for the RTX 3080. HotRod's first model request now has a verified
 installed pack. Swift Qwen4's Q4_K_M trunk header passed a bounded read, and its

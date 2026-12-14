@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify Swift Q4 with the installed stock lookup.** The
+compiled Windows CPU loader accepted the exact Swift Q4_K_M directory
+with the NTFS alias to the existing lookup. It registered **912** tensor
+descriptors and produced the same 11-token witness as the stock baseline.
+The missing-table control rejected the split. Full-weight compatibility,
+reasoning behavior and code quality still require generation.
+[Both owned Jobs and fixture cleanup](../../../reports/2026-12-14-swift-qwen4-fixed-table-native-metadata.json)
+
 **14 December · close HotRod's exact artifact checks.** The final shard passed
 its complete SHA-256 in **21.781 s**. The current runtime and pack file
 identities, two hardlinks and five tokenizer files match the frozen literal

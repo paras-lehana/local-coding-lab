@@ -2,6 +2,19 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Later 14 December · compiled Swift metadata comparison.** The missing
+split control exited 4. Adding the existing lookup through the NTFS alias
+made the same CPU loader register **912** tensor descriptors and reproduce
+all 11 stock token IDs. The successful Job closed in **0.625 s** with
+**118.95 MiB** peak commit. The temporary sparse header used **10.50 MiB**
+and was removed after both Jobs exited. The weighted reference and Swift
+inference are still open. LFM3 retained its reservation, with **417** samples
+peaking at **4.99 GiB** available against **5.25 GiB**. A later idle check
+found zero Ollama models and **56.77 MiB** summed resident memory across the
+three candidate observers. Shared pages can appear in more than one
+working set. No observer was stopped.
+[Exact Jobs and live admission snapshot](../../../reports/2026-12-14-swift-qwen4-fixed-table-native-metadata.json)
+
 | Article | What it reports | Lab decision |
 |---|---|---|
 | Can Your Mac Run Qwen4? | The right runtime made Qwen4 decode about three times as fast as dense Qwen3.8-27B on the author's Mac. Lookup table placement explains much of the fit difference across apps. | Compare direct lookup and mmap on Windows with the same weights. Measure disk reads, RAM, commit and first visible text. |
