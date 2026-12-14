@@ -1,5 +1,57 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue HotRod packaging after restoring the ordinary reserve.**
+Export the two pinned tokenizers and check the effect of the chat
+template difference while the exact linked-file storage stages resume.
+
+#### A. Business summary
+
+Both tested Qwen4 packages encode the same test strings and render
+the same tested prompts. Their chat templates mark different parts
+of assistant history as generated output. The Windows pack remains
+pending available disk.
+
+#### B. Technical summary
+
+Exported both HotRod tokenizers and compared five output files, nine
+token fixtures, and six Jinja controls. Four generation spans differ
+and all rendered prompt bytes match. An exclusive operation preserved
+both aliases and the SHA-256 of one compressed CUDA library record.
+The next observer is live for the remaining three candidate groups.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Compare tokenization and chat templates | Done for the recorded fixtures | Nine token and six prompt checks |
+| Recover the remaining HotRod pack space | Pending | Initial shared library completed and remaining groups queued |
+| Run LFM3 and Windows HotRod | Pending | Existing RAM and disk admission checks |
+
+#### D. Additional findings
+
+A byte-different chat template can deliver the same rendered inference
+input on tested messages. Assistant generation spans still vary.
+
+#### E. Pending items
+
+The live benchmark must verify the actual request, loaded artifacts,
+draft counters and saved edits.
+
+#### F. Suggestions
+
+Record both source-template and native rendered-prompt hashes in
+cross-runtime comparisons.
+
+#### G. Manager Copy Block
+
+```text
+Two Qwen4 tokenizers matched nine token fixtures and six prompt renders.
+The templates differ in assistant generation spans.
+A linked CUDA library was compressed and the remaining checks are queued.
+```
+
+[Exact tokenizer and disk evidence](../reports/2026-12-14-hotrod-tokenizer-and-linked-capacity.md)
+
 **14 December · recover disk space while native admission remains live.**
 Check exact inactive runtime storage, restore ordinary admission if
 needed, and measure the remaining HotRod pack gap.

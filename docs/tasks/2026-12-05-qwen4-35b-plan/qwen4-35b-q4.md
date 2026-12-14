@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · compare exact HotRod tokenizer exports.**
+The installed and publisher inputs exported four byte-identical tokenizer
+files and separate chat templates. All nine token fixtures and six
+rendered prompts matched. Four assistant-history controls have distinct
+generation spans. [Export, prompt and storage controls](../../../reports/2026-12-14-hotrod-tokenizer-and-linked-capacity.md)
+
 **14 December · check the HotRod branch against the installed Q4.**
 The header-only packer accounted for all **882 tensors** and projected
 **1.47 GiB** of additional dense data. It flagged **121** Q8_0

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · prove the tokenizer and extend the idle disk recovery.**
+HotRod's tokenizer produced matching IDs for **nine** controls and
+prompt bytes for **six** rendered histories. Four assistant generation
+spans differ. A verified shared b13016 CUDA library freed **231.45 MiB**
+of file allocation and preserved both names. The next three library
+checks are queued behind fresh disk and the active LFM3 admission
+priority. [Exact comparison and queued recovery](../reports/2026-12-14-hotrod-tokenizer-and-linked-capacity.md)
+
 **14 December · restore LFM3's disk reserve and recalculate HotRod staging.**
 One inactive Prism DLL reclaimed **301.33 MiB**
 of its allocation. Windows reported less volume-wide free space in that
