@@ -1,0 +1,3671 @@
+{
+  "wire_report_sha256": "c4758a0033192f9a8f19138edada0bdc711dbb561696927791b358f61af6240a",
+  "route_report_sha256": "130b42ac0556808c1ffba89a4069afb5e7a9130a5cce4f91a73d79aa7a440b9f",
+  "summary": {
+    "reviewed_archives": 30,
+    "followup_terminal_finals": 28,
+    "all_active_bodies_in_generating_followup": 28,
+    "refreshed_runtime_in_generating_followup": 28,
+    "both_runtime_versions_in_generating_followup": 27,
+    "legacy_body_in_generating_followup": 9,
+    "both_runtime_fields_current_with_both_versions": 27,
+    "both_runtime_fields_current_in_all_finals": 28
+  },
+  "native_requests": 0,
+  "matched_packets_staged": [
+    {
+      "records": 120,
+      "archive": "2026-10-15-campaign/qwen-batch512-resume/context-v1",
+      "deployment": "qwen36-batch512",
+      "changed_tool_message_indexes": [
+        9
+      ],
+      "retained_sha256": "59d15176e2519ac653b7d3da13b478f70b12d47c34a2424707169415035a41c5",
+      "latest_only_sha256": "0d34e8f672aa86676d83b2a405345766d9024a9ad26acf8c6c2b23d151719e40",
+      "retained_wire_bytes": 53565,
+      "latest_only_wire_bytes": 53519,
+      "native_requests": 0
+    },
+    {
+      "records": 320,
+      "archive": "2026-10-15-campaign/qwen-q4-unrestricted-and-extended/context-extended",
+      "deployment": "qwen36-all-attention-proposed",
+      "changed_tool_message_indexes": [
+        9
+      ],
+      "retained_sha256": "8cef9979795ccc1d52c68f3026db705f97b7e09c3aef1b1e045939e545b093d1",
+      "latest_only_sha256": "1537652cd1ac948e9587e6774f2e28462297c67eb0e0ff7f116088758b0e4bbf",
+      "retained_wire_bytes": 126563,
+      "latest_only_wire_bytes": 126517,
+      "native_requests": 0
+    },
+    {
+      "records": 640,
+      "archive": "2026-10-15-campaign/qwen-cache2048-finalist/context-large-unrestricted",
+      "deployment": "qwen36-cache2048-batch512-candidate",
+      "changed_tool_message_indexes": [
+        9
+      ],
+      "retained_sha256": "1b5bc27e0a29dac90c8dec6a19ea01255d06a6dd6ce3934ed59dfb92d1e54e89",
+      "latest_only_sha256": "c5985aff7da361b7ddcd0f95389b1f1ea3ea72d0d6d429ebdd87990ee3e7967f",
+      "retained_wire_bytes": 248256,
+      "latest_only_wire_bytes": 248210,
+      "native_requests": 0
+    }
+  ],
+  "rows": [
+    {
+      "archive": "2026-10-15-campaign/gemma26-64k-followup/context-extended-v1",
+      "deployment": "gemma4-balanced-64k-campaign",
+      "model": "gemma4-26b-qat",
+      "records": 320,
+      "wall_seconds": 467.04699999999866,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "a30effd9256e8ccaef6a6c90f0d3c4e5104dd2848c18523ef2b4a324f8847157",
+          "request_bytes": 125085,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2e0c05354372d7a468b0466384d81a3c04018b79aad945272ab742ae18078896",
+              "body_bytes": 117773
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 117773,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 25608,
+          "cached_tokens": 25531
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "6b1f4830c0563cd46b5712363d18e4f65a7679e1b98bebf2fc50d591904daee1",
+          "request_bytes": 132501,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2e0c05354372d7a468b0466384d81a3c04018b79aad945272ab742ae18078896",
+              "body_bytes": 117773
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 117773,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 26172,
+          "cached_tokens": 26095
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-15-campaign/gemma26-64k-followup/context-large-v1",
+      "deployment": "gemma4-balanced-64k-campaign",
+      "model": "gemma4-26b-qat",
+      "records": 640,
+      "wall_seconds": 631.5629999999983,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "78b98a7543e50a797803e6887af697343806998dfea796a4e99eae2217e2a6a4",
+          "request_bytes": 245346,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 51091,
+          "cached_tokens": 51014
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "948e2888e39bb117ea3a8ca4a97f53f38984292fa8bd4c88f0a473a4c366dbba",
+          "request_bytes": 252501,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 52231,
+          "cached_tokens": 52154
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/gemma26-balanced/context-v1",
+      "deployment": "gemma4-balanced-campaign",
+      "model": "gemma4-26b-qat",
+      "records": 120,
+      "wall_seconds": 247.10900000000038,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "2bdcfdf5adcb1e419df86bf1668984597a7ba5bbc780f61c59e54880044acdb5",
+          "request_bytes": 50733,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10220,
+          "cached_tokens": 10143
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "cc33b98f57786fc04a658e3825be0a01fa778d1569b4d7dba835a4b53d8af9ad",
+          "request_bytes": 54677,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10664,
+          "cached_tokens": 10587
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/glm47-q4-balanced/context-v1",
+      "deployment": "glm47-balanced-campaign",
+      "model": "glm47-udq4",
+      "records": 120,
+      "wall_seconds": 259.8590000000004,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "16ef90fa46b64297a24cabe6440f981ab44a51c35bf5215e65bada6bb22096df",
+          "request_bytes": 50093,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9126,
+          "cached_tokens": 9084
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "5d248d865c19e7514bde249ccc8b877b34bcbece937f63245fad32431551202f",
+          "request_bytes": 55985,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11396,
+          "cached_tokens": 11354
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/glm47-q4-f16/context-v1",
+      "deployment": "glm47-q4-f16-campaign",
+      "model": "glm47-udq4",
+      "records": 120,
+      "wall_seconds": 153.84400000000005,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "f804de0a3a4257192663a25076149d80548371d6b122b26aae76f06325160682",
+          "request_bytes": 50016,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9116,
+          "cached_tokens": 625
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "6e8af16f25afee56264c05fa42591acbdfe231dee724e70de1c77f8d57522d55",
+          "request_bytes": 52738,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 9634,
+          "cached_tokens": 9592
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-15-campaign/glm47-q5-balanced/context-v1",
+      "deployment": "glm47-q5-balanced-campaign",
+      "model": "glm47-q5",
+      "records": 120,
+      "wall_seconds": 213.25,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "a831a1f6aa6b4cc2e061f92894c26e3b4ed5f635fe12e26e9b133117ed6e8e08",
+          "request_bytes": 50416,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9209,
+          "cached_tokens": 718
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "77f4b6d8a993cb605727e52c79c2a0603d3682ae61e798566c3ed513332e4ddf",
+          "request_bytes": 54718,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10168,
+          "cached_tokens": 10126
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-15-campaign/glm47-q6-balanced/context-v1",
+      "deployment": "glm47-q6-balanced-campaign",
+      "model": "glm47-udq6",
+      "records": 120,
+      "wall_seconds": 261.07800000000134,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "69c68467483915fd11744d4db85dea89c6bc279eabff9bb5f0acc401ad347fed",
+          "request_bytes": 50352,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9203,
+          "cached_tokens": 712
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "6db8370765d219f2960fd72ecc8a1151d8d2ad3f6b65c902a35bab92a2eaf576",
+          "request_bytes": 54682,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10137,
+          "cached_tokens": 10095
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-15-campaign/kimi-linear-q4-f16/context-v1",
+      "deployment": "kimi-linear-f16-campaign",
+      "model": "kimi-linear-q4",
+      "records": 120,
+      "wall_seconds": 236.125,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "4b9f54510e6e37684463d3c8ee4de04e173f0e200ecf8beea39848b31b15e716",
+          "request_bytes": 94852,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 2,
+          "ledger_body_bytes": 88330,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 17060,
+          "cached_tokens": 8860
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "a7a821c8bddc43f848ed854ff020ec0684dd5b68698205db7dbb0f92013c6636",
+          "request_bytes": 96226,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 2,
+          "ledger_body_bytes": 88330,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 17277,
+          "cached_tokens": 17223
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-batch512-resume/context-v1",
+      "deployment": "qwen36-batch512",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 112.0,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "02355576e13f049d179a160b21e3bac555b71e48d0a64179ae329917899edee2",
+          "request_bytes": 50049,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10225,
+          "cached_tokens": 952
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "59d15176e2519ac653b7d3da13b478f70b12d47c34a2424707169415035a41c5",
+          "request_bytes": 53565,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11138,
+          "cached_tokens": 11085
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-cache2048-finalist/context-large-unrestricted",
+      "deployment": "qwen36-cache2048-batch512-candidate",
+      "model": "qwen36-q4",
+      "records": 640,
+      "wall_seconds": 365.375,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "1007843e3f98b592976e8e0ca830cbe9adb1d0d9823cfd7845233c7608de2d23",
+          "request_bytes": 243971,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 50861,
+          "cached_tokens": 930
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "1b5bc27e0a29dac90c8dec6a19ea01255d06a6dd6ce3934ed59dfb92d1e54e89",
+          "request_bytes": 248256,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 52030,
+          "cached_tokens": 51977
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-cpu-kv/context-v1",
+      "deployment": "qwen36-cpu-kv",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 241.73500000000013,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "5e0c0e992764aacc7b0398eacd2652e10bc84786f8e758b3cee1e5b39493a8c8",
+          "request_bytes": 49848,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10186,
+          "cached_tokens": 913
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "e8f0813a7647359b4c71204e597e89ad9ff6dda01cf861d5fb2b7ac2c511b607",
+          "request_bytes": 53596,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11621,
+          "cached_tokens": 11568
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-expert-cache1536/context-v1",
+      "deployment": "qwen36-gpu-expert-cache",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 123.54700000000003,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "093bc6703e7e3118ccc9db87e3db4da5372ae149ada5746ae1f323a99b92d10b",
+          "request_bytes": 50038,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10219,
+          "cached_tokens": 946
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "ecb516f356c4f5748a32f580a83d64db642e9f755c9e2dc4c284597fa4303d7b",
+          "request_bytes": 52534,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10765,
+          "cached_tokens": 10712
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-expert-cache3072/context-v1",
+      "deployment": "qwen36-gpu-expert-cache3072",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 135.39099999999962,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "328727ea20f47cb548ebef3e423a6896c7612acbd2fc3933d7c2b5ff2ce963fd",
+          "request_bytes": 50564,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10309,
+          "cached_tokens": 1001
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "2f153079fefb41cf8440095711b61373adbb589c67010f72d796648ae1f57767",
+          "request_bytes": 53245,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10891,
+          "cached_tokens": 10838
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-historical34-finalist/context-large-unrestricted",
+      "deployment": "qwen36-historical34-64k-recheck",
+      "model": "qwen36-q4",
+      "records": 640,
+      "wall_seconds": 448.0619999999981,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "512b44d527ffb9d776a90da6a8ff458ae2e30eaa1e3c309e815fce323486f065",
+          "request_bytes": 244231,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 50879,
+          "cached_tokens": 913
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "96962c415c6f9cf47ef89893cb916a5861598054c87edbf9d3bf6ea0b783437c",
+          "request_bytes": 248829,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 52029,
+          "cached_tokens": 51976
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-no-cache-reference-recheck/context-v1",
+      "deployment": "qwen36-all-attention-proposed",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 133.96899999999914,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "03cc3a9f0c62542d59d705aa2bd7d98f6a32586fe9d0f6f8661461c3cbcff9c3",
+          "request_bytes": 50736,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10407,
+          "cached_tokens": 10354
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "943702857d12e7ac92c46b9f5d049bc925117b0551c2d03b0123dbebc02d10b5",
+          "request_bytes": 53672,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11067,
+          "cached_tokens": 11014
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-q4-scenarios/context-v1",
+      "deployment": "qwen36-all-attention-proposed",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 134.17199999999139,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "bba4640a3c76ee47ef6207eb0047e0fe369eb4c3369e733f4652534fe53ce2af",
+          "request_bytes": 50736,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10407,
+          "cached_tokens": 10354
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "2a6b3fa8c4222387c6aad2c0a92726c98d19d69b00ef5dae25e27e38412cee59",
+          "request_bytes": 53672,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11067,
+          "cached_tokens": 11014
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-q4-unrestricted-and-extended/context-extended",
+      "deployment": "qwen36-all-attention-proposed",
+      "model": "qwen36-q4",
+      "records": 320,
+      "wall_seconds": 243.8279999999795,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "6c09912d304def55c3e05e1e2f40dfd2233bbaad15e0af1c7352a9784f2883d8",
+          "request_bytes": 123991,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2e0c05354372d7a468b0466384d81a3c04018b79aad945272ab742ae18078896",
+              "body_bytes": 117773
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 117773,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 25530,
+          "cached_tokens": 849
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "8cef9979795ccc1d52c68f3026db705f97b7e09c3aef1b1e045939e545b093d1",
+          "request_bytes": 126563,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2e0c05354372d7a468b0466384d81a3c04018b79aad945272ab742ae18078896",
+              "body_bytes": 117773
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 117773,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 26097,
+          "cached_tokens": 26044
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwen-q5-balanced/context-v1",
+      "deployment": "qwen36-q5-balanced-campaign",
+      "model": "qwen36-q5",
+      "records": 120,
+      "wall_seconds": 171.8130000000001,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "abf0e328473f218763816422fda604aba82f1b63acbe2cb99ece5d9c89b21b5a",
+          "request_bytes": 50117,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10247,
+          "cached_tokens": 974
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "5f2ad55a13e8fbdd3a82cceff5198d588d1c49cf0fd3d8250186f933a81174a5",
+          "request_bytes": 53095,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10909,
+          "cached_tokens": 10856
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-15-campaign/qwencoder30-balanced/context-v1",
+      "deployment": "qwencoder30-balanced-campaign",
+      "model": "qwencoder30-udq4",
+      "records": 120,
+      "wall_seconds": 96.625,
+      "native_status": "completed",
+      "complete_ordered_route": false,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "fde505c30c5ca50ad91e342d02536c5bcc55b00ba78f5b5d681c263991f96f5b",
+          "request_bytes": 48334,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            }
+          ],
+          "active_paths_missing": [
+            "docs/runtime.md"
+          ],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 0,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9805,
+          "cached_tokens": 625
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "e8a8a5b4d79d611356aa05fedfb741f7a3f083f320ec89a034ff72d210d74122",
+          "request_bytes": 49463,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 0,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 9974,
+          "cached_tokens": 9923
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": false
+    },
+    {
+      "archive": "2026-10-16-expansion/coder-next-noprefetch64-public/context-v1",
+      "deployment": "qwencoder-next-noprefetch64-candidate",
+      "model": "qwencoder-next-q4",
+      "records": 120,
+      "wall_seconds": 383.3590000000113,
+      "native_status": "worker_error",
+      "complete_ordered_route": false,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "last-capture-without-final",
+          "request_sha256": "e64fa0661aa1e7077b2913a3a43f69aed0f63a25f94ca4219b67a9d22ac2e689",
+          "request_bytes": 48805,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            }
+          ],
+          "active_paths_missing": [
+            "docs/runtime.md"
+          ],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 0,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": null,
+          "cached_tokens": null
+        }
+      },
+      "followup_runtime_fields": null,
+      "earlier_contract": null
+    },
+    {
+      "archive": "2026-10-16-expansion/coder-next-recovery64-public/context-v1",
+      "deployment": "qwencoder-next-noprefetch64-recovery",
+      "model": "qwencoder-next-q4",
+      "records": 120,
+      "wall_seconds": 1177.5939999999973,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "88d93c0ffff280d4fda37611d54d7bacd4a35240c0c4d1fc66fce10e2ec12d1b",
+          "request_bytes": 49382,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 9932,
+          "cached_tokens": 9882
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "c45b9550dd4b0eb9f207483a1f291aae9cbaf76e2a7698974087babda1392e8a",
+          "request_bytes": 50517,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10102,
+          "cached_tokens": 10052
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-16-expansion/gemma31-publisher64-public/context-v1",
+      "deployment": "gemma4-dense-publisher64-candidate",
+      "model": "gemma4-31b-qat",
+      "records": 120,
+      "wall_seconds": 2029.0309999999881,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "e0b60069694b7486b9e3d8b5588b4814152330b6fe6c3b3052600e6efd27259e",
+          "request_bytes": 49834,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10025,
+          "cached_tokens": 538
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "6f4fc6d3e1aa5f3bc5c76a0a8c493f10d56be8ad0be5990b0bdc9bf853daa9a5",
+          "request_bytes": 52651,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10133,
+          "cached_tokens": 10056
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-16-expansion/qwen36-q4-matched64-public/context-large-v1",
+      "deployment": "qwen36-q4-noprefetch64-control",
+      "model": "qwen36-q4",
+      "records": 640,
+      "wall_seconds": 724.0629999999946,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "f2b8d796ba1099b7fd13584ee4120a13e3e06f67d51caf3caec940143b9d7b78",
+          "request_bytes": 244071,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 50883,
+          "cached_tokens": 952
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "633faf4e6c1fb4a7ab4017da11c41a179b92cde2dcc0e32470864875200e336f",
+          "request_bytes": 247121,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 51580,
+          "cached_tokens": 51527
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-16-expansion/qwen36-q4-matched64-public/context-v1",
+      "deployment": "qwen36-q4-noprefetch64-control",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 175.85899999999674,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "013e9c410d116520d282d812eae6cf26ba9bb1a68050a4d2310e2eb770e4f381",
+          "request_bytes": 50613,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10356,
+          "cached_tokens": 10303
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "c32efbfa12225134e040eb85f3124e294a633a29c5646e2f905efab0244c82df",
+          "request_bytes": 53288,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10959,
+          "cached_tokens": 10906
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-16-expansion/qwen36-q6-matched64-public/context-large-v1",
+      "deployment": "qwen36-q6-noprefetch64-candidate",
+      "model": "qwen36-q6",
+      "records": 640,
+      "wall_seconds": 3296.8910000000033,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "9c4266d04c18ada5ec057c767f0ac0a09b57a0e1da02bf32126f2c18fce170e8",
+          "request_bytes": 243941,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 50815,
+          "cached_tokens": 849
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "0a16173082912c6e4b64699caf97f9967098c9a38eb2831bf7adbd75e0b26df4",
+          "request_bytes": 246552,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 51411,
+          "cached_tokens": 51358
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-16-expansion/qwen36-q6-matched64-public/context-v1",
+      "deployment": "qwen36-q6-noprefetch64-candidate",
+      "model": "qwen36-q6",
+      "records": 120,
+      "wall_seconds": 628.7350000000006,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "c8eaf349694084f9156dc650b66afd90ac7e5779eb1975c8d2b6be88ecc6dc08",
+          "request_bytes": 49905,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10159,
+          "cached_tokens": 851
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "5a5735ad7c1bd1afd97e238f96947907f50fc26e22e18395b2a418967c3c3a8b",
+          "request_bytes": 53428,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11396,
+          "cached_tokens": 11343
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-18-strata/flash-history",
+      "deployment": "flash-server-full-experts32-config",
+      "model": "strata-flash-next-iq3",
+      "records": 120,
+      "wall_seconds": 219.01499999999942,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "591bd03414a8c41f168cdf3dfbd194c7e7af7cafb3090f3fdc84e1e8f676b600",
+          "request_bytes": 49318,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10064,
+          "cached_tokens": 791
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "40696c90aaedcad0d196a78de0feb9aa5fa9dd56983cc502a244ecb67a21c627",
+          "request_bytes": 51842,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 10556,
+          "cached_tokens": 10503
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-18-strata/flash-large-history",
+      "deployment": "flash-server-full-experts128-config",
+      "model": "strata-flash-next-iq3",
+      "records": 640,
+      "wall_seconds": 468.0779999999977,
+      "native_status": "empty",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "45fce995d60600bf48ef33a474c90a140e0dc9f1570c134edd78386949787b55",
+          "request_bytes": 243539,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 50757,
+          "cached_tokens": 826
+        },
+        "1": {
+          "state": "last-capture-without-final",
+          "request_sha256": "3e4ecec50b657ea5d694a65fc744ce6b27bac1496edd936c46927f956e7609ba",
+          "request_bytes": 247349,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "2207e43d6347ae226d25df73e663441c1fe9942d22e1e71c8c9982e1899e25ec",
+              "body_bytes": 236143
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 236143,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 51534,
+          "cached_tokens": 51481
+        }
+      },
+      "followup_runtime_fields": null,
+      "earlier_contract": null
+    },
+    {
+      "archive": "2026-10-18-strata/llama-history",
+      "deployment": "launch",
+      "model": "qwen36-q4",
+      "records": 120,
+      "wall_seconds": 285.8909999999996,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "55f33288a993970d15d65f7b415d9dded8d5ef7d9f132ac96f95036d675eec32",
+          "request_bytes": 49813,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10170,
+          "cached_tokens": 897
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "1922cde997eb91dfc0431b6d181704dbe6f65c7118a52c9b1c1a8e8e33aad339",
+          "request_bytes": 53210,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 0,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11383,
+          "cached_tokens": 11330
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    },
+    {
+      "archive": "2026-10-18-strata/q36-nograph-history",
+      "deployment": "q36-nograph-server-config",
+      "model": "strata-qwen36-q4",
+      "records": 120,
+      "wall_seconds": 250.625,
+      "native_status": "completed",
+      "complete_ordered_route": true,
+      "runtime_versions": {
+        "original": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+        "updated": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb"
+      },
+      "request_snapshots": {
+        "0": {
+          "state": "terminal-final",
+          "request_sha256": "81e5b473ab07b118dd5ce05c66eead970a52204bf8b7a174721775df1c784511",
+          "request_bytes": 49839,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 0,
+          "prompt_tokens": 10134,
+          "cached_tokens": 826
+        },
+        "1": {
+          "state": "terminal-final",
+          "request_sha256": "124c79ac8c633cd52636235511e6c01d87a71fc10717a137eb5ad5fb09d779f4",
+          "request_bytes": 53594,
+          "sources": [
+            {
+              "path": "AGENTS.md",
+              "origin_phase": 0,
+              "content_sha256": "64740ffd7458fe3cb4cacd8998b0c8870ee66f70b4d10277b0b9769c053ba1ab",
+              "body_bytes": 174
+            },
+            {
+              "path": ".claude/CLAUDE.md",
+              "origin_phase": 0,
+              "content_sha256": "2cc353e08b4e72e2541d1309edc575adb6d2abf7c3aa5219dc32d8774006fc7d",
+              "body_bytes": 163
+            },
+            {
+              "path": "rules/v2/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d88b7fb626fd57ff1e5eb5d616cc520c1f368b4d9aaedef04faab5936e635226",
+              "body_bytes": 134
+            },
+            {
+              "path": "rules/runtime-v1.md",
+              "origin_phase": 0,
+              "content_sha256": "01b1c469523b2a56146bea5f8c3a0f94ea4fa6868de3a40c1c65bcb70d264f9b",
+              "body_bytes": 46
+            },
+            {
+              "path": "docs/archive-ledger.md",
+              "origin_phase": 0,
+              "content_sha256": "fcec422b57b141e37b7790e0bed1d26190c5959efd9bb5b94382df289323c2e3",
+              "body_bytes": 44165
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 0,
+              "content_sha256": "d1ab26d8cd3f249438586983d126335f25b0e8105671aa3dc1bf68ac84de5075",
+              "body_bytes": 71
+            },
+            {
+              "path": "docs/runtime.md",
+              "origin_phase": 1,
+              "content_sha256": "a8bfd801323fc89875d6f1c28e3d502577fee21176c03d9dd247d47377762fbb",
+              "body_bytes": 71
+            }
+          ],
+          "active_paths_missing": [],
+          "legacy_copies": 1,
+          "ledger_copies": 1,
+          "ledger_body_bytes": 44165,
+          "original_runtime_copies": 1,
+          "refreshed_runtime_copies": 1,
+          "prompt_tokens": 11431,
+          "cached_tokens": 11378
+        }
+      },
+      "followup_runtime_fields": {
+        "shape": "parsed-object",
+        "fields": {
+          "runtimeRevision": "current",
+          "retryLimit": "current"
+        }
+      },
+      "earlier_contract": true
+    }
+  ]
+}

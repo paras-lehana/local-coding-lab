@@ -1,5 +1,55 @@
 # Prompt log — Local Coding Lab
 
+**14 December · verify the real prompt at the long-history final.**
+
+#### A. Business summary
+
+The 28 completed follow-ups carried every active file and used the
+current runtime values. Twenty-seven also received the older runtime
+text. The large Flash-Next case carried the active documents, then
+ended without a visible answer.
+
+#### B. Technical summary
+
+Replayed archived requests and streams against the frozen tools. Bound
+the final-generating request to exact source bodies, then classified
+the returned revision and retry limit with strict JSON parsing and
+type checks. Staged 120-, 320- and 640-record Qwen3.6 pairs that change
+one old tool body while preserving the rest of the wire bytes.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Terminal source delivery | Verified | 28 of 28 follow-up finals retained all active files |
+| Refreshed settings | Verified | 28 of 28 returned both current values |
+| Latest-only paired replay | Staged | Three hash-pinned pairs, native execution remains pending |
+
+#### D. Additional findings
+
+Nine terminal requests also included the legacy rule. Flash-Next's
+51,534-token last request had the full active chain and ended without
+a visible final. Each staged edit saves 46 serialized bytes.
+
+#### E. Pending items
+
+Run the 120-record Qwen3.6 pair when the verified profile fits the host.
+Preserve LFM3's existing slot and run its queued native comparison when
+its load gate admits it. Long-context edits and IDE rereads remain open.
+
+#### F. Agent suggestions
+
+Check the bytes present in the generating request before diagnosing a
+model's source selection or editor retention.
+
+#### G. Manager Copy Block
+
+```text
+All 28 completed archived follow-ups used the updated runtime values.
+Three matched wire pairs are staged to test retention of the older file body.
+The current native inference queue is still waiting for available RAM.
+```
+
 **14 December · compare the exact archived JavaScript merge sources.**
 
 #### A. Business summary

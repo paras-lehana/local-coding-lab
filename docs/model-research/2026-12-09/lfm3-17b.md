@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · grade completed Q4 invoice and JavaScript replies.**
+The three invoice replies scored 9/15, 8/15 and 9/15 on the frozen
+checks and 0/5 each on the held-out totals and helper contract. The
+two exact JavaScript merge alternatives scored 4/8 and 0/8. These
+archived answers left the queued native inventory and worker-pool
+comparison open. [Invoice replay](../../../reports/2026-12-14-lfm3-q4-complete-invoice-helper-wasi.md)
+· [JavaScript replay](../../../reports/2026-12-14-lfm3-merge-frozen-quickjs.md)
+
 **14 December · close the generic invoice admission window.**
 Four of 597 isolated samples cleared the RAM, commit and disk checks.
 The arm requires two consecutive qualifying samples and did not load.

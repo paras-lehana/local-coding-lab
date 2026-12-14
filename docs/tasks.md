@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · verify the instruction bodies in the final history requests.**
+All 28 completed follow-ups carried all five active file bodies and
+returned the refreshed revision and retry limit. Twenty-seven carried
+both runtime versions. Flash-Next's 640-record request retained all
+five files and both runtime versions, then returned no visible final
+facts. Staged three Qwen3.6 source-retention pairs while LFM3 continues
+sampling for admission. [Exact requests and next pairs](../reports/2026-12-14-history-terminal-source-delivery.md)
+
 **14 December · replay both LFM3 JavaScript merge alternatives.** The
 first scored 4/8 on the frozen merge checks. It retained aliases into
 inputs and missed recursive filtering. The second scored 0/8 and
