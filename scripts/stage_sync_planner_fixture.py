@@ -11,6 +11,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 FIXTURE = Path(__file__).resolve().parents[1] / "benchmarks/fixtures/sync-planner-v1"
 MANIFEST = FIXTURE / "manifest.json"
+EDITABLE_FILES = frozenset({"src/validation.py", "src/planner.py", "tests/test_sync.py"})
 
 
 def digest(data: bytes) -> str:
@@ -122,7 +123,8 @@ def read_range(workspace: Path, name: str, start: int = 1,
     """Read one exact inclusive span, capped at the frozen tool page size."""
     manifest = fixture_manifest()
     page = manifest["maximum_read_lines"]
-    if name not in manifest["workspace_files"] and name != manifest["missing_path"]:
+    if (name not in manifest["workspace_files"] and name not in EDITABLE_FILES
+            and name != manifest["missing_path"]):
         raise ValueError("path is outside the frozen source roster")
     if (type(start) is not int or start < 1
             or end is not None and (type(end) is not int or end < start)):

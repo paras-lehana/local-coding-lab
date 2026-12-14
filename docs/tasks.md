@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify API capture and the sync-planner grader.**
+The loopback controls preserve the saved first edit and verify the changed
+runtime read in phase two. A modified archived request, truncated streams
+and context/count errors fail the evidence checks. The grader now preserves
+the fixture package layout and gives empty generated test suites their own
+status. Weighted and live editor runs remain queued separately.
+[Capture and grading controls](../reports/2026-12-14-sync-planner-capture-preflight.md)
+
 **14 December · update the article decisions and measure the sync history.**
 The eleven articles now have an aligned status and follow-up table. Tandem
 v0.7.0 is pinned as a separate comparison. The Qwen4 16K slot fits the

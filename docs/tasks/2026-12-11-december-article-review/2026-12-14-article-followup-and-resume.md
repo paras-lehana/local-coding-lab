@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · qualify the two-phase collector.** The complete
+synthetic HTTP flow verifies source ranges, before/after saves, a preserved
+conversation and current rule reads. The isolated grader entry point mounts
+the original source layout and counts executed tests. Use these controls
+with the stock Qwen4 16K comparison after its own admission.
+[Capture qualification](../../../reports/2026-12-14-sync-planner-capture-preflight.md)
+
 **Latest 14 December · choose the live sync slot and pin Tandem v0.7.0.**
 The Qwen4 authored two-turn fixture reaches 9,620 input tokens at high.
 Use one 16K slot for the first native candidate, with a 2,048-token output

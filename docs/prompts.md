@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue toward an actual two-phase score.** The owner
+asked to keep running the existing plan and advance without waiting for
+approval. Verified the sync collector over two linked loopback turns,
+including changed-document rereads and exact source saves. Fixed the grading
+entry point to preserve native source imports and count discovered tests.
+The current model queue was live and still below admission.
+[Measured capture and grading controls](../reports/2026-12-14-sync-planner-capture-preflight.md)
+
 **14 December · reread the articles, update the plan and report the ranks.**
 The owner requested eleven article summaries, concrete implications for this
 machine, and continued evaluation. The review maps each article to a test.

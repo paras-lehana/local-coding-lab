@@ -1,0 +1,40 @@
+# Two-phase sync capture and grading preflight
+
+The sync benchmark can now capture both phases through a real loopback
+HTTP conversation. The collector starts with the root prompt and permits
+exact bounded reads and three workspace saves. At each turn it verifies
+the rendered file responses, asks the server to count the input, and keeps
+the requested output allowance and 128-token margin. A completed stream
+must report the matching input count. Phase two carries the first reply
+and exact source saves across the rule swap. Each phase keeps its own
+source snapshot and whole-prompt deadline.
+[Collector and usage](../benchmarks/checks/sync-planner-v1/README.md)
+· [Measured Qwen4 16K starting point](2026-12-14-sync-planner-native-token-budget.md)
+
+| Check | Observed result |
+|---|---|
+| Two-phase HTTP capture | Ten loopback completion requests. The worker setting changed from 2 to 4. Both Unicode source edits retained their exact UTF-8 bytes. The phase-one test file remained available in phase two. |
+| Source review | Rebuilt delivered tool reads from recorded requests and closed streams. Changing one captured request byte made source review refuse the transcript. |
+| Completed protocol | A streamed save without `[DONE]` produced no file write. Altered rendered tool text stopped the next request. A native token-count mismatch withheld a pending save. The silent stream stopped at the phase deadline using the direct interpreter process handle. |
+| Output headroom | The overflow control stopped before sending a completion. A model still needs enough time and output to finish both phases. |
+| Workspace scope | Parent traversal, changing the root instructions and creating the missing deployment source were rejected. |
+| Behavior grader imports | The graded source layout mirrors `src/` and `tests/`. Two authored code revisions passed 11/11 and 1/1 frozen behavior groups with package-relative imports. An import control resolved the legacy flat name to the same module. |
+| Generated tests | One authored unittest and one plain function ran. Empty suites and functions requiring unsupported fixtures returned separate nonpassing outcomes. |
+
+The HTTP peer scripted its responses and usage. These checks establish the
+collector behavior. They add zero model replies and zero ranking points.
+The launcher tests checked the exact read-only mount arguments and the
+fail-closed namespace probe. The import and behavior controls ran only
+maintainer-authored code. This pass did not run bubblewrap or launch a
+model in VS Code. The previous Windows WASI evidence still covers the
+frozen authored contract controls.
+[Earlier isolated authored runs](2026-12-14-sync-planner-fixture-and-event-pilot-closeout.json)
+
+At 21:57 IST the Bolt observer had checked 483 samples and admitted zero
+loads. Its available RAM peaked at 4.888 GiB against 8.625 GiB required.
+The latest sample had 3.712 GiB available and 6,935 MiB free VRAM. The two
+successor observers were live. The weighted order remains Bolt vision,
+LFM3 Q4 coding, then HotRod's lookup comparison. Run the Qwen4 16K
+collector with its own reviewed admission when the weighted slot opens.
+Use a separate editor session for saved-edit and changed-rule outcomes.
+[Experiment cursor](../docs/tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)

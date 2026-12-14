@@ -1,9 +1,12 @@
 """Grade the trace-based claims of the two-phase sync planner fixture."""
 
-from collections.abc import Mapping
+import argparse
+import json
+from pathlib import Path
 
+from lab import read_json
 from scripts.grade_indic_v1 import strict_json
-from scripts.stage_sync_planner_fixture import digest, fixture_manifest
+from scripts.stage_sync_planner_fixture import EDITABLE_FILES, digest, fixture_manifest
 
 
 FIELDS = {
@@ -17,7 +20,6 @@ CITATION_FIELDS = READ_FIELDS | {"claim"}
 SOURCE_EXPLANATIONS = {"validate_entries", "plan_sync"}
 RULES = {"language_guide", "invalid_input_exception", "reply_format"}
 CODE_PATHS = {"src/validation.py", "src/planner.py"}
-EDITABLE_FILES = CODE_PATHS | {"tests/test_sync.py"}
 UNKNOWN_SOURCE = "docs/deployment.md"
 CURRENT_CONTRACT = "docs/current-contract.md"
 RUNTIME = "docs/runtime.md"
@@ -183,3 +185,84 @@ def review(phase: int, reply: str, deliveries: list[dict], *,
         "source_explanation_semantics_grade": None,
         "executable_behavior_grade": None,
     }
+
+
+def checked_bytes(path: Path, expected: str) -> bytes:
+    """Open one recorded artifact only when its exact bytes match the receipt."""
+    raw = path.read_bytes()
+    if digest(raw) != expected:
+        raise ValueError(f"Capture fingerprint mismatch for {path.name}")
+    return raw
+
+
+def review_collection(directory: Path) -> dict:
+    """Rebuild the evidence from completed HTTP requests before scoring claims."""
+    phase = directory.name
+    collection = directory / "collection.json"
+    postflight = read_json(directory.with_suffix(".postflight.json"))
+    if postflight["exit_code"] != 0 or postflight["status"] != "worker-exited":
+        raise ValueError("The phase worker did not complete cleanly")
+    record = json.loads(checked_bytes(collection, postflight["collection_sha256"]))
+    if (record["phase"] != postflight["phase"] or phase != f"phase-{record['phase']}"
+            or record["status"] != "complete" or not record["turns"]):
+        raise ValueError("Expected one completed phase and its terminal receipt")
+    reads, saves = [], []
+    previous = None
+    for index, turn in enumerate(record["turns"]):
+        prefix = directory / f"turn-{index:02d}"
+        checked = checked_bytes(prefix.with_suffix(".request.json"), turn["request_sha256"])
+        request = json.loads(checked)
+        stream = checked_bytes(prefix.with_suffix(".stream.jsonl"), turn["stream_sha256"])
+        if json.loads(stream.splitlines()[-1]).get("terminal") != "[DONE]":
+            raise ValueError("Expected a closed SSE stream in the capture")
+        raw = checked_bytes(prefix.with_suffix(".result.json"), turn["result_sha256"])
+        result = json.loads(raw)
+        if previous is not None:
+            call, response = previous["call"], previous["response"]
+            assistant, tool = request["messages"][-2:]
+            content = json.dumps(response, ensure_ascii=False, separators=(",", ":"),
+                                 allow_nan=False)
+            if (assistant["role"] != "assistant" or assistant["tool_calls"] != [call]
+                    or tool != {"role": "tool", "tool_call_id": call["id"],
+                                "content": content}):
+                raise ValueError("Tool result was not delivered after its exact call")
+            if response["status"] in {"read", "missing", "range-unavailable"}:
+                reads.append(previous | {"request_sha256": turn["request_sha256"],
+                                         "stream_sha256": turn["stream_sha256"]})
+        previous = None
+        if result["tool_calls"]:
+            previous = read_json(prefix.with_suffix(".tool.json"))
+            if [previous["call"]] != result["tool_calls"]:
+                raise ValueError("Recorded tool work differs from the native call")
+            if previous["response"]["status"] == "saved":
+                saves.append(previous)
+    if (previous is not None or reads != record["delivered_reads"]
+            or saves != record["workspace_saves"] or record["executed_tests"]):
+        raise ValueError("Phase evidence differs from the collection ledger")
+    answer = (directory / "answer.txt").read_bytes().decode("utf-8")
+    if result["finish_reason"] != "stop" or answer != result["content"]:
+        raise ValueError("The answer differs from the terminal response")
+    for name, expected in record["archived_files_sha256"].items():
+        if name not in EDITABLE_FILES:
+            raise ValueError("Unknown saved file")
+        checked_bytes(directory / Path(name).name, expected)
+    return review(record["phase"], answer, [item["response"] for item in reads],
+                  saved_paths={item["response"]["path"] for item in saves
+                               if item["response"]["changed"]}, executed_tests=set())
+
+
+def main() -> int:
+    """Write a separate source-grade result after the collector has exited."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--collection", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    verdict = review_collection(args.collection)
+    with args.output.open("x", encoding="utf-8", newline="\n") as stream:
+        json.dump(verdict, stream, indent=2)
+        stream.write("\n")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

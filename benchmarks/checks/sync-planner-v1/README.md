@@ -23,9 +23,31 @@ python -m scripts.stage_sync_planner_fixture read local-data/my-run/workspace do
 python -m scripts.stage_sync_planner_fixture read local-data/my-run/workspace docs/runtime.md --start 17
 ```
 
+For the API comparison, use the collector against a separately owned and
+admitted llama.cpp server. It verifies the actual model alias and 16K slot.
+It begins with the root prompt, allows only bounded reads and the three
+permitted saves, and sends the revised prompt in the same conversation.
+Each phase has a whole-prompt deadline. Use a new attempt directory for
+each effort and keep the frozen comparison separate from extended runs.
+
+```powershell
+python -m scripts.collect_sync_planner_candidate --endpoint http://127.0.0.1:8081/v1 --model OWNED_MODEL_ALIAS --output local-data/sync-a-high --slot-tokens 16384 --max-tokens 2048 --effort high --reasoning-budget 512
+python -m scripts.review_sync_planner_sources --collection local-data/sync-a-high/phase-1 --output local-data/sync-a-high/source-phase-1.json
+python -m scripts.review_sync_planner_sources --collection local-data/sync-a-high/phase-2 --output local-data/sync-a-high/source-phase-2.json
+```
+
+The collector records the exact chat requests and streams. For each request
+it checks the rendered tool-return strings, counts native tokens, reserves
+the requested output budget plus 128 tokens, and checks the returned input
+count. It stores a separate snapshot of the candidate files for each phase.
+The source reviewer rechecks each bound request, tool call and terminal
+stream before using the captured ranges. The API lane saves candidate code
+for isolated grading. Live editor evidence comes from a separate run.
+
 Preserve phase one's terminal reply, trace and saved source files before
-advancing. Replace the two pinned documents, then send phase two in the
-same conversation. The replacement preserves the candidate's existing code.
+advancing in a manual editor run. Replace the two pinned documents, then
+send phase two in the same conversation. The replacement preserves the
+candidate's existing code.
 
 ```powershell
 python -m scripts.stage_sync_planner_fixture advance local-data/my-run/workspace
@@ -41,7 +63,11 @@ results. Review the code explanations for meaning separately.
 After source review, prepare two separate ignored grading directories with
 the exact saved `planner.py` and `validation.py`, `behavior_checks.py`, and
 `model_tests.py`. Use an empty `model_tests.py` when the candidate provided
-no runnable tests. The optional Linux sandbox mounts only those four files.
+no runnable tests. The Linux sandbox mounts those four exact files, preserving
+the fixture's `src/` and `tests/` layout. Both package and legacy flat imports
+resolve to the saved sources. Unittest cases and plain zero-argument test
+functions can receive results. An empty test suite or unsupported framework
+dependency remains visible separately from the frozen behavior groups.
 Run the grader for each phase with the corresponding saved code:
 
 ```bash

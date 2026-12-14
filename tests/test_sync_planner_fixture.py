@@ -2,9 +2,12 @@
 
 import contextlib
 import importlib.util
+import inspect
 import io
 import json
 import re
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -326,15 +329,78 @@ class NamespaceRunnerTests(unittest.TestCase):
                     contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(isolated.main(), 0 if probe_success else 1)
             commands = [call.args[0] for call in execute.call_args_list]
-            self.assertIn("set(('planner.py', 'validation.py', 'behavior_checks.py', 'model_tests.py'))",
-                          commands[0][-1])
+            self.assertIn(f"set({isolated.GUEST_FILES!r})", commands[0][-1])
             self.assertNotIn("/work/unrelated.py", commands[0])
+            for source, target in zip(isolated.INPUT_FILES, isolated.GUEST_FILES,
+                                      strict=True):
+                i = commands[0].index(f"/work/{target}")
+                self.assertEqual(commands[0][i-2:i], ["--ro-bind", str(root / source)])
             if probe_success:
                 self.assertEqual(commands[1][-3:],
-                                 ["/work/behavior_checks.py", "--phase", "2"])
-                self.assertEqual(commands[2][-1], "/work/model_tests.py")
+                                 [isolated.RUN_BEHAVIOR, "--phase", "2"])
+                self.assertEqual(commands[2][-1], isolated.RUN_MODEL_TESTS)
             else:
                 self.assertEqual(len(commands), 1)
+
+    def run_authored_guest(self, validation_import: str, tests: str) -> subprocess.CompletedProcess:
+        """Exercise the guest entry point using only authored local controls."""
+        with tempfile.TemporaryDirectory() as context:
+            root = Path(context)
+            (root / "src").mkdir()
+            (root / "tests").mkdir()
+            (root / "src/validation.py").write_text("def value():\n    return 3\n")
+            (root / "src/planner.py").write_text(validation_import +
+                                                "\n\ndef plan_sync():\n    return value()\n")
+            (root / "tests/test_sync.py").write_text(tests)
+            return subprocess.run([sys.executable, "-B", "-c", isolated.RUN_MODEL_TESTS],
+                                  cwd=root, timeout=8, capture_output=True, text=True)
+
+    def test_fixture_and_legacy_source_imports_both_work(self):
+        """Resolve package-relative and legacy flat imports to the same files."""
+        source = "from src.planner import plan_sync\nfrom planner import plan_sync as legacy\n"
+        plain = "\ndef test_plan():\n    assert plan_sync is legacy\n    assert plan_sync() == 3\n"
+        case = ("\nimport unittest\n\nclass Checks(unittest.TestCase):\n"
+                "    def test_legacy(self):\n        self.assertEqual(legacy(), 3)\n")
+        for form in ("from .validation import value", "from validation import value"):
+            with self.subTest(source_import=form):
+                result = self.run_authored_guest(form, source + plain + case)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn("Ran 2 tests", result.stderr)
+
+    def test_empty_proposed_tests_are_explicit(self):
+        """An empty generated test module receives no passing test result."""
+        result = self.run_authored_guest("from validation import value", "")
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("No generated tests discovered", result.stdout)
+
+    def test_unsupported_test_does_not_pass_silently(self):
+        """Never treat an unrun framework-dependent function as a pass."""
+        result = self.run_authored_guest("from validation import value",
+                                         "def test_needs_fixture(tmp_path): pass\n")
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("Unsupported generated test", result.stdout)
+
+    def test_guest_behavior_entry_runs_both_pinned_revisions(self):
+        """Run the real behavior entry point against authored implementations."""
+        with tempfile.TemporaryDirectory() as context:
+            root = Path(context)
+            src = root / "src"
+            src.mkdir()
+            (root / "behavior_checks.py").write_bytes(CHECKER.read_bytes())
+            validator = inspect.getsource(reference_validator).replace(
+                "def reference_validator", "def validate_entries")
+            (src / "validation.py").write_text("import re\n\n" + validator)
+            planner = inspect.getsource(reference_plan).replace(
+                "reference_validator(", "validate_entries(")
+            for phase, authored, count in ((1, revision_one, 11), (2, revision_two, 1)):
+                source = ("from .validation import validate_entries\n\n" + planner + "\n"
+                          + inspect.getsource(authored).replace(authored.__name__, "plan_sync"))
+                (src / "planner.py").write_text(source)
+                result = subprocess.run([sys.executable, "-B", "-c", isolated.RUN_BEHAVIOR,
+                                         "--phase", str(phase)], cwd=root, timeout=8,
+                                        capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertIn(f"Ran {count} test", result.stderr)
 
 
 if __name__ == "__main__":

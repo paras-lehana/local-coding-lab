@@ -39,6 +39,13 @@ successor in a fresh scope.
 
 ## Freeze inputs before asking the model
 
+**Two-phase workspace edits.** Run the [sync planner collector](../benchmarks/checks/sync-planner-v1/README.md)
+on one independently owned slot. Use before/after hashes for saved files and
+check the exact tool responses in completed streams before grading claims.
+The sandbox keeps the original `src/` and `tests/` structure so import style
+does not create a false coding failure. Report behavior groups and generated
+tests separately, including empty and unsupported test suites.
+
 For screenshot probes, verify the PNG bytes in the request and reassemble the
 terminal SSE answer before grading. Apply `scripts/review_media_log.py` to the
 isolated native request log. The batched server and the older per-slice helper
