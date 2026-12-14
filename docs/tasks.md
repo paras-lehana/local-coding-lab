@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · build and independently verify the smaller HotRod pack.**
+The actual pack used **370.72 MiB** for dense data and linked two existing
+GGUFs for **506** raw spans. Every stored payload matched the standard
+packer. The host batches preserved **17** objects and left **100**
+steps. LFM3’s awake window closed after **597** samples and handed off
+to its invoice-format comparison.
+[Pack reproduction, compile and queue evidence](../reports/2026-12-14-hotrod-qwen4-direct-pack.md)
+
 **14 December · preserve the first HotRod engine build outputs and queue the retry.**
 The Windows RAM monitor closed the serial compiler Job after **49** of
 **166** steps. Ninja retained the outputs. The retry watches for

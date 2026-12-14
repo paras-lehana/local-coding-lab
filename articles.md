@@ -1035,6 +1035,14 @@ evidence supporting the experiment design, not a new local quality score.
 
 ## 2 December: new supplied articles and HotRod review
 
+**14 December · test pack storage on Windows.** The Qwen4 HotRod pack
+now reuses **506** spans from the installed GGUFs. Its new dense
+file uses **370.72 MiB** and the full byte comparison passed against
+the original packer. The result establishes the storage saving for
+this layout. The article’s decode and long-history performance claims
+still await a matched native run here.
+[Actual pack and remaining build steps](reports/2026-12-14-hotrod-qwen4-direct-pack.md)
+
 **14 December · Qwen4 on HotRod.** The new branch reports **110–138 tok/s**
 on short exact-answer requests using MTP on one Linux RTX 3060. Its
 own reduced-resource simulation documents wrong digits with expert

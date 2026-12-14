@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · materialize the HotRod direct GGUF pack.**
+Two hardlinks replace **506** contiguous payload copies. The exact
+**370.72 MiB** dense file and its two linked shard ranges produced
+byte-identical payloads to the original packer. The build and online
+comparison remain pending. [Actual pack and full check](../../../reports/2026-12-14-hotrod-qwen4-direct-pack.md)
+
 **14 December · build a HotRod CUDA kernel and verify the installed split.**
 The pinned HotRod branch configured for `sm_86` and compiled its
 production Gated DeltaNet CUDA object. The native Windows reader and

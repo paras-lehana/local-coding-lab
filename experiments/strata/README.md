@@ -1,5 +1,11 @@
 # Strata on a 10 GB Windows GPU
 
+14 December 2026. The Qwen4 HotRod pack now has a verified Windows
+layout that reuses offsets in two installed GGUF shards. The generated
+dense file fell from **1.47 GiB** to **370.72 MiB** and all stored
+payload bytes matched the original packer. See the exact revision and
+reproduction steps in the [direct pack report](../../reports/2026-12-14-hotrod-qwen4-direct-pack.md).
+
 Experiment started 18 October 2026. No production model selection has changed.
 The requested article is a research lead, not a benchmark on this machine.
 

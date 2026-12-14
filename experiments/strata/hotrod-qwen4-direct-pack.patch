@@ -1,0 +1,39 @@
+--- a/tools/iq_pack.py
++++ b/tools/iq_pack.py
+@@ -550,0 +551,26 @@
++
++def direct_pack_row(pc, native, verbatim):
++    # The Windows reader already treats these slots as alternate byte streams.
++    entries = {
++        "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": 1,
++        "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": 3,
++    }
++    slot = entries.get(pc.p.name)
++    if native or slot is None:
++        return None
++    if pc.split and (len(pc.runs) != 1 or len(pc.row_ids) * pc.rb != pc.nbytes):
++        return None
++    form = form_of(pc.name)
++    if not verbatim and form is not None and form != pc.type_name:
++        return None
++    kind, stored_bytes = stored_form(pc)
++    assert stored_bytes == pc.nbytes
++    assert pc.g.data_start <= pc.src_off
++    assert pc.src_off + stored_bytes <= pc.g.data_start + pc.t.offset + pc.t.expected_bytes()
++    assert pc.src_off + stored_bytes <= pc.mm.size
++    code = ([str(pc.type_id), "0", str(G.BLOCK_GEOMETRY[pc.type_name][0])]
++            if verbatim else ["0", "0", "1"])
++    return [pc.name, str(slot), kind, str(pc.src_off), str(stored_bytes),
++            "0", str(stored_bytes), str(pc.ne0), str(pc.ne1)] + code + ["0"] * 7
++
++
+@@ -590,0 +617,9 @@
++                continue
++            record = direct_pack_row(pc, native, verbatim)
++            if record is not None:
++                rows.append(record)
++                if pc.split:
++                    split_records.append({"name": name, "fused": pc.fused, "shard": p.name,
++                                          "row_runs": pc.runs, "source_offset": pc.src_off,
++                                          "source_bytes": pc.nbytes, "file_slot": int(record[1]),
++                                          "kind": record[2], "type": pc.type_name})

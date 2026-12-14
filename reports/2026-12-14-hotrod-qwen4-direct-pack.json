@@ -1,0 +1,274 @@
+{
+  "schema": "hotrod-qwen4-direct-pack-v1",
+  "native_model_requests": 0,
+  "engine": {
+    "not_yet_linked": true,
+    "remaining_ninja_steps_after_stops": 117,
+    "watchdog_closed_attempts": [
+      {
+        "receipt_sha256": "a352f54e53d803e35e23c15339172dc72f584c2d379e29011ef8c3fe103e9093",
+        "time_seconds": 4.842999999993481,
+        "peak_job_commit_bytes": 83947520,
+        "sampled_minimum_ram_bytes": 2498797568,
+        "independent_owner_samples": [],
+        "owned_job_empty": true
+      },
+      {
+        "receipt_sha256": "ab89e8feb87d0ca930a2c4d5c4dad26bf9d8b92842a71c1534b9c61f4b84ac61",
+        "time_seconds": 21.17199999996228,
+        "peak_job_commit_bytes": 486055936,
+        "sampled_minimum_ram_bytes": 2780200960,
+        "independent_owner_samples": [
+          1797221562.7304733,
+          1797221574.7940135
+        ],
+        "owned_job_empty": true
+      }
+    ],
+    "first_host_batch": {
+      "receipt_sha256": "52801d4ac35e2b9c9edff13cdac0f1cc367043debaa6de0efddf2dcad4515951",
+      "remaining_ninja_steps": 105,
+      "proven_objects": {
+        "CMakeFiles/strata_kernels.dir/src/kernels/ngram.cpp.obj": "4c4fee75960c37166cbd469fd4c98f859e8efa6dddf8e07e382bee6e3fc05daa",
+        "CMakeFiles/strata_kernels.dir/src/ngram/ple_reader.cpp.obj": "37db767b96efcbc1d18742345a6898dcddbc6503175fb80625b6e6c33a481aa3",
+        "CMakeFiles/strata_kernels.dir/src/platform/direct_file.cpp.obj": "c4e25365d8f833c23290feffb0eba6b4af025ed811e0f2a8c4e823e3539f03ad",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/expert.cpp.obj": "c04e60198eedebe9497765b23219200812dcf9738fda64022a41c8054c3ec043",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/pool.cpp.obj": "f513e3704339f8fc58f8f995a085e4c71228a9b838719a54ffce9427717f696c",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/expert_layout.cpp.obj": "09f67d7bc078c5b27cbc1be698456a38babd904692001d14a0860d043b74acd8",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/q2_avx2.cpp.obj": "e921f1630cbe4e10ce06c07525176e689e483480a65a42d51074052d332442a0",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/native_expert.cpp.obj": "86406a41e3eddce6b40dcda7eb610925938c50ed1d194b1c733cc30600c05eae",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/iq_avx512.cpp.obj": "bec373fe2ac923bd89199dac2df1d4dbfd89e4e9a4b135cc8c5c91a2fce487c7",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/iq_avx2.cpp.obj": "362c0d4f3c78102ab8dd9dc1b00934cd41bccffaf90693ed48b145d9c86373d5",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/kq_avx2.cpp.obj": "6e414114cce919c24d528628201bfa2b391dadf7181156386e30f15e271ad3c1",
+        "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/kq_avx1.cpp.obj": "a36faadf5c1948190eceababec8450ff2212dcd8c2692c5a6f3e4f172a8e9ab3"
+      },
+      "minimum_available_ram_bytes": 4230062080,
+      "wall_seconds": 24.82799999997951,
+      "owned_job_empty": true
+    },
+    "second_host_batch": {
+      "receipt_sha256": "33cc28de4ad3b5dbd025d50721b8daff61d2d2f2c166e70fdeab785f38e440f9",
+      "remaining_ninja_steps": 103,
+      "proven_objects": {
+        "CMakeFiles/strata_engine.dir/src/core/layer.cpp.obj": "84a8d0cdb3d30e72fc9b38aa2e56f5d7f1d8b516715619556374e1e49f5e976a",
+        "CMakeFiles/strata_engine.dir/src/core/session.cpp.obj": "376afdc97b46d46b8d341b47da38a73b496d864c098368b0d54ff194b55853e7"
+      },
+      "minimum_available_ram_bytes": 2842710016,
+      "wall_seconds": 15.327999999979511,
+      "owned_job_empty": true
+    },
+    "three_object_followups": [
+      {
+        "phase": 3,
+        "receipt_sha256": "d315f80b598e48df07a3dd639fe7843a904450bb743fa8700290de9f2420a8d1",
+        "exit_code": 0,
+        "stop_reason": null,
+        "remaining_ninja_steps": 100,
+        "min_available_ram_bytes": 3923390464,
+        "proven_objects": {
+          "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/q2_avx1.cpp.obj": "bf24fb94ab750cf3f36227ae9a56ed04159ae0828e839c65cdd602075ddda3ac",
+          "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/iq_avx1.cpp.obj": "8bce6b7b38fe080a519291726853ad8b87a3476994125d279e0010a9b51650d9",
+          "CMakeFiles/strata_kernels_cpu.dir/src/kernels/cpu/nvfp4_avx512.cpp.obj": "1ee83b6699626a800f2121e63f0a433cf56bc91e3992a3dddf7c844101e63655"
+        },
+        "owned_job_empty": true
+      },
+      {
+        "phase": 4,
+        "receipt_sha256": "784a9e18d0096ed0394127e0592bba3134fd2024d13f2192918105fbaa96033f",
+        "exit_code": 3758096385,
+        "stop_reason": "available-ram",
+        "remaining_ninja_steps": 100,
+        "min_available_ram_bytes": 2963984384,
+        "proven_objects": {},
+        "owned_job_empty": true
+      }
+    ],
+    "remaining_ninja_steps_at_latest_receipt": 100
+  },
+  "layout": {
+    "schema": "hotrod-direct-gguf-pack-layout-preflight-v1",
+    "packer_sha256": "9ac714f458809055aea2926d5026d3eb75c7bfa4180ef90d1d2f685153257d9f",
+    "loader_sha256": "5b0fe48d83beb000b0cb4bff0091a7635e56be14ff44bfd1bae1a9a5c56dc38c",
+    "standalone_dense_bytes": 1578258944,
+    "direct_shards": [
+      {
+        "shard": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "rows": 4,
+        "allocated_dense_copy_avoidable_bytes": 4390912,
+        "split_count": 0
+      },
+      {
+        "shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "rows": 502,
+        "allocated_dense_copy_avoidable_bytes": 1185141248,
+        "split_count": 200
+      }
+    ],
+    "avoided_dense_bytes": 1189532160,
+    "remaining_dense_bytes": 388726784,
+    "candidate_file_slots": {
+      "1": "embd.bin",
+      "3": "extra.bin"
+    },
+    "minimum_disk_with_side_budget_and_reserve_bytes": 13844054016,
+    "available_disk_sample_bytes": 15189250048,
+    "sample_payload_checks": [
+      {
+        "piece": "blk.0.hc_attn_norm.weight",
+        "bytes": 32768,
+        "source_format": "F32",
+        "sha256": "5df3323c8a2492249037aa2a40b8615b8241b3c78a0d5840e454fe7b0898b1c9"
+      },
+      {
+        "piece": "blk.13.ssm_a",
+        "bytes": 128,
+        "source_format": "F32",
+        "sha256": "3177722f1b385a325f47d5dff5307dcce6b2e06f4aeae0caa18e61643ce5dd0f"
+      },
+      {
+        "piece": "blk.20.hc_ffn_inject.weight",
+        "bytes": 65536,
+        "source_format": "BF16",
+        "sha256": "3aacafcc75e8bdc95b677c75ed946b996f3d8b1fba8ec5199e88f81dc4d1f5d0"
+      },
+      {
+        "piece": "blk.18.attn_gate.weight",
+        "bytes": 8912896,
+        "source_format": "Q8_0",
+        "sha256": "c5386f1eb2b4de76671cedb4d3d777f47e06149fb33358ccb56772b19c71e030"
+      }
+    ],
+    "minimum_headroom_above_new_pack_target_bytes": 1345196032,
+    "rejects_disjoint_rows_and_wrong_offset": true,
+    "alias_or_pack_created": false,
+    "native_model_requests": 0
+  },
+  "replay": {
+    "patch_sha256": "c060940a3cb5ebe5dae6812674d39122281d0954f623e387e30376e20cea23d0",
+    "upstream_packer_sha256": "9ac714f458809055aea2926d5026d3eb75c7bfa4180ef90d1d2f685153257d9f",
+    "materialized_overlay_sha256": "28568c09125428f6a6e2028b0633ba29fde28d112aa9ca9864233ea1ba825da6"
+  },
+  "actual_pack": {
+    "counts": {
+      "1": 4,
+      "3": 502
+    },
+    "alias_bytes": {
+      "1": 4390912,
+      "3": 1185141248
+    },
+    "index_rows": 901,
+    "produced_hashes": {
+      "dense.bin": "3c912ebdd7db4429bbe3337d70a1833fe26edf6bd30c5e152dc9ebb6be76ed4b",
+      "index.txt": "ec844cb85a51c6e16dcefd7841271571aeedfe5c1869d5fba0ce244d46626e55",
+      "native_experts.txt": "d6ceca37f5bf296db43e4bcb0b34e1af6a77b7438f2f8e0e6f9fd770dd349776",
+      "conversions.json": "7255e1bf116c25e583517a4bb8ffadbd6bb83318e80e2ef2ea5f712a5957a63f",
+      "compat-bf16.json": "216513cac23c3ee3b86515aff045f1e82b11da0a3c8f17e0bf3f092cd16191ad",
+      "ple_table.json": "49bd46a942c2b0cbe85d16eb82c44ddb4902c217cdb2641b2060c64c0e1483fc"
+    },
+    "produced_file_sizes": {
+      "dense.bin": 388726784,
+      "index.txt": 79257,
+      "native_experts.txt": 4536,
+      "conversions.json": 177966,
+      "compat-bf16.json": 13955,
+      "ple_table.json": 229
+    },
+    "hardlinks": {
+      "1": {
+        "source": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "alias": "embd.bin",
+        "bytes": 27989660224
+      },
+      "3": {
+        "source": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "alias": "extra.bin",
+        "bytes": 4897230240
+      }
+    },
+    "job_receipt_sha256": "6e45397330aff81138ea6186127cb64ceefe6f4b7e9f495098f53535380e8d1d",
+    "wall_seconds": 13.53200000000652,
+    "peak_job_commit_bytes": 343015424
+  },
+  "independent_verification": {
+    "rows": {
+      "direct_shard_span": 506,
+      "served_by_native_gguf": 193,
+      "dense_file": 202
+    },
+    "bytes_by_file_slot": {
+      "1": 4390912,
+      "0": 388726784,
+      "3": 1185141248
+    },
+    "arena_bytes": 1578258944,
+    "pack_payload_sha256": "62265da5ce3a9ea7a42bf16db6270ba054a1ce4112f8ff6eaf1f7687f10c1c34",
+    "stock_recomputed_payload_sha256": "62265da5ce3a9ea7a42bf16db6270ba054a1ce4112f8ff6eaf1f7687f10c1c34",
+    "all_payloads_equal": true,
+    "bounded_file_slice_reads": true,
+    "native_model_requests": 0,
+    "proof_sha256": "f18a426b4c7248cc02f9758457548def01419eadf3c918f52dfd02244a971768",
+    "receipt_sha256": "52e1285ea369182d9ff66ec09275ce08addc7436eb94f853f160f1cda35e20f7",
+    "wall_seconds": 17.14000000001397,
+    "peak_job_commit_bytes": 241319936
+  },
+  "storage": {
+    "records_losslessly_compressed": 8,
+    "compression_allocation_reduction_bytes": 254671294,
+    "compressed_receipt_sha256": "37521ba0028f334d311dc52c8863d7dd32033030e3f8573ab020ae0510fe5dd8",
+    "archives": [
+      {
+        "scope_path": "2026-12-13-strata-230-windows-feed/strata-control-0.1.79-windows-x86_64.zip",
+        "bytes": 63715634,
+        "asset_id": 871477119,
+        "release_id": 479750992,
+        "asset_sha256": "4030f65db047f78a5eb07c308122b5744243692dd8a9a1df17ef3735d90ea4a5",
+        "restore_url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-control-0.1.79-windows-x86_64.zip",
+        "allocated_bytes_released": 63715634,
+        "volume_before_bytes": 14381256704,
+        "volume_after_bytes": 14444974080
+      },
+      {
+        "scope_path": "moe-cache-api4-isolated-stage/moe-cache-v0.3.9.2-windows-x64.zip",
+        "bytes": 38310056,
+        "asset_id": 833508176,
+        "release_id": 469576695,
+        "asset_sha256": "2a199f09ede6b55c60c8eafe435ef8fb7920645f9502e5ed1d78e049f29a4272",
+        "restore_url": "https://github.com/IbrahimSiddiqui007/moe-cache/releases/download/v0.3.9.2/moe-cache-v0.3.9.2-windows-x64.zip",
+        "retained_member": {
+          "file": "moe-cache-v0.3.9.2-api4-cpu-isolated/ggml-moe-cache-api4.dll",
+          "sha256": "833f18efd44a86a6707ca1eb79eb2be44681712251c453607d9f62f8c605deef"
+        },
+        "allocated_bytes_released": 38310056,
+        "volume_before_bytes": 14444974080,
+        "volume_after_bytes": 14483288064
+      },
+      {
+        "scope_path": "b13129-cpu-stage-fresh-space-review/llama-b13129-bin-win-cpu-x64.zip",
+        "bytes": 25668123,
+        "asset_id": 857423558,
+        "release_id": 475871216,
+        "asset_sha256": "22f1768f6d1f953c61e1431db38609eef55cd9a8e5c1485d960ca81c01a523dc",
+        "restore_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13129/llama-b13129-bin-win-cpu-x64.zip",
+        "retained_member": {
+          "file": "b13129-official-cpu-isolated/llama-server.exe",
+          "sha256": "fd47f1254357eb676608ab6e30369519fbe812d33c44429595ac12f4bc33b9f6"
+        },
+        "allocated_bytes_released": 25668123,
+        "volume_before_bytes": 14483283968,
+        "volume_after_bytes": 14508953600
+      }
+    ],
+    "fresh_volume_free_bytes": 14769946624
+  },
+  "lfm3": {
+    "outcome": "capacity-deferred",
+    "terminal_sha256": "83081da66921b030f3dd0a1a9a0417139c249349bebb9d612ae60ae3b82b1422",
+    "sample_count": 597,
+    "peak_ram_gib": 4.229045867919922,
+    "required_ram_gib": 5.25,
+    "invoice_successor_verified_live": true,
+    "invoice_successor_pid": 75840,
+    "invoice_handoff_receipt_sha256": "0f0899e526bb7ff884a63c5db6c83302b4badb2f2d1674d3392a31b63113c333"
+  }
+}

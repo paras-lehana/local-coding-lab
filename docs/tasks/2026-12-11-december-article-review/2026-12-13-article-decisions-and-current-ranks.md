@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · materialize the compact HotRod pack.**
+The direct GGUF pack uses **370.72 MiB** of new dense data, and its
+stored payloads matched the pinned packer byte for byte.
+The native engine still has **100** build steps. The task ranks retain
+their existing measured responses. [Pack and build](../../../reports/2026-12-14-hotrod-qwen4-direct-pack.md)
+
 **14 December · qualify the Windows HotRod path through source and shard checks.**
 The engine’s CUDA configuration passed for `sm_86`, a production
 CUDA object compiled, and the compiled header reader verified the

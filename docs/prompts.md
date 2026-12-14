@@ -1,5 +1,52 @@
 # Prompt log — Local Coding Lab
 
+**14 December · use already-installed GGUF ranges in the HotRod pack.**
+Recover disk space, resume the compiler in a stable window, and build
+the smaller pack from the verified shards.
+
+#### A. Business summary
+
+The alternate pack now exists on disk and saves **1.11 GiB** of new
+allocation. All packed bytes still match the pinned packer.
+
+#### B. Technical summary
+
+The overlay uses two existing loader slots for **506** verified
+contiguous spans and writes **388,726,784 bytes** to the dense file.
+Bounded reads verified every stored payload.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| On-disk pack | Done | Actual files and SHA-256 |
+| Byte comparison | Done | 901 index rows and matching payload digest |
+| Full engine and live coding | Pending | Host batches preserved 17 objects and left 100 steps |
+
+#### D. Additional findings
+
+The first LFM3 awake observer reached **4.23 GiB** peak available RAM
+before closing at its admission deadline.
+
+#### E. Pending items
+
+Complete the native engine and measure its real load and editor behavior.
+
+#### F. Suggestions
+
+Compare cold SSD reads and first visible reply with the ordinary
+llama.cpp Qwen4 run before introducing drafting or substitution.
+
+#### G. Manager Copy Block
+
+```text
+HotRod direct pack built and fully byte-verified.
+Dense output 388,726,784 bytes and 506 existing GGUF spans.
+Windows live model endpoint is pending the remaining native build.
+```
+
+[Exact evidence and reproduction](../reports/2026-12-14-hotrod-qwen4-direct-pack.md)
+
 **14 December · run the HotRod engine build and price the exact pack.**
 Measure a guarded engine build and determine the real disk requirement
 from the installed Qwen4 tensor headers.
