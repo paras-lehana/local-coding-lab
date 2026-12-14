@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · rebuild the HotRod Windows CUDA object.**
+Independent verification recovered the exact **9,771,632-byte** device
+image from the new COFF object. The alternate Ninja graph consumed that
+object and completed fourteen further targets before its first Job
+stopped. The resumed Job starts with **85** pending targets. The native
+HotRod comparison still needs an executable and a completed request.
+[Replay and build receipts](../../../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
+
 **14 December · materialize the HotRod direct GGUF pack.**
 Two hardlinks replace **506** contiguous payload copies. The exact
 **370.72 MiB** dense file and its two linked shard ranges produced

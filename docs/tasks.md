@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · rebuild the retained HotRod CUDA object.**
+The Windows COFF object contains the exact **9,771,632-byte** device
+image. The alternate Ninja graph used that object and compiled fourteen
+more targets before a per-process cap check stopped its first Job. The
+new owned Job resumed from **85** pending targets. LFM3's generic JSON
+arm retains launch priority. [Verified object and build receipts](../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
+
 **14 December · assemble retained HotRod PTX and dispatch LFM3.**
 The separately owned assembler produced the device image at a
 **128 MiB** working-set limit. Two full single-object attempts yielded

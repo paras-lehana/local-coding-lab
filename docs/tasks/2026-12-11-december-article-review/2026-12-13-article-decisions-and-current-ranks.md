@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify the retained HotRod Windows object.**
+An independent byte scan verified the full CUDA device image inside
+the new host object. The alternate Ninja build reached **85** pending
+targets after its first pass. Its resumed Job yields at the first
+qualifying LFM3 sample. The measured model ranks below still apply.
+[COFF verification and build evidence](../../../reports/2026-12-14-hotrod-native-mmvq-replay-and-build.md)
+
 **14 December · assemble the retained CUDA code and replay the LFM3 invoice.**
 The bounded HotRod assembler produced the exact device image. LFM3
 reproduced the archived length-limited invoice response, and the
