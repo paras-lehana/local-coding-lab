@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify another shard and size the cache on this engine.**
+The third shard passed its full hash before the guard stopped the larger
+read. The source-based INT8 ladder is **20.63 MiB** at 2K and **1,320 MiB**
+at 128K for the attention K and V payload. Native Windows streaming
+preallocates the full host copy. Actual memory and correctness at
+those contexts remain open.
+[Exact shard and cache evidence](../../../reports/2026-12-14-hotrod-qwen4-readiness-and-kv-budget.md)
+
 **14 December · verify HotRod's exact launch artifacts.** The linked
 Windows binaries, portable CUDA DLLs, six pack files and GGUF shard one
 matched SHA-256. The planned file aliases still refer to the installed

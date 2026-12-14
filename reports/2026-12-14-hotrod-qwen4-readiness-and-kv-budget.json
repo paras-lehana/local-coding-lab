@@ -1,0 +1,302 @@
+{
+  "schema": "hotrod-native-windows-readiness-v1",
+  "native_model_requests": 0,
+  "plan_v3_sha256": "77ec39eab52c863086ef0984b5d37aeeec83f4f4494da41bf13d4639a23fb1d0",
+  "shard_audit": {
+    "complete_fresh_checks": [
+      "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf"
+    ],
+    "remaining": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+    "verified_third": {
+      "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+      "bytes": 4897230240,
+      "unbuffered_bytes": 4897229824,
+      "buffered_tail_bytes": 416,
+      "logical_sector_bytes": 512,
+      "buffer_alignment_bytes": 4096,
+      "file": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+      "seconds": 4.5310000000172295
+    },
+    "partial_scope_sha256": "0eb4ac460ebdefb33a9e4492606548df1c896b14cfb7865939c50e23be664f1e",
+    "partial_job_exit_status": "observer-stop",
+    "partial_job_emptied": true,
+    "partial_job_wall_seconds": 16.07900000002701,
+    "partial_job_peak_commit_bytes": 25030656,
+    "next_observer_marker_sha256": "b598da4c6bfa9327f8fd1d075b2fd882cd7957b8d742e9ff843906fa1bf28e3f",
+    "retry_start_ram_gib": 3.7,
+    "retry_start_commit_gib": 13.0
+  },
+  "windows_event_history": {
+    "read_only_capture_sha256": "762465df41697a36482eee5b8b95da5355b150bd9621c992d40aed30639b62fe",
+    "retained_stopping_events": 25,
+    "unreviewed_stopping_events": 0,
+    "hardware_recovery_inferred": false
+  },
+  "kv_calculation": {
+    "source_file_sha256": {
+      "src/program/generate.cpp": "f64b73cddcb68349ad3d24745818e89cf9df90af0a8204ee0006f3c53c506812",
+      "src/core/layer.cpp": "903c5b18c6cd6dc75c92ec671ceedb4fbe3ee203755f36810e32aeed884f55f7",
+      "src/core/session.cpp": "ffbd814e44fa96fcf9940edadb68c77c342649feb1dab77f4dffc06f518af2ed",
+      "src/kernels/cuda/native_mmvq.cu": "d4df0807c81455d8d38ef62dcbb1a1a100d65b0b6df6cd5f71d322f8a4604d4f",
+      "src/kernels/cuda/kv_stream.cu": "cf871df1a78a7bf5aad9e5007ea52369919d7739c36b2304cefffaf0f5b2108b",
+      "include/strata/kernels/kv_q8.hpp": "7c70db0cbc1726e244b7085a319e1f0be5c8a3a415a6b0de7db7d0cdbe70e26e",
+      "include/strata/kernels/kv_q4.hpp": "f6e35e2764934c0c4949f2651513dc9a90c5b4cf764c92916de4b0ea9a80a22d",
+      "include/strata/kernels/qsa.hpp": "87c02222284f842fcecb46a422b119af769c72c3914edc8da5b2ee782456dc74"
+    },
+    "geometry": {
+      "layers": 40,
+      "qsa_layers": 10,
+      "gdn_layers": 30,
+      "kv_heads": 2,
+      "head_dim": 256,
+      "page_positions": 4
+    },
+    "payload_bytes_per_token_per_qsa_layer": {
+      "fp16": 2048,
+      "int8": 1056,
+      "q4_0": 576,
+      "k8v4": 816
+    },
+    "output_head": {
+      "shard": 3,
+      "format": "Q8_0",
+      "shape": [
+        2048,
+        248320
+      ],
+      "payload_bytes": 540344320
+    },
+    "context_ladder": [
+      {
+        "context_positions": 2048,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 41943040,
+        "additional_gpu_qsa_index_payload_bytes": 2631680,
+        "additional_gpu_rope_payload_bytes": 524288,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 2048,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 21626880,
+        "additional_gpu_qsa_index_payload_bytes": 2631680,
+        "additional_gpu_rope_payload_bytes": 524288,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 2048,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 11796480,
+        "additional_gpu_qsa_index_payload_bytes": 2631680,
+        "additional_gpu_rope_payload_bytes": 524288,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 2048,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 16711680,
+        "additional_gpu_qsa_index_payload_bytes": 2631680,
+        "additional_gpu_rope_payload_bytes": 524288,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 8192,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 167772160,
+        "additional_gpu_qsa_index_payload_bytes": 10496000,
+        "additional_gpu_rope_payload_bytes": 2097152,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 8192,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 86507520,
+        "additional_gpu_qsa_index_payload_bytes": 10496000,
+        "additional_gpu_rope_payload_bytes": 2097152,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 8192,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 47185920,
+        "additional_gpu_qsa_index_payload_bytes": 10496000,
+        "additional_gpu_rope_payload_bytes": 2097152,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 8192,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 66846720,
+        "additional_gpu_qsa_index_payload_bytes": 10496000,
+        "additional_gpu_rope_payload_bytes": 2097152,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 16384,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 335544320,
+        "additional_gpu_qsa_index_payload_bytes": 20981760,
+        "additional_gpu_rope_payload_bytes": 4194304,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 16384,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 173015040,
+        "additional_gpu_qsa_index_payload_bytes": 20981760,
+        "additional_gpu_rope_payload_bytes": 4194304,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 16384,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 94371840,
+        "additional_gpu_qsa_index_payload_bytes": 20981760,
+        "additional_gpu_rope_payload_bytes": 4194304,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 16384,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 133693440,
+        "additional_gpu_qsa_index_payload_bytes": 20981760,
+        "additional_gpu_rope_payload_bytes": 4194304,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 32768,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 671088640,
+        "additional_gpu_qsa_index_payload_bytes": 41953280,
+        "additional_gpu_rope_payload_bytes": 8388608,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 32768,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 346030080,
+        "additional_gpu_qsa_index_payload_bytes": 41953280,
+        "additional_gpu_rope_payload_bytes": 8388608,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 32768,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 188743680,
+        "additional_gpu_qsa_index_payload_bytes": 41953280,
+        "additional_gpu_rope_payload_bytes": 8388608,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 32768,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 267386880,
+        "additional_gpu_qsa_index_payload_bytes": 41953280,
+        "additional_gpu_rope_payload_bytes": 8388608,
+        "additional_gpu_recurrent_state_bytes": 65863680
+      },
+      {
+        "context_positions": 65536,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 1342177280,
+        "additional_gpu_qsa_index_payload_bytes": 83896320,
+        "additional_gpu_rope_payload_bytes": 16777216,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 587202560,
+        "windows_pinned_host_copy_payload_bytes": 1342177280,
+        "windows_pinned_host_copy_request_bytes": 1342187520,
+        "windows_auto_stream_min_available_host_bytes": 4026531840
+      },
+      {
+        "context_positions": 65536,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 692060160,
+        "additional_gpu_qsa_index_payload_bytes": 83896320,
+        "additional_gpu_rope_payload_bytes": 16777216,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 302776320,
+        "windows_pinned_host_copy_payload_bytes": 692060160,
+        "windows_pinned_host_copy_request_bytes": 692070400,
+        "windows_auto_stream_min_available_host_bytes": 3376414720
+      },
+      {
+        "context_positions": 65536,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 377487360,
+        "additional_gpu_qsa_index_payload_bytes": 83896320,
+        "additional_gpu_rope_payload_bytes": 16777216,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 165150720,
+        "windows_pinned_host_copy_payload_bytes": 377487360,
+        "windows_pinned_host_copy_request_bytes": 377497600,
+        "windows_auto_stream_min_available_host_bytes": 3061841920
+      },
+      {
+        "context_positions": 65536,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 534773760,
+        "additional_gpu_qsa_index_payload_bytes": 83896320,
+        "additional_gpu_rope_payload_bytes": 16777216,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 233963520,
+        "windows_pinned_host_copy_payload_bytes": 534773760,
+        "windows_pinned_host_copy_request_bytes": 534784000,
+        "windows_auto_stream_min_available_host_bytes": 3219128320
+      },
+      {
+        "context_positions": 131072,
+        "mode": "fp16",
+        "full_gpu_kv_payload_bytes": 2684354560,
+        "additional_gpu_qsa_index_payload_bytes": 167782400,
+        "additional_gpu_rope_payload_bytes": 33554432,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 587202560,
+        "windows_pinned_host_copy_payload_bytes": 2684354560,
+        "windows_pinned_host_copy_request_bytes": 2684364800,
+        "windows_auto_stream_min_available_host_bytes": 5368709120
+      },
+      {
+        "context_positions": 131072,
+        "mode": "int8",
+        "full_gpu_kv_payload_bytes": 1384120320,
+        "additional_gpu_qsa_index_payload_bytes": 167782400,
+        "additional_gpu_rope_payload_bytes": 33554432,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 302776320,
+        "windows_pinned_host_copy_payload_bytes": 1384120320,
+        "windows_pinned_host_copy_request_bytes": 1384130560,
+        "windows_auto_stream_min_available_host_bytes": 4068474880
+      },
+      {
+        "context_positions": 131072,
+        "mode": "q4_0",
+        "full_gpu_kv_payload_bytes": 754974720,
+        "additional_gpu_qsa_index_payload_bytes": 167782400,
+        "additional_gpu_rope_payload_bytes": 33554432,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 165150720,
+        "windows_pinned_host_copy_payload_bytes": 754974720,
+        "windows_pinned_host_copy_request_bytes": 754984960,
+        "windows_auto_stream_min_available_host_bytes": 3439329280
+      },
+      {
+        "context_positions": 131072,
+        "mode": "k8v4",
+        "full_gpu_kv_payload_bytes": 1069547520,
+        "additional_gpu_qsa_index_payload_bytes": 167782400,
+        "additional_gpu_rope_payload_bytes": 33554432,
+        "additional_gpu_recurrent_state_bytes": 65863680,
+        "gpu_kv_payload_if_auto_streaming_bytes": 233963520,
+        "windows_pinned_host_copy_payload_bytes": 1069547520,
+        "windows_pinned_host_copy_request_bytes": 1069557760,
+        "windows_auto_stream_min_available_host_bytes": 3753902080
+      }
+    ],
+    "windows_growing_pinned_copy_supported": false,
+    "default_windows_auto_reserve_mib": 2560,
+    "auto_resident_positions_on_10gib_vram": 28672,
+    "min_native_streaming_resident_positions": 20480,
+    "scope": "source-derived payload sizes, excluding full-engine allocations and throughput"
+  }
+}

@@ -44,3 +44,8 @@ ran out of memory. The isolated seeded-ledger class then passed all
 tests across two runs on the same code. All three PowerShell scripts
 parsed successfully.
 [Test and recovery receipts](2026-12-14-hotrod-artifact-audit-offline-tests.json)
+
+The read-only follow-up subsequently verified the third shard and
+closed during the larger second shard. The revised observer retains
+both completed checks and queues only the last unread shard.
+[Shard follow-up and KV budget](2026-12-14-hotrod-qwen4-readiness-and-kv-budget.md)

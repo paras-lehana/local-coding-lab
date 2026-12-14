@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · verify the third Qwen4 shard and quantify the Windows KV policy.**
+The third shard matched its SHA-256. The read-only Job then stopped
+during the larger second shard. Verified cleanup and registered a
+retry for only the remaining file. A fresh Windows history query
+retained all 25 reviewed stopping records. The source-derived KV
+ladder now covers FP16, INT8, K8V4 and Q4_0 through 128K.
+[Shard, history and context evidence](../reports/2026-12-14-hotrod-qwen4-readiness-and-kv-budget.md)
+
 **14 December · verify HotRod's installed runtime and pack bytes.**
 Twelve files and **1,030,304,503 bytes** matched exact hashes, including
 the Windows executable, CUDA DLLs, six pack files and the first Qwen4

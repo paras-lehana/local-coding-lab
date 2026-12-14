@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify the third HotRod shard and size Windows KV.**
+The third installed shard matched before the resource guard stopped
+the read of shard two. The retry preserves the completed checks and
+reads only the remaining file. Source-derived KV payloads now cover
+2K through 128K. Current quality ranks retain their measured scope.
+[Native readiness and cache options](../../../reports/2026-12-14-hotrod-qwen4-readiness-and-kv-budget.md)
+
 **14 December · advance LFM3 after the invoice-format wait.**
 The natural reply reached its output cap. The generic JSON arm closed
 after **597** admission samples without loading, and the typed map

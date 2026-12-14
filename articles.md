@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · pin how Qwen4's Windows KV cache uses RAM.**
+On the installed HotRod source, the INT8 attention payload at 128K is
+**1,320 MiB**. The optional pinned host copy is allocated for the whole
+window at startup on Windows. The automatic policy's RAM check and
+the model's full load footprint are separate. The 2K first native
+test keeps INT8 KV on the GPU.
+[Exact source and context ladder](reports/2026-12-14-hotrod-qwen4-readiness-and-kv-budget.md)
+
 **14 December · measure the Qwen4 lookup cache independently of inference.**
 The actual HotRod direct reader needed **408** reads for the frozen
 prompt's first gather. Its repeat needed zero with the row cache,

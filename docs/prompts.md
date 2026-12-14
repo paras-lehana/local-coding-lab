@@ -1,5 +1,64 @@
 # Prompt log — Local Coding Lab
 
+**14 December · recover the interrupted Qwen4 read and quantify context memory.**
+Follow the live shard observer and keep the native inference queue intact.
+
+#### A. Business summary
+
+The third installed Qwen4 shard passed an exact file check. The
+workstation's resource guard stopped the larger read, and only that
+file remains in the fresh recheck. The context budget now identifies
+what Windows reserves at startup in RAM and VRAM for this engine.
+
+#### B. Technical summary
+
+The 4,897,230,240-byte file matched its original SHA-256. The read-only
+Job closed cleanly with 23.87 MiB peak commit. The new registration
+preserves the completed file and requests more initial RAM and commit.
+The Windows System comparison preserved the 25 reviewed stop records.
+At 128K the ten attention layers use 1,320 MiB of INT8 K and V
+payload, excluding other backend allocations. On Windows the optional
+streaming host copy allocates for the full configured context.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| HotRod shard three | Verified | Exact full SHA-256 |
+| HotRod shard two | In admission | Independent one-file retry |
+| Windows KV budget | Source verified | Four formats across six context sizes |
+| Native model reply | Open | Existing serial admission retained |
+
+#### D. Additional findings
+
+The Q4_K_M package's output head is Q8_0. Its allocation and the
+recurrent state are separate from the attention cache.
+
+#### E. Pending items
+
+Finish the larger shard recheck, then run the frozen first reply after
+the native gates permit it. The long-context and precision sweeps
+still require live measurements.
+
+#### F. Agent suggestions
+
+Measure available RAM and occupied context separately before loading,
+after readiness and after the changed-rule replay. Grade the same saved
+edit when comparing cache precisions.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — model verification and context sizing advanced
+
+What's done
+- Verified another installed Qwen4 model file. The remaining file has its own retry after the workstation's resource limit stopped the first read.
+- Worked out how much memory the Windows engine reserves for different conversation lengths. The first live model test is still pending.
+
+Suggested next steps
+- Finish checking the remaining model file, then measure memory, correct edits and response time on the same instruction-heavy task.
+```
+
 **14 December · continue the first HotRod qualification through exact file checks.**
 Verify the installed pack, runtime and frozen request while keeping
 the current LFM3 inference reservation.
