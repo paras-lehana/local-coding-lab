@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · complete the next held-out fixture during RAM admission waits.**
+The owner asked to keep working through the plan. The versioned-event task
+now has a frozen model prompt, twelve behavior groups, and verified WASI
+controls. The first compact trial keeps its own timing and scope.
+[Exact fixture and tokenizer evidence](../reports/2026-12-14-event-reconciliation-fixture-preflight.json)
+
 **14 December · continue the native queue within available RAM.** The owner
 asked to complete the remaining comparisons and proceed autonomously. The
 later RAM window admitted eight Qwen3 CPU requests while Bolt vision waited.

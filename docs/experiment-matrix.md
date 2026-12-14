@@ -5,6 +5,7 @@ has **2,404 sealed attempts across 1,904 configurations**, retaining all
 2,402 previous seals. JSON object mode yielded five valid objects and
 two exact answers. The 192-token cap completed its two selected requests.
 [Current tables](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/manifest.json)
 · [Matched report](../reports/2026-12-14-qwen3-q8-indic-format-and-length.md)
 · [Adoption receipt](../reports/2026-12-14-qwen3-q8-indic-controls-canonical-adoption.json)
 
@@ -15,6 +16,7 @@ strict JSON and the remaining deterministic answer stayed unscored. The
 translation's valid object and 1/6 meaning rubric are recorded separately.
 All 2,401 earlier seals and all unaffected table pages were preserved.
 [Current tables](../reports/2026-12-14-experiment-tables-qwen3-indic-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-qwen3-indic-v1/manifest.json)
 · [Native report](../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
 · [Adoption receipt](../reports/2026-12-14-qwen3-q8-indic-canonical-adoption.json)
 
