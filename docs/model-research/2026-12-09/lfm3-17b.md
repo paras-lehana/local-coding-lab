@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · close the generic invoice admission window.**
+Four of 597 isolated samples cleared the RAM, commit and disk checks.
+The arm requires two consecutive qualifying samples and did not load.
+The typed arm remains untried. The earlier natural request was visible
+in **4.172 s**, then reached its **3,072-token** output limit at around
+**11.42 tok/s** without a complete two-file JSON result. The timed
+batch-one Q4 successor has started admission.
+[Exact terminal and next case](../../../reports/2026-12-14-lfm3-invoice-format-admission-terminal.json)
+
 **14 December · replay the QAD natural invoice arm.**
 The original **245-token** request ran in the owned 8K CPU slot.
 The reply matched the archived visible text byte for byte and reached

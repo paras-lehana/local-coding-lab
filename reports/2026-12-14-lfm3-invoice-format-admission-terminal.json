@@ -1,0 +1,53 @@
+{
+  "schema": "lfm3-invoice-admission-terminal-v1",
+  "natural": {
+    "native_receipt_sha256": "cd52910563b4564f1c957e78deac4d693599b97fb5d06f3af4e590190fd2b5c5",
+    "native_result_sha256": "23605c199a3b9576e5fad42e6970f379997dcb908a9a733ee7cb4cba26b6be8a",
+    "completed_stop": false,
+    "raw_exact_map": false,
+    "native_finish": "length",
+    "behavior_grade": null,
+    "completion_tokens": 3072,
+    "first_visible_seconds": 4.172000000020489,
+    "predicted_per_second": 11.415035279335543
+  },
+  "generic_object": {
+    "samples": 597,
+    "individually_admissible_samples": 4,
+    "consecutive_pair_seen": false,
+    "admission_ram_floor_gib": 5.25,
+    "peak_ram_free_gib": 5.322750091552734,
+    "last_ram_free_gib": 4.211101531982422,
+    "last_commit_available_gib": 13.453956604003906,
+    "last_vram_free_mib": 5970.0,
+    "native_requests": 0
+  },
+  "typed_two_file_map": {
+    "status": "serially-deferred",
+    "native_requests": 0
+  },
+  "invoice_terminal_sha256": "09c6ebdae804770d8560b96ceb5447d1c098b0017a313331766ec18dde2696be",
+  "next": {
+    "case": "q4-b1",
+    "status": "admission-sampling",
+    "verified_parent_sha256": "d93daea2eda124152aa1edf683e2296eb2686e861f3c869caf033574d28f1b58",
+    "first_sample_sha256": "3bbec51a1d0f0437904265412131c1b53dfdfa6876d4fc8b08f1528a1a01bb24"
+  },
+  "parallel_hotrod_pipe_control": {
+    "receipt_sha256": "d493fa67af40947fdedbdd08d158aada5d75ae92cd55e4f8b99b33d996a0e88c",
+    "results": {
+      "cases": {
+        "match": "READY",
+        "bad-start": "different startup banner",
+        "early-eof": "child closed without DONE",
+        "error": "native server reported request error",
+        "bad-count": "terminal count does not match cold input"
+      },
+      "native_model_requests": 0
+    },
+    "exit_code": 0,
+    "owned_job_empty": true,
+    "wall_seconds": 0.8439999999827705,
+    "peak_job_commit_bytes": 21504000
+  }
+}

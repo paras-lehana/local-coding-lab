@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · close the LFM3 invoice admission window and advance.**
+The natural output hit its **3,072-token** cap. Generic JSON closed
+before loading after **597** samples. Four individually met admission,
+with no consecutive pair. The typed map stayed queued behind it.
+The registered successor verified the closed Job and began sampling
+for Q4's one-token batch. HotRod's separate simulated pipe transaction
+passed its positive and four negative checks.
+[Terminal, handoff and protocol evidence](../reports/2026-12-14-lfm3-invoice-format-admission-terminal.json)
+
 **14 December · qualify HotRod's native serve command and expert layout.**
 The Windows parser rejects the positional program verb. The corrected
 `--serve` arguments pass with CUDA disabled. The production layout

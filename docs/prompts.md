@@ -19,13 +19,20 @@ program linked the production CPU layout object and checked all
 120 exact expert routes against their shard indexes. The final Windows
 link uses the dynamic runtime and Registry imports.
 
+The subsequent transport control used the exact frozen request with
+a simulated process and decoder. It passed the expected exchange and
+four negative cases. The live LFM3 generic JSON wait closed after
+597 samples, with four individually eligible and no consecutive pair.
+The Q4 batch-one successor verified the handoff and began sampling.
+
 #### C. Pointer status
 
 | Pointer | Status | Evidence |
 |---|---|---|
 | Windows HotRod route | Partially complete | Parser and expert layout verified |
 | Fixed Qwen4 smoke prompt | Ready for admission | 28 input tokens and a sealed serve request |
-| LFM3 format comparison | Pending | Earlier serial slot retains its live RAM admission |
+| LFM3 format comparison | Partially complete | Natural output hit its cap. Generic and typed formats remain open. |
+| LFM3 Q4 batch-one | In admission | Received the verified invoice handoff |
 
 #### D. Additional findings
 
@@ -35,8 +42,8 @@ resident system memory. The Windows helper's peak commit was 206.39 MiB.
 
 #### E. Pending items
 
-Complete the LFM3 formats, then run the queued exact candidates as
-resources permit. HotRod needs a fresh native admission and a first
+Run the queued candidates as resources permit, including the two
+untried LFM3 formats. HotRod needs a fresh native admission and a first
 correct reply before a same-input engine comparison.
 
 #### F. Agent suggestions

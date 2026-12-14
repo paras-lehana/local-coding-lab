@@ -35,6 +35,14 @@ then close the owned Job. The visible body is expected to be exactly
 `READY`. This tests the engine before comparing cache or drafting
 settings on long inputs.
 
+A transport double recognized the exact frozen bytes, returned two
+synthetic tokens and received `QUIT`. Four controls verified that the
+transaction rejects a different startup banner, an early EOF, a native
+error line and a mismatched cold-input count. The five controls ran
+in 0.844 s with a synthetic decoder. Model execution and native
+token detokenization were outside the scope.
+[Recorded pipe cases](2026-12-14-lfm3-invoice-format-admission-terminal.json)
+
 ## Reproduce the CPU layout witness
 
 Compile the [witness](../experiments/strata/hotrod_native_layout_check.cpp)

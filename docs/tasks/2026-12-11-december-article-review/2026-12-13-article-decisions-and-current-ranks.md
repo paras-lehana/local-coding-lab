@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · advance LFM3 after the invoice-format wait.**
+The natural reply reached its output cap. The generic JSON arm closed
+after **597** admission samples without loading, and the typed map
+remains open. The Q4 one-token batch arm has started sampling. There is
+no change in the measured model ranks.
+[Verified serial handoff](../../../reports/2026-12-14-lfm3-invoice-format-admission-terminal.json)
+
 **14 December · verify HotRod's Windows argument and layout paths.**
 The corrected serve form parses and the production CPU reader resolves
 **120 of 120** expert routes. The cold literal is the first native
