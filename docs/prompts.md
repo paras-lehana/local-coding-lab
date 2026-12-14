@@ -19,6 +19,8 @@ uses the installed tokenizer for displayed text, and validates the
 terminal counters. Seven controls ran inside a Windows Job. The
 corrected run closed at 157.22 MiB peak Job commit in 2.062 s.
 All 562 offline unit tests and all three PowerShell script parses passed.
+The bounded silent-child control then confirmed that a blocked read
+stops and empties the Job at the five-second deadline.
 
 #### C. Pointer status
 
@@ -36,8 +38,7 @@ when decoding the visible answer.
 
 #### E. Pending items
 
-Complete the bounded silent-child control when admission permits,
-then use the new collector for the first native HotRod run after the
+Use the new collector for the first native HotRod run after the
 existing queue.
 
 #### F. Agent suggestions
@@ -54,6 +55,7 @@ Local Coding Lab — Windows model reply checks advanced
 What's done
 - Verified that the test collector handles the engine's startup messages and exact answer formatting.
 - It now distinguishes a clean reply from truncated output and from a process failure after the answer appears. The new checks used the installed model's tokenizer.
+- Verified that an engine which stays silent is stopped and cleaned up at the deadline.
 
 Suggested next steps
 - Complete the first real reply through this engine, then compare runtimes on correct saved edits and total task time.

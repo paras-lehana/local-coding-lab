@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**14 December · verify HotRod pipe deadline cleanup.**
+The Windows Job stopped a deliberately silent child before readiness
+in **5.015 s** and reported an empty Job. The next native inference scope
+retains its existing admission order.
+[Exact deadline evidence](../reports/2026-12-14-hotrod-qwen4-owned-pipe-deadline.json)
+
 **14 December · validate HotRod's real framing through Windows pipes.**
 The source emits startup settings and prefill-status frames. Its token
 stream includes EOS. The revised collector preserves those frames,

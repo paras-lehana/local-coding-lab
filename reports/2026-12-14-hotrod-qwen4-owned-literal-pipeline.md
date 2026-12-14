@@ -43,6 +43,10 @@ stderr go to separate files. The regular offline tests exercise
 frame validation and preserve the exact request and shutdown bytes.
 All **562** offline tests passed, and the PowerShell parser accepted
 all three repository scripts.
-The dedicated silent-child deadline control was deferred when available
-RAM dropped. The first full model Job still follows the existing native
-admission sequence.
+The silent-child control initially deferred when available RAM dropped.
+After two eligible samples, the parent started a child that remained
+silent before readiness. The five-second wall deadline stopped the
+blocked read and emptied the Job in **5.015 s**. The peak Job commit
+was **22.79 MiB**. The first full model Job still follows the existing
+native admission sequence.
+[Deadline and process cleanup evidence](2026-12-14-hotrod-qwen4-owned-pipe-deadline.json)
