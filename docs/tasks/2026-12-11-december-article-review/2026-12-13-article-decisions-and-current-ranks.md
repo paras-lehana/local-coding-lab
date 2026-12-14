@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify new storage headroom and repoll the Qwen4 owner.**
+Closed compiler objects use **623.66 MiB** less physical allocation.
+The volume fell to **12.32 GiB** and later recovered to **13.03 GiB**,
+above the **12.5 GiB** reserve. The replacement LFM3 Q6 observer verifies a first-arm
+deferral before accepting the second prelaunch arm.
+[Exact queue and disk checks](../../../reports/2026-12-14-build-storage-recovery-and-gap-repoll.md)
+
 **14 December · use a shorter RAM window when Qwen4 is still prelaunch.**
 One exact LFM3 Q6 file-grounding arm can precede the regular queue at
 **5.0 to under 6.0 GiB** available, with a verified exclusive handoff.

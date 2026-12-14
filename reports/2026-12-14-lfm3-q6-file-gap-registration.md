@@ -1,5 +1,10 @@
 # LFM3 Q6 file-grounding window during Qwen4 admission
 
+**Follow-up.** The first early observer ended with zero model requests.
+The live replacement checks temporary telemetry again and can use
+a second prelaunch window after verified first-arm deferral.
+[Replacement registration and controls](2026-12-14-build-storage-recovery-and-gap-repoll.md)
+
 A separate live observer watches for **5.0 to under 6.0 GiB** of available
 RAM. It can use that window to run the previously reviewed **LFM3 Q6
 eager-3** file-grounding case. The active Qwen4 comparison needs **10 GiB**.

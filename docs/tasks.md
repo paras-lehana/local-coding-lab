@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · recover build space and keep the early LFM3 observer alive.**
+Verified 687 compressed compiler intermediates and **623.66 MiB**
+less file allocation. E: recovered to **13.03 GiB** free at the later recheck. The Q6
+observer now stays attached through temporary telemetry and the wait
+for a verified second Qwen4 admission arm.
+[Storage and queue evidence](../reports/2026-12-14-build-storage-recovery-and-gap-repoll.md)
+
 **14 December · enable a lower-RAM LFM3 file-grounding turn.**
 One exact Q6 case can use **5.0 to under 6.0 GiB** available while
 Qwen4 remains prelaunch at **10 GiB**. The early observer is live.

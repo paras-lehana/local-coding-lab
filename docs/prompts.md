@@ -7496,3 +7496,15 @@ observer can run one independently bounded native Job when its RAM band
 opens. Verified restoration on a separate Windows test process. Both
 real observers remained prelaunch at registration. No native requests.
 [Scope and evidence](../reports/2026-12-14-lfm3-q6-file-gap-registration.md)
+
+
+## 2026-12-14 — Reclaim build allocation and repoll the live checkpoint owner
+
+Verified 687 compressed build intermediates and 45 untouched linked
+binaries. File allocation fell 623.66 MiB, and the later drive reading
+fell to 12.32 GiB and recovered to 13.03 GiB. The first low-RAM observer closed with zero
+requests while Qwen4 stayed live. Verified its terminal and registered
+a replacement that re-polls transient activity and recognizes a clean
+arm deferral. Seven authored controls passed, and the live replacement
+kept waiting through the first arm's short runway. No inference started.
+[Evidence](../reports/2026-12-14-build-storage-recovery-and-gap-repoll.md)
