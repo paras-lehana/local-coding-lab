@@ -26,10 +26,11 @@ peaked at **0.780 GiB** and peak Job commit was **234.0 MiB**. The Job
 closed empty with all 25 reviewed Windows stopping records preserved.
 The same Bolt vision observer resumed admission polling.
 
-The next matched run applies JSON object mode only to the five fenced
-cases and raises the output cap to 192 only for the two clipped cases.
-The exact prompts, runtime, weights, seed, and 12-second per-request
-deadline stay matched. The prior identical-code check uses the older
-isolated execution receipt, and the current capped reply remains unscored.
-[Prior isolated code check](2026-12-03-qwen3-17b-q6-gpu16k-indic.json)
+The matched follow-up produced five valid objects with JSON mode. Raising
+only the output cap completed both formerly clipped replies. The exact
+request controls and output scores are recorded separately. The prior
+identical-code check uses the older isolated execution receipt, and this
+baseline's capped reply remains unscored.
+[Matched controls](2026-12-14-qwen3-q8-indic-format-and-length.md)
+· [Prior isolated code check](2026-12-03-qwen3-17b-q6-gpu16k-indic.json)
 · [Canonical coverage addition](2026-12-14-qwen3-q8-indic-canonical-adoption.json)

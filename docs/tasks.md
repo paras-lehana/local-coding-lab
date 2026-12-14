@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · close both Qwen3 Indic controls and move to LFM3 Q6.**
+The 192 MiB startup-headroom retry admitted on the unchanged 4.25 GiB
+load floor. JSON mode fixed five format failures and yielded two exact
+answers. The 192-token cap finished both previously clipped requests.
+The next LFM3 Q6 file trial is waiting to renew its expired review in
+the existing offline review window, followed by fresh native admission.
+[Matched results](../reports/2026-12-14-qwen3-q8-indic-format-and-length.md)
+
 **14 December · run Qwen3's Indic control during Bolt's admission wait.**
 Replayed and graded all eight native streams after the owned CPU Job closed.
 Five completed deterministic answers failed the raw JSON contract. The two

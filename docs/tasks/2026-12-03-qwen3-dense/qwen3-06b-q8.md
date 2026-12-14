@@ -1,11 +1,17 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**14 December · replay the seven targeted Indic cases.** JSON object mode
+made all five previously fenced replies valid objects. Two were fully
+correct and three still missed facts. A 192-token cap completed both
+clipped cases. Both still failed JSON, and the code retained the wrong
+`None` fallback. These are two separate matched controls.
+[Format and cap report](../../../reports/2026-12-14-qwen3-q8-indic-format-and-length.md)
+
 **14 December · run all eight frozen Indic requests on CPU.** Six finished
 and two hit 64 tokens. Five completed deterministic answers used fences;
 two of those contain the right values. The translation preserved the two
-names and missed the actual instruction. A matched JSON-mode and output-cap
-retry is registered. The original translation, coding and real-file scores
-retain their separate rubrics.
+names and missed the actual instruction. Translation, coding and real-file
+scores retain their separate rubrics.
 [Exact Hindi and Hinglish results](../../../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
 
 **14 December · stage the frozen Hindi and Hinglish prompts.**

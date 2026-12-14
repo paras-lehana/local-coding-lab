@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · add two matched Qwen3 Indic settings.** The current ledger
+has **2,404 sealed attempts across 1,904 configurations**, retaining all
+2,402 previous seals. JSON object mode yielded five valid objects and
+two exact answers. The 192-token cap completed its two selected requests.
+[Current tables](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/index.md)
+· [Matched report](../reports/2026-12-14-qwen3-q8-indic-format-and-length.md)
+· [Adoption receipt](../reports/2026-12-14-qwen3-q8-indic-controls-canonical-adoption.json)
+
 **14 December · add the Qwen3 0.6B Q8 CPU Indic cohort.** The matrix now
 holds **2,402 sealed attempts across 1,902 configurations**. Six of eight
 native replies finished. The five evaluated deterministic answers failed
