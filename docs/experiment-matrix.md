@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · replay three completed LFM3 invoice answers.**
+The matrix contains **2,394 sealed attempts across 1,897 configurations**.
+The three native configurations now carry their frozen replay and held-out
+helper grades. Two table pages were regenerated. The other 41 retain
+their verified files. [Current tables](../reports/2026-12-14-experiment-tables-lfm3-complete-invoice-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-lfm3-complete-invoice-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-q4-complete-invoice-matrix-adoption.json)
+
 **14 December · compare compact Qwen3 weights on retry-rule recovery.**
 The matrix contains **2,391 sealed attempts across 1,897 configurations**,
 with all **2,385** previous attempt seals preserved. Six native rows

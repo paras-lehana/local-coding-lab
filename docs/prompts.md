@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**14 December · replay three completed LFM3 Q4 invoice answers.**
+
+#### A. Business summary
+
+All three answers delivered both files. Each failed the joint grade
+on all five held-out arithmetic and helper cases.
+
+#### B. Technical summary
+
+Bound the original normal-stop responses to archived request, response
+and closure receipts. Reused the qualified mount-free WASI grader. It
+reproduced frozen scores of 9/15, 8/15 and 9/15. Both greedy answers
+delivered identical module bytes. The publisher sampler produced
+different files for the same frozen question and seed.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Complete file maps | Verified | All three supplied `money.py` and `invoice.py` |
+| Held-out cents and delegation | Failed | Zero joint passes in each five-case set |
+| Canonical table grades | Published | Three exact deployments, two updated pages |
+| LFM3 inventory and worker pool | Waiting on admission | Observer retains the queued native slot |
+
+#### D. Additional findings
+
+The greedy answer raised `NameError` on `Decimal`. The publisher answer
+raised `AttributeError` while reading the input. The authored control
+that bypassed the helper returned all five totals and failed all five
+delegation checks. The guest replay peaked at 110.81 MiB resident.
+
+#### E. Pending items
+
+Run the queued native inventory and pool arms after admission. Grade
+any complete source-only replies against the original and supplemental
+checks. The linked-file IDE counterpart remains open.
+
+#### F. Agent suggestions
+
+Require arithmetic and helper checks before accepting an invoice edit.
+
+#### G. Manager Copy Block
+
+```text
+All three LFM3 Q4 invoice maps were delivered and failed the held-out suite.
+The two greedy runs returned identical files. The publisher sample failed
+in the input loop. The native queue is still monitoring available RAM.
+```
+
 **14 December · run the compact native retry-rule contrast.**
 
 #### A. Business summary

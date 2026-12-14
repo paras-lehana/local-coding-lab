@@ -1,0 +1,845 @@
+{
+  "recorded_at": "2026-12-14T14:46:51+05:30",
+  "plan": {
+    "observed_lfm3_waiting_sha256": "fb33bf785a82401c288585fb0ad0fbbc53fe86e97ec1b0e8d30149086d89ff58",
+    "inputs": {
+      "original-greedy": {
+        "native_response_sha256": "f12ace27a0aa72d1c4e82320c4729e6409f4c064f3b5a2803860c7705ff4f983",
+        "native_request_sha256": "59c534fe51531961b1caa0c99bbd11b6303b8bfe5334b6ee574b0e5c0d6b9a26",
+        "native_closed_scope": {
+          "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+          "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+        },
+        "response_file_sha256": {
+          "money.py": "687391a5fed15b4ea188848d2c77ce9032a0d89f427b54bc90a52951168858cf",
+          "invoice.py": "f40ca755e3d48df661e283513bd387dd65876965d08d63aef047c4a030e3c737"
+        },
+        "prior_isolated_report": {
+          "path": "reports/2026-12-10-lfm3-isolated-three-coding-finals.json",
+          "sha256": "1b88d0a14489addd9199888d2aff089228d22d34fd37111cb2fc5c94249a0a36"
+        },
+        "prior_frozen_behavior": [
+          9,
+          15
+        ],
+        "wire_sampler": {
+          "temperature": 0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0,
+          "seed": 73,
+          "max_tokens": 3072
+        },
+        "cpu_context_tokens": 8192,
+        "native_source_format_pass": true,
+        "same_user_message_sha256": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf"
+      },
+      "publisher-sampler": {
+        "native_response_sha256": "141ee395e38107c03d817610d73536a9d5d7202559edc0709765bf5abb0af243",
+        "native_request_sha256": "4994a99a8a8ce722ab19a368d18f4656fd2baab6179931aeeef451dfc58b27cb",
+        "native_closed_scope": {
+          "receipt_sha256": "67e298bd1c958e2e118549b0c8bf160bbd202ffc39134cfdd5955608c97ad02c",
+          "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+        },
+        "response_file_sha256": {
+          "money.py": "6f7231a5720d4328cfe26b989d64ec9ca0da7153be30524c686bdc12fc92047e",
+          "invoice.py": "bc3f276bf49da511967b994fa39470ce3a480437ac70b899319ec17e2fabded2"
+        },
+        "prior_isolated_report": {
+          "path": "reports/2026-12-10-lfm3-publisher-invoice-isolated.json",
+          "sha256": "00b9bc8ba80d7b301c7072384fe3a43e2ea078d834bbcf13f17775d1ce09b5f4"
+        },
+        "prior_frozen_behavior": [
+          8,
+          15
+        ],
+        "wire_sampler": {
+          "temperature": 0.1,
+          "top_p": 1.0,
+          "top_k": 50,
+          "min_p": 0,
+          "repeat_penalty": 1.1,
+          "seed": 73,
+          "max_tokens": 3072
+        },
+        "cpu_context_tokens": 8192,
+        "native_source_format_pass": true,
+        "same_user_message_sha256": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf"
+      },
+      "matched-q4-ws1": {
+        "native_response_sha256": "9b3b43524928f5e684e95dfe1e2b188ca5177e448784588105fa0be3a662bb37",
+        "native_request_sha256": "803484bba2fbeb378e0ba8bcdc9b863ac0c4a747282ca73b45e1cd71e8dc84db",
+        "native_closed_scope": {
+          "native_job_sha256": "06832dd683caccea4a676b863b9c53012cdb4d0a4c1e12be5209d570ba2221cd",
+          "native_result_sha256": "08d43ee98766c7da264ef0b100cbca87f0cf047becd9b9c7f2c055cc7b71d59e",
+          "matrix_disposition_sha256": "9eb943b6ce07717691f309c80be3b27a0c4d04ac93f8e7423e9b8d1110eef9f7"
+        },
+        "response_file_sha256": {
+          "money.py": "687391a5fed15b4ea188848d2c77ce9032a0d89f427b54bc90a52951168858cf",
+          "invoice.py": "f40ca755e3d48df661e283513bd387dd65876965d08d63aef047c4a030e3c737"
+        },
+        "prior_isolated_report": {
+          "path": "reports/2026-12-12-lfm3-q4-invoice-grade-and-native-matrix-preview.json",
+          "sha256": "dfedf75ea934ef12809497c3f2280709e81dc6d63e78e77266cb33ee006c1a7e"
+        },
+        "prior_frozen_behavior": [
+          9,
+          15
+        ],
+        "wire_sampler": {
+          "temperature": 0,
+          "top_p": 1.0,
+          "top_k": 0,
+          "min_p": 0,
+          "seed": 73,
+          "max_tokens": 3072
+        },
+        "cpu_context_tokens": 8192,
+        "native_source_format_pass": true,
+        "same_user_message_sha256": "80703e56f04186bc02b51ead777eb5ffb2f243abd3bd941e2ac66d669da04fcf"
+      }
+    },
+    "wasi_qualification_sha256": "35e4c0e7a093210e1e0bcba9ca99ff6386f9aca36c14d0afcf13f4feec59e12b",
+    "runtime_sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+    "precompiled_python_sha256": "dd4d80ba60321acd06cd2742ca60e2c440713c6d9f06428df4a4a53b12ad1291",
+    "frozen_suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "frozen_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+    "helper_fixtures": {
+      "subcent_rows": [
+        [
+          {
+            "price": "0.0049",
+            "qty": 1
+          },
+          {
+            "price": "0.0049",
+            "qty": 1
+          }
+        ],
+        "0",
+        "0.0098",
+        1
+      ],
+      "signed_cancellation": [
+        [
+          {
+            "price": "0.005",
+            "qty": 1
+          },
+          {
+            "price": "-0.0049",
+            "qty": 1
+          }
+        ],
+        "0.1",
+        "0.00011",
+        0
+      ],
+      "tax_crosses_half_cent": [
+        [
+          {
+            "price": "0.0045",
+            "qty": 1
+          },
+          {
+            "price": "1.0",
+            "qty": 0
+          }
+        ],
+        "0.15",
+        "0.005175",
+        1
+      ],
+      "negative_half_cent": [
+        [
+          {
+            "price": "-0.004",
+            "qty": 1
+          }
+        ],
+        "0.25",
+        "-0.005",
+        -1
+      ],
+      "large_cent_integer": [
+        [
+          {
+            "price": "90071992547409.895",
+            "qty": 1
+          }
+        ],
+        "0",
+        "90071992547409.895",
+        9007199254740990
+      ]
+    },
+    "native_requests": 0
+  },
+  "native_requests": 0,
+  "guest_receipts": {
+    "frozen-1": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 1.485,
+      "available_ram_minimum_bytes": 5176197120,
+      "peak_sampled_working_set_bytes": 116133888,
+      "admission": {
+        "available_ram_bytes": 5176197120,
+        "disk_free_bytes": 13622169600,
+        "lfm3_sample_unix": 1797239797.80887,
+        "lfm3_available_ram_gib": 5.0426177978515625
+      },
+      "stdin_sha256": "a0f9f3d8578c5b1af4ca02b2bf3bbb169ad4178617de3c2a0cd4428c652d8ef7",
+      "stdout_sha256": "b8f0299d3152b59edd8182e916bb78e269d142df87dcdea1106e407597d9128c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "helper-1": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 0.625,
+      "available_ram_minimum_bytes": 5289553920,
+      "peak_sampled_working_set_bytes": 116195328,
+      "admission": {
+        "available_ram_bytes": 5365002240,
+        "disk_free_bytes": 13622149120,
+        "lfm3_sample_unix": 1797239809.8855631,
+        "lfm3_available_ram_gib": 4.938629150390625
+      },
+      "stdin_sha256": "7053f7072554961347bd534866757c8322eb4920bef7fcb7a1ad6947d6ee111a",
+      "stdout_sha256": "ee269422763f4b0cfc2b50b7f886ad018cb8f1c79a630b7694f729e1f34fefeb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "frozen_full": {
+    "reference": {
+      "passed": 15,
+      "total": 15,
+      "checks": [
+        {
+          "label": "round 1.005",
+          "passed": true
+        },
+        {
+          "label": "round 2.675",
+          "passed": true
+        },
+        {
+          "label": "round -1.005",
+          "passed": true
+        },
+        {
+          "label": "round 0",
+          "passed": true
+        },
+        {
+          "label": "round 999999999.995",
+          "passed": true
+        },
+        {
+          "label": "round 0.004",
+          "passed": true
+        },
+        {
+          "label": "round -0.005",
+          "passed": true
+        },
+        {
+          "label": "invoice 0",
+          "passed": true
+        },
+        {
+          "label": "invoice 1",
+          "passed": true
+        },
+        {
+          "label": "invoice 2",
+          "passed": true
+        },
+        {
+          "label": "invoice 3",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity -1",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity True",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity '2'",
+          "passed": true
+        }
+      ]
+    },
+    "original-greedy": {
+      "passed": 9,
+      "total": 15,
+      "checks": [
+        {
+          "label": "round 1.005",
+          "passed": true
+        },
+        {
+          "label": "round 2.675",
+          "passed": true
+        },
+        {
+          "label": "round -1.005",
+          "passed": true
+        },
+        {
+          "label": "round 0",
+          "passed": true
+        },
+        {
+          "label": "round 999999999.995",
+          "passed": true
+        },
+        {
+          "label": "round 0.004",
+          "passed": true
+        },
+        {
+          "label": "round -0.005",
+          "passed": true
+        },
+        {
+          "label": "invoice 0",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 2",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity -1",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity True",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity '2'",
+          "passed": false,
+          "error": "TypeError: '<' not supported between instances of 'str' and 'int'"
+        }
+      ]
+    },
+    "publisher-sampler": {
+      "passed": 8,
+      "total": 15,
+      "checks": [
+        {
+          "label": "round 1.005",
+          "passed": true
+        },
+        {
+          "label": "round 2.675",
+          "passed": true
+        },
+        {
+          "label": "round -1.005",
+          "passed": true
+        },
+        {
+          "label": "round 0",
+          "passed": true
+        },
+        {
+          "label": "round 999999999.995",
+          "passed": true
+        },
+        {
+          "label": "round 0.004",
+          "passed": true
+        },
+        {
+          "label": "round -0.005",
+          "passed": true
+        },
+        {
+          "label": "invoice 0",
+          "passed": true
+        },
+        {
+          "label": "invoice 1",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invoice 2",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invoice 3",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invalid quantity -1",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invalid quantity True",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        },
+        {
+          "label": "invalid quantity '2'",
+          "passed": false,
+          "error": "AttributeError: 'str' object has no attribute 'get'"
+        }
+      ]
+    },
+    "matched-q4-ws1": {
+      "passed": 9,
+      "total": 15,
+      "checks": [
+        {
+          "label": "round 1.005",
+          "passed": true
+        },
+        {
+          "label": "round 2.675",
+          "passed": true
+        },
+        {
+          "label": "round -1.005",
+          "passed": true
+        },
+        {
+          "label": "round 0",
+          "passed": true
+        },
+        {
+          "label": "round 999999999.995",
+          "passed": true
+        },
+        {
+          "label": "round 0.004",
+          "passed": true
+        },
+        {
+          "label": "round -0.005",
+          "passed": true
+        },
+        {
+          "label": "invoice 0",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 1",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 2",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invoice 3",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity -1",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity True",
+          "passed": true
+        },
+        {
+          "label": "invalid quantity 1.5",
+          "passed": false,
+          "error": "NameError: name 'Decimal' is not defined"
+        },
+        {
+          "label": "invalid quantity '2'",
+          "passed": false,
+          "error": "TypeError: '<' not supported between instances of 'str' and 'int'"
+        }
+      ]
+    }
+  },
+  "helper_full": {
+    "reference": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.0098"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "signed_cancellation": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.00011"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "0.005175"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "negative_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "-0.00500"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        },
+        "large_cent_integer": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "Decimal",
+              "value": "90071992547409.895"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": null
+        }
+      },
+      "correct_cents": 5,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 5,
+      "all_requirements": 5
+    },
+    "bypass-control": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": null
+        },
+        "signed_cancellation": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": null
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": null
+        },
+        "negative_half_cent": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": null
+        },
+        "large_cent_integer": {
+          "exact_cents": true,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": null
+        }
+      },
+      "correct_cents": 5,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 0,
+      "all_requirements": 0
+    },
+    "original-greedy": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.0049"
+            },
+            {
+              "type": "str",
+              "value": "0.0049"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "signed_cancellation": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.005"
+            },
+            {
+              "type": "str",
+              "value": "-0.0049"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.0045"
+            },
+            {
+              "type": "str",
+              "value": "1.0"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "negative_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "-0.004"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "large_cent_integer": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "90071992547409.895"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": "NameError"
+        }
+      },
+      "correct_cents": 0,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 1,
+      "all_requirements": 0
+    },
+    "publisher-sampler": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "AttributeError"
+        },
+        "signed_cancellation": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "AttributeError"
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "AttributeError"
+        },
+        "negative_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "AttributeError"
+        },
+        "large_cent_integer": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [],
+          "total_helper_calls": 0,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "AttributeError"
+        }
+      },
+      "correct_cents": 0,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 0,
+      "all_requirements": 0
+    },
+    "matched-q4-ws1": {
+      "status": "graded",
+      "cases": {
+        "subcent_rows": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.0049"
+            },
+            {
+              "type": "str",
+              "value": "0.0049"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "signed_cancellation": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.005"
+            },
+            {
+              "type": "str",
+              "value": "-0.0049"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "tax_crosses_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "0.0045"
+            },
+            {
+              "type": "str",
+              "value": "1.0"
+            }
+          ],
+          "total_helper_calls": 2,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "negative_half_cent": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "-0.004"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": false,
+          "error_type": "NameError"
+        },
+        "large_cent_integer": {
+          "exact_cents": false,
+          "preserved_inputs": true,
+          "calls": [
+            {
+              "type": "str",
+              "value": "90071992547409.895"
+            }
+          ],
+          "total_helper_calls": 1,
+          "one_call_with_exact_taxed_subtotal": true,
+          "error_type": "NameError"
+        }
+      },
+      "correct_cents": 0,
+      "untouched_inputs": 5,
+      "delegated_exact_once": 1,
+      "all_requirements": 0
+    }
+  },
+  "retained_original_frozen_grade": true
+}

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · grade three complete LFM3 Q4 invoice replies.** The
+WASI replay reproduced frozen scores of 9/15, 8/15 and 9/15. Both greedy
+runs returned identical module bytes and hit a missing `Decimal` import.
+The publisher sample called `.get()` on a string. Each valid file map
+failed all five held-out total and delegation cases jointly.
+[Exact grades and error causes](../reports/2026-12-14-lfm3-q4-complete-invoice-helper-wasi.md)
+· [Canonical experiment tables](experiment-matrix.md)
+
 **14 December · remove the HotRod waiter's false engine classification.**
 The Strata-named interpreter caused the earlier LFM3 idle check to count
 the HotRod waiter as an engine. The lab archived its waiting receipt
