@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**14 December · record exact-final timing for two Indic models.**
+The matrix contains **2,385 sealed attempts across 1,891 configurations**,
+with all **2,369** prior seals preserved. Sixteen archive replays add
+separate first-content and verified-final timing fields. A completion
+that supplied no correct literal has no exact-final timing.
+[Current tables](../reports/2026-12-14-experiment-tables-literal-streams-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-literal-streams-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-sarvam-m-param2-literal-stream-replay-adoption.json)
+
 **14 December · locate four archived JavaScript liveness failures.**
 The matrix contains **2,369 sealed attempts across 1,891 configurations**,
 with all **2,365** prior seals preserved. The original frozen evaluations

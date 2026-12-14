@@ -1,5 +1,12 @@
 # BharatGen Param2-17B-A2.4B-Thinking
 
+**14 December · verify all twelve archived literal responses.** Only
+the publisher-sampled Hindi-on request produced an exact raw final.
+It started that final at **20.20 s**, used a separate reasoning field
+and stopped at **20.69 s**. The explicit-system greedy arm went **0/4**
+and improved normal finishes to **3/4**. Keep the sampled Hindi result
+as a candidate for held-out testing. [Exact stream comparison](../../../reports/2026-12-14-sarvam-m-param2-literal-stream-replay.md)
+
 The two follow-up Jobs used the same Q2_K, seed, 4K native command and four prompts. The first added the publisher's example system message and kept greedy sampling. The second kept that message and changed to temperature **0.7**, top-k **50** and top-p **0.9**. Both retained the 512-token total output ceiling. [Publisher inference recipe](https://huggingface.co/bharatgenai/Param2-17B-A2.4B-Thinking#-model-inference)
 
 Q2_K is the 45th distinct checkpoint with a local response. All four first-pass English and Hindi literal checks failed. The short screen measures this conversion and runtime with deterministic sampling. It leaves the publisher's native-precision quality, code and more realistic multilingual tasks open.

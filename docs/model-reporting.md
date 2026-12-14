@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**14 December · resolve the Sarvam-M and Param2 literal checklists.**
+Sixteen verified native streams establish the distinction between first
+visible text and first exact final content. The records now name the
+Param2 sampler comparison and each model's remaining real-file and coding
+gaps.
+[Literal stream replay](../reports/2026-12-14-sarvam-m-param2-literal-stream-replay.md)
+· [Pinned checklist evidence](../reports/2026-12-14-sarvam-m-param2-literal-stream-replay-checklists.json)
+
 **14 December · pin four archived worker-pool liveness diagnostics.**
 Qwen4 capped CPU passed **8/10**, Qwen3.5 9B CPU and Gemma 3 4B QAT
 passed **7/10** each, and Qwen3 1.7B Q6 passed **6/10**. Each remained

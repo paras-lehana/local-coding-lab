@@ -1,5 +1,63 @@
 # Prompt log — Local Coding Lab
 
+**14 December · benchmark exact-final delivery while the native queue waits.**
+Match the saved Sarvam-M and Param2 streams to their original requests,
+validate which part of each reply reached the visible channel, and pin
+the next multilingual and coding tests.
+
+#### A. Business summary
+
+Sarvam-M thinking off is more usable for exact short literal tasks in
+this comparison. Its Hindi answer started at **10.47 s**. In thinking-on
+mode the earlier visible text was followed by the first correct answer
+at **403.17 s**. Param2 found one exact Hindi-on answer with its publisher
+sampling and the explicit system message.
+
+#### B. Technical summary
+
+Reconstructed **16** archived SSE streams against their exact request and
+response hashes, usage and terminal statuses. Seven authored parser and
+stream controls passed. Selected first non-whitespace and verified-final
+metrics on the existing configurations, preserving **2,369** seals.
+The model records now reflect the actual sampled conditions. No new
+model calls were issued in the archived diagnostic.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Continue the next eligible check | Done for this archive cohort | Sixteen merged timing rows |
+| Proceed with LFM3 | Pending | Observer peaked at 3.97 GiB over 207 samples, with zero admissions |
+| Keep all configuration and model gaps visible | Partial | Updated Sarvam-M and Param2 records and roster pins |
+
+#### D. Additional findings
+
+An early visible event can come from reasoning text. On the Sarvam-M
+Hindi-on case the gap from first visible text to verified answer was
+**391.23 seconds**.
+
+#### E. Pending items
+
+LFM3 awake, file and invoice requests, Qwen4 editor and cache follow-ups,
+and the higher-precision and engine comparisons remain queued. Sarvam-M
+and Param2 still need exact-file, coding and repeated-seed tests.
+
+#### F. Suggestions
+
+Keep raw response correctness separate from publisher-specific parsing.
+Compare low-latency literal modes on exact delivery and full coding
+profiles on a verified saved edit.
+
+#### G. Manager Copy Block
+
+```text
+Sixteen bilingual literal streams were verified and added to the model
+reports. Their first visible text can arrive minutes before a correct
+answer. LFM3 is still sampling for enough available RAM to start.
+```
+
+[Combined report](../reports/2026-12-14-sarvam-m-param2-literal-stream-replay.md)
+
 **14 December · tie the article recommendations to measured RAM and the pinned Strata build.**
 
 #### A. Business summary

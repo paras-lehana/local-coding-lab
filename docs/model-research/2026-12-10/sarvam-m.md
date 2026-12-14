@@ -1,5 +1,12 @@
 # Sarvam-M 24B · local multilingual control
 
+**14 December · verified final-start latency.** The unchanged thinking-on
+Hindi reply emitted text at **11.94 s**, its correct literal suffix
+started at **403.17 s**, and it finished at **417.30 s**. Thinking off
+started the exact literal at **10.47 s** and completed in **24.09 s**.
+See the paired greeting result and independent field reconstruction.
+[Exact stream comparison](../../../reports/2026-12-14-sarvam-m-param2-literal-stream-replay.md)
+
 Sarvam-M is Sarvam AI's instruction-tuned derivative of Mistral Small 3.1 24B Base. It gives the lab a comparison between a multilingual post-training choice and the Mistral Small/Devstral family on the same Windows host. The publisher documents binary thinking for the local checkpoint. Its hosted API labels `low`, `medium` and `high` all enable the same mode. Start with native off/on and matched deterministic sampling before trying the publisher's two temperatures. [Publisher card and sampling](https://huggingface.co/sarvamai/sarvam-m)
 
 | Step | Condition and score |

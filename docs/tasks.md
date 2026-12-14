@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**14 December · verify sixteen literal streams during LFM3 admission.**
+The Sarvam-M thinking-on Hindi reply began emitting visible text at
+**11.94 s** and its separate diagnostic final began at **403.17 s**.
+Param2 with its publisher sampler returned one of four exact literals,
+starting the Hindi-on final at **20.20 s**. The original raw scores and
+all **2,369** earlier ledger seals are preserved. LFM3 recorded zero
+admissions over the first **207** samples, peaking at **3.97 GiB**
+against **5.25 GiB**.
+[Literal replay and settings](../reports/2026-12-14-sarvam-m-param2-literal-stream-replay.md)
+
 **14 December · quantify available RAM and check Strata's signed launcher preview.**
 Ten samples show **3.78–3.85 GiB** available, including **3.73–3.76 GiB**
 of standby pages. Those pages are already reusable. The QAD queue's first

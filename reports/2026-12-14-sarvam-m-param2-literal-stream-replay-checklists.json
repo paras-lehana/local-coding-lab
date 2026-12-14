@@ -1,0 +1,58 @@
+{
+  "scope": "Evidence reconciliation on two checkpoint checklists",
+  "roster_sha256_before": "e0d978ccb020f05da313d6b75ce3a23b617a4aadc7b76e81bde1f26f90dc5046",
+  "roster_sha256_after": "58ad87b465708562b7f467c62fb615ee20cd1e23380c5ce865f93966971778f2",
+  "distinct_native_response_checkpoints": 58,
+  "fully_completed_expanded_checklists": 0,
+  "verified_distinct_checklist_reports": 91,
+  "models": {
+    "M24": {
+      "updated": {
+        "native_response": "Four stopped 4K IQ2_XS literals, 2/4 raw exact and 4/4 under the publisher suffix diagnostic.",
+        "actual_file_grounding": "Not tried in the recorded Sarvam-M profiles. The literal path prompt supplied no file body or file tool.",
+        "common_coding": "Not tried in the recorded Sarvam-M profiles. Exact bilingual literal delivery has its own score.",
+        "useful_precision_and_settings": "Deterministic thinking off/on tested. Thinking-on visible text precedes the verified English and Hindi finals by 253.17 and 391.23 seconds. Higher quant, sampler and threads remain open.",
+        "model_specific_usp": "Hindi path exact with thinking off. Thinking-on suffix diagnostic also passes, with verified final starting at 403.17 seconds."
+      },
+      "evidence": {
+        "native_response": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        }
+      },
+      "pending_case_scope": "docs/model-research/2026-12-10/sarvam-m.md"
+    },
+    "M25": {
+      "updated": {
+        "native_response": "Twelve 4K Q2_K literal replies across user-only, explicit-system greedy and explicit-system publisher sampler. Exact raw scores 0/4, 0/4 and 1/4.",
+        "actual_file_grounding": "Not tried in the recorded Param2 profiles. The path literal did not supply file contents or require a real read.",
+        "common_coding": "Not tried in the recorded Param2 profiles. Literal extraction has its own score.",
+        "useful_precision_and_settings": "Off/on, explicit-system greedy and explicit-system publisher sampling verified at seed 73. Higher precision and held-out seeds remain open.",
+        "model_specific_usp": "Publisher-sampled thinking-on Hindi path begins the exact final at 20.20 seconds. More Hindi and multilingual code tests remain open."
+      },
+      "evidence": {
+        "native_response": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
+          "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
+        }
+      },
+      "pending_case_scope": "docs/model-research/2026-12-10/param2-17b-low-bit.md"
+    }
+  }
+}

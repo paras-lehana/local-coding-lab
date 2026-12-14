@@ -180,7 +180,7 @@ both working and staged files. Source controls covered five planning
 states. The externally reported update and download failures remain
 unreproduced here. [Local controls](../../../reports/2026-12-14-strata-plan-package-integrity-controls.json)
 
-There are **58/58 native-response checkpoints**, **2,369 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,385 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The
