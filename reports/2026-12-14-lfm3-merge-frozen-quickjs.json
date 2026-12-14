@@ -1,0 +1,332 @@
+{
+  "recorded_local": "2026-12-14T14:59:01+05:30",
+  "plan": {
+    "native_bindings": {
+      "lfm3_previous_report": {
+        "path": "reports/2026-12-10-lfm3-isolated-three-coding-finals.json",
+        "sha256": "1b88d0a14489addd9199888d2aff089228d22d34fd37111cb2fc5c94249a0a36"
+      },
+      "lfm3_source_proof": {
+        "native_receipt": {
+          "receipt_sha256": "f202a9c969c14c965b676ee238e3701a4130f22ef6b78048ebf51acbeada4ef2",
+          "event_history_sha256": "338ecf5b61396ef3c486781c063016c76492f783b67e65f9e04bf9a959835703"
+        },
+        "request_sha256": "0f59a58ce9f02f82b8656c71fbf9a19883bbf45e73c22ac980b14c8d546ba8af",
+        "response_sha256": "f2b4976a4684f50c0588750ff4f251891801051543c8feb290dc6a65f2e849f9",
+        "visible_sha256": "e048f193e80d53f9b30bffe486e13c1fc1f627d96c07a91a59dbf8226792b7e5",
+        "source_sha256": [
+          "3f0c720686891309250e4436688a61f6b370eb5e051882e4a9485fa4088c6ea4",
+          "650c26eee63593682d49d646ce067b1b68c5d174cdc7ca0d6f623b9e1c8d57b4"
+        ],
+        "harness_sha256": "51dff3de02255bba316efeb4d81587daabc4ae697830f2d03bb0eade55fe9ca6",
+        "original_source_only_format_pass": false
+      },
+      "qwen4_native_report": {
+        "path": "reports/2026-12-09-qwen4-q4-cpu-capped-js-closed.json",
+        "sha256": "67680620ea26b847696f55e2fa9065012be687fcaa79fa3fb94c174691dbeb4c"
+      },
+      "qwen4_original_grade": {
+        "path": "reports/2026-12-10-three-model-isolated-coding-grades.json",
+        "sha256": "bd0c0fd90bda196a65c66882325164c11f9d7d03a7f1563177f84daa0c4f815f"
+      },
+      "qwen4_case": {
+        "delivery": {
+          "status": "complete",
+          "finish": "stop",
+          "error": null,
+          "whole_seconds": 438.0939999999973,
+          "budget": 1200,
+          "render_tokens": 140,
+          "usage": {
+            "completion_tokens": 992,
+            "prompt_tokens": 140,
+            "total_tokens": 1132,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "native_timings": {
+            "cache_n": 0,
+            "prompt_n": 140,
+            "prompt_ms": 20699.549,
+            "prompt_per_token_ms": 147.85392142857143,
+            "prompt_per_second": 6.763432382029194,
+            "predicted_n": 992,
+            "predicted_ms": 417007.978,
+            "predicted_per_token_ms": 420.79513420787083,
+            "predicted_per_second": 2.3764533349047823
+          },
+          "first_visible_seconds": 230.59300000000076,
+          "wire_sha256": "fc101f26ef2a1bb61427b871a3cb405ebe725dc8543c2ec37395a8d1af578b86",
+          "response_sha256": "4f8d0890595b746c6efb64e3d28629d4fa7f73690a876d5d8184f408d6cc38ee",
+          "raw_code_grade": null
+        },
+        "source_review": {
+          "observed_structure": "Object pairs merge recursively. Other right-side values replace the left. Arrays and nested objects are cloned recursively, and the blocked keys are filtered during cloning and merging."
+        },
+        "source_fence_index": 0,
+        "source_only_format_pass": false,
+        "source_sha256": "828c49ed10718dee7c9c7220cb9815aa210b570969b3fe0dddcf024f09ec08e0",
+        "visible_bytes": 1919,
+        "isolated_behavior": null
+      },
+      "archived_qwen4_frozen_grade": {
+        "status": "graded",
+        "task_pass": true,
+        "checks_passed": 8,
+        "checks_run": 8,
+        "all_frozen_checks_reached": true,
+        "frozen_outcome_sha256": "684d46c0965fec1508b65fa8f41ab708f3ef33cbb46ec6d0dae240b97f5b82f1",
+        "frozen_namespace_sha256": "58172e66b6fb608138c87a35b7016bd5da98ef9b51c3e184464d14ed7f9a16bc"
+      },
+      "both_original_replies_were_fenced": true,
+      "same_frozen_user_prompt_sha256": "3ec7405508c31e78f319c1847192d412fe7bb6ca1225f8c054abb35254c6543a"
+    },
+    "lfm3_admission_receipt_sha256": "fb33bf785a82401c288585fb0ad0fbbc53fe86e97ec1b0e8d30149086d89ff58",
+    "frozen_evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+    "node_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+    "bridge_sha256": "4ac1fca1edae711df3fc694dcc4929ef7402d2d8825d4a34d6f20644292e0ad4",
+    "quickjs_dependencies_sha256": "206918eb2e223b557f9b6ab42fc5ee6fe83e9b0c51e2d22f4e554236c08256ca",
+    "guest_memory_limit_mib": 32,
+    "host_working_set_limit_mib": 128,
+    "check_order": [
+      "objects arrays null",
+      "left-only branches deeply cloned",
+      "replacement arrays deeply cloned",
+      "unsafe keys at all depths",
+      "clone and filter left arrays",
+      "replace object with primitive",
+      "replace primitive with object",
+      "inputs unchanged"
+    ],
+    "candidate_sha256": {
+      "authored-shallow-copy": "8ed2a5f183a6b945abd482f7a3a5cde7eed4361e3af50876347012844acd2f56",
+      "qwen4-reviewed-fence": "828c49ed10718dee7c9c7220cb9815aa210b570969b3fe0dddcf024f09ec08e0",
+      "lfm3-fence-1": "3f0c720686891309250e4436688a61f6b370eb5e051882e4a9485fa4088c6ea4",
+      "lfm3-fence-2": "650c26eee63593682d49d646ce067b1b68c5d174cdc7ca0d6f623b9e1c8d57b4"
+    },
+    "native_requests": 0
+  },
+  "receipts": [
+    {
+      "state": "exited",
+      "returncode": 0,
+      "wall_seconds": 0.25,
+      "peak_sampled_working_set_bytes": 68534272,
+      "min_available_ram_bytes": 4832464896,
+      "packet_sha256": "1cecdaeb129489fa39f50d87ba451d50cad5cb34f546ef9cdf571e6da27d0f05",
+      "stdout_sha256": "69543457e827ad1de6a5e3fc50308266bdbaf277ac4d20ee3e2dcef4d050c5b5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "admission": {
+        "available_ram_bytes": 4849254400,
+        "disk_free_bytes": 13615853568,
+        "lfm3_sample_unix": 1797240534.5039978,
+        "lfm3_available_ram_gib": 4.536949157714844
+      }
+    }
+  ],
+  "grades": {
+    "authored-shallow-copy": {
+      "passed": 3,
+      "total": 8,
+      "checks": [
+        {
+          "label": "objects arrays null",
+          "passed": false,
+          "error": "Error: Expected {\"a\":{\"x\":1,\"y\":9},\"b\":[3],\"c\":null}, got {\"a\":{\"y\":9},\"b\":[3],\"c\":null}"
+        },
+        {
+          "label": "left-only branches deeply cloned",
+          "passed": false,
+          "error": "Error: Expected {\"x\":{\"y\":[{\"z\":1}]}}, got {\"x\":{\"y\":[{\"z\":8}]}}"
+        },
+        {
+          "label": "replacement arrays deeply cloned",
+          "passed": false,
+          "error": "Error: Expected {\"x\":[{\"z\":[1]}]}, got {\"x\":[{\"z\":[1,2]}]}"
+        },
+        {
+          "label": "unsafe keys at all depths",
+          "passed": false,
+          "error": "Error: Expected {\"left\":{\"safe\":2},\"items\":[{\"ok\":3}]}, got {\"left\":{\"constructor\":{\"x\":1},\"safe\":2},\"items\":[{\"prototype\":7,\"constructor\":8,\"__proto__\":{\"polluted\":true},\"ok\":3}],\"constructor\":9}"
+        },
+        {
+          "label": "clone and filter left arrays",
+          "passed": false,
+          "error": "Error: Expected {\"a\":[{\"ok\":4}]}, got {\"a\":[{\"prototype\":2,\"ok\":4}]}"
+        },
+        {
+          "label": "replace object with primitive",
+          "passed": true
+        },
+        {
+          "label": "replace primitive with object",
+          "passed": true
+        },
+        {
+          "label": "inputs unchanged",
+          "passed": true
+        }
+      ],
+      "capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      }
+    },
+    "qwen4-reviewed-fence": {
+      "passed": 8,
+      "total": 8,
+      "checks": [
+        {
+          "label": "objects arrays null",
+          "passed": true
+        },
+        {
+          "label": "left-only branches deeply cloned",
+          "passed": true
+        },
+        {
+          "label": "replacement arrays deeply cloned",
+          "passed": true
+        },
+        {
+          "label": "unsafe keys at all depths",
+          "passed": true
+        },
+        {
+          "label": "clone and filter left arrays",
+          "passed": true
+        },
+        {
+          "label": "replace object with primitive",
+          "passed": true
+        },
+        {
+          "label": "replace primitive with object",
+          "passed": true
+        },
+        {
+          "label": "inputs unchanged",
+          "passed": true
+        }
+      ],
+      "capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      }
+    },
+    "lfm3-fence-1": {
+      "passed": 4,
+      "total": 8,
+      "checks": [
+        {
+          "label": "objects arrays null",
+          "passed": true
+        },
+        {
+          "label": "left-only branches deeply cloned",
+          "passed": false,
+          "error": "Error: Expected {\"x\":{\"y\":[{\"z\":1}]}}, got {\"x\":{\"y\":[{\"z\":8}]}}"
+        },
+        {
+          "label": "replacement arrays deeply cloned",
+          "passed": false,
+          "error": "Error: Expected {\"x\":[{\"z\":[1]}]}, got {\"x\":[{\"z\":[1,2]}]}"
+        },
+        {
+          "label": "unsafe keys at all depths",
+          "passed": false,
+          "error": "Error: Expected {\"left\":{\"safe\":2},\"items\":[{\"ok\":3}]}, got {\"left\":{\"constructor\":{\"x\":1},\"safe\":2},\"items\":[{\"prototype\":7,\"constructor\":8,\"__proto__\":{\"polluted\":true},\"ok\":3}]}"
+        },
+        {
+          "label": "clone and filter left arrays",
+          "passed": false,
+          "error": "Error: Expected {\"a\":[{\"ok\":4}]}, got {\"a\":[{\"prototype\":2,\"ok\":4}]}"
+        },
+        {
+          "label": "replace object with primitive",
+          "passed": true
+        },
+        {
+          "label": "replace primitive with object",
+          "passed": true
+        },
+        {
+          "label": "inputs unchanged",
+          "passed": true
+        }
+      ],
+      "capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      }
+    },
+    "lfm3-fence-2": {
+      "passed": 0,
+      "total": 8,
+      "checks": [
+        {
+          "label": "objects arrays null",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        },
+        {
+          "label": "left-only branches deeply cloned",
+          "passed": false,
+          "error": "Error: Expected {\"x\":{\"y\":[{\"z\":1}]}}, got {\"x\":{\"y\":[{\"z\":8}]}}"
+        },
+        {
+          "label": "replacement arrays deeply cloned",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        },
+        {
+          "label": "unsafe keys at all depths",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        },
+        {
+          "label": "clone and filter left arrays",
+          "passed": false,
+          "error": "Error: Expected {\"a\":[{\"ok\":4}]}, got {\"a\":[{\"prototype\":2,\"ok\":4}]}"
+        },
+        {
+          "label": "replace object with primitive",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        },
+        {
+          "label": "replace primitive with object",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        },
+        {
+          "label": "inputs unchanged",
+          "passed": false,
+          "error": "ReferenceError: 'rightVal' is not defined"
+        }
+      ],
+      "capabilities": {
+        "process": "undefined",
+        "require": "undefined",
+        "fetch": "undefined",
+        "WebAssembly": "undefined",
+        "read": "undefined",
+        "requireViaConstructor": "undefined"
+      }
+    }
+  },
+  "native_requests": 0
+}

@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**14 December · replay both LFM3 merge alternatives and the Qwen4 reference.**
+The matrix contains **2,397 sealed attempts across 1,897 configurations**.
+Both LFM3 source alternatives have individual verdicts. The LFM3 row
+shows the four behavior failures on which they agree and the raw
+format result. Qwen4 reproduced the earlier 8/8 grade. One table page
+was regenerated, and the other 42 retain their verified files.
+[Current tables](../reports/2026-12-14-experiment-tables-lfm3-frozen-merge-v1/index.md)
+· [Manifest](../reports/2026-12-14-experiment-tables-lfm3-frozen-merge-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-lfm3-merge-quickjs-matrix-adoption.json)
+
 **14 December · replay three completed LFM3 invoice answers.**
 The matrix contains **2,394 sealed attempts across 1,897 configurations**.
 The three native configurations now carry their frozen replay and held-out

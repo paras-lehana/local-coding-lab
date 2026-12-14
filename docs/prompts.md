@@ -1,5 +1,51 @@
 # Prompt log — Local Coding Lab
 
+**14 December · compare the exact archived JavaScript merge sources.**
+
+#### A. Business summary
+
+Qwen4 reproduced its eight passing merge checks. LFM3's two alternatives
+failed deep copying and filtering. The second also referenced an
+undefined variable.
+
+#### B. Technical summary
+
+Bound each implementation to its original normal-stop native reply.
+Replayed the frozen merge setup and eight checks in fresh QuickJS WASM
+guests. The LFM3 alternatives scored 4/8 and 0/8. The Qwen4 CPU-capped
+source scored 8/8. The authored shallow-copy control scored 3/8.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| LFM3 alternatives | Graded | Exact code blocks retained in answer order |
+| Qwen4 archived merge | Reproduced | 8/8 in both confined Node and QuickJS |
+| Canonical replay records | Complete | Three exact-source verdicts and six agreed delivery or behavior cells |
+| Native inventory and pool | Waiting | Existing LFM3 load reservation remains live |
+
+#### D. Additional findings
+
+The second LFM3 alternative raised `ReferenceError` on `rightVal` in
+six checks. The four-arm isolated replay peaked at 65.36 MiB resident.
+
+#### E. Pending items
+
+Watch the queued native arms. Verify any saved JavaScript edits against
+the same behavior checks and inspect the actual files delivered to the IDE.
+
+#### F. Agent suggestions
+
+Use Qwen4 as the comparison baseline for the frozen merge contract.
+
+#### G. Manager Copy Block
+
+```text
+Qwen4 reproduced 8/8 on frozen JavaScript merge. LFM3 delivered two
+alternatives in one reply and scored 4/8 and 0/8. The archived replay
+used separate bounded guests and sent zero inference requests.
+```
+
 **14 December · replay three completed LFM3 Q4 invoice answers.**
 
 #### A. Business summary

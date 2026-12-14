@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · replay both LFM3 JavaScript merge alternatives.** The
+first scored 4/8 on the frozen merge checks. It retained aliases into
+inputs and missed recursive filtering. The second scored 0/8 and
+raised `ReferenceError` in six checks. Qwen4 reproduced its prior 8/8
+in the same WASM runtime. The source-only failures remain recorded.
+[Exact replay](../reports/2026-12-14-lfm3-merge-frozen-quickjs.md)
+· [Canonical experiment tables](experiment-matrix.md)
+
 **14 December · grade three complete LFM3 Q4 invoice replies.** The
 WASI replay reproduced frozen scores of 9/15, 8/15 and 9/15. Both greedy
 runs returned identical module bytes and hit a missing `Decimal` import.
