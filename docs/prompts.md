@@ -9543,3 +9543,14 @@ pre-spawn memory check and retain clean incorrect replies before
 advancing. Verified the new observer and both LFM3 predecessors.
 No native requests were dispatched.
 [Sealed preflight and live queue](../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md)
+
+
+## 2026-12-14 — Check for a safe owned-process RAM trim near LFM3 admission
+
+Bound three prelaunch lab observers by exact PID and creation time.
+The proposed trim could run only after two samples between 4.9 and
+5 GiB and a fresh no-engine check. The 210-second observation took
+105 samples and peaked at 4.417 GiB. It closed without trimming,
+closing an app or purging standby memory. LFM3's file observer
+remained live without a lease.
+[Measurement and exact closure](../reports/2026-12-14-lfm3-file-owned-trim-window-close.json)

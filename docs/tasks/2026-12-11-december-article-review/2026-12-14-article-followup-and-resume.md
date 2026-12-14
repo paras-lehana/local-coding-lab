@@ -9,6 +9,11 @@ follows Bolt and LFM3. Direct, mapped prefetch and mapped demand share
 the original admission and stop floors.
 [Checked launch and transcript controls](../../../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md)
 
+A later 210-second RAM observation recorded 105 samples and a
+4.417 GiB peak. The safe trim window for three idle lab observers
+never opened. The LFM3 file observer remains live.
+[Exact RAM result](../../../reports/2026-12-14-lfm3-file-owned-trim-window-close.json)
+
 **Latest 14 December · measure shared-shard expert-read interference.**
 An unlocked view of the lookup shard slowed the matched depth-48
 expert-window reads by 2.16–2.34× versus bare and sibling-shard

@@ -1,0 +1,80 @@
+{
+  "captured_at": "2026-12-14T18:53:58.845357+05:30",
+  "plan_sha256": "bfe4f3ef00853d1ed174dc4f799f836555698530c6b58ae09d3b8de2a743625f",
+  "result_sha256": "0555ccbcd5a4ff9d43bd1ba14d8757b0d6b3683c91e0eda9997b21d0f8f46b51",
+  "waiting_sha256": "68af669adb614144284ddf3077c154b43234cc3f3c6df0aeffeb75e4faa75701",
+  "scope": {
+    "claims": {
+      "2026-12-14-bolt74-q8-vision-after-hotrod": {
+        "pid": 91404,
+        "born": 1797245315.1105592,
+        "waiting_sha256": "c4be2dab3bdd0468e8fe7c08dfe5d3bcc1c3955df8e6b009d7390ebafb9a50dd",
+        "operator_sha256": "8c94b3cadde3666ffc6c4055d05739cca09caa30c535d6408d18cca80811297a"
+      },
+      "2026-12-14-lfm3-inventory-pool-after-bolt74": {
+        "pid": 96392,
+        "born": 1797251717.2227175,
+        "waiting_sha256": "bb05271331d5e8c3c3935b987d71e0fbd12ecfe6b082c7cc3fc60a8c8084ae91",
+        "operator_sha256": "ef3026e01d005145e29b8a845b2d58dae74d24c8037f192046fe3f475b7a6371"
+      },
+      "lookup-matrix-after-lfm3-v2": {
+        "pid": 87624,
+        "born": 1797254135.94897,
+        "waiting_sha256": "bd733f9e22a5afc52b256e82547553c3a48ba129fb523468aef4336a59a693f8",
+        "operator_sha256": "172e1ff72d3fee3a74e65415afe0bb38ffa6e9ddee2e9db5f68e14f2b9f6ba3f"
+      }
+    },
+    "window_ram_gib": [
+      4.9,
+      5
+    ],
+    "commit_gib": 12,
+    "hotrod_head": {
+      "pid": 79196,
+      "born": 1797239276.8782623,
+      "marker_sha256": "2971394a94decb578f2f3e79cee10d0744cffb6470ec0da1131d44c80623c700",
+      "plan_sha256": "4a5ff1dbbdb623117eae5b986be24d3143ef1b5d65bcf8a689708e95c973df17",
+      "script_sha256": "79a1b212a55f248666372a7fafc162bcd2c10aadb7ce30158217537318edc433",
+      "predecessor_closure_sha256": "4ba4c0390a3f0e08afd07f2179305c0b8f47ae94528d01433a6238639dcdac17",
+      "earliest_admission_deadline": 1797259740.244983
+    },
+    "lfm_waiting_sha256": "bbf8347fa52afc73eae3aff169aece25637c5b1d021c5905961097f87f1275d7",
+    "duration_seconds": 210,
+    "user_apps_in_scope": 0
+  },
+  "outcome": "near-window-not-observed",
+  "snapshot_count": 105,
+  "first_snapshot": {
+    "available_ram_bytes": 4328288256,
+    "available_commit_bytes": 14689603584,
+    "time": "2026-12-14T18:49:48.865311+05:30"
+  },
+  "last_snapshot": {
+    "available_ram_bytes": 4330450944,
+    "available_commit_bytes": 14700109824,
+    "time": "2026-12-14T18:53:17.131291+05:30"
+  },
+  "maximum_available_ram_bytes": 4743049216,
+  "trimmed_waiter_count": 0,
+  "owner_apps_closed": 0,
+  "standby_purged": false,
+  "moe_or_lfm_model_requests": 0,
+  "waiting_owned_processes": {
+    "2026-12-14-bolt74-q8-vision-after-hotrod": {
+      "pid": 91404,
+      "physical_resident_at_capture_bytes": 52826112,
+      "shared_pages_may_overlap": true
+    },
+    "2026-12-14-lfm3-inventory-pool-after-bolt74": {
+      "pid": 96392,
+      "physical_resident_at_capture_bytes": 58294272,
+      "shared_pages_may_overlap": true
+    },
+    "lookup-matrix-after-lfm3-v2": {
+      "pid": 87624,
+      "physical_resident_at_capture_bytes": 61505536,
+      "shared_pages_may_overlap": true
+    }
+  },
+  "lfm_file_observer_status": "live-without-lease-at-capture"
+}

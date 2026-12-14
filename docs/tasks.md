@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · check a safe RAM window for the LFM3 file case.**
+The observer took 105 samples over 210 seconds. Available RAM peaked
+at 4.417 GiB. The one-time trim of three idle lab waiters requires
+4.9 to under 5 GiB, so the watcher closed without any action.
+The LFM3 file observer stayed live.
+[Exact RAM and ownership evidence](../reports/2026-12-14-lfm3-file-owned-trim-window-close.json)
+
 **14 December · queue weighted HotRod lookup controls after LFM3.**
 Three hardware-disabled parser Jobs passed. Three authored
 transcripts delivered the exact frozen literal and four mismatches
