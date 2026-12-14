@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · trace HotRod's lookup cache on the 64K and 128K packets.**
+The read-geometry check matched three previous native submission counts.
+Both exact large inputs use 5,056 lookup keys. A conflict-free 32,768-row
+cache covers this repeated history. Keep 131,072 rows for the first native
+trial because the more varied six-file witness benefited from it. The 128K
+middle-edit packet still needs 49,256 fresh tokens after exact prefix reuse.
+[Trace and next comparisons](../reports/2026-12-14-hotrod-qwen4-occupied-ple-trace.md)
+
 **14 December · check the pinned Bolt projector's CPU reservation.**
 The isolated fit API tried to allocate 922.10 MiB for projector weights.
 The 384 MiB Job exited and ownership checks confirmed it was empty.

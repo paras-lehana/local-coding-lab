@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**14 December · size HotRod's row cache for the long-context replay.**
+
+Replayed both exact occupied token packets through the pinned lookup-key and
+read geometry. Three shorter estimates match their native submission counts.
+The long history repeats most lookup keys, so retaining its keys is feasible
+at 32,768 rows. Keep the larger baseline for the more varied inputs. The
+queue still starts with stock Qwen4 admission, then HotRod and Bolt vision.
+[Measured controls and projected workloads](../reports/2026-12-14-hotrod-qwen4-occupied-ple-trace.md)
+
 **14 December · check Bolt's projector budget while stock Qwen4 waits.**
 
 The owned 384 MiB CPU probe exited after requesting a 922.10 MiB projector

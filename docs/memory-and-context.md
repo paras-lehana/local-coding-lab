@@ -1299,6 +1299,16 @@ use no-repack. Lowering its working-set residency cap also did not lower private
 memory by the same amount. Keep weight mapping, repacking, expert caches,
 allocated KV, occupied tokens, Windows commit and physical residency distinct.
 
+## Qwen4 lookup rows during long-context prefill
+
+HotRod's lookup row cache is a separate CPU allocation from attention KV.
+The 98,332-token packet uses the same 5,056 unique lookup rows as the
+49,123-token packet. With 32,768 cached rows, no set overflows on these
+exact repeated inputs. Restoring all tokens before the middle edit would
+still leave 49,256 input tokens to process. Track current slot positions,
+restored prefix, row-cache counts, host commit, and KV allocation separately
+on the same live run. [Lookup trace](../reports/2026-12-14-hotrod-qwen4-occupied-ple-trace.md)
+
 ## Bolt 74B Q8_0 screenshot inputs
 
 The pinned CPU fit calculator attempted a **922.10 MiB** projector-weight
