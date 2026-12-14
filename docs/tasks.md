@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · sweep HotRod lookup cache sizes and I/O depth.**
+Twelve settings and thirty-six reference-matching gathers covered first,
+repeat and one middle-token edit. With 131,072 cached rows, the repeat
+issued zero reads and the edit issued forty. The 512-row cache needed
+32 and 64 respectively. Keep the fixed native smoke settings.
+[Full tuning results](../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md#direct-cache-and-queue-depth-sweep)
+
 **14 December · read actual Qwen4 lookup rows through HotRod on Windows.**
 All six gathers matched **57,344** ggml reference values. The direct
 row cache removed **408** reads from the exact repeat. The mapped

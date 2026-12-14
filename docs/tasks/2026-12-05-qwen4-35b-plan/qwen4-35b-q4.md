@@ -8,6 +8,12 @@ Cached direct took **40.680 ms** first and **0.0559 ms** on exact repeat.
 The native model has yet to load in this engine.
 [Lookup evidence](../../../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md)
 
+The twelve-setting follow-up found identical read counts across three
+I/O depths. At 131,072 cache rows an exact repeat issued zero reads
+and one changed token required **40** reads. A 512-row cache required
+**32** and **64**. All thirty-six gathers match the independent ggml
+reference. [Exact sweep](../../../reports/2026-12-14-hotrod-qwen4-ple-io-witness.md#direct-cache-and-queue-depth-sweep)
+
 **14 December · verify HotRod's exact serve flags and production expert layout.**
 The first two command revisions remain as parser and source evidence.
 The third plan uses a zero-expert-cache serve loop with the same

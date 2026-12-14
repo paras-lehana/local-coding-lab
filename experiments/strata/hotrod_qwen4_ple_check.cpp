@@ -47,21 +47,28 @@ PleConsts read_constants(const strata::GgufFile& metadata, uint64_t rows) {
     return constants;
 }
 
-std::vector<uint32_t> prompt_rows(std::istream& input, const PleConsts& constants) {
+std::vector<int32_t> prompt_tokens(std::istream& input) {
+    std::vector<int32_t> tokens;
+    std::string field;
+    while (std::getline(input, field, ',')) {
+        tokens.push_back(static_cast<int32_t>(std::stoi(field)));
+    }
+    if (tokens.size() != 28) {
+        throw std::runtime_error("expected the frozen 28-token prompt");
+    }
+    return tokens;
+}
+
+std::vector<uint32_t> prompt_rows(const std::vector<int32_t>& tokens, const PleConsts& constants) {
     std::vector<uint32_t> rows;
     std::array<int32_t, NGRAM_SIZE - 1> prior;
     prior.fill(strata::kernels::TOKEN_NULL);
-    std::string field;
-    while (std::getline(input, field, ',')) {
-        const auto token = static_cast<int32_t>(std::stoi(field));
+    for (const auto token : tokens) {
         const auto start = rows.size();
         rows.resize(start + PLE_N_HEADS);
         strata::kernels::ngram_rows(&token, prior.data(), 1, constants, rows.data() + start);
         std::rotate(prior.begin(), prior.begin() + 1, prior.end());
         prior.back() = token;
-    }
-    if (rows.size() != 28 * PLE_N_HEADS) {
-        throw std::runtime_error("expected the frozen 28-token prompt");
     }
     return rows;
 }
@@ -124,11 +131,34 @@ void compare(const std::string& shard, const char* first, const char* second,
     check_gather(table, second, rows, expected);
 }
 
+void tune(const std::string& shard, const std::vector<uint32_t>& rows,
+          const std::vector<float>& expected, const std::vector<uint32_t>& changed_rows,
+          const std::vector<float>& changed_expected) {
+    constexpr std::array depths{64, 256, 16};
+    constexpr std::array cache_sizes{131072, 0, 512, 128};
+    for (const int depth : depths) {
+        for (const int cache_size : cache_sizes) {
+            PleIoOptions options;
+            options.max_inflight = depth;
+            options.cache_rows = cache_size;
+            PleTable table;
+            std::string error;
+            if (!table.open(shard, error, options) || table.mode() != PleIo::Direct) {
+                throw std::runtime_error(error);
+            }
+            const auto prefix = "d" + std::to_string(depth) + "-c" + std::to_string(cache_size);
+            check_gather(table, (prefix + "-first").c_str(), rows, expected);
+            check_gather(table, (prefix + "-repeat").c_str(), rows, expected);
+            check_gather(table, (prefix + "-middle").c_str(), changed_rows, changed_expected);
+        }
+    }
+}
+
 }  // namespace
 
 int main(int argc, char** argv) {
-    if (argc != 3) {
-        std::cerr << "usage: hotrod_qwen4_ple_check FIRST_GGUF_SHARD TOKENS_FILE\n";
+    if (argc != 3 && (argc != 4 || std::string(argv[3]) != "--tune")) {
+        std::cerr << "usage: hotrod_qwen4_ple_check FIRST_GGUF_SHARD TOKENS_FILE [--tune]\n";
         return 2;
     }
     try {
@@ -143,9 +173,25 @@ int main(int argc, char** argv) {
         const auto base = model.shard(shard).data_start() + tensor->offset;
         const auto count = tensor->shape[1];
         std::ifstream prompt(argv[2]);
-        const auto rows = prompt_rows(prompt, read_constants(model.meta(), count));
+        auto tokens = prompt_tokens(prompt);
+        const auto constants = read_constants(model.meta(), count);
+        const auto rows = prompt_rows(tokens, constants);
         const auto expected = ggml_reference(path, base, rows, 128);
         std::cout << "table shard=" << shard + 1 << " offset=" << base << " rows=" << count << '\n';
+        if (argc == 4) {
+            tokens[16] = tokens[17];
+            const auto changed_rows = prompt_rows(tokens, constants);
+            size_t different = 0;
+            for (size_t i = 0; i < rows.size(); ++i) {
+                different += rows[i] != changed_rows[i];
+            }
+            if (different == 0) {
+                throw std::runtime_error("the middle-token replacement changed no lookup rows");
+            }
+            std::cout << "middle-edit token_index=16 changed_rows=" << different << '\n';
+            tune(path, rows, expected, changed_rows, ggml_reference(path, base, changed_rows, 128));
+            return 0;
+        }
         PleIoOptions options;
         options.max_inflight = 64;
         options.cache_rows = 131072;

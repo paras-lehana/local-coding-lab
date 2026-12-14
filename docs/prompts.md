@@ -8,8 +8,8 @@ which part of the HotRod startup can run in the live LFM3 waiting window.
 
 The Windows engine can read the installed Qwen4 lookup rows correctly.
 It reused those rows on an identical repeat without issuing new direct
-reads. The result supports the next engine test and leaves model ranks
-unchanged.
+reads, and fetched only the 40 changed rows after a one-token edit
+with the large row cache. The model ranks remain unchanged.
 
 #### B. Technical summary
 
@@ -20,6 +20,10 @@ The no-cache repeat took 40.797 ms. Buffered reference reads preceded
 the mapped control. The first compiler attempt used the wrong ggml
 include directory. The corrected Windows Job passed and closed cleanly
 at 198.09 MiB peak commit.
+
+Twelve additional settings compared four cache sizes at three I/O
+depths. All thirty-six gathers matched ggml. The short fixture gave no
+stable basis for changing the planned queue depth of 64.
 
 #### C. Pointer status
 
@@ -53,6 +57,7 @@ Local Coding Lab — Qwen4 lookup validation advanced
 What's done
 - The Windows engine read the installed Qwen4 lookup values correctly against an independent reference.
 - It reused the same values without another direct storage read when the test input was repeated. Full model replies still need a live engine run.
+- The largest tested lookup cache fetched only the rows affected by a one-token edit. All twelve tested settings returned the same reference values.
 
 Suggested next steps
 - Verify the first complete model reply, then use the same editor task to measure storage, response time and code correctness.

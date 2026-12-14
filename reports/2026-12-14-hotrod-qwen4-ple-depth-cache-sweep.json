@@ -1,0 +1,475 @@
+{
+  "schema": "hotrod-qwen4-ple-depth-and-cache-sweep-v1",
+  "native_model_requests": 0,
+  "scope": "Windows direct lookup I/O on frozen exact token sequence",
+  "case_order": [
+    "first",
+    "repeat",
+    "middle"
+  ],
+  "prompt_tokens": 28,
+  "edit_index_zero_based": 16,
+  "replacement_token_taken_from_index": 17,
+  "lookup_rows_changed": 40,
+  "actual_observed_order": {
+    "max_inflight": [
+      64,
+      256,
+      16
+    ],
+    "row_cache_capacity": [
+      131072,
+      0,
+      512,
+      128
+    ]
+  },
+  "one_run_per_configuration": true,
+  "receipt_sha256": "f4e63357c45d4afe768b2e82413b31aea5c8d0e89f65e987b9f7be5d97d534f3",
+  "witness_source_sha256": "99fc31ed95fb434b5e5eb1fb84d9e42cb6c77630de21f15f917cd30e268295d1",
+  "frozen_tokens_sha256": "ecd0f8bfee643a0f505e2677aac1e81e96aa6d40ab623f0454fa9f1bb49575a8",
+  "production_objects_sha256": {
+    "ngram.cpp.obj": "4c4fee75960c37166cbd469fd4c98f859e8efa6dddf8e07e382bee6e3fc05daa",
+    "ple_reader.cpp.obj": "37db767b96efcbc1d18742345a6898dcddbc6503175fb80625b6e6c33a481aa3",
+    "direct_file.cpp.obj": "c4e25365d8f833c23290feffb0eba6b4af025ed811e0f2a8c4e823e3539f03ad"
+  },
+  "witness_exe_sha256": "c52a6167c7da433808a9819a689945ca3c4f80e2104d9c48a910c7b2bf62e97f",
+  "exit_code": 0,
+  "owned_job_empty": true,
+  "wall_seconds": 7.85899999999674,
+  "peak_job_commit_bytes": 208056320,
+  "configurations": [
+    {
+      "max_inflight": 64,
+      "row_cache_capacity": 131072,
+      "arms": {
+        "first": {
+          "gather_ms": 41.9171,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6264 us p99 7175 us, blocked 41.525 ms total (submit 1.456 ms), cache 408/131072 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 0.1008,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 50.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 896 rows, 50.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6264 us p99 7175 us, blocked 41.525 ms total (submit 1.456 ms), cache 408/131072 rows",
+          "new_file_reads": 0
+        },
+        "middle": {
+          "gather_ms": 4.413,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 63.7,
+          "cumulative_file_reads": 448,
+          "raw_reader_counters": "ple io: 1344 rows, 63.7% row-cache hits, 448 SSD reads (1.9 MB), read p50 6245 us p99 7175 us, blocked 45.857 ms total (submit 1.479 ms), cache 448/131072 rows",
+          "new_file_reads": 40
+        }
+      }
+    },
+    {
+      "max_inflight": 64,
+      "row_cache_capacity": 0,
+      "arms": {
+        "first": {
+          "gather_ms": 39.3605,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6058 us p99 6649 us, blocked 39.093 ms total (submit 1.493 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 40.5147,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 816,
+          "raw_reader_counters": "ple io: 896 rows, 0.0% row-cache hits, 816 SSD reads (3.4 MB), read p50 6046 us p99 8123 us, blocked 79.354 ms total (submit 3.013 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "middle": {
+          "gather_ms": 48.618,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 1224,
+          "raw_reader_counters": "ple io: 1344 rows, 0.0% row-cache hits, 1224 SSD reads (5.1 MB), read p50 6147 us p99 11105 us, blocked 127.703 ms total (submit 4.632 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        }
+      }
+    },
+    {
+      "max_inflight": 64,
+      "row_cache_capacity": 512,
+      "arms": {
+        "first": {
+          "gather_ms": 60.3785,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 7880 us p99 9127 us, blocked 60.089 ms total (submit 1.479 ms), cache 376/512 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 10.5855,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 46.1,
+          "cumulative_file_reads": 440,
+          "raw_reader_counters": "ple io: 896 rows, 46.1% row-cache hits, 440 SSD reads (1.8 MB), read p50 7867 us p99 9552 us, blocked 70.513 ms total (submit 1.506 ms), cache 376/512 rows",
+          "new_file_reads": 32
+        },
+        "middle": {
+          "gather_ms": 7.675,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 59.3,
+          "cumulative_file_reads": 504,
+          "raw_reader_counters": "ple io: 1344 rows, 59.3% row-cache hits, 504 SSD reads (2.1 MB), read p50 7796 us p99 9474 us, blocked 78.055 ms total (submit 1.531 ms), cache 402/512 rows",
+          "new_file_reads": 64
+        }
+      }
+    },
+    {
+      "max_inflight": 64,
+      "row_cache_capacity": 128,
+      "arms": {
+        "first": {
+          "gather_ms": 43.0778,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 6636 us p99 7359 us, blocked 42.856 ms total (submit 1.406 ms), cache 128/128 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 27.7873,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 15.2,
+          "cumulative_file_reads": 688,
+          "raw_reader_counters": "ple io: 896 rows, 15.2% row-cache hits, 688 SSD reads (2.9 MB), read p50 6326 us p99 7173 us, blocked 70.423 ms total (submit 2.370 ms), cache 128/128 rows",
+          "new_file_reads": 280
+        },
+        "middle": {
+          "gather_ms": 30.6955,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 19.2,
+          "cumulative_file_reads": 984,
+          "raw_reader_counters": "ple io: 1344 rows, 19.2% row-cache hits, 984 SSD reads (4.1 MB), read p50 6332 us p99 7294 us, blocked 100.892 ms total (submit 3.475 ms), cache 128/128 rows",
+          "new_file_reads": 296
+        }
+      }
+    },
+    {
+      "max_inflight": 256,
+      "row_cache_capacity": 131072,
+      "arms": {
+        "first": {
+          "gather_ms": 40.7763,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 20869 us p99 25617 us, blocked 40.492 ms total (submit 0.710 ms), cache 408/131072 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 0.081,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 50.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 896 rows, 50.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 20869 us p99 25617 us, blocked 40.492 ms total (submit 0.710 ms), cache 408/131072 rows",
+          "new_file_reads": 0
+        },
+        "middle": {
+          "gather_ms": 4.1249,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 63.7,
+          "cumulative_file_reads": 448,
+          "raw_reader_counters": "ple io: 1344 rows, 63.7% row-cache hits, 448 SSD reads (1.9 MB), read p50 19045 us p99 25617 us, blocked 44.527 ms total (submit 0.733 ms), cache 448/131072 rows",
+          "new_file_reads": 40
+        }
+      }
+    },
+    {
+      "max_inflight": 256,
+      "row_cache_capacity": 0,
+      "arms": {
+        "first": {
+          "gather_ms": 40.7343,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 21334 us p99 26067 us, blocked 40.488 ms total (submit 0.692 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 40.7144,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 816,
+          "raw_reader_counters": "ple io: 896 rows, 0.0% row-cache hits, 816 SSD reads (3.4 MB), read p50 20763 us p99 26054 us, blocked 80.920 ms total (submit 1.579 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "middle": {
+          "gather_ms": 42.0544,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 1224,
+          "raw_reader_counters": "ple io: 1344 rows, 0.0% row-cache hits, 1224 SSD reads (5.1 MB), read p50 20472 us p99 26106 us, blocked 122.786 ms total (submit 2.214 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        }
+      }
+    },
+    {
+      "max_inflight": 256,
+      "row_cache_capacity": 512,
+      "arms": {
+        "first": {
+          "gather_ms": 49.4032,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 25819 us p99 32797 us, blocked 49.157 ms total (submit 0.748 ms), cache 376/512 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 3.2213,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 46.1,
+          "cumulative_file_reads": 440,
+          "raw_reader_counters": "ple io: 896 rows, 46.1% row-cache hits, 440 SSD reads (1.8 MB), read p50 23868 us p99 32797 us, blocked 52.299 ms total (submit 0.774 ms), cache 376/512 rows",
+          "new_file_reads": 32
+        },
+        "middle": {
+          "gather_ms": 7.7686,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 59.3,
+          "cumulative_file_reads": 504,
+          "raw_reader_counters": "ple io: 1344 rows, 59.3% row-cache hits, 504 SSD reads (2.1 MB), read p50 20459 us p99 32779 us, blocked 59.993 ms total (submit 0.793 ms), cache 402/512 rows",
+          "new_file_reads": 64
+        }
+      }
+    },
+    {
+      "max_inflight": 256,
+      "row_cache_capacity": 128,
+      "arms": {
+        "first": {
+          "gather_ms": 41.3857,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 21483 us p99 26386 us, blocked 41.169 ms total (submit 0.710 ms), cache 128/128 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 29.4033,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 15.2,
+          "cumulative_file_reads": 688,
+          "raw_reader_counters": "ple io: 896 rows, 15.2% row-cache hits, 688 SSD reads (2.9 MB), read p50 18571 us p99 26572 us, blocked 70.391 ms total (submit 0.853 ms), cache 128/128 rows",
+          "new_file_reads": 280
+        },
+        "middle": {
+          "gather_ms": 29.4423,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 19.2,
+          "cumulative_file_reads": 984,
+          "raw_reader_counters": "ple io: 1344 rows, 19.2% row-cache hits, 984 SSD reads (4.1 MB), read p50 17523 us p99 26497 us, blocked 99.567 ms total (submit 1.053 ms), cache 128/128 rows",
+          "new_file_reads": 296
+        }
+      }
+    },
+    {
+      "max_inflight": 16,
+      "row_cache_capacity": 131072,
+      "arms": {
+        "first": {
+          "gather_ms": 40.8811,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 1570 us p99 2024 us, blocked 40.649 ms total (submit 1.609 ms), cache 408/131072 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 0.058,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 50.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 896 rows, 50.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 1570 us p99 2024 us, blocked 40.649 ms total (submit 1.609 ms), cache 408/131072 rows",
+          "new_file_reads": 0
+        },
+        "middle": {
+          "gather_ms": 4.0266,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 63.7,
+          "cumulative_file_reads": 448,
+          "raw_reader_counters": "ple io: 1344 rows, 63.7% row-cache hits, 448 SSD reads (1.9 MB), read p50 1568 us p99 2024 us, blocked 44.606 ms total (submit 1.740 ms), cache 448/131072 rows",
+          "new_file_reads": 40
+        }
+      }
+    },
+    {
+      "max_inflight": 16,
+      "row_cache_capacity": 0,
+      "arms": {
+        "first": {
+          "gather_ms": 47.8536,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 1588 us p99 6973 us, blocked 47.624 ms total (submit 1.748 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 45.6171,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 816,
+          "raw_reader_counters": "ple io: 896 rows, 0.0% row-cache hits, 816 SSD reads (3.4 MB), read p50 1728 us p99 6828 us, blocked 93.037 ms total (submit 3.428 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        },
+        "middle": {
+          "gather_ms": 43.3495,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 1224,
+          "raw_reader_counters": "ple io: 1344 rows, 0.0% row-cache hits, 1224 SSD reads (5.1 MB), read p50 1672 us p99 6701 us, blocked 136.136 ms total (submit 5.102 ms), cache 0/0 rows",
+          "new_file_reads": 408
+        }
+      }
+    },
+    {
+      "max_inflight": 16,
+      "row_cache_capacity": 512,
+      "arms": {
+        "first": {
+          "gather_ms": 43.4379,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 1673 us p99 2038 us, blocked 43.267 ms total (submit 1.532 ms), cache 376/512 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 3.381,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 46.1,
+          "cumulative_file_reads": 440,
+          "raw_reader_counters": "ple io: 896 rows, 46.1% row-cache hits, 440 SSD reads (1.8 MB), read p50 1657 us p99 2038 us, blocked 46.559 ms total (submit 1.616 ms), cache 376/512 rows",
+          "new_file_reads": 32
+        },
+        "middle": {
+          "gather_ms": 6.5933,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 59.3,
+          "cumulative_file_reads": 504,
+          "raw_reader_counters": "ple io: 1344 rows, 59.3% row-cache hits, 504 SSD reads (2.1 MB), read p50 1645 us p99 2036 us, blocked 53.038 ms total (submit 1.868 ms), cache 402/512 rows",
+          "new_file_reads": 64
+        }
+      }
+    },
+    {
+      "max_inflight": 16,
+      "row_cache_capacity": 128,
+      "arms": {
+        "first": {
+          "gather_ms": 41.7202,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 448,
+          "cumulative_cache_hit_percent": 0.0,
+          "cumulative_file_reads": 408,
+          "raw_reader_counters": "ple io: 448 rows, 0.0% row-cache hits, 408 SSD reads (1.7 MB), read p50 1566 us p99 2098 us, blocked 41.556 ms total (submit 1.902 ms), cache 128/128 rows",
+          "new_file_reads": 408
+        },
+        "repeat": {
+          "gather_ms": 29.281,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 896,
+          "cumulative_cache_hit_percent": 15.2,
+          "cumulative_file_reads": 688,
+          "raw_reader_counters": "ple io: 896 rows, 15.2% row-cache hits, 688 SSD reads (2.9 MB), read p50 1579 us p99 2174 us, blocked 70.699 ms total (submit 3.224 ms), cache 128/128 rows",
+          "new_file_reads": 280
+        },
+        "middle": {
+          "gather_ms": 30.0654,
+          "rows": 448,
+          "reference_matches": 57344,
+          "cumulative_reader_rows": 1344,
+          "cumulative_cache_hit_percent": 19.2,
+          "cumulative_file_reads": 984,
+          "raw_reader_counters": "ple io: 1344 rows, 19.2% row-cache hits, 984 SSD reads (4.1 MB), read p50 1568 us p99 2242 us, blocked 100.598 ms total (submit 4.535 ms), cache 128/128 rows",
+          "new_file_reads": 296
+        }
+      }
+    }
+  ]
+}

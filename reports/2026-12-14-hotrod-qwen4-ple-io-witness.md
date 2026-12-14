@@ -46,3 +46,29 @@ comma-separated token file used by the [native plan](2026-12-14-hotrod-native-co
 Retain direct mode for the first model run. Compare an unlocked
 mapping after that run, with a fresh process, measured file I/O and
 the same input.
+
+## Direct-cache and queue-depth sweep
+
+The follow-up adds `--tune` to the witness. It crosses **16, 64 and 256**
+in-flight reads with **0, 128, 512 and 131,072** cached rows. Each fresh
+table serves the original prompt, its exact repeat, then a one-token
+edit at index 16. The edit changes 40 of 448 lookup row indices. All
+**36 gathers** matched the corresponding ggml reference.
+[Full timing and counters for all twelve settings](2026-12-14-hotrod-qwen4-ple-depth-cache-sweep.json)
+
+| Row capacity | New requests first | New requests on exact repeat | New requests after edit |
+|---:|---:|---:|---:|
+| 0 | 408 | 408 | 408 |
+| 128 | 408 | 280 | 296 |
+| 512 | 408 | 32 | 64 |
+| 131,072 | 408 | 0 | 40 |
+
+Those request counts were identical at all three depths. At the planned
+depth of 64, the 131,072-row arm took **41.917 ms**, **0.101 ms** and
+**4.413 ms** across the three stages. The first gather with that cache
+size ranged from **40.776 to 41.917 ms** across all depths. One observation
+per setting and the short request leave the depth ordering unresolved.
+Keep depth 64 for the first native run, then compare depths on full
+instruction prefill. Include a cache between 512 and 131,072 if the
+longer workload shows memory pressure. This Job passed in **7.859 s**
+with **198.42 MiB** peak commit, and generated no model tokens.
