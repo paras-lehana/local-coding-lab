@@ -4,8 +4,11 @@
 The reference passes 12/12 groups. Both host and WASI checks catch five
 deliberate defects, including last-write-wins and permanent tombstones.
 The exact 341-token input fits a compact 2K slot with 1,024 output tokens
-reserved. The first native pilot awaits the current LFM3 review closeout.
+reserved. The LFM3 review expired after 197 samples and peaked at 4.22 GiB
+against 4.65 GiB. The event pilot verified the closeout and its exact
+candidate request, and started its own RAM admission checks.
 [Pinned prompt, grader and measured preflight](../reports/2026-12-14-event-reconciliation-fixture-preflight.json)
+· [Observed handoff](../reports/2026-12-14-lfm3-review-expired-event-pilot-handoff.json)
 
 **14 December · close both Qwen3 Indic controls and move to LFM3 Q6.**
 The 192 MiB startup-headroom retry admitted on the unchanged 4.25 GiB

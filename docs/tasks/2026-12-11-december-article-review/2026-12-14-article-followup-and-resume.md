@@ -2,6 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · advance after the LFM3 review window.** The fresh Q6
+review deferred with **4.22 GiB** available at peak against **4.65 GiB**.
+The event reconciliation compact pilot verified the closeout and began
+admission sampling on the measured 341-token input. It compares the
+frozen versioned-event contract in twelve separate behavior groups.
+[Verified handoff](../../../reports/2026-12-14-lfm3-review-expired-event-pilot-handoff.json)
+· [Fixture preflight](../../../reports/2026-12-14-event-reconciliation-fixture-preflight.json)
+
 **Latest 14 December · finish the format and length controls.** Qwen3
 produced five valid JSON objects in JSON mode and two exact answers.
 Both length-limited cases finished at the larger cap and failed their
