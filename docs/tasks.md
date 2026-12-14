@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify the occupied HotRod HTTP frontend.**
+All eight long-history HTTP requests reproduced the stock vectors.
+A renewed window completed the separate reasoning/final SSE check and
+verified the checkpoint flag on two otherwise identical inputs.
+Preserve the weighted queue and verify effective thinking and reused
+tokens in each measured generation arm.
+[HTTP results and boundaries](../reports/2026-12-14-hotrod-occupied-http-frontend.md)
+
 **14 December · replay the long packets through HotRod's Windows reader.**
 The production text input code compiled in a small CPU Job. Both
 pipe replays passed, including the 536,068-byte line and exact

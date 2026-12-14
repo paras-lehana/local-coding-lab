@@ -2,6 +2,16 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · replay occupied prompts over HotRod HTTP.**
+All eight exact archived JSON bodies reached the scripted engine with
+identical stock token vectors. Both oversized output requests were
+rejected before dispatch. The frontend applied its default 512-token
+thinking budget at the 1,024-token cap. The completed retry separated
+reasoning and final text in SSE and verified the runtime-specific
+checkpoint flag. Verify the budget and actual prefix reuse in the
+weighted trials.
+[Measured HTTP frontend](../../../reports/2026-12-14-hotrod-occupied-http-frontend.md)
+
 **Latest 14 December · qualify HotRod's exact long Windows input.**
 The source-extracted stdin reader returned all IDs across eight cases
 including the 98,332-token / 536,068-byte request. Both slot limits

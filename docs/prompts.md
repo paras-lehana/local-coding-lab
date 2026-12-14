@@ -1,5 +1,14 @@
 # Prompt log — Local Coding Lab
 
+**14 December · check long-context delivery through HotRod HTTP.**
+The stock request bodies and HotRod's actual tokenizer produced
+identical vectors. The scripted replies confirmed SSE delivery and
+separated reasoning from the final text. The oversize controls
+stopped before the engine. Both checkpoint controls kept the
+input vectors unchanged. The automatic thinking
+cap is now recorded for the weighted comparison.
+[Exact request and frontend results](../reports/2026-12-14-hotrod-occupied-http-frontend.md)
+
 **14 December · verify exact text delivery before a weighted run.**
 The December article review calls for comparable cold, repeated and
 edited history inputs. The replay preserved the eight frozen stock

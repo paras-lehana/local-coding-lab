@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · match the request at the HTTP engine boundary.**
+HotRod's real template and tokenizer reproduced all eight stock
+vectors from the frozen 64K and 128K JSON packets. Its answer-room
+policy logged a 512-token thinking budget for each 1,024-token cap.
+The mock engine exercised HTTP and SSE. Native quality is pending.
+[Exact frontend comparison](../../../reports/2026-12-14-hotrod-occupied-http-frontend.md)
+
 **14 December · verify the exact 64K and 128K token vectors.** The
 pinned HotRod text input code returned all IDs from all eight frozen
 packets through a real Windows pipe. The longest request carried
