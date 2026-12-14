@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**14 December · complete the 32,768-row HotRod lookup comparison.**
+The exact varied 49,510-token job reproduced 493,749 cold submissions
+and completed repeat and edit at 492,422 and 492,439. Its full Job
+closed empty in 151.39 s. Increasing to 262,144 rows reduces repeat
+submissions by 28.63% on this workload. Weighted generation stays
+in the registered queue. [Three-phase comparison](../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+
+**14 December · register LFM3's eight coding requests after Bolt.**
+The live successor reuses the exact Q4 artifact, original and
+source-only prompts, and 3,072/4,096-token caps. Eight transport
+rehearsals and six Bolt handoff controls passed. After Bolt closes,
+each arm needs two qualifying samples and at least 5.25 GiB available
+RAM. [Verified queue order](../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)
+
 **14 December · close the early LFM3 Q6 file-grounding window.**
 The observer logged 139 prelaunch samples and a 4.40 GiB RAM peak.
 The window closed at stock Qwen4's 27-minute runway cutoff with zero
@@ -14,9 +28,9 @@ The exact 49,510-token input took 424,694 repeat reads with 131,072 cache
 rows and 351,442 with 262,144. A matched repeated-history control needed
 zero. The uncached arm matched 610,875 cold submissions. All varied
 phases checked fixed row samples and every edit-affected row. The
-32,768-row retries yielded a complete cold phase before the RAM floor
-and then stopped before any phase at the commit floor. The repeat and
-edit remain open. [Measured lookup evidence](../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+earlier 32,768-row retries yielded a complete cold phase before the
+RAM floor and then stopped before any phase at the commit floor.
+[Measured lookup evidence](../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
 
 **14 December · freeze a more varied 64K source-history control.**
 The native tokenizer counted 49,510 input tokens while preserving all
@@ -7775,7 +7789,7 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 | Item | Deferred on | Status | Reason |
 |---|---|---|---|
-| LFM3 Q6 eager-three-tool and eight native coding comparisons |2026-12-14|Pending a fresh owned slot|The Q6 observation closed below 5 GiB available RAM. The Q4 archival grading completed. Run the original and source-only coding prompts with matched 3,072/4,096-token budgets after the registered weighted work. [Exact closeout](../reports/2026-12-14-lfm3-q6-stock-ple-window.md)|
+| LFM3 Q6 eager-three-tool and eight native coding comparisons |2026-12-14|Q6 pending fresh admission, Q4 registered after Bolt|The Q6 observation closed below 5 GiB available RAM. The Q4 archival grading completed. The successor checks Bolt's Job closure before observing the four Q4 arms. [Q6 closeout](../reports/2026-12-14-lfm3-q6-stock-ple-window.md) · [Q4 registration](../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)|
 | Native Windows Tandem v0.6.0, Qwen4 recurrence and December rank follow-ups |2026-12-11|Source preflight complete, measurements pending|Maintain the owned serial queue. Verify disk/build and GPU admission before the engine arm. Require the actual editor save, changed-rule read and same-budget grades. [Exact plan](tasks/2026-12-11-december-article-review/2026-12-11-december-article-review-v0.13.1.md)|
 | Dhir native context/cache and common coding |2026-12-02|Small diagnostic coverage done3Dec; larger arms pending|CPU Q4/Q8 and GPUQ4 common4fail; context through8K complete then12Kdeadline. Dhir5 matched16K f16/q8 reported; q8partial. Full12/held-out and remaining precision controls are still separate |
 | Dhir CUDA runtime and actual GPU comparison |2026-12-02|Done3Dec for Q4 qualification/quality; Q8 resource-stopped|Pinned runtime installed and device-qualified; Q4fast but0/4common tasks. Q8commit-floorstop; revised gates retain later settings as unrun |

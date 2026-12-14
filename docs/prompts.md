@@ -9450,3 +9450,25 @@ unhandled-rejection hook. Updated the article crosslinks and model
 report. The original Q4 final and the Q6 file answer stay pending.
 [Admission](../reports/2026-12-14-lfm3-q6-stock-ple-window.md) ·
 [Windows Node results](../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
+
+
+## 2026-12-14 — Complete the varied 32,768-row lookup arm
+
+Continued the pending lookup test using the same 49,510-token vectors,
+reader and command. After two samples cleared the stricter entry floors,
+the owned Job completed all three phases in 151.39 s and exited empty.
+Cold submissions reproduced at 493,749. Repeat and edit each required
+about 492,000 submissions. All three phases matched the fixed sample
+and every edited lookup row. This closes the reader comparison while
+retaining the separate full-model generation and editor tests.
+[Exact terminal](../reports/2026-12-14-hotrod-varied-64k-32768-completed.json)
+
+
+## 2026-12-14 — Register the next LFM3 coding run behind Bolt vision
+
+Reused the previously deferred four-arm plan. All eight request
+payloads stayed fixed. The observer now waits for the exact Bolt
+process, terminal records and native Job closures. Eight mocked
+captures and six authored handoff controls passed. Both observers
+were live at verification. No inference was dispatched.
+[Registration](../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)

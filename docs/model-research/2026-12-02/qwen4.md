@@ -1,5 +1,14 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**14 December · current local Qwen4-35B evidence.** Stock Q4_K_M
+high/512 leads linked instructions and the verified Continue edit.
+On HotRod's varied 49,510-token history, increasing lookup capacity
+from 32,768 to 262,144 rows reduced repeat reads by 28.63%. The lookup
+test completed before the first weighted HotRod request. The
+changed-rule editor repeat, Copilot save and matched engine results
+remain open. [Task rankings](../../tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task) ·
+[Native lookup results](../../../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
+
 **5 December correction for the new 35B-A3B release.** Qwen now publishes [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) with open Apache-2.0 weights. Three ggml-org Q4_K_M shards were verified by remote metadata, totaling 32,897,838,496 bytes. The earlier empty searches below describe their stated timestamps. The [local trial plan](../../tasks/2026-12-05-qwen4-35b-plan/plan.md) gives the new evidence and next steps. Local execution is pending.
 
 Verified 2 December 2026. This is a **research record, not an inference report**. No new load, latency, coding score, memory peak or editor result is claimed. Follow the [living campaign plan](../../tasks/2026-12-02-expanded-campaign/2026-12-02-expanded-campaign-v0.13.0.md) for admission, fixtures, execution and retirement.

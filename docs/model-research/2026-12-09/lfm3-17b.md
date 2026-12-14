@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · queue the four Q4 coding arms behind Bolt 74B.**
+The exact inventory and worker-pool prompts, quant, caps and sampler
+match the prior setup. Registration replayed the eight requests
+through a test transport and checked six terminal cases. The next
+observer verifies Bolt's closure before starting the new 5.25 GiB
+RAM admission window. [Verified handoff](../../../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)
+
 **14 December · repeat admission for the Q6 six-file case.** The
 8K CPU f16 profile with a 1 GiB working-set ceiling collected 139
 samples while stock Qwen4 waited. The 4.40 GiB peak left the 5.0 GiB

@@ -229,8 +229,9 @@ Read ten supplied articles in full and the Strata article supplied in the messag
 
 **14 December · Windows checks from the article proposals.** HotRod's
 native lookup reader needed zero repeat reads on a repeated 49K-token
-input, but 351,442 on a varied input of similar length with 262,144
-cache rows. Compare cold, repeated and edited histories before drawing
+input with 32,768 rows. The varied input of similar length used
+492,422 repeat reads at that setting and 351,442 with 262,144 rows.
+Compare cold, repeated and edited histories before drawing
 conclusions from a large advertised context. LFM3's fast greeting
 also has a concrete coding counterexample. Its saved worker-pool
 draft validates limits, then starts no callback. Stock Qwen4 still

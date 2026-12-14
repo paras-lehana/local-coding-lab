@@ -1,5 +1,13 @@
 # December articles, current leaders and next experiments
 
+**Latest 14 December · advance the reader and coding diagnostics.**
+The varied HotRod lookup comparison completed at three cache sizes.
+The exact LFM3 Q4 worker-pool draft passed 6/11 Windows Node checks.
+These diagnostics supply no new final model answer. The current
+weighted order is stock Qwen4, HotRod, Bolt 74B vision and then the
+four LFM3 coding arms.
+[Current cursor](2026-12-14-article-followup-and-resume.md)
+
 **14 December · close HotRod's installed artifact checks.** All three
 GGUF shards have fresh full hashes tied to the frozen launch. The first
 HotRod request follows the LFM3 reservation. Swift's Q4_K_M directory and

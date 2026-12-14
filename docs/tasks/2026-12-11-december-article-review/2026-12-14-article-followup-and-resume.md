@@ -2,6 +2,19 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · register the LFM3 coding successor.** The live
+order is stock Qwen4, HotRod, Bolt 74B vision and then the eight Q4
+inventory and worker-pool requests. Each LFM3 arm keeps its original
+quant, sampler, time limit and 5.25 GiB RAM entry floor.
+[Checked handoff](../../../reports/2026-12-14-lfm3-inventory-pool-after-bolt74-registration.json)
+
+At 18:07 IST, Windows reported **4.47 GiB** available RAM, of which
+**4.469 GiB** was already reclaimable standby, and **13.94 GiB**
+available commit. The four waiting processes reported a combined
+**162 MiB** resident before accounting for shared pages. Ollama reported
+zero loaded models. The RTX 3080 showed **3,226 MiB** in use and
+**6,828 MiB** free. The stock comparison still needs 7 GiB available RAM.
+
 **Latest 14 December · close the LFM3 Q6 early window.** Available RAM
 peaked at 4.40 GiB over 139 samples. The six-file case still needs an
 admitted run. The observer returned at the stock window's 27-minute
@@ -11,12 +24,12 @@ never launched a callback. These checks leave the measured ranks intact.
 [Admission](../../../reports/2026-12-14-lfm3-q6-stock-ple-window.md) ·
 [Node verdicts](../../../reports/2026-12-14-lfm3-worker-pool-draft-windows-node.md)
 
-**Latest 14 December · measure the varied 64K lookup workload.** The
-native 131,072- and 262,144-row arms completed on the exact varied input.
-The latter reduced repeat reader submissions by 17.2%. The uncached
-cold count matched the forecast. The 32,768-row varied arm has a complete
-cold result from one retry, with repeat and edit pending after the RAM and
-commit stops. Stock Qwen4 retains priority for generation.
+**Latest 14 December · complete the varied 64K lookup comparison.**
+All three cache sizes completed the exact cold, repeated and edited
+history. Going from 32,768 to 262,144 rows reduced repeat submissions
+from 492,422 to 351,442. The uncached cold count matched the forecast.
+The 32,768-row retry needed two samples with at least 4.125 GiB RAM
+and 13.25 GiB commit to enter. Stock Qwen4 retains priority for generation.
 [Matched native results](../../../reports/2026-12-14-hotrod-varied-64k-native-ple-witness.md)
 
 **14 December · prepare a varied 64K history at matched size.** The

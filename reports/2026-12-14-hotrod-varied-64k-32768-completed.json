@@ -1,0 +1,146 @@
+{
+  "scope": "Complete native PLE row reads for the matched 32,768-row varied 64K history.",
+  "plan_sha256": "9e36c36aded07a7d5db8eec7f044b4ad0e887077a3b9c6d2cf053837a2f97222",
+  "result_sha256": "eceefe90664d9d0fb43aa4db61095e8a2fba68ef40a304436533d82aad18f90d",
+  "input_report_sha256": "0dfa49ae24b468b623974d1fd11493709c96851a13dfe19d9b3f298f22b5351f",
+  "prior_cold_report_sha256": "629274d9d3e40688a9cc4861dd8ccf09571366c73878e14c9249075e2c67c790",
+  "sample_policy": {
+    "stride": 127,
+    "start": 24625,
+    "end": 24631,
+    "verified_rows_per_phase": 6334,
+    "tokens": 49510
+  },
+  "same_cold_read_count": true,
+  "admission_count": 2,
+  "proven_entry_pair": [
+    {
+      "utc_unix": 1797251287.3910227,
+      "ram_available_bytes": 4536668160,
+      "commit_available_bytes": 14797438976,
+      "disk_free_bytes": 13519982592,
+      "eligible": true
+    },
+    {
+      "utc_unix": 1797251291.5427897,
+      "ram_available_bytes": 4515840000,
+      "commit_available_bytes": 14803136512,
+      "disk_free_bytes": 13519982592,
+      "eligible": true
+    }
+  ],
+  "admission_sha256": "3c8f8ff3d09d3c181b564b87165a9dadd9d53aaad1e9e2696b74e5944d7b9bbd",
+  "launch": {
+    "prior_result_sha256": "853295de5a0747c4a8a33a336b55e58bb62482070f8c969195fe52dc1cbdc005",
+    "original_stop_sha256": "91141acfbcd813fe28e967e0ab7c7294466843896d9a1bb73de18057a4be5ae0",
+    "same_executable_sha256": "1afe9f871946574d6945c34be7d82be22d659cb96242ec644c6e761d75081ea7",
+    "stock_owner_sha256": "c19ee9d6f91939a8b985986ee748525193236a7ca3b39f60beadaaf2bcf14b81",
+    "same_argv_sha256": "a5656f0ed0cd0ef9e42107ad54bb1ad2cdae7199fe0fb0fadcebee4f9de5981a",
+    "resource_floors_inherited": true,
+    "observation_limit_seconds": 720,
+    "native_generation_requests": 0,
+    "prior_exact_retry_sha256": "9f72e5b994678927add5cf23304c032441f6fd57e7be2caf1bfb6492d471bcc9",
+    "extra_entry_ram_floor_bytes": 4429185024,
+    "extra_entry_commit_floor_bytes": 14227079168
+  },
+  "native_receipt_sha256": "9ccea9e53af20d7c4d054b16604395557adcbe253357c943ce571dd03386aaf5",
+  "native_log_sha256": "56ad819ccc5d5a8ee25a7f99fa73c5d76724dd7bc596a9323ecb9fa0cd6adf9a",
+  "lookup_phases": [
+    {
+      "phase": "cold",
+      "tokens": 49510,
+      "sampled_values_verified": 810752,
+      "distinct_sampled_reference_rows_retained": 5918,
+      "rows_used": 32768,
+      "new_direct_read_submissions": 493749,
+      "cumulative_aligned_mb_rounded": 2054.6,
+      "cumulative_row_hit_pct_rounded": 26.2,
+      "gather_ms": 49869.0,
+      "wall_ms": 50698.4
+    },
+    {
+      "phase": "repeat",
+      "tokens": 49510,
+      "sampled_values_verified": 810752,
+      "distinct_sampled_reference_rows_retained": 5918,
+      "rows_used": 32768,
+      "new_direct_read_submissions": 492422,
+      "cumulative_aligned_mb_rounded": 4103.6,
+      "cumulative_row_hit_pct_rounded": 26.3,
+      "gather_ms": 49922.7,
+      "wall_ms": 49928.9
+    },
+    {
+      "phase": "edited",
+      "tokens": 49510,
+      "sampled_values_verified": 810752,
+      "distinct_sampled_reference_rows_retained": 6006,
+      "rows_used": 32768,
+      "new_direct_read_submissions": 492439,
+      "cumulative_aligned_mb_rounded": 6152.7,
+      "cumulative_row_hit_pct_rounded": 26.4,
+      "gather_ms": 49764.7,
+      "wall_ms": 49784.3
+    }
+  ],
+  "owned_job": {
+    "schema": "windows-job-stage-v1",
+    "status": "exited",
+    "started_utc": "2026-12-14T12:28:11.591924+00:00",
+    "executable": "E:\\llm\\local-coding-lab\\local-data\\2026-12-03-autonomous\\dec09-live\\2026-12-14-hotrod-varied-64k-native-ple\\ple-varied.exe",
+    "argv_sha256": "a5656f0ed0cd0ef9e42107ad54bb1ad2cdae7199fe0fb0fadcebee4f9de5981a",
+    "environment_sha256": "2928b7dffea0ed4c8f878e062cab98d3daefe784e91fb94b5d529a4f1fca81a7",
+    "limits_requested": {
+      "flags": 8968,
+      "process_bytes": 201326592,
+      "job_bytes": 201326592,
+      "active_process_limit": 1
+    },
+    "deadline_seconds": 360,
+    "cleanup_deadline_seconds": 15,
+    "resumed": true,
+    "memory_limit_hit": "not-inferred-without-limit-notification",
+    "runtime_or_model_hash_verified_here": false,
+    "global_resource_admission_checked_here": false,
+    "cleanup_errors": [],
+    "limits_before_create": {
+      "flags": 8968,
+      "process_bytes": 201326592,
+      "job_bytes": 201326592,
+      "active_process_limit": 1,
+      "peak_process_bytes": 0,
+      "peak_job_bytes": 0
+    },
+    "created_pid": 20324,
+    "identity": {
+      "pid": 20324,
+      "tid": 96352,
+      "creation_filetime_100ns": 134417248916168481,
+      "image_path": "E:\\llm\\local-coding-lab\\local-data\\2026-12-03-autonomous\\dec09-live\\2026-12-14-hotrod-varied-64k-native-ple\\ple-varied.exe",
+      "in_owned_job": true
+    },
+    "limits_before_resume": {
+      "flags": 8968,
+      "process_bytes": 201326592,
+      "job_bytes": 201326592,
+      "active_process_limit": 1,
+      "peak_process_bytes": 401408,
+      "peak_job_bytes": 401408
+    },
+    "resume_requested": true,
+    "resume_previous_suspend_count": 1,
+    "exit_code": 0,
+    "limits_at_cleanup": {
+      "flags": 8968,
+      "process_bytes": 201326592,
+      "job_bytes": 201326592,
+      "active_process_limit": 1,
+      "peak_process_bytes": 154357760,
+      "peak_job_bytes": 155529216
+    },
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "wall_seconds_including_cleanup": 151.39100000000326
+  },
+  "native_generation_requests": 0
+}

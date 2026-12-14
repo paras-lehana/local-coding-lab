@@ -1,0 +1,79 @@
+{
+  "scope": "Resume the same four LFM3 inventory and worker-pool arms after verified Bolt 74B termination.",
+  "plan_sha256": "0eb5b85dca69e6116438ebf3f896a46b16ffa4f49ed75644afcd3966888c6057",
+  "preflight_sha256": "eada4f5373e973a1f08eb29abf6e4498e504d1ea5855c1ce8cc3eccc64c2e533",
+  "waiting_sha256": "bb05271331d5e8c3c3935b987d71e0fbd12ecfe6b082c7cc3fc60a8c8084ae91",
+  "handoff_controls_sha256": "372d435e2277c22980082343255869707435f562f89158dc8e0d7aadd5473a35",
+  "observer_pid": 96392,
+  "observer_born": 1797251717.2227175,
+  "bolt_owner": {
+    "pid": 91404,
+    "born": 1797245315.1105592,
+    "marker_sha256": "c4be2dab3bdd0468e8fe7c08dfe5d3bcc1c3955df8e6b009d7390ebafb9a50dd",
+    "plan_sha256": "331258578b689e1083a03b5e16dd9f6b605038db6ef3e00b8ab4318bc1404e61",
+    "operator_sha256": "8c94b3cadde3666ffc6c4055d05739cca09caa30c535d6408d18cca80811297a",
+    "vision_worker_sha256": "34507dd467cd492a7b320be884a037549c393d53d233da25d3c92657d7d1db13"
+  },
+  "observer_and_predecessor_live_at_capture": true,
+  "admission": {
+    "required_ram_gib": 5.25,
+    "required_commit_gib": 12,
+    "required_vram_mib": 1024,
+    "running_ram_stop_gib": 3,
+    "disk_floor_bytes": 13421772800
+  },
+  "context_tokens": 8192,
+  "resident_ceiling_gib": 1.25,
+  "deadline_seconds_each": 1200,
+  "mocked_transport_captures": 8,
+  "negative_sampler_control": true,
+  "negative_resource_controls": 4,
+  "context_overflow_refused": true,
+  "bolt_handoff_controls": {
+    "authored_terminal_controls": 6,
+    "original_plan_sha256": "8c0fd238e333cc4f01ff13943d62e125438aae322f85179925b3ac4a4e87cca9",
+    "original_capacity_terminal_sha256": "62da01e87b6318a63b3bf1568d5e92244bc2498cd2d175f8310b7c0049f0d3e1",
+    "plan_sha256": "0eb5b85dca69e6116438ebf3f896a46b16ffa4f49ed75644afcd3966888c6057",
+    "native_requests": 0
+  },
+  "same_artifact_sha256": "3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+  "planned_arms": {
+    "original-3072": {
+      "cue": false,
+      "reply_tokens": 3072,
+      "case_order": [
+        "inventory_fix",
+        "js_pool"
+      ],
+      "requests_sha256": "9d42a43f595762991dcd3fd4374ebb9452ae25cff7fdd5c7544fd6f688d01d4e"
+    },
+    "source-only-3072": {
+      "cue": true,
+      "reply_tokens": 3072,
+      "case_order": [
+        "js_pool",
+        "inventory_fix"
+      ],
+      "requests_sha256": "11c57bb0ffe7b387c479d6ba366746b04201fb07bfc2ffa26d5d34df913a5304"
+    },
+    "original-4096": {
+      "cue": false,
+      "reply_tokens": 4096,
+      "case_order": [
+        "js_pool",
+        "inventory_fix"
+      ],
+      "requests_sha256": "60a0ba75821bc3eb9a3694c0c96827b71451c082f84cf687753a949b602411e3"
+    },
+    "source-only-4096": {
+      "cue": true,
+      "reply_tokens": 4096,
+      "case_order": [
+        "inventory_fix",
+        "js_pool"
+      ],
+      "requests_sha256": "913cad26074fbb6d58bb5717322b6c5dc517ba456859e6ef7105a30d47f1f300"
+    }
+  },
+  "native_requests": 0
+}
