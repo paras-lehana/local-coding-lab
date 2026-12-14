@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · qualify the Windows HotRod path through source and shard checks.**
+The engine’s CUDA configuration passed for `sm_86`, a production
+CUDA object compiled, and the compiled header reader verified the
+installed Qwen4 split. The native pack and coding comparison still
+require disk space and engine admission. The task ranks below retain
+their measured results. [Exact HotRod check](../../../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md)
+
 **14 December · restore the disk gate for the live LFM3 queue.**
 The scoped removal of exact published preview copies restored
 **12.65 GiB** free. The HotRod pack still needs

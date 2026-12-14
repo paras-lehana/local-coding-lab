@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · build a HotRod CUDA kernel and verify the installed split.**
+The pinned HotRod branch configured for `sm_86` and compiled its
+production Gated DeltaNet CUDA object. The native Windows reader and
+split witness passed the installed Q4 architecture and all **882** tensor
+bounds. Swapped and missing shard controls both rejected. Finish the
+engine build and pack, then run the matched file-grounding and edit tests.
+[Windows build and split proof](../../../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md)
+
 **14 December · compare exact HotRod tokenizer exports.**
 The installed and publisher inputs exported four byte-identical tokenizer
 files and separate chat templates. All nine token fixtures and six

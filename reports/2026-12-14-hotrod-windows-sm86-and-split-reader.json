@@ -1,0 +1,144 @@
+{
+  "schema": "hotrod-windows-build-and-split-proof-v1",
+  "source": {
+    "commit": "e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+    "tree_sha": "5fc9761155aa6b1b8d8a504a106170668b37d2dd",
+    "source_archive_url": "https://codeload.github.com/sangharshadhyeta/Strata-HotRod/tar.gz/e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+    "verified_blob_count": 1715,
+    "retained_source_bytes": 25529937,
+    "bounded_archive_wire_bytes": 29915158,
+    "consumed_archive_wire_sha256": "6e2fac4f1c77b7d21036ec6d3f005737646e4b8514aaa69d1e12b849e2bfeb10",
+    "source_manifest_sha256": "a3b022272ccae39f80915209cbd46d1d9f16e7bef41161b48b0b7bf4e07df1ab",
+    "before_disk_bytes": 14949957632,
+    "after_disk_bytes": 14945808384,
+    "full_source_archive_retained": false,
+    "exact_blob_newline_recoveries": [
+      "tools/hip/build_windows.bat"
+    ]
+  },
+  "ggml_revision": "3cf03257f219afbe7334045ff7c6a06ac68c627d",
+  "build_graph": {
+    "cmake_generated_files_sha256": {
+      "CMakeCache.txt": "7da52d163d70cd97605d19354b95ae5cf15d7c1b0fa9fbbac84e21773769e84a",
+      "build.ninja": "521c14236acf095f58e54c397e9a08bcbbd0a9be4d0a512ab27da050091fadfe",
+      "compile_commands.json": "e9611619597b2684487bf60297f6eb5cef9c2db90d22cff74c482f45e4b103cf"
+    },
+    "toolchain": {
+      "cuda": "13.5.37",
+      "msvc": "19.50.35725.0",
+      "ninja_arch": "86-real"
+    },
+    "cuda_compile_command_count": 93,
+    "total_compile_command_count": 255,
+    "native_engine_remaining_ninja_steps": 166,
+    "native_engine_linked": false
+  },
+  "stages": {
+    "configure": {
+      "receipt_sha256": "5195bbe8f8b956360f985562da5ffb8e7c31729b6fdb16b6939f4f842a7d5102",
+      "process_log_sha256": "79d069bbc8b8a8e5b558b4ce33e33bc600e17bf403e02e5f32d491e256b10ed8",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 35.65600000001723,
+      "peak_job_commit_bytes": 597831680,
+      "samples": 68,
+      "minima": {
+        "ram_available_bytes": 3226656768,
+        "commit_available_bytes": 13743947776,
+        "disk_free_bytes": 14922379264
+      }
+    },
+    "object": {
+      "receipt_sha256": "8c80599dafd0ed6a9492b71ada85775ba4c9c6528f97acd7225f6fb5b0a5509c",
+      "process_log_sha256": "a87ff0feabd5a88a05ae8d8415a94b2307d0160d74c9a54a2473b3199232ce44",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 8.03100000001723,
+      "peak_job_commit_bytes": 222588928,
+      "samples": 16,
+      "minima": {
+        "ram_available_bytes": 3276627968,
+        "commit_available_bytes": 14276988928,
+        "disk_free_bytes": 14920642560
+      },
+      "object": {
+        "target": "CMakeFiles/strata_kernels.dir/src/kernels/cuda/native_gdn.cu.obj",
+        "bytes": 50762,
+        "sha256": "d8f78f6faf69734eb9740c184a2d6d207757e3b6c7f354eb5a29c5a943bef8d4"
+      }
+    },
+    "gguf-reader": {
+      "receipt_sha256": "417233f27abb1210abe1e6c9dc847a167537a77f3788c59be8bf10d0139d7f42",
+      "process_log_sha256": "3cd685fad16df6ec564c6cb066594962aed2e197671d96083f2e8c2e710ab4df",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 6.9060000000172295,
+      "peak_job_commit_bytes": 268300288,
+      "samples": 14,
+      "minima": {
+        "ram_available_bytes": 3374014464,
+        "commit_available_bytes": 13954924544,
+        "disk_free_bytes": 14927306752
+      },
+      "reader": {
+        "target": "strata-gguf",
+        "bytes": 72704,
+        "sha256": "ac0133e713dd04fad4cd9b3a9d7bebaea13fe590ac3b1031d3daea58abd2f249"
+      }
+    },
+    "split-proof": {
+      "receipt_sha256": "e4c9cb7fae2e437786b16cad59ba104825b14e38aaa8b2fd17e068123642a6bd",
+      "process_log_sha256": "76503419d315444d103f9a9c695b2d8bc1c53d1bc899ca5c4ce2bee0c1bbafeb",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 7.547000000020489,
+      "peak_job_commit_bytes": 187662336,
+      "samples": 15,
+      "minima": {
+        "ram_available_bytes": 3596607488,
+        "commit_available_bytes": 14245859328,
+        "disk_free_bytes": 14923190272
+      },
+      "source_sha256": "6534e520e4f7684477c21271f0d74e054d417f854450396853316704b23e3e1d",
+      "component_sha256": "27356c2f445735b0f8b75b908d585f16e700ce182c4db0e7bbec8ce558109777",
+      "witness_sha256": "d9a224c3ea23af257f8e30d782177ee323ee05181adb6441c6ddb7a7ebb03b56"
+    }
+  },
+  "split_controls": {
+    "installed_shard_tensor_counts": [
+      0,
+      118,
+      764
+    ],
+    "all_in_bounds": 882,
+    "packed_ple_lookup_source_shard": 2,
+    "ple_payload_bytes": 11520258048,
+    "architecture_guard_pass": true,
+    "swapped_rejected_at_split_metadata": true,
+    "missing_rejected_at_split_metadata": true
+  },
+  "ram": {
+    "lfm3_preloading_pid": 62792,
+    "ownership_release_sha256": "1c2068b7d18028fb6a2b8fde34bca437a45db968043d9775e89e65c0ae87c37f",
+    "latest_sample_utc_epoch": 1797220379.7187345,
+    "available_gib": 3.3236961364746094,
+    "required_gib": 5.25,
+    "admissible": false,
+    "observed_samples": 459,
+    "admitted_samples": 0,
+    "peak_available_gib": 4.105327606201172
+  },
+  "disk": {
+    "reserve_bytes": 13421772800,
+    "linked_recovery_sha256": "77cd10c75e3b0cdbc67c94dad7a670474fda6d27bf52ea0961b663ed198baf2b",
+    "linked_records": 3,
+    "linked_aliases": 7,
+    "linked_records_reclaimed_allocation_bytes": 287723008,
+    "free_bytes_at_linked_observer_close": 14480666624,
+    "free_bytes_at_report": 14925996032,
+    "pack_target_with_side_files_bytes": 15033630780,
+    "pack_gap_bytes": 107634748
+  },
+  "native_model_requests": 0,
+  "new_model_checkpoints": 0
+}

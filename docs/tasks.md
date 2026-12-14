@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify the HotRod Windows build and split reader.**
+All **93** generated CUDA commands target the RTX 3080’s `sm_86`.
+The production Gated DeltaNet object compiled and the upstream GGUF
+reader linked. The split witness passed the architecture and all **882**
+tensor bounds checks. It rejected swapped and missing shards. The
+engine build and pack remain open. The post-recovery disk snapshot was
+**102.65 MiB** below the pack threshold. LFM3 still owned prelaunch.
+[Build, exact shard checks and remaining gates](../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md)
+
 **14 December · prove the tokenizer and extend the idle disk recovery.**
 HotRod's tokenizer produced matching IDs for **nine** controls and
 prompt bytes for **six** rendered histories. Four assistant generation

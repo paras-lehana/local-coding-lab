@@ -1,5 +1,54 @@
 # Prompt log — Local Coding Lab
 
+**14 December · advance the HotRod build while LFM3 waits for RAM.**
+Check the exact pinned Windows CUDA configuration and installed Qwen4
+split using the available disk and memory headroom.
+
+#### A. Business summary
+
+The HotRod branch can compile for the RTX 3080 and its Windows reader
+accepts our installed Qwen4 model’s shard layout. Serving and benchmark
+results still depend on the engine build and weight pack.
+
+#### B. Technical summary
+
+Verified **1,715** source blobs and configured with MSVC and CUDA 13.5.
+Built the CUDA Gated DeltaNet object and CPU GGUF reader. The separate
+split witness checked **882** tensor bounds across three shards.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Pin Windows inputs and configure | Done | Exact source and `sm_86` Ninja graph |
+| Compile CUDA source and validate Qwen4 split | Done | One production CUDA object, reader and two rejection controls |
+| Full build, weights and matched live coding | Pending | 166 build steps, pack space and native admission |
+
+#### D. Additional findings
+
+The PLE table is in the second installed shard, while the first shard
+supplies metadata with no tensors. Volume free space recovered further
+after the three linked CUDA library operations closed.
+
+#### E. Pending items
+
+Complete the engine build, recheck pack space and run the frozen greeting,
+linked source and saved edit with drafting and expert substitution disabled.
+
+#### F. Suggestions
+
+Check native prompt bytes and draft counters before varying runtime settings.
+
+#### G. Manager Copy Block
+
+```text
+HotRod configured and compiled a production CUDA object for the RTX 3080.
+Its Windows reader verified the Qwen4 Q4 split and rejected bad ordering.
+The engine build, pack and live comparison are pending.
+```
+
+[Exact Windows evidence](../reports/2026-12-14-hotrod-windows-sm86-and-split-reader.md)
+
 **14 December · continue HotRod packaging after restoring the ordinary reserve.**
 Export the two pinned tokenizers and check the effect of the chat
 template difference while the exact linked-file storage stages resume.
