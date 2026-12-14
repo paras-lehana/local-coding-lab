@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · register the compact Qwen3 Indic run after the early
+LFM3 Q6 deferral.** All eight requests fit the existing 2K CPU-only
+profile. The worker deferred before loading after two eligible samples.
+The retry keeps the 4.25 GiB load floor and logs individual checks. The
+one-time owned-observer trim made no changes.
+[Exact preflight and pending native scope](../reports/2026-12-14-qwen3-q8-indic-native-token-preflight.md)
+
 **14 December · close the HotRod tool-history frontend comparison.**
 The matched `none` primer preserved 1,000 shared tokens. All eight
 final-answer packets forwarded the six archived file bodies, and the

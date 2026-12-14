@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**14 December · seek a smaller native run within the measured RAM window.**
+The owner asked to continue through other combinations and safely release
+memory where useful. Qwen3 Q8's eight frozen Indic inputs fit the verified
+2K template. The weighted trial retained its RAM entry floor. The trim
+band never opened and no apps were closed.
+[Observed token budget and admission](../reports/2026-12-14-qwen3-q8-indic-native-token-preflight.md)
+
 **14 December · verify HotRod's six-file history before comparing cache.**
 Every exact archived file body reached the frontend. The automatic and
 final-only tool choices changed the tool catalog and the shared prefix.
