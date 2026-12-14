@@ -1,0 +1,273 @@
+{
+  "schema": "local-coding-lab-hotrod-working-set-and-lfm3-dispatch-v1",
+  "compiler_trials": {
+    "engine-resident-320": {
+      "receipt_sha256": "48b5d3e1c94ebef9e630c31a7561ac395577968391f157b7d209431a050bb7a6",
+      "pre_resume_error": {
+        "type": "OSError",
+        "winerror": null,
+        "errno": 1314
+      },
+      "resumed": false,
+      "status": "failed",
+      "stop": null,
+      "seconds": 0.014999999955762178,
+      "minimum_available_ram_bytes": null,
+      "peak_process_resident_bytes": 0,
+      "process_limits": []
+    },
+    "engine-resident-320-own-token": {
+      "receipt_sha256": "b6986ce4e074377a8b310845e2f8a2f44ea3be00236cd28627436b5c54ad0e1b",
+      "pre_resume_error": {
+        "type": "OSError",
+        "winerror": null,
+        "errno": 1314
+      },
+      "resumed": false,
+      "status": "failed",
+      "stop": null,
+      "seconds": 0.0,
+      "minimum_available_ram_bytes": null,
+      "peak_process_resident_bytes": 0,
+      "process_limits": []
+    },
+    "engine-resident-320-per-process": {
+      "receipt_sha256": "90d2a5c9fcf8d4fec7570dab1274d5068eb40c451f30c451eff7cc06ff7da5ad",
+      "pre_resume_error": null,
+      "resumed": true,
+      "status": "observer-stop",
+      "stop": "available-ram",
+      "seconds": 113.15599999995902,
+      "minimum_available_ram_bytes": 3069964288,
+      "peak_process_resident_bytes": 335532032,
+      "process_limits": [
+        [
+          "cicc.exe",
+          335544320,
+          6
+        ],
+        [
+          "cl.exe",
+          335544320,
+          6
+        ],
+        [
+          "cl.exe",
+          335544320,
+          6
+        ],
+        [
+          "cudafe++.exe",
+          335544320,
+          6
+        ],
+        [
+          "nvcc.exe",
+          335544320,
+          6
+        ],
+        [
+          "ptxas.exe",
+          335544320,
+          6
+        ]
+      ]
+    },
+    "engine-resident-ptxas-128": {
+      "receipt_sha256": "f128047928d725d93abd0af89eae9d6f8236a6d3a2f664e9296f9322c54d3583",
+      "pre_resume_error": null,
+      "resumed": true,
+      "status": "observer-stop",
+      "stop": "available-ram",
+      "seconds": 30.42200000002049,
+      "minimum_available_ram_bytes": 2574491648,
+      "peak_process_resident_bytes": 335503360,
+      "process_limits": [
+        [
+          "cicc.exe",
+          335544320,
+          6
+        ],
+        [
+          "cl.exe",
+          335544320,
+          6
+        ],
+        [
+          "cl.exe",
+          335544320,
+          6
+        ],
+        [
+          "cl.exe",
+          335544320,
+          6
+        ],
+        [
+          "cudafe++.exe",
+          335544320,
+          6
+        ],
+        [
+          "nvcc.exe",
+          335544320,
+          6
+        ]
+      ]
+    }
+  },
+  "separate_assembly": {
+    "receipt_sha256": "a86f12fb043229dfe975717f0a6c5fdc2bacfa8958a5152e952291d9fb919244",
+    "device_object": {
+      "bytes": 9771632,
+      "sha256": "1c50a653793201619ea2e054e43d6e021563f8cbb1af6cacb38c435325253dcf",
+      "cuda_elf_machine": 190,
+      "elf_cuda_flags": 100685316
+    },
+    "input_ptx_sha256": "286e986a97a8210567081d5339957142fa05d1727d7aed47eec82f949b842a48",
+    "assembler_flags": [
+      "-arch=sm_86",
+      "-m64"
+    ],
+    "max_requested_working_set_bytes": 134217728,
+    "sampled_peak_working_set_bytes": 134221824,
+    "peak_job_commit_bytes": 709558272,
+    "minimum_ram_bytes": 4140097536,
+    "seconds": 41.10899999999674
+  },
+  "isolated_host_replay_staged": {
+    "receipt_sha256": "8ea5519e9e71abe829c6dcee2d674639e2af99e59f3ed37c0636cdd9f65f50d7",
+    "hashes": {
+      "device_sha256": "1c50a653793201619ea2e054e43d6e021563f8cbb1af6cacb38c435325253dcf",
+      "driver_dry_run_sha256": "5de10ed0c5f879fbbe52e192dbd4990d7c1ce69c9fdf068697b25bccbc115285",
+      "host_stub_files": {
+        "tmpxft_00016f04_00000000-7_native_mmvq.cudafe1.cpp": "f3a7bff5d5fbbf9053ef0aba1537e51de591300a71936e20abc08c4a25dbab4a",
+        "tmpxft_00016f04_00000000-7_native_mmvq.cudafe1.stub.c": "43d904a3e6ed3d2ad2381dedd0cafdfbef4095b9b8781a41d3f68b247294cff5"
+      },
+      "replay_wrapper_sha256": "961731e3d795fefb199dc02fffd6a43b5c1402f031e04fe412104d3c018dc983",
+      "expected_sm": "sm_86",
+      "isolated_output": "native_mmvq.cu.obj",
+      "compiler_launched": false,
+      "ninja_graph_changed": false
+    },
+    "native_build_graph_steps_remaining": 100
+  },
+  "lfm3_natural_arm": {
+    "exact_request_sha256": "6313a75afa852b142729c5612543fbfcacfd4fadda95373fd948d61e6f85c72f",
+    "queue_alive": true,
+    "terminal_job_receipt_at_record": true,
+    "finish_reason_if_recorded": "length",
+    "engine_pids_if_live": [],
+    "two_admitted_ram_gib": [
+      5.705951690673828,
+      5.724967956542969
+    ],
+    "native_request_written": true,
+    "result": {
+      "response_sha256": "feece26a345817611071aa1f131e99b4bb275c782a31c3c3be9364c164e211ce",
+      "prior_response_sha256": "cad9a99060624add5dfcaab2e49ad78524b5ca936f1c449a9676c2559459f63d",
+      "native_closure_sha256": "cd52910563b4564f1c957e78deac4d693599b97fb5d06f3af4e590190fd2b5c5",
+      "visible_sha256": "335072641a6f6e52c4421d7df3f78583bdea00f1c1f956b72af00811325e83f4",
+      "matched_prior_visible_text": true,
+      "original_final_grade": null,
+      "usage": {
+        "completion_tokens": 3072,
+        "prompt_tokens": 245,
+        "total_tokens": 3317,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "benchmark": {
+        "wall_seconds": 273.2029999999795,
+        "finish_reason": "length",
+        "first_event_seconds": 4.172000000020489,
+        "first_content_seconds": 4.172000000020489,
+        "error": null
+      },
+      "prior_benchmark": {
+        "wall_seconds": 257.875,
+        "finish_reason": "length",
+        "first_event_seconds": 4.0,
+        "first_content_seconds": 4.0,
+        "error": null
+      },
+      "generic_admission_started": true
+    }
+  },
+  "generic_arm_owned_observer_trim": {
+    "receipt_sha256": "e7fd078800ea5b1c4678f2e024a3d4d6198daecb7989532199dd1dde19362add",
+    "owner_ticket_sha256": "dd74fc6e795c682f162688a931dad51c469267b6ae11a9a1772d00ea2479d39e",
+    "before": {
+      "host_available_bytes": 5585555456,
+      "observer_resident_bytes": 52568064,
+      "observer_private_commit_bytes": 46288896
+    },
+    "after": [
+      {
+        "elapsed_seconds": 0.0,
+        "host_available_bytes": 5587558400,
+        "observer_resident_bytes": 0,
+        "observer_private_commit_bytes": 46288896
+      },
+      {
+        "elapsed_seconds": 0.25,
+        "host_available_bytes": 5617946624,
+        "observer_resident_bytes": 0,
+        "observer_private_commit_bytes": 46288896
+      },
+      {
+        "elapsed_seconds": 1.0,
+        "host_available_bytes": 5587820544,
+        "observer_resident_bytes": 0,
+        "observer_private_commit_bytes": 46288896
+      },
+      {
+        "elapsed_seconds": 3.0,
+        "host_available_bytes": 5605654528,
+        "observer_resident_bytes": 12288,
+        "observer_private_commit_bytes": 46288896
+      },
+      {
+        "elapsed_seconds": 12.0,
+        "host_available_bytes": 5568294912,
+        "observer_resident_bytes": 6336512,
+        "observer_private_commit_bytes": 46288896
+      }
+    ],
+    "native_admission_sample_before": {
+      "time": 1797223968.8358057,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 5.193126678466797,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 13.44888687133789,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5891.0,
+      "gpu_c": 31.38,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "disk_free_bytes": 14671745024,
+      "admissible": false
+    },
+    "native_admission_sample_after": {
+      "time": 1797223980.9006479,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 5.219738006591797,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 13.495525360107422,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 5899.0,
+      "gpu_c": 31.41,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "disk_free_bytes": 14671745024,
+      "admissible": false
+    },
+    "target": 5637144576,
+    "closed_processes": 0,
+    "still_prelaunch": true
+  },
+  "hotrod_inference_requests": 0
+}

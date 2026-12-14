@@ -1,5 +1,55 @@
 # Prompt log — Local Coding Lab
 
+**14 December · limit compiler residency and verify the LFM3 launch.**
+Test safe RAM limits on owned compiler processes and follow the next
+model when it reaches admission.
+
+#### A. Business summary
+
+The retained HotRod device code assembled under a small resident limit.
+The first LFM3 invoice-format replay reproduced the archived output limit.
+
+#### B. Technical summary
+
+Two Job-wide settings returned Windows error 1314. The per-process
+setting worked. Saved PTX assembled at a **128 MiB** working-set cap,
+and the original compiler graph still has **100** steps.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| HotRod CUDA device stage | Done for the retained object | CUDA ELF and exact SHA-256 |
+| Full HotRod engine | Pending | Native host object and link are outstanding |
+| LFM3 natural invoice | Output-limited | Same visible bytes after 3,072 output tokens |
+
+#### D. Additional findings
+
+The standalone assembler’s peak Job commit was **676.69 MiB** while
+Windows reported and enforced the narrower resident limit.
+Trimming the waiting LFM3 observer yielded a short system RAM increase
+and left the next admission sample below its threshold.
+
+#### E. Pending items
+
+Collect the two structured invoice arms and grade any complete outputs.
+Resume the HotRod host-object work after native inference closes.
+
+#### F. Suggestions
+
+Use the exact device image and frozen host stubs for the next
+compiler-stage verification.
+
+#### G. Manager Copy Block
+
+```text
+The compiler preserved stage artifacts through the RAM watchdog.
+An owned 128 MiB assembler run completed.
+LFM3's natural replay reproduced its output limit. Generic JSON is next.
+```
+
+[Compiler and admission evidence](../reports/2026-12-14-hotrod-compiler-working-set-and-lfm3-dispatch.md)
+
 **14 December · use already-installed GGUF ranges in the HotRod pack.**
 Recover disk space, resume the compiler in a stable window, and build
 the smaller pack from the verified shards.

@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**14 December · replay the QAD natural invoice arm.**
+The original **245-token** request ran in the owned 8K CPU slot.
+The reply matched the archived visible text byte for byte and reached
+the **3,072-token** limit in **273.20 s**. The generic JSON arm advanced
+to admission, ahead of the typed two-file arm.
+[Native outcome and queue evidence](../../../reports/2026-12-14-hotrod-compiler-working-set-and-lfm3-dispatch.md#lfm3-execution)
+
 **14 December · register one Q6 file-grounding case at 1 GiB resident.**
 The separate observer waits for **5.0 to under 6.0 GiB** available RAM.
 It keeps one owned Job, the same six-file opening and the standard

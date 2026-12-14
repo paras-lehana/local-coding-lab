@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · assemble retained HotRod PTX and dispatch LFM3.**
+The separately owned assembler produced the device image at a
+**128 MiB** working-set limit. Two full single-object attempts yielded
+to the RAM watchdog. LFM3’s natural invoice arm reproduced its earlier
+byte stream and reached its **3,072-token** cap. The generic JSON arm
+began sampling for admission. A trim of the idle lab observer reduced
+its working set and left the arm below its RAM floor.
+[Compiler trials and native outcome](../reports/2026-12-14-hotrod-compiler-working-set-and-lfm3-dispatch.md)
+
 **14 December · build and independently verify the smaller HotRod pack.**
 The actual pack used **370.72 MiB** for dense data and linked two existing
 GGUFs for **506** raw spans. Every stored payload matched the standard

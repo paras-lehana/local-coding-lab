@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · assemble the retained CUDA code and replay the LFM3 invoice.**
+The bounded HotRod assembler produced the exact device image. LFM3
+reproduced the archived length-limited invoice response, and the
+generic JSON arm entered admission.
+[Compiler and native invoice evidence](../../../reports/2026-12-14-hotrod-compiler-working-set-and-lfm3-dispatch.md)
+
 **14 December · materialize the compact HotRod pack.**
 The direct GGUF pack uses **370.72 MiB** of new dense data, and its
 stored payloads matched the pinned packer byte for byte.
