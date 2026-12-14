@@ -1,0 +1,44 @@
+{
+  "schema": "local-coding-lab-hotrod-delay-load-startup-v1",
+  "ordinary_startup": {
+    "receipt_sha256": "ca139e51337073f579270ca4b0d30fb58ad7d6ec0bf37bca1a716533ec08d217",
+    "status": "0xC000012D",
+    "normal_cuda_import": "cublas64_13.dll",
+    "job_cap_bytes": 402653184
+  },
+  "delayed_link": {
+    "plan_sha256": "8034252dfa8d1182d14f3f72e9b00af27bc17c077df08ed384a25ac138f19c98",
+    "receipt_sha256": "43390592f255330d26eaea29613b46019c0c872a6f122d683fc9a2cb6be114a2",
+    "executable": {
+      "machine": 34404,
+      "sections": 8,
+      "bytes": 67415040,
+      "sha256": "f936f68a440bc41738eb6e1c69ff1476a3a87638d16bf62de78a4855f65b5684"
+    },
+    "elapsed_seconds": 6.328000000037719,
+    "delay_imports": [
+      "cublas64_13.dll"
+    ],
+    "peak_commit_bytes": 463597568
+  },
+  "delayed_metadata": {
+    "receipt_sha256": "cf7c29c6be1901e6c2cd4d731bffebfac8d83cf2e4c3297e0656f7021b51a105",
+    "outputs": [
+      "strata 0.1.45",
+      "qwen4exp qwen35moe"
+    ],
+    "elapsed_seconds": 0.28100000001722947,
+    "peak_commit_bytes": 16420864
+  },
+  "first_native_fixture": {
+    "plan_sha256": "b88aad4de572b85db913c3e7f8048ae082c89a6ec36b3f403722fb7b73acb500",
+    "tokens": 28,
+    "rendered_prompt_sha256": "071bc3142d736cf6130a7ac1148a792af92fc417ac313ee9ae33addd725a8746",
+    "token_file_sha256": "ecd0f8bfee643a0f505e2677aac1e81e96aa6d40ab623f0454fa9f1bb49575a8",
+    "expected_final": "READY"
+  },
+  "lfm3_available_gib": 3.595722198486328,
+  "lfm3_required_gib": 5.25,
+  "lfm3_dispatched": false,
+  "native_model_requests": 0
+}

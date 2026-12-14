@@ -2,8 +2,8 @@
 
 **14 December · verify a portable compiler for HotRod's final host source.**
 The Windows-target object, mixed ABI witness and final executable link
-passed. The first startup-only check reached a Windows commit error.
-The changed-cap startup and native model request are still open.
+passed. The delay-load executable returned its version and family list.
+The first Qwen4 literal is frozen for the next native admission.
 The current model ranks still use the completed inference tests below.
 [Portable compiler results](../../../reports/2026-12-14-hotrod-clang-expert-control.md)
 

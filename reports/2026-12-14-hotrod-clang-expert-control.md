@@ -42,12 +42,18 @@ The first metadata-only launch exited with `0xC000012D` under a
 The PE imports `cublas64_13.dll`, which in turn imports the pinned
 **499,102,832-byte** `cublasLt64_13.dll`. This identifies a large loader
 dependency. The trace establishes a commit refusal and leaves the specific
-limit unresolved. A second scope uses an **896 MiB** cap and waits for
-enough system headroom. There is also a verified one-link dry run for a
-separate executable that delays cuBLAS until the first call. It uses the
-same compiled objects and leaves the first executable available for
-comparison. [Windows commitment-limit status](https://learn.microsoft.com/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55) · [MSVC delay-load linking](https://learn.microsoft.com/en-us/cpp/build/reference/linker-support-for-delay-loaded-dlls)
+limit unresolved. The **896 MiB** retry window expired before launch.
+[Windows commitment-limit status](https://learn.microsoft.com/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55)
 
-LFM3 still has launch priority. Its sample at the archive checkpoint
-was **3.27 GiB** available RAM against **5.25 GiB** required. Model
-quality and engine performance still require matched native results.
+A separate executable linked the same compiled objects and moved cuBLAS
+to its PE delay-load table. It returned `strata 0.1.45` and
+`qwen4exp qwen35moe` under the original **384 MiB** Job cap. Both flags
+finished in **0.281 s** with **15.66 MiB** peak Job commit. The original
+executable retains its recorded hash for comparison. [MSVC delay-load linking](https://learn.microsoft.com/en-us/cpp/build/reference/linker-support-for-delay-loaded-dlls) · [Verified startup and frozen prompt](2026-12-14-hotrod-windows-startup-delay-load.json)
+
+The first Qwen4 diagnostic has a frozen **28-token** chat prompt rendered
+from the installed pack and an expected literal `READY`. Its plan holds
+the direct GGUF layout, one GPU, **2,048** context positions, greedy
+decoding and drafting off. The model load requires its own GPU and
+memory qualification after the LFM3 queue. The latest LFM3 snapshot had
+**3.60 GiB** available RAM against **5.25 GiB** required.

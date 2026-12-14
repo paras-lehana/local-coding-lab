@@ -7,8 +7,8 @@ the final object and link before assigning any native HotRod evidence.
 #### A. Business summary
 
 The last HotRod source compiled successfully using a portable compiler.
-Its exact object is in the linked Windows static library, and the
-Windows executable has linked. Startup and model evaluation remain open.
+The Windows executable linked, and the delay-load build now passes
+startup. The first model request is prepared for a separate admission.
 
 #### B. Technical summary
 
@@ -17,13 +17,15 @@ Its mixed-compiler ABI witness passed after correcting the probe's
 launch path. The Job closed with **403.57 MiB** peak commit. Three
 static library links then passed with **91.56 MiB** peak Job commit.
 The **512 MiB** executable link produced a verified Windows PE.
+Delaying the cuBLAS import let the original **384 MiB** metadata Job
+return both expected outputs in **0.281 s**.
 
 #### C. Pointer status
 
 | Pointer | Status | Evidence |
 |---|---|---|
 | Release idle lab resources safely | Done for this checkpoint | Closed the idle lab MSVC observer before admission |
-| Complete the HotRod comparison | Partial | Verified executable. First metadata launch reached a Windows commit error. |
+| Complete the HotRod comparison | Partial | Verified executable and exact startup output. First native input is sealed. |
 | Advance LFM3 invoice formats | Partial | Waiting for the native RAM gate |
 
 #### D. Additional findings
@@ -33,8 +35,8 @@ original and CUDA-replay manifests retain their hashes.
 
 #### E. Pending items
 
-Verify the executable's startup in the changed-cap scope. Run the
-matched model comparison after native admission.
+Run the frozen literal when the HotRod candidate passes fresh native
+admission. Compare the full instruction workflow after that witness.
 
 #### F. Suggestions
 
@@ -44,12 +46,13 @@ Q4 shards and synthetic instruction fixture for the first native run.
 #### G. Manager Copy Block
 
 ```text
-The portable compiler resolved the last missing HotRod object and the
-Windows executable linked. Startup verification and the next LFM3 run
-are queued under the existing memory limits.
+The portable compiler resolved the last missing HotRod object. The
+Windows executable now starts. The first model input is ready for an
+eligible native run, with the next LFM3 test first in line.
 ```
 
 [Exact compiler and link receipts](../reports/2026-12-14-hotrod-clang-expert-control.md)
+· [Verified startup and first native prompt](../reports/2026-12-14-hotrod-windows-startup-delay-load.json)
 
 **14 December · finish the retained CUDA object and advance the live queue.**
 Continue the model plan with available RAM and preserve every actual

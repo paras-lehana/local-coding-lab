@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · pass HotRod's Windows startup and freeze the first native input.**
+The delayed-cuBLAS executable printed its exact version and supported
+families. The Job closed in **0.281 s**. Prepared the 28-token
+literal diagnostic against the existing pack. Actual inference still
+requires fresh native admission after LFM3.
+[Startup evidence and token pins](../reports/2026-12-14-hotrod-windows-startup-delay-load.json)
+
 **14 December · compile the remaining HotRod host source with Clang.**
 The portable Windows-target driver compiled the exact source in an owned
 Job. The mixed-compiler ABI witness passed. The bounded Jobs linked all
