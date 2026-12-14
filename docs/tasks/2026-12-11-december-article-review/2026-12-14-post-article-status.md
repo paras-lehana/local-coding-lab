@@ -1,0 +1,102 @@
+# December article review and running comparison
+
+14 December 2026, 21:37 IST. The approach fixes the model, artifact, runtime,
+input bytes and deadline before trying a setting. It checks what the model
+actually received, whether it returned complete code, and what the saved
+code does. Extended diagnostics keep their own deadlines. A vocabulary or
+engine compatibility check establishes readiness for a specific step.
+Quality ranks use actual replies or saved edits. The current ledger contains
+**58 trained checkpoints with native replies, 2,404 sealed attempts and 1,904
+configurations**. All 58 expanded checklists have remaining cases.
+[Methodology](../../methodology.md) · [Coverage](../../experiment-matrix.md)
+
+## Eleven articles reviewed
+
+| Article | What it says | Decision for the 3080 |
+|---|---|---|
+| Can Your Mac Run Qwen4? | App choice changes lookup residency and responsiveness. The MoE was faster than dense 27B in this Mac comparison. | Track lookup I/O, trunk residency and KV separately in native Windows. The Mac measurements supply hypotheses for the matched lookup tests. |
+| Qwen4 Hands-On | The author used 64K, one slot and q8 KV on AMD and built a Canvas game. | Use the frozen Canvas fixture with real keyboard, state and reset tests. Keep MTP a separate arm because the shown command omitted it. |
+| Qwen4 Is Finally Open | Low-effort Qwen4 finished 24/24 short Python runs, even though raw decode was slower than Qwen3.6. The thinking-off case used a smaller output cap. | Match cap, slot and source delivery. Count correct complete replies and validated edits at off, low, high and xhigh. |
+| Qwen4 vs Inkling | Quiz accuracy came out close. Inkling used more reasoning and hit 47 caps. Different worker counts and corrected grading affected the comparison. | Test both in one slot against the same case limits. Grade actual code and failed-read recovery. Compare Strata snapshots separately if the reported failure reproduces. |
+| 3B Active, 57B Inside | Qwen4 combines a 35B trunk, about 3B active, with a 20B lookup and 2B draft head. The article cites vendor benchmarks and next-token agreement. | Judge Q4/Q5/Q6 with a fixed lookup. The 1,048,576-token architectural window leaves actual retention and memory local questions. [Official architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B#model-overview) |
+| Will Qwen 435B Run on Your PC? | The body identifies Qwen4-35B-A3B and emphasizes input prefill. The 94:1 ratio uses a single external workload with cached input. | We already tested this exact model family. The release list identifies no separate 435B download. Test logical and physical batch size separately and record fresh, cached and total input. [Official releases](https://github.com/QwenLM/Qwen4#news) |
+| Your Local AI Is Thinking Too Much | A Flash-Next loop adapter reduced reasoning tokens by 34% in its reported test and shortened total runtime by 2.1%. Extra passes cost per-token work and more KV. | Screen stock medium against xhigh first. Add a separate two-pass overlay at fixed quant and draft-off settings. Score time to correct code, including output-limit failures. [Adapter report](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/blob/c707de020992f96d20171addb696cf5a1b5938a2/README.md) |
+| Ollama Is Good, But This Local AI Alternative Is Faster | Strata caches MoE experts across VRAM, RAM and disk and can serve coding clients. The setup demo gives no matched Ollama timing. | Pin the actual loaded packages. Compare cold start, warm repeat, changed-file follow-up, restart, and source-grounded saved code. Keep different packings labeled. |
+| Best Local LLMs in December | The guide lists LFM3, Gemma, Bolt, GPT-OSS, Inkling and larger Nemotron variants by footprint. | Keep LFM3 and Bolt E4B as compact controls with actual replies. Nemotron Lightning 30B has a verified tokenizer route and still needs weighted disk and load admission. |
+| Tandem.cpp vs Official llama.cpp | Tandem can split uncached expert work between CPU and GPU. Its advantage varies with RAM, disk, and workload. | Match Windows stock and Tandem at the same GGUF and add the new release as a separate arm. Measure a Linux SSD run separately. |
+| Two 26B-Plus Models Under 6 GB | Bonsai packs the same trained ternary weights in multiple formats. The original tiny Inkling case had little agent evidence. | Compare compatible Bonsai runtimes and ordinary Inkling Q4 against the updated 5.4 GB pack. Prioritize tool-error recovery, exact Hindi paths and saved code before a training experiment. |
+
+[Longer reviews and evidence by article](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
+
+## Measured leaders
+
+| Task | Result and limit |
+|---|---|
+| 1. Instruction-heavy work and actual saved edit | **Qwen4-35B-A3B Q4_K_M high/512.** Six files, 9/9 facts, 8/8 grounded citations, 832.02 s. A separate live Continue save passed 6/6 groups in 19m 03s. Changed-rule reread and Copilot save are still open. |
+| 2. Faster grounded answers | **Qwen3.5 9B Q4, thinking off.** 9/9 facts, 7/8 citations in 346.11 s. It cited the wrong source for the cache-deletion rule. |
+| 3. Compact coding | **Bonsai 2.5 27B PTQ1_0.** 8/9 facts, 7/8 citations and 34/34 frozen TTL/LRU checks on the unchanged inner code. The raw response was fenced, a Hindi path was altered, and a separate NaN case failed. |
+| Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS.** 11/12 tasks and 374 passing checks. One reached its output limit. Separate Flint releases have their own results. |
+| Strict SQLite delivery | **GPT-OSS 20B MXFP4 medium.** 20/20 frozen and 5/5 held-out interval checks. |
+| Long two-turn history | **Qwen3.6 35B Q4 / 2 GiB expert cache.** Passed with 52,030 peak input tokens in 365.38 s. **Gemma 4 26B QAT** also passed at 52,231 in 631.56 s. |
+| Quick linked-file scan | **Bolt E4B Q4.** 7/9 facts, 6/8 citations in 98.66 s. Inventory and absent-file handling lost points. |
+| Warm bare greeting | **LFM3 1.7B Q4, thinking off.** Exact reply in 0.406 s. |
+
+Flash-Next is still a challenger. Two IQ3_XXS two-turn replays recovered
+6/6 facts. The longer 640-record request reused 51,481 tokens and ended
+without visible text. A matched changed-rule save could change its rank.
+[Detailed leaders](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+· [Exact history audit](../../../reports/2026-12-13-archived-long-history-verification.md)
+
+## Next eligible runs
+
+| Order | Work | Current state |
+|---|---|---|
+| 1 | Bolt 74B Q8 vision | Admission observed 362 samples at 21:33. RAM peak 4.89 GiB, floor 8.625 GiB, zero launches. The earliest two-hour close is 22:19 IST. |
+| 2 | LFM3 Q4 inventory and worker pool | Eight requests wait for the Bolt terminal receipt. The existing floor is 5.25 GiB. A separate LFM3 Q6 six-file trial needs a fresh admission review. |
+| 3 | HotRod Qwen4 lookup | Direct, mapped demand and mapped prefetch are registered after LFM3. Hold the expert path mapped, INT8 KV, one 2K slot and no drafting for the first comparison. Its first literal window closed without load. Current floors are 7 GiB available RAM and 7,000 MiB free VRAM. |
+| 4 | Qwen4 editor, long chat and precision | Run the changed-rule and two-file save at 16K, then matched 32K/64K/128K occupied history. Test high/512 and xhigh from independent sessions. Match fixed-table Q4/Q5/Q6 and try Swift after same-table native verification and artifact space. |
+| 5 | Tandem, Strata, Flash and compact alternatives | Apply the matched comparisons below. Preserve exact source delivery, timelines, final answers and code tests in the result rows. Rotate exact archived artifacts as each donor qualifies. |
+
+At 21:36, the OS measured **3.705 GiB available**, including **3.509 GiB** on
+the reusable standby lists, and about **13.07 GiB** available commit. Around
+21:33 the GPU had **6,986 MiB free** and E: had **12.55 GiB free** against
+the **12.50 GiB** reserve. Ollama returned zero loaded models. A targeted scan
+found no VS Code process using an `E:\llm` profile or extensions directory.
+The weighted queue was in prelaunch observation, with no scoped model
+resident to unload. Standby is already included in available RAM.
+[Serial cursor](2026-12-14-article-followup-and-resume.md)
+
+## Tandem and the small-model follow-ups
+
+Tandem v0.7.0 is pinned to `e3c76c5b21c74beb215fbae27c4e229fa22587e4`.
+The locally linked v0.6.0 remains an exact baseline with no weighted speed
+result yet. The new release describes frequency-based VRAM eviction, changes
+to prefill arena size, and a newer Qwen4 draft. Its claimed 8 GB results are
+publisher measurements. Keep the same GGUF, lookup, slot size, sampler,
+prompt bytes and GPU/RAM entry conditions for the draft-off experiments.
+[Linked baseline](../../../reports/2026-12-12-tandem-windows-fork-linked-and-passive-ram.json)
+· [Pinned release notes](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/CHANGELOG.md#v070-2026-12-14)
+
+| Step | Arms | Measure |
+|---|---|---|
+| Baseline | Current stock cache off/on, linked Tandem v0.6.0 and bounded v0.7.0 build with equivalent cache budgets | Cold load, greeting, 16K prefill, decode, disk reads and first visible answer. Use a single slot. |
+| Cache | v0.7.0 default vs explicit LRU, then arena trim default vs disabled with eviction fixed | Effective capacity, cache hits, transfer, host pressure and semantic results. Compare lending separately where supported. |
+| Draft | Same verified draft artifact at depth zero and one supported fixed depth, then compare draft versions if both are supported | Accepted versus attempted tokens, bytes, complete-code accuracy and total time. |
+| SSD | Windows mapped path, then Linux direct reads when independently qualified | Fresh first turn, warm follow-up and process restart with correct source delivery. |
+
+The Inkling publisher's current 5.4 GB text build is pinned at
+`c01757b7d4d203673df142b123dbe1869e7c63ec`. Its measurements report 150/164
+versus 160/164 for BF16 on high-effort HumanEval. It now documents CUDA,
+and the 6.014 GB package with vision costs more than the text weights.
+On this hardware the next comparison uses one text slot, drafting off,
+standard GGUF versus the exact custom runtime, and the same source task.
+Give long reasoning a declared extra-output comparison with its own timing.
+[Inkling publisher evaluation](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB#full-1206-item-held-out-evaluation-54-gb-lookatmyquant-v4-vs-previous-v5)
+
+For Bonsai, match PTQ1_0, PQ2_0 and Q2_0 on their documented runtimes. The
+packings store the same trained weights. Then isolate context, effort and
+the optional MTP head. Require repeatable instruction and saved-code
+failures before spending additional time on a fine-tune. A training arm
+would need a supported parent training checkpoint and disjoint examples and
+held-out tests. It would get its own line in the trained-model roster.
+[PrismML formats](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md#bonsai-25-formats)

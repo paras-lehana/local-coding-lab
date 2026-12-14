@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**14 December · reread the articles, update the plan and report the ranks.**
+The owner requested eleven article summaries, concrete implications for this
+machine, and continued evaluation. The review maps each article to a test.
+The identified `435B` article describes Qwen4-35B-A3B. The new Tandem
+release joins the prior build as a separate arm. The benchmark now has a
+measured one-slot 16K starting point, and the current ranks use native
+responses and verified code. The authored replay adds no quality score.
+[Article decisions, results and pending work](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+· [Input delivery and limits](../reports/2026-12-14-sync-planner-native-token-budget.md)
+
 **14 December · advance the phased source benchmark during admission waits.**
 The owner asked to continue the full plan. The original and revised sync
 workspaces now have frozen prompts, independent behavior groups and an
@@ -9609,3 +9619,16 @@ The proposed trim could run only after two samples between 4.9 and
 closing an app or purging standby memory. LFM3's file observer
 remained live without a lease.
 [Measurement and exact closure](../reports/2026-12-14-lfm3-file-owned-trim-window-close.json)
+
+## 2026-12-14 — Refresh the December article plan and task-specific ranks
+
+Reviewed ten pasted files plus the Strata article in the owner's prompt.
+Mapped each source to a local comparison and checked the Qwen, Tandem,
+Inkling and PrismML primary references. Verified the v0.7.0 tag separately
+from the locally linked Tandem release. The two-phase sync test was replayed
+through the installed CPU vocabulary and templates with staged source and
+authored saves. Native Qwen4 slot choice is 16K, and high/xhigh get separate
+sessions. The existing queue retained Bolt, then LFM3, then HotRod. No app
+was closed and no native model answer or quality score was added in this
+pass. [Current status](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+· [Measured limits](../reports/2026-12-14-sync-planner-native-token-budget.md)

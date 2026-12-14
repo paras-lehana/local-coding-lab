@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · update the article decisions and measure the sync history.**
+The eleven articles now have an aligned status and follow-up table. Tandem
+v0.7.0 is pinned as a separate comparison. The Qwen4 16K slot fits the
+authored 9,620-token sync history plus reserved output. Switching effort
+changes the template near the start, leaving a nine-token shared prefix.
+The weighted Bolt, LFM3 and HotRod order continues.
+[Article status and rankings](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+· [Measured input](../reports/2026-12-14-sync-planner-native-token-budget.md)
+
 **14 December · close the event pilot and qualify the two-phase planner.**
 The event pilot issued zero requests in 250 samples. The new sync planner
 fixture stages two pinned contract revisions and preserves model edits

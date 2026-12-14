@@ -1,5 +1,12 @@
 # 2 December 2026 expanded model campaign
 
+**14 December · align the article reviews with current admissions.**
+All eleven articles have test decisions. Use a single 16K slot for the
+two-turn sync task based on the Qwen4 template and 2,048-token reserve.
+The updated Tandem comparison isolates the pinned v0.7.0 cache changes
+and draft head from the linked baseline. Preserve the live queue order.
+[Ranking, checkpoints and open cases](../2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+
 **14 December · compare LFM3's early Python drafts.**
 Eight archived TTL/LRU runs include one executable draft scoring **4/34**.
 The Q6 residency comparison reached the same syntax-invalid first draft

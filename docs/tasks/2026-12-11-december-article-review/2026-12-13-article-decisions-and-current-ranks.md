@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**Latest 14 December · consolidate the rankings with the article decisions.**
+The [current status](2026-12-14-post-article-status.md) records all eleven
+article decisions, the 2,404 sealed attempts and the live queue. The
+two-turn sync fixture reaches 9,620 input tokens on Qwen4 high. Its first
+native candidate needs a measured single 16K slot and current RAM admission.
+
 **Latest 14 December · HotRod first, then Bolt and LFM3.** The Windows
 HotRod input code accepted the frozen 64K and 128K packets and rejected
 the out-of-bounds controls. Its first weighted literal is sampling for

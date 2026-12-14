@@ -96,6 +96,18 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**14 December · revise the Tandem and reasoning experiments.** Tandem
+v0.7.0 changes expert eviction and prefill memory handling and bundles
+a newer Qwen4 draft route. Keep the linked v0.6.0 baseline. Run v0.7.0
+on the same Q4 GGUF with drafting off, then isolate eviction, arena
+trimming and the draft head. One published 8 GB configuration benefited
+from the new eviction policy. Measure the actual Windows 10 GiB profile
+before carrying over that result. The exact two-turn sync history also
+shows why live effort arms need independent sessions. Switching Qwen4
+high to xhigh left only nine shared input tokens in the matched final
+request. [Tandem changelog](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/CHANGELOG.md#v070-2026-12-14)
+· [Measured template replay](reports/2026-12-14-sync-planner-native-token-budget.md)
+
 **14 December · verify the long Qwen4 input path.** The pinned HotRod
 Windows parser preserved the exact 49,123- and 98,332-token vectors
 from the cold, repeated and edited source histories. This clears the

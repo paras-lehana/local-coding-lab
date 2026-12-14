@@ -2,6 +2,16 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · choose the live sync slot and pin Tandem v0.7.0.**
+The Qwen4 authored two-turn fixture reaches 9,620 input tokens at high.
+Use one 16K slot for the first native candidate, with a 2,048-token output
+allowance and a separately measured client envelope. Run high and xhigh
+in separate sessions. At 21:33 IST, Bolt 74B vision was still sampling.
+Its 362 checks peaked at 4.89 GiB available RAM versus 8.625 GiB required.
+LFM3 Q4 coding and the HotRod lookup runs are waiting in order.
+[Token budget](../../../reports/2026-12-14-sync-planner-native-token-budget.md)
+· [Queue and updated comparison](2026-12-14-post-article-status.md)
+
 **Latest 14 December · close event admission and freeze the two-phase planner.**
 The compact event pilot closed at 250 samples with zero eligible launches and
 4.32 GiB peak available RAM. The original Bolt vision reservation continues.
@@ -299,7 +309,7 @@ working set. No observer was stopped.
 2. **Bolt vision and remaining HotRod work.** Bolt Q8_0 vision now owns weighted admission, followed by the eight LFM3 Q4 coding requests and the registered three-arm HotRod comparison. Keep the deferred HotRod literal open for fresh admission with one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Check effective settings, exact READY with EOS, timings and empty Job. The LFM3 Q6 file case still needs a fresh smaller window.
 3. **Stock Qwen4 editor and context.** Run the changed-rule reread and second live save in dedicated VS Code. Reopen the deferred 12,267-token cache pair with exact delivery, one 16K slot and q8 KV. Run cold, repeat, changed-middle and omitted-source arms. Record allocated KV, occupied tokens, RAM, commit and dedicated/shared VRAM at ready and after every turn. Extend to occupied 32K, 64K and 128K when preceding lengths finish correctly. Pair INT8 with K8V4 and Q4_0 on HotRod after its INT8 baseline.
 4. **Precision and Swift.** Complete the ordinary versus alias-backed native short test before rotating donor weights. Compare stock Q4/Q5/Q6 with the same loader, table, context, seed and rendered effort. Run stock/Swift Q4 separately with the same quant recipe as closely as the publishers allow, first with drafting off and then with each checkpoint's verified draft head. Require six-source facts and citations, independent code tests and a saved edit. Record truncation.
-5. **Tandem, Strata and Flash.** Use the existing stock/Tandem same-GGUF pair with cache off and matched viable cache bytes. Test automatic slot lending separately. Log disk reads and prefill as well as decode. On verified Strata packs run exact routes and drafting off first, then match draft depth. Compare Flash stock medium/xhigh and the two-pass overlay on the same quant, then run the real saved edit. Record exact blockers for unrun 10 GiB settings.
+5. **Tandem, Strata and Flash.** Use the linked v0.6.0 baseline and the existing upstream/Tandem same-GGUF pair with cache off and matched viable cache bytes. Add pinned v0.7.0 with drafting off first, then compare LRU and frequency eviction, arena trimming and slot lending one at a time. Match a verified draft head only after the draft-off cases. Log disk reads and prefill as well as decode. On verified Strata packs run exact routes and drafting off first, then match draft depth. Compare Flash stock medium/xhigh and the two-pass overlay on the same quant, then run the real saved edit. Record exact blockers for unrun 10 GiB settings. [Updated Tandem matrix](2026-12-14-post-article-status.md#tandem-and-the-small-model-follow-ups)
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
