@@ -1,0 +1,149 @@
+{
+  "schema": "hotrod-windows-native-command-qualification-v1",
+  "status": "parser-and-layout-qualified-native-reply-pending",
+  "engine_sha256": "f936f68a440bc41738eb6e1c69ff1476a3a87638d16bf62de78a4855f65b5684",
+  "cuda_visible_in_qualification": false,
+  "native_model_requests": 0,
+  "parser_controls": {
+    "with-generate": {
+      "receipt_sha256": "2ebcb303111cfda5ef1dc2ca484ec5e3a6dafc8af4b6bbe51d4d12bcc7d06ff8",
+      "exit_code": 2,
+      "owned_job_empty": true,
+      "wall_seconds": 0.8439999999827705,
+      "peak_job_commit_bytes": 61394944,
+      "command_sha256": "d203e37341913acb950cbdbbeed3af7aa821146ede741b4177ad3070242a2171",
+      "reported_generate_unknown": true,
+      "token_file_open_error": false
+    },
+    "without-generate": {
+      "receipt_sha256": "fdff673be4a7dee419a98a75e7af2a921302b2654368e631eb5a9e6f87e47d30",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.125,
+      "peak_job_commit_bytes": 61386752,
+      "command_sha256": "7c8056c065ad2152bf9c80fd0c91e71705832f562153d6fbcdf2afcca56ccf76",
+      "reported_generate_unknown": false,
+      "token_file_open_error": false
+    },
+    "missing-token-file": {
+      "receipt_sha256": "4ede0c0c7969c003f4627cc948d1ef5c7645a835399714cdd64c618112d7c989",
+      "exit_code": 2,
+      "owned_job_empty": true,
+      "wall_seconds": 0.125,
+      "peak_job_commit_bytes": 61452288,
+      "command_sha256": "8f8c351cd0a0ffdf8c9b003434d333e9f0ec25f7b383a44d23e0c8afcb98425f",
+      "reported_generate_unknown": false,
+      "token_file_open_error": true
+    },
+    "serve-v3": {
+      "receipt_sha256": "9a2c3a2dedeebbaff4a4ee1d09972210696739687839c8fdcfcb761ec3e41c7c",
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.10899999999674037,
+      "peak_job_commit_bytes": 61390848,
+      "command_sha256": "16974186ebb4315b47249229110e1b2b5548b5b382708d6498b33e447b132c15",
+      "reported_generate_unknown": false,
+      "token_file_open_error": false
+    }
+  },
+  "layout_first_link_attempt": {
+    "receipt_sha256": "2de16ee6df1412ee82d8a28b138090b6a3a4ac911afa72af455d26fa98a981bb",
+    "exit_code": 11,
+    "owned_job_empty": true,
+    "wall_seconds": 7.01600000000326,
+    "peak_job_commit_bytes": 210599936
+  },
+  "layout_witness": {
+    "receipt_sha256": "e6d14a1f116839132ce6170c8bec649f2fb8d8ef52e2980e13c6e3655902550a",
+    "exit_code": 0,
+    "owned_job_empty": true,
+    "wall_seconds": 6.797000000020489,
+    "peak_job_commit_bytes": 216412160,
+    "geometry": {
+      "version": 4,
+      "layers": 40,
+      "qsa_layers": 10,
+      "gdn_layers": 30,
+      "experts": 256,
+      "top_k": 8,
+      "routes": 120,
+      "split_layers": 1,
+      "arena_bytes": 18119393280,
+      "largest_blob_bytes": 1769472
+    },
+    "imports": [
+      "ADVAPI32.dll",
+      "MSVCP140.dll",
+      "KERNEL32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll"
+    ],
+    "production_layout_object_sha256": "09f67d7bc078c5b27cbc1be698456a38babd904692001d14a0860d043b74acd8",
+    "source_sha256": "813d92d4c927226b0c375d097793a0d1112f2df2050b8b2e6492e5f6ffe5bb46",
+    "witness_executable_sha256": "1a6849f0fc0949b02f57ef3995da55989d1fd4bade341bd281ed48ec00cf1d2d",
+    "wrong_layer_count_rejected": true
+  },
+  "first_native_input": {
+    "plan_v1_sha256": "b88aad4de572b85db913c3e7f8048ae082c89a6ec36b3f403722fb7b73acb500",
+    "plan_v2_sha256": "af9e17ccac00e9b3a8072f5401e9d9f9d53e6119522d89f549fd0b44d6a55be9",
+    "plan_v3_sha256": "77ec39eab52c863086ef0984b5d37aeeec83f4f4494da41bf13d4639a23fb1d0",
+    "tokens": 28,
+    "token_file_sha256": "ecd0f8bfee643a0f505e2677aac1e81e96aa6d40ab623f0454fa9f1bb49575a8",
+    "expected_final": "READY",
+    "protocol": {
+      "ready_line": "READY 2048 stop",
+      "token_prefix": "T ",
+      "terminal_prefix": "DONE ",
+      "error_prefix": "ERR",
+      "request_sha256": "be440890d25fd1575fc322a07ac186dd57c4d30620d07ffba290553556d1ed3c",
+      "quit_sha256": "0667c9dfa50c96a3998c07de8298d973639dc8418312cba381337d3380f3d2b1"
+    },
+    "native_manifest_sha256": "d6ceca37f5bf296db43e4bcb0b34e1af6a77b7438f2f8e0e6f9fd770dd349776",
+    "planned_backend_flags": [
+      "--serve",
+      "--max-context",
+      "2048",
+      "--kv",
+      "int8",
+      "--kv-resident",
+      "0",
+      "--ple-io",
+      "direct",
+      "--ple-row-cache",
+      "131072",
+      "--ple-inflight",
+      "64",
+      "--mmap-experts",
+      "--resident-budget-gib",
+      "off",
+      "--expert-cache",
+      "0",
+      "--prefill",
+      "128",
+      "--short-read",
+      "0",
+      "--prompt-cache",
+      "0",
+      "--spec",
+      "2",
+      "--suffix-draft",
+      "0",
+      "--greedy"
+    ],
+    "requires": [
+      "live LFM3 slot closed",
+      "fresh pinned GPU-event and resource qualification",
+      "intact three GGUF shards and fixed pack",
+      "isolated owned native Job"
+    ]
+  }
+}

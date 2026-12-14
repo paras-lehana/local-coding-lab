@@ -1,5 +1,63 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the local model plan and check the first HotRod command.**
+Use the frozen prompt, keep the same hardware and ownership checks, and
+continue model comparisons in their registered order.
+
+#### A. Business summary
+
+The experimental Windows engine passed its command and model-file
+layout checks. Qwen4 retains the linked-instruction and saved-edit
+lead. The engine switch still needs an actual model reply.
+
+#### B. Technical summary
+
+The CLI returned exit 2 for `generate` and exit 0 for the corrected
+serve flags with CUDA disabled. The pack's native path also requires
+positive prefill and verification width two or higher. A standalone
+program linked the production CPU layout object and checked all
+120 exact expert routes against their shard indexes. The final Windows
+link uses the dynamic runtime and Registry imports.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Windows HotRod route | Partially complete | Parser and expert layout verified |
+| Fixed Qwen4 smoke prompt | Ready for admission | 28 input tokens and a sealed serve request |
+| LFM3 format comparison | Pending | Earlier serial slot retains its live RAM admission |
+
+#### D. Additional findings
+
+One Qwen4 layer draws its expert projections from two shards. The
+16.875 GiB manifest total describes expert weights and does not count
+resident system memory. The Windows helper's peak commit was 206.39 MiB.
+
+#### E. Pending items
+
+Complete the LFM3 formats, then run the queued exact candidates as
+resources permit. HotRod needs a fresh native admission and a first
+correct reply before a same-input engine comparison.
+
+#### F. Agent suggestions
+
+Compare cold, repeated and middle-edited prompts with the same source
+bytes. Use correct delivered edits and elapsed time to choose a runtime.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — Windows engine checks advanced
+
+What's done
+- The experimental Windows engine recognizes the corrected startup settings and correctly identifies where every tested part of the installed Qwen4 model is stored.
+- Qwen4 remains the strongest measured option for following linked project instructions and saving an edit. The new checks do not change the quality rankings.
+
+Suggested next steps
+- Get a correct short answer from the new engine before running the full coding comparison.
+- Compare the time and quality of real editor edits when the instructions are read for the first time, reused, and changed midway through a conversation.
+```
+
 **14 December · try a portable compiler for the remaining Windows host object.**
 Continue the active experiments with existing resource gates and verify
 the final object and link before assigning any native HotRod evidence.

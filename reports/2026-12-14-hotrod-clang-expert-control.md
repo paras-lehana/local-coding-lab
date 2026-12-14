@@ -57,3 +57,8 @@ the direct GGUF layout, one GPU, **2,048** context positions, greedy
 decoding and drafting off. The model load requires its own GPU and
 memory qualification after the LFM3 queue. The latest LFM3 snapshot had
 **3.60 GiB** available RAM against **5.25 GiB** required.
+
+The initial launch command has since been superseded. The corrected
+serve flags passed the Windows parser, and the production CPU reader
+verified all expert routes.
+[Current native command and layout](2026-12-14-hotrod-native-command-qualification.md)

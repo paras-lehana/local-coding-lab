@@ -1,5 +1,12 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify HotRod's Windows argument and layout paths.**
+The corrected serve form parses and the production CPU reader resolves
+**120 of 120** expert routes. The cold literal is the first native
+milestone, followed by memory and cache comparisons. The existing
+measured model ranks still apply.
+[Controls and frozen input](../../../reports/2026-12-14-hotrod-native-command-qualification.md)
+
 **14 December · verify a portable compiler for HotRod's final host source.**
 The Windows-target object, mixed ABI witness and final executable link
 passed. The delay-load executable returned its version and family list.

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · test the HotRod deployment claim against the Windows build.**
+The pinned Qwen4 fork accepts the corrected serve arguments. Its production
+layout reader resolves all **120** expert projections, including one layer
+split across shards. This validates artifact routing on the RTX 3080 host.
+The speed claims still need a native run with cold and reused prompts.
+[Command and layout results](reports/2026-12-14-hotrod-native-command-qualification.md)
+
 **14 December · verify what can run on the workstation now.** The eleven December
 reviews retain their individual decisions. Qwen4 leads the measured linked-rule
 and saved-edit workflow. The new check found **3.07 GiB** available RAM and

@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · verify HotRod's exact serve flags and production expert layout.**
+The first two command revisions remain as parser and source evidence.
+The third plan uses a zero-expert-cache serve loop with the same
+28 input tokens. The CPU witness checks **120/120** routes across the
+actual shards. Native memory, latency and coding quality remain open.
+[Exact launch and layout qualification](../../../reports/2026-12-14-hotrod-native-command-qualification.md)
+
 **14 December · compile the final HotRod source with a portable driver.**
 Clang emitted the expert source object, and the mixed-compiler ABI
 witness passed. The Windows executable linked and the delay-load

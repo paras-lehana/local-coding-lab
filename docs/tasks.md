@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify HotRod's native serve command and expert layout.**
+The Windows parser rejects the positional program verb. The corrected
+`--serve` arguments pass with CUDA disabled. The production layout
+reader resolves **120/120** routes, including one split layer, and
+refuses a mismatched layer count. The input and wire protocol are
+sealed for the first admitted native run. LFM3 retains its earlier slot.
+[Parser, production layout witness and plan](../reports/2026-12-14-hotrod-native-command-qualification.md)
+
 **14 December · pass HotRod's Windows startup and freeze the first native input.**
 The delayed-cuBLAS executable printed its exact version and supported
 families. The Job closed in **0.281 s**. Prepared the 28-token
