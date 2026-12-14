@@ -51,6 +51,10 @@ The archived Qwen3.6 GGUF path is absent. Restoring the pinned
 reserve, before temporary transfer storage. The latest restore check
 found **12.67 GiB** free. [Artifact pin](../catalog/candidate-roster-50.json)
 
+The subsequent table-space recovery raised free space to **13.03 GiB**.
+The public artifact prefix is reachable, and the restore still needs
+another **20.08 GiB** with the reserve. [Latest restore preflight](2026-12-14-qwen36-restore-and-table-space.md)
+
 ## Reproduce
 
 ```powershell

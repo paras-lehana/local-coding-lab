@@ -2,6 +2,13 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**Latest 14 December · close the compact schema wait.** Both Qwen3
+quant variants ended admission with zero requests. The archived stock
+Qwen3.6 server and core DLL match their pins. The missing weight still
+needs 20.08 GiB beyond free space on E: with the lab reserve. The
+LFM3, stock Qwen4 and HotRod order remains in effect.
+[Storage proof and compact outcomes](../../../reports/2026-12-14-qwen36-restore-and-table-space.md)
+
 **Latest 14 December · verify terminal instruction delivery.** All 28
 completed follow-ups used the refreshed settings with all five active
 file bodies in the generating request. Twenty-seven also carried the

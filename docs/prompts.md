@@ -1,5 +1,53 @@
 # Prompt log — Local Coding Lab
 
+**14 December · make room for the next pinned history comparison.**
+
+#### A. Business summary
+
+Reclaimed disk allocation from published benchmark tables while keeping
+the model files and all recorded results available.
+
+#### B. Technical summary
+
+Verified each candidate table against the committed Git blob, compressed
+it in place, then compared its bytes and file identity. A disposable
+page also passed the decompression control. Both public GGUF endpoints
+returned 4,096-byte ranges under their pinned revisions.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Published-page compaction | Complete | 1,077 pages, 367.71 MiB of allocation recovered |
+| Qwen3.6 weight restore | Capacity limited | 33.11 GiB required with reserve, 13.03 GiB available |
+| LFM3 native trial | Admission pending | Live watcher retains its original resource floor |
+| Compact schema comparison | Capacity deferred | 160 admission samples per quant, zero requests |
+
+#### D. Additional findings
+
+One later Bolt-74B rotation would leave only 0.42 GiB above the Qwen3.6
+restore budget before transfer scratch. Bolt's open checklist still
+includes coding, source delivery and vision trials. The installed stock
+Qwen3.6 launcher and core DLL match the archived hashes.
+
+#### E. Pending items
+
+Wait for native admission, then verify the next model's exact artifact
+and resource readings again before any named-file rotation.
+
+#### F. Agent suggestions
+
+Use the disposable compression round trip and committed blob comparison
+for future scans of generated tables.
+
+#### G. Manager Copy Block
+
+```text
+Table compression recovered 367.71 MiB on E: and kept every Git blob intact.
+The Qwen3.6 restore still needs 20.08 GiB more with the reserve.
+The native queue retains its original resource checks.
+```
+
 **14 December · verify the real prompt at the long-history final.**
 
 #### A. Business summary

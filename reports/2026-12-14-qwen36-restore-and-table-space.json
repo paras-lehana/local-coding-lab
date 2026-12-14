@@ -1,0 +1,104 @@
+{
+  "recorded_local": "2026-12-14T15:27:06+05:30",
+  "published_source_commit": "e9172836e50c0c0ec17349800b87a1f158eaae89",
+  "table_compaction": {
+    "verified_generated_pages": 1077,
+    "directories": 22,
+    "original_allocation_bytes": 519257790,
+    "new_allocation_bytes": 133685248,
+    "allocation_reclaimed_bytes": 385572542,
+    "drive_free_before_bytes": 13605621760,
+    "drive_free_after_bytes": 13992341504,
+    "recorded_proof_sha256": "3cce782a11fac0c43f1d70a1cd11f9a264f7c1e83f9c91be2ae58d5586108ee3",
+    "plan_sha256": "8cccca45219036e9560e2177f7f67c2e5dd8443b22bf84e2d3c6086c8d12de2d",
+    "disposable_roundtrip": {
+      "input_sha256": "5a3b4a64f2bd950347cf6291ca7c3e2e37f93e5bb2540e1fd6dcd6b74ec6f36c",
+      "allocation_before_bytes": 524277,
+      "compressed_bytes": 110592,
+      "round_trip_allocation_bytes": 524277,
+      "same_identity_and_bytes": true
+    }
+  },
+  "remote_restore_probes": {
+    "qwen36": {
+      "roster_id": "M03",
+      "filename": "Qwen3.6-35B-A3B-UD-Q4_K_M.gguf",
+      "revision": "a483e9e6cbd595906af30beda3187c2663a1118c",
+      "total_remote_bytes": 22134528992,
+      "publisher_pin": "ac0e2c1189e055faa36eff361580e79c5bd6f8e76bffb4ce547f167d53e31a61",
+      "http_status": 206,
+      "prefix_bytes": 4096,
+      "prefix_sha256": "2395d7127ff460da5a1e101ab1753f329e7fce25bfc0759a7a4853682d8b4734",
+      "gguf_version": 3,
+      "tensor_count": 733,
+      "header_fields": 54,
+      "full_artifact_downloaded": false
+    },
+    "bolt74": {
+      "roster_id": "M21",
+      "filename": "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+      "revision": "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+      "total_remote_bytes": 22018326528,
+      "publisher_pin": "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+      "http_status": 206,
+      "prefix_bytes": 4096,
+      "prefix_sha256": "7dfd0a68614bbade3b158317587ed1a38fe668d322df317cbb6dfe9db6c5db9d",
+      "gguf_version": 3,
+      "tensor_count": 843,
+      "header_fields": 51,
+      "full_artifact_downloaded": false
+    },
+    "prefix_receipt_sha256": "d23ff24bf2660385ab270a0a7f987b807c419984908b9287acf8f5a01b56a581"
+  },
+  "qwen36_single_copy_budget": {
+    "weight_present_at_original_path": false,
+    "reserve_bytes": 13421772800,
+    "required_free_bytes": 35556301792,
+    "free_at_latest_check_bytes": 13991931904,
+    "additional_required_bytes": 21564369888,
+    "bolt74_independent_local_allocation_bytes": 22018326528,
+    "projected_margin_if_bolt74_later_rotated_bytes": 453956640,
+    "margin_excludes_secondary_download_cache_or_explicit_scratch": true
+  },
+  "qwen36_stock_runtime_components": {
+    "archived_build": "b11562-b2f036c0f",
+    "expected_hashes_from": "reports/2026-10-16-runtime-controls.json",
+    "root_installation": "E:/llm/llama.cpp",
+    "llama_dll_sha256": "bbb5b3b15e0515905f401d729aa674ca27fbcaf9c1fcba5eff94d35cb2020467",
+    "llama_server_exe_sha256": "2f5639beed7f301ab9cbceb81b1023cdfad764688143454dd66ab2db2eef6145",
+    "other_dependencies_rehashed": false,
+    "inference_requalified": false
+  },
+  "lfm3_live_sample": {
+    "available_ram_gib": 4.547950744628906,
+    "required_ram_gib": 5.25,
+    "admissible": false
+  },
+  "compact_typed_variant_preflight": {
+    "q4_plan_sha256": "75b6b42007c3339d0a1868559e2e89a132266b0ee4968596d2010b03a7fb5c4a",
+    "q8_plan_sha256": "b136bf28928f6cb12c506bf39771030e84aa4dc02a1d584cafa5ff38e8803ffb",
+    "schema_only": true
+  },
+  "compact_typed_variant_closure": {
+    "result_sha256": "be0718b2c90b18c680308e4116cf405af2c66820f0bab734cfe306cf8bb81d01",
+    "q4": {
+      "admission_samples": 160,
+      "outside_resource_window": 160,
+      "resource_window_unverified": 0,
+      "admission_sha256": "8f61aff70032f20c0aabdc632e61379209872721e623ec7d73bf5e8720193611",
+      "outcome": "capacity-deferred",
+      "native_requests": 0
+    },
+    "q8": {
+      "admission_samples": 160,
+      "outside_resource_window": 151,
+      "resource_window_unverified": 9,
+      "admission_sha256": "a7cac482113238220701c1418ac00e5d15c9917757346ea4eb1a221d40fb3144",
+      "outcome": "capacity-deferred",
+      "native_requests": 0
+    }
+  },
+  "model_or_runtime_files_changed": 0,
+  "files_deleted": 0,
+  "native_requests_during_storage_recovery": 0
+}

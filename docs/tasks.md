@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**14 December · reclaim published table space and verify exact restore pins.**
+Compressed 1,077 committed table pages in place and verified all Git
+blobs and file identities afterward. Recovered 367.71 MiB of allocation.
+Both pinned GGUF range requests returned their expected remote sizes.
+The Qwen3.6 restore still needs 20.08 GiB more on E: with reserve.
+Its stock launcher and core DLL match the archived hashes. Both
+compact schema arms exhausted admission with zero requests. The
+LFM3 native reservation is still sampling.
+[Measured space, restore checks and queue](../reports/2026-12-14-qwen36-restore-and-table-space.md)
+
 **14 December · verify the instruction bodies in the final history requests.**
 All 28 completed follow-ups carried all five active file bodies and
 returned the refreshed revision and retry limit. Twenty-seven carried
