@@ -169,6 +169,17 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
+**Before the Strata settings sweep.** Pin the exact engine, tokenizer,
+trunk, lookup and optional components. Compare a first qualification
+with the complete pinned local package, text-only, drafting off and one
+slot. Check each new settings tuple for artifact changes, planned bytes
+and explicit engine verification. Keep the launcher and the model-cache
+state fixed during timed requests. If the package needs a download or
+rebuild, record that operation separately and recheck disk reserve for
+both working and staged files. Source controls covered five planning
+states. The externally reported update and download failures remain
+unreproduced here. [Local controls](../../../reports/2026-12-14-strata-plan-package-integrity-controls.json)
+
 There are **58/58 native-response checkpoints**, **2,369 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
@@ -181,6 +192,21 @@ The next observer saw **3.48–3.54 GiB** available RAM around 23:52 IST,
 and Ollama reported zero loaded models. E: had **12.90 GiB** free at the
 artifact check. [Experiment table](../../experiment-matrix.md)
 · [Checklist evidence](../../../reports/2026-12-13-roster-compact-code-and-native-handoffs.json)
+
+**Windows headroom on 14 December at 08:22 IST.** Ten samples show
+**3.78–3.85 GiB** available out of **63.91 GiB** usable, including
+**3.73–3.76 GiB** of reusable standby pages. Windows already counts those
+standby pages toward availability. About **60.06–60.13 GiB** was
+unavailable for immediate reuse. System commit was **79.87–79.94 GiB**
+against a **93.74 GiB** limit. The latest aligned GPU sample showed
+**5,883 MiB** free VRAM. The LFM3 observer recorded zero admissions in
+its first **163** samples, with a **3.97 GiB** peak against **5.25 GiB**.
+These are aggregate counters and do not attribute RAM to specific apps
+or to a model cache. Hard-fault reads can come from mapped files,
+program images and the page file.
+[Exact Windows samples](../../../reports/2026-12-14-windows-available-ram-composition.json)
+· [Windows physical availability definition](https://learn.microsoft.com/en-us/windows/win32/api/psapi/ns-psapi-performance_information)
+· [Windows hard-fault counters](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/how-to-determine-the-appropriate-page-file-size-for-64-bit-versions-of-windows#performance-counters)
 
 | Order | Status and next pass condition |
 |---|---|

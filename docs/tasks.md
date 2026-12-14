@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**14 December · quantify available RAM and check Strata's signed launcher preview.**
+Ten samples show **3.78–3.85 GiB** available, including **3.73–3.76 GiB**
+of standby pages. Those pages are already reusable. The QAD queue's first
+**163** samples had zero admissions. In the pinned Windows Strata Control
+ZIP, five authored inventory states distinguished an unknown download size
+and a default-positive engine preview after an unexpected inventory error.
+The next engine comparison requires the exact binary and package evidence.
+[Windows counters](../reports/2026-12-14-windows-available-ram-composition.json)
+· [Strata source controls](../reports/2026-12-14-strata-plan-package-integrity-controls.json)
+
 **14 December · reproduce four silent worker-pool suites and isolate forty conditions.**
 Four exact archived replies again gave no original-suite verdict under
 Windows Node. The timed individual scores are **8/10**, **7/10**,

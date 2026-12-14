@@ -1,0 +1,56 @@
+{
+  "scope": "Two exact methods from verified Strata Control ZIP with authored engine inventory controls",
+  "source_revision": "68d642db54d4e41054f74ff09d9d173dbcaa446d",
+  "package_sha256": "4030f65db047f78a5eb07c308122b5744243692dd8a9a1df17ef3735d90ea4a5",
+  "source_sha256": {
+    "strata_cli/launch/cmd.py": "9c1af0b5f371afbfa48c6c37b632bd9018da46f977216bbdd908cc269c95ebea",
+    "strata_cli/launch/runner.py": "cbc7d53e7e7d54832e96e1dacc929bcc8c51529b028468e94a82244a412937a4",
+    "strata_control/qwen4_update.py": "3881efe2681140705ff0d2d697202febf575b162a5f784736bfc6cca61203626",
+    "docs/TERMINAL_LAUNCH.md": "88effa9514f3cc8480b66884da02a8c1de75c08e19d29fae539fae18fd1a22e7"
+  },
+  "methods": {
+    "download_plan": [
+      3516,
+      3632
+    ],
+    "plan": [
+      3716,
+      3753
+    ]
+  },
+  "plan_cli_branch": [
+    1132,
+    1163
+  ],
+  "engine_previews": {
+    "engine-verified": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": true
+    },
+    "engine-missing": {
+      "gb": 0,
+      "engine_missing": true,
+      "engine_usable": false
+    },
+    "engine-integrity-rejected": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": false
+    },
+    "unexpected-inventory-error": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": true
+    }
+  },
+  "download_calculation_error": {
+    "gb": null,
+    "engine_missing": null,
+    "own_files": true
+  },
+  "model_requests": 0,
+  "full_cli_invocations": 0,
+  "model_downloads": 0,
+  "source_review_is_full_launch_proof": false
+}

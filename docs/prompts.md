@@ -1,5 +1,62 @@
 # Prompt log — Local Coding Lab
 
+**14 December · tie the article recommendations to measured RAM and the pinned Strata build.**
+
+#### A. Business summary
+
+Only **3.78–3.85 GiB** of RAM was available for the next engine load.
+Most of it was standby memory already eligible for reuse. Qwen4 Q4 still
+leads the user's linked-instruction and verified Continue workflow.
+
+#### B. Technical summary
+
+Ten Windows counter samples reconciled reusable physical memory. Five
+authored states ran through two exact planning methods extracted from
+the verified Strata 0.2.30 Windows Control payload. An unexpected
+inventory error preserved a default-positive engine preview. A model
+inventory exception produced an unknown download size. The ordinary
+plan uses the signed update feed for optional drafting metadata.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Eleven articles and new Strata release risks | Recorded | Article index and model runbook |
+| Windows RAM composition | Measured | Available, standby, commit and GPU counters |
+| Matched QAD and Strata inference | Pending | Existing native queue and exact artifact admission |
+
+#### D. Additional findings
+
+The article title written as “Qwen 435B” describes the already tested
+Qwen4-35B-A3B in the article body. The larger storage requirement comes
+from the model's separate lookup and optional components.
+
+#### E. Pending items
+
+Keep scheduled live QAD, editor and context runs. Stage Strata after the
+actual engine, disk and artifact conditions pass. The Windows issue
+reports about replacement downloads and tokenizer rebuilds still need
+a local reproduction with the exact package.
+
+#### F. Suggestions
+
+Retain the current Windows memory floor. Compare stock and Tandem on
+the same GGUF, and qualify Strata's exact no-draft profile before testing
+MTP or DFlash2. Measure actual saved work as well as throughput.
+
+#### G. Manager Copy Block
+
+```text
+Article decisions and model ranks are current. Memory observations show
+that clearing standby cannot add its size to available RAM. The verified
+Strata payload can return an optimistic plan after an inventory error, so
+timed experiments require a separate engine and package verification.
+```
+
+[Current ranks and next runs](tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+· [Windows memory receipt](../reports/2026-12-14-windows-available-ram-composition.json)
+· [Strata source receipt](../reports/2026-12-14-strata-plan-package-integrity-controls.json)
+
 **14 December · continue the campaign while the native queue observes RAM.**
 Locate the defects behind the four archived worker pools with missing
 verdicts and measure the benefit of releasing an owned idle working set.

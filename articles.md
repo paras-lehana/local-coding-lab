@@ -73,6 +73,21 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**14 December · Strata launch identity and disk cost.** The faster-than-Ollama
+article's one-command launch is convenient for a first install. During a
+matched settings sweep, a Windows Strata 0.2.30 user reported a **38.2 GB**
+official-pack fetch after changing a single setting on a local Qwen4 build,
+including in plan mode. Another reported a failed v2-to-v3 rebuild after
+the downloaded hash matched. We checked the signed Control ZIP separately:
+an unexpected engine inventory error can leave the plan reporting
+`engine_usable: true`, and a model inventory error returns an unknown
+download size. A zero model-download estimate and an engine status are
+also separate fields. Capture the complete loaded package identity and
+explicitly account for every missing component before changing context,
+KV, drafting or vision. [Launch report](https://github.com/Niko1221/Strata/issues/9511)
+· [Windows rebuild report](https://github.com/Niko1221/Strata/issues/9653)
+· [Local controls](reports/2026-12-14-strata-plan-package-integrity-controls.json)
+
 **13 December follow-up on Nemotron Lightning 30B.** Its pinned Q4_0
 metadata works with the native CPU tokenizer. The guide's candidate
 carries the six frozen file returns in 1,887 input tokens. Thinking
