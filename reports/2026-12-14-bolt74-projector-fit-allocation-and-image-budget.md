@@ -14,6 +14,13 @@ The pinned image preprocessing aligns the image to 32 pixels, then produces one 
 | Diagnostics | 1,360 × 670 | 1,376 × 672 | 903 | 2,169 |
 | Canvas replacement | 390 × 844 | 384 × 832 | 312 | 2,760 |
 
+The pinned native tokenizer later measured all nine text layouts and the image
+boundary markers using a GGUF with zero weight tensors. With the projected image
+positions included, the largest input is **992 tokens** on diagnostics in
+efficient mode. That leaves **2,080 positions** after the 1,024-token output
+reserve. The tokenizer peaked at **104.15 MiB** of resident memory.
+[Native text and marker counts](2026-12-14-bolt74-screenshot-text-slot-calibration.json)
+
 **Keep the default image limit for the first run.** The Nemotron Omni branch caps the default pixel area at 2,166,784, equivalent to 2,116 merged image positions. Passing a positive custom maximum of 1,024 skips that clamp in this revision and leaves the GGUF's 3,407,872-pixel limit, equivalent to 3,328 positions. Both frozen screenshots fit inside either limit. A large image could consume more of the 4K slot with the custom flag. The pinned decoder uses causal attention for this projector.
 
 The full CPU vision trial remains queued after stock Qwen4 and HotRod. Start with thinking off and check actual image positions, all rendered text positions, allocated weight and compute buffers, and the answers to all three screenshot cases. The existing full launch requires 8.625 GiB of available RAM and 13 GiB of available commit. [Registered launch](2026-12-14-bolt74-q8-projector-installation.json)

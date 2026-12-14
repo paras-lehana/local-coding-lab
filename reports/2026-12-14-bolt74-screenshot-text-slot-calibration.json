@@ -1,0 +1,114 @@
+{
+  "scope": "Vocabulary-only measurement of each text and marker section, combined with source-derived image geometry.",
+  "image_budget_report_sha256": "3e9f5819bdc57e4611f472d4399f47794ba7bf2ba9ce2854d97d52796d730930",
+  "vocabulary_only_artifact_sha256": "e423b1311bab565d96f82e37e7aa8e9dc6cf9dab616eff3535ab5b42686bf816",
+  "embedded_template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+  "cpu_tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "effort_rows": [
+    {
+      "case": "omitted",
+      "effort": "off",
+      "original_request_sha256": "e63335734d9809674d63e2658e0894e3c36c48a17dfa586cf1e5df71fc01843a",
+      "render_sha256_with_fixed_media_marker": "5a8e48860faea0f157d59435f7bc0093b899385f678ebf79458bd8e54fe6d08c",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 0,
+      "projected_image_tokens": 0,
+      "projected_total_input_tokens": 79,
+      "projected_slot_headroom_after_output": 2993
+    },
+    {
+      "case": "omitted",
+      "effort": "on",
+      "original_request_sha256": "b19418a914f1740c3cb57f7c78a66990b632e9151dc99a355b0ec4d3ab9d7589",
+      "render_sha256_with_fixed_media_marker": "3b3bcdf3f775eb7a60a27432ed5d03f20432ef0f2eac36d21b6de2bfe1ac7693",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 0,
+      "projected_image_tokens": 0,
+      "projected_total_input_tokens": 79,
+      "projected_slot_headroom_after_output": 2993
+    },
+    {
+      "case": "omitted",
+      "effort": "efficient",
+      "original_request_sha256": "617a0b2bd55b6d77a69de8520998096678e04e5cef7340ee00af21805558f8d7",
+      "render_sha256_with_fixed_media_marker": "44fa47b8d1caa9329e3c049ac6cbbe63fe2e64154b6e0d2717fb972842f1cda4",
+      "native_text_tokens": 86,
+      "native_image_boundary_tokens": 0,
+      "projected_image_tokens": 0,
+      "projected_total_input_tokens": 86,
+      "projected_slot_headroom_after_output": 2986
+    },
+    {
+      "case": "diagnostics",
+      "effort": "off",
+      "original_request_sha256": "d9faf6553487f431313cfcf2a05ae85223969622d0935327a67c17ab94a83fff",
+      "render_sha256_with_fixed_media_marker": "3d82bbfe660c11ddf17cf3eadd7758da85c21f8d837fb0c9e106d9bb935980a1",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 903,
+      "projected_total_input_tokens": 984,
+      "projected_slot_headroom_after_output": 2088
+    },
+    {
+      "case": "diagnostics",
+      "effort": "on",
+      "original_request_sha256": "b60577956aac402973d8ffb9edc411baeaa5e5d39a87f7463c42d0821547b13d",
+      "render_sha256_with_fixed_media_marker": "b9dad3e01a83a69be2f06e178e69d1b3aec1aa36060e75adcb17d3f468acc194",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 903,
+      "projected_total_input_tokens": 984,
+      "projected_slot_headroom_after_output": 2088
+    },
+    {
+      "case": "diagnostics",
+      "effort": "efficient",
+      "original_request_sha256": "54c9f6c0b126d712b9d3f74edf98773c7f899c9aa459cc4fdb01b745ea7747da",
+      "render_sha256_with_fixed_media_marker": "ed677d8d41dbbaec9c29511b3d0a0ea3a5061e56ea79be6e286b41f6000fbfc8",
+      "native_text_tokens": 87,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 903,
+      "projected_total_input_tokens": 992,
+      "projected_slot_headroom_after_output": 2080
+    },
+    {
+      "case": "canvas-replacement",
+      "effort": "off",
+      "original_request_sha256": "b45b4a6e0238cbc168039104528ee97bef83a4111b8751455372d0043870d6b5",
+      "render_sha256_with_fixed_media_marker": "3d82bbfe660c11ddf17cf3eadd7758da85c21f8d837fb0c9e106d9bb935980a1",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 312,
+      "projected_total_input_tokens": 393,
+      "projected_slot_headroom_after_output": 2679
+    },
+    {
+      "case": "canvas-replacement",
+      "effort": "on",
+      "original_request_sha256": "02ceae2d4964b6828fa561027db771380c805b731a1e6261260222d4d5e9d74d",
+      "render_sha256_with_fixed_media_marker": "b9dad3e01a83a69be2f06e178e69d1b3aec1aa36060e75adcb17d3f468acc194",
+      "native_text_tokens": 79,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 312,
+      "projected_total_input_tokens": 393,
+      "projected_slot_headroom_after_output": 2679
+    },
+    {
+      "case": "canvas-replacement",
+      "effort": "efficient",
+      "original_request_sha256": "a75632f918fef8fd8b2314c80ea4bf52297e3ccbcf8f94ceea94248733570d1e",
+      "render_sha256_with_fixed_media_marker": "ed677d8d41dbbaec9c29511b3d0a0ea3a5061e56ea79be6e286b41f6000fbfc8",
+      "native_text_tokens": 87,
+      "native_image_boundary_tokens": 2,
+      "projected_image_tokens": 312,
+      "projected_total_input_tokens": 401,
+      "projected_slot_headroom_after_output": 2671
+    }
+  ],
+  "distinct_native_text_runs": 9,
+  "native_generation_requests": 0,
+  "weight_tensors_loaded": 0,
+  "max_tokenizer_working_set_bytes": 109211648,
+  "limits": "The projected image positions have no live encoder witness. The vocabulary-only path checks text and boundary segmentation without creating a multimodal projector, text model or KV cache."
+}

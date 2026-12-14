@@ -6,7 +6,9 @@
 fit API tried to allocate 922.10 MiB for projector weights inside a
 384 MiB Job. It exited before returning an estimate. The frozen images
 are estimated at 903 and 312 positions, leaving 2,169 and 2,760 positions
-before text and markers after the 1,024-token output reserve. A requested
+before text and markers after the 1,024-token output reserve. Native
+vocabulary-only counts put the largest complete projection at 992 input
+tokens, leaving 2,080 positions after output. A requested
 image maximum of 1,024 raises the area cap in this revision. Keep the
 default for the queued full vision test.
 [Allocation witness and exact fixture geometry](../../../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)

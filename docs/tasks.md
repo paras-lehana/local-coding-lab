@@ -4,7 +4,8 @@
 The isolated fit API tried to allocate 922.10 MiB for projector weights.
 The 384 MiB Job exited and ownership checks confirmed it was empty.
 Verified the nine screenshot requests and derived 903 and 312 image
-positions before text and markers. The stock Qwen4 admission remains
+positions. Native vocabulary-only counts put the largest projected input
+at 992 tokens with text and image markers. The stock Qwen4 admission remains
 first, then HotRod and the full Bolt baseline at the default image limit.
 [Exact allocation and screenshot budget](../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)
 
