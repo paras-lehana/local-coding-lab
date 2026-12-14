@@ -1,0 +1,183 @@
+{
+  "scope": "Metadata-only contrast to the repeated 64K supplied-source packet. Four padding blocks are replaced by pinned public repository text; the original three fact files, question, middle edit, and omission control are preserved.",
+  "base_revision": "fc79c58ecce814252e6f9ec387b41f34ae7932f8",
+  "archive_background_git_blob_inventory_in_order": [
+    [
+      {
+        "repository_path": "context_growth.py",
+        "exact_git_blob_sha256": "4331115288769796a4958350f5cb0234105d803c1cee98f23ec4dbc0ecce7509",
+        "exact_git_blob_bytes": 9401
+      },
+      {
+        "repository_path": "experiments/strata/ple_cache_trace.py",
+        "exact_git_blob_sha256": "34895f6d72422d6c98c8e4ede1c9e4304d08e733637777306006baf13c81ffd0",
+        "exact_git_blob_bytes": 4275
+      },
+      {
+        "repository_path": "scripts/gguf_metadata.py",
+        "exact_git_blob_sha256": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "exact_git_blob_bytes": 5565
+      }
+    ],
+    [
+      {
+        "repository_path": "campaign.py",
+        "exact_git_blob_sha256": "5c2cf4e013fdc808efe4150dcb36943295fa6df03d66cf6b6b1b2af1e0a92b3b",
+        "exact_git_blob_bytes": 48442
+      },
+      {
+        "repository_path": "experiments/cpu-memory/windows_job.py",
+        "exact_git_blob_sha256": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+        "exact_git_blob_bytes": 27327
+      },
+      {
+        "repository_path": "trial.py",
+        "exact_git_blob_sha256": "f71ed6c620ecfb3ef9086b01b822eeb1d8ef64a6d071979034ca4528276e6cc5",
+        "exact_git_blob_bytes": 9474
+      }
+    ],
+    [
+      {
+        "repository_path": "lab.py",
+        "exact_git_blob_sha256": "2c9db6e6724dc5a075f3bceafb71c2f437f309080c854d86748835adea041f0d",
+        "exact_git_blob_bytes": 38412
+      },
+      {
+        "repository_path": "cpu_runtime.py",
+        "exact_git_blob_sha256": "e77d572cc7a1af5c560ae5e409a4bb88ba00fad1503ecbf8116eff32b267e2d6",
+        "exact_git_blob_bytes": 20402
+      },
+      {
+        "repository_path": "scenarios.py",
+        "exact_git_blob_sha256": "3f1632ecca1ece867156561b0d6eb302b7517aefeabfb73e1b1c6eaadce0bd4a",
+        "exact_git_blob_bytes": 14893
+      },
+      {
+        "repository_path": "experiments/strata/guard.py",
+        "exact_git_blob_sha256": "a53714cfb48b770b28c75f94346ad5ca5a52faaf324a8a08a5834f5334a3ff84",
+        "exact_git_blob_bytes": 10419
+      }
+    ],
+    [
+      {
+        "repository_path": "experiments/strata/range_download.py",
+        "exact_git_blob_sha256": "e8f8d3376cf7f9367b4c010515e154f43a638ef198bf56ddc0695cd4f2b2bf17",
+        "exact_git_blob_bytes": 7388
+      },
+      {
+        "repository_path": "experiments/strata/windows_uncached_sha256.py",
+        "exact_git_blob_sha256": "a2646bb75d5ed067101b73ea2c00b2dd700325aa236a33baa1f05d26bc466818",
+        "exact_git_blob_bytes": 4394
+      },
+      {
+        "repository_path": "experiments/cpu-memory/validate_native.py",
+        "exact_git_blob_sha256": "eed677ba4ae19426aa473a5c0457dd9989399cac515c603089ddf62cf176b1cf",
+        "exact_git_blob_bytes": 7223
+      }
+    ]
+  ],
+  "source_controller_sha256": "9c0a2088f622438e83b5367bedda16ab83e87aa99adcbe6d696f398314a9971a",
+  "previous_packet_sha256": "a3dc33b5d082fdeb3e35e186236a5772a128bbfe7beca758cd8892803f2d0145",
+  "previous_native_ple_report_sha256": "87f3dc87cb99d5a43ae1fae44591a2251e0950138c25015a02e285d480cab5e7",
+  "template_sha256": "32f281fe8dda4d01939d4e09d77804c507b5217f341525ec1b1e495638e9c64b",
+  "tokenizer_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+  "zero_tensor_artifact_sha256": "f146ef94397c50c9a96827cbc5066c5847f0bd290ed27a5bd432f5f70a9241af",
+  "native_generation_requests": 0,
+  "minimum_observed_ram_available_bytes": 3238850560,
+  "cases": {
+    "cold": {
+      "slot_tokens": 65536,
+      "input_tokens": 49510,
+      "slot_headroom_after_output_and_margin": 14874,
+      "render_sha256": "69a4e8f065ad591215842c9aa2af34904d3130e071b91d5a5741c4d1fc2026f9",
+      "token_vector_sha256": "3cf180fbf048e79414a63aa50f355150f4e24eafc31dbaffd8de9637bf97ebe0",
+      "request_sha256": "95dd1f612636e8f85b95198726c0cec8c0b171eecfee73c96e59c2006d182290",
+      "source_text_sha256": "9fd18a3ed9184a40e893812158bc427995f685ac231c4916ecd46fdb32290a2d",
+      "distinct_token_ids": 4624,
+      "fact_paths": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "child_peak_working_set_bytes": 128225280
+    },
+    "repeat": {
+      "slot_tokens": 65536,
+      "input_tokens": 49510,
+      "slot_headroom_after_output_and_margin": 14874,
+      "render_sha256": "69a4e8f065ad591215842c9aa2af34904d3130e071b91d5a5741c4d1fc2026f9",
+      "token_vector_sha256": "3cf180fbf048e79414a63aa50f355150f4e24eafc31dbaffd8de9637bf97ebe0",
+      "request_sha256": "b268d4027884b6ad20f084bf8b113b818a72b2a3c60d5ba1363e14acc440a4d2",
+      "source_text_sha256": "9fd18a3ed9184a40e893812158bc427995f685ac231c4916ecd46fdb32290a2d",
+      "distinct_token_ids": 4624,
+      "fact_paths": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "child_peak_working_set_bytes": 128278528
+    },
+    "middle-edit": {
+      "slot_tokens": 65536,
+      "input_tokens": 49510,
+      "slot_headroom_after_output_and_margin": 14874,
+      "render_sha256": "52c3955d7aabb46803bcd420633ae4c89969deb3f87af854880c37ee6e854858",
+      "token_vector_sha256": "2d83664795c419b3c913392cda169741943348cff5624f812a62523be81de8d4",
+      "request_sha256": "71ddc0cc09de967c9b0ba3b8dac09b186cfcb57f388e9d7a76b7f5e7a26445d0",
+      "source_text_sha256": "6afce41b3cc38d92d29bc576b08894ebbe10d1bd48f049ff2d33ef25427427ba",
+      "distinct_token_ids": 4625,
+      "fact_paths": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "child_peak_working_set_bytes": 128200704
+    },
+    "omitted-history": {
+      "slot_tokens": 65536,
+      "input_tokens": 67,
+      "slot_headroom_after_output_and_margin": 64317,
+      "render_sha256": "cacefb87390ed815f32000b691c1a036ce70e06b8407d402c2649da22a01e99c",
+      "token_vector_sha256": "8f2879fd3d039b32fe281cac6c60d54d0da6af351537f1c43f1f07e821ff3336",
+      "request_sha256": "e88158fb81f31d9cdcff1dc7d9f29e726d84b4e94af2a1d59c600374495aa66f",
+      "source_text_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+      "distinct_token_ids": 46,
+      "fact_paths": [],
+      "child_peak_working_set_bytes": 127795200
+    }
+  },
+  "matching_prefix_tokens_before_edit": 24625,
+  "fresh_tokens_if_prefix_is_restored": 24885,
+  "lookup": {
+    "distinct_cold_keys": 388349,
+    "distinct_edited_keys": 388348,
+    "edited_new_keys_beyond_cold": 79,
+    "no_cache_estimated_cold_512_token_chunks": {
+      "read_requests": 610875,
+      "submitted_aligned_bytes": 2542239744
+    },
+    "eight_way_set_pressure_cold_and_edited_union": {
+      "8192": {
+        "cache_bytes": 623616,
+        "sets_over_capacity": 1024,
+        "distinct_rows_that_cannot_coexist": 380236
+      },
+      "32768": {
+        "cache_bytes": 2494464,
+        "sets_over_capacity": 4096,
+        "distinct_rows_that_cannot_coexist": 355660
+      },
+      "131072": {
+        "cache_bytes": 9977856,
+        "sets_over_capacity": 16380,
+        "distinct_rows_that_cannot_coexist": 257357
+      },
+      "262144": {
+        "cache_bytes": 19955712,
+        "sets_over_capacity": 27454,
+        "distinct_rows_that_cannot_coexist": 132024
+      }
+    },
+    "scope": "Source-derived lookup keys, capacity pressure and uncached aligned submissions. No table payload or model weights loaded."
+  }
+}

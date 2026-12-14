@@ -1,5 +1,7 @@
 # Native HotRod lookup on the 128K-slot prompt
 
+All remaining lookup controls later closed, including the 128K no-cache arm. [Complete six-arm result](2026-12-14-hotrod-qwen4-64k-128k-native-ple-complete.md)
+
 Both **32,768** and **131,072** lookup-cache rows gave the same native counts at 512-token chunks on the exact **98,332-token** input. HotRod issued **5,054** direct reads for the cold request, **zero** on repeat and **88** after the frozen rule edit. The 128-token chunk arm added two cold submissions. Across all three arms, the native reader returned **1,812,455,424** values that exactly matched independent ggml IQ4_NL decoding.
 [Native receipts and inputs](2026-12-14-hotrod-qwen4-128k-native-ple.json) · [Pre-registered trace](2026-12-14-hotrod-qwen4-occupied-ple-trace.md)
 

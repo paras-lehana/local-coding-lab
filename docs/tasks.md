@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**14 December · freeze a more varied 64K source-history control.**
+The native tokenizer counted 49,510 input tokens while preserving all
+three original fact files and the middle edit. The varied background
+raised distinct lookup rows from 5,056 to 388,349. This gives the next
+cache-size comparison two different access patterns at similar context
+lengths. [Exact packet and cache pressure](../reports/2026-12-14-qwen4-varied-64k-packet.md)
+
+**14 December · close the six native HotRod lookup controls.**
+The last two 64K arms and the uncached 128K arm completed. At 98,332
+input tokens and 512-token chunks, disabling the cache increased cold
+submissions from 5,054 to 72,846 and observed gather time from about
+0.7 s to 7.84 s. Verified all 16 phases and corrected the large prompt
+inventory to three supplied fact files. The full-model queue retains
+its separate admission conditions.
+[Complete six-arm results](../reports/2026-12-14-hotrod-qwen4-64k-128k-native-ple-complete.md)
+
 **14 December · verify HotRod's long lookup trace in the native reader.**
 The exact 98,332-token inputs completed at two row-cache capacities and
 two chunk sizes. Both 512-token arms issued 5,054 cold reads, zero on

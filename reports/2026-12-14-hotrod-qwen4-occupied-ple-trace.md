@@ -4,7 +4,7 @@ The 49,123- and 98,332-token prompts each used **5,056 distinct lookup rows**. T
 
 The replay used exact token-vector hashes, the installed model's GGUF metadata, and the pinned HotRod hash and read geometry. It reproduced three previous native direct-read counts of **408, 13,006 and 16,703** for the shorter control prompts. The larger replay itself read metadata and tokens. No language-model requests or full-table reads ran. [Sealed trace and hashes](2026-12-14-hotrod-qwen4-occupied-ple-trace.json) · [Pinned occupied packets](2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md) · [Trace code](../experiments/strata/ple_cache_trace.py)
 
-The subsequent native 128K-slot witness reproduced all nine projected read counts across three chunk/cache arms. [Measured lookup-only results](2026-12-14-hotrod-qwen4-128k-native-ple.md)
+The subsequent native reader reproduced the projected counts and aligned bytes across all 16 phases. The immutable trace JSON's scope description calls the large prompts a six-file history. The frozen packets carry three fact-bearing files. The earlier short six-file comparison is separate. [Measured lookup results and verified paths](2026-12-14-hotrod-qwen4-64k-128k-native-ple-complete.md)
 
 ## Estimated aligned submissions, row cache disabled
 

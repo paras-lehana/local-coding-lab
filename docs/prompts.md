@@ -1,5 +1,23 @@
 # Prompt log — Local Coding Lab
 
+**14 December · calibrate a varied source-history counterpart.**
+
+Verified four native tokenizer runs with zero text weights. The varied
+background used 13 pinned public repository files and retained the
+three fact-bearing files and exact one-rule edit. The comparable 64K
+input size now covers 388,349 distinct lookup rows. Record this as a
+separate fixture when the full-model cache test can run.
+[Packet and lookup trace](../reports/2026-12-14-qwen4-varied-64k-packet.md)
+
+**14 December · seal all six native HotRod lookup arms.**
+
+Reopened each clean Job receipt and raw counter log. The two final 64K
+arms matched their 128K counterparts. The uncached 128K arm matched
+both the 72,846 request prediction and 301 MB of aligned submissions.
+Verified that the large input carried three fact files. The prior native
+six-file control used a separate, more varied packet.
+[Full native results](../reports/2026-12-14-hotrod-qwen4-64k-128k-native-ple-complete.md)
+
 **14 December · run the native 128K-slot lookup witness.**
 
 Built the CPU-only streaming witness, then admitted three separate Jobs in

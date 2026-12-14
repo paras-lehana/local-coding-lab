@@ -1,0 +1,446 @@
+{
+  "scope": "Six CPU-native table read controls for Qwen4 on HotRod. Exact large packet token vectors, owned processes and direct-reader depth 64.",
+  "terminal_scope_sha256": "b6ffa2bd196dee0832ebcf980942dcc383fcb1b34417508025884319c9710c9b",
+  "compiled_source_sha256": "f439bd580d0224dc7d5880bc40424535c15c7fa197d72dfb48da8957cd6a76e8",
+  "native_executable_sha256": "a3ef7a51b6ad7f5b4c2369140d62be850556c4fd2b0fa26b37825ebd1c7a03ed",
+  "prior_partial_report_sha256": "fb05dc533c8245027b78e493b96b39076d9be797a7c974c3ef135dc8b93fe311",
+  "token_packet_report_sha256": "a3dc33b5d082fdeb3e35e186236a5772a128bbfe7beca758cd8892803f2d0145",
+  "comparison_trace_sha256": "912c4c370a46368d35405e59c2f273988c9c0b9d2aa3f4ad01aad87a8ff36f10",
+  "actual_fact_source_paths_by_packet": {
+    "65536": {
+      "cold": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "repeat": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "middle-edit": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "omitted-history": []
+    },
+    "131072": {
+      "cold": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "repeat": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "middle-edit": [
+        "docs/policy/start.md",
+        "docs/policy/region.md",
+        "docs/policy/end.md"
+      ],
+      "omitted-history": []
+    }
+  },
+  "native_generation_requests": 0,
+  "checked_phase_count": 16,
+  "total_reference_matching_values": 2617462784,
+  "matched_counts_and_rounded_byte_totals_in_all_phases": true,
+  "arms": [
+    {
+      "slot_tokens": 131072,
+      "chunk_tokens": 512,
+      "row_cache_capacity": 131072,
+      "entry_snapshot": {
+        "utc_unix": 1797247911.2011087,
+        "ram_available_bytes": 4145225728,
+        "commit_available_bytes": 13432254464,
+        "disk_free_bytes": 13467385856
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "native_input_sha256": "05cdc58530a8d0ae2e517000513f6745b6f25ecd7404a8816f297072c8768468"
+        },
+        {
+          "token_vector_sha256": "2b34c05e305d3074058f1feded38be6b0bd5ad80a6b16d5917c88bca7f2643a0",
+          "native_input_sha256": "8eee3f58a91680ea4739765fef2ea1006110fe24afbcc28c98bf05ff39053896"
+        }
+      ],
+      "log_sha256": "89f211d8a859cda9a2dda6d42e10191c1890790a8036e51032f6b9dbc3b0fb4f",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 672.587,
+          "whole_phase_milliseconds": 1471.6,
+          "new_direct_read_submissions": 5054,
+          "expected_direct_read_submissions": 5054,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.2,
+          "predicted_new_aligned_bytes": 20996096
+        },
+        {
+          "phase": "repeat",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 115.557,
+          "whole_phase_milliseconds": 261.022,
+          "new_direct_read_submissions": 0,
+          "expected_direct_read_submissions": 0,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.6,
+          "predicted_new_aligned_bytes": 0
+        },
+        {
+          "phase": "edited",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5144,
+          "gather_milliseconds": 128.318,
+          "whole_phase_milliseconds": 288.395,
+          "new_direct_read_submissions": 88,
+          "expected_direct_read_submissions": 88,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.4,
+          "cumulative_row_hit_percent": 99.7,
+          "predicted_new_aligned_bytes": 368640
+        }
+      ],
+      "native_receipt_sha256": "fe17763751a3279c61eab3eb35215a7d3163a0a890699ec3fd3c387381583806",
+      "wall_job_seconds": 2.969000000040978,
+      "peak_job_commit_bytes": 156176384,
+      "owned_job_empty": true
+    },
+    {
+      "slot_tokens": 131072,
+      "chunk_tokens": 512,
+      "row_cache_capacity": 32768,
+      "entry_snapshot": {
+        "utc_unix": 1797247918.2592194,
+        "ram_available_bytes": 4134248448,
+        "commit_available_bytes": 13442637824,
+        "disk_free_bytes": 13467369472
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "native_input_sha256": "05cdc58530a8d0ae2e517000513f6745b6f25ecd7404a8816f297072c8768468"
+        },
+        {
+          "token_vector_sha256": "2b34c05e305d3074058f1feded38be6b0bd5ad80a6b16d5917c88bca7f2643a0",
+          "native_input_sha256": "8eee3f58a91680ea4739765fef2ea1006110fe24afbcc28c98bf05ff39053896"
+        }
+      ],
+      "log_sha256": "e182e704952e9c86355382b72e7ac87b5bfdb3f1c2110a6f563a586a6006bca4",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 713.755,
+          "whole_phase_milliseconds": 923.024,
+          "new_direct_read_submissions": 5054,
+          "expected_direct_read_submissions": 5054,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.2,
+          "predicted_new_aligned_bytes": 20996096
+        },
+        {
+          "phase": "repeat",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 108.924,
+          "whole_phase_milliseconds": 253.928,
+          "new_direct_read_submissions": 0,
+          "expected_direct_read_submissions": 0,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.6,
+          "predicted_new_aligned_bytes": 0
+        },
+        {
+          "phase": "edited",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5144,
+          "gather_milliseconds": 139.471,
+          "whole_phase_milliseconds": 300.699,
+          "new_direct_read_submissions": 88,
+          "expected_direct_read_submissions": 88,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.4,
+          "cumulative_row_hit_percent": 99.7,
+          "predicted_new_aligned_bytes": 368640
+        }
+      ],
+      "native_receipt_sha256": "bd66fab271e7bda4601c2f3ce273ed3e36335758366da9f8927b6390e8451905",
+      "wall_job_seconds": 1.6089999999967404,
+      "peak_job_commit_bytes": 156127232,
+      "owned_job_empty": true
+    },
+    {
+      "slot_tokens": 131072,
+      "chunk_tokens": 128,
+      "row_cache_capacity": 32768,
+      "entry_snapshot": {
+        "utc_unix": 1797247967.9810855,
+        "ram_available_bytes": 4165873664,
+        "commit_available_bytes": 13423947776,
+        "disk_free_bytes": 13467348992
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "native_input_sha256": "05cdc58530a8d0ae2e517000513f6745b6f25ecd7404a8816f297072c8768468"
+        },
+        {
+          "token_vector_sha256": "2b34c05e305d3074058f1feded38be6b0bd5ad80a6b16d5917c88bca7f2643a0",
+          "native_input_sha256": "8eee3f58a91680ea4739765fef2ea1006110fe24afbcc28c98bf05ff39053896"
+        }
+      ],
+      "log_sha256": "b578c63672d859f7f08709cb4d555be7afe7f5ae4bfe79470b68ffe2b1a15256",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 730.568,
+          "whole_phase_milliseconds": 983.684,
+          "new_direct_read_submissions": 5056,
+          "expected_direct_read_submissions": 5056,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.6,
+          "predicted_new_aligned_bytes": 21004288
+        },
+        {
+          "phase": "repeat",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 147.947,
+          "whole_phase_milliseconds": 353.316,
+          "new_direct_read_submissions": 0,
+          "expected_direct_read_submissions": 0,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.8,
+          "predicted_new_aligned_bytes": 0
+        },
+        {
+          "phase": "edited",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5144,
+          "gather_milliseconds": 164.13,
+          "whole_phase_milliseconds": 361.604,
+          "new_direct_read_submissions": 88,
+          "expected_direct_read_submissions": 88,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.4,
+          "cumulative_row_hit_percent": 99.9,
+          "predicted_new_aligned_bytes": 368640
+        }
+      ],
+      "native_receipt_sha256": "3f9740a27a84d3d562d0051181c165833d5ed4b2bf2faac1f0549cf589ddc147",
+      "wall_job_seconds": 1.875,
+      "peak_job_commit_bytes": 156127232,
+      "owned_job_empty": true
+    },
+    {
+      "slot_tokens": 65536,
+      "chunk_tokens": 512,
+      "row_cache_capacity": 131072,
+      "entry_snapshot": {
+        "utc_unix": 1797248302.378849,
+        "ram_available_bytes": 4092329984,
+        "commit_available_bytes": 13468024832,
+        "disk_free_bytes": 13466341376
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "ab2f7d887759956ff0881b1f508f3415ee3f44ab31d430b247bdf0d57f401133",
+          "native_input_sha256": "7d53d85559a39d9375bafa163835e8356cee193e6a3bab3312ec167bdcd7faed"
+        },
+        {
+          "token_vector_sha256": "e43d5e853d094ac8aaa263b020988bd90964788793b6d1798bd79db77c165098",
+          "native_input_sha256": "048c91a132174c48f6897216fd5cd00a62aec01c7f3b52f625b87e1df77154c4"
+        }
+      ],
+      "log_sha256": "94ad52b27c26ed3a84ec973f7222156d7aa829585e2beff3d8d6a1f031518a33",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 591.843,
+          "whole_phase_milliseconds": 1328.56,
+          "new_direct_read_submissions": 5054,
+          "expected_direct_read_submissions": 5054,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 98.4,
+          "predicted_new_aligned_bytes": 20996096
+        },
+        {
+          "phase": "repeat",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 69.4685,
+          "whole_phase_milliseconds": 143.517,
+          "new_direct_read_submissions": 0,
+          "expected_direct_read_submissions": 0,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.2,
+          "predicted_new_aligned_bytes": 0
+        },
+        {
+          "phase": "edited",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5144,
+          "gather_milliseconds": 80.7562,
+          "whole_phase_milliseconds": 165.317,
+          "new_direct_read_submissions": 88,
+          "expected_direct_read_submissions": 88,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.4,
+          "cumulative_row_hit_percent": 99.5,
+          "predicted_new_aligned_bytes": 368640
+        }
+      ],
+      "native_receipt_sha256": "dcc6f23c12a0a88050ef531fde2f56cde97acc6543c85328c0e61bbb06e4c6a9",
+      "wall_job_seconds": 1.7810000000172295,
+      "peak_job_commit_bytes": 155516928,
+      "owned_job_empty": true
+    },
+    {
+      "slot_tokens": 65536,
+      "chunk_tokens": 512,
+      "row_cache_capacity": 32768,
+      "entry_snapshot": {
+        "utc_unix": 1797248308.2597148,
+        "ram_available_bytes": 4080398336,
+        "commit_available_bytes": 13434650624,
+        "disk_free_bytes": 13466324992
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "ab2f7d887759956ff0881b1f508f3415ee3f44ab31d430b247bdf0d57f401133",
+          "native_input_sha256": "7d53d85559a39d9375bafa163835e8356cee193e6a3bab3312ec167bdcd7faed"
+        },
+        {
+          "token_vector_sha256": "e43d5e853d094ac8aaa263b020988bd90964788793b6d1798bd79db77c165098",
+          "native_input_sha256": "048c91a132174c48f6897216fd5cd00a62aec01c7f3b52f625b87e1df77154c4"
+        }
+      ],
+      "log_sha256": "3bedb006f53a0e24be3632f905e0929ec53f3417402ab559a9b46802ac6cc78a",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 586.465,
+          "whole_phase_milliseconds": 701.616,
+          "new_direct_read_submissions": 5054,
+          "expected_direct_read_submissions": 5054,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 98.4,
+          "predicted_new_aligned_bytes": 20996096
+        },
+        {
+          "phase": "repeat",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 53.0817,
+          "whole_phase_milliseconds": 126.369,
+          "new_direct_read_submissions": 0,
+          "expected_direct_read_submissions": 0,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.0,
+          "cumulative_row_hit_percent": 99.2,
+          "predicted_new_aligned_bytes": 0
+        },
+        {
+          "phase": "edited",
+          "input_tokens": 49123,
+          "verified_values": 100603904,
+          "distinct_reference_rows": 5144,
+          "gather_milliseconds": 62.6079,
+          "whole_phase_milliseconds": 134.871,
+          "new_direct_read_submissions": 88,
+          "expected_direct_read_submissions": 88,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 21.4,
+          "cumulative_row_hit_percent": 99.5,
+          "predicted_new_aligned_bytes": 368640
+        }
+      ],
+      "native_receipt_sha256": "f81c2af7000327ad79f30574bbb4122cc1cf9ecee7d39fa3a7fe9a3939baaec0",
+      "wall_job_seconds": 1.077999999979511,
+      "peak_job_commit_bytes": 155521024,
+      "owned_job_empty": true
+    },
+    {
+      "slot_tokens": 131072,
+      "chunk_tokens": 512,
+      "row_cache_capacity": 0,
+      "entry_snapshot": {
+        "utc_unix": 1797248321.4512012,
+        "ram_available_bytes": 4060012544,
+        "commit_available_bytes": 13444190208,
+        "disk_free_bytes": 13466304512
+      },
+      "input_pins": [
+        {
+          "token_vector_sha256": "0ec7fe40805d06157ba46d5a66a081e517549167192361f43aa2e0bf4bfd9eae",
+          "native_input_sha256": "05cdc58530a8d0ae2e517000513f6745b6f25ecd7404a8816f297072c8768468"
+        },
+        {
+          "token_vector_sha256": "2b34c05e305d3074058f1feded38be6b0bd5ad80a6b16d5917c88bca7f2643a0",
+          "native_input_sha256": "8eee3f58a91680ea4739765fef2ea1006110fe24afbcc28c98bf05ff39053896"
+        }
+      ],
+      "log_sha256": "5a3f58e63502ff7ce9a3f753a87fff6e1d5b91c119f2d882d444aeb6f2282128",
+      "phases": [
+        {
+          "phase": "cold",
+          "input_tokens": 98332,
+          "verified_values": 201383936,
+          "distinct_reference_rows": 5056,
+          "gather_milliseconds": 7836.73,
+          "whole_phase_milliseconds": 8103.98,
+          "new_direct_read_submissions": 72846,
+          "expected_direct_read_submissions": 72846,
+          "read_submission_prediction_matches": true,
+          "cumulative_read_mb_reported_rounded": 301.0,
+          "cumulative_row_hit_percent": 0.0,
+          "predicted_new_aligned_bytes": 301047808
+        }
+      ],
+      "native_receipt_sha256": "415056f0283a83272b5c361a5a640d2fcf9ece0d2e98729826a4d6f1c96620b4",
+      "wall_job_seconds": 8.25,
+      "peak_job_commit_bytes": 156119040,
+      "owned_job_empty": true
+    }
+  ],
+  "limits": "No model inference, attention KV or full-model prefill was measured. Native counters describe aligned reader submissions and may include repeated SSD pages. Timings were sampled once per arm on the normal desktop."
+}

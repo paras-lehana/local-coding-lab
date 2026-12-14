@@ -2,7 +2,21 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
-**Latest 14 December · verify the 128K lookup trace natively.** HotRod's
+**Latest 14 December · prepare a varied 64K history at matched size.** The
+native tokenizer measured 49,510 input tokens against 49,123 on the
+repeated archive. Distinct lookup rows rose from 5,056 to 388,349. The
+same three fact files, zero and false values, region edit and omission
+remain pinned. Compare the cache sizes on both inputs when the full
+model fits. [Varied packet and exact source pins](../../../reports/2026-12-14-qwen4-varied-64k-packet.md)
+
+**14 December · close native 64K and 128K lookup controls.** The
+last three arms passed, including 72,846 cold read submissions with the
+128K row cache disabled. The 32,768-row and 131,072-row arms match on the
+large repeated prompts, which each supply three fact-bearing files. Full
+model trials remain queued with their own resource checks.
+[Six native arms and exact file inventory](../../../reports/2026-12-14-hotrod-qwen4-64k-128k-native-ple-complete.md)
+
+**14 December · verify the 128K lookup trace natively.** HotRod's
 direct reader matched the reference across all nine completed phases.
 32,768 rows matched the 131,072-row control at 512-token chunks. The
 128-token arm added two cold reads. The scheduler keeps the remaining
