@@ -6,9 +6,9 @@
 LFM3 Q6 closed its early window without admission. The Qwen3 0.6B Q8 CPU
 worker deferred at its own recheck before loading and restored HotRod's
 ownership. The native vocabulary path verified the eight exact frozen
-prompts in 113–212 tokens. The one-time trim observer saw no near-floor
-window. A bounded retry adds 64 MiB before creating its helper and keeps
-the original 4.25 GiB weight-load floor.
+prompts in 113–212 tokens. A bounded retry passed review and then measured
+4.206 GiB at the 4.25 GiB final launch check. Both owned-observer trim checks
+finished with zero actions. The Indic quality cases await fresh admission.
 [Input budget and current ownership](../../../reports/2026-12-14-qwen3-q8-indic-native-token-preflight.md)
 
 **Latest 14 December · verify the HotRod six-file tool history.** All

@@ -3,9 +3,9 @@
 **14 December · stage the frozen Hindi and Hinglish prompts.**
 The 2K CPU profile measured 113–212 input tokens across all eight
 questions and reproduced the 13-token greeting. The first weighted trial
-deferred at the worker recheck before loading. The bounded retry logs the
-individual worker checks. Its 64-token cap and 12-second deadline define
-a distinct short-output cohort.
+deferred at the worker recheck before loading. The retry reached the final
+launch check at 4.206 GiB against 4.25 GiB. Its 64-token cap and 12-second
+deadline define a distinct short-output cohort.
 [Exact prompt hashes and admission evidence](../../../reports/2026-12-14-qwen3-q8-indic-native-token-preflight.md)
 
 **14 December · constrain the Lantern output.** Both Q8 and both Q4

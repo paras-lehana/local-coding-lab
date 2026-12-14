@@ -204,5 +204,39 @@
     "retry_plan_sha256": "08a78918008ba99f0ab2aba7e74b5c5c16d77039e731e5363cc790a57d7246b3",
     "retry_spawn_headroom_bytes": 67108864,
     "retry_records_individual_worker_checks": true
+  },
+  "retry_terminal": {
+    "outcome": "capacity-deferred-at-launch",
+    "sample_count": 107,
+    "eligible_samples": 2,
+    "peak_sample_available_ram_bytes": 4653297664,
+    "before_review_available_ram_bytes": 4598411264,
+    "after_review_available_ram_bytes": 4585717760,
+    "guard_results_before_and_after_review": "all passed",
+    "launch_available_ram_gib": 4.206165313720703,
+    "launch_available_commit_gib": 13.937252044677734,
+    "launch_minimum_available_ram_gib": 4.25,
+    "native_job_created": false,
+    "native_requests": 0,
+    "prior_observer_restored": true,
+    "terminal_sha256": "3ef27d9f6d62ad52c675256e68531137bbf8fd2185256784c28056a51b53ce29",
+    "worker_terminal_sha256": "d126bc9202020223e4854c04372b6d9bfb971ecc0d318332d0886fc03b5e2a02",
+    "before_review_sha256": "b944dacb4a90b707369d7dddfce6235fa738e363fc5ff229f4e8d0b599651bba",
+    "after_review_sha256": "f0302a5d96be275aea2030389467e82bf2fd9e4cfca3cea0d849423ed38b2757",
+    "launch_admission_sha256": "cdb64632d15694f6468d33993e455e2b0ca30741d31072db2b42d166d5a67bc7",
+    "restoration_sha256": "b27abcddc56624c4a80e631b13351cab4d9cb8c29bd0aec17f922dfb16668964",
+    "sample_stream_sha256": "612f1b95ecc42a4d09d20fe7737b8644c4244f8509061c3e06020ba9d5fec1f5"
+  },
+  "scoped_ram_resample": {
+    "outcome": "near-window-not-observed",
+    "samples": 89,
+    "peak_available_ram_bytes": 4561174528,
+    "near_window_lower_bytes": 4596957184,
+    "near_window_upper_exclusive_bytes": 4630511616,
+    "observer_trimmed": 0,
+    "owner_apps_closed": 0,
+    "standby_purged": false,
+    "plan_sha256": "509a658c5a427ab379ec3116895e271df998bd09500eb5e369d5f32c2d14bd7e",
+    "receipt_sha256": "15bcc90d2ba3b85e737f30664a916394df46337c5eced73a68e2b90e741469b6"
   }
 }
