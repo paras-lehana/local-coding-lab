@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**14 December · run the HotRod Qwen4 Windows packer preflight.**
+The installed Q4 and two publisher shard prefixes passed the native
+packer's tensor accounting. Two controls rejected an incompatible
+in-body draft mode and a truncated length. Compared the fused row
+ranges at **30** layers and tested two real projection conversions.
+The installed route needs about **1.09 GiB**
+more disk before temporary side files. CUDA and live workflow results
+remain open. [Exact packer evidence](../reports/2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
 **14 December · verify sixteen literal streams during LFM3 admission.**
 The Sarvam-M thinking-on Hindi reply began emitting visible text at
 **11.94 s** and its separate diagnostic final began at **403.17 s**.

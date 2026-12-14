@@ -1,0 +1,267 @@
+{
+  "scope": "Pinned HotRod packer on Windows with file-length-only native tensor mappings",
+  "source_revision": "e7de63f2f414c92acfd33ae74932b7ee993a1b0d",
+  "source_sha256": {
+    "README.md": "b8961c0cad27563a3ad5b1b039aac680da8622bae4af6dd972ae429b58e29925",
+    "CMakeLists.txt": "fa356b90ab30dd6b367727e162029ecac0268a7138c31101f52d7bcb45803e95",
+    "iq_pack.py": "9ac714f458809055aea2926d5026d3eb75c7bfa4180ef90d1d2f685153257d9f",
+    "gguf_reader.py": "5ecf739bb3c2f07bc7f889f7f3a455e3dfdb40068409e10781a1a9b2be289b5e",
+    "generate.cpp": "f64b73cddcb68349ad3d24745818e89cf9df90af0a8204ee0006f3c53c506812",
+    "mtp_rt_any.py": "e431972aafcd083bd192677c9bbaf2aad010965b4a62ac17adaad793688a129e"
+  },
+  "publisher_revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+  "publisher_prefixes": {
+    "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf": {
+      "path": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+      "bytes": 24719106144,
+      "lfs_sha256": "df7f699db92f4950ec820c89925eb40d912ea6a4c3f0388610b37ffe8a9421e6",
+      "prefix_bytes": 12582912,
+      "prefix_sha256": "873a2fd79e620dffeeefc6c7c53d2f160f1fcfe3f76d6ef67a098f80e4753a9f"
+    },
+    "Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf": {
+      "path": "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+      "bytes": 11520258240,
+      "lfs_sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+      "prefix_bytes": 65536,
+      "prefix_sha256": "ab0c9a1401438b6daced42f06315b7162095c61546d8f0d28c24c5e3cef0c460"
+    }
+  },
+  "mtp_q8_0": {
+    "filename": "MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf",
+    "bytes": 2006805984,
+    "lfs_sha256": "09ee7bbed8eb6e8108c4d5eadbfb34f24e899a74ebae65a6675e7b0d660d7cf6"
+  },
+  "headers": {
+    "local": [
+      {
+        "shard": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "header_bytes": 10948032,
+        "tensors": 0,
+        "ple_tensor_type": null,
+        "ple_tensor_bytes": null
+      },
+      {
+        "shard": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "header_bytes": 8768,
+        "tensors": 118,
+        "ple_tensor_type": "IQ4_NL",
+        "ple_tensor_bytes": 11520258048
+      },
+      {
+        "shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "header_bytes": 48032,
+        "tensors": 764,
+        "ple_tensor_type": null,
+        "ple_tensor_bytes": null
+      }
+    ],
+    "publisher": [
+      {
+        "shard": "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+        "header_bytes": 11006560,
+        "tensors": 911,
+        "ple_tensor_type": null,
+        "ple_tensor_bytes": null
+      },
+      {
+        "shard": "Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+        "header_bytes": 192,
+        "tensors": 1,
+        "ple_tensor_type": "IQ4_NL",
+        "ple_tensor_bytes": 11520258048
+      }
+    ]
+  },
+  "results": {
+    "installed-ggml-q4km.strict": {
+      "return_code": 0,
+      "error": null,
+      "metadata_length_checks": [
+        "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf"
+      ],
+      "summary": [
+        "model shards: Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf, Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf, Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "dry run: 3 shard(s), 882 source tensors; block_count 40, pack layers 40, nextn skipped 0 tensors (0.00 MiB)",
+        "  per_layer_token_embd.weight              shape=[128, 160003584] type=IQ4_NL  bytes=11520258048  not packed: served from Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf, 160003584 rows of 72 bytes (row bytes derived: 128 values of IQ4_NL)",
+        "experts: 120 expert tensors (256 per expert), 18119393280 bytes (16.88 GiB) in native_experts.txt (or experts.bin)",
+        "dense.bin (predicted, before 64-byte padding): 1578258944 bytes; served natively: 193 tensors, 1789263872 bytes",
+        "needs --compat-bf16 (rounded BF16 conversion): 121 tensors, e.g. blk.20.hc_attn_up.weight, blk.1.hc_attn_up.weight, blk.10.hc_attn_up.weight, blk.21.hc_attn_up.weight",
+        "self-check: source bytes carried 32886833664 = total 32886833664 - nextn 0: OK",
+        "expert table: n_expert 256, total 18119393280 bytes"
+      ],
+      "stdout_sha256": "f8cf83db58bd20c9090823124166df61a94083c1b846d6e298df48e13ae6e99d"
+    },
+    "installed-ggml-q4km.compat-layout": {
+      "return_code": 0,
+      "error": null,
+      "metadata_length_checks": [
+        "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf"
+      ],
+      "summary": [
+        "model shards: Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf, Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf, Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "dry run: 3 shard(s), 882 source tensors; block_count 40, pack layers 40, nextn skipped 0 tensors (0.00 MiB)",
+        "  per_layer_token_embd.weight              shape=[128, 160003584] type=IQ4_NL  bytes=11520258048  not packed: served from Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf, 160003584 rows of 72 bytes (row bytes derived: 128 values of IQ4_NL)",
+        "experts: 120 expert tensors (256 per expert), 18119393280 bytes (16.88 GiB) in native_experts.txt (or experts.bin)",
+        "dense.bin (predicted, before 64-byte padding): 1578258944 bytes; served natively: 193 tensors, 1789263872 bytes",
+        "self-check: source bytes carried 32886833664 = total 32886833664 - nextn 0: OK",
+        "expert table: n_expert 256, total 18119393280 bytes"
+      ],
+      "stdout_sha256": "963d1274defac96346569f9bc24b19ad9c6b4ba2343072eaa4cafc079b21f247"
+    },
+    "publisher-unsloth-ud-q4kxl.strict": {
+      "return_code": 0,
+      "error": null,
+      "metadata_length_checks": [
+        "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+      ],
+      "summary": [
+        "model shards: Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf, Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+        "dry run: 2 shard(s), 912 source tensors; block_count 41, pack layers 40, nextn skipped 30 tensors (566.37 MiB)",
+        "  per_layer_token_embd.weight              shape=[128, 160003584] type=IQ4_NL  bytes=11520258048  not packed: served from Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf, 160003584 rows of 72 bytes (row bytes derived: 128 values of IQ4_NL)",
+        "experts: 120 expert tensors (256 per expert), 21390950400 bytes (19.92 GiB) in native_experts.txt (or experts.bin)",
+        "dense.bin (predicted, before 64-byte padding): 1611813376 bytes; served natively: 192 tensors, 1393991680 bytes",
+        "needs --compat-bf16 (rounded BF16 conversion): 302 tensors, e.g. blk.0.hc_attn_down.weight, blk.0.hc_attn_inject.weight, blk.0.hc_ffn_down.weight, blk.0.hc_ffn_inject.weight",
+        "self-check: source bytes carried 35634471424 = total 36228357632 - nextn 593886208: OK",
+        "expert table: n_expert 256, total 21390950400 bytes"
+      ],
+      "stdout_sha256": "e927e754ba54001606c370797d2802b8596c8d009b0e2752ee525daad51e5535"
+    },
+    "publisher-unsloth-ud-q4kxl.compat-layout": {
+      "return_code": 0,
+      "error": null,
+      "metadata_length_checks": [
+        "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+        "Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+      ],
+      "summary": [
+        "model shards: Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf, Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf",
+        "dry run: 2 shard(s), 912 source tensors; block_count 41, pack layers 40, nextn skipped 30 tensors (566.37 MiB)",
+        "  per_layer_token_embd.weight              shape=[128, 160003584] type=IQ4_NL  bytes=11520258048  not packed: served from Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf, 160003584 rows of 72 bytes (row bytes derived: 128 values of IQ4_NL)",
+        "experts: 120 expert tensors (256 per expert), 21390950400 bytes (19.92 GiB) in native_experts.txt (or experts.bin)",
+        "dense.bin (predicted, before 64-byte padding): 1611813376 bytes; served natively: 192 tensors, 1393991680 bytes",
+        "self-check: source bytes carried 35634471424 = total 36228357632 - nextn 593886208: OK",
+        "expert table: n_expert 256, total 21390950400 bytes"
+      ],
+      "stdout_sha256": "499526759586023b08e38e8df3d59fd7a0add86367a3e0d177d7a5304aff7e6f"
+    },
+    "publisher-truncated-length-negative": {
+      "return_code": null,
+      "error": "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf: unsupported or truncated tensor blk.0.ffn_gate_inp.weight",
+      "metadata_length_checks": [
+        "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+      ],
+      "summary": [],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "publisher-native-mtp-in-body-negative": {
+      "return_code": 2,
+      "error": null,
+      "metadata_length_checks": [],
+      "summary": [
+        "--keep-nextn is not implemented: the nextn (MTP) block is not packed (refused, nothing written)"
+      ],
+      "stdout_sha256": "aa763d08d132ae672d6479fe1d5853eade0bbf9eca545df7e310a0f900e5e57d"
+    }
+  },
+  "full_weight_transfers": 0,
+  "engine_launches": 0,
+  "model_requests": 0,
+  "pack_outputs": 0,
+  "dry_run_receipt_sha256": "cf94485048c4a0456d5840704a9d09cf5b082635851e32b638db9cd7f49c0361",
+  "layout_and_conversion_receipt_sha256": "55f747a8fde8773f63bb0a21ee9eacc309e4a6c931371ab28ec1b24043aa05fc",
+  "additional_source_sha256": {
+    "_paths.py": "31b0f4d27d66b32793074ad1ff00a7a9b5938dc63dca3ffe79a8de5df7b37d27"
+  },
+  "layout_and_conversion": {
+    "native_source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "native_qwen4_graph_sha256": "5a7b41cc694ac1f5af1798f91f363c53f60e5a2d68e00552b107f19257a4a2a9",
+    "gguf_python_revision": "3cf03257f219afbe7334045ff7c6a06ac68c627d",
+    "gguf_python_quants_sha256": "123b9d5741ede6ca8a321d7e08d43c8a0bd9fb53ec4f786323f5d9b9a214b4e8",
+    "row_geometry": {
+      "qkv_gate_layers": 30,
+      "qkv_rows": 8192,
+      "gate_rows": 4096,
+      "beta_alpha_layers": 30,
+      "beta_or_alpha_rows": 32,
+      "interleaved_negative_control": true
+    },
+    "dense_forecast": {
+      "pieces": 708,
+      "bytes_before_padding": 1578258944,
+      "upper_bound_padding_bytes": 44604,
+      "bf16_forms_from_source": {
+        "Q8_0": 121,
+        "F32": 80,
+        "BF16": 202
+      }
+    },
+    "bounded_conversions": [
+      {
+        "tensor": "blk.0.ffn_gate_inp_shexp.weight",
+        "source_shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "source_byte_range": [
+          3030866848,
+          3030875039
+        ],
+        "source_sha256": "615b205db77dc3044e3c3bd5df0f7b136bfb977118ddddaa2e91bd817583220d",
+        "converted_sha256": "6b0ebddc027d5c62b8ca70b4e9bbb96420ed3f929ba4c70c227369d853b47ec4",
+        "source_encoding": "F32",
+        "values": 2048,
+        "strict_accepted": true,
+        "compat_conversion_exact": true,
+        "values_that_changed": 0,
+        "max_abs_difference": 0.0
+      },
+      {
+        "tensor": "blk.0.hc_attn_up.weight",
+        "source_shard": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "source_byte_range": [
+          3706884384,
+          3709112607
+        ],
+        "source_sha256": "fa62e1caa265504032af0c8a8118079038cd0acb12bda7b6f71e750b6fad9d1f",
+        "converted_sha256": "c960d3f3fea94ae233308f4eabb8b96c07b68da2c3616eaa65808c32458407eb",
+        "source_encoding": "Q8_0",
+        "values": 2097152,
+        "strict_accepted": false,
+        "compat_conversion_exact": false,
+        "values_that_changed": 2009196,
+        "max_abs_difference": 0.00384521484375
+      }
+    ]
+  },
+  "minimum_disk_bounds": {
+    "free_bytes": 13827166208,
+    "existing_reserve_bytes": 13421772800,
+    "local_dense_with_upper_alignment_bytes": 1578303548,
+    "local_dense_plus_reserve_bytes": 15000076348,
+    "local_gap_bytes": 1172910140,
+    "publisher_text_gguf_bytes": 36239364384,
+    "publisher_dense_before_padding_bytes": 1611813376,
+    "publisher_text_dense_plus_reserve_before_padding_bytes": 51272950560,
+    "publisher_text_dense_plus_raw_q8_mtp_and_reserve_before_padding_bytes": 53279756544
+  },
+  "source_only_control": {
+    "server_minimum_verify_window": 2,
+    "candidate_flags": [
+      "--spec",
+      "2",
+      "--suffix-draft",
+      "0",
+      "--lookup-chain",
+      "0"
+    ],
+    "omit_mtp_path": true,
+    "candidate_environment": {
+      "STRATA_ROUTE_RESIDENT": "0",
+      "STRATA_LA_LEARN": "0",
+      "STRATA_LEARN_PROFILE": "0"
+    },
+    "requires_native_witness": true
+  }
+}

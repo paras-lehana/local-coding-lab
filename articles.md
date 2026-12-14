@@ -1035,6 +1035,17 @@ evidence supporting the experiment design, not a new local quality score.
 
 ## 2 December: new supplied articles and HotRod review
 
+**14 December · Qwen4 on HotRod.** The new branch reports **110–138 tok/s**
+on short exact-answer requests using MTP on one Linux RTX 3060. Its
+own reduced-resource simulation documents wrong digits with expert
+stand-ins. On Windows we verified that the new packer recognizes the
+installed Q4 layout, that the QKV and beta/alpha splits match the
+existing runtime, and that one Q8_0 projection conversion changes
+values. Qualify a text-only route with exact expert routing first and
+keep the publisher's throughput as a separate reference.
+[Pinned publisher readme](https://github.com/sangharshadhyeta/Strata-HotRod/blob/e7de63f2f414c92acfd33ae74932b7ee993a1b0d/README.md#qwen4-35b-a3b)
+· [Local Windows evidence](reports/2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
 The earlier dated rows remain intact. This addition reviews four new supplied
 articles and the forwarded HotRod article against primary sources. It adds no
 inference result. Full claims, citations and controlled experiments are in the

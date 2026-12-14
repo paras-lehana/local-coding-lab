@@ -1,5 +1,61 @@
 # Prompt log — Local Coding Lab
 
+**14 December · qualify the new Qwen4 HotRod route while LFM3 waits.**
+Resolve the exact branch and package, run the packer against both layouts
+without making a model copy, and check whether the conversion can change
+the comparison.
+
+#### A. Business summary
+
+The installed Qwen4 can be considered for the new HotRod branch without
+a second full-model download. The proposed pack needs more disk and at
+least one converted projection changes weight values.
+
+#### B. Technical summary
+
+Pinned the fork and its Python quantization reader, verified bounded
+publisher ranges, and ran four dry-run conditions and two negative
+controls. Checked all 30 relevant split layers and two real numeric
+conversions. The local packer accounts for 882 tensors and forecasts
+1.47 GiB of new dense data. The publisher Q4_K_XL and Q8_0 MTP file
+identities are pinned separately.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Test installed Qwen4 with the new HotRod packer | Partial | Header and projection checks completed |
+| Continue the primary LFM3 run | Pending | Active native admission observer |
+| Reclaim sufficient disk and run Windows CUDA | Pending | At least 1.09 GiB is missing for dense output and reserve |
+
+#### D. Additional findings
+
+Native serving requires a verify window of at least two even with the
+MTP file omitted. The first control explicitly disables suffix and
+chained lookup and will verify actual draft counters.
+
+#### E. Pending items
+
+Native comparison on Windows, saved editor task, draft acceptance and
+exact versus substituted expert comparisons remain open. The primary
+campaign keeps its model checklists and existing physical-memory gates.
+
+#### F. Suggestions
+
+Keep the installed pack as the lower disk option and use exact routing
+and no draft proposals first. Judge the changed weights on held-out
+code behavior before comparing speed.
+
+#### G. Manager Copy Block
+
+```text
+HotRod's new Qwen4 branch can read the installed model layout.
+A real packing conversion changes some projection values.
+The native comparison needs another 1.1 GiB of disk plus side files.
+```
+
+[Full HotRod preflight](../reports/2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
 **14 December · benchmark exact-final delivery while the native queue waits.**
 Match the saved Sarvam-M and Param2 streams to their original requests,
 validate which part of each reply reached the visible channel, and pin

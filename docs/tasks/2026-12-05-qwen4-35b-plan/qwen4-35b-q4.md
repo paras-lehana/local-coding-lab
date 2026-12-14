@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December · check the HotRod branch against the installed Q4.**
+The header-only packer accounted for all **882 tensors** and projected
+**1.47 GiB** of additional dense data. It flagged **121** Q8_0
+projections for BF16 packing. One real conversion changed decoded values.
+The row splits agree with the installed graph at **30** layers, and the
+disk snapshot left about **1.09 GiB** still needed
+before the temporary pack can be made with reserve.
+[Windows packer checks](../../../reports/2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
 **14 December · Windows worker-pool liveness.**
 The capped Q4 CPU worker-pool reply passed **8/10** individual Windows
 Node checks. Bounded parallelism and synchronous results stayed pending.

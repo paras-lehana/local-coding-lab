@@ -1,5 +1,13 @@
 # December articles, current leaders and next experiments
 
+**14 December · add HotRod's new Qwen4 branch to the engine comparison.**
+The exact branch packer passed tensor accounting on the installed Q4
+headers and the published Unsloth Q4_K_XL prefix pair. One actual
+projection changes under BF16 packing, so compare this scope as a
+deployment change. The local pack needs at least **13.97 GiB**
+free including the current reserve.
+[Exact artifact and routing controls](../../../reports/2026-12-14-hotrod-qwen4-windows-packer-preflight.md)
+
 **14 December · isolate four more archived worker-pool answers.**
 Qwen4 capped CPU passed **8/10** timed named checks. Qwen3.5 9B CPU and
 Gemma 3 4B QAT each passed **7/10**, and Qwen3 1.7B Q6 passed **6/10**.
