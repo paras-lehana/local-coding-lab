@@ -2,7 +2,14 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
-**Latest 14 December · trace HotRod's longer lookup paths.** The exact
+**Latest 14 December · verify the 128K lookup trace natively.** HotRod's
+direct reader matched the reference across all nine completed phases.
+32,768 rows matched the 131,072-row control at 512-token chunks. The
+128-token arm added two cold reads. The scheduler keeps the remaining
+lookup runs below the stock Qwen4 priority window. Full-model tests await
+their own launch conditions. [Exact native evidence](../../../reports/2026-12-14-hotrod-qwen4-128k-native-ple.md)
+
+**14 December · trace HotRod's longer lookup paths.** The exact
 49,123- and 98,332-token packets each have 5,056 unique lookup keys. Three
 short controls match native submission counts. Cache capacity of 32,768
 has no set conflicts here, but issued repeat reads in the earlier varied

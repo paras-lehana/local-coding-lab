@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**14 December · run the native 128K-slot lookup witness.**
+
+Built the CPU-only streaming witness, then admitted three separate Jobs in
+stock Qwen4's waiting window. All matched the reference values and projected
+direct-read counts. Timings exclude full-model prefill and generation. The
+observer retains the other three arms at their original resource floors.
+[Configuration and receipts](../reports/2026-12-14-hotrod-qwen4-128k-native-ple.md)
+
 **14 December · size HotRod's row cache for the long-context replay.**
 
 Replayed both exact occupied token packets through the pinned lookup-key and

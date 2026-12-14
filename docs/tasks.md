@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · verify HotRod's long lookup trace in the native reader.**
+The exact 98,332-token inputs completed at two row-cache capacities and
+two chunk sizes. Both 512-token arms issued 5,054 cold reads, zero on
+repeat, and 88 after the edit. All 1.81 billion returned values matched
+the separate ggml reference. The remaining lookup arms keep their
+admission floors, and stock Qwen4 retains the primary model slot.
+[Native lookup results](../reports/2026-12-14-hotrod-qwen4-128k-native-ple.md)
+
 **14 December · trace HotRod's lookup cache on the 64K and 128K packets.**
 The read-geometry check matched three previous native submission counts.
 Both exact large inputs use 5,056 lookup keys. A conflict-free 32,768-row
