@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**14 December · verify what can run on the workstation now.** The eleven December
+reviews retain their individual decisions. Qwen4 leads the measured linked-rule
+and saved-edit workflow. The new check found **3.07 GiB** available RAM and
+roughly **5.6 GiB** free VRAM while the verified native head remained below
+its **10 GiB** load floor. A verified lower-RAM Node grader has added scoped
+JavaScript results while the engine and higher-precision comparisons wait.
+[Ranked resume order](docs/tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+· [Native and archived grading status](reports/2026-12-14-worker-pool-native-windows-preflight.md)
+
 **14 December ? stress-test the Python coding claims.**
 Qwen4 Q4 and Coder 14B Q4 both pass the archived inventory follow-up
 with retained stock. Several models lost later valid reservations after

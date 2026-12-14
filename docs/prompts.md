@@ -1,5 +1,74 @@
 # Prompt log — Local Coding Lab
 
+**14 December · reread the article decisions and verify the next native gates.**
+Keep the eleven reviews connected to current ranks, confirm what the workstation
+can run, and advance the two pending worker-pool grader cases without competing
+with the native queue.
+[Current plan and ranks](tasks/2026-12-11-december-article-review/2026-12-13-article-decisions-and-current-ranks.md)
+
+#### A. Business summary
+
+Qwen4 Q4 remains the instruction-heavy leader and the only result in the ranked
+comparison with the verified Continue merge save. The Qwen4 queue logged zero
+admissions in 275 samples. The archive gained a verified lower-RAM Windows
+grader, two diagnosed full-suite exits and scoped results for both replies.
+
+#### B. Technical summary
+
+At about 06:59 IST, the current native sample reported 3.07 GiB available
+RAM and 5,744 MiB free VRAM. The separate Windows counters identified about
+2,991 MiB on standby. An authored Node probe reached a process-creation
+error under a derived, unregistered AppContainer identity. The corrected
+profile and entry path passed the isolation probe and both authored grading
+controls. The 8B scored 2/8 independently. The compact Q8 scored 3/9.
+All ten named cases were attempted for each. Removed six closed lab copies
+after verifying their hashes. Published this state in the article ledger, both plan views, the
+task log and the Windows preflight report. No editor or weights ran in
+this preflight.
+
+#### C. Pointer status
+
+| # | Pointer | Status | Evidence |
+|---|---|---|---|
+| 1 | Summarize eleven articles | Done | Per-article claims and local tests in the research ledger and ranked plan |
+| 2 | Explain current leaders | Done | Linked rules, saved editing, compact, code and history cohorts |
+| 3 | Continue model testing | Partial | Verified live Qwen4 and LFM3 order, fixed-table successor and Windows archive proof observer |
+| 4 | Safely recover headroom | Partial | Measured standby, checked idle Ollama, and removed six closed staged copies |
+
+#### D. Additional findings
+
+A disposable marker, paired listener controls and an authored rejection
+qualify the genuine Windows Node process hook. Three separate assertions
+had no grade and both original full totals stay open.
+
+#### E. Pending items
+
+Run native Qwen4 12K cache and the LFM3 successors after admission. Complete
+the tighter precision, live editor, engine and compact packing pairs
+using their existing gates.
+
+#### F. Suggestions
+
+Use Qwen4 Q4 high/512 for the measured workflow and Qwen3.5-9B Q4 for a
+faster grounded reference. Qualify the shared lookup before rotating large
+weights for Q5/Q6. Compare Tandem on identical weights and judge Bonsai or
+Inkling fine-tuning only after matched serving and tool-recovery trials.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — current model ranking and next comparisons
+
+What's done
+- All eleven article reviews are linked to measured results on this PC and specific follow-up tests.
+- Qwen4 still leads at using linked instructions and saving a verified edit.
+- The machine had too little available memory for the next full model run. Six temporary test copies were cleaned up.
+
+Suggested next steps
+- Finish the active context and file tests as memory becomes available.
+- Compare stronger quantizations and alternative runtimes under the same coding tasks before changing the recommended setup.
+```
+
 **14 December · continue the model plan and eliminate a known Qwen4 load failure.**
 Verify the live queue and recover real progress on the precision ladder within
 the available RAM and disk. Check the compiled table routing, preserve old

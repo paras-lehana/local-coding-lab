@@ -1,5 +1,15 @@
 # December article review and experiment decisions
 
+**14 December · check the current Windows headroom and remaining Node grades.**
+The Qwen4 control logged **275** samples with no admissions and a **4.16 GiB**
+peak. The early LFM3 Q6 lane still requires **5 GiB**. Almost all currently
+available RAM is already-reclaimable standby memory. The lower-RAM Windows
+Node grader passed isolation and both grading controls. The Qwen3 8B Q4
+reply produced two passes across eight independent verdicts. The compact Q8
+passed three of nine. Both got a process-level verdict after the first
+failure, and both original full-suite grades stay unset.
+[Current RAM, disk and grader evidence](../../../reports/2026-12-14-worker-pool-native-windows-preflight.md)
+
 **14 December · verify the lower-disk Qwen4 table path in the compiled loader.**
 The current CPU runtime uses the existing table tensor through a metadata-tested
 NTFS path spelling. It overrides precisely the named lookup and rejects a

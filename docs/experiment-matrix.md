@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**14 December · grade two archived worker pools in confined Windows Node.**
+The matrix contains **2,361 sealed attempts across 1,891 configurations**
+and preserves all **2,359** prior attempt seals. Windows Node returned
+**2/8** scored checks for Qwen3 8B Q4 and **3/9** for Qwen3.5 0.8B Q8.
+The real rejection monitor returned a verdict for both. Both original
+full totals stay unscored.
+[Current tables](../reports/2026-12-14-experiment-tables-worker-pool-node-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-worker-pool-node-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-worker-pool-native-windows-adoption.json)
+
 **14 December · verify fixed-table Qwen4 metadata before weighted comparison.**
 The three Unsloth quantization directories reached the compiled vocabulary-only
 loader with the existing table and matching witness tokens. Follow the queued

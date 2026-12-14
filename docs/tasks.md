@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**14 December · qualify a low-RAM route to the two archived Node grades.**
+Rechecked all live native thresholds and found zero admissions across
+275 Qwen4 samples. Qualified a confined Windows Node runner with an
+**11/11** authored positive and a real unhandled-rejection negative.
+The 8B passed **2/8** and the compact Q8 **3/9** independently scored
+checks. Both failed first-rejection behavior and passed the real process
+monitor in that scenario. The full frozen totals stay open. Six closed
+proof copies were cleaned up.
+[Controls and results](../reports/2026-12-14-worker-pool-native-windows-preflight.md)
+
 **14 December · qualify the three Unsloth Qwen4 tensor directories.**
 The compiled loader registered **912** tensors using each Q4, Q5 and Q6
 directory plus the existing lookup. The vocabulary witness matched in all

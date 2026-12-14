@@ -1,5 +1,15 @@
 # December articles, current leaders and next experiments
 
+**14 December · check the current Windows headroom and remaining Node grades.**
+The Qwen4 control logged **275** samples with no admissions and a **4.16 GiB**
+peak. The early LFM3 Q6 lane still requires **5 GiB**. Almost all currently
+available RAM is already-reclaimable standby memory. The lower-RAM Windows
+Node grader passed isolation and both grading controls. The Qwen3 8B Q4
+reply produced two passes across eight independent verdicts. The compact Q8
+passed three of nine. Both got a process-level verdict after the first
+failure, and both original full-suite grades stay unset.
+[Current RAM, disk and grader evidence](../../../reports/2026-12-14-worker-pool-native-windows-preflight.md)
+
 **14 December · advance the fixed-table Qwen4 quantization test.**
 The installed CPU loader accepted the Q4, Q5 and Q6 publisher tensor
 directories with the same IQ4_NL table. The native `READY` comparison now
@@ -136,7 +146,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,359 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,361 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

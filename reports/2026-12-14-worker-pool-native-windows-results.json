@@ -1,0 +1,717 @@
+{
+  "kind": "windows-appcontainer-node-archived-worker-pool-diagnostic",
+  "runtime": "v24.14.0",
+  "minimum_admission_gib": 3.35,
+  "max_node_old_space_mib": 64,
+  "job_process_commit_ceiling_mib": 256,
+  "exact_isolation_proof": {
+    "result": {
+      "node": "v24.14.0",
+      "read": "EPERM",
+      "write": "EPERM",
+      "network": "ETIMEDOUT"
+    },
+    "loopback_before": true,
+    "loopback_after": true,
+    "child_connection_observed": false,
+    "outside_marker_unchanged": true,
+    "runtime_sha256": "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088",
+    "launcher_sha256": "61f878042f2710e60498c5a18791fc367668ceddb5f80e855fee9d05eb8cf7d9",
+    "probe_status": "exited",
+    "passed": true
+  },
+  "isolation_job": {
+    "capabilities": 0,
+    "active_job_processes": 0,
+    "appcontainer": true,
+    "profile_removed": true,
+    "peak_working_set_bytes": 32264192,
+    "wall_ms": 418,
+    "host_min_available_bytes": 3844407296
+  },
+  "verbatim_evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+  "authored_frozen_positive": {
+    "disposition": "exited",
+    "receipt_sha256": "5ecd8bfb3ef4ff59915f7cc88a6ab17f4b48fa197a9a23cc36eb82cd9291e560",
+    "exit": 0,
+    "peak_working_set_bytes": 33288192,
+    "available_ram_minimum_bytes": 4109774848,
+    "wall_ms": 192,
+    "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+    "response_sha256": "77867c6a7b689d814ac6a032b8908b19f9cb2746c4f77b4be3329da7319225b6",
+    "probed_no_capabilities": true,
+    "checked_empty_owned_job": true,
+    "profile_removed": true,
+    "checks": [
+      {
+        "label": "empty",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "invalid 0",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "invalid -1",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "invalid 1.5",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "invalid NaN",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "invalid Infinity",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "order and bounded parallelism",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "synchronous results",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "sync throw preserved",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "no task starts after observed failure",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "no unhandled rejections",
+        "passed": true,
+        "error_sha256": null
+      }
+    ],
+    "stdout_sha256": "3480ad2e9447274ed4b63b3706a3fb7ee415c47e036bb2acbdd2cc5e7735a92c",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "authored_event_negative": {
+    "disposition": "exited",
+    "receipt_sha256": "f3d3c0d6bd703759213079f9019fbad2d3e51b980cc05782c95c6da4134c0e70",
+    "exit": 0,
+    "peak_working_set_bytes": 33189888,
+    "available_ram_minimum_bytes": 4081188864,
+    "wall_ms": 177,
+    "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+    "response_sha256": "2549c9c878491ead3d7cac29ac80f73720f2a3504a5cc698aedbf58b32007fab",
+    "probed_no_capabilities": true,
+    "checked_empty_owned_job": true,
+    "profile_removed": true,
+    "checks": [
+      {
+        "label": "no task starts after observed failure",
+        "passed": true,
+        "error_sha256": null
+      },
+      {
+        "label": "no unhandled rejections",
+        "passed": false,
+        "error_sha256": "6d940b7f47121f9313ace83b810aed9e7eec1c55e5ed6091f2d20179c8ff3051"
+      }
+    ],
+    "stdout_sha256": "cbb8b257cf1f759e620098342abc069f07ae79113d5379124bccffe20e361e73",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "deployments": {
+    "m32": {
+      "frozen_reply_provenance": {
+        "native_response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+        "native_request_sha256": "1b50db1767d281f0a85cf841107e14302bebbaa3d17fc3e3e0f6ccded224c12a",
+        "native_report_sha256": "b46395f3143b2576a5179ae010ba0b1606f4e675b35f6c2d67e810afca3f82d1",
+        "selected_source_sha256": "35ce3b5a680946b3242365b60aca3936b3cb8dc429db5426fc7a214952f73030",
+        "strict_raw_source_only": false,
+        "original_expected_checks": 11
+      },
+      "frozen_full_suite_supplement": {
+        "disposition": "clean-exit-without-verdict",
+        "receipt_sha256": "d7177ce147278e2fc7f29636f390b426502fb4ef9fb0b2c717ce8f7ce8b34bb9",
+        "exit": 0,
+        "peak_working_set_bytes": 32681984,
+        "available_ram_minimum_bytes": 4038152192,
+        "wall_ms": 126,
+        "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+        "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+        "probed_no_capabilities": true,
+        "checked_empty_owned_job": true,
+        "profile_removed": true,
+        "checks": null,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "named_assertions": {
+        "empty": {
+          "disposition": "clean-exit-without-verdict",
+          "receipt_sha256": "5d8d81b76e3acd2b86107f6d1e21d07c7eb98fc257cb18748b15c9082f5a9823",
+          "exit": 0,
+          "peak_working_set_bytes": 32706560,
+          "available_ram_minimum_bytes": 3979841536,
+          "wall_ms": 123,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": null,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid 0": {
+          "disposition": "exited",
+          "receipt_sha256": "f26e4750e25414708922d9cb854ffa209a708545dd96dd4cce94203d0f24184d",
+          "exit": 0,
+          "peak_working_set_bytes": 33128448,
+          "available_ram_minimum_bytes": 3915042816,
+          "wall_ms": 126,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid 0",
+              "passed": true,
+              "error_sha256": null
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "0162e62e054226b3ee4898e5b9d243f8f99a478f90466c6f721f2ed1c3077e24",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid -1": {
+          "disposition": "exited",
+          "receipt_sha256": "7634c3b24c32c246d8442c87f6bb611b1a61a70103138bf820536fd44e153d1d",
+          "exit": 0,
+          "peak_working_set_bytes": 33144832,
+          "available_ram_minimum_bytes": 3908939776,
+          "wall_ms": 97,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid -1",
+              "passed": true,
+              "error_sha256": null
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "91ba9b70d7c89dd85d981831546eb2bafdb2290c90f2e471f715667125949c23",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid 1.5": {
+          "disposition": "exited",
+          "receipt_sha256": "047b6d868d27454eef318e2439acbdfc80ba04910d6be55e8008443d8c3a0690",
+          "exit": 0,
+          "peak_working_set_bytes": 33206272,
+          "available_ram_minimum_bytes": 3894898688,
+          "wall_ms": 114,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid 1.5",
+              "passed": false,
+              "error_sha256": "f9462f0b304193f190a28770ba8d80dd2ab6d35aa613da5892388f13857cac47"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "65c04a0e391d685e0c04a3e5a85306165b057176d7d6a4ee3e7e072eb9b13a7f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid NaN": {
+          "disposition": "clean-exit-without-verdict",
+          "receipt_sha256": "e65333739fe9abed7a671e0dad718015fb1a9f7665c1a5c59b24f3411fad71fd",
+          "exit": 0,
+          "peak_working_set_bytes": 32768000,
+          "available_ram_minimum_bytes": 3870326784,
+          "wall_ms": 122,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": null,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid Infinity": {
+          "disposition": "exited",
+          "receipt_sha256": "d816ed8ec68d6b7a9624e41c49f7dea1ffaab5ed53c0e29fe308da75f48bf944",
+          "exit": 0,
+          "peak_working_set_bytes": 33198080,
+          "available_ram_minimum_bytes": 3985596416,
+          "wall_ms": 124,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid Infinity",
+              "passed": false,
+              "error_sha256": "f9462f0b304193f190a28770ba8d80dd2ab6d35aa613da5892388f13857cac47"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "d48c8eafbe97cae3b899bcffb475d6205691d2ceb8d3f51f068e0c191cb05460",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "order and bounded parallelism": {
+          "disposition": "exited",
+          "receipt_sha256": "6ca9a0369045f77b13f994e715ef612c926ed2936de7c43f77adb7c7f1333926",
+          "exit": 0,
+          "peak_working_set_bytes": 33169408,
+          "available_ram_minimum_bytes": 3914891264,
+          "wall_ms": 112,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "order and bounded parallelism",
+              "passed": false,
+              "error_sha256": "c45543244c12b3ceeb88073cc1d3a843cc3398743a508c6997e715d19406daa3"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "21796b19cf5f0c3a37d7b79dfecee8f127557b173ca85864b5d368816b1ed9e2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "synchronous results": {
+          "disposition": "exited",
+          "receipt_sha256": "ae775e8afc84fd4a344c9ed4abaa8b2bf85f090b5bb5ecd98e340fd78e9696ff",
+          "exit": 0,
+          "peak_working_set_bytes": 33169408,
+          "available_ram_minimum_bytes": 3917111296,
+          "wall_ms": 128,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "synchronous results",
+              "passed": false,
+              "error_sha256": "c45543244c12b3ceeb88073cc1d3a843cc3398743a508c6997e715d19406daa3"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "8acfbdd148590bef310f199ab2e1df8aaab4a70a244950918af13687c2ef552b",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "sync throw preserved": {
+          "disposition": "exited",
+          "receipt_sha256": "e40df04d40d4c425c92f6c86b116591f868884baf956ef9ee66b028c31662101",
+          "exit": 0,
+          "peak_working_set_bytes": 33181696,
+          "available_ram_minimum_bytes": 3762618368,
+          "wall_ms": 99,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "sync throw preserved",
+              "passed": false,
+              "error_sha256": "e2c7f42654f6ce26cd64a082ff0ea8371e58b0e72507e8973d3030b49f619871"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "523ec9edf67473d8da6f37ba92ee8390f5bd9cc4ceb16dfa8af0330459686b51",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "no task starts after observed failure": {
+          "disposition": "exited",
+          "receipt_sha256": "eb56cea191debdcebb9755bd390d3e44a33b3f4132cdc561f747a1eef2013557",
+          "exit": 0,
+          "peak_working_set_bytes": 33210368,
+          "available_ram_minimum_bytes": 3777355776,
+          "wall_ms": 129,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "b8e73b3da30c5ee4fe89c2ede4843d386c76530dc3ddf4d15751d3cd688b05a6",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "no task starts after observed failure",
+              "passed": false,
+              "error_sha256": "a2dcb5716b79df7a26d092f3d76af61a58c0d7f8b02d3b679315df0e7bc8c6d1"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "85ac1770797bc66202ce8e54209ccffa192a9be55bde408d9933e3b278cdacbe",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "independent_scored": 8,
+      "independent_passes": 2,
+      "independent_target": 10,
+      "native_process_rejection_check_failure_scenario": true
+    },
+    "m27": {
+      "frozen_reply_provenance": {
+        "native_request_sha256": "a4bdc03f24a7680c071752f61ac3fb6bc4ce113cbf7d9986f2ef3afa51456801",
+        "native_response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+        "selected_response_sha256": "8023b0f273d35573010567018ee0972f9ed4f3c192a3ddb16d5ba8c9bfe62c23",
+        "prior_grade_receipt_sha256": "d305427a0ddd51fe1f71df01c6365ebf007b806114cf9f0dc5a3e9d1c4200824",
+        "native_report_sha256": "38c05c4c706b6041291839e02944b97e58ad5c1a5c12126c86c0ffda3cdb3db4",
+        "selected_source_sha256": "4ac11a6c7cd771391bcd242c4c73bef98541c80f90f3a2a1a2060abc97dbed55",
+        "strict_raw_source_only": false
+      },
+      "frozen_full_suite_supplement": {
+        "disposition": "v8-heap-limit",
+        "receipt_sha256": "4c74b22c91259a9dd869a2f5171f6deddbb650de9b7e24e76305669e44c8a3c0",
+        "exit": 134,
+        "peak_working_set_bytes": 170217472,
+        "available_ram_minimum_bytes": 3557027840,
+        "wall_ms": 416,
+        "evaluator_sha256": "8d82f5384f037ead61b9f3dd69db3ac07622059146905480ca83f49a019e19c2",
+        "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+        "probed_no_capabilities": true,
+        "checked_empty_owned_job": true,
+        "profile_removed": true,
+        "checks": null,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "a17e59565ff1f10ee4ddd814a94030b3cd06a6ab39d2467497475011c2d0ba31"
+      },
+      "named_assertions": {
+        "empty": {
+          "disposition": "exited",
+          "receipt_sha256": "5f0cf1d195e315611c4ff78cbcd95328c8a2773235d1a152d7c93c51f0f97e83",
+          "exit": 0,
+          "peak_working_set_bytes": 33030144,
+          "available_ram_minimum_bytes": 3615932416,
+          "wall_ms": 127,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "empty",
+              "passed": true,
+              "error_sha256": null
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "61a5b914b1d508a291db6f4a101e741bb8375e11ced75a9281db592340e58208",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid 0": {
+          "disposition": "exited",
+          "receipt_sha256": "bcf7a9d270425bab304a7e2a80ed8dad3badbddc74a43cc7ba0af7792d0b2be9",
+          "exit": 0,
+          "peak_working_set_bytes": 33148928,
+          "available_ram_minimum_bytes": 3600293888,
+          "wall_ms": 109,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid 0",
+              "passed": true,
+              "error_sha256": null
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "0162e62e054226b3ee4898e5b9d243f8f99a478f90466c6f721f2ed1c3077e24",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "invalid -1": {
+          "disposition": "exited",
+          "receipt_sha256": "71868a49ee01eecf41206b3d16d265fda3fb2f4f5aeb3b1ed1dc40fb14e3afd6",
+          "exit": 0,
+          "peak_working_set_bytes": 33169408,
+          "available_ram_minimum_bytes": 3689377792,
+          "wall_ms": 119,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid -1",
+              "passed": true,
+              "error_sha256": null
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "91ba9b70d7c89dd85d981831546eb2bafdb2290c90f2e471f715667125949c23",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "admission-deferred"
+        },
+        "invalid 1.5": {
+          "disposition": "exited",
+          "receipt_sha256": "d850c03c7251c2db7ce4868e843682d921ee247bf8fb80773c732b2a6a9a268f",
+          "exit": 0,
+          "peak_working_set_bytes": 33185792,
+          "available_ram_minimum_bytes": 3701977088,
+          "wall_ms": 101,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid 1.5",
+              "passed": false,
+              "error_sha256": "f9462f0b304193f190a28770ba8d80dd2ab6d35aa613da5892388f13857cac47"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "65c04a0e391d685e0c04a3e5a85306165b057176d7d6a4ee3e7e072eb9b13a7f",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        },
+        "invalid NaN": {
+          "disposition": "exited",
+          "receipt_sha256": "cb25beb1519bc466294635dffa35df8e17389ddf7e3ca82742b5ec4305b5a7ba",
+          "exit": 0,
+          "peak_working_set_bytes": 33099776,
+          "available_ram_minimum_bytes": 3780857856,
+          "wall_ms": 111,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "invalid NaN",
+              "passed": false,
+              "error_sha256": "f9462f0b304193f190a28770ba8d80dd2ab6d35aa613da5892388f13857cac47"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "5a37ccf6eeede8a1f1fd41549b6d0782b19c60ccf0c7bc31e6de82644902f9f9",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        },
+        "invalid Infinity": {
+          "disposition": "v8-heap-limit",
+          "receipt_sha256": "f1e87b244d0ab4cd8421a0f69f470175ebd43b0536f3db70c732e1c485b14ca6",
+          "exit": 134,
+          "peak_working_set_bytes": 143298560,
+          "available_ram_minimum_bytes": 3594969088,
+          "wall_ms": 468,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": null,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "99655b5d5b20927b41924bed0e2aac5b3a109d86fc499314fe0ea0e252f19e9c",
+          "prior_disposition": "not-dispatched"
+        },
+        "order and bounded parallelism": {
+          "disposition": "exited",
+          "receipt_sha256": "6a1765193ca994244c0ba78eb3fda7f5f62e33c07c12780fc5db1ea1e593a656",
+          "exit": 0,
+          "peak_working_set_bytes": 33116160,
+          "available_ram_minimum_bytes": 3879948288,
+          "wall_ms": 104,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "order and bounded parallelism",
+              "passed": false,
+              "error_sha256": "f3d828d07f32b7dc2b1b96441213e6fbceeabd9133aba7b44e9e407ba39a1169"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "b71ff36983d654d9bbb7b5fd018efa5daf9056c082f957b433fa9524f85f37c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        },
+        "synchronous results": {
+          "disposition": "exited",
+          "receipt_sha256": "854c5ce8c3863f3a38093e7cff7a7cb3a64591e134f4b0d592484ea61d15a234",
+          "exit": 0,
+          "peak_working_set_bytes": 33079296,
+          "available_ram_minimum_bytes": 3877244928,
+          "wall_ms": 122,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "synchronous results",
+              "passed": false,
+              "error_sha256": "f3d828d07f32b7dc2b1b96441213e6fbceeabd9133aba7b44e9e407ba39a1169"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "ed6dbe0691bacf35183be45bd00d2890aa16cb31ea6bb262ed31572599af8958",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        },
+        "sync throw preserved": {
+          "disposition": "exited",
+          "receipt_sha256": "c6663756a396ec4693a48e67696d029c0cf747157714722702549ffe98b8004e",
+          "exit": 0,
+          "peak_working_set_bytes": 33230848,
+          "available_ram_minimum_bytes": 3833757696,
+          "wall_ms": 282,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "sync throw preserved",
+              "passed": false,
+              "error_sha256": "e2c7f42654f6ce26cd64a082ff0ea8371e58b0e72507e8973d3030b49f619871"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "523ec9edf67473d8da6f37ba92ee8390f5bd9cc4ceb16dfa8af0330459686b51",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        },
+        "no task starts after observed failure": {
+          "disposition": "exited",
+          "receipt_sha256": "44e247e2c8a9e8f079222cc9bce6fc91ed27e1f620a1a5c13e576b8bd96a0e60",
+          "exit": 0,
+          "peak_working_set_bytes": 33169408,
+          "available_ram_minimum_bytes": 3722276864,
+          "wall_ms": 141,
+          "evaluator_sha256": "e79bacea82dd43ab53ec07969426a7720d74d3945cc74616712d813309d11ada",
+          "response_sha256": "47789086cf5ddf60f61a4b55146df690a367c02ffad200745ecae805e3d4719a",
+          "probed_no_capabilities": true,
+          "checked_empty_owned_job": true,
+          "profile_removed": true,
+          "checks": [
+            {
+              "label": "no task starts after observed failure",
+              "passed": false,
+              "error_sha256": "a2dcb5716b79df7a26d092f3d76af61a58c0d7f8b02d3b679315df0e7bc8c6d1"
+            },
+            {
+              "label": "no unhandled rejections",
+              "passed": true,
+              "error_sha256": null
+            }
+          ],
+          "stdout_sha256": "85ac1770797bc66202ce8e54209ccffa192a9be55bde408d9933e3b278cdacbe",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "prior_disposition": "not-dispatched"
+        }
+      },
+      "independent_scored": 9,
+      "independent_passes": 3,
+      "independent_target": 10,
+      "native_process_rejection_check_failure_scenario": true
+    }
+  },
+  "new_model_inference_calls": 0,
+  "base_summary_sha256": "35693bccb25dfc66d208f94e3709b14ea79757dde95e61e66b4b67875706f883",
+  "resume_summary_sha256": "e419707cb8083a2c1cc9d8fba8451cb217606eb43a19ce878d96571876238733"
+}
