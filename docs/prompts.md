@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue the native queue within available RAM.** The owner
+asked to complete the remaining comparisons and proceed autonomously. The
+later RAM window admitted eight Qwen3 CPU requests while Bolt vision waited.
+The results distinguish strict format, factual correctness and capped output.
+[Verified responses and follow-up settings](../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
+
 **14 December · seek a smaller native run within the measured RAM window.**
 The owner asked to continue through other combinations and safely release
 memory where useful. Qwen3 Q8's eight frozen Indic inputs fit the verified

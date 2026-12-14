@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · run Qwen3's Indic control during Bolt's admission wait.**
+Replayed and graded all eight native streams after the owned CPU Job closed.
+Five completed deterministic answers failed the raw JSON contract. The two
+clipped cases keep no final grade. Registered the two matched changes and
+added the first cohort to the sealed ledger. The Bolt reservation resumed.
+[Native report](../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
+· [Ledger proof](../reports/2026-12-14-qwen3-q8-indic-canonical-adoption.json)
+
 **14 December · register the compact Qwen3 Indic run after the early
 LFM3 Q6 deferral.** All eight requests fit the existing 2K CPU-only
 profile. The worker deferred before loading after two eligible samples.

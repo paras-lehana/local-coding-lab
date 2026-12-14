@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**14 December · add the Qwen3 0.6B Q8 CPU Indic cohort.** The matrix now
+holds **2,402 sealed attempts across 1,902 configurations**. Six of eight
+native replies finished. The five evaluated deterministic answers failed
+strict JSON and the remaining deterministic answer stayed unscored. The
+translation's valid object and 1/6 meaning rubric are recorded separately.
+All 2,401 earlier seals and all unaffected table pages were preserved.
+[Current tables](../reports/2026-12-14-experiment-tables-qwen3-indic-v1/index.md)
+· [Native report](../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
+· [Adoption receipt](../reports/2026-12-14-qwen3-q8-indic-canonical-adoption.json)
+
 **14 December · score the matched Lantern JSON schema runs.**
 The matrix contains **2,401 sealed attempts across 1,901 configurations**.
 All **2,397** prior seals remain valid. The four new native rows use a

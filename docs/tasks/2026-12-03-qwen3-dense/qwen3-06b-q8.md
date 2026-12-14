@@ -1,5 +1,13 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**14 December · run all eight frozen Indic requests on CPU.** Six finished
+and two hit 64 tokens. Five completed deterministic answers used fences;
+two of those contain the right values. The translation preserved the two
+names and missed the actual instruction. A matched JSON-mode and output-cap
+retry is registered. The original translation, coding and real-file scores
+retain their separate rubrics.
+[Exact Hindi and Hinglish results](../../../reports/2026-12-14-qwen3-q8-indic-during-bolt-vision.md)
+
 **14 December · stage the frozen Hindi and Hinglish prompts.**
 The 2K CPU profile measured 113–212 input tokens across all eight
 questions and reproduced the 13-token greeting. The first weighted trial

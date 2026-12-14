@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**14 December · pin Qwen3 0.6B Q8 Indic behavior.** The CPU short-output
+cohort delivered six finished replies. Five deterministic contracts failed,
+two replies stopped at the cap, and the separate translation rubric passed
+one of six checks. The model's bigger workflow checklist remains open.
+[Model results](tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md)
+· [Sealed ledger entry](../reports/2026-12-14-qwen3-q8-indic-canonical-adoption.json)
+
 **14 December · resolve the Sarvam-M and Param2 literal checklists.**
 Sixteen verified native streams establish the distinction between first
 visible text and first exact final content. The records now name the
