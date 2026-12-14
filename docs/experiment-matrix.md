@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**14 December · compare TTL/LRU work at three cache capacities.**
+The matrix contains **2,359 sealed attempts across 1,891 configurations**.
+Fifteen archived replies gain nine-case behavior verdicts and separate
+line counts at capacities 32 and 512.
+[Current tables](../reports/2026-12-14-experiment-tables-ttl-live-capacity-v1/index.md)
+· [Page manifest](../reports/2026-12-14-experiment-tables-ttl-live-capacity-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-14-ttl-live-capacity-growth-adoption.json)
+
 **14 December · add the longer CSV checks for twelve archived replies.**
 The matrix contains **2,344 sealed attempts across 1,891 configurations**.
 The archive results add an eight-check score, a separate partitioned-input

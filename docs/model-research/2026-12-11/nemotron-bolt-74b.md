@@ -1,5 +1,11 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**14 December ? replay the TTL cache at three capacities.**
+The official QAD CPU reply with thinking off passed all nine larger-cache
+checks. Its 16 inserts used 8,320 traced lines at capacity 512, tied for the
+lowest among the archived replies.
+[Per-deployment capacity and behavior results](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **12 December · held-out constructor tests.** The same untouched Python that passed the original **34/34** rejects Boolean capacity. It accepts NaN as the TTL and still returns that entry after the test clock advances. The isolated test confirms an expiry bug outside the original cases. [Exact source pin and isolated outcome](../../../reports/2026-12-12-qwen4-passive-ram-and-bolt74-held-out-constructor.json)
 
 **12 December.** Restored the two separate constructor diagnostics against the exact 34/34 TTL/LRU implementation. The observer waits for the owned Qwen4 editor workflow to settle, then verifies isolation before running the archived source. NaN rejection and Boolean capacity rejection remain separate from the published 34-case score. [Verified registration](../../../reports/2026-12-12-lfm3-qwen4-serial-recovery-and-compact-storage-route.json)

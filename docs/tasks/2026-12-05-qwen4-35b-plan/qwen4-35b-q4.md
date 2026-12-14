@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**14 December ? replay the TTL cache at three capacities.**
+The high/512 reply passed all nine larger-cache checks. Its 16 inserts grew
+from 704 to 8,384 traced lines between capacity 32 and 512. The
+implementation scans entries for expiry on insertion and checks only the
+requested key on a hit.
+[Per-deployment capacity and behavior results](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **14 December · record longer CSV weaknesses and the live cache transition.**
 The unchanged high/512 CSV reply passed **2/8** longer-input checks. Both
 quoted CRLF fixtures collapsed to a single row. The LF fixture produced an extra

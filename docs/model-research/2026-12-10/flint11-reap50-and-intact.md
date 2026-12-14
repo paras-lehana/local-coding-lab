@@ -1,5 +1,12 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**14 December ? replay the TTL cache at three capacities.**
+Both intact IQ2 residency settings returned the same archived
+implementation. It passed all nine larger-cache checks. At capacity 512, 16
+inserts used 57,680 traced lines, including expiry scans and an additional
+search for the least recently used live entry.
+[Per-deployment capacity and behavior results](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **13 December · compare the exact pagination failures.** Both greedy
 residency profiles produced identical code, passed strict compilation and
 rejected two valid inputs. The publisher sampler handled those inputs,

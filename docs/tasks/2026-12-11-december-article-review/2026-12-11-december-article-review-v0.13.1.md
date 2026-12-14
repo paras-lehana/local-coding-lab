@@ -1,5 +1,18 @@
 # December article review and experiment decisions
 
+**14 December · measure generated cache code at 32, 128 and 512 live entries.**
+All **15** archived replies completed the nine behavior checks. At 512 entries,
+16 inserts used **8,320** traced lines for Bonsai and Bolt, **8,384** for Qwen4,
+and **57,680** for the identical Flint 1.1 implementations. Keep candidate
+program work separate from model generation time.
+[Exact grade and authored controls](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
+**14 December · reduce archive grading overhead while native admission waits.**
+Local Python WASM precompilation cut peak grading residency from about **295 MiB**
+to **111 MiB** across two byte-matched CSV packets. Use the same pinned compiler,
+guest limits and host stop for the larger TTL/LRU checks.
+[Measured comparison and compatibility requirements](../../../reports/2026-12-14-wasmtime-python-aot-qualification.md)
+
 **14 December · advance to the zero-checkpoint Qwen4 control.**
 The four-checkpoint arm closed before launch after **478** samples. Keep q8 K/V,
 one 16K slot and the same requests in the zero-checkpoint control. The early

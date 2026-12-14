@@ -1,5 +1,11 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**14 December ? replay the TTL cache at three capacities.**
+The exact Q5 reply passed all nine larger-cache checks. Its 16 inserts used
+1,264 traced lines at capacity 32 and 16,624 at capacity 512. The separate
+NaN result remains a valid failure.
+[Per-deployment capacity and behavior results](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **13 December · verify the existing Continue trial.** The four
 attachments reached the model byte-for-byte. Dory identified the active
 rule and both falsy-value and unknown-key defects before reaching its

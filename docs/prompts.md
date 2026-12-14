@@ -1,5 +1,66 @@
 # Prompt log — Local Coding Lab
 
+**14 December · continue all model checklists within the current RAM budget.**
+Verify the live Qwen4 and LFM3 process identities. Reduce the archived grader's
+overhead, test actual generated programs at larger cache capacities, and record
+all per-model verdicts. Retain the established native admission profiles.
+[Grader measurement](../reports/2026-12-14-wasmtime-python-aot-qualification.md)
+· [Capacity benchmark](../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
+#### A. Business summary
+
+The local grader now uses about 111 MiB of peak memory in the matched trials,
+down from 295 MiB. All 15 archived cache solutions handled more live keys
+correctly. All did substantially more work for equal inserts as capacity grew.
+
+#### B. Technical summary
+
+Two precompiled WASI outputs matched both their just-in-time counterparts and
+the source archive. Enabling explicit epoch interruption corrected an initial
+compile incompatibility. The new fixture reproduced the three authored control
+verdicts and the archived Qwen4 verdict. Published the per-model results and
+updated the experiment matrix to 2,359 attempts.
+
+#### C. Pointer status
+
+| # | Pointer | Status | What changed |
+|---|---|---|---|
+| 1 | Free RAM safely | Partial | Lowered grading memory and removed the failed local compile artifact. |
+| 2 | Test all combinations | Partial | Completed all 15 archived cache deployments and retained every prior seal. |
+| 3 | Continue autonomously | Partial | Verified the existing Qwen4 and LFM3 owners. Native runs retain their admission thresholds. |
+
+#### D. Additional findings
+
+The common-coding Qwen3.5 9B reply scans for expiry on both gets and puts. Its
+three capacity grades needed independent guests with more fuel. The resulting
+contrast helps distinguish correct cache behavior from good scaling.
+
+#### E. Pending items
+
+The 12,267-token Qwen4 native control and the serial LFM3 cases still need
+their measured RAM admission. Higher-precision and runtime comparisons
+remain open in the December plan.
+
+#### F. Suggestions
+
+Use the measured archive grader in low-RAM windows. Include a full cache
+and a steady write load when grading generated cache code.
+
+#### G. Manager Copy Block
+
+```text
+Local Coding Lab — lower-memory grading and larger cache benchmark
+
+What's done
+- Cut the grading tool's peak memory from about 295 MiB to 111 MiB in two matched trials and reproduced the original results.
+- All fifteen archived cache solutions passed at three tested sizes. All did substantially more work for the same writes as the cache grew. An independently written control showed a way to keep that work flat.
+- Published the per-model evidence in the comparison matrix. The live model tests remain queued for enough system RAM.
+
+Suggested next steps
+- Use these larger cases when comparing code written by the next models.
+- Compare the live model settings on correct file-grounded work once the machine has enough memory.
+```
+
 **14 December · continue after the article review and verify the next live handoff.**
 Check safe RAM headroom, preserve the serial native queue and extend coding
 checks on exact archived replies during unused admission windows. Keep the

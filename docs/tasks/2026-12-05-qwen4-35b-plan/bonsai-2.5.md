@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**14 December ? replay the TTL cache at three capacities.**
+The GPU30 PTQ1_0 reply passed all nine larger-cache checks. Its 16 inserts
+used 8,320 traced lines at capacity 512, tied for the lowest among the
+archived replies. The separate NaN behavior remains a failure.
+[Per-deployment capacity and behavior results](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **13 December ? distinguish a correct citation from a wrong literal.**
 Bonsai's known-path file probe supplied all six files. Its only wrong
 fact was the cache directory, despite citing the correct host document.

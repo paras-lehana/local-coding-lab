@@ -1,0 +1,202 @@
+{
+  "kind": "matched grading tool qualification",
+  "wasmtime_version": "50.0.4 (b8fda1ac3 2026-12-04)",
+  "native_requests": 0,
+  "plan": {
+    "question": "Can local precompilation reduce repeat grading overhead with byte-identical verdicts?",
+    "acceptance": "All matched arms exit cleanly on the same packets and match archived outputs. Compare host peak and wall time.",
+    "runtime_pins": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "archived_verdicts_sha256": "d2d00d8720de999f8de1c615b72cf073595fec76d670ae44e4ce5b7f06ced2cb",
+    "native_requests": 0,
+    "explicit_compile_and_run_flags": [
+      "-C",
+      "compiler=winch",
+      "-C",
+      "cache=n",
+      "-C",
+      "parallel-compilation=n",
+      "-W",
+      "fuel=3900000000",
+      "-W",
+      "epoch-interruption=y",
+      "-W",
+      "timeout=8s",
+      "-W",
+      "max-memory-size=134217728"
+    ],
+    "prior_incompatible_scope_sha256": "314a0db08fc6acdb47fbb6273b05af7c92f265b53a41681505da340120b6c54e",
+    "peer": {
+      "waiting_sha256": "3130ec3aeeecdc493300fa126832c641f5c41eddcb3841db0dbe860996f846e9",
+      "editor_closeout_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+      "new_owner_receipt_sha256": "78df1ddb7860914c022ac8a103f6ded01f8f113e57214b8445554da488518e9d"
+    },
+    "run_order": [
+      "jit-controls",
+      "aot-controls",
+      "aot-qwen4",
+      "jit-qwen4"
+    ],
+    "guest_limits": {
+      "memory_bytes": 134217728,
+      "fuel": 3900000000,
+      "timeout_seconds": 8
+    },
+    "host_stop_ram_gib": 3
+  },
+  "successful_runs": {
+    "recorded_at": "2026-12-14T06:04:36+05:30",
+    "native_requests": 0,
+    "compile": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 2.687,
+      "available_ram_minimum_bytes": 3657019392,
+      "peak_sampled_working_set_bytes": 308797440,
+      "admission": {
+        "admission_log": "cp0-current-control-admission.jsonl",
+        "first_sample_time": 1797207642.586714,
+        "last_sample_time": 1797208381.1990047,
+        "remaining_seconds": 6459.719,
+        "last_available_ram_gib": 3.6809425354003906,
+        "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+        "available_ram_bytes": 3933671424
+      },
+      "stdin_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "local_cwasm_sha256": "dd4d80ba60321acd06cd2742ca60e2c440713c6d9f06428df4a4a53b12ad1291",
+    "arms": [
+      {
+        "arm": "jit-controls",
+        "identical_to_archive": true,
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.453,
+        "available_ram_minimum_bytes": 3521486848,
+        "peak_sampled_working_set_bytes": 309301248,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797208396.2752693,
+          "remaining_seconds": 6445.007,
+          "last_available_ram_gib": 3.6169471740722656,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3905953792
+        },
+        "stdin_sha256": "6e6f224d31969e995b6e1d207830021c91606f789597eee5d503c8b1a90e2e1b",
+        "stdout_sha256": "5c15686dd0627ea73b6b8abd919a588dc3cbe15661f6e79c2208697dd1dcca19",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "arm": "aot-controls",
+        "identical_to_archive": true,
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.813,
+        "available_ram_minimum_bytes": 3674157056,
+        "peak_sampled_working_set_bytes": 116232192,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797208411.3548572,
+          "remaining_seconds": 6429.548,
+          "last_available_ram_gib": 3.475566864013672,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3750404096
+        },
+        "stdin_sha256": "6e6f224d31969e995b6e1d207830021c91606f789597eee5d503c8b1a90e2e1b",
+        "stdout_sha256": "5c15686dd0627ea73b6b8abd919a588dc3cbe15661f6e79c2208697dd1dcca19",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "arm": "aot-qwen4",
+        "identical_to_archive": true,
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 0.938,
+        "available_ram_minimum_bytes": 3678306304,
+        "peak_sampled_working_set_bytes": 116256768,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797208441.4902945,
+          "remaining_seconds": 6399.801,
+          "last_available_ram_gib": 3.4621505737304688,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3719610368
+        },
+        "stdin_sha256": "2d76b5ebc9160082ac569e53946c20ba7bd24c9bc44965339dbf1279dac7f00f",
+        "stdout_sha256": "6d1e56f45ddb85324df684fc46c0d2a81d469552649faa44dc4eb7dd3faee431",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "arm": "jit-qwen4",
+        "identical_to_archive": true,
+        "status": "exited",
+        "returncode": 0,
+        "wall_seconds": 3.453,
+        "available_ram_minimum_bytes": 3530706944,
+        "peak_sampled_working_set_bytes": 309411840,
+        "admission": {
+          "admission_log": "cp0-current-control-admission.jsonl",
+          "first_sample_time": 1797207642.586714,
+          "last_sample_time": 1797208471.6261458,
+          "remaining_seconds": 6369.344,
+          "last_available_ram_gib": 3.6173133850097656,
+          "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+          "available_ram_bytes": 3883433984
+        },
+        "stdin_sha256": "2d76b5ebc9160082ac569e53946c20ba7bd24c9bc44965339dbf1279dac7f00f",
+        "stdout_sha256": "6d1e56f45ddb85324df684fc46c0d2a81d469552649faa44dc4eb7dd3faee431",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "accepted": true
+  },
+  "artifact": {
+    "bytes": 52740488,
+    "sha256": "dd4d80ba60321acd06cd2742ca60e2c440713c6d9f06428df4a4a53b12ad1291",
+    "origin": "Locally compiled pinned Python 3.12 WASM"
+  },
+  "first_incompatible_build": {
+    "result_sha256": "314a0db08fc6acdb47fbb6273b05af7c92f265b53a41681505da340120b6c54e",
+    "bytes": 52052272,
+    "sha256": "9dcd015d9c9226c08582f7e5b589c003e5bad04416de505d2c42f75610afdb10",
+    "failed_arm": {
+      "arm": "aot-controls",
+      "identical_to_archive": false,
+      "status": "exited",
+      "returncode": 1,
+      "wall_seconds": 0.11,
+      "available_ram_minimum_bytes": 3804012544,
+      "peak_sampled_working_set_bytes": 2232320,
+      "admission": {
+        "admission_log": "cp0-current-control-admission.jsonl",
+        "first_sample_time": 1797207642.586714,
+        "last_sample_time": 1797208335.9906278,
+        "remaining_seconds": 6505.843,
+        "last_available_ram_gib": 3.528331756591797,
+        "first_arm_deferral_sha256": "f667db9bc461ba830f06dd9630f63b3fdfc6edb8e1e5d232df73e7f3053b5366",
+        "available_ram_bytes": 3804012544
+      },
+      "stdin_sha256": "6e6f224d31969e995b6e1d207830021c91606f789597eee5d503c8b1a90e2e1b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "15f21ecbc5dfa76a0468a84676285d8b8184aba71cc6cc0e306ea93d332d8b46"
+    },
+    "cause": "Compile omitted epoch interruption and the host enabled it for the timeout."
+  },
+  "limits": {
+    "process_max_working_set_mib": 384,
+    "min_available_physical_ram_gib": 3,
+    "trial_admission_ram_gib": 3.35,
+    "file_mounts": [],
+    "inherit_environment": false,
+    "inherit_network": false,
+    "enable_tcp": false,
+    "enable_udp": false
+  }
+}

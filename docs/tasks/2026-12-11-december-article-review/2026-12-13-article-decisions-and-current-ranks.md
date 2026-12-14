@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · compare correct TTL/LRU programs as their caches fill.**
+All 15 archived deployments passed **9/9**. Bonsai and Bolt tied at **8,320**
+observed lines for 16 inserts at capacity 512. Qwen4 took **8,384**. An authored
+expiry-heap control used **128** lines without a capacity-dependent increase.
+[Behavior and implementation work by deployment](../../../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **14 December · advance the matched Qwen4 cache comparison.**
 The four-checkpoint arm deferred after **478** samples and **4.13 GiB** peak
 available RAM. Its zero-checkpoint control is sampling against **10 GiB**.
@@ -122,7 +128,7 @@ balances, validation precedence and request preservation after rejection.
 
 ## Current state and next run
 
-There are **58/58 native-response checkpoints**, **2,344 sealed attempts**
+There are **58/58 native-response checkpoints**, **2,359 sealed attempts**
 and **1,891 configurations**. All 58 expanded checklists retain open cases.
 The primary compact Qwen context observer recorded **474 samples**, a
 **4.91 GiB** peak against **6 GiB** required, and zero launches. The

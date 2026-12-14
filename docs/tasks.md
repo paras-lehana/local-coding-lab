@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**14 December · separate TTL cache correctness from insert work.**
+All 15 archived deployments passed **9/9** at capacities 32, 128 and 512.
+The archived implementations' traced work grew with capacity. The authored
+expiry-heap control remained at 128 lines for 16 inserts. The matrix and
+nine model reports now record the per-deployment results.
+[Reusable fixture and exact verdicts](../reports/2026-12-14-ttl-live-capacity-growth-aot.md)
+
+**14 December · qualify precompiled Python for low-RAM archive grading.**
+Both matched CSV packets reproduced the original output hashes. Peak grader
+working set fell from about **295 MiB to 111 MiB**. Explicit epoch interruption
+preserves the guest timeout. The verified local artifact is now grading cache
+implementations at increasing full-cache capacities.
+[Matched grader comparison](../reports/2026-12-14-wasmtime-python-aot-qualification.md)
+
 **14 December · verify the Qwen4 cache arm transition.**
 The four-checkpoint arm closed before dispatch after **478** samples and
 **4.13 GiB** peak available RAM against **10 GiB** required. The zero-checkpoint

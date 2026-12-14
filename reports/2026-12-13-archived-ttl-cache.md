@@ -1,5 +1,11 @@
 # Archived TTL/LRU cache behavior
 
+**Larger live capacities.** All 15 perfect frozen deployments passed the nine
+behavior checks at capacities 32, 128 and 512. Their traced insert work grew
+with capacity even on equal-length insert sequences. The new table shows
+per-deployment work and the three separately qualified controls.
+[Larger-capacity results](2026-12-14-ttl-live-capacity-growth-aot.md)
+
 **Follow-up.** All 15 deployments with a perfect frozen score completed
 five supplemental clock and expiry cases. Qwen4 Q4 high/512 failed
 the two large-integer cases and the other 14 deployments passed all five.
