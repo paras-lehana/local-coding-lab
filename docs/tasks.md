@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · run Tandem v0.7.0 Windows cache controls.**
+The exact release policy passed 20 controlled cases. Default fetch retained
+the recurring experts during a cold scan. The optional expert arena is
+unavailable in this Windows branch. The full SM86 configuration closed at
+its available-commit stop, with a more stable entry window in observation.
+[Runtime policy evidence and Windows/Linux split](../reports/2026-12-15-tandem-v070-windows-cache-policy.md)
+
 **15 December · replay Flash-Next loop depth on a real archived input.**
 Nine tests against the signed Windows frontend passed. Three accepted
 requests at 1, 2 and 1 passes delivered identical prompt bytes to the

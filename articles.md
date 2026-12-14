@@ -125,6 +125,14 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**15 December · test Tandem's Windows policy claims.** The pinned v0.7.0
+source accounted for all routed experts in 20 CPU policy cases. Frequency
+based fetch can help a hot set survive cold scans. The gain disappeared on
+the shifted working set. The optional expert arena returned false in the
+Windows build, so the arena-trim prediction moves to Linux. The article's
+tokens-per-second result still needs a same-model Windows benchmark.
+[Measured Windows behavior and revised cases](reports/2026-12-15-tandem-v070-windows-cache-policy.md)
+
 **14 December · revise the Tandem and reasoning experiments.** Tandem
 v0.7.0 changes expert eviction and prefill memory handling and bundles
 a newer Qwen4 draft route. Keep the linked v0.6.0 baseline. Run v0.7.0

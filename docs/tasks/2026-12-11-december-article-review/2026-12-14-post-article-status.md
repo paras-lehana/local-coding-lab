@@ -81,6 +81,14 @@ resident to unload. Standby is already included in available RAM.
 
 ## Tandem and the small-model follow-ups
 
+**15 December Windows update.** The compiled v0.7.0 policy matches
+explicit fetch by default in the fixture. It improves reuse in a hot set
+with cold scans. The optional expert arena is Linux-specific at this pin.
+Move the arena-trim comparison to Linux. Keep Windows for the matched
+cache policy, ordinary mapped reads, prompt batches and slot lending.
+The full v0.7.0 Windows compiler run still needs sustained available commit.
+[Local evidence and sources](../../../reports/2026-12-15-tandem-v070-windows-cache-policy.md)
+
 Tandem v0.7.0 is pinned to `e3c76c5b21c74beb215fbae27c4e229fa22587e4`.
 The locally linked v0.6.0 remains an exact baseline with no weighted speed
 result yet. The new release describes frequency-based VRAM eviction, changes
@@ -93,7 +101,7 @@ prompt bytes and GPU/RAM entry conditions for the draft-off experiments.
 | Step | Arms | Measure |
 |---|---|---|
 | Baseline | Current stock cache off/on, linked Tandem v0.6.0 and bounded v0.7.0 build with equivalent cache budgets | Cold load, greeting, 16K prefill, decode, disk reads and first visible answer. Use a single slot. |
-| Cache | v0.7.0 default vs explicit LRU, then arena trim default vs disabled with eviction fixed | Effective capacity, cache hits, transfer, host pressure and semantic results. Compare lending separately where supported. |
+| Cache | v0.7.0 default vs explicit LRU on Windows, then arena trim default vs disabled on Linux with eviction fixed | Effective capacity, cache hits, transfer, host pressure and semantic results. Compare lending separately where supported. |
 | Draft | Same verified draft artifact at depth zero and one supported fixed depth, then compare draft versions if both are supported | Accepted versus attempted tokens, bytes, complete-code accuracy and total time. |
 | SSD | Windows mapped path, then Linux direct reads when independently qualified | Fresh first turn, warm follow-up and process restart with correct source delivery. |
 
@@ -109,7 +117,7 @@ source in a qualified Windows build window.
 | Setting on the v0.7.0 build | Matched test and evidence needed |
 |---|---|
 | Default eviction and `LLAMA_MOE_VRAM_RULE=lru` | Hold GPU expert capacity and CPU-share mode fixed. The default frequency policy has an additional condition on its frequency-load value. Confirm the active policy and cache counters before crediting a gain. [Policy source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L420-L438) |
-| Default arena trim and `LLAMA_MOE_ARENA_TRIM=0` | The source uses 512 MiB by default and applies it in the exclusive arena path. Keep the same routing policy and capture whether trimming actually ran, peak prefill allocation and occupied context. [Trim source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L3863-L3888) |
+| Default arena trim and `LLAMA_MOE_ARENA_TRIM=0` | The Linux source uses 512 MiB by default in the exclusive arena path. Keep the same routing policy and capture whether trimming actually ran, peak prefill allocation and occupied context. The Windows branch returned false in the CPU witness. [Trim source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L3863-L3888) |
 | Default prefill lending and a fixed `LLAMA_MOE_LEND_KEEP` | Match the requested and effective GPU cache. At 4K, near 16K and then near 32K, record the retained slots and actual allocation outcome. [Lending source](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/src/llama-moe-cache.cpp#L6198-L6216) |
 | Draft off, then one fixed draft depth | Record the loaded MTP file SHA-256 and accepted/attempted tokens. The launcher flags the SHA-256 of the older 5 December head. Test head revisions as a second comparison at equal depth. [Launcher pins](https://github.com/ewhacc/tandem.cpp/blob/e3c76c5b21c74beb215fbae27c4e229fa22587e4/tandem-run.py#L54-L70) |
 

@@ -1,0 +1,319 @@
+{
+  "schema": "tandem-v070-windows-cpu-policy-witness-v1",
+  "date": "2026-12-15",
+  "source": {
+    "url": "https://codeload.github.com/ewhacc/tandem.cpp/tar.gz/e3c76c5b21c74beb215fbae27c4e229fa22587e4",
+    "source_commit": "e3c76c5b21c74beb215fbae27c4e229fa22587e4",
+    "archive_bytes": 40889690,
+    "archive_sha256": "ac112cd8bea8a3e39e12aafa411294f359c82723a50ad960d056694d7a9ecf41",
+    "file_count": 5003,
+    "uncompressed_file_bytes": 204581660,
+    "control_sources": [
+      "src/llama-moe-cache.cpp",
+      "src/llama-moe-cache.h"
+    ]
+  },
+  "extracted_input_files_sha256": {
+    "CMakeLists.txt": "aae3b95b577e752b3c870d912af86af7e7db90d00c318fafd1ae7397dd82fdd1",
+    "src/llama-moe-cache.cpp": "d71810ccd791eec1b0fd98b3164024c01b6fbb5fcabb9f95fa67d1244a49a5f5",
+    "src/llama-moe-cache.h": "44627526c45d1da43147c587d6a8e27bd446ceaa3c5b3e57c298546a5d4838cf",
+    "ggml/src/ggml-cuda/ggml-cuda.cu": "6237f9bdf199e37edc76c4808f2e4dd5e4229e79f1442072ba75cb3fdb1083ee",
+    "tandem-run.py": "b424bbb1221ee53b6379c89ae9644a2d021873fcbecee684cdac10045df5414c"
+  },
+  "source_fragments_sha256": {
+    "arena_init.upstream.cpp.txt": "a7c35f50156b373084b7a1827c030139d6855cd6a5b285265c8964e2f13023fa",
+    "arena_room.upstream.cpp.txt": "611294d73a856ff6e244aff5a9655b24fbee7fea603babd9899086721f5a6b08",
+    "policy.upstream.cpp.txt": "32402c33fae341dbfaf495c32a5efab6ceeb35fe3c56919d54f7d39d8002930d"
+  },
+  "included_fragments_sha256": "67d39141dc4ba83f05ec8395c9e97a48dc5fb51293971514f92f6f2fa122543f",
+  "authored_probe_sha256": "31bf2a1689ac43cefe163ebbd25f751768675f36a740b7ec5eb792570f153eda",
+  "replay_extractor_sha256": "4890f14bfd4878476fa71e8176f796b0d7a57ee6090eabce10289364a6cf6b75",
+  "host_probe_sha256": "dc4b89cd792654c9ad77b90abfc1eb44ea72326323e3d198c73860f202aafe19",
+  "windows_x64_msvc": "Visual Studio 2026 Build Tools v18.0",
+  "policy_fixture": {
+    "synthetic": true,
+    "layer_count": 1,
+    "experts": 64,
+    "slots": 8,
+    "substitutions_enabled": false,
+    "tail_skipping_enabled": false,
+    "assert_each_required_expert_accounted_for": true
+  },
+  "windows_arena": {
+    "init_return": false,
+    "room_bytes": 0,
+    "allocator_invoked": false
+  },
+  "runs": [
+    {
+      "mode": "default",
+      "environment": {},
+      "scenarios": {
+        "hot_scan": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 312,
+          "uploads_per_call_unique_experts": 323,
+          "cpu_per_call_unique_experts": 0
+        },
+        "shifted": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 800,
+          "cache_hit_token_expert_pairs": 632,
+          "uploads_per_call_unique_experts": 166,
+          "cpu_per_call_unique_experts": 0
+        },
+        "uniform": {
+          "share": 0.35,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 156,
+          "uploads_per_call_unique_experts": 167,
+          "cpu_per_call_unique_experts": 317
+        },
+        "cpu_only": {
+          "share": 0.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 0,
+          "cpu_per_call_unique_experts": 640
+        }
+      },
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.2729625999927521,
+      "job_receipt_sha256": "cf78e393934e9c1f88c56e6e723b5b98b6936f2544decd29b335afd581a4333c",
+      "stdout_sha256": "3a0da338f812bc97df782086a71bf46d9801a9b8119a636076ed3dbf651dba9e"
+    },
+    {
+      "mode": "lru",
+      "environment": {
+        "LLAMA_MOE_VRAM_RULE": "lru"
+      },
+      "scenarios": {
+        "hot_scan": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 440,
+          "cpu_per_call_unique_experts": 0
+        },
+        "shifted": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 800,
+          "cache_hit_token_expert_pairs": 632,
+          "uploads_per_call_unique_experts": 166,
+          "cpu_per_call_unique_experts": 0
+        },
+        "uniform": {
+          "share": 0.35,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 160,
+          "cpu_per_call_unique_experts": 480
+        },
+        "cpu_only": {
+          "share": 0.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 0,
+          "cpu_per_call_unique_experts": 640
+        }
+      },
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.046528799983207136,
+      "job_receipt_sha256": "8b709a5431a81ff981904c7628b1d9d04b13a967faf7222de5b75847d428530a",
+      "stdout_sha256": "ccb0429acdc1eae2107c71ee6059c982438e618be67ff02545ad969b4734764a"
+    },
+    {
+      "mode": "fetch",
+      "environment": {
+        "LLAMA_MOE_VRAM_RULE": "fetch"
+      },
+      "scenarios": {
+        "hot_scan": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 312,
+          "uploads_per_call_unique_experts": 323,
+          "cpu_per_call_unique_experts": 0
+        },
+        "shifted": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 800,
+          "cache_hit_token_expert_pairs": 632,
+          "uploads_per_call_unique_experts": 166,
+          "cpu_per_call_unique_experts": 0
+        },
+        "uniform": {
+          "share": 0.35,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 156,
+          "uploads_per_call_unique_experts": 167,
+          "cpu_per_call_unique_experts": 317
+        },
+        "cpu_only": {
+          "share": 0.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 0,
+          "cpu_per_call_unique_experts": 640
+        }
+      },
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.05375140003161505,
+      "job_receipt_sha256": "071010cee31d39e119764d222282cd9f064fbdd961690bf1eab4793f02b3750e",
+      "stdout_sha256": "64bcef46b07307509bcbe81ad688bfcf8054c5982832d2f400733c347d6bf4a1"
+    },
+    {
+      "mode": "frequency99",
+      "environment": {
+        "LLAMA_MOE_VRAM_FREQ": "0.99"
+      },
+      "scenarios": {
+        "hot_scan": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 304,
+          "uploads_per_call_unique_experts": 326,
+          "cpu_per_call_unique_experts": 0
+        },
+        "shifted": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 800,
+          "cache_hit_token_expert_pairs": 628,
+          "uploads_per_call_unique_experts": 166,
+          "cpu_per_call_unique_experts": 3
+        },
+        "uniform": {
+          "share": 0.35,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 160,
+          "cpu_per_call_unique_experts": 480
+        },
+        "cpu_only": {
+          "share": 0.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 0,
+          "cpu_per_call_unique_experts": 640
+        }
+      },
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.05058320000534877,
+      "job_receipt_sha256": "3408933d2cf298f2eabff4b54287afb079383a4072615972b346be8aed127460",
+      "stdout_sha256": "5760ab7fdfaa2b491bb2423ee98e6243206e41217a123913ebbf6e66cb6d9dd8"
+    },
+    {
+      "mode": "fetch-floor",
+      "environment": {
+        "LLAMA_MOE_VRAM_RULE": "fetch",
+        "LLAMA_MOE_FR_ROUND": "floor"
+      },
+      "scenarios": {
+        "hot_scan": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 312,
+          "uploads_per_call_unique_experts": 323,
+          "cpu_per_call_unique_experts": 0
+        },
+        "shifted": {
+          "share": 1.0,
+          "routed_token_expert_pairs": 800,
+          "cache_hit_token_expert_pairs": 632,
+          "uploads_per_call_unique_experts": 166,
+          "cpu_per_call_unique_experts": 0
+        },
+        "uniform": {
+          "share": 0.35,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 160,
+          "cpu_per_call_unique_experts": 480
+        },
+        "cpu_only": {
+          "share": 0.0,
+          "routed_token_expert_pairs": 640,
+          "cache_hit_token_expert_pairs": 0,
+          "uploads_per_call_unique_experts": 0,
+          "cpu_per_call_unique_experts": 640
+        }
+      },
+      "exit_code": 0,
+      "owned_job_empty": true,
+      "wall_seconds": 0.04695789999095723,
+      "job_receipt_sha256": "53e21aebdc455794754eca2cf1ccbb8bf73b612230338fbb44758274ad0ff7a8",
+      "stdout_sha256": "f3613a868f3a51c380473feb8d4cfd0b53d17192072679a96411e97e4a48251b"
+    }
+  ],
+  "probe_compile": {
+    "exit_code": 0,
+    "job_closed": true,
+    "peak_job_commit_bytes": 108097536,
+    "job_receipt_sha256": "b06d14c90c6d8614900d3f4dc12691497b6380086e66f64824bcc92615847ba5"
+  },
+  "full_server_configure": {
+    "gpu_masked": true,
+    "status": "observer-stop",
+    "job_closed": true,
+    "floor_available_commit_bytes": 12884901888,
+    "minimum_observed_commit_bytes": 12753305600,
+    "job_receipt_sha256": "68c708baad35fbe0439f836a632ef4b227fb66b37c6dabcc59281826063502f6",
+    "full_server_built": false,
+    "same_floor_retry": {
+      "state_at_capture": "observing",
+      "continuous_entry_samples": 8,
+      "entry_commit_bytes": 13153337344,
+      "maximum_observation_seconds": 1200,
+      "observed_samples": 82
+    }
+  },
+  "hotrod_reserved_window": {
+    "samples": 263,
+    "eligible_samples": 0,
+    "highest_ram_gib": 4.667049407958984,
+    "highest_free_vram_mib": 6219.0,
+    "floor_ram_gib": 7,
+    "floor_vram_mib": 7000,
+    "last_disk_free_bytes": 13862322176
+  },
+  "weighted_model_requests": 0,
+  "rank_updated": false,
+  "public_source_replay": {
+    "published_fixture_sha256": "acfdfdba97631b84f86235585d13409908c7f60622245fbb886de43bf9ff5975",
+    "published_extractor_sha256": "4890f14bfd4878476fa71e8176f796b0d7a57ee6090eabce10289364a6cf6b75",
+    "exact_include_sha256": "67d39141dc4ba83f05ec8395c9e97a48dc5fb51293971514f92f6f2fa122543f",
+    "compiler_receipt_sha256": "2bb5df44ff81401c6bfdecdba5c8f2718a1a71e30d69323f82b1911b71e1d30b",
+    "replay_variants": [
+      {
+        "mode": "default",
+        "receipt_sha256": "8a348d5b8077760f64e5a570b73d97cf53fd49e084cf0795b7d51e8c6eff512b",
+        "identical_stdout": true
+      },
+      {
+        "mode": "lru",
+        "receipt_sha256": "5afe10799447db7bd517c211d200662c5ed405d312dc84852b2de98ec5ae6cdf",
+        "identical_stdout": true
+      },
+      {
+        "mode": "fetch",
+        "receipt_sha256": "9e4ae480985ba145d75e214c5ed2bd32be115a6501e049dae1ee4d73d55cfe83",
+        "identical_stdout": true
+      },
+      {
+        "mode": "frequency99",
+        "receipt_sha256": "fc38bbae789d00133fef2c0e80447398f30e5c7d25b9f20d4437c13e8cfe97c9",
+        "identical_stdout": true
+      },
+      {
+        "mode": "fetch-floor",
+        "receipt_sha256": "ef1a154395515335dfc0a0a7c0d54eda6433d2646cbce581bec20a07231f8644",
+        "identical_stdout": true
+      }
+    ]
+  }
+}

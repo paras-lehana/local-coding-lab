@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · continue the matched Tandem plan while HotRod waits.**
+Compiled the published cache policy on Windows and compared stock fetch,
+LRU, numeric frequency and floor rounding. The same probe exercised the
+Windows arena initialization. Continuing the weighted lane needs the
+original admission floors and the full Windows binary. [Results](../reports/2026-12-15-tandem-v070-windows-cache-policy.md)
+
 **15 December · check the Flash-Next test packets before loading it.**
 Staged the signed frontend and used the exact archived long-chat request
 to verify that loop depth arrives independently of the prompt and budgets.
