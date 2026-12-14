@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · check the pinned Bolt projector's CPU reservation.**
+The isolated fit API tried to allocate 922.10 MiB for projector weights.
+The 384 MiB Job exited and ownership checks confirmed it was empty.
+Verified the nine screenshot requests and derived 903 and 312 image
+positions before text and markers. The stock Qwen4 admission remains
+first, then HotRod and the full Bolt baseline at the default image limit.
+[Exact allocation and screenshot budget](../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)
+
 **14 December · advance from LFM3 to the stock Qwen4 lookup comparison.**
 LFM3 closed after 596 samples with zero requests. Three samples met
 admission individually. None were consecutive. Stock Qwen4 verified

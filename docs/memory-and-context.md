@@ -1299,6 +1299,16 @@ use no-repack. Lowering its working-set residency cap also did not lower private
 memory by the same amount. Keep weight mapping, repacking, expert caches,
 allocated KV, occupied tokens, Windows commit and physical residency distinct.
 
+## Bolt 74B Q8_0 screenshot inputs
+
+The pinned CPU fit calculator attempted a **922.10 MiB** projector-weight
+allocation before it could report an estimate. Both frozen screenshots
+project to fewer than 1,024 image positions. In this exact runtime,
+requesting a 1,024 image-token maximum skips the default clamp and keeps
+the larger GGUF limit. Measure the real rendered input and GPU or CPU
+projector allocation separately from text KV and recurrent state.
+[Allocation evidence and 4K slot arithmetic](../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)
+
 ## Completed apps-open precision comparison
 
 The mapped Q4 control peaks at16.384GiB resident RAM and6.213GiB private commit

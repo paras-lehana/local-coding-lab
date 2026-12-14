@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**14 December · check Bolt's projector budget while stock Qwen4 waits.**
+
+The owned 384 MiB CPU probe exited after requesting a 922.10 MiB projector
+weight buffer. The failure reproduced the loader's allocation-before-read
+ordering. All nine frozen request hashes match. Source-derived geometry
+leaves room for the two screenshots and their output reserve in the 4K
+slot before template text. The first full vision run still needs its
+registered RAM and commit floors.
+[Probe and remaining checks](../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)
+
 **14 December · reduce the disk gate for the Bolt 74B vision trial.**
 
 #### A. Business summary

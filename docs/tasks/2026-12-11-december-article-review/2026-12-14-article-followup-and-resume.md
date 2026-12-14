@@ -2,7 +2,16 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
-**Latest 14 December · the queue passed from LFM3 to stock Qwen4.**
+**Latest 14 December · size the Bolt screenshot packets.** The pinned CPU
+fit API tried to allocate 922.10 MiB for projector weights inside a
+384 MiB Job. It exited before returning an estimate. The frozen images
+are estimated at 903 and 312 positions, leaving 2,169 and 2,760 positions
+before text and markers after the 1,024-token output reserve. A requested
+image maximum of 1,024 raises the area cap in this revision. Keep the
+default for the queued full vision test.
+[Allocation witness and exact fixture geometry](../../../reports/2026-12-14-bolt74-projector-fit-allocation-and-image-budget.md)
+
+**14 December · the queue passed from LFM3 to stock Qwen4.**
 The LFM3 request set remains open after a capacity deferral with
 zero requests. Stock Qwen4 read the terminal receipt and owns the
 next admission. HotRod follows, then the registered Bolt Q8_0 vision
