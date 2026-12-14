@@ -1,5 +1,56 @@
 # Prompt log — Local Coding Lab
 
+**14 December · recover disk space while native admission remains live.**
+Check exact inactive runtime storage, restore ordinary admission if
+needed, and measure the remaining HotRod pack gap.
+
+#### A. Business summary
+
+E: is back above the normal reserve. The HotRod pack needs about
+**1.31 GiB** more, and the local LFM3 trial is still waiting for RAM.
+
+#### B. Technical summary
+
+NTFS compressed one verified inactive Prism CUDA DLL in place, saving
+**301.33 MiB** at the file. Free space fell
+drive-wide over the same interval. After a disposable Git recovery and
+checked-handle control, released **655** independent copies of published
+preview files. Verified **332** distinct retained Git objects and
+observed **12.65 GiB** free.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Safely reclaim lab disk space | Done for the scoped copies | Original runtime hashes and published copies verified |
+| Run LFM3 QAD awake | Waiting | **4.04 GiB** peak below the **5.25 GiB** RAM floor |
+| Pack and test HotRod | Pending | **1.31 GiB** minimum disk shortfall |
+
+#### D. Additional findings
+
+Eleven candidate CUDA paths share six file records. They remain outside
+the independent-file compression scope.
+
+#### E. Pending items
+
+Native admission, HotRod packing and its matched Windows coding
+measurements retain their reported thresholds.
+
+#### F. Suggestions
+
+Use drive-wide available bytes for admission decisions. Keep file
+allocation recovery as its own storage measurement.
+
+#### G. Manager Copy Block
+
+```text
+Exact preview cleanup restored E: above the lab reserve.
+HotRod needs about 1.31 GiB more for pack data before side files.
+LFM3 is still waiting for physical RAM.
+```
+
+[Exact disk measurements](../reports/2026-12-14-hotrod-disk-reserve-recovery.md)
+
 **14 December · qualify the new Qwen4 HotRod route while LFM3 waits.**
 Resolve the exact branch and package, run the packer against both layouts
 without making a model copy, and check whether the conversion can change

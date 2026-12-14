@@ -1,5 +1,12 @@
 # RAM, VRAM, quantization and context
 
+**14 December · observe storage allocation and drive headroom separately.**
+Prism's idle CUDA DLL occupied **301.33 MiB**
+less after lossless compression, while volume-wide free space dropped
+in the same interval. Exact archived preview cleanup then restored
+the model reserve. The LFM3 launch gate uses current host counters.
+[Physical allocation and drive measurements](../reports/2026-12-14-hotrod-disk-reserve-recovery.md)
+
 **13 December · line numbering adds from 623 to 1,206 input tokens.**
 Six native count receipts match the local template and tokenizer exactly.
 Removing tool-added line numbers alone saves **623** input tokens in

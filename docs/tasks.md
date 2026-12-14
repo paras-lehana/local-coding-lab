@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**14 December · restore LFM3's disk reserve and recalculate HotRod staging.**
+One inactive Prism DLL reclaimed **301.33 MiB**
+of its allocation. Windows reported less volume-wide free space in that
+interval. Verified exact Git copies before releasing **655** old generated
+previews and restored E: to **12.65 GiB** free, above **12.50 GiB**.
+The HotRod pack still needs **1.31 GiB** more before side files.
+[Storage verification and current LFM3 observation](../reports/2026-12-14-hotrod-disk-reserve-recovery.md)
+
 **14 December · run the HotRod Qwen4 Windows packer preflight.**
 The installed Q4 and two publisher shard prefixes passed the native
 packer's tensor accounting. Two controls rejected an incompatible

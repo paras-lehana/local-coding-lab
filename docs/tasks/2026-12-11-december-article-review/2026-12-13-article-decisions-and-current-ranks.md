@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · restore the disk gate for the live LFM3 queue.**
+The scoped removal of exact published preview copies restored
+**12.65 GiB** free. The HotRod pack still needs
+**1.31 GiB** before side files. LFM3 remains on the existing
+**5.25 GiB** RAM check. [Exact disk and RAM evidence](../../../reports/2026-12-14-hotrod-disk-reserve-recovery.md)
+
 **14 December · add HotRod's new Qwen4 branch to the engine comparison.**
 The exact branch packer passed tensor accounting on the installed Q4
 headers and the published Unsloth Q4_K_XL prefix pair. One actual

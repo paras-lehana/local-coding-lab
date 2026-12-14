@@ -1,0 +1,103 @@
+{
+  "scope": "Verified transparent compression of an idle CUDA runtime member and release of exact published preview copies",
+  "prism_compaction_source_receipt_sha256": "8b3b503c1b26616306bc3ac6498af22864d9df71eb3d98ae4b806e2387393bbf",
+  "preview_release_source_receipt_sha256": "55f034cd491342c62f93297d9784bc061423ea8c242cfe3e0c9906078b7be124",
+  "preview_release_transcript_sha256": "2cf40629f8d1f5f252a7384c8e77ee8b5a0b97d528127c72eca9332c2ece3aa2",
+  "compression": {
+    "measurements": [
+      {
+        "relative_path": "prism-b12303-ba8becb-cuda124/ggml-cuda.dll",
+        "source_manifest_sha256": "549f738c02a0f084ea182d691f9bb261bb39ca0635e30c180376de430686cfae",
+        "bytes": 884662272,
+        "sha256_before": "cde2e49f10dc5dbaf8f00a1b30d899a006364d457e3db2dd975eb837f33ba4d3",
+        "sha256_after": "cde2e49f10dc5dbaf8f00a1b30d899a006364d457e3db2dd975eb837f33ba4d3",
+        "single_file_record_preserved": true,
+        "before_allocation": 884662272,
+        "after_allocation": 568692736,
+        "saved": 315969536,
+        "volume_free_at_change": 13826277376,
+        "volume_free_after_verification": 13264244736,
+        "elapsed_seconds_exclusive": 13.219
+      }
+    ],
+    "file_allocation_released_bytes": 315969536,
+    "whole_volume_free_delta_bytes": -562036736,
+    "independent_alias_groups": [
+      {
+        "ntfs_link_count": 2,
+        "paths": [
+          "b13016-cuda124-qwen4/ggml-cuda.dll",
+          "b13016-cuda124-qwen4-noprefetch/ggml-cuda.dll"
+        ]
+      },
+      {
+        "ntfs_link_count": 2,
+        "paths": [
+          "b12069-noprefetch-v1/ggml-cuda.dll"
+        ]
+      },
+      {
+        "ntfs_link_count": 3,
+        "paths": [
+          "b13016-cuda124-qwen4/cublasLt64_12.dll",
+          "b13016-cuda124-qwen4-noprefetch/cublasLt64_12.dll",
+          "prism-b12303-ba8becb-cuda124/cublasLt64_12.dll"
+        ]
+      },
+      {
+        "ntfs_link_count": 2,
+        "paths": [
+          "b12069-noprefetch-v1/cublasLt64_12.dll"
+        ]
+      },
+      {
+        "ntfs_link_count": 3,
+        "paths": [
+          "b13016-cuda124-qwen4/cublas64_12.dll",
+          "b13016-cuda124-qwen4-noprefetch/cublas64_12.dll",
+          "prism-b12303-ba8becb-cuda124/cublas64_12.dll"
+        ]
+      },
+      {
+        "ntfs_link_count": 2,
+        "paths": [
+          "b12069-noprefetch-v1/cublas64_12.dll"
+        ]
+      }
+    ],
+    "drive_free_after_bytes": 13264244736
+  },
+  "preview_release": {
+    "status": "closed",
+    "initial_free_bytes": 13263773696,
+    "final_free_bytes": 13592289280,
+    "file_count": 655,
+    "released_previous_allocation_bytes": 328139098,
+    "eligible_exact_preview_copies": 655,
+    "pinned_published_commit": "3786882ce4e1a46ad56537a24ac99bf50d228882",
+    "inventory_sha256": "c2f2c1144447c3fc0b4b1909231b4f46a2c5c88e9f9e612599d998d6291dda81",
+    "lfm3_handoff_sha256": "1c2068b7d18028fb6a2b8fde34bca437a45db968043d9775e89e65c0ae87c37f",
+    "roundtrip_witness": {
+      "restored_from_committed_blob_and_verified": true,
+      "wrong_blob_deliberately_rejected": true,
+      "exclusive_release_of_disposable_exact_copy": true,
+      "sha256": "c6ba7f74fad8d12ef2de7637f2dcecec2f65cfd9c459ed59524f138b340e8607"
+    },
+    "retained_recent_private_scopes": [
+      "2026-12-14-first-csv-publication-preimage",
+      "2026-12-14-node-appcontainer-pool"
+    ],
+    "prior_admission_unchanged": true
+  },
+  "verified_committed_blob_count": 332,
+  "post_release_free_bytes": 13582151680,
+  "remaining_to_minimum_before_pack_side_files_bytes": 1407787068,
+  "current_lfm3_wait": {
+    "samples": 335,
+    "peak_available_ram_gib": 4.036441802978516,
+    "latest_available_ram_gib": 3.6783523559570312,
+    "qualified_ram_and_disk_samples": 0,
+    "ram_floor_gib": 5.25,
+    "disk_floor_bytes": 13421772800
+  }
+}
