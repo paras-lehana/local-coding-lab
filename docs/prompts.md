@@ -1,5 +1,52 @@
 # Prompt log — Local Coding Lab
 
+**14 December · try a portable compiler for the remaining Windows host object.**
+Continue the active experiments with existing resource gates and verify
+the final object and link before assigning any native HotRod evidence.
+
+#### A. Business summary
+
+The last HotRod source compiled successfully using a portable compiler.
+The Windows executable and first model request remain separate checks.
+
+#### B. Technical summary
+
+The Clang MSVC-target build emitted a **1,481,653-byte** COFF object.
+Its mixed-compiler ABI witness passed after correcting the probe's
+launch path. The Job closed with **403.57 MiB** peak commit.
+
+#### C. Pointer status
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Release idle lab resources safely | Done for this checkpoint | Closed the idle lab MSVC observer before admission |
+| Complete the HotRod comparison | Partial | Verified object and four-step link graph |
+| Advance LFM3 invoice formats | Partial | Waiting for the native RAM gate |
+
+#### D. Additional findings
+
+The alternate Ninja graph uses the Clang object's exact bytes. The
+original and CUDA-replay manifests retain their hashes.
+
+#### E. Pending items
+
+Link the mixed-compiler executable and check its version and families.
+Run the matched model comparison after native admission.
+
+#### F. Suggestions
+
+Treat a mixed-compiler build as its own configuration. Compare the same
+Q4 shards and synthetic instruction fixture for the first native run.
+
+#### G. Manager Copy Block
+
+```text
+The portable compiler resolved the last missing HotRod object. The Windows
+link and the next LFM3 run are queued under the existing memory limits.
+```
+
+[Exact compiler and link receipts](../reports/2026-12-14-hotrod-clang-expert-control.md)
+
 **14 December · finish the retained CUDA object and advance the live queue.**
 Continue the model plan with available RAM and preserve every actual
 result before advancing the next profile.

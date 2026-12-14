@@ -1,0 +1,57 @@
+{
+  "schema": "local-coding-lab-hotrod-clang-expert-control-v1",
+  "archive": {
+    "url": "https://github.com/mstorsjo/llvm-mingw/releases/download/20261202/llvm-mingw-20261202-ucrt-x86_64.zip",
+    "bytes": 190692164,
+    "sha256": "89853ceeae5863c9e69b13576d0da910b586aff5b250a3a4c2951cd71b497158",
+    "driver_version": [
+      "clang version 23.1.7 (https://github.com/llvm/llvm-project.git 6532c21545b74e8dbc62183785d397da73e2442e)",
+      "Target: x86_64-pc-windows-msvc"
+    ],
+    "extracted_files": 327,
+    "extracted_bytes": 145835003
+  },
+  "msvc_abi_witness": {
+    "initial_relative_launch_exit": 13,
+    "absolute_launch_passed": true,
+    "frozen_probe_exe_sha256": "11b632ea20b5a1b5f3265060bf5de30c285025562fdae1df44eb050ddedd3fa3"
+  },
+  "clang_host_compile": {
+    "object": {
+      "machine": 34404,
+      "sections": 3277,
+      "bytes": 1481653,
+      "sha256": "6246510bf27e910df0447ecffe3b897bfd5530fd5f18ba2799c5fda6041e4944"
+    },
+    "source_sha256": "847f663643e3aaf3c69b5849087a10878b2546f15ac34ddd1a99c9d73d09bc5f",
+    "wall_seconds": 17.07799999997951,
+    "peak_job_commit_bytes": 423170048,
+    "min_available_ram_bytes": 3700568064,
+    "min_available_commit_bytes": 13076238336,
+    "closed": true
+  },
+  "link_graph": {
+    "source_graph_sha256": "521c14236acf095f58e54c397e9a08bcbbd0a9be4d0a512ab27da050091fadfe",
+    "prior_graph_sha256": "c100d97c319cc4570276e20701132ed31ce6bb9c4ec9ae732bd05c3d5843dbc9",
+    "clang_graph_sha256": "550e479046f4c2ab120f6d3a67b49b3ff59869e807590b93271a22d20fd57da9",
+    "compile_result_sha256": "957f43d3194636e58269276dcd8f989f86f20f6067031b7556401a4032441222",
+    "abi_probe_verified": true,
+    "expert_object_sha256": "6246510bf27e910df0447ecffe3b897bfd5530fd5f18ba2799c5fda6041e4944",
+    "link_steps": 4,
+    "native_model_requests": 0
+  },
+  "link_outcome": null,
+  "executable_metadata": null,
+  "released_owned_idle_watcher": {
+    "working_set_bytes": 27586560,
+    "private_commit_bytes": 16855040,
+    "admitted_msvc_job": false
+  },
+  "lfm3_generic_last_sample": {
+    "available_ram_gib": 3.4456138610839844,
+    "required_ram_gib": 5.25,
+    "sample_count": 352,
+    "dispatched": false
+  },
+  "native_model_requests": 0
+}

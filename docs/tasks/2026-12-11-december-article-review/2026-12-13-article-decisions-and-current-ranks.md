@@ -1,5 +1,11 @@
 # December articles, current leaders and next experiments
 
+**14 December · verify a portable compiler for HotRod's final host source.**
+The Windows-target object and ABI witness passed. The mixed-compiler
+engine awaits its four links and a separately admitted model request.
+The current model ranks still use the completed inference tests below.
+[Portable compiler results](../../../reports/2026-12-14-hotrod-clang-expert-control.md)
+
 **14 December · finish the Windows CUDA helper batch.**
 HotRod linked its CUDA helper DLL and reached five pending Windows build
 targets. LFM3's next invoice format still waits for available RAM. No

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**14 December · compile the remaining HotRod host source with Clang.**
+The portable Windows-target driver compiled the exact source in an owned
+Job. The mixed-compiler ABI witness passed. A separate Ninja manifest has
+four dependency links left and retains LFM3's launch priority. The idle
+MSVC admission watcher released its working set without an admitted Job.
+[Object proof, ABI witness and link handoff](../reports/2026-12-14-hotrod-clang-expert-control.md)
+
 **14 December · finish the independent CUDA batch and test host compiler stages.**
 The build linked `strata_kq.dll`, completed twenty-one CUDA and library
 targets, and left **five** after the later independent and host waves.
