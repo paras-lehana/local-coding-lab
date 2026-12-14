@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · continue Flash-Next with the current Windows release.**
+Read the official binaries and adapter as bounded streams. Bound the
+test to a single model artifact and distinguish a loaded depth-one
+bypass from the learned depth-two behavior. Used byte-preserving NTFS
+compression on scoped inactive files to recover space.
+[Results and full-model blockers](../reports/2026-12-15-flash-loop-windows-release.md)
+
 **14 December · test Inkling placement without another large download.**
 Used bounded publisher ranges to check the actual Q2_0 row data, expert
 selection and F32 scales on Windows. The check used a small owned CPU Job

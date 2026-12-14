@@ -307,6 +307,14 @@ Full-model behavior for the compact packs and the separate 5.4 GB
 runtime still needs live grading.
 [CPU control and exact ranges](reports/2026-12-14-inkling-compact-q2-cpu-experts.md)
 
+**15 December · check the Windows release behind the Flash-Next adapter.**
+Strata merged the work upstream. In the pinned Windows package, the main
+engine contains the loop controls. Verified all adapter bytes and found
+that an explicit depth-one request bypasses the learned computation. The
+local comparison now includes that control before crediting any accuracy
+or reasoning-time change to a second pass.
+[Windows artifact checks and next trials](reports/2026-12-15-flash-loop-windows-release.md)
+
 
 **Publisher corrections.** Qwen Cloud now lists the hosted 35B model mentioned
 in “Will Qwen 435B Run on Your PC?” The article's no-hosted-API statement was

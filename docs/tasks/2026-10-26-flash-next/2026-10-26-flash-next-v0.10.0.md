@@ -1,5 +1,13 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**15 December · verify the upstream Windows loop route.** The signed
+0.1.79 CUDA 13 archive contains the adapter CLI and request-depth strings
+in `strata.exe`. Its alternate `strata-q4-lite.exe` lacks these strings.
+The full 863-tensor publisher adapter matched its checksum. Compare
+stock, loaded T=1 bypass and T=2 under the same quant and source edits.
+Keep drafting and LoopCD off for this first comparison.
+[Verified binaries and trial order](../../../reports/2026-12-15-flash-loop-windows-release.md)
+
 **13 December · compare the exact frozen tool history across engines.**
 The 32K Strata IQ3_XXS run passed at 10,556 peak input tokens in
 219.01 s. Its final answer matched the Qwen3.6 Q4 llama.cpp control

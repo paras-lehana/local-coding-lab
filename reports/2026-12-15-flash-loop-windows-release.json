@@ -1,0 +1,478 @@
+{
+  "scope": "Exact artifact, binary-route and queue evidence. Zero native Flash-Next generation requests.",
+  "strata_loop_merge": {
+    "number": 7673,
+    "sha": "613f42346e0d74ad0f18af6c6106bcdbf40e20db",
+    "merged_at": "2026-12-04T15:39:47Z",
+    "v0.2.30_source_commit": "68d642db54d4e41054f74ff09d9d173dbcaa446d"
+  },
+  "signed_latest_feed": {
+    "feed_sequence": 156,
+    "feed_sha256": "16a9ec40780a95ba131a664d08d490df1fc9cdae60bf602056cc9479bb3aaa25",
+    "signature_sha256": "694be7b95d79effa76f975b0f7e895db18b44da5caf955a0214552451f03cf65",
+    "publisher_key_der_sha256": "32751c40e9a5cb8d99b5d42abd523c05ff23ec286dc24787e38203ed9a6cd381",
+    "negative_rejected": true,
+    "windows_sm86_engine_entry_unchanged": true
+  },
+  "source_digest": {
+    "docs": "0199df47550b0c61eed64fc56e33f79e53d1e5c1e135f4a2369ad9f5ddbea799",
+    "gpu-cmake": "74ae0936ff7c59fd7f1b81ddcdaf407cf5408310ed6ddb139f282babf7f24e14",
+    "forward": "b20a66553d2a8c4b48b4cb9a83440da3b8319e356bb738dc3099ff965bbacba7",
+    "session": "59d05e2cfca20bdf0d9e7393a9bd556e2a0e9481df9b730d8147ccbe18da5336",
+    "overlay": "669ab40d2766d239307b098edde946103e1151331bad85e9877493ceecb0a26f",
+    "server": "afa44fd46ccd668f05a88a45ca48b5bddf4daef133e7b52dc26c8c165954044d",
+    "server-loop-tests": "4ea0f575e8aa0da7ca8f4a1d25b58cba38078d18e96afdcb53d4007856c4053e",
+    "base-reference-config": "889658f2508e8c61d409b02e70e0d78d8d4452ec65aaafbe129805d213d2e74b"
+  },
+  "flash_base_geometry": {
+    "model_type": "qwen4_exp_text",
+    "hidden_size": 2560,
+    "num_hidden_layers": 48,
+    "num_experts": 512,
+    "num_experts_per_tok": 10,
+    "full_attention_interval": 4
+  },
+  "overlay": {
+    "preflight_sha256": "9bdf63ff0d3f5461fc848e7f43a672bfa59a09037bab3b938f98fb92706c06ba",
+    "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/resolve/c707de020992f96d20171addb696cf5a1b5938a2/ckpt_final.safetensors",
+    "measured_sha256": "43d88b48fac6721978301cb424fdf7fffc5617653df03fd211b2a4fa467aca81",
+    "full_bytes": 280990760,
+    "header_sha256": "8ec60e728e35699f25a5523b3f4b89e95220a404e0729fb4639c4ee7336c0446",
+    "header_bytes": 98856,
+    "metadata_keys": [
+      "format"
+    ],
+    "payload_bytes": 280891904,
+    "float32_finite_parameters": 70222976,
+    "largest_absolute_value": 1.0318536758422852,
+    "tensor_groups": {
+      "coda": 140,
+      "core_steps": 704,
+      "dflash_bridges.layer_25.norm.weight": 1,
+      "dflash_bridges.layer_25.proj_a": 1,
+      "dflash_bridges.layer_25.proj_b": 1,
+      "dflash_bridges.layer_35.norm.weight": 1,
+      "dflash_bridges.layer_35.proj_a": 1,
+      "dflash_bridges.layer_35.proj_b": 1,
+      "dflash_bridges.layer_45.norm.weight": 1,
+      "dflash_bridges.layer_45.proj_a": 1,
+      "dflash_bridges.layer_45.proj_b": 1,
+      "workspace_entry.entry_a": 1,
+      "workspace_entry.entry_b": 1,
+      "workspace_entry.g_mix_base": 1,
+      "workspace_entry.g_mix_pass": 1,
+      "workspace_entry.g_mix_rem": 1,
+      "workspace_entry.g_state_base": 1,
+      "workspace_entry.g_state_pass": 1,
+      "workspace_entry.g_state_rem": 1,
+      "workspace_entry.norm_a.weight": 1,
+      "workspace_entry.norm_s.weight": 1
+    },
+    "range_receipts": [
+      {
+        "start": 98856,
+        "stop_exclusive": 16876072,
+        "sha256": "90fc7aa33efe03f2ee83ec865f24b4942f11ace4ad5584e3e037883cbbb1ce8a"
+      },
+      {
+        "start": 16876072,
+        "stop_exclusive": 33653288,
+        "sha256": "8d48822d189197fb4f8a28f6bfe9204258120d383690baeca2daacfa12e5217b"
+      },
+      {
+        "start": 33653288,
+        "stop_exclusive": 50430504,
+        "sha256": "4633cf55957925d65a4ec5ca02283e3195d81d6f4bab1e9d14a2dae6a7add593"
+      },
+      {
+        "start": 50430504,
+        "stop_exclusive": 67207720,
+        "sha256": "0fced3667dbe86111490b4940230971296fde1171ec20b57c76fdd2079ada6cd"
+      },
+      {
+        "start": 67207720,
+        "stop_exclusive": 83984936,
+        "sha256": "80deffbb3f80bd553585b9326f44840d897505ac38d1c6a9adbdae8e2fbebdb0"
+      },
+      {
+        "start": 83984936,
+        "stop_exclusive": 100762152,
+        "sha256": "adc32fc2573f795dfdffaf3c98a151b564c500cf6198a655038f627160cb79cc"
+      },
+      {
+        "start": 100762152,
+        "stop_exclusive": 117539368,
+        "sha256": "af1df1352d26a9ac5ce6ce1f2c2757d336736266bed8c7bb9011d30f2f561aa8"
+      },
+      {
+        "start": 117539368,
+        "stop_exclusive": 134316584,
+        "sha256": "21ef4daea34410d75f129fd0840c5c3c6159592ceb33f775380f93ef4503491f"
+      },
+      {
+        "start": 134316584,
+        "stop_exclusive": 151093800,
+        "sha256": "08650635b5e33b580cc792de1c456b97bb3adf6202a0876d9deac41a9ffa0d96"
+      },
+      {
+        "start": 151093800,
+        "stop_exclusive": 167871016,
+        "sha256": "ed036b5b817e97264d91caf37bb1bc537068514cf25a336a8c476efdea64b2c0"
+      },
+      {
+        "start": 167871016,
+        "stop_exclusive": 184648232,
+        "sha256": "f9b5dd8067c739201231024a9a8b3e701d367fdfcaa847c0c5698a83c26a9422"
+      },
+      {
+        "start": 184648232,
+        "stop_exclusive": 201425448,
+        "sha256": "cc04fc94a4bf1e2139c419afe2f1fcf480f7e607455d1f9cc3621e52e41c83c2"
+      },
+      {
+        "start": 201425448,
+        "stop_exclusive": 218202664,
+        "sha256": "dccf449c744015e54cbf6c817840f593c832c05ec88d4c66cc3d0c3d87d3b5c9"
+      },
+      {
+        "start": 218202664,
+        "stop_exclusive": 234979880,
+        "sha256": "6ae8ffaada3ea27d3eb08337f870f0580784c600f364622c1d29a2472a9ade35"
+      },
+      {
+        "start": 234979880,
+        "stop_exclusive": 251757096,
+        "sha256": "f00a039f0b87cbad2d0206fe8485656121f8d887f3b4bbd96e84242126c16d0b"
+      },
+      {
+        "start": 251757096,
+        "stop_exclusive": 268534312,
+        "sha256": "7822b5e6299210f53ed14abef5aa6368295da11e99b608c3c0d903a2b2aba866"
+      },
+      {
+        "start": 268534312,
+        "stop_exclusive": 280990760,
+        "sha256": "6ebe9f18cf5ef9fff22b20bc2942549d7153c56c555e74a2f043ee54222acef9"
+      }
+    ],
+    "fixed_body_chunk_limit_bytes": 524288,
+    "started_utc": "2026-12-14T18:36:08.086670+00:00",
+    "wall_seconds": 61.5599266999634,
+    "bytes_written_as_weights": 0,
+    "native_requests": 0,
+    "tensors": 863,
+    "sorted_tensor_evidence_sha256": "920dfb2f0d5a874bc45a38949699015f506901fe5e4cd08b1716de70e8633461"
+  },
+  "windows_archive": {
+    "pin_receipt_sha256": "ecaee29051b7d050ab7e713da629575e61f6f09c2549a47a725ad75b5afae830",
+    "pin": {
+      "archs": [
+        "sm_75",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "backend": "cuda",
+      "build_id": "bda530469671+cuda13.0",
+      "features": [
+        "strata_on_main"
+      ],
+      "format": "tar.gz",
+      "installed_bytes": 1242213969,
+      "manifest_sha256": "3d861a82dc9d5790ccd68f07062cf4c2c33bb98f67708bf9e920d3edd336454d",
+      "min_driver": {
+        "nvidia": "580.65"
+      },
+      "min_runtime": null,
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "b0c3e95ac45bc3dd25aa7139e426fb53cc9fbbe9b3ca7d05f73c95d927d90425",
+      "shape": "q4_lite",
+      "size": 756392366,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.30/strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz",
+      "variant": "cuda13",
+      "version": "0.1.79"
+    },
+    "compressed_sha256_verified": "b0c3e95ac45bc3dd25aa7139e426fb53cc9fbbe9b3ca7d05f73c95d927d90425",
+    "compressed_bytes": 756392366,
+    "engine_manifest_sha256_verified": "3d861a82dc9d5790ccd68f07062cf4c2c33bb98f67708bf9e920d3edd336454d",
+    "engine_manifest": {
+      "schema_version": 2,
+      "id": "strata-q4-lite",
+      "name": "strata-q4-lite",
+      "version": "0.1.79",
+      "platform": "windows-x86_64",
+      "backend": "cuda",
+      "archs": [
+        "sm_75",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "min_driver": {
+        "nvidia": "580.65"
+      },
+      "build_id": "bda530469671+cuda13.0",
+      "entrypoint": "strata.exe",
+      "files": [
+        {
+          "path": "strata.exe",
+          "sha256": "ecf8efc4d11e4a7799895ac23f958cbcfb02744642ea7df308c6be6bb1656154",
+          "bytes": 248361984
+        },
+        {
+          "path": "BUILD.json",
+          "sha256": "6e437aa617f1e6ae5b5fe9dd7ec5bc4f6b9707d1986ea5ad9f0bfee3202026eb",
+          "bytes": 262
+        },
+        {
+          "path": "strata-q4-lite.exe",
+          "sha256": "f4c2073d13bf94bdc6b09bdd9245da22efdf6187e43fa17219a665f5a9dd2de1",
+          "bytes": 461786112
+        },
+        {
+          "path": "strata-vision.exe",
+          "sha256": "d268ba43633c6f8c9708e567f55c85fcc70caa32d7424d91bcee701b030be27d",
+          "bytes": 1271808
+        },
+        {
+          "path": "cublas64_13.dll",
+          "sha256": "b5846446f2a151ca24b74b8113d4ca32c52105ad89d4c2f1bc56a4ccffa9ea61",
+          "bytes": 51776624
+        },
+        {
+          "path": "cublasLt64_13.dll",
+          "sha256": "680561bdc5d8a8c921e9ae974e6b60a6608c9d9fca8c0fd125e9da08c5c33ff1",
+          "bytes": 478140016
+        },
+        {
+          "path": "MSVCP140.dll",
+          "sha256": "20076bc0e3fcb1842cab77dfe8ef816bc099b887c25329847a83e71c98765639",
+          "bytes": 557496
+        },
+        {
+          "path": "VCRUNTIME140.dll",
+          "sha256": "b23a5c9ee132fbb72d970165de052f332209992eb4568616b7802052edc4f398",
+          "bytes": 124272
+        },
+        {
+          "path": "VCRUNTIME140_1.dll",
+          "sha256": "c3feb5700b1cbe6ace93e64e286b6394970e52d36b3b643d8243a1771077d210",
+          "bytes": 49592
+        },
+        {
+          "path": "licenses/microsoft-vc-runtime.txt",
+          "sha256": "e02e451759799a067911e6212514f734ed00f4a9b42d6808614f6b836b732725",
+          "bytes": 1270
+        },
+        {
+          "path": "licenses/nvidia-cuda-runtime.txt",
+          "sha256": "119821dbcfec261b8874373d9110615e93c0409aab5526fecdda0b0078289d9e",
+          "bytes": 137241
+        },
+        {
+          "path": "licenses/strata-static-components.txt",
+          "sha256": "f97bbda06aaa8aac6160b93afbbf02f92b7982e02f837d5dcea71d8481e88107",
+          "bytes": 4867
+        }
+      ],
+      "signature": {
+        "alg": "ed25519",
+        "key_id": "5d1bc23abbeffd0d",
+        "value": "F2WjsKtJCbig7zk4pDimUPKcH0Q9gDaeUxk6KfQoakAOf4KOj/64gU/1jloMqKwG/B9ebvGlRALFe/1YtdDfAw=="
+      },
+      "shape": "q4_lite",
+      "features": [
+        "strata_on_main"
+      ],
+      "variant": "cuda13"
+    },
+    "members": {
+      "BUILD.json": 262,
+      "cublas64_13.dll": 51776624,
+      "cublasLt64_13.dll": 478140016,
+      "engine-component.json": 2425,
+      "licenses/microsoft-vc-runtime.txt": 1270,
+      "licenses/nvidia-cuda-runtime.txt": 137241,
+      "licenses/strata-static-components.txt": 4867,
+      "MSVCP140.dll": 557496,
+      "strata-q4-lite.exe": 461786112,
+      "strata-vision.exe": 1271808,
+      "strata.exe": 248361984,
+      "VCRUNTIME140.dll": 124272,
+      "VCRUNTIME140_1.dll": 49592
+    },
+    "executables": {
+      "strata-q4-lite.exe": {
+        "bytes": 461786112,
+        "sha256": "f4c2073d13bf94bdc6b09bdd9245da22efdf6187e43fa17219a665f5a9dd2de1",
+        "pe_machine": "0x8664",
+        "exact_string_presence": {
+          "--loop-adapter FILE  Looped Qwen3.8-Flash-Next": false,
+          "--loop-passes N      recurrent core passes": false,
+          "ERR loop_passes: expected 1 (stock single-pass)": false,
+          "engine was started without --loop-adapter": false,
+          "--loop-adapter does not support --batch > 0 yet": false,
+          "recurrent core": false
+        }
+      },
+      "strata.exe": {
+        "bytes": 248361984,
+        "sha256": "ecf8efc4d11e4a7799895ac23f958cbcfb02744642ea7df308c6be6bb1656154",
+        "pe_machine": "0x8664",
+        "exact_string_presence": {
+          "--loop-adapter FILE  Looped Qwen3.8-Flash-Next": true,
+          "--loop-passes N      recurrent core passes": true,
+          "ERR loop_passes: expected 1 (stock single-pass)": true,
+          "engine was started without --loop-adapter": true,
+          "--loop-adapter does not support --batch > 0 yet": true,
+          "recurrent core": true
+        }
+      }
+    },
+    "started_utc": "2026-12-14T18:38:41.350128+00:00",
+    "wall_seconds": 93.95673150004586,
+    "package_bytes_written": 0,
+    "windows_engine_invocations": 0,
+    "native_requests": 0
+  },
+  "retained_disk_floor_bytes": 13421772800,
+  "disk_free_bytes_when_recorded": 13711384576,
+  "disk_recovery": {
+    "tandem_scratch": {
+      "files": [
+        {
+          "file": "t-owned-build-20261211-i/scratch/tmpxft_0000e448_00000000-7_mmvq.ptx",
+          "sha256": "8be79fe5fa99c48fd4ef13737ce8c614620ed4dd1ddbda180dccf066321b8624",
+          "closed_job_receipt_sha256": "185be5b1a053abcba22decf6e24562fe5e7580a334ab6b1f61fb3136c3ef33b8",
+          "allocated_before_bytes": 25351628,
+          "allocated_after_bytes": 9449472
+        },
+        {
+          "file": "t-owned-build-20261211-j/scratch/tmpxft_0000f338_00000000-7_mmvq.ptx",
+          "sha256": "8be79fe5fa99c48fd4ef13737ce8c614620ed4dd1ddbda180dccf066321b8624",
+          "closed_job_receipt_sha256": "fb4b0443d8df99a4663ee72cd3542fd3f87586c252a00fb43bf7b37474574a24",
+          "allocated_before_bytes": 25351628,
+          "allocated_after_bytes": 9449472
+        }
+      ],
+      "disk_available_before_bytes": 13646729216,
+      "disk_available_after_bytes": 13678538752,
+      "total_allocated_bytes_reclaimed": 31804312,
+      "deleted_files": 0
+    },
+    "strata_inactive_dependencies": {
+      "files": [
+        {
+          "file": "strata-engine-0.1.50-cuda13/strata_kq.dll",
+          "sha256": "36b8a053ffaacb68fb5d045de759d13d7522999204d1726df557c30be4cdceeb",
+          "reference_manifest_sha256": "8fcae729727469c5d657c1d0b736d2fc184fd127ed70f1f7423348c88feb148b",
+          "allocated_before_bytes": 34449920,
+          "allocated_after_bytes": 18018304
+        },
+        {
+          "file": "strata-engine-0.1.59-cuda13/strata_kq.dll",
+          "sha256": "6fc603a68cb53b0f3e022f223174ab5eda81825510abc0e9d8eb12d864496ff1",
+          "reference_manifest_sha256": "102238fc50b9941a990cafcb0ead565eaf34ae235685d8fbdd4471774f066f88",
+          "allocated_before_bytes": 34449920,
+          "allocated_after_bytes": 18010112
+        }
+      ],
+      "disk_available_before_bytes": 13678514176,
+      "disk_available_after_bytes": 13711388672,
+      "total_allocated_bytes_reclaimed": 32871424,
+      "deleted_files": 0
+    },
+    "total_allocated_bytes_reclaimed": 64675736
+  },
+  "lean_cli_stage": {
+    "installed": false,
+    "archive_verified": true,
+    "rolled_back_aborted_copies_at_disk_floor": 2,
+    "additional_bytes_reclaimed_after_second_attempt": 32871424,
+    "host_cpu_cli_launches": 0
+  },
+  "raw_q2_restore_with_reserve_bytes": 79845651424,
+  "q2_restore_with_official_engine_overlay_and_reserve_before_pack_scratch_bytes": 81368857073,
+  "ninfer": {
+    "release_tag": "2026-12-14.7",
+    "windows_sm86_archive": {
+      "name": "ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-ac56427dc3ee.7z.001",
+      "size": 783387690,
+      "digest": "sha256:2f3cb497d91b1f8c8c4ca414a2a4a7cf58fbb67844a1244314f4d7c7864eefa2",
+      "browser_download_url": "https://github.com/iamwavecut/ninfer-all/releases/download/2026-12-14.7/ninfer-windows-x64-cuda13.4-sm75-80-86-89-120a-ac56427dc3ee.7z.001"
+    },
+    "artifacts": {
+      "ninfer-overlay": {
+        "repository": "WaveCut/Looped-Qwen3.8-Flash-Next-Adapter-NInfer-v3",
+        "revision": "04f0b8983df7c5759e50546def89e88ace78be70",
+        "file": "Looped-Qwen3.8-Flash-Next-adapter-ninfer-v3.ninfer",
+        "bytes": 277118976,
+        "publisher_sha256": "c3115093505b87f9638e48329715272d43fbac0e2453a05789385a0e0e495d69",
+        "immutable_url": "https://huggingface.co/WaveCut/Looped-Qwen3.8-Flash-Next-Adapter-NInfer-v3/resolve/04f0b8983df7c5759e50546def89e88ace78be70/Looped-Qwen3.8-Flash-Next-adapter-ninfer-v3.ninfer"
+      },
+      "ninfer-q2": {
+        "repository": "WaveCut/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-NInfer-v3",
+        "revision": "6cb5dc4b11b8ede0e084888e670806048d9143a2",
+        "file": "Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-ninfer-v3.ninfer",
+        "bytes": 41048606208,
+        "publisher_sha256": "c2251eee66074c81a6cc516364a9a7ca6d3a2e98bc92c1b28b8cc7b53b0a4fec",
+        "immutable_url": "https://huggingface.co/WaveCut/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-NInfer-v3/resolve/6cb5dc4b11b8ede0e084888e670806048d9143a2/Qwen3.8-Flash-Next-GSQ-RCO-Q2_0-ninfer-v3.ninfer"
+      },
+      "ninfer-small-table": {
+        "repository": "WaveCut/Qwen3.8-Flash-Next-ngram-table-NInfer-v3",
+        "revision": "05ba331a863bc2975c7325c4ae50d57ab5ecdfb7",
+        "file": "Qwen3.8-Flash-Next-ngram-table-IQ4_NL-ninfer-v3.ninfer",
+        "bytes": 28905035512,
+        "publisher_sha256": "81006fbee3f30934f653a635eac6c0415aa0fd6d1aa28b660cd6fa73e8f1bd4e",
+        "immutable_url": "https://huggingface.co/WaveCut/Qwen3.8-Flash-Next-ngram-table-NInfer-v3/resolve/05ba331a863bc2975c7325c4ae50d57ab5ecdfb7/Qwen3.8-Flash-Next-ngram-table-IQ4_NL-ninfer-v3.ninfer"
+      }
+    },
+    "same_original_overlay_sha256": "43d88b48fac6721978301cb424fdf7fffc5617653df03fd211b2a4fa467aca81",
+    "same_original_sidecar_sha256": "b456965c35dcf15d9330eb2aafbd81dbe297bd7e0803e3c0b5e1231e9c89282e",
+    "weights_overlay_and_small_table_bytes": 70230760696,
+    "with_model_volume_reserve_without_runtime_bytes": 83652533496
+  },
+  "queue": {
+    "lfm3_terminal": {
+      "outcome": "capacity-deferred",
+      "next_arm": "original-3072",
+      "arms": {}
+    },
+    "lfm3_admission_samples": 596,
+    "lfm3_peak_available_ram_gib": 4.223228454589844,
+    "lfm3_peak_commit_available_gib": 12.993953704833984,
+    "lfm3_eligible_samples": 0,
+    "q6_terminal": {
+      "outcome": "capacity-or-priority-deferred",
+      "reason": "head-runway-too-short",
+      "counts": {
+        "head-prelaunch": 900,
+        "head-transient-child-or-status": 2
+      },
+      "peak_available_ram_bytes": 5201494016,
+      "native_requests": 0
+    },
+    "hotrod_verified_handoff": {
+      "lfm_terminal_sha256": "62da01e87b6318a63b3bf1568d5e92244bc2498cd2d175f8310b7c0049f0d3e1",
+      "q6_terminal_sha256": "d6952ea3fa76f1b1d661e394d88b960bcbcd1122de871677d0c6555e05c414d1"
+    },
+    "hotrod_direct_sample_decoded": {
+      "time": 1797274235.315732,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 1.8840827941894531,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 8.649219512939453,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6164.0,
+      "gpu_c": 40.25,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47",
+      "admissible": false,
+      "disk_free_bytes": 13711384576
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · verify the Windows Flash-Next loop release.** Matched
+the full publisher adapter and signed engine package. The loop route is
+in the main executable. The exact comparison now includes a loaded
+single-pass bypass and checks that two-pass turns do not inherit its
+prefix cache. [Artifact checks and pending native cases](../reports/2026-12-15-flash-loop-windows-release.md)
+
 **14 December · test compact Inkling CPU offload math.** The installed
 b13016 CPU runtime matched an independently decoded reference in all
 24 operator cases. Exact weights and original scales came from the 32K,

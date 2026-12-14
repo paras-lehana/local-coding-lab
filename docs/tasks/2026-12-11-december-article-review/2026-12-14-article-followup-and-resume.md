@@ -2,6 +2,18 @@
 
 **14 December 2026.** The [eleven-article table](../../../articles.md#9-december-2026--eleven-articles-on-local-coding) contains the ten supplied files and Joe Njenga's pasted Strata article. This checkpoint records what changes on the Windows RTX 3080 10 GiB / 64 GB machine.
 
+**15 December · advance the queue to HotRod.** LFM3 Q4 closed after
+596 samples and zero launches. HotRod verified both LFM3 terminals and
+started sampling for its direct lookup arm. Four inactive files retained
+their hashes after NTFS compression recovered 61.7 MiB.
+[Exact checks and remaining requirements](../../../reports/2026-12-15-flash-loop-windows-release.md)
+
+**15 December · verify the official Windows Flash-Next loop route.** The
+main Strata 0.1.79 executable has the loop controls. The signed feed,
+whole archive and full adapter match their pins. The comparison uses
+stock, loaded T=1 bypass and T=2. The raw Q2 base and native coding
+remain open. [Artifact receipts and trial order](../../../reports/2026-12-15-flash-loop-windows-release.md)
+
 **23:56 IST · execute the compact Inkling expert operator.** The CPU
 backend handled real expert weights and scales from all three packs
 in 24 checks. The bounded Windows Job closed in 0.41 s. The 32K file
