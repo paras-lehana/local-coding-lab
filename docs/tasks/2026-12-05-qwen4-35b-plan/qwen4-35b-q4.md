@@ -355,6 +355,13 @@ test. The larger diagnostic Job needs 2.406 GiB available RAM. Continue
 with the same probe for the 32/32 and 256/256 workspace comparison.
 [The allocation trace and pending comparison](../../../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
 
+**15 December · qualify the opt-in CPU scheduler through 128K.** Both
+batch arms at each of three slots reserved a 1.20 MiB dry scheduler arena.
+The 32/32 compute estimate matched the archive at 14.47 MiB. The
+256/256 estimate was 82.18 MiB. Compare the matched builds with live
+checkpoint restores and the changed-rule grade before switching the editor.
+[Source patch and validation](../../../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

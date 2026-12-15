@@ -1,5 +1,12 @@
 # RAM, VRAM, quantization and context
 
+**15 December · measure Qwen4's native CPU memory plans at 16K, 64K and 128K.**
+With Q8 K and V, nominal attention KV grows from 170 to 680 to 1,360 MiB.
+The sparse index grows from 42.5 to 170 to 340 MiB. Recurrent state stays
+at 63.09 MiB. The opt-in single-CPU scheduler uses a 1.20 MiB arena in all
+six dry batch and context combinations. Physical memory under full
+inference remains to be measured. [Measurements](../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **14 December · calibrate the occupied 64K and 128K Qwen4 inputs.**
 The two full inputs occupy 49,123 and 98,332 tokens. The middle
 edit can reuse at most 24,470 and 49,076 prefix tokens. The native

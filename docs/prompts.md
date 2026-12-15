@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · investigate the fixed CPU scheduler RAM reservation.**
+Built an opt-in DLL, pinned its matched stock comparison and verified each
+arithmetic control. Qwen4 reached dry context readiness at 16K, 64K and
+128K with both 32/32 and 256/256 and reported the same 1.20 MiB arena.
+Captured the workspace estimates and remaining weighted controls.
+[Evidence](../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **15 December · prepare a matched Qwen4 batch workspace measurement.**
 Ran the exact CPU runtime with weight allocation disabled. Confirmed the
 failure size directly and reconstructed it from the pinned scheduler

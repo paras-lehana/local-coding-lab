@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**15 December · measure a smaller CPU-only scheduler arena.** The opt-in
+DLL passed arithmetic parity against its matched stock build. The six
+Qwen4 CPU dry contexts through 128K used a 1.20 MiB scheduler arena. The
+16K compute plan grows by 67.71 MiB from 32/32 to 256/256. Weighted timing and
+correctness retain their separate controls.
+[Qwen4 scheduler preflight](../../../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **15 December · distinguish Qwen4 scheduler and compute allocation.**
 The live dry probe requested 556.14 MiB for scheduler metadata after loading
 the model descriptors. The prior weighted run reports 14.47 MiB for its

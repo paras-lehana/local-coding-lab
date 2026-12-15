@@ -1,5 +1,19 @@
 # Bounded Windows CPU preparation stages
 
+## Check the compact single-CPU scheduler
+
+Apply the [opt-in patch](llama-b13016-cpu-compact-sched.patch) with
+`git apply --unidiff-zero` in a separate b13016 checkout at
+`fac2b1567e5ad734819fb2d30287d7e64721255d`. Build an isolated CPU runtime.
+Compile the [arithmetic control](ggml-single-cpu-scheduler-smoke.cpp) as C++17
+with `ggml/include`, `GGML_SHARED`, `ggml.lib` and `ggml-base.lib` on Windows.
+Its only argument is the absolute path to the matching CPU backend DLL.
+Run it against stock and against the separate build with
+`GGML_LAB_COMPACT_CPU_SCHED` set to `0` and `1`. Expect four successful
+graphs in each copy mode and a compact
+arena log only when the flag is `1` and single-copy scheduling is active.
+[Settings, estimates and validation status](../../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 ## Check a Prism external draft without allocating its weights
 
 Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)

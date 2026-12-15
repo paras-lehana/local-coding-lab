@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · measure Qwen4 with the opt-in compact CPU scheduler.**
+The matched stock and both candidate modes passed eight arithmetic
+checks each. Six dry probes through 128K allocated a 1.20 MiB scheduler arena.
+The 32/32 workspace matched the archive at 14.47 MiB. The 256/256
+workspace was 82.18 MiB. The stock sized observer deferred at 2.11 GiB
+against 2.406 GiB required. The weighted Qwen3 observer remains live.
+[Patch, controls and evidence](../../../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **15 December · measure the Qwen4 dry scheduler's entry cost.**
 The 16K 32/32 CPU probe reached graph reservation and requested 556.14 MiB
 for the scheduler with zero weight allocation. That fits the stock source

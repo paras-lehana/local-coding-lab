@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · qualify a compact single-CPU scheduler through 128K.**
+Verified the candidate imports and 699 exports against its build parent.
+Stock and both candidate modes each passed eight graphs. All six Qwen4 dry
+profiles passed with a 1.20 MiB scheduler arena. Weighted quality remains open.
+[Patch and validation status](../reports/2026-12-15-qwen4-compact-cpu-scheduler-preflight.md)
+
 **15 December · measure the Qwen4 batch probe's scheduler request.**
 Verified the model's split headers and CPU-only probe. The 16K 32/32
 context attempted a 556.14 MiB scheduler allocation under the smaller
