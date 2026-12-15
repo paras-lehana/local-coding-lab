@@ -572,7 +572,7 @@
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "see-model-report-or-not-tried",
         "long_context": "partial-or-not-tried",
-        "useful_precision_and_settings": "partial-or-not-tried",
+        "useful_precision_and_settings": "QAD Q4_0 native benchmark is archived. QAD Q2_K_L and Q8_0 have pinned prefixes and native zero-weight tokenizer checks. The Q2 default omits the extra BOS added by Q4 and Q8. A matched generating request must verify identical prompt token IDs first.",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -585,6 +585,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-16-lfm25-qad-q2-tokenizer-and-fit.json",
+          "evidence_sha256": "718065830ab85d7d9f9b903cd160afe0893e5e87b0ac95bbb15b415da486ec15"
         }
       }
     },

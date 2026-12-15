@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Qualify LiquidAI QAD Q2 against QAD Q4 and Q8.**
+QAD Q2 is 8.88 GiB and saves 3.77 GiB over QAD Q4. Twelve CPU
+vocabulary-only runs isolated one extra automatic BOS on Q4 and Q8.
+Require matching server input tokens before comparing coding.
+Q2 needs about 8.42 GiB more disk before transfer scratch.
+[Exact tokenizer and fit comparison](../reports/2026-12-16-lfm25-qad-q2-tokenizer-and-fit.md)
+
 **16 December. Verify retired model weights and repair a pinned download.**
 Matched 15 roster files to earlier retirement receipts. Fourteen weights
 were retired and one E: duplicate has an existing C: copy. All 15 pinned

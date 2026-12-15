@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Qualify the compact LiquidAI QAD alternative.**
+QAD Q2 saves 3.77 GiB over QAD Q4. Match one BOS in actual
+server tokens before the shared coding and changed-source tests.
+A cold Q2 transfer still needs about 8.42 GiB more disk before
+scratch. Keep the current serial queue order.
+[Exact trial and plan](../../../reports/2026-12-16-lfm25-qad-q2-tokenizer-and-fit.md)
+
 **16 December. Reconcile exact retirement receipts before another transfer.**
 Fifteen roster restore routes have verified pins, including the repaired
 LFM2.5 QAD link. Use the measured 0.486 GiB above the E: reserve for the

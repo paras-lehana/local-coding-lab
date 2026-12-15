@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the live queue and qualify LiquidAI QAD Q2.**
+[Tokenizer checks, fit and quality plan](#16-december-2026--liquidai-qad-q2-tokenizer-and-fit)
+
 **16 December. Continue the queue and verify storage for revisiting models.**
 [Exact rotation receipts and corrected download](#16-december-2026--retired-weights-and-pinned-restores)
 
@@ -10443,3 +10446,48 @@ Fifteen exact weight variants have verified restore links. The old LiquidAI
 QAD and Q8 links returned 404. Both replacements serve the same files. The
 current E: headroom is too small to restore even the smallest retired variant.
 ```
+
+## 16 December 2026 ? LiquidAI QAD Q2 tokenizer and fit
+
+Continue the model plan autonomously and check for safely reclaimable RAM.
+
+### A. Business summary
+
+A smaller official LiquidAI file can enter the precision comparison
+once disk and RAM permit. The inputs need a common token sequence.
+
+### B. Technical summary
+
+Inspected three publisher GGUF prefixes. Twelve isolated CPU vocabulary
+runs matched all 31 content tokens and found one additional default BOS
+on Q4 and Q8. The download catalog pins Q2 and links the safety gates.
+[Evidence and decision rule](../reports/2026-12-16-lfm25-qad-q2-tokenizer-and-fit.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safely reclaimable lab RAM | The serial observer was live without an inference child. Ollama had zero loaded models. |
+| Try planned combinations | Twelve tokenizer controls completed. Weighted quality runs remain pending. |
+| Continue autonomously | Retain Qwen4, LFM3 and compact Qwen3.5 as the next weighted cases. |
+
+### D. Additional finding
+
+QAD Q2 saves 3.77 GiB over QAD Q4. The captured disk snapshot requires
+8.42 GiB more before the Q2 transfer can fit with the reserve.
+
+### E. Pending
+
+Verify matching live request tokens, run Q2 and Q8 inference and grade
+saved edits and changed-source long-context results.
+
+### F. Next decision
+
+Start with the same verified one-BOS prompt and matched sampler and
+runtime, then vary reasoning ceilings and occupied context.
+
+### G. Manager copy block
+
+The official LiquidAI QAD Q2 file saves 3.77 GiB over QAD Q4. One
+automatic start token differs on the older files. The first matched
+coding run will verify the same prompt tokens before grading.

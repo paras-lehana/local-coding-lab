@@ -1,0 +1,1184 @@
+{
+  "date_local": "2026-12-16",
+  "scope": "Publisher-linked prefix and GGUF geometry inspection. No full weight read or native inference.",
+  "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+  "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+  "publisher_tree_url": "https://huggingface.co/api/models/LiquidAI/LFM2.5-24B-A2B-GGUF/tree/d790f111166905bfb36a81e12a403701ac23a1ca?recursive=true&expand=true",
+  "working_tree_reader_sha256": "1c4f9511f5efd66355a69a7319b42f6db604ff658cee292de63cb13e95a6b1c5",
+  "prefix_bytes_per_artifact": 12582912,
+  "e_drive_free_bytes": 13912293376,
+  "e_drive_reserve_bytes": 13421772800,
+  "artifacts": [
+    {
+      "filename": "LFM2.5-24B-A2B-QAD-Q2_K_L.gguf",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF/resolve/d790f111166905bfb36a81e12a403701ac23a1ca/LFM2.5-24B-A2B-QAD-Q2_K_L.gguf",
+      "bytes": 9535455392,
+      "publisher_sha256": "7c8e0365ca9cc40df48fd5b7cbc60476cc08e13c48750859751cb45880a2b4ca",
+      "http_status": 206,
+      "content_range": "bytes 0-12582911/9535455392",
+      "prefix_sha256": "e1fa86062bf52316f6c73d307980c712a4e4bc534c717703b5f07d6bd5facb9a",
+      "gguf": {
+        "tensor_count": 428,
+        "general.architecture": "lfm2moe",
+        "general.name": "LFM2.5-24B-A2B-QAD-Q2_K_L",
+        "lfm2moe.block_count": 40,
+        "lfm2moe.context_length": 131072,
+        "lfm2moe.embedding_length": 2048,
+        "lfm2moe.feed_forward_length": 11776,
+        "lfm2moe.attention.head_count": 32,
+        "lfm2moe.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "lfm2moe.rope.freq_base": 10000000.0,
+        "lfm2moe.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2moe.expert_count": 64,
+        "lfm2moe.expert_used_count": 4,
+        "lfm2moe.expert_feed_forward_length": 1536,
+        "lfm2moe.leading_dense_block_count": 2,
+        "lfm2moe.expert_gating_func": 2,
+        "lfm2moe.vocab_size": 128000,
+        "lfm2moe.shortconv.l_cache": 3,
+        "general.quantization_version": 2,
+        "general.file_type": 10,
+        "general.sampling.top_k": 50,
+        "general.sampling.temp": 0.10000000149011612,
+        "general.sampling.penalty_repeat": 1.0499999523162842,
+        "metadata_end_bytes": 8223307,
+        "tensor_data_start": 8251040
+      },
+      "shape_sha256": "d51a377bd1e95a5405e31ce914d76c16711223a3b2d152c97ad783568a6b5294",
+      "tensor_counts_by_ggml_type": {
+        "0": 207,
+        "8": 107,
+        "10": 95,
+        "12": 19
+      },
+      "tensor_spans_by_ggml_type": {
+        "0": 21338624,
+        "8": 1078460416,
+        "10": 6275727360,
+        "12": 2151677952
+      },
+      "tokenizer_records": {
+        "tokenizer.ggml.model": {
+          "bytes": 16,
+          "sha256": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6"
+        },
+        "tokenizer.ggml.pre": {
+          "bytes": 16,
+          "sha256": "53bc3946d141316d3ffd7ec3b2901c5eb6703e539bc604671dd8b76a506666b8"
+        },
+        "tokenizer.ggml.tokens": {
+          "bytes": 2171445,
+          "sha256": "9058545bdd0c5a15edb94941ed9f37f3bd3baf391b68f652cf9a03fbf5bab1fc"
+        },
+        "tokenizer.ggml.token_type": {
+          "bytes": 512016,
+          "sha256": "5d6a565cdcc31129412f41ab057733362773179e648bc7d3fe0279928db57c2a"
+        },
+        "tokenizer.ggml.merges": {
+          "bytes": 5531935,
+          "sha256": "aa18dbe47f79f4296874f97bc8da428166df1a408be9fdb9d7738cb1199c7bdf"
+        },
+        "tokenizer.ggml.bos_token_id": {
+          "bytes": 8,
+          "sha256": "011e92037f551506ae53c320b418b4aacd903d52f27f0e90f247d878abed0c1e"
+        },
+        "tokenizer.ggml.eos_token_id": {
+          "bytes": 8,
+          "sha256": "a5d032a7d28739654297c4a6f1b6564c494dc100cb05b7719b0e4b910e5d013c"
+        },
+        "tokenizer.ggml.padding_token_id": {
+          "bytes": 8,
+          "sha256": "616f0937f90a0193c5f874e2ab361056028998be68bd33e212344d7fe48bf92f"
+        },
+        "tokenizer.ggml.add_bos_token": {
+          "bytes": 5,
+          "sha256": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe"
+        },
+        "tokenizer.ggml.add_eos_token": {
+          "bytes": 5,
+          "sha256": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe"
+        },
+        "tokenizer.ggml.clean_spaces": {
+          "bytes": 5,
+          "sha256": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe"
+        },
+        "tokenizer.chat_template": {
+          "bytes": 5455,
+          "sha256": "b3c912643b9ce53e60241ef9603b3f13b525f09c9d07f18346f6d86976df060d"
+        }
+      }
+    },
+    {
+      "filename": "LFM2.5-24B-A2B-QAD-Q4_0.gguf",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF/resolve/d790f111166905bfb36a81e12a403701ac23a1ca/LFM2.5-24B-A2B-QAD-Q4_0.gguf",
+      "bytes": 13578190880,
+      "publisher_sha256": "d1c03f73ecaf61017d70419eec9e5dc0b05d50ae26c23d522829b934fbabf8a5",
+      "http_status": 206,
+      "content_range": "bytes 0-12582911/13578190880",
+      "prefix_sha256": "e3ce15bb75fe97e29a1ff1aa5fc7839787ee3ce5b19a80588caef8dec8be30a9",
+      "gguf": {
+        "tensor_count": 428,
+        "general.architecture": "lfm2moe",
+        "general.sampling.top_k": 50,
+        "general.sampling.temp": 0.10000000149011612,
+        "general.sampling.penalty_repeat": 1.0499999523162842,
+        "general.name": "LFM2.5-24B-A2B-QAD-Q4_0",
+        "lfm2moe.block_count": 40,
+        "lfm2moe.context_length": 131072,
+        "lfm2moe.embedding_length": 2048,
+        "lfm2moe.feed_forward_length": 11776,
+        "lfm2moe.attention.head_count": 32,
+        "lfm2moe.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "lfm2moe.rope.freq_base": 10000000.0,
+        "lfm2moe.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2moe.expert_count": 64,
+        "lfm2moe.expert_used_count": 4,
+        "lfm2moe.expert_feed_forward_length": 1536,
+        "lfm2moe.leading_dense_block_count": 2,
+        "lfm2moe.expert_gating_func": 2,
+        "lfm2moe.vocab_size": 128000,
+        "lfm2moe.shortconv.l_cache": 3,
+        "general.quantization_version": 2,
+        "general.file_type": 2,
+        "metadata_end_bytes": 8223181,
+        "tensor_data_start": 8250912
+      },
+      "shape_sha256": "d51a377bd1e95a5405e31ce914d76c16711223a3b2d152c97ad783568a6b5294",
+      "tensor_counts_by_ggml_type": {
+        "0": 207,
+        "2": 220,
+        "14": 1
+      },
+      "tensor_spans_by_ggml_type": {
+        "0": 21338624,
+        "2": 13333561344,
+        "14": 215040000
+      },
+      "tokenizer_records": {
+        "tokenizer.ggml.model": {
+          "bytes": 16,
+          "sha256": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6"
+        },
+        "tokenizer.ggml.pre": {
+          "bytes": 16,
+          "sha256": "53bc3946d141316d3ffd7ec3b2901c5eb6703e539bc604671dd8b76a506666b8"
+        },
+        "tokenizer.ggml.tokens": {
+          "bytes": 2171445,
+          "sha256": "9058545bdd0c5a15edb94941ed9f37f3bd3baf391b68f652cf9a03fbf5bab1fc"
+        },
+        "tokenizer.ggml.token_type": {
+          "bytes": 512016,
+          "sha256": "5d6a565cdcc31129412f41ab057733362773179e648bc7d3fe0279928db57c2a"
+        },
+        "tokenizer.ggml.merges": {
+          "bytes": 5531935,
+          "sha256": "aa18dbe47f79f4296874f97bc8da428166df1a408be9fdb9d7738cb1199c7bdf"
+        },
+        "tokenizer.ggml.bos_token_id": {
+          "bytes": 8,
+          "sha256": "011e92037f551506ae53c320b418b4aacd903d52f27f0e90f247d878abed0c1e"
+        },
+        "tokenizer.ggml.eos_token_id": {
+          "bytes": 8,
+          "sha256": "a5d032a7d28739654297c4a6f1b6564c494dc100cb05b7719b0e4b910e5d013c"
+        },
+        "tokenizer.ggml.padding_token_id": {
+          "bytes": 8,
+          "sha256": "616f0937f90a0193c5f874e2ab361056028998be68bd33e212344d7fe48bf92f"
+        },
+        "tokenizer.chat_template": {
+          "bytes": 5455,
+          "sha256": "b3c912643b9ce53e60241ef9603b3f13b525f09c9d07f18346f6d86976df060d"
+        }
+      }
+    },
+    {
+      "filename": "LFM2.5-24B-A2B-Q8_0.gguf",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF/resolve/d790f111166905bfb36a81e12a403701ac23a1ca/LFM2.5-24B-A2B-Q8_0.gguf",
+      "bytes": 25493732640,
+      "publisher_sha256": "f09bf094a8a138c5b645598ca1abb6696a0fde26662d7af649b0713fdef330b6",
+      "http_status": 206,
+      "content_range": "bytes 0-12582911/25493732640",
+      "prefix_sha256": "15a0e64d3346c0044ac869193dbe0c81ac07f646f6b1f6b6858e51eb610e72b9",
+      "gguf": {
+        "tensor_count": 428,
+        "general.architecture": "lfm2moe",
+        "general.sampling.top_k": 50,
+        "general.sampling.temp": 0.10000000149011612,
+        "general.sampling.penalty_repeat": 1.0499999523162842,
+        "general.name": "LFM2.5-24B-A2B",
+        "lfm2moe.block_count": 40,
+        "lfm2moe.context_length": 131072,
+        "lfm2moe.embedding_length": 2048,
+        "lfm2moe.feed_forward_length": 11776,
+        "lfm2moe.attention.head_count": 32,
+        "lfm2moe.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "lfm2moe.rope.freq_base": 10000000.0,
+        "lfm2moe.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2moe.expert_count": 64,
+        "lfm2moe.expert_used_count": 4,
+        "lfm2moe.expert_feed_forward_length": 1536,
+        "lfm2moe.leading_dense_block_count": 2,
+        "lfm2moe.expert_gating_func": 2,
+        "lfm2moe.vocab_size": 128000,
+        "lfm2moe.shortconv.l_cache": 3,
+        "general.quantization_version": 2,
+        "general.file_type": 7,
+        "metadata_end_bytes": 8222392,
+        "tensor_data_start": 8250144
+      },
+      "shape_sha256": "d51a377bd1e95a5405e31ce914d76c16711223a3b2d152c97ad783568a6b5294",
+      "tensor_counts_by_ggml_type": {
+        "0": 207,
+        "8": 221
+      },
+      "tensor_spans_by_ggml_type": {
+        "0": 21338624,
+        "8": 25464143872
+      },
+      "tokenizer_records": {
+        "tokenizer.ggml.model": {
+          "bytes": 16,
+          "sha256": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6"
+        },
+        "tokenizer.ggml.pre": {
+          "bytes": 16,
+          "sha256": "53bc3946d141316d3ffd7ec3b2901c5eb6703e539bc604671dd8b76a506666b8"
+        },
+        "tokenizer.ggml.tokens": {
+          "bytes": 2171445,
+          "sha256": "9058545bdd0c5a15edb94941ed9f37f3bd3baf391b68f652cf9a03fbf5bab1fc"
+        },
+        "tokenizer.ggml.token_type": {
+          "bytes": 512016,
+          "sha256": "5d6a565cdcc31129412f41ab057733362773179e648bc7d3fe0279928db57c2a"
+        },
+        "tokenizer.ggml.merges": {
+          "bytes": 5531935,
+          "sha256": "aa18dbe47f79f4296874f97bc8da428166df1a408be9fdb9d7738cb1199c7bdf"
+        },
+        "tokenizer.ggml.bos_token_id": {
+          "bytes": 8,
+          "sha256": "011e92037f551506ae53c320b418b4aacd903d52f27f0e90f247d878abed0c1e"
+        },
+        "tokenizer.ggml.eos_token_id": {
+          "bytes": 8,
+          "sha256": "a5d032a7d28739654297c4a6f1b6564c494dc100cb05b7719b0e4b910e5d013c"
+        },
+        "tokenizer.ggml.padding_token_id": {
+          "bytes": 8,
+          "sha256": "616f0937f90a0193c5f874e2ab361056028998be68bd33e212344d7fe48bf92f"
+        },
+        "tokenizer.chat_template": {
+          "bytes": 5455,
+          "sha256": "b3c912643b9ce53e60241ef9603b3f13b525f09c9d07f18346f6d86976df060d"
+        }
+      }
+    }
+  ],
+  "additional_tokenizer_policy_q2": {
+    "tokenizer.ggml.add_bos_token": false,
+    "tokenizer.ggml.add_eos_token": false,
+    "tokenizer.ggml.clean_spaces": false
+  },
+  "pinned_template_begins_with_explicit_bos": true,
+  "bos_token": {
+    "id": 124894,
+    "piece": "<|startoftext|>"
+  },
+  "native_tokenizer_witness": {
+    "mode": "CPU-only zero-tensor GGUF; twelve one-process Jobs; no responses generated",
+    "plain": {
+      "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+      "runtime_file_sha256": {
+        "ggml-cpu-x64.dll": "4fe46649484769843f1d740e7766d81d212c16c695398c40e24c117f3afcfa7c",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+        "llama-tokenize.exe": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+        "llama.dll": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+        "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+        "llama-common.dll": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72"
+      },
+      "windows_job_helper_sha256": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+      "prompt": "You are a code reviewer.\nOpen  logs/आज.txt; preserve ₹ 84.\n\treturn data.get('ttl', 0)  \n",
+      "prompt_sha256": "310ebcdc91709f1e36a9e2544fc23a7d41d73241b57209fe3cc6589802529b66",
+      "cases": {
+        "LFM2.5-24B-A2B-QAD-Q2_K_L": {
+          "metadata_only_bytes": 8223307,
+          "metadata_only_sha256": "ebad395020eb1f2acf69bc5faf1fe65093c3b3d3e75ca7ce0b0b9ff56f3be5e1",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 5915328512,
+                "commit_bytes": 7020531712
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111046656,
+              "receipt_sha256": "532c64d18deb02dd04e4c2cafcb39a0d0d6460667acc9128a0c99a0da8a89603",
+              "log_sha256": "a23c556cbd91dab5c3af1acfecf2409d74e939ce5c1b2d2667defe88d450810d",
+              "token_ids": [
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 5905719296,
+                "commit_bytes": 7005573120
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111128576,
+              "receipt_sha256": "e7267b9340389ed0194411b4cca69c79f9e4b1c4bc0deaa365d3dab0946916e2",
+              "log_sha256": "bb34cb71a88616f41cc8114564f4a50d166b45d6942d0cb4a5dcf44082339740",
+              "token_ids": [
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        },
+        "LFM2.5-24B-A2B-QAD-Q4_0": {
+          "metadata_only_bytes": 8223181,
+          "metadata_only_sha256": "70b1d4d8c3be462a38b5114d3f20db68fc5d26c1e9fba7b249d66b3493e8570d",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 5931307008,
+                "commit_bytes": 7045677056
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111087616,
+              "receipt_sha256": "7c7c84abcdadc0745ade784c827205ec06e4318c7881f425afbfcd5c4a1225c8",
+              "log_sha256": "fbb3cb30cd42fe644b8128effd463f36aadafea5115c548b22bd205b0711d358",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 5922455552,
+                "commit_bytes": 7036030976
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111190016,
+              "receipt_sha256": "5a4169aa9ac4b89fe303e72c47a686e70154f78b9cfc7e382e9ced5aaef72f7d",
+              "log_sha256": "a287d74be7088a1526d57950b17420139a5560db382bdeb76a66bd57cd84104d",
+              "token_ids": [
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        },
+        "LFM2.5-24B-A2B-Q8_0": {
+          "metadata_only_bytes": 8222392,
+          "metadata_only_sha256": "9c44f0759d921928d129f1b4541c41406e7ef6db43a131272dc23261be5e9e7b",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 5913726976,
+                "commit_bytes": 7026294784
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111263744,
+              "receipt_sha256": "132d360f1a93249fa53c3b62365197b60b9b066170ccc7c5dde9852e945b09b1",
+              "log_sha256": "9c1d32189c674126ff0ca06064ab0e08e50c8198f80662612f96176384564e96",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 5903020032,
+                "commit_bytes": 7025651712
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111017984,
+              "receipt_sha256": "2bcc2e7024052a1f6d690ac74b17f174415e5b0f65f6044584459512a7ee542b",
+              "log_sha256": "6947e8ab3ac6804ce3dadebd17ece828e64afae510bf6a0fb6f5452bac9d5b8e",
+              "token_ids": [
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        }
+      },
+      "weighted_native_requests": 0
+    },
+    "explicit_bos": {
+      "runtime_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+      "runtime_file_sha256": {
+        "ggml-cpu-x64.dll": "4fe46649484769843f1d740e7766d81d212c16c695398c40e24c117f3afcfa7c",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+        "llama-tokenize.exe": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+        "llama.dll": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+        "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+        "llama-common.dll": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72"
+      },
+      "windows_job_helper_sha256": "f85a6f10a88b823fc93617149bbf2ce1656bb114bef122ade90eb34e2d04da36",
+      "prompt": "<|startoftext|>You are a code reviewer.\nOpen  logs/आज.txt; preserve ₹ 84.\n\treturn data.get('ttl', 0)  \n",
+      "prompt_sha256": "11544dfaccd61b1aac2436429221d7e52a876002266e5338b3b5dcd20fbddc6e",
+      "cases": {
+        "LFM2.5-24B-A2B-QAD-Q2_K_L": {
+          "metadata_only_bytes": 8223307,
+          "metadata_only_sha256": "ebad395020eb1f2acf69bc5faf1fe65093c3b3d3e75ca7ce0b0b9ff56f3be5e1",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 5883904000,
+                "commit_bytes": 6982602752
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111087616,
+              "receipt_sha256": "2c8b41753b2772afa2929ad547e5717ae37b3e0f3dcdffe8d1a5bf462616cfec",
+              "log_sha256": "6402b2b703a8306274d959cb66f31e6f8f497cac0109ae8e82a3cdbab9112203",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 6009163776,
+                "commit_bytes": 6971432960
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111022080,
+              "receipt_sha256": "a9f4907919da95c2f3a4514230c667af4be4a36ff0a4b3ce62bdda06e5426ef9",
+              "log_sha256": "a24aeee97ed9ac573a36512be17a2d8ad9847974d07615c7068cb866a512ac00",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        },
+        "LFM2.5-24B-A2B-QAD-Q4_0": {
+          "metadata_only_bytes": 8223181,
+          "metadata_only_sha256": "70b1d4d8c3be462a38b5114d3f20db68fc5d26c1e9fba7b249d66b3493e8570d",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 6017150976,
+                "commit_bytes": 6975295488
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111079424,
+              "receipt_sha256": "0e6d5634a67054173f1c965b1f0b56fd726366adec5d8cfc7bfc33348b5a22cc",
+              "log_sha256": "5591d7f7b49ff82f2354b37f40c2515f7c3c330e77019292235a3312698cd26a",
+              "token_ids": [
+                124894,
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 6009786368,
+                "commit_bytes": 6965256192
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111030272,
+              "receipt_sha256": "bf70fa8f67137ae70519d93b0775657419d23b4f766343c5e5edfcbcea648c91",
+              "log_sha256": "ffa71ce347c7de92176754b2205787ad5c9b99764b7f1981f5255a4ca797af7f",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        },
+        "LFM2.5-24B-A2B-Q8_0": {
+          "metadata_only_bytes": 8222392,
+          "metadata_only_sha256": "9c44f0759d921928d129f1b4541c41406e7ef6db43a131272dc23261be5e9e7b",
+          "modes": {
+            "default": {
+              "before": {
+                "ram_bytes": 6005465088,
+                "commit_bytes": 6975705088
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111128576,
+              "receipt_sha256": "219c717c19c5a61ac98c06af85196f7b35d2bc18db1fcf446040576179a3ebd9",
+              "log_sha256": "c1c1536aba01234108e9216221810c51ef98350fdd499584c000ed5c0560a17d",
+              "token_ids": [
+                124894,
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            },
+            "no-bos": {
+              "before": {
+                "ram_bytes": 6015131648,
+                "commit_bytes": 6980096000
+              },
+              "job_empty": true,
+              "process_exited": true,
+              "exit_code": 0,
+              "peak_process_bytes": 111050752,
+              "receipt_sha256": "afb297c87620f6906afa4fe06a13464a33c7afed1d1d1369ebf150e8a1e47265",
+              "log_sha256": "cb5d3394e29027a8ca07750957b30e3344481093b7565a80d38eb32b3a9d2845",
+              "token_ids": [
+                124894,
+                3582,
+                437,
+                267,
+                4713,
+                3701,
+                269,
+                318,
+                15831,
+                229,
+                35076,
+                23,
+                73733,
+                73029,
+                31544,
+                35,
+                17373,
+                123105,
+                19546,
+                8957,
+                318,
+                4624,
+                1317,
+                2433,
+                2338,
+                919,
+                84,
+                2372,
+                229,
+                24,
+                17,
+                3103
+              ]
+            }
+          }
+        }
+      },
+      "weighted_native_requests": 0
+    },
+    "common_raw_ids": [
+      3582,
+      437,
+      267,
+      4713,
+      3701,
+      269,
+      318,
+      15831,
+      229,
+      35076,
+      23,
+      73733,
+      73029,
+      31544,
+      35,
+      17373,
+      123105,
+      19546,
+      8957,
+      318,
+      4624,
+      1317,
+      2433,
+      2338,
+      919,
+      84,
+      2372,
+      229,
+      24,
+      17,
+      3103
+    ],
+    "next_request_condition": "Verify exact rendered chat bytes and the server's prompt token IDs for one BOS across each precision before grading."
+  },
+  "owned_vocab_jobs_completed": 12,
+  "placement_projection": {
+    "scope": "Raw GGUF spans, including alignment. Early block index cutoff among 38 routed layers. No allocations or measured placement on this Q2.",
+    "per_artifact": {
+      "LFM2.5-24B-A2B-QAD-Q2_K_L.gguf": {
+        "20": {
+          "selected_early_expert_bytes": 4322230272,
+          "other_tensor_bytes": 5204974080
+        },
+        "24": {
+          "selected_early_expert_bytes": 5114953728,
+          "other_tensor_bytes": 4412250624
+        },
+        "28": {
+          "selected_early_expert_bytes": 5907677184,
+          "other_tensor_bytes": 3619527168
+        },
+        "32": {
+          "selected_early_expert_bytes": 6700400640,
+          "other_tensor_bytes": 2826803712
+        },
+        "40": {
+          "selected_early_expert_bytes": 8427405312,
+          "other_tensor_bytes": 1099799040
+        }
+      },
+      "LFM2.5-24B-A2B-QAD-Q4_0.gguf": {
+        "20": {
+          "selected_early_expert_bytes": 6115295232,
+          "other_tensor_bytes": 7454644736
+        },
+        "24": {
+          "selected_early_expert_bytes": 7474249728,
+          "other_tensor_bytes": 6095690240
+        },
+        "28": {
+          "selected_early_expert_bytes": 8833204224,
+          "other_tensor_bytes": 4736735744
+        },
+        "32": {
+          "selected_early_expert_bytes": 10192158720,
+          "other_tensor_bytes": 3377781248
+        },
+        "40": {
+          "selected_early_expert_bytes": 12910067712,
+          "other_tensor_bytes": 659872256
+        }
+      },
+      "LFM2.5-24B-A2B-Q8_0.gguf": {
+        "20": {
+          "selected_early_expert_bytes": 11551113216,
+          "other_tensor_bytes": 13934369280
+        },
+        "24": {
+          "selected_early_expert_bytes": 14118027264,
+          "other_tensor_bytes": 11367455232
+        },
+        "28": {
+          "selected_early_expert_bytes": 16684941312,
+          "other_tensor_bytes": 8800541184
+        },
+        "32": {
+          "selected_early_expert_bytes": 19251855360,
+          "other_tensor_bytes": 6233627136
+        },
+        "40": {
+          "selected_early_expert_bytes": 24385683456,
+          "other_tensor_bytes": 1099799040
+        }
+      }
+    }
+  },
+  "attention_cache_tensor_projection": {
+    "attention_layers": 10,
+    "key_or_value_width_per_attention_layer": 512,
+    "kv_elements_per_token": 10240,
+    "bytes_by_slot": {
+      "4096": {
+        "f16_k_and_v": 83886080,
+        "q8_0_k_and_v": 44564480
+      },
+      "16384": {
+        "f16_k_and_v": 335544320,
+        "q8_0_k_and_v": 178257920
+      },
+      "65536": {
+        "f16_k_and_v": 1342177280,
+        "q8_0_k_and_v": 713031680
+      },
+      "131072": {
+        "f16_k_and_v": 2684354560,
+        "q8_0_k_and_v": 1426063360
+      }
+    },
+    "scope": "Attention K/V only. Excludes convolution state and runtime allocations. The earlier QAD Q4 64K archive measured 680 MiB CUDA Q8 K/V."
+  },
+  "transfer_minima_at_sample": {
+    "LFM2.5-24B-A2B-QAD-Q2_K_L.gguf": {
+      "minimum_free_bytes_before_scratch": 22957228192,
+      "additional_free_bytes_needed_before_scratch": 9044934816
+    },
+    "LFM2.5-24B-A2B-QAD-Q4_0.gguf": {
+      "minimum_free_bytes_before_scratch": 26999963680,
+      "additional_free_bytes_needed_before_scratch": 13087670304
+    },
+    "LFM2.5-24B-A2B-Q8_0.gguf": {
+      "minimum_free_bytes_before_scratch": 38915505440,
+      "additional_free_bytes_needed_before_scratch": 25003212064
+    }
+  },
+  "weighted_native_requests": 0,
+  "new_quality_grades": 0
+}

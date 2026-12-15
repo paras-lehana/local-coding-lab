@@ -200,6 +200,18 @@
       "thinking": "Archived PQ2 server template accepts low/medium/xhigh (default xhigh), not high; SHA256 c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041 rechecked 9 Nov. Only xhigh ran; Q2_0 is a separate artifact.",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf/resolve/b072e1d3b35a0a630cece372c2127528e0994386/Ternary-Bonsai-2-27B-PQ2_0.gguf"
     },
+    "lfm25-24b-qad-q2": {
+      "name": "LiquidAI LFM2.5-24B-A2B QAD Q2_K_L",
+      "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",
+      "revision": "d790f111166905bfb36a81e12a403701ac23a1ca",
+      "filename": "LFM2.5-24B-A2B-QAD-Q2_K_L.gguf",
+      "bytes": 9535455392,
+      "sha256": "7c8e0365ca9cc40df48fd5b7cbc60476cc08e13c48750859751cb45880a2b4ca",
+      "upstream": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+      "status": "candidate-20261216-pinned-prefix-and-native-vocab-verified-no-weights-or-generation",
+      "thinking": "Template starts reasoning and inserts BOS. GGUF disables automatic BOS. Verify native prompt equivalence against QAD Q4_0 and Q8_0.",
+      "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-GGUF/resolve/d790f111166905bfb36a81e12a403701ac23a1ca/LFM2.5-24B-A2B-QAD-Q2_K_L.gguf"
+    },
     "lfm25-24b-qad-q4": {
       "name": "LiquidAI LFM2.5-24B-A2B QAD Q4_0",
       "repo": "LiquidAI/LFM2.5-24B-A2B-GGUF",

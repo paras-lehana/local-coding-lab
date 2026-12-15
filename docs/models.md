@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**16 December. LiquidAI LFM2.5 24B QAD Q2 candidate.**
+Verified the publisher's 8.88 GiB artifact and replayed its tokenizer
+beside QAD Q4 and Q8. Control automatic BOS before comparing quality.
+Q2 and Q8 inference remain pending.
+[Artifact, settings and native tokenizer result](../reports/2026-12-16-lfm25-qad-q2-tokenizer-and-fit.md)
+
 **11 December · the next exact transfer is live.** Recovered the inactive Devstral file's allocated bytes after full identity and restore checks, without closing desktop apps. Coder 32B is downloading from the pinned revision. Its full checksum and first response remain pending. The compact 2.5/2.0 GiB fallback uses unchanged tasks and waits behind the first native attempts. [Transfer snapshot](../reports/2026-12-11-coder32-transfer-live-and-qwen4-compact-deferral.json) · [Compact M37 and K2 profiles](../reports/2026-12-11-compact-m37-and-k2-capacity-retry-preflight.json)
 
 **11 December · next new checkpoint.** Qwen2.5-Coder-32B IQ2 is prepared for separate 2K literal and 4K native linked-file and coding trials. The approved path is conditional on fresh disk, RAM and idle checks. Its result and the measured roster count remain pending. [Coder 32B report](model-research/2026-12-11/qwen25-coder-32b-iq2.md)
