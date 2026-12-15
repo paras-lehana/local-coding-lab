@@ -1,0 +1,109 @@
+{
+  "scope": "Evidence index for the recorded M56 common coding checklist entry.",
+  "roster_id": "M56",
+  "checklist_axis": "common_coding",
+  "trained_checkpoint_id": "LiquidAI/LFM3-1.7B",
+  "prior_model_notes": {
+    "git_commit": "e9172836e50c0c0ec17349800b87a1f158eaae89",
+    "git_path": "docs/model-research/2026-12-09/lfm3-17b.md",
+    "sha256": "b6db500f4847bafecbbc4fe989647e434dfdb20acde0b856ba32e28e1a1b586b"
+  },
+  "pinned_reports": {
+    "delivery": {
+      "path": "reports/2026-12-13-frozen-coding-visible-delivery.json",
+      "sha256": "c3c6bd7acd03b109b330a465c54c9e1b70713a41ef3cc8c2bfc48aa501db58c6"
+    },
+    "invoices": {
+      "path": "reports/2026-12-14-lfm3-q4-complete-invoice-helper-wasi.json",
+      "sha256": "59c60f8c2202da83a509476a2e64d7cb4a68b12098662ac7eb32f362c2a388ef"
+    },
+    "javascript": {
+      "path": "reports/2026-12-14-lfm3-merge-frozen-quickjs.json",
+      "sha256": "a312de70cd226dce0496da420cb02187bc0cbc291e69d5c2bb21681cf8e25de7"
+    },
+    "typescript": {
+      "path": "reports/2026-12-14-pagination-mixed-field-holdout-wasi.json",
+      "sha256": "d3469584151bc27dd6bb52e891b02cd538d206ad1bab431a2c365ba8fa940b99"
+    },
+    "queued_inventory_and_worker_pool": {
+      "path": "reports/2026-12-14-lfm3-inventory-worker-native-registration.json",
+      "sha256": "95d9f619325dd3d93616f0c983bc38163f54d01c784ccce8be361ab31b9aac3e"
+    },
+    "q6_invoice_format_pair": {
+      "path": "reports/2026-12-12-lfm3-q6-closed-invoice-format-pair.json",
+      "sha256": "4d85ac0186d0f5f0845bc2e89642938d2da677ed914fb820178dc873ab37a6d4"
+    },
+    "qad_frozen_coding": {
+      "path": "reports/2026-12-12-lfm3-qad-matched-three-coding-closeout.json",
+      "sha256": "2aff1c75c0711771304e18dce35b6a6b9b3b2c3119efdf849bcab2ae6817008d"
+    },
+    "q6_qad_sql": {
+      "path": "reports/2026-12-12-lfm3-q6-and-qad-original-sql-isolated.json",
+      "sha256": "72b5af4fb09a49c18f38525e941a87b649c52413b4b14bbe5d550ddb03178c82"
+    }
+  },
+  "observations": {
+    "original_q4_cpu8k_off": {
+      "requests": 12,
+      "terminal_visible_answers": 3,
+      "output_limited": 9,
+      "request_token_cap": 3072
+    },
+    "invoices": {
+      "original-greedy": {
+        "frozen_checks": [
+          9,
+          15
+        ],
+        "heldout_joint_checks": [
+          0,
+          5
+        ]
+      },
+      "publisher-sampler": {
+        "frozen_checks": [
+          8,
+          15
+        ],
+        "heldout_joint_checks": [
+          0,
+          5
+        ]
+      },
+      "matched-q4-ws1": {
+        "frozen_checks": [
+          9,
+          15
+        ],
+        "heldout_joint_checks": [
+          0,
+          5
+        ]
+      }
+    },
+    "frozen_javascript_deep_merge": [
+      [
+        4,
+        8
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "typescript": {
+      "frozen_checks": [
+        23,
+        26
+      ],
+      "heldout_runtime_checks": [
+        12,
+        14
+      ],
+      "both_requested_exports_present": false,
+      "strict_compile": false
+    }
+  },
+  "checklist_axis_complete": false,
+  "note": "The matched native inventory and worker-pool comparison remains open."
+}

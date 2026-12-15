@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · seal the Qwen3 event grade and verify roster evidence.**
+Added the exact 1/12 result, preserved all 2,404 prior seals and regenerated
+one table page. Replaced the LFM3 Q4 checklist's mutable model-notes pin with
+the sealed sources behind its coding results. Verified all roster report
+hashes. All 58 expanded checklists remain open.
+[Current table](../reports/2026-12-15-experiment-tables-qwen3-event-v1/index.md)
+
 **15 December · verify Qwen3 reasoning controls and close expired windows.**
 The native template produced 337 input tokens for thinking-on, high and
 xhigh and reproduced 341 for the off response. The borrowed Q8, Bolt and

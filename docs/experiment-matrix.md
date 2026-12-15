@@ -1,17 +1,25 @@
 # Experiment coverage index
 
-**15 December · add the standalone Qwen3 0.6B Q8_0 event case.** One
-complete native result is recorded separately from the sealed ledger below.
-Thinking off, 2K context, CPU mmap and q8_0 KV produced valid fenced Python
-in 23.984 seconds. The isolated WASI checker measured 1/12 behavior groups
-and recorded eleven errors. The matched Q4 group awaits a generated answer.
-[Exact settings, score and hashes](../reports/2026-12-15-qwen3-q8-event-result.md)
+**15 December · seal the standalone Qwen3 0.6B Q8_0 event case.**
+The ledger has **2,405 sealed attempts across 1,905 configurations** and
+retains all 2,404 earlier seals. Thinking off, 2K context, CPU mmap and
+q8_0 KV produced valid fenced Python in 23.984 seconds. The isolated
+WASI checker measured **1/12** behavior groups and eleven errors.
+[Current tables](../reports/2026-12-15-experiment-tables-qwen3-event-v1/index.md)
+· [Adoption receipt](../reports/2026-12-15-qwen3-q8-event-canonical-adoption.json)
+· [Exact settings and score](../reports/2026-12-15-qwen3-q8-event-result.md)
+
+The roster audit verified 53 response report files and 93 checklist report
+files. All **58** trained checkpoints have recorded replies, and their
+expanded checklists are open. The LFM3 Q4 common-coding entry now uses a
+sealed report index for the original and held-out grades.
+[LFM3 Q4 evidence](../reports/2026-12-15-lfm3-q4-common-coding-checklist-evidence.json)
 
 **14 December · add two matched Qwen3 Indic settings.** The current ledger
 has **2,404 sealed attempts across 1,904 configurations**, retaining all
 2,402 previous seals. JSON object mode yielded five valid objects and
 two exact answers. The 192-token cap completed its two selected requests.
-[Current tables](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/index.md)
+[Prior tables](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/index.md)
 · [Manifest](../reports/2026-12-14-experiment-tables-qwen3-indic-controls-v1/manifest.json)
 · [Matched report](../reports/2026-12-14-qwen3-q8-indic-format-and-length.md)
 · [Adoption receipt](../reports/2026-12-14-qwen3-q8-indic-controls-canonical-adoption.json)

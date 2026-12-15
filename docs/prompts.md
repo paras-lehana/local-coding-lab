@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · integrate the graded Qwen3 event reply into the canonical tables.**
+Verified the exact native stream and WASI grade inside a bounded offline Job.
+The full roster audit also found an LFM3 Q4 checklist reference to editable
+notes. Preserved its historical commit and pinned the evidence reports.
+[Coverage and evidence](experiment-matrix.md)
+
 **15 December · compare Qwen3's actual effort inputs.**
 Verified the native render and tokenizer, exercised both intended budget
 payloads on authored collector controls, and checked the no-load terminals.
