@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · exercise the stock scheduler.** Both flag settings passed
+all eight F32 arithmetic and graph-reset schedules on the stock DLL. MSVC
+accepted both scheduler sources in syntax-only mode. The linked candidate
+and paired dry model comparison remain open.
+[Arithmetic and syntax evidence](../../../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
+
 **15 December · verify the Windows DLL contract.** All 352 distinct
 required names resolve against the pinned Prism stock library. The Qwen4
 experimental library listing lacks seven Prism functions. Use the matched

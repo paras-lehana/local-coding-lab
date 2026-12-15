@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**15 December · run the Prism stock arithmetic baseline.** The existing
+Qwen4 witness matched 22 Prism C declarations and passed all 16 graphs
+across the two stock flag settings. The candidate source passed MSVC
+syntax checking. The linked candidate and model runs retain their
+original resource gates. [Executable stock evidence](../../../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
+
 **15 December · check the Prism DLLs before a Bonsai scheduler swap.**
 Stock resolves all 352 required function names. The archived Qwen4 candidate
 lacks seven, including the PTQ1_0 quantizer. The matched Prism build stays

@@ -38,6 +38,10 @@ library against both the matched build's export table and the shipped DLLs'
 required imports. Collect MSVC listings with `link.exe /dump /nologo`.
 [Commands and stock compatibility results](../../reports/2026-12-15-bonsai-prism-stock-abi.md)
 
+The pinned Prism stock library passed the same arithmetic probe used by the
+Qwen4 experiment after matching the probe's 22 required signatures. Both
+scheduler sources passed MSVC `/Zs`. [Prism arithmetic and syntax evidence](../../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
+
 Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)
 against the pinned ba8becbe83fc7026ead9775f9f9696b576f64417 headers on
 Windows. Use a closure containing only the matching ggml-base, ggml,

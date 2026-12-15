@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "stock_release": "prism-b12303-ba8becb",
+  "prism_source_revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "probe_original_header_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "probe_source_sha256": "81cc2b17194e07378cfe6e57e199314634a9fddc6b8aede5345f4a827b02688d",
+  "probe_exe_sha256": "8ccfa813dbfcdc9b4b6fa9b65ea93816de334e63c49ebf94718039cd7739308d",
+  "binary_scope": {
+    "ggml-base.dll": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+    "ggml.dll": "06062389cbb2331f59cfc942d31b8c8164c78dddac61fb9cfbc8bc7daf69c278",
+    "ggml-cpu-x64.dll": "6f00170f0ec4b3ebae98c0472e6c04b191f7c9ba72112d2af413c84162e466bf"
+  },
+  "probe_abi": {
+    "matching_c_declarations": 22,
+    "imports_by_module": {"ggml-base.dll": 19, "ggml.dll": 3},
+    "checked_struct": "ggml_init_params",
+    "checked_enum_constants": {"GGML_BACKEND_DEVICE_TYPE_CPU": 0, "GGML_STATUS_SUCCESS": 0, "GGML_TYPE_F32": 0},
+    "stock_ggml_registry_exports_dump_sha256": "0c7741460b5dcca98a34035943ec32e4d30e857bbf7926b3baeaa087908ed661"
+  },
+  "arithmetic": {
+    "graph_widths": [17, 64, 31, 97],
+    "tested_copy_modes": ["single-copy", "parallel-copy"],
+    "all_output_elements_checked": 836,
+    "job_commit_cap_bytes": 83886080,
+    "shared_stdout_sha256": "95ed0b4d736e56c7c88b7e89d517ecaf612c82d14a6b9615537b3f3e0b76c510",
+    "flag_0": {"passed": 8, "exit_code": 0, "peak_job_commit_bytes": 6668288, "receipt_sha256": "6c4800789c6432e9ec03f0981736dd48636287425211fd9a677533f19235b0d0"},
+    "flag_1": {"passed": 8, "exit_code": 0, "peak_job_commit_bytes": 6676480, "receipt_sha256": "9e42e8ccb706c2215239badbd5a6ecc4edb174aae63b3d47dc855cdd02f3639c"},
+    "private_check_receipt_sha256": "f708910f55c4e92edd3eaecde16a48d3e1a4f6fc012298b5a52b10b6211bb7c1"
+  },
+  "syntax": {
+    "compiler_sha256": "3516d835aa768f13ee55c426e7c845e79c97eec3e8c9fad632896fde4676794c",
+    "compiler_switch": "/Zs",
+    "job_commit_cap_bytes": 117440512,
+    "stock": {"exit_code": 0, "peak_job_commit_bytes": 63148032, "receipt_sha256": "8513c40d1fd43a0001270c640b277e0b5d81e55130fd7de822c98e8f39da1127"},
+    "patched": {"exit_code": 0, "peak_job_commit_bytes": 62816256, "receipt_sha256": "26afcfe42b7539ac59ed7e963d4db08d358331a065be1ce803b8ed1d145f5fd1"},
+    "candidate_binary_emitted": false,
+    "private_check_receipt_sha256": "eb730864ecba8766829cf1f3cde309db8b69e3074e84e64ba0d15e4c7b7d0b79"
+  },
+  "all_jobs_closed": true,
+  "native_generation_requests": 0,
+  "installed_runtime_modified": false
+}

@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**15 December · prove Prism stock scheduler arithmetic.** Verified 22
+signatures and ran the existing probe across both stock switch settings.
+All 16 graphs passed. Checked both scheduler source files with MSVC `/Zs`.
+[Native stock and candidate syntax checks](../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
+
 **15 December · prove the Prism stock DLL symbol inventory.** Checked 712
 exports, 352 distinct requirements and the actual Qwen4 mismatch. Added an
 offline verifier and exercised the stock and rejected cases.

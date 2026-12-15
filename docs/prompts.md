@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December · establish the runnable Prism stock reference.** Verify every
+probe import and the ABI-sensitive inputs before reusing its executable.
+Run both stock switch settings and syntax-check the two scheduler sources
+under their own small scopes. [Executable stock checks](../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
+
 **15 December · verify whether the Qwen4 scheduler library could be reused.**
 Checked the exact Prism CPU closure and the archived Qwen4 candidate's
 exports. Preserve the dedicated Prism build because the Qwen4 DLL is
