@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · verify how Qwen4's batch size changes checkpoint eligibility.**
+Compiled the pinned selection function and reproduced two archived
+restore counts. The 63 new replay conditions show why a late-changing
+source needs a checkpoint upstream of the edit. Record 32/32 as the
+baseline and 256/256 as a separate weighted arm.
+[Replay and next controlled comparison](../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
+
 **15 December · extend Qwen4 source-position controls to 49K and 98K.**
 Verified the frozen prompts with native token IDs and the same edited
 rule. The late layouts each have 224 tokens after the edit boundary.

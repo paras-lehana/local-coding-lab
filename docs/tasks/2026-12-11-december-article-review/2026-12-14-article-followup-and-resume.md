@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · separate Qwen4 source order from batch geometry.**
+The compiled selector reproduced two archived restores. On the new
+late-edit inputs, 32/32 could select only 13 tokens. The 256/256 replay
+left 256 tokens to process at 12K, 49K and 98K. Keep the original 12K
+checkpoint pair and add matched late-position batch arms when admitted.
+The Qwen3 reasoning observer continues with its original reservation.
+[Pinned replay and weighted acceptance rule](../../../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
+
 **15 December · measure Qwen4 source placement at 49K and 98K.**
 Moving the one changing rule last put only 224 tokens after the shared
 prefix in both slots. The original middle position left 24,653 and

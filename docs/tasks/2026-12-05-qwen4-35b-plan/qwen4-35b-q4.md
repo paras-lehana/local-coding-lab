@@ -342,6 +342,13 @@ prefix in each packet. Measure server reuse and grade the updated
 source citation before using the new order in the editor.
 [Long-context source placement](../../../reports/2026-12-15-qwen4-long-context-source-order.md)
 
+**15 December · compare Qwen4 checkpoint eligibility by batch size.**
+The compiled selector accepted the 256/256 near-end checkpoint for the
+late edit, with 256 tokens left to process. It rejected both near-end
+checkpoints at 32/32 and selected 13 tokens. Use the original 32/32
+checkpoint pair and a separate matched 256/256 source-placement run.
+[Replay results and admission order](../../../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

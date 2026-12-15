@@ -1,0 +1,1115 @@
+{
+  "date": "2026-12-15",
+  "status": "native-selector-with-authored-cold-state",
+  "generation_requests": 0,
+  "previous_offline_observation": "No compiler started in larger 192 MiB Job's admission window",
+  "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "context_source_sha256": "01392468926e7975e2cbc7fc484918e797de715d279b0b8ce7cbf7a35ecd9459",
+  "selector_source_sha256": "9116aa6745507b796e763cbbedfce67e5f60c0326f89879f07065780601e483e",
+  "probe_sha256": "17adeb24c3540aa81579ba585d696e7b93b68e152f90669ddec290c3103ceb31",
+  "fixture_sha256": "b97d876aee0efb3368828c463206ba1a0cc8a2948c4a76ee8a3dba423c32b3e8",
+  "report_sha256": {
+    "2026-12-10-qwen4-checkpoint-spacing-multi-turn-preflight.json": "e29e700672849c65848c526845288541fcd5ba061d371e1c9af7413b89b104db",
+    "2026-12-10-qwen4-multiturn-6236-cp4-spacing1024-closed.json": "f8fc6a9a2a7267364b6c13ac8b114bee394baadec486a9d9039cfe6951aaf7f0",
+    "2026-12-15-qwen4-long-context-source-order.json": "8b2852836c75ef6e1aa2f6684b850684e62b6c318d19d35261b23536dfc81d22",
+    "2026-12-13-qwen4-12267-source-order-prefix.json": "014dcc9560861a956e563279372031a668884c08e712d321b86c7f33c4cb3309"
+  },
+  "archive_confirmations": {
+    "cold_created": [
+      13,
+      1679,
+      3009,
+      4378,
+      6204,
+      6232
+    ],
+    "cold_final": [
+      3009,
+      4378,
+      6204,
+      6232
+    ],
+    "restore_replays": {
+      "archive-repeat": {
+        "native_archive_reused_tokens": 6232,
+        "replayed_reused_tokens": 6232
+      },
+      "archive-middle": {
+        "native_archive_reused_tokens": 3009,
+        "replayed_reused_tokens": 3009
+      }
+    }
+  },
+  "stages": {
+    "compile": {
+      "entry_ram_bytes": 1845493760,
+      "observed_entry_ram_bytes": 1865089024,
+      "process_limit_bytes": 83886080,
+      "job_limit_bytes": 100663296,
+      "job_receipt_sha256": "6160b1704e2302f6703c6a7818a295de95c2195a02ea2484a1f3d3243369e139",
+      "log_sha256": "25d4f66c7c01d5b35c220cb97ffdd1608405f4ab45160497e6cc7ea3079676cf",
+      "peak_commit_bytes": 58830848,
+      "owned_job_empty": true,
+      "exit_code": 0
+    },
+    "link": {
+      "entry_ram_bytes": 1811939328,
+      "observed_entry_ram_bytes": 1985900544,
+      "process_limit_bytes": 50331648,
+      "job_limit_bytes": 67108864,
+      "job_receipt_sha256": "b1c3b801bc670b89aa7b939aa93ff1d3a70fda011283718a8238e69fb7ff23ba",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "peak_commit_bytes": 11481088,
+      "owned_job_empty": true,
+      "exit_code": 0
+    },
+    "selector": {
+      "entry_ram_bytes": 1795162112,
+      "observed_entry_ram_bytes": 1998696448,
+      "process_limit_bytes": 33554432,
+      "job_limit_bytes": 50331648,
+      "job_receipt_sha256": "786e7c4ec1ff4d2ff5313b07eec36f8ca2338cb3790c0c75e095853f38302596",
+      "log_sha256": "bff259e59762da11f22d5564cb3ec746cc48b0bab3f0649f59fa49a9d91f7814",
+      "peak_commit_bytes": 1970176,
+      "owned_job_empty": true,
+      "exit_code": 0
+    }
+  },
+  "conditions": [
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 12267
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12235,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12231,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        12044,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        12043,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        12011,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "early",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 640,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        11755,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 12267
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12235,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12231,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        12044,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        12043,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        12011,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "original-middle",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 6043,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        11755,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 12267
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12235,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        12231,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        12044,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 12254
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        12043,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 12043,
+      "replayed_reused_tokens": 12043,
+      "fresh_tokens_under_replayed_checkpoint": 224
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        12011,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 12011,
+      "replayed_reused_tokens": 12011,
+      "fresh_tokens_under_replayed_checkpoint": 256
+    },
+    {
+      "slot_tokens": 16384,
+      "source_position": "late",
+      "prompt_tokens": 12267,
+      "matching_prefix_tokens": 12043,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        11755,
+        12263
+      ],
+      "replayed_checkpoint_tokens": 11755,
+      "replayed_reused_tokens": 11755,
+      "fresh_tokens_under_replayed_checkpoint": 512
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 49123
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49091,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49087,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        48900,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        48899,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        48867,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "early",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 2482,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        48611,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 49123
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49091,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49087,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        48900,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        48899,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        48867,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "original-middle",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 24470,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        48611,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 49123
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49091,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        49087,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        48900,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 49110
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        48899,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 48899,
+      "replayed_reused_tokens": 48899,
+      "fresh_tokens_under_replayed_checkpoint": 224
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        48867,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 48867,
+      "replayed_reused_tokens": 48867,
+      "fresh_tokens_under_replayed_checkpoint": 256
+    },
+    {
+      "slot_tokens": 65536,
+      "source_position": "late",
+      "prompt_tokens": 49123,
+      "matching_prefix_tokens": 48899,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        48611,
+        49119
+      ],
+      "replayed_checkpoint_tokens": 48611,
+      "replayed_reused_tokens": 48611,
+      "fresh_tokens_under_replayed_checkpoint": 512
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 98332
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98300,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98296,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        98109,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        98108,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        98076,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "early",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 4943,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        97820,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 98332
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98300,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98296,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        98109,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        98108,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        98076,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "original-middle",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 49076,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        97820,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 0,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [],
+      "replayed_checkpoint_tokens": 0,
+      "replayed_reused_tokens": 0,
+      "fresh_tokens_under_replayed_checkpoint": 98332
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 32,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98300,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 32,
+      "cold_checkpoint_positions": [
+        13,
+        98296,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 219,
+      "cold_checkpoint_positions": [
+        13,
+        98109,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 13,
+      "replayed_reused_tokens": 13,
+      "fresh_tokens_under_replayed_checkpoint": 98319
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 224,
+      "ubatch": 220,
+      "cold_checkpoint_positions": [
+        13,
+        98108,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 98108,
+      "replayed_reused_tokens": 98108,
+      "fresh_tokens_under_replayed_checkpoint": 224
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 256,
+      "ubatch": 256,
+      "cold_checkpoint_positions": [
+        13,
+        98076,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 98076,
+      "replayed_reused_tokens": 98076,
+      "fresh_tokens_under_replayed_checkpoint": 256
+    },
+    {
+      "slot_tokens": 131072,
+      "source_position": "late",
+      "prompt_tokens": 98332,
+      "matching_prefix_tokens": 98108,
+      "checkpoint_count": 4,
+      "batch": 512,
+      "ubatch": 512,
+      "cold_checkpoint_positions": [
+        13,
+        97820,
+        98328
+      ],
+      "replayed_checkpoint_tokens": 97820,
+      "replayed_reused_tokens": 97820,
+      "fresh_tokens_under_replayed_checkpoint": 512
+    }
+  ]
+}

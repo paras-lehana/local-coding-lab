@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · verify checkpoint eligibility before scheduling bigger Qwen4 runs.**
+Checked the pinned backend's cold boundaries against an archived native
+trace. Compiled and executed its selection function against 65 cases.
+Confirmed the 32/32 and 256/256 predictions for the three late-edit
+packets. Model generation remains pending. [Evidence](../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
+
 **15 December · measure how rule placement changes the reusable prefix.**
 Moved one source block in the frozen 64K and 128K packets and reran the
 pinned Qwen4 tokenizer without weights. Preserved the repeat and omission

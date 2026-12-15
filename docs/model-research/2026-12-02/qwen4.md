@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**15 December · check whether the server can restore the late-edit prefix.**
+The pinned llama.cpp selector chose 13 tokens at 32/32 and left 256 fresh
+tokens at 256/256 across the three late layouts. This adds a matched batch
+comparison to the live checkpoint ladder. The changed-rule grade and the
+memory profile still require native inference.
+[Checkpoint replay](../../../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
+
 **15 December · measure source placement in the larger Qwen4 packets.**
 At both 49,123 and 98,332 input tokens, the late regional rule leaves
 224 tokens after the common prefix when its value changes. The baseline
