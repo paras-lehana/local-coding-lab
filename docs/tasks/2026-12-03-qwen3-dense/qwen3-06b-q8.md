@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December.** Both exact Q8 1,536-token retries exhausted the
+output limit. Unrestricted reasoning emitted zero visible characters.
+The 384-token cap first yielded visible text at 21.06 s and ended with
+an open Python fence. The two Jobs closed cleanly with unchanged
+Windows event inventories.
+[Matched retry results](../../../reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.md)
+
 **15 December. Run the remaining 1,536-token unrestricted arm.**
 The CPU server reached 1,166 generated tokens before the existing
 physical RAM stop. The prior capped stream's 1,022 reasoning fragments

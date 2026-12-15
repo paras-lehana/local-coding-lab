@@ -3344,7 +3344,7 @@
         "actual_file_grounding": "The native Q8 replay preserved five of six exact source bodies and the failed Claude-router lookup. The original returned 3/9 facts and 0/8 grounded citations. Removing seven repeated successful reads returned three unexecuted requests and no visible final. Fresh independent source discovery remains open.",
         "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending. On the matched b13016 event task, CPU Q8 finished naturally and reproduced the exact earlier 1/12 implementation. CPU Q4 exhausted the output cap with unfinished source. One explicit code-only wording change also exhausted the cap. Both incomplete Q4 replies are unscored.",
         "long_context": "Measured 4K and 8K CPU cache allocations/residency at up to 3072 actual tokens. The separate allocated 16K slot delivered around 1K source tokens.",
-        "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open. The separate resident-1 GiB Q8 reasoning pair exhausted 1,024 output tokens with both the 384-token reasoning budget and the unrestricted control. No new code grade. The b13016 Q4/Q8 event pair held the source, sampler, and 2K q8_0 K/V setup fixed.",
+        "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open. The separate resident-1 GiB Q8 reasoning pair exhausted 1,024 output tokens with both the 384-token reasoning budget and the unrestricted control. No new code grade. The b13016 Q4/Q8 event pair held the source, sampler, and 2K q8_0 K/V setup fixed. The matched Q8 1536-token retries both reached the cap. Unrestricted reasoning produced no visible answer. The 384-token cap first emitted visible source text at 21.06 s and left its Python fence unfinished.",
         "model_specific_usp": "On five Q8 Indic cases selected because the baseline was fenced, JSON object mode produced strict JSON in 5/5 and exact deterministic answers in 2/5. The remaining factual misses persisted. Expanded Indic and live editor cases remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3357,8 +3357,8 @@
           "evidence_sha256": "06076a0a510b847cda02c4729d8178924342fb09531ba9278bbdf0346774b232"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-15-qwen3-q8-resident1-native-pair.json",
-          "evidence_sha256": "4ffeff02fc618f9858ca91ff835416d2254fed5b1ff387c43f89b8072428efc8"
+          "evidence_reference": "reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.json",
+          "evidence_sha256": "0349e4241a89776f8fa8b6a57c28c353462fd86638ede9bd4b4d688c6bcdd488"
         },
         "common_coding": {
           "evidence_reference": "reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.json",

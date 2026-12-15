@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Run both exact Qwen3 Q8 1,536-token retries.**
+Unrestricted reasoning reproduced the prior partial stream and reached
+the output cap with zero visible text. The 384-token cap emitted
+visible text at 21.06 s, then ended with an open Python fence.
+Both CPU Jobs closed and the same weighted observer resumed each time.
+[Matched results](../reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.md)
+
 **16 December. Audit inference seeds and verify matched finalist inputs.**
 All 2,468 seals verify. Only K2's literals have an effective seed other
 than 73. Its IQ2 Hindi result changed from capped at 73 to exact at 74.

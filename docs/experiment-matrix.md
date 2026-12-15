@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**16 December. Add the matched Qwen3 Q8 reasoning retries.**
+The matrix holds **2,471 sealed attempts and 1,930 configurations**.
+Two fresh native requests reached their output caps. A third added
+record preserves the previous capped RAM stop. All 2,468 prior seals
+are intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-matched-retries-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-matched-retries-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen3-q8-matched-retries-canonical-adoption.json)
+? [Native results](../reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.md)
+
 **15 December. Add the three matched Qwen3.5-0.8B CPU coding attempts.**
 The matrix holds **2,468 sealed attempts and 1,929 configurations**
 and preserves all **2,465 previous seals**. Q6 and Q4 exhausted their

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Retry both exact Qwen3 Q8 reasoning budgets.**
+[Native output and restored queue](#16-december-2026--qwen3-q8-matched-reasoning-retries)
+
 **16 December. Continue the plan and audit effective inference seeds.**
 [Matched controls and live queue](#16-december-2026--matched-inference-seeds)
 
@@ -10540,3 +10543,51 @@ runs separately from behavioral holdouts on existing answers.
 The exact seed audit is published. K2's Hindi literal is sensitive to
 the two tested draws. The next Qwen4 prompts are calibrated and await
 the weighted run.
+
+## 16 December 2026 ? Qwen3 Q8 matched reasoning retries
+
+Continue the model plan autonomously. Check resource ownership and use
+approved profiles when capacity becomes available.
+
+### A. Business summary
+
+The smaller model took roughly 93 seconds on both retries. Unrestricted
+reasoning produced no visible answer. The cap exposed text sooner and
+the answer still ran out of room.
+
+### B. Technical summary
+
+Retried one exact event-reconciliation prompt under two reasoning
+budgets with the same 337 input tokens, 1,536 output allowance,
+runtime and CPU settings. Both streams ended at their output caps.
+[Exact evidence](../reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safe RAM and process ownership | Used an idle interval and the verified serial lease. Two empty native Jobs and resumes were recorded. |
+| Test planned configurations | Both 1,536-token reasoning conditions completed transport. Their coding grade remains open. |
+| Move to the next model | The same weighted observer resumed with its original profile order. |
+
+### D. Additional finding
+
+The unrestricted retry matched all 1,164 earlier reasoning fragments.
+The capped reply first showed text at 21.06 seconds and ended with an
+unclosed Markdown fence.
+
+### E. Pending
+
+The weighted Qwen4, LFM3 and Qwen3.5 tests and complete code delivery
+remain open.
+
+### F. Next decision
+
+Keep both output-cap outcomes. Return to the planned Qwen3.5 precision
+comparison once its existing admission limits are met.
+
+### G. Manager copy block
+
+Two real CPU coding attempts closed safely. A smaller reasoning allowance
+made the output visible sooner. Both answers reached the total token cap,
+so they retain no coding score.
