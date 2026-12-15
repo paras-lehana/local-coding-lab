@@ -335,6 +335,13 @@ native template and zero-tensor tokenizer. Both preserve the exact
 49,076 candidate reuse tokens. Full-weight generation and actual
 KV residency remain open. [64K and 128K controls](../../../reports/2026-12-14-qwen4-occupied-64k-128k-packet-recheck.md)
 
+**15 December · compare regional source order.** The 49,123 and
+98,332-token packets retain the same lengths in all three layouts.
+Moving the changed source late leaves 224 tokens after the shared
+prefix in each packet. Measure server reuse and grade the updated
+source citation before using the new order in the editor.
+[Long-context source placement](../../../reports/2026-12-15-qwen4-long-context-source-order.md)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

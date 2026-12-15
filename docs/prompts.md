@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · measure how rule placement changes the reusable prefix.**
+Moved one source block in the frozen 64K and 128K packets and reran the
+pinned Qwen4 tokenizer without weights. Preserved the repeat and omission
+controls. The same rule edit left 224 tokens after the common prefix
+when placed late. The Qwen3 reasoning window retains priority.
+[Native token evidence](../reports/2026-12-15-qwen4-long-context-source-order.md)
+
 **15 December · measure the allocation that stopped the Bonsai dry graph.**
 The controlled CRT trace reproduced the same request at 4,096 and 512
 context and verified it exceeded the diagnostic process limit. The

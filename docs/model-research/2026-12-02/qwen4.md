@@ -1,5 +1,13 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**15 December · measure source placement in the larger Qwen4 packets.**
+At both 49,123 and 98,332 input tokens, the late regional rule leaves
+224 tokens after the common prefix when its value changes. The baseline
+middle placement leaves about half the input to reprocess even if every
+eligible token is reused. Compare actual reuse and answer quality under the
+same Qwen4 checkpoint settings before changing the editor's source order.
+[Token-level comparison](../../../reports/2026-12-15-qwen4-long-context-source-order.md)
+
 **14 December · compare tool-history compatibility.** The HotRod
 automatic arm matched the 1,765-token stock Qwen4 vector. `none`
 removed the tool catalog while preserving all six exact file bodies.

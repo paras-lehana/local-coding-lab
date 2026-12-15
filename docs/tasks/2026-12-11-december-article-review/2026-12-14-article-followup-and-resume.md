@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · measure Qwen4 source placement at 49K and 98K.**
+Moving the one changing rule last put only 224 tokens after the shared
+prefix in both slots. The original middle position left 24,653 and
+49,256. The exact 12K and 32K weighted checks still come first. The
+Qwen3 Q8 observer remains active. A fresh 896 MiB paired Bonsai dry
+attempt deferred at its 2.50 GiB entry gate before launch.
+[Token measurements and weighted follow-up](../../../reports/2026-12-15-qwen4-long-context-source-order.md)
+
 **15 December · size the Bonsai dry graph Job from its denied request.**
 The original 256 MiB process cap rejected a 524.74 MiB graph allocation
 at both context sizes. The 4K target passed after admission to the

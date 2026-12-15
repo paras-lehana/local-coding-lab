@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · extend Qwen4 source-position controls to 49K and 98K.**
+Verified the frozen prompts with native token IDs and the same edited
+rule. The late layouts each have 224 tokens after the edit boundary.
+The weighted reuse and instruction checks remain queued. The fresh
+Bonsai paired dry retry ended before launch at the RAM gate.
+[Results and next matched run](../reports/2026-12-15-qwen4-long-context-source-order.md)
+
 **15 December · locate the denial in the Bonsai target's dry graph.**
 The target requested 524.74 MiB under a 256 MiB process ceiling at
 both context sizes. The external context still passed. The 4K target
