@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**15 December. seal thirteen Bonsai CPU attempts.** The matrix contains
+**2,455 attempts across 1,918 configurations** and retains all **2,442**
+previous seals. Four startup profiles stopped before a request. In the
+four main coding runs, three reached the deadline and one stopped on
+commit. The direct-source run and the 64-token controls produced no
+complete implementation. The rows preserve load, dispatch, stop, memory
+and observed stream measurements with behavior scores unassigned.
+[Current tables](../reports/2026-12-15-experiment-tables-bonsai-event-v1/index.md)
+· [Table manifest](../reports/2026-12-15-experiment-tables-bonsai-event-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-15-bonsai-event-canonical-adoption.json)
+
 **15 December · six application checks on archived JavaScript settings merges.**
 The matrix contains **2,442 sealed attempts across 1,905 configurations**.
 It retains all **2,405** earlier seals and **1,264,920** displayed cells.

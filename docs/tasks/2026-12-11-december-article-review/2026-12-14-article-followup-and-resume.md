@@ -1,5 +1,19 @@
 # December article follow-up and experiment cursor
 
+**15 December. Advance from the Bonsai counter stops to Qwen4.** The
+64-token controls stopped before reporting draft counters. Modern
+Qwen4's compact DLL passed the installed ABI and weight-free server help
+check. Compare it with the stock runtime on the pinned greeting before
+using it on long input or in the editor.
+[Bonsai capacity](../../../reports/2026-12-15-bonsai-draft-counter-cap64-capacity-stops.md)
+· [Qwen4 next weighted gate](../../../reports/2026-12-15-qwen4-compact-scheduler-installed-abi.md)
+
+**15 December. Attempt the Bonsai direct-source prompt.** The 378-token
+request reached native prefill. Commit fell below 8 GiB before a stream
+event. Keep the wording variant separate and continue the 64-token draft
+controls on the frozen original question.
+[Exact request, floors and stop](../../../reports/2026-12-15-bonsai-direct-source-commit-stop.md)
+
 **15 December. Finish the four Bonsai MTP coding attempts.** All four
 compact-scheduler profiles sent the same event prompt. Three reached the
 20-minute deadline. The three-proposal profile reached the commit floor.
@@ -633,4 +647,4 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,405 sealed attempts, 1,905 configurations and zero fully closed expanded checklists**. The latest entry is Qwen3 Q8's isolated event-reconciliation grade. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+Current totals are **58 trained checkpoints with a response, 2,455 sealed attempts, 1,918 configurations and zero fully closed expanded checklists**. The latest entries close the Bonsai CPU coding and capacity attempts. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)

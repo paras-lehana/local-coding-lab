@@ -1,5 +1,18 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December. Close the 64-token draft-counter series.** The resident
+and commit guards stopped the CPU controls before stream output. Three
+of four dispatched the original event prompt. A short sequence probe
+keeps the four draft layouts and has its own means of reporting draft
+acceptance independent of code quality.
+[Matched capacity stops](../../../reports/2026-12-15-bonsai-draft-counter-cap64-capacity-stops.md) · [Adopted rows](../../../reports/2026-12-15-bonsai-event-canonical-adoption.json)
+
+**15 December. Attempt the direct-source wording variant.** The CPU model
+received the 378-token request and hit the host commit floor during
+prefill. The changed wording remains unscored. The 64-token series
+uses the original prompt and records terminal draft counters separately.
+[Verified request and stop](../../../reports/2026-12-15-bonsai-direct-source-commit-stop.md)
+
 **15 December. Finish the four Bonsai MTP coding attempts.** All four
 compact-scheduler profiles sent the same event prompt. Three reached the
 20-minute deadline. The three-proposal profile reached the commit floor.

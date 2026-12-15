@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**15 December. Close Bonsai's 64-token controls and qualify Qwen4's compact
+DLL.** Three capped requests reached prefill. All four Jobs closed before
+any draft counters. Adopted thirteen exact CPU records in the matrix.
+Qwen4's candidate satisfied 394 imports and 699 exported names/ordinals,
+then passed the isolated CPU server help check.
+[Bonsai control receipts](../reports/2026-12-15-bonsai-draft-counter-cap64-capacity-stops.md) · [Canonical adoption](../reports/2026-12-15-bonsai-event-canonical-adoption.json)
+· [Qwen4 isolated runtime check](../reports/2026-12-15-qwen4-compact-scheduler-installed-abi.md)
+
+**15 December. Attempt Bonsai direct-source wording.** The model loaded and
+received the 378-token prompt. The 8 GiB commit guard closed the owned
+Job before the first stream event. Existing memory floors and the original
+coding prompt remain in place for the draft-counter series.
+[Exact request and capacity stop](../reports/2026-12-15-bonsai-direct-source-commit-stop.md)
+
 **15 December. Finish the four Bonsai MTP coding attempts.** All four
 compact-scheduler profiles sent the same event prompt. Three reached the
 20-minute deadline. The three-proposal profile reached the commit floor.

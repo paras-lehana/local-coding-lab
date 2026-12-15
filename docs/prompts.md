@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Continue the active model validation.** Verify the direct
+Bonsai run and its open counter queue. Preserve safe memory and event
+logging, and continue the next candidate's checklist without a new
+approval. Grade only a complete reviewed source response.
+
 **15 December. Compare Bonsai with the external draft and one fixed coding prompt.**
 Keep apps open, replay the existing event task and preserve the 20-minute cap.
 Capture successful delivery separately from fit, visible text and code grades.

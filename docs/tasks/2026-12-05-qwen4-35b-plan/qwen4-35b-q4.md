@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**15 December. Qualify the compact scheduler in the installed CPU closure.**
+The exact candidate supplied all 394 distinct required names and matched
+all 699 exported ordinals. The isolated server help test passed.
+Proceed with a weighted greeting before drawing any speed, memory or code
+comparison.
+[Installed launcher qualification](../../../reports/2026-12-15-qwen4-compact-scheduler-installed-abi.md)
+
 **15 December · lead the six JavaScript settings application checks.**
 The capped CPU reply's implementation passed 6/6 on repeated overrides,
 nested consumers, falsy values, Unicode and deeper settings. Its original

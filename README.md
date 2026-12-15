@@ -1,5 +1,18 @@
 # Local Coding Lab
 
+**15 December. Bonsai capacity and the next Qwen4 check.** The current
+matrix has **2,455 sealed attempts across 1,918 configurations**. Thirteen
+Bonsai CPU resource and timeout cases retain their exact settings with
+coding scores unassigned. Qwen4's isolated compact scheduler now passes
+the installed CPU launcher checks.
+[Matrix](docs/experiment-matrix.md) · [Bonsai 64-token controls](reports/2026-12-15-bonsai-draft-counter-cap64-capacity-stops.md) · [Qwen4 ABI](reports/2026-12-15-qwen4-compact-scheduler-installed-abi.md)
+
+**15 December · Bonsai direct-source control.** The revised 378-token
+coding prompt was dispatched. Windows commit pressure stopped the owned
+CPU server before any response fragment. The original prompt remains
+the baseline for the 64-token draft-counter series.
+[Exact request and stop evidence](reports/2026-12-15-bonsai-direct-source-commit-stop.md)
+
 **14 December, 22:19 IST.** Bolt 74B's vision admission window closed before
 load after 590 checks. The LFM3 Q4 inventory and worker-pool observer verified
 Bolt's receipt and began its own RAM checks. The first sample had 3.76 GiB

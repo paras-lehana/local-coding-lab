@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "status": "qualified-for-reviewed-weighted-comparison",
+  "weighted_requests": 0,
+  "helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "contract": {
+    "named_exports": 699,
+    "imported_names_by_file": {
+      "ggml-cpu-haswell.dll": 71,
+      "ggml-cpu-x64.dll": 71,
+      "llama-server-impl.dll": 4,
+      "mtmd.dll": 208,
+      "llama.dll": 309,
+      "ggml.dll": 9,
+      "llama-common.dll": 46
+    },
+    "distinct_required_names": 394,
+    "missing_imports_by_file": {
+      "ggml-cpu-haswell.dll": [],
+      "ggml-cpu-x64.dll": [],
+      "llama-server-impl.dll": [],
+      "mtmd.dll": [],
+      "llama.dll": [],
+      "ggml.dll": [],
+      "llama-common.dll": []
+    },
+    "all_required_names_present": true,
+    "reference_export_comparison": {
+      "named_exports": 699,
+      "missing_names": [],
+      "added_names": [],
+      "changed_ordinals": [],
+      "same_names_and_ordinals": true
+    }
+  },
+  "runtime_manifest_sha256": "8f2d41ecf6f27355b5068c42577e584e12ec3b9cf940533e122aa79da9a5db61",
+  "stages": {
+    "imports-ggml-cpu-haswell.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "2d47eb9744d2831ae9fc9b84a96c50c8596fdf79f69d692e19aefe46a2294040",
+      "log_sha256": "31154d741a43b72f8ea6b09f1ab5df66b9c1d32c6e339430c5d275cfdf788423"
+    },
+    "imports-ggml-cpu-x64.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "a43acc512436842062ae6f23bbe83665cfb538df39e1f8f4d5ad471652e740e4",
+      "log_sha256": "c52e40001b1e92916ed04da1b791a27eb0618c626cd3fa9e7ce4952e460f8847"
+    },
+    "imports-llama-server-impl.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "48ff0c2cab6714ad46c54eba81002103a711484b727ccaac08b09dde636bfb20",
+      "log_sha256": "28e6adf0d84369d4487b42fb1fc77cb755fb74df3a69713873cb1a23cd5781df"
+    },
+    "imports-mtmd.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "dfe8d9bf058db0d50c29b78ac6225dc9d6884fa685e961911c46f0f4795773af",
+      "log_sha256": "580d46de5d6fc459126c6609c1c6e8337fea08dc96123140adc76188cd840d3b"
+    },
+    "imports-llama.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "d1b978af3412af1ce2e359c00914e6999aaa5ebe3f9f484395c61279ad60819d",
+      "log_sha256": "190d8acc49a56d4ef83cf71ad41e44bca40ec285fb8f996c8bf0d33013748e02"
+    },
+    "imports-ggml.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "8e16da92e56329233b7cea62416cf2ba57bbb6599bbebbdb783bc1ff17415ce6",
+      "log_sha256": "3266c47b0fa582181773796538d2a67e41a226e9ead31218f82c87629d5ea8c8"
+    },
+    "imports-llama-common.dll": {
+      "exit_code": 0,
+      "receipt_sha256": "692dac72eb27d4b9652b3bb5ef403c36ce138f57f9910e2426d9d84dde021b3f",
+      "log_sha256": "790eada063b07c6e116abe18330d583e6668fa56fdb838c0f85ddabbc1359e6a"
+    },
+    "installed-exports": {
+      "exit_code": 0,
+      "receipt_sha256": "ce5f6337dbfeea1f9e94a8dcda82d5dec6bce1590fba28f5128989c93b0332eb",
+      "log_sha256": "acdd309282268ca3abcbe1373c717d0bd581da6d1a2778419ca1dfe06af8b082"
+    },
+    "candidate-exports": {
+      "exit_code": 0,
+      "receipt_sha256": "81fc9051603a16aed63035f997b5284d4f3a1d818e70dbdcd74b42d72b86cf28",
+      "log_sha256": "305568bcf4674ce30d479ccb4ced52ff68d56f740227264b277841973e77f962"
+    },
+    "cpu-help": {
+      "exit_code": 0,
+      "receipt_sha256": "52b7ecde3895cfb7f6f2185d85360520fd40de67ae37cb4f011ba1c62b0bbedc",
+      "log_sha256": "984bb084006dc00039116bb487535e7dbddee356720f8c2f1d21905d613e80be"
+    }
+  }
+}
