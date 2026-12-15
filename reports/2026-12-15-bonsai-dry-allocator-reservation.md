@@ -10,7 +10,9 @@ with weight allocation disabled. The weighted comparison remains open.
 The same 4K target context subsequently passed with a **704 MiB process
 limit and 736 MiB Job limit**. Windows recorded **647.20 MiB** peak Job
 commit. Model, KV and recurrent buffers remained at zero. The CPU-only
-probe reached the context-ready marker and generated no tokens.
+probe reached the context-ready marker and generated no tokens. A later
+paired probe passed the target reservation and then reached the draft's
+1K graph reservation.
 
 | Probe | First failed allocation | Private commit at that point | Result |
 |---|---:|---:|---|
@@ -36,9 +38,13 @@ two samples at **2.344 GiB available RAM** before entry. That accounts
 for the existing 1.50 GiB running floor, the whole Job limit and a
 128 MiB margin. The first observation window closed below admission.
 The next window admitted the 4K target and verified its context. The
-paired dry control has its own 768 MiB process and 800 MiB Job ceiling.
-Its window closed below the **2.406 GiB** entry requirement, before
-launch. The weighted admission limits remain in place.
+paired dry control initially deferred below its **2.406 GiB** entry
+requirement. At its next admission, the 1K draft requested **98.71 MiB**
+with **724.26 MiB** already committed. The resulting **822.97 MiB**
+exceeds both the 768 MiB process and 800 MiB Job ceilings. The next
+dry-only retry allows **864 MiB per process and 896 MiB per Job**. Its
+window closed before two samples at **2.50 GiB** free RAM, so it
+never launched. The weighted admission limits remain in place.
 [Previous dry results and scope](2026-12-15-bonsai-prism-noalloc-loader.md)
 · [Instrumented harness](../experiments/cpu-memory/prism_model_reservation_smoke.cpp)
 

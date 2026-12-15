@@ -3,8 +3,10 @@
 **15 December · size the Bonsai dry graph Job from its denied request.**
 The original 256 MiB process cap rejected a 524.74 MiB graph allocation
 at both context sizes. The 4K target passed after admission to the
-736 MiB diagnostic Job. Keep the Qwen3 weighted reservation and
-original model-entry thresholds.
+736 MiB diagnostic Job. The next paired probe reached the 1K draft and
+requested approximately 823 MiB of total private commit. Its 896 MiB
+retry deferred below the 2.50 GiB entry band. Keep the Qwen3 weighted
+reservation and original model-entry thresholds.
 [Measured request and capacity gates](../../../reports/2026-12-15-bonsai-dry-allocator-reservation.md)
 
 **15 December · advance Bonsai through the Prism loader.**

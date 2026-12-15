@@ -163,5 +163,40 @@
         "job_limit_bytes": 838860800
       }
     }
+  },
+  "paired_dry_attempt_reaching_draft": {
+    "status": "stopped",
+    "marker": null,
+    "allocation_failures": [
+      {
+        "requested_bytes": 103500240,
+        "private_commit_bytes": 759443456
+      },
+      {
+        "requested_bytes": 103500311,
+        "private_commit_bytes": 759443456
+      }
+    ],
+    "process_limit_bytes": 805306368,
+    "job_limit_bytes": 838860800,
+    "entry_ram_bytes": 2583691264,
+    "initial_ram_bytes": 2602110976,
+    "lowest_sample_ram_bytes": 2435592192,
+    "peak_job_commit_bytes": 760688640,
+    "model_buffers_mib": [
+      0.0,
+      0.0
+    ],
+    "exit_code": 3758096385,
+    "job_receipt_sha256": "cd814b28da80ee740bb14764f6cd0e19d3ad57a37b3edb95592a1b9057c5e87f",
+    "log_sha256": "05fb8620d32ef4fa9a632b984989f994ab58fc75f0e0f8db2c0703ade9b382f4",
+    "owned_job_empty": true,
+    "allocator_failure_in_context_tokens": 1024,
+    "earlier_target_context_completed": true
+  },
+  "paired_draft_reservation_followup": {
+    "status": "admission-deferred",
+    "entry_ram_bytes": 2684354560,
+    "job_limit_bytes": 939524096
   }
 }
