@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December. Reduce repeated process checks in benchmark startup.**
+The Windows controller now uses one full WMI scan for initial
+admission. Three live pairs measured 3.361 s before and 1.847 s after
+at the median. The real preflight blocked a held loopback port. The
+native launcher still checks again before starting. The serial
+observer had 2.906 GiB RAM and 5.840 GiB commit available at sample 248,
+with no eligible profile.
+[Measured controller check](../reports/2026-12-16-single-wmi-prelease.md)
+
 **16 December. Qualify Strata Control 0.1.80 without model weights.**
 The pinned Windows package reported the saved 131,072-token context
 from an installed Qwen4 fixture. The real app function selected direct

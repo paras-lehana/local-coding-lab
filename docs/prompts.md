@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue model tests and check safe RAM recovery.**
+[Controller change, live validation and queue](#16-december-2026--single-windows-inventory-and-native-queue)
+
 **16 December. Continue native admission and check the Strata loader.**
 [Pinned release fixture results and queue state](#16-december-2026--strata-loader-confirmation-and-native-admission)
 
@@ -10173,4 +10176,55 @@ What's done
 
 Suggested next steps
 - Continue the native queue when enough memory is available. Verify the actual Strata engine before comparing model answers.
+```
+
+
+## 16 December 2026 · Single Windows inventory and native queue
+
+Continue the run plan autonomously, check whether lab memory can safely
+be reclaimed, and keep the remaining model and tuning cases queued.
+
+### A. Business summary
+
+The benchmark preflight is quicker. The latest observed queue sample
+had 2.906 GiB of available RAM and 5.840 GiB of available commit. No idle
+lab model was available to unload. The six planned native cases remain
+in the serial queue.
+
+### B. Technical summary
+
+The shared controller uses the one existing broad WMI check. The
+launcher also checks for a running engine before creating the native
+child. Median live preflight fell from 3.361 to 1.847 seconds over three
+paired observations. The occupied-loopback-port control blocked, and
+the regression tests check WMI failure and the single subprocess call.
+[Results](../reports/2026-12-16-single-wmi-prelease.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safely reclaimable RAM | Done for current lab processes. Zero loaded Ollama models or other recognized engines. |
+| Continue all model and settings combinations | In progress. The shared controller improved while the live serial queue kept sampling. |
+| Move to the next case autonomously | The running queue keeps Qwen4 and LFM3 ahead of the four compact cases. |
+
+### D. Additional finding
+
+The preflight avoids launching one helper. Both previous helpers were
+sequential, so the earlier helper footprint is a transient cost.
+
+### E. Pending
+
+The observed RAM and commit were below the current admission levels.
+The expanded model checklists and ranked coding comparisons remain open.
+
+### F. Next decision
+
+Use the broad WMI result for controller admission. Keep the in-process
+probe observational until it covers access-denied process identity.
+
+### G. Manager Copy Block
+
+```text
+The Windows benchmark preflight fell from 3.361 to 1.847 seconds in three paired observations. There was no idle model to unload. The queue remains active and will take the next eligible case.
 ```

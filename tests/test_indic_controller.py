@@ -137,7 +137,6 @@ class IndicControllerTests(unittest.TestCase):
     def test_inventory_rejects_existing_engine_without_unloading(self) -> None:
         """No network call or process termination when a peer owns inference."""
         with tempfile.TemporaryDirectory() as directory, \
-                patch.object(controller.lab, "check_single_server"), \
                 patch.object(controller, "engine_inventory", return_value={
                     "engines": [{"pid": 42}], "ollama_process_count": 0}), \
                 patch.object(controller.trial, "request_json") as request, \
@@ -147,12 +146,42 @@ class IndicControllerTests(unittest.TestCase):
             request.assert_not_called()
             launch.assert_not_called()
 
+    def test_clean_admission_queries_wmi_once(self) -> None:
+        """Keep the process, Ollama and port checks on the normal entry path."""
+        inventory = {"engines": [], "ollama_process_count": 1}
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(controller.subprocess, "run") as run, \
+                patch.object(controller.trial, "request_json",
+                             return_value={"models": []}) as request, \
+                patch.object(controller.socket, "socket") as socket_type:
+            run.return_value = subprocess.CompletedProcess(
+                [], 0, stdout=json.dumps(inventory).encode("utf-8"),
+                stderr=b"")
+            self.assertEqual(controller.ensure_no_engines(Path(directory)),
+                             inventory)
+            run.assert_called_once()
+            request.assert_called_once_with(
+                "http://127.0.0.1:11434", "/api/ps", timeout=5)
+            probe = socket_type.return_value.__enter__.return_value
+            probe.bind.assert_called_once_with(("127.0.0.1", controller.PORT))
+
+    def test_wmi_failure_prevents_admission(self) -> None:
+        """Unavailable native inventory cannot fall through to the port check."""
+        with tempfile.TemporaryDirectory() as directory, \
+                patch.object(controller.subprocess, "run") as run, \
+                patch.object(controller.trial, "request_json") as request:
+            run.return_value = subprocess.CompletedProcess(
+                [], 1, stdout=b"", stderr=b"fixture inventory unavailable")
+            with self.assertRaisesRegex(RuntimeError, "inventory exited"):
+                controller.ensure_no_engines(Path(directory))
+            run.assert_called_once()
+            request.assert_not_called()
+
     def test_ollama_absent_differs_from_inventory_unknown(self) -> None:
         """A running daemon with unreadable inventory must fail closed."""
         refused = urllib.error.URLError(
             OSError(errno.ECONNREFUSED, "fixture refused"))
         with tempfile.TemporaryDirectory() as directory, \
-                patch.object(controller.lab, "check_single_server"), \
                 patch.object(controller, "engine_inventory", return_value={
                     "engines": [], "ollama_process_count": 1}), \
                 patch.object(controller.trial, "request_json",
@@ -163,7 +192,6 @@ class IndicControllerTests(unittest.TestCase):
     def test_ollama_loaded_model_rejected(self) -> None:
         """An empty supported-native process list is insufficient admission."""
         with tempfile.TemporaryDirectory() as directory, \
-                patch.object(controller.lab, "check_single_server"), \
                 patch.object(controller, "engine_inventory", return_value={
                     "engines": [], "ollama_process_count": 1}), \
                 patch.object(controller.trial, "request_json", return_value={

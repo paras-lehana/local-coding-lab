@@ -185,7 +185,9 @@ $ollama=@($rows | Where-Object { $_.Name -eq 'ollama.exe' })
 
 def ensure_no_engines(output: Path) -> dict:
     """Reject active engines or unknown Ollama state; never unload anything."""
-    lab.check_single_server()
+    # This WMI inventory covers the native names checked by the launcher
+    # and also recognizes other engines. The launcher scans again before
+    # starting its native child.
     inventory = engine_inventory()
     save_json(output / "engine-inventory.json", inventory)
     if inventory["engines"]:

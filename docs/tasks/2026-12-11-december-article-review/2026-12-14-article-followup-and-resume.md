@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify the leaner Windows controller preflight.**
+There is now one broad WMI query before the launcher, with the
+launcher's own final check still in place. Three paired measurements
+cut the median from 3.361 s to 1.847 s, and an occupied loopback port
+was blocked in the live check. The separate serial observer was still
+sampling, with no new model response. Keep Qwen4, LFM3 and the four
+compact Qwen3.5 cases in their existing order.
+[Exact preflight evidence](../../../reports/2026-12-16-single-wmi-prelease.md)
+
 **16 December. Verify Strata's load and update decisions with the
 published Windows Control package.** Control 0.1.80 exposed the saved
 131,072-token Qwen4 context, letting the app choose direct load for the
