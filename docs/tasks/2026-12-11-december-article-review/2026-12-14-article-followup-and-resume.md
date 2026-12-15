@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · advance the Qwen3 reasoning comparison after no-load closes.**
+Bolt's canvas and the matched Q4 windows expired. The borrowed Q8 pair
+returned the Bolt reservation without starting a model. The actual Qwen3
+template rendered thinking-on, high and xhigh identically. The lightweight
+standalone observer will run the 384-token and unrestricted Q8 cases
+when headroom allows. The Bolt and Q4 native outcomes remain open.
+[Verified terminal and reasoning inputs](../../../reports/2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
 **15 December · verify Bolt's full learned head against BF16.**
 The installed Q8_0 output differed by at most 0.53% relative L2 on three
 merged-feature examples. Dario and AtomicChat have identical full Q8_0

@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · compare Qwen3's actual effort inputs.**
+Verified the native render and tokenizer, exercised both intended budget
+payloads on authored collector controls, and checked the no-load terminals.
+Moved the exact Q8 reasoning comparison to a standalone observer.
+[Qwen3 reasoning evidence](../reports/2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
 **15 December · test a second projector precision within current RAM.**
 While the full encoder waits, streamed the exact BF16 reference tensors
 through GGML and compared the complete learned output head with Q8_0.

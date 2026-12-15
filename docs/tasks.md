@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · verify Qwen3 reasoning controls and close expired windows.**
+The native template produced 337 input tokens for thinking-on, high and
+xhigh and reproduced 341 for the off response. The borrowed Q8, Bolt and
+Q4 windows closed with zero new requests. A lightweight standalone
+observer is running for the exact 384-token and unrestricted Q8 cases.
+[Comparisons and terminal receipts](../reports/2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
 **15 December · run the complete learned Bolt projector head.**
 Streamed NVIDIA's BF16/F32 norm and both matrices against the installed
 Q8_0 head. All three feature vectors retained the 16 highest-magnitude

@@ -1,5 +1,9 @@
 # Qwen3 0.6B Q8_0 on event reconciliation
 
+The matched thinking-on preflight produced the same native input for
+plain thinking, high and xhigh. The standalone 384-token and unrestricted
+reasoning cases now wait for admission. [Reasoning controls](2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
 **15 December 2026.** Qwen3 0.6B Q8_0 returned a syntactically valid Python function in **23.984 seconds**. Its extracted implementation passed **1 of 12** behavior groups. Empty input passed and eleven groups raised errors. The answer used a Markdown fence where the caller requested bare source. [Frozen checks and input contract](../benchmarks/checks/event-reconciliation-v1/README.md) · [Exact hashes and WASI grades](2026-12-15-qwen3-q8-event-result.json)
 
 | Setup or metric | Observed result |

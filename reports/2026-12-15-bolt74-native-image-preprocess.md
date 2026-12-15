@@ -12,6 +12,10 @@ The probe loaded GGUF metadata, including the native patch size, merge factor an
 
 All four final build and execution Jobs closed successfully. The native resize Job took **0.297 seconds**, including Job cleanup, and reached **45.20 MiB** of peak commit across the six cases. Actual image embeddings, the full 74B answer and the vision quality grades remain open. The canvas encoder needs **4.6 GiB available RAM and 12 GiB available commit** before it starts. A standalone Qwen3 Q4 event trial is queued after that encoder closes. [Standalone Q4 profile](2026-12-15-qwen3-q4-event-ready.md)
 
+The later full canvas encoder window recorded **1,346 samples**, peaked
+at **4.57 GiB available RAM**, and ended before creating a native process.
+[Serial closeout](2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
 ## Safe RAM check
 
 One working-set trim on the verified, sleeping Qwen3 Q4 controller reduced
