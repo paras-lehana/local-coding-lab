@@ -42,6 +42,11 @@ The pinned Prism stock library passed the same arithmetic probe used by the
 Qwen4 experiment after matching the probe's 22 required signatures. Both
 scheduler sources passed MSVC `/Zs`. [Prism arithmetic and syntax evidence](../../reports/2026-12-15-bonsai-prism-stock-arithmetic.md)
 
+The linked candidate now matches both archived graph-capacity predictions.
+Build the two GGML variants as subdirectories of small CMake parent
+projects and link `ggml-base` after compiling each object serially.
+[Matched build and measured arena savings](../../reports/2026-12-15-bonsai-prism-compact-scheduler-built.md)
+
 Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)
 against the pinned ba8becbe83fc7026ead9775f9f9696b576f64417 headers on
 Windows. Use a closure containing only the matching ggml-base, ggml,

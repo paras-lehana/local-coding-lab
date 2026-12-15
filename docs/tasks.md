@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · build and run the Prism CPU scheduler experiment.** The
+matched libraries passed export and arithmetic checks. Measured 622 MiB
+less arena allocation across the target and draft graph capacities.
+Started the candidate's dry-model observer behind stock.
+[Build, graphs and arena results](../reports/2026-12-15-bonsai-prism-compact-scheduler-built.md)
+
 **15 December · prove Prism stock scheduler arithmetic.** Verified 22
 signatures and ran the existing probe across both stock switch settings.
 All 16 graphs passed. Checked both scheduler source files with MSVC `/Zs`.

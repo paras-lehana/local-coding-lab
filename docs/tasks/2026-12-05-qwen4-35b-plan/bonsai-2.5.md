@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · build the patched scheduler and measure both arenas.**
+Both DLLs passed the ABI comparison and all 24 graphs passed. The linked
+candidate allocated 1,230,496 bytes and 281,040 bytes at the archived graph
+capacities. The dry model pair is queued behind stock and Qwen3.
+[Matched build and actual arena measurements](../../../reports/2026-12-15-bonsai-prism-compact-scheduler-built.md)
+
 **15 December · exercise the stock scheduler.** Both flag settings passed
 all eight F32 arithmetic and graph-reset schedules on the stock DLL. MSVC
 accepted both scheduler sources in syntax-only mode. The linked candidate

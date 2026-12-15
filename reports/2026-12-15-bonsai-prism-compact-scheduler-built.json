@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-15",
+  "prism_source_revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "current_runtime_replaced": false,
+  "build": {
+    "build_configuration": "Release",
+    "compiler": "MSVC x64 14.50.35717",
+    "settings": {"BUILD_SHARED_LIBS": "ON", "GGML_BACKEND_DL": "ON", "GGML_CPU": "OFF", "GGML_CUDA": "OFF", "GGML_RPC": "OFF", "GGML_OPENMP": "OFF"},
+    "build_mode": "single Ninja object per owned stage, followed by an audited link-only plan",
+    "objects_per_variant": 9,
+    "successful_closed_jobs": 28,
+    "maximum_stage_peak_commit_bytes": 203005952,
+    "stock_dll_sha256": "8d547dea5891b26e88e1d94395f2a3ed6d193abfaec26a1058a729837490b129",
+    "candidate_dll_sha256": "0557de73f7cfd54217e6b45d07cdf69d75934d3629f80f9dabc55fd36cf204c6",
+    "same_normal_imports": 13,
+    "same_delay_imports": 0,
+    "matching_export_names_and_ordinals": 712,
+    "release_imported_names_satisfied": 352,
+    "receipt_sha256": "ef1d6f226e31bc7ad310ac869e9e66b5e6137c6aecda02b016bde16c4f5c26d7"
+  },
+  "native_arithmetic": {
+    "stock_graphs_passed": 8,
+    "candidate_flag_disabled_graphs_passed": 8,
+    "candidate_flag_enabled_graphs_passed": 8,
+    "candidate_single_copy_probe_arena_bytes": 5312,
+    "all_graph_jobs_closed": true,
+    "receipt_sha256": "0c1ad340356ad219a33b11a36ea193e755c70cf9a3296e90510e208574f65b32"
+  },
+  "native_constructor_reservations": {
+    "batches": [
+      {"graph_nodes": 27232, "archived_stock_request_bytes": 550227616, "candidate_request_bytes": 1230496},
+      {"graph_nodes": 5120, "archived_stock_request_bytes": 103500240, "candidate_request_bytes": 281040}
+    ],
+    "reduction_bytes": 652216320,
+    "peak_job_commit_bytes": 13844480,
+    "log_sha256": "6bf3da369c2a1bc5b8664e6f46bbcf2f5fb1ee37c64d8c3acfb2d69e3bf19181",
+    "job_receipt_sha256": "84ad2c8253c4c28a48454c9633b80b5650673ba5464b7fd51807435dc01e5099",
+    "owned_job_closed": true
+  },
+  "candidate_dry_observer": {
+    "status_at_recording": "live-waiting-for-stock",
+    "entry_ram_bytes": 2684354560,
+    "commit_floor_bytes": 8589934592,
+    "job_limit_bytes": 939524096,
+    "watch_receipt_sha256": "6ca21fdc679d8d675073588dcd83bd9b3c341d8c46b2f7b6101f45e8a3d644d0"
+  },
+  "native_generation_requests": 0
+}

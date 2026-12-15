@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · run the linked Prism scheduler.** Both CPU DLLs were built
+in separate compiler stages. They share the same 712 exported names and
+ordinals, and the three arithmetic arms passed 24/24. Both large dry
+scheduler allocations matched the formula. The candidate model probe is
+waiting behind the stock comparison and weighted Qwen3.
+[Native candidate results](../../../reports/2026-12-15-bonsai-prism-compact-scheduler-built.md)
+
 **15 December · run the Prism stock arithmetic baseline.** The existing
 Qwen4 witness matched 22 Prism C declarations and passed all 16 graphs
 across the two stock flag settings. The candidate source passed MSVC

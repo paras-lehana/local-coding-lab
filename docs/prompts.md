@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December · measure the linked Bonsai scheduler.** Configure each GGML
+tree under a CMake parent project, compile one object per Job and verify
+stock and candidate exports. Repeat the small arithmetic graphs and
+allocate the two archived capacities. [Results and dry-run handoff](../reports/2026-12-15-bonsai-prism-compact-scheduler-built.md)
+
 **15 December · establish the runnable Prism stock reference.** Verify every
 probe import and the ABI-sensitive inputs before reusing its executable.
 Run both stock switch settings and syntax-check the two scheduler sources
