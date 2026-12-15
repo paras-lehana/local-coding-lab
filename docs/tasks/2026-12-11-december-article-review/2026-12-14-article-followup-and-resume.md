@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · measure the Qwen4 dry scheduler's entry cost.**
+The 16K 32/32 CPU probe reached graph reservation and requested 556.14 MiB
+for the scheduler with zero weight allocation. That fits the stock source
+formula and explains the 224 MiB diagnostic-cap denial. A sized 800 MiB Job
+deferred below 2.406 GiB available RAM. A fresh bounded observer now watches
+for the matched dry window and yields to the weighted Qwen3 reasoning run.
+[Allocation and resume criteria](../../../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
+
 **15 December · separate Qwen4 source order from batch geometry.**
 The compiled selector reproduced two archived restores. On the new
 late-edit inputs, 32/32 could select only 13 tokens. The 256/256 replay

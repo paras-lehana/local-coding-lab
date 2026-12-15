@@ -1,5 +1,11 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**15 December · distinguish Qwen4 scheduler and compute allocation.**
+The live dry probe requested 556.14 MiB for scheduler metadata after loading
+the model descriptors. The prior weighted run reports 14.47 MiB for its
+compute buffer. The 256/256 workspace check retains a separate admission.
+[Measured allocation and current gate](../../../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
+
 **15 December · check whether the server can restore the late-edit prefix.**
 The pinned llama.cpp selector chose 13 tokens at 32/32 and left 256 fresh
 tokens at 256/256 across the three late layouts. This adds a matched batch

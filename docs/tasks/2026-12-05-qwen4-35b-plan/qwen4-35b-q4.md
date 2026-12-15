@@ -349,6 +349,12 @@ checkpoints at 32/32 and selected 13 tokens. Use the original 32/32
 checkpoint pair and a separate matched 256/256 source-placement run.
 [Replay results and admission order](../../../reports/2026-12-15-qwen4-checkpoint-source-placement-replay.md)
 
+**15 December · trace the CPU workspace diagnostic.** The stock Qwen4
+16K 32/32 scheduler requested 556.14 MiB in the no-weight context
+test. The larger diagnostic Job needs 2.406 GiB available RAM. Continue
+with the same probe for the 32/32 and 256/256 workspace comparison.
+[The allocation trace and pending comparison](../../../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
+
 **13 December · regrade three occupied CPU context rungs.** The 4,066,
 6,144 and 12,267-token runs passed all four fixture cases each. The
 12,267-token cold turn took 1,160.89 s on the wire and the edit took

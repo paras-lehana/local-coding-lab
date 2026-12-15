@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · measure the Qwen4 batch probe's scheduler request.**
+Verified the model's split headers and CPU-only probe. The 16K 32/32
+context attempted a 556.14 MiB scheduler allocation under the smaller
+diagnostic Job. The larger Job deferred below its memory gate.
+[Requested bytes and paired follow-up](../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
+
 **15 December · verify how Qwen4's batch size changes checkpoint eligibility.**
 Compiled the pinned selection function and reproduced two archived
 restore counts. The 63 new replay conditions show why a late-changing

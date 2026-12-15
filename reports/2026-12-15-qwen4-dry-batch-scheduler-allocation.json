@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-15",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "scope": "CPU-only zero-weight graph reservation and admission",
+  "native_generation_requests": 0,
+  "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+  "source_sha256": {
+    "src/llama-context.cpp": "c6bf7690ff9e991743388c6812b14b8f3f889fec82c39c91e60855313af08c56",
+    "ggml/src/ggml-backend.cpp": "c158479655cc2d45fa98abcef77114c369955e1425a03463fec6d673ded172a0",
+    "ggml/src/ggml.c": "f3d767cfef2d77d1a0a9805fcf016cb0e67b16be6042876abb3fa2eadd3dcf19",
+    "ggml/include/ggml.h": "b9d78326a718c78caadb2d64663026853f3995587bbce6faf1a35baf1057cbc1",
+    "ggml/src/ggml-impl.h": "dd1a14239cc07eadf5b32af66fc1c294831033d42507a80c5aae18279e39f51b"
+  },
+  "exact_observed_and_reconstructed_scheduler_request": {
+    "graph_node_capacity": 28864,
+    "maximum_inputs_per_split": 30,
+    "tensor_descriptor_bytes": 336,
+    "graph_struct_bytes": 96,
+    "object_overhead_bytes": 32,
+    "hash_slots": 65537,
+    "graph_overhead_bytes": 1256608,
+    "native_request_bytes": 583154848,
+    "reconstructed_request_bytes": 583154848,
+    "allocation_with_largest_current_plus_request_bytes": 755383527
+  },
+  "receipt_sha256": {
+    "initial_compile_observation": "040fa230108150ee1c96706241cc5d3c24858ae923354df088fd2992b4f16c4d",
+    "first_native_probe": "c241d928bfde26718006d030645475c08b4bc89a1f3e950283685060e3e2c3a7",
+    "instrumented_baseline": "5d395b9e199c69cbf33eab9a47a46369f8fa526ea74f29919f7e77c53e9b1e84",
+    "right_sized_admission": "19092ccd0a21062ab63df75d39898d3f59231142398877e4d6005059b73496f6",
+    "smaller_256_admission": "9cd8f9891d8634a633dbbbfba268a9eed81d395613553b95d4813b29c99d5a93"
+  },
+  "initial_compile_observation": {
+    "compile": {
+      "entry_ram_bytes": 1845493760,
+      "peak_admission_ram_bytes": 1811025920,
+      "process_limit_bytes": 83886080,
+      "job_limit_bytes": 100663296,
+      "status": "admission-deferred",
+      "started": false
+    }
+  },
+  "first_native_probe": [
+    {
+      "slot_tokens": 16384,
+      "batch": 32,
+      "ubatch": 32,
+      "entry_ram_bytes": 2013265920,
+      "peak_admission_ram_bytes": 2363785216,
+      "process_limit_bytes": 234881024,
+      "job_limit_bytes": 268435456,
+      "status": "stopped",
+      "started": true,
+      "initial_ram_bytes": 2363785216,
+      "owned_job_empty": true,
+      "exit_code": 3758096385,
+      "peak_job_commit_bytes": 173223936,
+      "observer_stop_reason": null,
+      "job_receipt_sha256": "a656f9aa1c21ee1d5dc4e11818aa9d543e62237458e5e69800f6b8362ec539e8",
+      "native_log_sha256": "2c601b4e53e11148473936c225038c5953a69eb262202372ee2bfe0fa8231c9a"
+    }
+  ],
+  "instrumented_build": {
+    "compile": {
+      "entry_ram_bytes": 1845493760,
+      "peak_admission_ram_bytes": 2223099904,
+      "process_limit_bytes": 83886080,
+      "job_limit_bytes": 100663296,
+      "status": "accepted",
+      "started": true,
+      "initial_ram_bytes": 2223099904,
+      "owned_job_empty": true,
+      "exit_code": 0,
+      "peak_job_commit_bytes": 36929536,
+      "observer_stop_reason": null,
+      "job_receipt_sha256": "962669a16c9befcd8cb1941313c2f0b649932cd507f2790442f9241f40a9bddc",
+      "native_log_sha256": "25d4f66c7c01d5b35c220cb97ffdd1608405f4ab45160497e6cc7ea3079676cf"
+    },
+    "link": {
+      "entry_ram_bytes": 1811939328,
+      "peak_admission_ram_bytes": 2217545728,
+      "process_limit_bytes": 50331648,
+      "job_limit_bytes": 67108864,
+      "status": "accepted",
+      "started": true,
+      "initial_ram_bytes": 2217545728,
+      "owned_job_empty": true,
+      "exit_code": 0,
+      "peak_job_commit_bytes": 11436032,
+      "observer_stop_reason": null,
+      "job_receipt_sha256": "1f44bc1802027ef1b0089020a889dc40e0c4cb1cf9d8e19be06e967e6664a0bd",
+      "native_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "sized_pair": {
+    "date": "2026-12-15",
+    "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "native_generation_requests": 0,
+    "weighted_memory_thresholds_unchanged": true,
+    "allocated_weight_buffers": false,
+    "source_probe_sha256": "11e33691cfd3feece7da7d1db6f79ff09cc776c180afc3daeccdb4bbab2ceb50",
+    "original_probe_receipt_sha256": "5d395b9e199c69cbf33eab9a47a46369f8fa526ea74f29919f7e77c53e9b1e84",
+    "descriptor_pins": {
+      "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf": {
+        "length": 10948032,
+        "header_sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+        "verified_header_bytes": 10948032
+      },
+      "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf": {
+        "length": 27989660224,
+        "header_sha256": "8997b125ab7eebbbb664f99274176314c90dca06279f2e851c4c6a39edb38eb4",
+        "verified_header_bytes": 8768
+      },
+      "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf": {
+        "length": 4897230240,
+        "header_sha256": "728d32bd36b902bee3faf72e39c0a6eedaa6566372dd6336dde6015ed840395b",
+        "verified_header_bytes": 48032
+      }
+    },
+    "cpu_dll_sha256": {
+      "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+      "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+      "ggml-cpu-haswell.dll": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "llama.dll": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16"
+    },
+    "largest_observed_projected_private_bytes": 755383527,
+    "cases": [
+      {
+        "slot_tokens": 16384,
+        "batch": 32,
+        "ubatch": 32,
+        "entry_ram_bytes": 2013265920,
+        "peak_admission_ram_bytes": 2227507200,
+        "process_limit_bytes": 234881024,
+        "job_limit_bytes": 268435456,
+        "status": "stopped",
+        "started": true,
+        "initial_ram_bytes": 2227507200,
+        "owned_job_empty": true,
+        "exit_code": 3221226505,
+        "peak_job_commit_bytes": 173408256,
+        "observer_stop_reason": null,
+        "job_receipt_sha256": "8b13a04ea735d826fad33fa79a06dcb0d092963fd2abf7dd11b75bd4630d81bd",
+        "native_log_sha256": "9dd9862ea65913ae9ae20e2e3174a7de93f2243dcc303654d195aefbe85c159e",
+        "scheduler_nodes": 28864,
+        "model_buffers_mib": [
+          0.0,
+          0.0
+        ],
+        "alloc_failures": [
+          {
+            "requested_bytes": 583154848,
+            "private_commit_bytes": 172163072
+          },
+          {
+            "requested_bytes": 583154919,
+            "private_commit_bytes": 172228608
+          }
+        ],
+        "allocator_assert": true
+      },
+      {
+        "slot_tokens": 16384,
+        "batch": 256,
+        "ubatch": 256,
+        "entry_ram_bytes": 2013265920,
+        "peak_admission_ram_bytes": 1982746624,
+        "process_limit_bytes": 234881024,
+        "job_limit_bytes": 268435456,
+        "status": "admission-deferred",
+        "started": false
+      },
+      {
+        "slot_tokens": 16384,
+        "batch": 32,
+        "ubatch": 32,
+        "entry_ram_bytes": 2583691264,
+        "peak_admission_ram_bytes": 1769013248,
+        "process_limit_bytes": 805306368,
+        "job_limit_bytes": 838860800,
+        "status": "admission-deferred",
+        "started": false
+      }
+    ]
+  },
+  "smaller_256_observation": {
+    "source_probe_sha256": "11e33691cfd3feece7da7d1db6f79ff09cc776c180afc3daeccdb4bbab2ceb50",
+    "compile_or_weighted_launch_started": false,
+    "arms": [
+      {
+        "slot_tokens": 16384,
+        "batch": 256,
+        "ubatch": 256,
+        "entry_ram_bytes": 1962934272,
+        "peak_admission_ram_bytes": 1908531200,
+        "process_limit_bytes": 201326592,
+        "job_limit_bytes": 218103808,
+        "status": "admission-deferred",
+        "started": false
+      }
+    ],
+    "native_generation_requests": 0
+  },
+  "followup_observer": {
+    "watch_record_sha256": "0ed4a8d45f2620839b9baea32d3ccd4931e1c007cd4375dfe3f47af13e276c72",
+    "observer_sha256": "4db78949a6a9b1c37d114c7e286cf8314a428ec8669156a1bdb0d76eb37d2faa",
+    "status_at_recording": "live-waiting",
+    "entry_ram_bytes": 2583691264,
+    "queued_batches": [
+      32,
+      256
+    ],
+    "wait_seconds_per_arm": 900
+  }
+}

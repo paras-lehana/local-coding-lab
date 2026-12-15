@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · prepare a matched Qwen4 batch workspace measurement.**
+Ran the exact CPU runtime with weight allocation disabled. Confirmed the
+failure size directly and reconstructed it from the pinned scheduler
+allocation. Preserved the smaller diagnostic and sized its follow-up from
+measured private commit. [Allocation receipt](../reports/2026-12-15-qwen4-dry-batch-scheduler-allocation.md)
+
 **15 December · verify checkpoint eligibility before scheduling bigger Qwen4 runs.**
 Checked the pinned backend's cold boundaries against an archived native
 trace. Compiled and executed its selection function against 65 cases.
