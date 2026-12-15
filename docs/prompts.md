@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Run the first weighted Bonsai CPU control.** Preserve
+physical RAM and commit floors and leave owner applications open. Compare
+the shipped loader with the isolated Prism no-prefetch port. Then toggle
+only slot checkpoints after the new snapshot allocation appeared.
+[Settings, latency and remaining MTP trials](../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)
+
 **15 December · follow the original Qwen3 reasoning Job to closure.**
 Keep the partial 384-token case unscored. Use the exact clean Job receipt
 to enable a new Bonsai dry run with the existing limits.

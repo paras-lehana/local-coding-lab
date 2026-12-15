@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**15 December. Bonsai CPU hosting.** The 5.994 GB ternary file answered
+under current apps-open limits with initial prefetch and slot checkpoints
+disabled. The exact short reply took 17.19 s after startup. The result
+adds a hosting profile. The earlier source-grounding ranks still apply.
+[Measured CPU settings](../../../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)
+
 **15 December update.** All eleven articles have decisions below. The
 current matrix has **58 trained checkpoints with native replies**, **2,442
 sealed attempts** and **1,905 configurations**. This includes 37 archived

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December. Bonsai CPU loading and slot state.** The stock loader
+stopped at 1.57 GiB of free physical RAM. The modified loader reached
+readiness, then the default checkpoint run reached the commit floor.
+The CPU control with checkpoints off returned exact `READY`.
+[Three native arms](../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)
+
 **15 December · run the 1 GiB Qwen3 reasoning pair.** Both native
 requests reached their output limit. The 384-token cap yielded partial
 Python, while unrestricted thinking used the reply for reasoning.

@@ -105,3 +105,19 @@ is not production. Only the build, a static import/export check and the
 `--version`/`--help` output were checked. No model has been loaded and the
 small-model output-equivalence controls have not been run yet. Record:
 [reports/2026-11-03-b12069-noprefetch-build.json](../../reports/2026-11-03-b12069-noprefetch-build.json).
+
+## Prism b12303 port for Bonsai 2.5
+
+Apply `loader-prism-b12303.patch` with `git apply --unidiff-zero` to exact
+Prism commit `ba8becbe83fc7026ead9775f9f9696b576f64417`. Build the CPU-only
+`llama` target with the recipe above, `LLAMA_BUILD_NUMBER=12303` and
+`LLAMA_BUILD_COMMIT=ba8becb`. Build with one Ninja worker if host memory is
+tight. Compare the new DLL's export names and ordinals and confirm each
+importing binary's required symbols before staging the server in a new
+directory.
+
+Use `LLAMA_LAB_NO_MMAP_PREFETCH=1` for the isolated runtime. The weighted
+test used one CPU slot and then tried `--ctx-checkpoints 0` separately
+after Prism allocated a 149.626 MiB snapshot during the greeting. With
+both settings, the model returned the exact test reply. CPU KV stayed in
+f16. [Weighted comparison and hashes](../../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)

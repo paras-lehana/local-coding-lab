@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December. Weighted Bonsai CPU greeting.** The initial mmap load
+hit the RAM guard. The isolated no-prefetch loader reached readiness.
+With slot snapshots off, the weighted CPU profile returned exact
+`READY` at 0.41 decode tok/s. Drafting and file-grounded CPU cases remain open.
+[Weighted comparison](../../../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)
+
 **15 December · initialize both Bonsai dry contexts with the patch.**
 The 4K target and 1K external draft built on the CPU with zero allocated
 weight and KV storage. The successful stock Job peaked at 825.63 MiB

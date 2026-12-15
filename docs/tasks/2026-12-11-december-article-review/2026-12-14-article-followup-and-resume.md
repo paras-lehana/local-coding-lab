@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**15 December. Weighted Bonsai CPU greeting.** The initial mmap load
+hit the RAM guard. The isolated no-prefetch loader reached readiness.
+With slot snapshots off, the weighted CPU profile returned exact
+`READY` at 0.41 decode tok/s. Drafting and file-grounded CPU cases remain open.
+[Weighted comparison](../../../reports/2026-12-15-bonsai-prism-weighted-loader-controls.md)
+
 **15 December · run the Qwen3 pair at the smaller resident cap.** Both
 requests reached the 1,024-token limit. The capped request produced an
 incomplete implementation, and unrestricted thinking showed no final
