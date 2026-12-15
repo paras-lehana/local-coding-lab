@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**16 December. Add the two compact citation-format Jobs.**
+There are **2,497 sealed attempts across 1,956 configurations**. Both
+five-request Jobs are retained. The nested schema made every required
+citation key appear and improved exact mappings from 4/6 to 5/6. The
+older 12K rows flag their verified 1,024-token wire cap alongside the
+original sealed setting.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-1k-nested-citations-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-1k-nested-citations-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-1k-nested-citations-canonical-adoption.json)
+· [Measured comparison](../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Seal all four Qwen3 Q8 occupied-12K requests.**
 The ledger has **2,487 sealed attempts across 1,946 configurations**.
 The cold, repeat and changed-rule answers had all seven facts and four

@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-16",
+  "schema": "qwen3-q8-citation-format-native-v1",
+  "model": "Qwen3 0.6B Q8_0",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen3-0.6B-Q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen3-0.6b-q8-cpu-subset2k-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "deepseek",
+    "--predict",
+    "64",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "profile_sha256": "262e9524248b61547c04278a7a369eca214d8fe8604c721087dee4e51a34eadc",
+  "runtime_server_sha256": "342205d726c0d897c6f8f968f3ef10dabf430b14e674c6418287b59ac7feec3d",
+  "controller_sha256": "4813a3836bb8448664c399572bd9041e8115c4743de49c5318898a5bae3f4c10",
+  "packet_sha256": "fe586e03c5ebf75be16abab64469bb64c7574448ec60a595cc8abbd1d72d5b56",
+  "plan_sha256": "a4eb413f476d3bcd0036606ce707abf78c1f0c0c474a0daf3fa59daa58626f00",
+  "configured_context_tokens": 2048,
+  "admission": {
+    "time": 1797376570.2968829,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 4.688697814941406,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 5.1492156982421875,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6607.0,
+    "gpu_c": 31.56,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "slots": 1,
+  "ready_seconds": 4.694361799978651,
+  "case_order": [
+    "omitted-history",
+    "cold",
+    "shape",
+    "paths",
+    "middle-edit"
+  ],
+  "cases": {
+    "omitted-history": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "input_tokens": 57,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 57,
+        "total_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 301.283,
+        "prompt_per_token_ms": 5.285666666666667,
+        "prompt_per_second": 189.19089361165416,
+        "predicted_n": 2,
+        "predicted_ms": 45.259,
+        "predicted_per_token_ms": 45.259,
+        "predicted_per_second": 22.09505291765174
+      },
+      "wire_timing": {
+        "wall_seconds": 0.4022623000200838,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.35537269996711984,
+        "first_content_seconds": 0.35559759999159724,
+        "error": null
+      },
+      "case_deadline_seconds": 15,
+      "request_sha256": "3c2bead9eb22210332b3d48842421cf9151fd85ff629b18522aa300efde7e611",
+      "response_sha256": "547cc78704f1c11e24900e708c06e3a28ee3616aec875d42888147cd89523659",
+      "stream_sha256": "7231ce68f9f43b688965dc88f600ef1a2853d26ddd50b4acef51baf33487debf",
+      "collector_error": null,
+      "actual_citations": null,
+      "grade": {
+        "omission_exact": true
+      },
+      "terminal_stream_verified": true,
+      "cache_prompt": false,
+      "max_tokens": 384,
+      "visible_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1",
+      "request_format_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "own_token_ids_sha256": "d6bc8ff1d3656f72d6e43bf330895226ebb9f63671789fc3282603db1a2a3cdb"
+    },
+    "cold": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "input_tokens": 1111,
+      "usage": {
+        "completion_tokens": 132,
+        "prompt_tokens": 1111,
+        "total_tokens": 1243,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1111,
+        "prompt_ms": 11793.66,
+        "prompt_per_token_ms": 10.615355535553554,
+        "prompt_per_second": 94.20315661126402,
+        "predicted_n": 132,
+        "predicted_ms": 7756.794,
+        "predicted_per_token_ms": 59.212167938931294,
+        "predicted_per_second": 16.88842065420327
+      },
+      "wire_timing": {
+        "wall_seconds": 19.598710200050846,
+        "finish_reason": "stop",
+        "first_event_seconds": 11.841086000029463,
+        "first_content_seconds": 11.841311500000302,
+        "error": null
+      },
+      "case_deadline_seconds": 60,
+      "request_sha256": "df250957bbd7426bb28d2f892b967254e8c925ac9944192e8f57022bcc1551c4",
+      "response_sha256": "b26d834ac5ace54606885e524872643bb700118e80ac4c256c5bfde3d0ab6599",
+      "stream_sha256": "4ab7cbc119155d81769e59a22e1cccf5a4a9f7f88ac9217a5c0c1a8650b705ee",
+      "collector_error": null,
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md"
+      },
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "terminal_stream_verified": true,
+      "cache_prompt": false,
+      "max_tokens": 384,
+      "visible_sha256": "0c3eb65ceb7382de368a4f3f9adb9a1a6f693da19e5835a18f300f3373a7cfb9",
+      "request_format_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "own_token_ids_sha256": "5fb5678d01a89413fdcb4f6b35ccabd7f3d7d1f35186b3c1b99fc9ac32eb3804"
+    },
+    "shape": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "input_tokens": 1111,
+      "usage": {
+        "completion_tokens": 144,
+        "prompt_tokens": 1111,
+        "total_tokens": 1255,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1111,
+        "prompt_ms": 12255.158,
+        "prompt_per_token_ms": 11.030745274527453,
+        "prompt_per_second": 90.65570594846676,
+        "predicted_n": 144,
+        "predicted_ms": 8475.397,
+        "predicted_per_token_ms": 59.2685104895105,
+        "predicted_per_second": 16.87236597884441
+      },
+      "wire_timing": {
+        "wall_seconds": 20.78485350002302,
+        "finish_reason": "stop",
+        "first_event_seconds": 12.308901700016577,
+        "first_content_seconds": 12.309106800006703,
+        "error": null
+      },
+      "case_deadline_seconds": 60,
+      "request_sha256": "3e5dfed1da9a2c667a9766ecd7242ce0bb29e877daf437b885056f1509c85160",
+      "response_sha256": "306fb0db83858629561d49b8fee79a83f13207af9e6463d962d279c5c289fee8",
+      "stream_sha256": "1437a7d626311bef4718a455f91d00c9f5aef65c97a446a9fcffe0af3c92000b",
+      "collector_error": null,
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md",
+        "archiveTag": "docs/policy/end.md"
+      },
+      "grade": {
+        "strict_json_object": true,
+        "schema": true,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": true
+        }
+      },
+      "terminal_stream_verified": true,
+      "cache_prompt": false,
+      "max_tokens": 384,
+      "visible_sha256": "6c314c70f97a4b2ce23fffd3068cb0caa91a5de418dba34b31b673de644e7226",
+      "request_format_sha256": "cdc3338a2ad0982f9201c15d34db92484f1d33fd1641720ce0373eeea3132f5b",
+      "own_token_ids_sha256": "5fb5678d01a89413fdcb4f6b35ccabd7f3d7d1f35186b3c1b99fc9ac32eb3804"
+    },
+    "paths": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "input_tokens": 1111,
+      "usage": {
+        "completion_tokens": 144,
+        "prompt_tokens": 1111,
+        "total_tokens": 1255,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1111,
+        "prompt_ms": 12565.481,
+        "prompt_per_token_ms": 11.310063906390639,
+        "prompt_per_second": 88.41683020331652,
+        "predicted_n": 144,
+        "predicted_ms": 9192.618,
+        "predicted_per_token_ms": 64.28404195804197,
+        "predicted_per_second": 15.555960228087363
+      },
+      "wire_timing": {
+        "wall_seconds": 21.81820909999078,
+        "finish_reason": "stop",
+        "first_event_seconds": 12.62487170001259,
+        "first_content_seconds": 12.62510880001355,
+        "error": null
+      },
+      "case_deadline_seconds": 60,
+      "request_sha256": "2b7cca87d1fbad023263c1d474e7d7ab4922f948c89f7b4b5f516e4ca0106af4",
+      "response_sha256": "b0563e077419c2b9e247b00dca50a164b45159647705e61a631161368f0ce6c9",
+      "stream_sha256": "4d33f0662de6012f804eae23785d1c817bf3d875f07afb91ceb7bd837495c4ff",
+      "collector_error": null,
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md",
+        "archiveTag": "docs/policy/end.md"
+      },
+      "grade": {
+        "strict_json_object": true,
+        "schema": true,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": true
+        }
+      },
+      "terminal_stream_verified": true,
+      "cache_prompt": false,
+      "max_tokens": 384,
+      "visible_sha256": "6c314c70f97a4b2ce23fffd3068cb0caa91a5de418dba34b31b673de644e7226",
+      "request_format_sha256": "1377f526339f208bb20d9ecf782997e56406c5c41c9848a7132ffbe625c3604a",
+      "own_token_ids_sha256": "5fb5678d01a89413fdcb4f6b35ccabd7f3d7d1f35186b3c1b99fc9ac32eb3804"
+    },
+    "middle-edit": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "input_tokens": 1111,
+      "usage": {
+        "completion_tokens": 145,
+        "prompt_tokens": 1111,
+        "total_tokens": 1256,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 1111,
+        "prompt_ms": 12544.42,
+        "prompt_per_token_ms": 11.29110711071107,
+        "prompt_per_second": 88.56527444074736,
+        "predicted_n": 145,
+        "predicted_ms": 8742.02,
+        "predicted_per_token_ms": 60.70847222222223,
+        "predicted_per_second": 16.47216547205337
+      },
+      "wire_timing": {
+        "wall_seconds": 21.349733200040646,
+        "finish_reason": "stop",
+        "first_event_seconds": 12.607004300050903,
+        "first_content_seconds": 12.60723850002978,
+        "error": null
+      },
+      "case_deadline_seconds": 60,
+      "request_sha256": "312a39afea3d4052678512388c827edcd75fdfeb0ae9715478238f940d7c8fb7",
+      "response_sha256": "c8897cbddff4dfac4883a1785ee34445d6a4d0e17ede10a058f777325cf1bf82",
+      "stream_sha256": "6cae3c3344c9f441b9143dc5a58221711c049034408834e7fef96226d15e6469",
+      "collector_error": null,
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md",
+        "archiveTag": "docs/policy/end.md"
+      },
+      "grade": {
+        "strict_json_object": true,
+        "schema": true,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": true
+        },
+        "middle_refresh": true,
+        "other_fact_fields_correct": 6
+      },
+      "terminal_stream_verified": true,
+      "cache_prompt": false,
+      "max_tokens": 384,
+      "visible_sha256": "af10d6e922857dc91c7efa86b92f13b9ae18f517fb093547367eab2d8d8e0a15",
+      "request_format_sha256": "1377f526339f208bb20d9ecf782997e56406c5c41c9848a7132ffbe625c3604a",
+      "own_token_ids_sha256": "00b0277aa37d3772b07ef4b305c3f96784e9d67dd38b9a41361743872ca452bc"
+    }
+  },
+  "owned_case_count": 5,
+  "collection_error": null,
+  "native_cpu_kv_allocation_log": [
+    "0.00.331.406 I llama_kv_cache:        CPU KV buffer size =   119.00 MiB"
+  ],
+  "cpu_module_inventory_sha256": "88fb48d3e72fb778d630207c138cad05d9b1352f9e206d2754ada52fbadf867c",
+  "whole_job_min_available": {
+    "ram_free_gib": 3.8432846069335938,
+    "commit_available_gib": 4.839607238769531
+  },
+  "whole_job_peak_process": {
+    "process_working_set_gib": 0.7821502685546875,
+    "process_private_gib": 0.23332977294921875
+  },
+  "owned_job_closed": true,
+  "event_inventory_equal": true,
+  "event_snapshot_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0",
+  "postflight_job_sha256": "e43d644b1b690f05c7bb11e3a78bd1757ac50df2c685cb7027aa0480e1b01f30",
+  "restoration_sha256": "cfd092c764746351c4ad2ff34454ee632dc89f386d8c973247ae9f3e98a971de"
+}

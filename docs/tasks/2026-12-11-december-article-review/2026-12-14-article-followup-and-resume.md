@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Close both compact format Jobs.**
+The corrected schema produced complete field sets and five correct
+citations out of six. Restricting each citation to the supplied paths
+left the same wrong `enabled` link. The corrected 4K observer uses the
+existing 5.25 GiB physical RAM floor. The weighted Qwen4, LFM3 and compact
+Qwen3.5 order is unchanged. Repeat the earlier Lantern typed-schema
+comparison with the nested wrapper at its registered memory floors.
+[Native results and settings](../../../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Follow up the compact model's citation failures.**
 All nine source-backed Qwen3 Q8 replies had seven facts, and all omitted
 the `archiveTag` mapping. The `enabled` mapping was correct at 4K, pointed

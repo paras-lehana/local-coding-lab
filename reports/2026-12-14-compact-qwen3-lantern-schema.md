@@ -1,5 +1,12 @@
 # Compact Qwen3 retry policy with a JSON response schema
 
+**16 December correction.** The archived requests used the flat
+`response_format.schema` form. The pinned b13016 server reads a nested
+`response_format.json_schema.schema` for this type. These requests tested
+generic JSON mode. The four observed shapes, wrong citations and 0/20
+delays remain valid. The exact typed-schema variant needs a fresh run.
+[Verified comparison and evidence](2026-12-16-qwen3-context-citation-attribution.md)
+
 All four native replies conformed to the schema. All four cited the
 wrong source, and none of the 20 required delays matched. In the earlier
 unconstrained comparison, all four available-rule replies were fenced
@@ -24,7 +31,7 @@ the missing primary. The omitted-rule case requires a literal and
 was excluded from this object-only comparison.
 
 The exact recorded requests differed from their prior same-quant
-requests only by `response_format`. The schema specifies a citation
+  requests only by `response_format`. The submitted schema specifies a citation
 string and five integers. It supplies none of the expected paths or
 delays. Both quants used CPU, one 2K slot, 119 MiB of CPU q8_0 K/V,
 thinking off, seed 73, temperature zero and a 160-token output cap.

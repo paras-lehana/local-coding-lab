@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Run the citation-format comparison and fix its schema.**
+[Native results and corrected settings](#16-december-2026--native-citation-format-comparison)
+
 **16 December. Continue the queue and check citation attribution.**
 [Archived source mappings and matched requests](#16-december-2026--context-citation-attribution)
 
@@ -10848,3 +10851,51 @@ eligible idle window. Grade citation accuracy independently of shape.
 The compact model retained the facts through 12K of actual input. Its
 missing and wrong citations can still lead a coding agent to the wrong
 file. The follow-up tests whether constraining output format helps.
+
+## 16 December 2026 — Native citation format comparison
+
+### A. Executive summary
+
+Ran ten native requests across two CPU Jobs. The corrected typed schema
+raised citation accuracy from four to five of six by recovering the
+missing archive path. The disabled setting still linked the wrong file.
+
+### B. Technical summary
+
+The first requests sent a flat schema and the runtime applied generic
+JSON. The replay nested the same schema under the key the pinned parser
+reads. The cold controls matched byte for byte. All three corrected
+schema arms finished with the complete citation object and seven exact
+facts. The 2K profile reserved 119 MiB of q8_0 KV and peaked at 0.782 GiB
+resident. [Native comparison and source binding](../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Try the combinations | Two native Jobs covered cold, typed fields, allowed path choices, changed rule and omitted source. |
+| Check memory safely | The original 4K admission expired. The independently qualified compact profile finished both Jobs and released its processes. |
+| Continue to the next model | The weighted queue resumed at its original order. The corrected 4K observer samples behind it. |
+
+### D. Additional finding
+
+Four sealed 12K rows recorded the prior primer's output setting. Their
+wire payloads each used 1,024 tokens. The correction adds notes and the four
+verified request hashes while preserving every previous attempt seal.
+
+### E. Pending
+
+Native 4K nested-schema checks, the earlier Lantern replay with the
+corrected wrapper, and the next weighted model. All expanded checklists
+still contain open cases.
+
+### F. Next decision
+
+Keep Qwen4 as the measured instruction-and-edit leader. Require exact
+path evidence separately from JSON format in future editor trials.
+
+### G. Manager copy block
+
+The corrected schema restored one missing citation. Even with six keys
+and three allowed file paths, the compact model still chose the wrong
+source for one fact. The lab preserved both runs and resumed the queue.

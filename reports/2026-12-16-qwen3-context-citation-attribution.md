@@ -1,5 +1,11 @@
 # Qwen3 context facts and citation accuracy
 
+At **1,111 actual input tokens**, the corrected schema raised Qwen3 Q8
+from **4/6 to 5/6 citations**. It filled in the missing archive citation.
+The model still linked `enabled` to the end policy, including when it had
+to choose among the exact three paths. All four source replies returned
+**7/7 facts**. [Native comparison](2026-12-16-qwen3-q8-1k-nested-citation-schema-native.json)
+
 The nine source-backed Qwen3 0.6B Q8 replies all returned **7/7 facts**,
 including the new regional rule in each edited request. All nine omitted
 the `archiveTag` citation even though they returned its correct value.
@@ -39,10 +45,35 @@ packet controls rejected missing source bytes, a seed change, source text
 in an omission request and a pre-existing output constraint.
 [Packet builder](../scripts/prepare_context_citation_pair.py)
 
-Compare the required key count and mapped paths separately. A grammar can
-require an `archiveTag` key and restrict its options. The model still has
-to choose the right source. The 4K comparison keeps the reviewed 16K CPU
-profile and its existing admission floors. The 1K follow-up uses the
-independently qualified 2K profile and reports under its own input and
-output budgets. A fresh native result is required to establish whether
-either format improves attribution. [Earlier unrelated schema test](2026-12-14-compact-qwen3-lantern-schema.md)
+### Native 1K results
+
+| Condition | Full reply | Format passed | Facts | Citations |
+|---|---:|---|---:|---:|
+| Unconstrained | 19.60 s | No | 7/7 | 4/6 |
+| Required keys and types | 20.78 s | Yes | 7/7 | 5/6 |
+| Required keys and identical path choices | 21.82 s | Yes | 7/7 | 5/6 |
+| Changed middle rule and identical path choices | 21.35 s | Yes | 7/7 | 5/6 |
+| Source omitted | 0.40 s | Exact `UNKNOWN` | — | — |
+
+The first five-request Job used `response_format.schema` with
+`type: json_schema`. The pinned server reads `response_format.json_schema.schema`
+for that type. The first run therefore exercised generic JSON mode, and
+the three source-format requests each scored 4/6 citations. The replay
+changed only the wrapper on those three requests. Both unconstrained
+answers matched byte for byte. A source check found the same wrapper
+requirement in the earlier Lantern runtime, so its completed grades
+stay recorded as a generic JSON comparison.
+[First Job](2026-12-16-qwen3-q8-1k-citation-controls-native.json) · [Pinned parser](https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/tools/server/server-common.cpp#L1379-L1397) · [Lantern correction](2026-12-14-compact-qwen3-lantern-schema.md)
+
+Both Jobs closed empty and preserved the monitored Windows events. The
+corrected run used one 2,048-token CPU slot, a 384-token output cap and
+119 MiB of allocated q8_0 K/V. Peak process memory was **0.782 GiB resident**
+and **0.233 GiB private commit**. The earlier 4K observer timed out before
+loading. The corrected 4K comparison retains its earlier memory floors
+and will run only in a window available to the diagnostic.
+
+Four archived 12K ledger rows inherited the primer's one-token output
+setting. The four exact requests used `max_tokens=1024`. The ledger now
+flags this in the affected rows and the correction receipt links every
+request hash. The original sealed attempts and grades are preserved.
+[Wire metadata correction](2026-12-16-qwen3-1k-citations-canonical-adoption.json) · [Updated matrix](2026-12-16-experiment-tables-qwen3-1k-nested-citations-v1/index.md)

@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Correct the JSON schema request and measure citations.**
+In the 1,111-token test, required keys restored the missing archive
+citation. Shape-only and path-constrained requests both scored 5/6.
+All facts were correct, including the edited region. The disabled setting
+still cited the wrong file. The 2K CPU slot reserved 119 MiB for q8_0 K/V.
+[Two native Jobs and exact results](../../../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Verify the citation failure across the context ladder.**
 All nine source-backed replies supplied the right `archiveTag` value and
 omitted its citation. The `enabled` citation changed from the correct

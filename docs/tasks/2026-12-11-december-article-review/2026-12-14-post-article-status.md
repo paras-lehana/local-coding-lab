@@ -1,5 +1,14 @@
 # December article review and running comparison
 
+**16 December. Separate output format from file attribution.**
+Ten new native requests bring the ledger to **2,497 attempts and 1,956
+configurations**. The nested schema recovered one missing citation in
+compact Qwen3, leaving one wrong link. Qwen4 remains first for linked
+instructions and verified edits. Flint retains the top frozen coding
+score, and Qwen3.6 leads the observed two-turn history fixture. The
+corrected 4K comparison and the weighted next-model queue await capacity.
+[Format results](../../../reports/2026-12-16-qwen3-context-citation-attribution.md) · [Measured ranks](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+
 **16 December. Complete the third occupied-context rung.** The ledger has
 2,487 attempts across 1,946 settings. At 12,249 input tokens, the compact
 Qwen3 Q8 process stayed near 1.60 GiB resident. Cold and repeat took

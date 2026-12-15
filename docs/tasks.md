@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Run and verify the two 1K citation-format comparisons.**
+The first request wrapper activated generic JSON. The corrected nested
+schema recovered the missing citation, moving Qwen3 Q8 from 4/6 to 5/6.
+The incorrect `enabled` citation persisted. All ten requests finished
+and both Jobs closed cleanly. The corrected 4K observer is sampling
+behind the weighted Qwen4, LFM3 and Qwen3.5 queue.
+[Results, mode correction and exact ledger](../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Verify rule values separately from citation accuracy.**
 Verified 12 archived terminal responses, including nine source-backed
 replies with all seven facts. Every source-backed reply omitted one

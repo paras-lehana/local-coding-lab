@@ -40,7 +40,10 @@ def response_format(facts, path_choices=False):
     }
     properties = {key: {"type": spec} for key, spec in FACT_TYPES.items()}
     properties["citations"] = object_schema(citations)
-    return {"type": "json_schema", "schema": object_schema(properties)}
+    return {
+        "type": "json_schema",
+        "json_schema": {"name": "source_citations", "schema": object_schema(properties)},
+    }
 
 
 def prepare(cold, changed, omission):
