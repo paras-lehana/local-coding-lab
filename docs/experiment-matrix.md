@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**15 December. Add the Qwen3 Q4 direct-source replay.** The matrix
+contains **2,463 sealed attempts across 1,925 configurations** and
+preserves all **2,461 previous seals**. The new configuration records
+one pre-dispatch harness rejection and one native output-cap response.
+The next Qwen4 and LFM3 observer sent zero requests.
+[Coverage tables](../reports/2026-12-15-experiment-tables-qwen3-direct-v1/index.md)
+[Table manifest](../reports/2026-12-15-experiment-tables-qwen3-direct-v1/manifest.json)
+[Adoption receipt](../reports/2026-12-15-qwen3-direct-canonical-adoption.json)
+
 **15 December. Seal the matched Qwen3 event pair and four Bonsai short
 controls.** The matrix contains **2,461 attempts across 1,924
 configurations** and preserves all **2,455 previous seals**. Qwen3

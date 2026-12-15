@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**15 December. Source-only wording on the Qwen3 compact control.**
+The 0.6B Q4 reply still opened a fence and ran out of output before
+finishing. That removes this exact phrasing as a fix on the frozen
+case. The result leaves Qwen4 first for instruction-heavy edits, Flint
+first on the broad frozen suite and Qwen3.6 35B first on the measured
+two-turn history case.
+[Source delivery and remaining code](../../../reports/2026-12-15-qwen3-q4-event-direct-source.md)
+
 **15 December. Matched precision check and refreshed queue.** There are
 **2,461 sealed attempts across 1,924 configurations**. Qwen3 0.6B Q8
 reproduced its 1/12 code at a natural stop. Q4 hit the output cap at

@@ -1,5 +1,26 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Keep Qwen3's coding task fixed and clarify output.**
+Append one code-only instruction, preserve the same sampler, limit and
+CPU runtime, and verify the actual rendered prompt. Compare completed
+code separately from time to first text.
+[Direct-source outcome](../reports/2026-12-15-qwen3-q4-event-direct-source.md)
+
+#### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- We tested two weight formats of the same small model with the same coding task and runtime. One stopped mid-function. The other finished but passed only one of twelve behavior checks.
+- Clearer instructions to return only code did not resolve the incomplete answer. Four short Bonsai configurations also closed before producing a model reply.
+- Qwen4 remains the strongest measured choice for following linked project instructions and making a verified editor change. Original Flint leads the broader coding suite. Qwen3.6 leads the measured long-history task.
+
+Next tests
+- Run the Qwen4 scheduler comparison and LFM3 six-file task when Windows has enough available memory. Keep the existing memory limits and user's applications open.
+- Prioritize a changed-rule editor edit and a long-history check before selecting a different everyday coding profile.
+```
+
 **15 December. Continue after the Bonsai short diagnostics.** Verify the
 native scope receipts and run the pinned Qwen3 Q4 event case in an
 eligible window. Pair it with Q8 using the same CPU runtime, then

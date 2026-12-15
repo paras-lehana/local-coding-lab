@@ -1,5 +1,22 @@
 # December article follow-up and experiment cursor
 
+**15 December. Close the weighted scheduler and LFM3 admission window.**
+The 80 samples peaked at 6.261 GiB physical RAM and 9.165 GiB available
+commit. Every sample met LFM3's physical floor and none met the 12 GiB
+commit floor. The native Qwen4 and LFM3 work remains open. A separate
+LFM3 rehearsal matched the original opening and all six authored
+file returns. Use the installed lab Python environment for the next
+LFM3 review because its runner imports the editor dependencies.
+[Admission and source request receipt](../../../reports/2026-12-15-qwen4-or-lfm3-grounding-admission.json)
+
+**15 December. Move from the Qwen3 direct-source test to heavier cases.**
+Qwen3 Q4 reached its output cap again, even after native verification of
+the appended code-only instruction. The next observer prioritizes the
+weighted Qwen4 comparison when 7 GiB RAM plus 12 GiB commit is available.
+In a smaller physical RAM window, it can resume the LFM3 Q6 six-file
+case with 5 GiB RAM and the same commit floor.
+[Qwen3 source-only wording](../../../reports/2026-12-15-qwen3-q4-event-direct-source.md)
+
 **15 December. Run the matched Qwen3 event pair after Bonsai.** Q4
 stopped at the output cap and Q8 reproduced the exact prior 1/12
 implementation at a natural stop. Same runtime, prompt and profile

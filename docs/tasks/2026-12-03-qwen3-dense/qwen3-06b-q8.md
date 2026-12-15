@@ -1,5 +1,10 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December. Try Q4 with the exact event task and explicit code-only wording.**
+Q4 still used an opening fence and reached 1,024 tokens in repetitive
+validation logic. The original Q8 result remains 1/12 on this one case.
+[Matched Q4 wording comparison](../../../reports/2026-12-15-qwen3-q4-event-direct-source.md)
+
 **15 December. Match Q4 and Q8 on actual event input.** Both used the same
 341-token request, b13016 CPU runtime, q8_0 K/V cache and resident cap.
 Q4 reached 1,024 tokens inside its unfinished function. Q8 naturally

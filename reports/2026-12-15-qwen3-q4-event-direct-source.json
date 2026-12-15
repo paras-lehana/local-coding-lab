@@ -1,0 +1,105 @@
+{
+  "ablation": "Append a direct Python source instruction to the exact frozen event task",
+  "control_report": "2026-12-15-qwen3-event-q4-q8-matched-b13016.json",
+  "control_report_sha256": "f4e4fdded703eae7a07909d785dccde9d537402c4baf676f150d046e6e0f01ce",
+  "added_text": "\nStart with Python source on the first line. Output the complete function without comments about your plan, Markdown fences, or surrounding prose.\n",
+  "model": "Qwen3-0.6B Q4_K_M",
+  "runtime": "b13016 CPU, 2K, q8_0 K/V, four threads, 16/16 batches, 0.75 GiB resident cap",
+  "runtime_manifest_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+  "baseline_command_bytes_equal": true,
+  "payload_only_user_instruction_changed": true,
+  "baseline_input_tokens": 341,
+  "native_input_tokens": 367,
+  "case_deadline_seconds": 90,
+  "max_output_tokens": 1024,
+  "first_attempt": {
+    "owned_job_certificate_sha256": "4ace918e1247ef017c5163e4c6c228105100c0b62b0c33f3106737628ea8f7f5",
+    "win_events_identical": true,
+    "native_result_sha256": "959f3e9762aee2b8b54bcd932cadc927da14ec6b1afc5b4b513102b81507a8c4",
+    "startup_seconds": 4.085175599961076,
+    "minimum_available_ram_gib": 5.133129119873047,
+    "minimum_available_commit_gib": 8.422004699707031,
+    "peak_resident_gib": 0.5628013610839844,
+    "peak_private_gib": 0.2508544921875,
+    "dispatched": false,
+    "outcome": "collector-rejected-before-dispatch",
+    "cause": "Initial payload check ran before collector appended the expected template arguments"
+  },
+  "verified_attempt": {
+    "owned_job_certificate_sha256": "6203f10153f8efed2ffa26b9c075ff87396b4969407b301812f7a2ab491f02eb",
+    "win_events_identical": true,
+    "native_result_sha256": "af93a5c2000b78da5c0e55727733796a816c744895d1b5775eb2d9f0650045f0",
+    "startup_seconds": 4.199508899997454,
+    "minimum_available_ram_gib": 5.056854248046875,
+    "minimum_available_commit_gib": 8.3790283203125,
+    "peak_resident_gib": 0.5684242248535156,
+    "peak_private_gib": 0.2534217834472656,
+    "dispatched": true,
+    "outcome": "output-limited",
+    "request_sha256": "658bce67b0d26f194d926e4ae793377fac30af43480be98cd64a791d8da77597",
+    "render_sha256": "15288971c4bedc761135396deeb50bbd2dd1e197d2062a55929c823098a33f3b",
+    "response_sha256": "d679b876907f9e7f0872ca753fd14adf6f849ec97db9a914c36193b19f18de7f",
+    "decoded_stream": {
+      "wire_sha256": "6dd3f057b7b276bff06a4cba94c5d0592e8bf44a9c460ce73e27b8b9d9ce4068",
+      "wire_complete_records": 1027,
+      "wire_has_unparsed_trailing_bytes": false,
+      "wire_visible_fragments": 1024,
+      "first_visible_seconds": 1.9197766999714077,
+      "last_visible_seconds": 43.72037689998979,
+      "wire_finish_reasons": [
+        "length"
+      ],
+      "wire_accepted_usage": [
+        {
+          "completion_tokens": 1024,
+          "prompt_tokens": 367,
+          "total_tokens": 1391,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      ]
+    },
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 367,
+      "total_tokens": 1391,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "wire_timing": {
+      "wall_seconds": 43.72153739997884,
+      "finish_reason": "length",
+      "first_event_seconds": 1.9194239999633282,
+      "first_content_seconds": 1.9197766999714077,
+      "error": null
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 367,
+      "prompt_ms": 1875.459,
+      "prompt_per_token_ms": 5.110242506811989,
+      "prompt_per_second": 195.68542954018187,
+      "predicted_n": 1024,
+      "predicted_ms": 41800.946,
+      "predicted_per_token_ms": 40.86113978494624,
+      "predicted_per_second": 24.47313034494482
+    },
+    "visible_sha256": "a79d2606e6d64d6732591bb70e94a91ac1b6eec6645df387e8037b002ab2a0fa",
+    "opening_fence": true,
+    "closing_fence": false,
+    "repeated_revision_status_error_count": 4,
+    "behaviour_grade": null
+  },
+  "admission_floors": {
+    "load_min_ram_free_gib": 4.75,
+    "load_min_commit_available_gib": 8.5,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 8.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "new_test_executions": 0
+}

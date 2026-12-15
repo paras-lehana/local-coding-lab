@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**15 December. Rehearse the next six-file request and measure admission.**
+LFM3 Q6's six-file harness replay matched the original opening hash.
+Both native candidates remained prelaunch throughout the eight-minute
+window. Commit peaked at 9.165 GiB against 12 GiB required.
+[Qwen4 and LFM3 receipt](../reports/2026-12-15-qwen4-or-lfm3-grounding-admission.json)
+
+**15 December. Try explicit code-only wording on Qwen3 0.6B Q4.**
+After fixing the pre-dispatch check, the native endpoint accepted the
+same event task plus one instruction. The 367-token request still
+ended at the output cap with repetitive, unfinished code. Both Jobs
+closed cleanly. [Direct-source outcome](../reports/2026-12-15-qwen3-q4-event-direct-source.md)
+
 **15 December. Finish the matched Qwen3 CPU event comparison.** The Q4
 attempt returned an unfinished 1,024-token reply. Q8 reproduced its
 earlier 425-token reply byte for byte and inherited the exact 1/12

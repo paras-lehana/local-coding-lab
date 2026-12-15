@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**15 December. Source-only wording and next-model admission.** The
+matrix now has **2,463 sealed attempts across 1,925 configurations**.
+The extra source-only wording did not produce complete Qwen3 Q4 code.
+The next Qwen4 and LFM3 admission window peaked at 9.165 GiB commit,
+below 12 GiB required.
+[Qwen3 replay](reports/2026-12-15-qwen3-q4-event-direct-source.md) | [Next-model scope](reports/2026-12-15-qwen4-or-lfm3-grounding-admission.json) | [Matrix](docs/experiment-matrix.md)
+
 **15 December. Matched Qwen3 weight precision and hosting checks.** The
 matrix has **2,461 sealed attempts across 1,924 configurations**. Qwen3
 0.6B Q8 completed the event-reconciliation task and reproduced its prior
