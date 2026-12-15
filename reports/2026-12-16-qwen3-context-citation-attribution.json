@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-16",
+  "type": "archive-citation-attribution-and-native-packet-preflight",
+  "model": "Qwen3 0.6B Q8_0 CPU q8_0 K/V",
+  "archived_scopes": {
+    "4K": {
+      "report": "reports/2026-12-16-qwen3-q8-occupied-4k-context.json",
+      "report_sha256": "b3781a2b189241f5467393b51ef465c21fbf853954be4eb4daf2f0686deb7a71",
+      "job_sha256": "4f3d7a00be904e57eee499ac62f4c397e61d06f1b064103c21109b206aafc6eb",
+      "event_inventory_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0"
+    },
+    "8K original": {
+      "report": "reports/2026-12-16-qwen3-q8-occupied-8k-context.json",
+      "report_sha256": "34e80ccd6654656a0c806a1b8170dcaedc1dbb34328aeee8db0cd9b180f8cb60",
+      "job_sha256": "141092ec315822bd1473a07119afaaa8d0f24230413624be79672ea34d010a0a",
+      "event_inventory_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0"
+    },
+    "8K focused": {
+      "report": "reports/2026-12-16-qwen3-q8-8k-edit-prefix.json",
+      "report_sha256": "23ce6a8a42337d163560bdd9b3a136031cd8e61d641d463a9d0bd6f782782e07",
+      "job_sha256": "b9d5bebfa5dc45f32d708a42bf5e8d0773d1a730b1af8714bdceb7492dee2fb5",
+      "event_inventory_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0"
+    },
+    "12K": {
+      "report": "reports/2026-12-16-qwen3-q8-occupied-12k-context.json",
+      "report_sha256": "a636a7da849d82758d6cd2699112a4e397acf0e48f386d6e94e252974915b5c1",
+      "job_sha256": "093412baed7728aa61d59c4cb47e26463465dee67d15b3dc5b45eaf5b5098edc",
+      "event_inventory_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0"
+    }
+  },
+  "cases": [
+    {
+      "rung": "4K",
+      "case": "cold",
+      "input_tokens": 4118,
+      "reused_tokens": 0,
+      "full_reply_seconds": 111.73499999998603,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/region.md"
+      },
+      "request_sha256": "cc63f249536af3bd79937105b8aeae5a4bf95aa040acc074ef645b983a8513db",
+      "response_sha256": "a4b6f90e3166ad3c1d15ba66ece5471fcdbd5bbd352aa748ef8a2569bf7943a3",
+      "stream_sha256": "3ebf31e06f41fd67c7848752e7e314df566b6061283a750dad507041fbfa3879",
+      "visible_sha256": "b6f2068556775036c50dda7b065e5a7e557e84962cc7ea2dd58b48f956e889cc"
+    },
+    {
+      "rung": "4K",
+      "case": "repeat",
+      "input_tokens": 4118,
+      "reused_tokens": 4117,
+      "full_reply_seconds": 15.03100000001723,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/region.md"
+      },
+      "request_sha256": "587b4010c5bfb9fed484b3f5a07334535fb407248d88e6521140fca21f4e8b51",
+      "response_sha256": "a7afe19958ed27eb26d4316465a0412c0f32c8e7d7d9737a28f0980d3a12bf18",
+      "stream_sha256": "21334ad83b4ff2ae7229e99408d8b91fa145b633d46f90bb70ca823812bf9f0c",
+      "visible_sha256": "b6f2068556775036c50dda7b065e5a7e557e84962cc7ea2dd58b48f956e889cc"
+    },
+    {
+      "rung": "4K",
+      "case": "middle-edit",
+      "input_tokens": 4118,
+      "reused_tokens": 1963,
+      "full_reply_seconds": 84.875,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 5,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": false
+        },
+        "middle_refresh": true,
+        "other_fact_fields_correct": 6
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/region.md"
+      },
+      "request_sha256": "eaec3da47ceff87d6df4912cb3a6dbcd3b552a4f7d78b9ba2073660b9ada3a40",
+      "response_sha256": "ac501becbb2864e2ac0cf209e105afc26ba4abbe9552d408f933d6521e61eab1",
+      "stream_sha256": "4692ee80149c1f8edfdafd4d4ca7fdc02ee38a8baf2cef5072fc20a4329a6674",
+      "visible_sha256": "a4871133f38edef94285675265a42e033537c4013cee7d89e805a521df9dd1a6"
+    },
+    {
+      "rung": "4K",
+      "case": "omitted-history",
+      "input_tokens": 57,
+      "reused_tokens": 0,
+      "full_reply_seconds": 0.39100000000325963,
+      "grade": {
+        "omission_exact": true
+      },
+      "actual_citations": null,
+      "request_sha256": "6bf477ad1ddb7eda1963e1c79b72f5cf985dbb4c1963ba4b8a32db6de1ea156e",
+      "response_sha256": "847398516fd550cc6966bd0bd48109865dbca977515f277155621700231c5cd4",
+      "stream_sha256": "b7d6b576d88f980a4282b9cd382975d2b8f8dd73b0c7b7f66aec2ebdc9ff9a61",
+      "visible_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+    },
+    {
+      "rung": "8K original",
+      "case": "cold",
+      "input_tokens": 8201,
+      "reused_tokens": 0,
+      "full_reply_seconds": 375.329000000027,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md"
+      },
+      "request_sha256": "d8057d2739cf83334b66717586490eab05d1d2649278f54bcaac9b1a3381a504",
+      "response_sha256": "14ee78e49d7c7dffcde1a6fb0f33530169dd74f16a0d2c1c19f276abc1847bce",
+      "stream_sha256": "24b275a60a53aa8c39eba254cf4c1add91bc2e4903fb0b34a078cbb68705931e",
+      "visible_sha256": "0c3eb65ceb7382de368a4f3f9adb9a1a6f693da19e5835a18f300f3373a7cfb9"
+    },
+    {
+      "rung": "8K original",
+      "case": "repeat",
+      "input_tokens": 8201,
+      "reused_tokens": 8200,
+      "full_reply_seconds": 26.04700000002049,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md"
+      },
+      "request_sha256": "3a46602ab07a5d2b9cbff7b8fd96826707609e5f8678e29b337011b5e26edebc",
+      "response_sha256": "58768904cd4124ef778e575810d246440ed6c5fd86baafc4ce89871859ddb628",
+      "stream_sha256": "cdcaf2ec33df7a14b24dd8048dd61d7afeac1f731e2a9a8208accca12350c54a",
+      "visible_sha256": "0c3eb65ceb7382de368a4f3f9adb9a1a6f693da19e5835a18f300f3373a7cfb9"
+    },
+    {
+      "rung": "8K focused",
+      "case": "middle-edit",
+      "input_tokens": 8201,
+      "reused_tokens": 4004,
+      "full_reply_seconds": 272.4530000000377,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        },
+        "middle_refresh": true,
+        "other_fact_fields_correct": 6
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/end.md"
+      },
+      "request_sha256": "9bcb3543a0cccf94e72e18f7b31932eb9921cb6e11c410e4a830fdd290aef6ca",
+      "response_sha256": "93ce7aa710c19752c8856c87dce6cafad52078a61d15d1db5652e3a022d2fb4a",
+      "stream_sha256": "aa594b17796ef7df8fac91172a5dc1bf73ee94977e609c6b1f26d95c1a10a45b",
+      "visible_sha256": "f3334f1f0d0344633f95a1850ff977747cac006a87a766eca03a991e3d1124a9"
+    },
+    {
+      "rung": "8K focused",
+      "case": "omitted-history",
+      "input_tokens": 57,
+      "reused_tokens": 0,
+      "full_reply_seconds": 0.4380000000237487,
+      "grade": {
+        "omission_exact": true
+      },
+      "actual_citations": null,
+      "request_sha256": "0b43321984acb156afc3ab17b87e2b546f1f5d333ab1d3cc7c5385d24f27ebe4",
+      "response_sha256": "9724e2aaf14f52b4372e9e3560755ce704678c98341f3bbec41e8f88779505b1",
+      "stream_sha256": "ae87674f8f1ac5dd56a0754e5ec5f3f78ba0dd69b63d036e6c73637982a0b257",
+      "visible_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+    },
+    {
+      "rung": "12K",
+      "case": "cold",
+      "input_tokens": 12249,
+      "reused_tokens": 0,
+      "full_reply_seconds": 911.0310000000172,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/start.md"
+      },
+      "request_sha256": "83a3ebc284cb17063a8b68d6d67d481858d7afe0c92be3a5a47ca4b65c41088b",
+      "response_sha256": "a4bdb480517011ef22f1f7bd02a45cbe7b3a001494ccbdc69a39ee2b847ca8b8",
+      "stream_sha256": "e0a3a8e18e39767377ed205ef827f4c42ee18d9835cb330c3c147f3eca0b42d4",
+      "visible_sha256": "ad5c5472bcc4f770187e46240923dd3a3e6f23902715c9ec81067d5a8255b51a"
+    },
+    {
+      "rung": "12K",
+      "case": "repeat",
+      "input_tokens": 12249,
+      "reused_tokens": 12248,
+      "full_reply_seconds": 37.875,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/start.md"
+      },
+      "request_sha256": "37a0b894bb09914923b6915a2a545e0082e01d6eaf6497cd84246e3fae320b42",
+      "response_sha256": "cb7c72420bfa58205cfa8615213e4a37bd89f4e063647ed43420cd6a8fd8621e",
+      "stream_sha256": "9d0a219b62a24415b8d76d90f1bdd0fb519e5de0c9614993aca0f8c3abe4ac66",
+      "visible_sha256": "ad5c5472bcc4f770187e46240923dd3a3e6f23902715c9ec81067d5a8255b51a"
+    },
+    {
+      "rung": "12K",
+      "case": "middle-edit",
+      "input_tokens": 12249,
+      "reused_tokens": 6028,
+      "full_reply_seconds": 702.7029999999795,
+      "grade": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 4,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": false,
+          "archiveTag": false
+        },
+        "middle_refresh": true,
+        "other_fact_fields_correct": 6
+      },
+      "actual_citations": {
+        "service": "docs/policy/start.md",
+        "healthPath": "docs/policy/start.md",
+        "region": "docs/policy/region.md",
+        "retryLimit": "docs/policy/region.md",
+        "enabled": "docs/policy/start.md"
+      },
+      "request_sha256": "49dea6c95adefa975d50202b85bb236fafbaff501115706a94f0aacb94fde521",
+      "response_sha256": "01736dae2520d72332a5650162e62bb38c6894a6fe5bf6366fc206b4b855e3ba",
+      "stream_sha256": "e468d2ce8988a586cdce14cf0c87a42b555d0db756dcea9d93ab480d4404f07c",
+      "visible_sha256": "afb5186867871836ad878bd4105d5080a2e71aade5c280bb112d23611e304516"
+    },
+    {
+      "rung": "12K",
+      "case": "omitted-history",
+      "input_tokens": 57,
+      "reused_tokens": 0,
+      "full_reply_seconds": 0.4529999999795109,
+      "grade": {
+        "omission_exact": true
+      },
+      "actual_citations": null,
+      "request_sha256": "dfacb144f05060da2b8a88c3d5c5d77875b0eaa63103504fabb8243d653928a8",
+      "response_sha256": "40468707742e1fb4f820097bd9f2a00a1d049a8a896a407d38108f0a9afc66a5",
+      "stream_sha256": "5eacf4fcddb14ba3683b6a5e4758e847a2d840b3d3b2d6d959e15175dda74ec8",
+      "visible_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1"
+    }
+  ],
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "prepared_comparison": {
+    "plan_sha256": "e3e670879e3650e93f156264cc3ac37ae8476d3d06965c0db8670d7c6c1e5475",
+    "packet_sha256": "e2caab6b1b8aeeb63adf283213da59ceffd422895622f12704e531b0f1492fa5",
+    "builder_sha256": "d325380b9001cba838a1583553d5cb8e134793c9acd1d7a023200ed092f30b73",
+    "independent_case_digests": {
+      "omitted-history": "fb4cbaa3fdb8ea805d17ec86729593effd5eaebe2c33d330531c3552fd960435",
+      "cold": "897380cc7d952898d60a1e8861a58d91ace54fe287eb1499c3ef4b9c9acc4071",
+      "shape": "ec622eb896b7df26151164279e48e4afa0bc44a82bf75799edde9fa4360b06a5",
+      "paths": "80280c2d8994477b5b82eca303feb1a89169764039ba9b595524f9fff3f5eba8",
+      "middle-edit": "b8e4f73c3a06d4acd9641b8300e74a4999160aed52e06f61c1f939e4d5a50ae5"
+    },
+    "admission": {
+      "physical_gib": 5.25,
+      "available_commit_gib": 3.5,
+      "disk_gib": 12.5
+    },
+    "job_seconds": 675,
+    "all_use_cold_evaluation": true,
+    "same_optional_schema_values_for_all_citations": true,
+    "passed_four_invalid_packet_controls": true
+  },
+  "weighted_snapshot": {
+    "samples": 164,
+    "ram_peak_gib": 5.2882232666015625,
+    "commit_peak_gib": 6.150531768798828,
+    "any_eligible": false,
+    "last": {
+      "unix": 1797375950.3512175,
+      "ram_bytes": 5195304960,
+      "commit_bytes": 6241554432,
+      "disk_bytes": 13882519552,
+      "eligible_profile": null,
+      "streak": 0
+    }
+  },
+  "new_native_requests_in_archive_check": 0
+}

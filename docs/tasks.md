@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify rule values separately from citation accuracy.**
+Verified 12 archived terminal responses, including nine source-backed
+replies with all seven facts. Every source-backed reply omitted one
+citation, and the wrong `enabled` path differed between 8K and 12K.
+Registered matched 4K and compact 1K checks for required citation keys
+and identical path choices. The weighted order keeps priority.
+[Attribution audit and exact packets](../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Complete the 12K occupied context run and hand off.**
 Qwen3 Q8 finished all four requests at up to 12,249 actual tokens. The
 repeat reused 12,248 tokens and the edit reused 6,028. All source-backed

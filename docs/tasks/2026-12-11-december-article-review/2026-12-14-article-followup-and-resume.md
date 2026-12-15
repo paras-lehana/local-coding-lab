@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Follow up the compact model's citation failures.**
+All nine source-backed Qwen3 Q8 replies had seven facts, and all omitted
+the `archiveTag` mapping. The `enabled` mapping was correct at 4K, pointed
+to the end policy at 8K and pointed to the start policy at 12K. The new
+diagnostic compares the same input unconstrained, with required keys,
+and with the same three path choices for each citation. The weighted
+observer retains priority. [Audit and prepared controls](../../../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Close the 12K rung and verify the next intake window.**
 Qwen3 Q8 held 12,249 actual input tokens in the 16K CPU slot. The cold,
 repeat and edited turns had all seven facts and four of six citations.

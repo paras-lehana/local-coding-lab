@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the queue and check citation attribution.**
+[Archived source mappings and matched requests](#16-december-2026--context-citation-attribution)
+
 **16 December. Complete the 12K context rung and continue weighted intake.**
 [12K grades and successor handoff](#16-december-2026--qwen3-q8-12k-occupied-context)
 
@@ -10799,3 +10802,49 @@ order and resource checks. Keep the 12K results as a CPU context diagnostic.
 All four 12K tests finished. Cache reuse made an identical repeat fast, while
 the cold and changed-source turns still took minutes. The next weighted queue
 has already taken over.
+
+## 16 December 2026 — Context citation attribution
+
+### A. Executive summary
+
+All nine source-backed Qwen3 Q8 answers gave the right facts. All nine
+omitted the archive citation. At 8K and 12K the model also attributed the
+enabled setting to two different wrong files.
+
+### B. Technical summary
+
+Matched the request, response and stream hashes for 12 archived finals
+from four closed Jobs. The same frozen grade reproduced the complete fact
+and citation results. Prepared a cold native comparison of an ordinary
+reply, required keys and required keys with the same possible paths for
+each citation.
+[Evidence and exact packet controls](../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Free memory safely | The inventory showed no loaded model to unload. |
+| Continue pending combinations | The format comparison has an occupied 4K arm and a 1K arm under its original compact profile. |
+| Move to the next model | Qwen4, LFM3 and compact Qwen3.5 remain in the active serial queue. |
+
+### D. Additional finding
+
+The 12K attribution error named the start policy. The 8K error named the
+end policy. Both correctly reported the current disabled value.
+
+### E. Pending
+
+The format comparison needs native replies. The weighted queue's memory
+floors were above its observed headroom at the audit snapshot.
+
+### F. Next decision
+
+Continue weighted admission and collect the prepared diagnostic in an
+eligible idle window. Grade citation accuracy independently of shape.
+
+### G. Manager copy block
+
+The compact model retained the facts through 12K of actual input. Its
+missing and wrong citations can still lead a coding agent to the wrong
+file. The follow-up tests whether constraining output format helps.

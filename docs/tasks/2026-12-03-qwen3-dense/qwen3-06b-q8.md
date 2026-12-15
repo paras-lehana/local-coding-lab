@@ -1,5 +1,13 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Verify the citation failure across the context ladder.**
+All nine source-backed replies supplied the right `archiveTag` value and
+omitted its citation. The `enabled` citation changed from the correct
+region policy at 4K to the end policy at 8K and the start policy at 12K.
+The new format checks require citation keys and optionally constrain the
+candidate paths. Each field receives the same choices.
+[Exact audit and follow-up](../../../reports/2026-12-16-qwen3-context-citation-attribution.md)
+
 **16 December. Complete the 12,249-token context rung.** The cold
 request took 911.03 seconds. The exact repeat reused 12,248 tokens and
 finished in 37.88 seconds. The changed-rule turn restored 6,028 tokens

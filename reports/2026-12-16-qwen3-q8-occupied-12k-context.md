@@ -3,8 +3,10 @@
 All four requests finished in one CPU Job. The three source-backed answers had
 **7/7 facts** and **4/6 citations**. The edited answer used the new rule. The
 omission control returned exact `UNKNOWN`. The source answers repeated the 8K
-failure pattern: they misattributed `enabled` and omitted the `archiveTag`
-citation. Each parsed as JSON and failed the full schema.
+field-level failures. At 12K they cited `docs/policy/start.md` for
+`enabled` and omitted the `archiveTag` citation. The 8K replies had cited
+`docs/policy/end.md` for `enabled`. Each parsed as JSON and failed the
+full schema. [Exact citation comparison](2026-12-16-qwen3-context-citation-attribution.md)
 [Exact native requests, grades and handoff](2026-12-16-qwen3-q8-occupied-12k-context.json)
 
 | Turn | Input tokens | Reused tokens | First visible | Full reply |
