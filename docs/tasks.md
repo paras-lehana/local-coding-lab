@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · publish application grades for 37 archived deployments.**
+Verified the raw request, reply and source bindings against their original
+seals. Recorded 32 full scores and five blocked scores in the main tables.
+The archive replay used zero new inference calls. The Q8 reasoning observer
+remains active while Windows is below its entry floor.
+[Canonical table](../reports/2026-12-15-experiment-tables-js-reapplication-v1/index.md)
+
 **15 December · seal the Qwen3 event grade and verify roster evidence.**
 Added the exact 1/12 result, preserved all 2,404 prior seals and regenerated
 one table page. Replaced the LFM3 Q4 checklist's mutable model-notes pin with

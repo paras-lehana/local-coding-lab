@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**15 December · connect repeated settings merges to the canonical matrix.**
+The matrix now carries the six new checks under the original configurations
+for 37 exact replies. Qwen4 Q4 led at 6/6. A Qwen3.5 9B cap-1024 arm
+and a Qwen3 4B Thinking cap-512 arm scored 4/6. The Q8 event reasoning
+waiter remains active. Its sample was 2.28 GiB available system RAM against
+a 4.45 GiB review floor. Continue from the 384-token and unrestricted cases
+in that Job, then re-evaluate the compact and weighted windows in order.
+[Main matrix](../../experiment-matrix.md)
+· [Article decisions and rankings](2026-12-14-post-article-status.md)
+
 **15 December · seal Qwen3's graded event case and verify the full roster.**
 The thinking-off Q8 result now has a canonical row. The LFM3 Q4 coding
 checklist uses an immutable evidence index, and the verified response

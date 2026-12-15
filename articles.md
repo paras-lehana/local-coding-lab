@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**15 December · compare actual JavaScript output across repeated merges.**
+Qwen4 Q4 passed all six application checks on its archived implementation.
+It still returned a Markdown fence. The fastest route to usable code depends
+on both the implementation and whether the client receives the required
+format. The two Phi-4-mini settings that scored 7/8 on the original merge
+each scored 3/6 on these additional checks. [Application benchmark](reports/2026-12-15-js-merge-reapplication.md)
+· [December decisions and rankings](docs/tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+
 **14 December · check a portable Inkling alternative to LookAtMyQuant.**
 Three smaller GGUFs have published Windows fit results. Our header reads
 confirmed the original expert scales and Q2_0 expert-down tensors. The

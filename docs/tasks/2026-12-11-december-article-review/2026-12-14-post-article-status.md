@@ -1,5 +1,16 @@
 # December article review and running comparison
 
+**15 December update.** All eleven articles have decisions below. The
+current matrix has **58 trained checkpoints with native replies**, **2,442
+sealed attempts** and **1,905 configurations**. This includes 37 archived
+JavaScript settings replies with new application checks. Qwen4 35B Q4 was
+the only 6/6 implementation and still delivered the original reply inside
+a fence. Qwen3.5 9B Q4 at cap 1,024 and Qwen3 4B Thinking Q6 at cap 512
+each scored 4/6. Five incomplete guest results have no full score. All 58
+expanded checklists have remaining cases. [Live cursor](2026-12-14-article-followup-and-resume.md)
+· [Current coverage](../../experiment-matrix.md)
+· [Application result details](../../../reports/2026-12-15-js-merge-reapplication.md)
+
 14 December 2026, 21:37 IST. The approach fixes the model, artifact, runtime,
 input bytes and deadline before trying a setting. It checks what the model
 actually received, whether it returned complete code, and what the saved
@@ -50,6 +61,7 @@ E: to **12.72 GiB free**. The earlier model quality ranks still apply.
 | 3. Compact coding | **Bonsai 2.5 27B PTQ1_0.** 8/9 facts, 7/8 citations and 34/34 frozen TTL/LRU checks on the unchanged inner code. The raw response was fenced, a Hindi path was altered, and a separate NaN case failed. |
 | Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS.** 11/12 tasks and 374 passing checks. One reached its output limit. Separate Flint releases have their own results. |
 | Strict SQLite delivery | **GPT-OSS 20B MXFP4 medium.** 20/20 frozen and 5/5 held-out interval checks. |
+| Reapplying JavaScript settings | **Qwen4 35B Q4, capped CPU.** 6/6 new behavior checks. It failed bare-source delivery. **Qwen3.5 9B Q4 cap 1,024** and **Qwen3 4B Thinking Q6 cap 512** tied at 4/6. |
 | Long two-turn history | **Qwen3.6 35B Q4 / 2 GiB expert cache.** Passed with 52,030 peak input tokens in 365.38 s. **Gemma 4 26B QAT** also passed at 52,231 in 631.56 s. |
 | Quick linked-file scan | **Bolt E4B Q4.** 7/9 facts, 6/8 citations in 98.66 s. Inventory and absent-file handling lost points. |
 | Warm bare greeting | **LFM3 1.7B Q4, thinking off.** Exact reply in 0.406 s. |
@@ -61,6 +73,12 @@ without visible text. A matched changed-rule save could change its rank.
 · [Exact history audit](../../../reports/2026-12-13-archived-long-history-verification.md)
 
 ## Next eligible runs
+
+The queue below records the 14 December admission order. On 15 December
+the HotRod direct, Bolt vision and matched Qwen3 Q4 windows closed without
+launching. The only active model reservation is the standalone Qwen3 Q8
+reasoning observer. Its floor is 4.45 GiB before review and 4.25 GiB at
+load. The observer sampled 2.28 GiB. [Current admission and sequencing](2026-12-14-article-followup-and-resume.md)
 
 | Order | Work | Current state |
 |---|---|---|

@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**15 December · lead the six JavaScript settings application checks.**
+The capped CPU reply's implementation passed 6/6 on repeated overrides,
+nested consumers, falsy values, Unicode and deeper settings. Its original
+reply failed bare-source delivery. This was the only 6/6 among 37 archived
+deployments and used zero new model requests. A separate live Continue
+save passed 6/6. Changed-rule reread and Copilot save are still open.
+[JavaScript archive comparison](../../../reports/2026-12-15-js-merge-reapplication.md)
+· [Measured task leaders](../2026-12-11-december-article-review/2026-12-14-post-article-status.md#measured-leaders)
+
 **14 December · first HotRod load deferred.** Peak available RAM was **4.73
 GiB** against **7 GiB** across 596 admission samples. The sealed 2K INT8
 request remains open. Bolt vision verified the terminal receipt and took

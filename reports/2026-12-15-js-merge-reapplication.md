@@ -1,5 +1,11 @@
 # JavaScript settings merges across successive overrides
 
+The canonical table now exposes both the full application score and the
+number of observed verdicts. Each result uses its original deployment and
+retains the frozen score. The 1,868 unrelated configurations show
+`not-tried`. [Tables](2026-12-15-experiment-tables-js-reapplication-v1/index.md)
+· [Exact archive-to-ledger bindings](2026-12-15-js-merge-reapplication-adoption.json)
+
 **15 December 2026.** Qwen4 35B Q4 was the only archived deployment to
 pass all six additional checks on ordinary JSON settings. Qwen3.5 9B Q4
 with a 1,024-token reasoning cap and Qwen3 4B Thinking Q6 with a

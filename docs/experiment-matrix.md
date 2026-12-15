@@ -1,11 +1,22 @@
 # Experiment coverage index
 
+**15 December · six application checks on archived JavaScript settings merges.**
+The matrix contains **2,442 sealed attempts across 1,905 configurations**.
+It retains all **2,405** earlier seals and **1,264,920** displayed cells.
+The two new columns cover 37 exact archived deployments. Thirty-two have
+a complete score, five have incomplete guest verdicts, and 1,868 other
+configurations default to `not-tried`. Qwen4 Q4 is the only 6/6 deployment.
+[Current tables](../reports/2026-12-15-experiment-tables-js-reapplication-v1/index.md)
+· [Table manifest](../reports/2026-12-15-experiment-tables-js-reapplication-v1/manifest.json)
+· [Adoption receipt](../reports/2026-12-15-js-merge-reapplication-adoption.json)
+· [Findings](../reports/2026-12-15-js-merge-reapplication.md)
+
 **15 December · seal the standalone Qwen3 0.6B Q8_0 event case.**
 The ledger has **2,405 sealed attempts across 1,905 configurations** and
 retains all 2,404 earlier seals. Thinking off, 2K context, CPU mmap and
 q8_0 KV produced valid fenced Python in 23.984 seconds. The isolated
 WASI checker measured **1/12** behavior groups and eleven errors.
-[Current tables](../reports/2026-12-15-experiment-tables-qwen3-event-v1/index.md)
+[Event adoption tables](../reports/2026-12-15-experiment-tables-qwen3-event-v1/index.md)
 · [Adoption receipt](../reports/2026-12-15-qwen3-q8-event-canonical-adoption.json)
 · [Exact settings and score](../reports/2026-12-15-qwen3-q8-event-result.md)
 

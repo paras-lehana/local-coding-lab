@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · carry the practical JavaScript checks into the model matrix.**
+Reused the frozen archive and its verified configuration bindings. Published
+two new columns across all configurations while keeping partial guest grades
+out of full-score comparisons. Updated the December article status and next
+eligible model. [Coverage index](experiment-matrix.md)
+
 **15 December · integrate the graded Qwen3 event reply into the canonical tables.**
 Verified the exact native stream and WASI grade inside a bounded offline Job.
 The full roster audit also found an LFM3 Q4 checklist reference to editable
