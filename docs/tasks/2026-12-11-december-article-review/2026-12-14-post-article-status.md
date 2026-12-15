@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**15 December. Bonsai CPU coding follow-up.** The compact scheduler admitted
+four matched plain and MTP requests. First visible text arrived in roughly
+four minutes. Three reached the time limit and one hit the commit floor.
+All saved replies were incomplete, and the earlier quality ranks still apply.
+[Exact four-way comparison](../../../reports/2026-12-15-bonsai-mtp-weighted-commit-stops.md)
+
 **15 December. Bonsai CPU hosting.** The 5.994 GB ternary file answered
 under current apps-open limits with initial prefetch and slot checkpoints
 disabled. The exact short reply took 17.19 s after startup. The result

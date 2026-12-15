@@ -1,5 +1,22 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Compare Bonsai with the external draft and one fixed coding prompt.**
+Keep apps open, replay the existing event task and preserve the 20-minute cap.
+Capture successful delivery separately from fit, visible text and code grades.
+[Case outcomes and next diagnostics](../reports/2026-12-15-bonsai-mtp-weighted-commit-stops.md)
+
+#### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+The compact Bonsai model can answer a short question on the Windows CPU.
+The four longer coding runs produced partial text and no complete solution.
+The strongest verified choice for reading project instructions and applying
+an edit remains Qwen4 35B. Separate tests will check whether Bonsai can deliver
+code more directly and whether its draft feature speeds up useful output.
+```
+
 **15 December. Run the first weighted Bonsai CPU control.** Preserve
 physical RAM and commit floors and leave owner applications open. Compare
 the shipped loader with the isolated Prism no-prefetch port. Then toggle

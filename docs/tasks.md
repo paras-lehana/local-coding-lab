@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December. Finish the four Bonsai MTP coding attempts.** All four
+compact-scheduler profiles sent the same event prompt. Three reached the
+20-minute deadline. The three-proposal profile reached the commit floor.
+The saved streams showed plans in comments and no completed code.
+Prepare direct-source wording and a separate terminal-counter diagnostic.
+[Startup, visible output, limits and memory](../reports/2026-12-15-bonsai-mtp-weighted-commit-stops.md)
+
 **15 December. Bonsai CPU loading and slot state.** The stock loader
 stopped at 1.57 GiB of free physical RAM. The modified loader reached
 readiness, then the default checkpoint run reached the commit floor.
