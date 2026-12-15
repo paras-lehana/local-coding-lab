@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+**15 December. Matched Qwen3 weight precision and hosting checks.** The
+matrix has **2,461 sealed attempts across 1,924 configurations**. Qwen3
+0.6B Q8 completed the event-reconciliation task and reproduced its prior
+1/12 implementation. The Q4 reply stopped inside the code at the output
+cap. The short Bonsai drafting arms and weighted Qwen4 scheduler check
+closed without sending requests.
+[Matched quant results](reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md) | [Matrix](docs/experiment-matrix.md)
+
 **15 December. Bonsai capacity and the next Qwen4 check.** The current
 matrix has **2,455 sealed attempts across 1,918 configurations**. Thirteen
 Bonsai CPU resource and timeout cases retain their exact settings with

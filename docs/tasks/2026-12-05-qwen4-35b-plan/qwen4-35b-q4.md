@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**15 December. Close the first compact weighted admission window.**
+Fifteen samples peaked at 6.277 GiB free physical RAM and 9.022 GiB
+available commit against the 7 and 12 GiB entry requirements. The
+installed, default-patch and enabled-patch arms await weighted replies.
+[Exact capacity and fresh plan](../../../reports/2026-12-15-qwen4-compact-weighted-admission-deferral.md)
+
 **15 December. Qualify the compact scheduler in the installed CPU closure.**
 The exact candidate supplied all 394 distinct required names and matched
 all 699 exported ordinals. The isolated server help test passed.

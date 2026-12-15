@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**15 December. Finish the matched Qwen3 CPU event comparison.** The Q4
+attempt returned an unfinished 1,024-token reply. Q8 reproduced its
+earlier 425-token reply byte for byte and inherited the exact 1/12
+grade. Both ran on b13016 with the same settings. Qwen4's weighted
+window closed at 6.277 GiB physical and 9.022 GiB available commit,
+while the four short Bonsai controls closed with zero requests.
+[Qwen3 pair](../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md) [Bonsai closeout](../reports/2026-12-15-bonsai-short-draft-counter-closeout.md)
+[Qwen4 admission](../reports/2026-12-15-qwen4-compact-weighted-admission-deferral.md) [Matrix receipt](../reports/2026-12-15-qwen3-event-precision-canonical-adoption.json)
+
 **15 December. Close Bonsai's 64-token controls and qualify Qwen4's compact
 DLL.** Three capped requests reached prefill. All four Jobs closed before
 any draft counters. Adopted thirteen exact CPU records in the matrix.

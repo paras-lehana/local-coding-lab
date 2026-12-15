@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December. Run the matched Qwen3 event pair after Bonsai.** Q4
+stopped at the output cap and Q8 reproduced the exact prior 1/12
+implementation at a natural stop. Same runtime, prompt and profile
+settings. The four Bonsai short arms closed without requests, and
+weighted Qwen4 remains pending after its first admission check.
+[Matched quant pair](../../../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md) [Bonsai short scopes](../../../reports/2026-12-15-bonsai-short-draft-counter-closeout.md)
+[Qwen4 capacity](../../../reports/2026-12-15-qwen4-compact-weighted-admission-deferral.md) [Table adoption](../../../reports/2026-12-15-qwen3-event-precision-canonical-adoption.json)
+
 **15 December. Advance from the Bonsai counter stops to Qwen4.** The
 64-token controls stopped before reporting draft counters. Modern
 Qwen4's compact DLL passed the installed ABI and weight-free server help
@@ -647,4 +655,4 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,455 sealed attempts, 1,918 configurations and zero fully closed expanded checklists**. The latest entries close the Bonsai CPU coding and capacity attempts. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+Current totals are **58 trained checkpoints with a response, 2,461 sealed attempts, 1,924 configurations and zero fully closed expanded checklists**. The latest entries include the matched Qwen3 event pair and the short Bonsai controls. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)

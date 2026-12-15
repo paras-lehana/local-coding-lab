@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December. Close the short sequence diagnostics.** Three Jobs
+stopped at the commit floor during startup. The remaining arm deferred
+after review. No prompt was sent, so draft acceptance remains open on
+the short sequence as well as the longer event comparison.
+[Short counter control receipts](../../../reports/2026-12-15-bonsai-short-draft-counter-closeout.md)
+
 **15 December. Close the 64-token draft-counter series.** The resident
 and commit guards stopped the CPU controls before stream output. Three
 of four dispatched the original event prompt. A short sequence probe

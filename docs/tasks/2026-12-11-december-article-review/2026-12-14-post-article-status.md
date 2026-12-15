@@ -1,5 +1,15 @@
 # December article review and running comparison
 
+**15 December. Matched precision check and refreshed queue.** There are
+**2,461 sealed attempts across 1,924 configurations**. Qwen3 0.6B Q8
+reproduced its 1/12 code at a natural stop. Q4 hit the output cap at
+1,024 tokens with unfinished code. All four short Bonsai arms sent zero
+requests. The Qwen4 compact comparison reached 6.28 GiB available
+physical RAM and 9.02 GiB available commit during admission. It still
+needs one window at 7 and 12 GiB respectively. The rankings below remain
+current.
+[Matched Qwen3 runs](../../../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md) | [Bonsai closeout](../../../reports/2026-12-15-bonsai-short-draft-counter-closeout.md) | [Qwen4 deferral](../../../reports/2026-12-15-qwen4-compact-weighted-admission-deferral.md) | [Current queue](2026-12-14-article-followup-and-resume.md)
+
 **15 December. Bonsai CPU coding follow-up.** The compact scheduler admitted
 four matched plain and MTP requests. First visible text arrived in roughly
 four minutes. Three reached the time limit and one hit the commit floor.

@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Continue after the Bonsai short diagnostics.** Verify the
+native scope receipts and run the pinned Qwen3 Q4 event case in an
+eligible window. Pair it with Q8 using the same CPU runtime, then
+preserve the actual output-stop states and exact grade source.
+[Matched evidence](../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md)
+
 **15 December. Continue the active model validation.** Verify the direct
 Bonsai run and its open counter queue. Preserve safe memory and event
 logging, and continue the next candidate's checklist without a new

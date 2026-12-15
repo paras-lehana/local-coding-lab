@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December. Match Q4 and Q8 on actual event input.** Both used the same
+341-token request, b13016 CPU runtime, q8_0 K/V cache and resident cap.
+Q4 reached 1,024 tokens inside its unfinished function. Q8 naturally
+stopped after 425 tokens and reproduced the earlier WASI-graded source
+byte for byte. Its exact grade remains 1/12.
+[Matched quant comparison](../../../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.md)
+
 **15 December · run both reasoning budgets at the 1 GiB cap.** Both
 requests hit 1,024 generated tokens. The 384 cap showed partial Python
 after 29.88 s, and the unrestricted request returned reasoning only.

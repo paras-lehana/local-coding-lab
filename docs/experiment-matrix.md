@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**15 December. Seal the matched Qwen3 event pair and four Bonsai short
+controls.** The matrix contains **2,461 attempts across 1,924
+configurations** and preserves all **2,455 previous seals**. Qwen3
+Q4 ended at the output cap. Matched Q8 reproduced the exact earlier
+1/12 source. The four short Bonsai rows had zero requests. They retain
+capacity outcomes without acceptance counts.
+[Current tables](../reports/2026-12-15-experiment-tables-qwen3-event-precision-v1/index.md)
+[Table manifest](../reports/2026-12-15-experiment-tables-qwen3-event-precision-v1/manifest.json)
+[Canonical adoption](../reports/2026-12-15-qwen3-event-precision-canonical-adoption.json)
+
 **15 December. seal thirteen Bonsai CPU attempts.** The matrix contains
 **2,455 attempts across 1,918 configurations** and retains all **2,442**
 previous seals. Four startup profiles stopped before a request. In the
