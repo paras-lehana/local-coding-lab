@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**15 December · follow up on the Bonsai under-6-GB article.** The two
+dry scheduler reservations reconstruct exactly from the pinned Prism
+source. A guarded single-CPU patch predicts about 622 MiB less fixed
+allocation for the target and draft together. The matched Windows build
+and weighted comparison are pending. [Bonsai source evidence](reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 **15 December · compare actual JavaScript output across repeated merges.**
 Qwen4 Q4 passed all six application checks on its archived implementation.
 It still returned a Markdown fence. The fastest route to usable code depends

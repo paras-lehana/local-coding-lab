@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-15",
+  "model": "Bonsai 2.5 27B PTQ1_0 with external MTP",
+  "runtime_release": "prism-b12303-ba8becb",
+  "source_revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "source_preflight": {
+    "verified_git_blob_count": 1600,
+    "verified_source_bytes": 26270140,
+    "archive_bytes_read": 8017920,
+    "stock_scheduler_sha256": "d8afd790b02a4f32a401b8a29c3bde08a449b23dabf6f53d510de14ac55327b7",
+    "candidate_scheduler_sha256": "82cae86c707fd437b45bbdaa6cfade7466f94f882cd334bb34b43f78895a53a1",
+    "patch_sha256": "53741c8ecc5db8e7e3930e17fff8ff413d67646c525db5f0c1d9d23318c75b93",
+    "patch_applied_and_reconstructed": true,
+    "cpu_stock_graph_optimize_hook": "null"
+  },
+  "two_arena_predicted_bytes_removed": 652216320,
+  "stock_bonsai_first_observation": {
+    "status": "admission-deferred",
+    "scheduled_window_seconds": 900,
+    "sample_count": 300,
+    "guarded_sample_count": 28,
+    "longest_qualifying_streak": 1,
+    "required_consecutive_samples": 2,
+    "guards_passed_peak_ram_bytes": 4161404928,
+    "result_sha256": "9cfe2accb1a6c8de89c579271237256b603882dc870bbc6a29d13946736ede5a",
+    "sample_log_sha256": "e5f8120ba7a5040d9d4abb2e72385050f516aa3dcb2dc62fd3e775e57110e566"
+  },
+  "stock_bonsai_followup_observation": {
+    "status_at_recording": "sampling",
+    "scheduled_window_seconds": 5400,
+    "entry_ram_bytes": 2684354560,
+    "commit_floor_bytes": 8589934592,
+    "job_limit_bytes": 939524096,
+    "watch_receipt_sha256": "0cb25cc2ebe14baeddc1740797b61e9c40f1986f93315fd14ae1b6ea20d8f7b2"
+  },
+  "matched_build": {
+    "prepared": true,
+    "target": "ggml-base",
+    "status": "stock-configure-admission-deferred",
+    "compiler": "MSVC x64 14.50.35717",
+    "sdk": "10.0.26100.0",
+    "parallel_build_jobs": 1,
+    "process_limit_bytes": 201326592,
+    "job_limit_bytes": 234881024,
+    "commit_floor_bytes": 8589934592,
+    "final_observed_ram_available_bytes": 2913550336,
+    "final_observed_commit_available_bytes": 6706589696,
+    "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+    "build_result_sha256": "a2c362b69eeafec580349f43a6248717f9942b763f83584523be6217144ef11f",
+    "native_compiler_started": false,
+    "abi_qualified": false
+  },
+  "installed_stock_base_sha256": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+  "installed_runtime_modified": false,
+  "weighted_requests": 0,
+  "quality_or_speed_score_added": false
+}

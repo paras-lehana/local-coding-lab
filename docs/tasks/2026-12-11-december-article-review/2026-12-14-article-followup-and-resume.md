@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**15 December · prepare a matched Prism scheduler build for Bonsai.**
+Verified 1,600 source files against the pinned Git tree and reapplied the
+single-CPU patch exactly. The two archived dry graph sizes predict 622 MiB
+less scheduler allocation. Keep Qwen3 weighted and stock Bonsai dry tests
+ahead of the experimental build. [Evidence and run order](../../../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 **15 December · compare Qwen4 CPU cache types and trace Bonsai's next gate.**
 All 13 fresh dry Qwen4 contexts passed. Q8 keys with Q4 values save
 320 MiB of nominal cache at 128K while keeping the Q8 sparse index.

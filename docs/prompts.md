@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · test whether the scheduler savings can be carried to Bonsai.**
+Verify the exact Prism source and compare stock and candidate `ggml-base`
+under the same toolchain. Require a clean ABI review and matching arithmetic
+controls before testing the candidate on the dry and weighted model pairs.
+[Patch and status](../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 **15 December · measure the effect of CPU K and V types.** Kept Qwen4's
 weights, compact scheduler and batch fixed while changing K and V types.
 All 13 fresh dry plans matched the expected allocation. Ran authored

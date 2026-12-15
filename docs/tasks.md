@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**15 December · prepare the isolated Bonsai scheduler build.** Verified the
+exact Prism source tree and applied the CPU scheduler patch. Prepared matched
+Windows build commands and kept the stock observers first in the queue.
+[Source proof and run order](../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 **15 December · verify CPU cache precision plans and graph output.**
 Completed 13 Qwen4 dry profiles across 16K, 64K and 128K and the native
 indexer and attention kernel controls. Matched the stock Prism scheduler

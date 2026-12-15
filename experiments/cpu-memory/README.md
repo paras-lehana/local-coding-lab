@@ -26,6 +26,13 @@ arena log only when the flag is `1` and single-copy scheduling is active.
 
 ## Check a Prism external draft without allocating its weights
 
+For the separate Prism CPU scheduler comparison, apply the [opt-in patch](prism-b12303-cpu-compact-sched.patch)
+with `git apply --unidiff-zero` at `ba8becbe83fc7026ead9775f9f9696b576f64417`.
+Build matched stock and candidate `ggml-base` libraries with shared libraries
+and dynamic backends enabled. Verify the candidate's exports and run the
+arithmetic harness in stock, candidate-off and candidate-on modes before
+the dry model probe. [Source proof and follow-up](../../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)
 against the pinned ba8becbe83fc7026ead9775f9f9696b576f64417 headers on
 Windows. Use a closure containing only the matching ggml-base, ggml,

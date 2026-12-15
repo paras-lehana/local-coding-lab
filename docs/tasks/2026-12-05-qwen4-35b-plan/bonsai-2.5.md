@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · prepare the opt-in Prism CPU scheduler.** Verified the
+exact 1,600-file GGML tree and reconstructed the patch. The source
+predicts 622 MiB less scheduler allocation across the dry target and
+external draft. Native build and matched comparison are pending.
+[Source proof and run order](../../../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+
 **15 December · tie both dry allocator failures to the Prism scheduler.**
 The stock source formula reproduces the 550,227,616-byte target request
 and the 103,500,240-byte draft request. A compact single-CPU scheduler

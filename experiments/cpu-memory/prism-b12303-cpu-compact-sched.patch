@@ -1,0 +1,30 @@
+diff --git a/ggml/src/ggml-backend.cpp b/ggml/src/ggml-backend.cpp
+--- a/ggml/src/ggml-backend.cpp
++++ b/ggml/src/ggml-backend.cpp
+@@ -1236,0 +1237 @@
++    bool lab_compact_cpu;
+@@ -1474,0 +1476,4 @@
++    if (sched->lab_compact_cpu) {
++        GGML_ASSERT(sched->hash_set.size >= (size_t) graph->n_nodes + graph->n_leafs);
++    }
++
+@@ -1810,0 +1816,4 @@
++    if (sched->lab_compact_cpu) {
++        GGML_ASSERT(sched->n_splits == 1 && sched->splits[0].n_inputs == 0);
++    }
++
+@@ -2313,2 +2322,7 @@
+-    const size_t ggml_sched_max_splits = graph_size; // at most there is one split for each node in the graph
+-    const size_t nodes_size = graph_size + ggml_sched_max_splits*GGML_SCHED_MAX_SPLIT_INPUTS*2;
++    const char * compact_cpu = getenv("GGML_LAB_COMPACT_CPU_SCHED");
++    sched->lab_compact_cpu = compact_cpu && strcmp(compact_cpu, "1") == 0 &&
++        n_backends == 1 && sched->n_copies == 1 && backends[0]->iface.graph_optimize == nullptr;
++    // One CPU without graph optimization requires no backend split copy descriptors.
++    const size_t ggml_sched_max_splits = sched->lab_compact_cpu ? 0 : graph_size;
++    const size_t nodes_size = sched->lab_compact_cpu ? sched->hash_set.size :
++        graph_size + ggml_sched_max_splits*GGML_SCHED_MAX_SPLIT_INPUTS*2;
+@@ -2324,0 +2339,4 @@
++    if (sched->lab_compact_cpu) {
++        GGML_ASSERT(sched->context_buffer != nullptr);
++        GGML_LOG_INFO("lab_cpu_scheduler: nodes=%zu arena_bytes=%zu\n", graph_size, sched->context_buffer_size);
++    }
