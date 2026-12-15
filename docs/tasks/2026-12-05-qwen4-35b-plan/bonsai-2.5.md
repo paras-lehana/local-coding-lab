@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · verify the Windows DLL contract.** All 352 distinct
+required names resolve against the pinned Prism stock library. The Qwen4
+experimental library listing lacks seven Prism functions. Use the matched
+Prism build for the scheduler and weighted trials.
+[Stock ABI and mismatch control](../../../reports/2026-12-15-bonsai-prism-stock-abi.md)
+
 **15 December · prepare the opt-in Prism CPU scheduler.** Verified the
 exact 1,600-file GGML tree and reconstructed the patch. The source
 predicts 622 MiB less scheduler allocation across the dry target and

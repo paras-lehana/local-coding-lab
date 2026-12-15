@@ -1,5 +1,10 @@
 # Prompt log — Local Coding Lab
 
+**15 December · verify whether the Qwen4 scheduler library could be reused.**
+Checked the exact Prism CPU closure and the archived Qwen4 candidate's
+exports. Preserve the dedicated Prism build because the Qwen4 DLL is
+missing seven required function names. [Symbol check](../reports/2026-12-15-bonsai-prism-stock-abi.md)
+
 **15 December · test whether the scheduler savings can be carried to Bonsai.**
 Verify the exact Prism source and compare stock and candidate `ggml-base`
 under the same toolchain. Require a clean ABI review and matching arithmetic

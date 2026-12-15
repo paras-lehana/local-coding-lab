@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**15 December · check the Prism DLLs before a Bonsai scheduler swap.**
+Stock resolves all 352 required function names. The archived Qwen4 candidate
+lacks seven, including the PTQ1_0 quantizer. The matched Prism build stays
+queued with the weighted Qwen3 and stock Bonsai observers still sampling.
+[Exact symbol controls](../../../reports/2026-12-15-bonsai-prism-stock-abi.md)
+
 **15 December · prepare a matched Prism scheduler build for Bonsai.**
 Verified 1,600 source files against the pinned Git tree and reapplied the
 single-CPU patch exactly. The two archived dry graph sizes predict 622 MiB

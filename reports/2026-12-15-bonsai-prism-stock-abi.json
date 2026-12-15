@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "release": "prism-b12303-ba8becb",
+  "source_revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "library_sha256": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+  "verifier_sha256": "830c03a4accd3c892d3e1728b903b21fc958ec8bfef0f39f021296bbcf60bb1e",
+  "linker_sha256": "ee9b29be652eee20affa6963a7ce54d01271b0f1b2443e315ea86469cbb95694",
+  "stock": {
+    "named_exports": 712,
+    "distinct_required_names": 352,
+    "file_import_counts": {"ggml.dll": 9, "ggml-cpu-x64.dll": 70, "llama.dll": 307},
+    "missing_required_names": [],
+    "all_dump_jobs_closed": true,
+    "inspection_job_commit_cap_bytes": 100663296,
+    "capture_receipt_sha256": "29f8898bf73fd19660769590b0475bfe5fe728de939b5473242295b48f849e37",
+    "dump_sha256": {
+      "ggml-base.dll": "3dca267db73c23d6467aaa9cf989b188ce1afa952e328649d274607b278c18b7",
+      "ggml-cpu-x64.dll": "df05d55597fac28244753cc4f461d6cafb42150961e685539e9fc4b79ccae384",
+      "ggml.dll": "65cfe9a47dd504691b749a719ea6a1d2b598451abf91ddd7ce9c928e59766ccb",
+      "llama.dll": "18a622153be63fe1856f0ddf12da0f16369e4e50e7e4c145ea08edfc215f416b"
+    }
+  },
+  "synthetic_negative_controls": {
+    "missing_gguf_add_tensor_exit_code": 1,
+    "changed_gguf_add_tensor_ordinal_exit_code": 1,
+    "forwarded_symbol_exit_code": 2,
+    "control_receipt_sha256": "f91aa56aed8d891f782572511258d4730569ca29780369cbb00876dd37f4f59d"
+  },
+  "qwen4_b13016_archived_negative_control": {
+    "source_revision": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "active_binary_tested": false,
+    "export_count": 699,
+    "missing_release_symbols": {
+      "llama.dll": ["ggml_gated_delta_net_replay", "ggml_gated_delta_net_rows", "ggml_gated_delta_net_set_raw_gates"],
+      "ggml-cpu-x64.dll": ["quantize_row_pq1_0_ref", "quantize_row_pq2_0_ref", "quantize_row_pq2_0m_ref", "quantize_row_ptq1_0_ref"]
+    },
+    "export_listing_sha256": "a8216ec8f1e297c3f0b2d7444605a203043072d0244966236d05ffbb84aa53fa",
+    "comparison_receipt_sha256": "8031ab987096ad15ee8ff0e19865da8648416bace7c899354a8df5bbdc25833f",
+    "exit_code": 1
+  },
+  "native_model_inferences": 0,
+  "candidate_prism_build_verified": false
+}

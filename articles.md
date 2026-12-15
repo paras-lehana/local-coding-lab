@@ -4,7 +4,10 @@
 dry scheduler reservations reconstruct exactly from the pinned Prism
 source. A guarded single-CPU patch predicts about 622 MiB less fixed
 allocation for the target and draft together. The matched Windows build
-and weighted comparison are pending. [Bonsai source evidence](reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+and weighted comparison are pending. The Qwen4 experimental DLL lacks
+seven functions required by Prism, including the PTQ1_0 quantizer.
+[Source evidence](reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
+· [ABI comparison](reports/2026-12-15-bonsai-prism-stock-abi.md)
 
 **15 December · compare actual JavaScript output across repeated merges.**
 Qwen4 Q4 passed all six application checks on its archived implementation.

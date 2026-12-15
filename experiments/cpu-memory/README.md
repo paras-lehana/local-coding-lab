@@ -33,6 +33,11 @@ and dynamic backends enabled. Verify the candidate's exports and run the
 arithmetic harness in stock, candidate-off and candidate-on modes before
 the dry model probe. [Source proof and follow-up](../../reports/2026-12-15-bonsai-prism-compact-scheduler-preflight.md)
 
+The [Windows symbol verifier](check-ggml-windows-abi.py) checks the rebuilt
+library against both the matched build's export table and the shipped DLLs'
+required imports. Collect MSVC listings with `link.exe /dump /nologo`.
+[Commands and stock compatibility results](../../reports/2026-12-15-bonsai-prism-stock-abi.md)
+
 Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)
 against the pinned ba8becbe83fc7026ead9775f9f9696b576f64417 headers on
 Windows. Use a closure containing only the matching ggml-base, ggml,

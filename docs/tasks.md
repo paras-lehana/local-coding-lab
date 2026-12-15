@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**15 December · prove the Prism stock DLL symbol inventory.** Checked 712
+exports, 352 distinct requirements and the actual Qwen4 mismatch. Added an
+offline verifier and exercised the stock and rejected cases.
+[Bonsai ABI evidence](../reports/2026-12-15-bonsai-prism-stock-abi.md)
+
 **15 December · prepare the isolated Bonsai scheduler build.** Verified the
 exact Prism source tree and applied the CPU scheduler patch. Prepared matched
 Windows build commands and kept the stock observers first in the queue.
