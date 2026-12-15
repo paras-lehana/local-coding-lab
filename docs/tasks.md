@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**15 December · close the native sampler-only check.**
+The 12 upstream tests, UTF-8 checks and explicit 384-token and unlimited
+controls passed. All build and execution Jobs exited cleanly. These
+results verify the sampler mechanism with authored tokens. The pending
+weighted comparison retains its 4.45 GiB review floor.
+[Exact execution receipt](../reports/2026-12-15-qwen3-q8-model-free-sampler.json)
+
+**15 December · confirm the file-to-final boundary for eight deployments.**
+Separated source retrieval, post-read tool searches and reasoning-only
+output. GPT-OSS high carried three files in its interrupted request after
+two had completed. Confirmed the two selected LFM3 budget changes on the
+archived input paths and retained the pending weighted trials.
+[Exact source and timing review](../reports/2026-12-15-six-file-completion-after-source-delivery.md)
+
 **15 December · publish application grades for 37 archived deployments.**
 Verified the raw request, reply and source bindings against their original
 seals. Recorded 32 full scores and five blocked scores in the main tables.

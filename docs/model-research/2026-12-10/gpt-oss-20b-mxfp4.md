@@ -1,5 +1,13 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**15 December · account for work after all six files arrived.**
+Low spent 285.69 seconds on post-read search. Medium spent 207.20
+seconds across three searches. High reached a partial stream from a
+request carrying three file bodies, with usage complete through the
+earlier two-file turn. All three ended without visible text. Keep the
+matched no-catalog native result open after its RAM stop.
+[Source boundary and stream review](../../../reports/2026-12-15-six-file-completion-after-source-delivery.md)
+
 **14 December ? held-out SQLite result schema.** Medium effort
 gave the correct rows and column names on all five interval databases.
 Low effort passed three and split nested bookings using the preceding

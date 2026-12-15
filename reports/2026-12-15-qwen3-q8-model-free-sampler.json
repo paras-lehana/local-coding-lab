@@ -1,0 +1,56 @@
+{
+  "standalone_sampler_runtime_manifest_sha256": "c8287c5a2b3ce93697b833e387729a8e41d25f780d1e407090501af3278edf89",
+  "witness_source_sha256": "6264df3fd1100013db29830c22a0c19c608298f0c592e4b9ccf55d6c7a06c607",
+  "upstream_source_sha256": {
+    "common/reasoning-budget.cpp": "3ac520b5289785dd6e97bc807808e43a2c1390891b682348aad1648e15f69766",
+    "common/trie.cpp": "5cbc1015b28486d322f10626365fa5ec50b4e0fe616a4edc56724ea3c8208307",
+    "common/unicode.cpp": "95966aaf516b62d2ef8bdc2ac8743e14d109945932eb5b62c8d9581fdc9d425b",
+    "tests/test-reasoning-budget.cpp": "64e2fe6cb09c288bf8dedec10cd9081eb04e5ab002f67d836008ae5c8febe5f8",
+    "common/reasoning-budget.h": "caa964f91855368b140a69bc90eab5aa0dcebc94c0128096b5a2b044636cdd75"
+  },
+  "native_binary_sha256": "ce62dc765d5a53dad8d66601833238071c6a6bbe32be9222f24b255f1164ef07",
+  "native_log_sha256": "e377b8e2e2aa3c9cc7a41f98327f77f5b9de6ac55f726c805b30881810a68210",
+  "stages": {
+    "qwen_reasoning_budget_smoke": {
+      "receipt_sha256": "7947a21682ed24fc8d09340f09ad8668a4e3928317270e08bc37448e979f0e30",
+      "wall_seconds": 2.1918195000034757,
+      "peak_commit_bytes": 98467840
+    },
+    "reasoning-budget": {
+      "receipt_sha256": "c5f65df3a899c68cbeab41166f73bf59fa3761d679ef659634ebda8e70c9a9c6",
+      "wall_seconds": 1.6732125999988057,
+      "peak_commit_bytes": 89047040
+    },
+    "trie": {
+      "receipt_sha256": "5fb4296bfdb5f6fa6f743dcd79a1138d69162bc9793b97b8ca1eb6cdf4a9f1af",
+      "wall_seconds": 0.9430232999729924,
+      "peak_commit_bytes": 59944960
+    },
+    "unicode": {
+      "receipt_sha256": "544332944cfb95b43133ab67bad0269ff8da25bf634af92a56669cea53ec6279",
+      "wall_seconds": 0.5939215999678709,
+      "peak_commit_bytes": 48451584
+    },
+    "link": {
+      "receipt_sha256": "f12e7ef2e49bea473116dd3ce831ab02785901119d9eaf49ac9f309ce0df6397",
+      "wall_seconds": 0.1547170000267215,
+      "peak_commit_bytes": 11460608
+    },
+    "native": {
+      "receipt_sha256": "12b6ea5194b3a39ceb69279b264312f599853b37f4583d3be28193b70299ddf4",
+      "wall_seconds": 0.11454580002464354,
+      "peak_commit_bytes": 2691072
+    }
+  },
+  "upstream_passed_aggregate": true,
+  "focused_budget_controls": [
+    384,
+    -1
+  ],
+  "offline_compile_and_sampler_caps_mib": [
+    160,
+    192
+  ],
+  "model_entry_floors_changed": false,
+  "native_generation_requests": 0
+}

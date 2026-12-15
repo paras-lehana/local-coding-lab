@@ -1,5 +1,21 @@
 # December article follow-up and experiment cursor
 
+**15 December · close the model-free Qwen3 sampler test.**
+The linker retry and executable passed all upstream checks. Forced
+closure at 384 and unrestricted behavior across 1,024 authored tokens
+both reproduced. The standalone weighted observer still needs enough
+physical RAM to execute the two real coding requests.
+[Sampler evidence and current native comparison](../../../reports/2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
+**15 December · use different final controls for LFM3 and GPT-OSS.**
+All four LFM3 Q4 catalogs exhausted the final 1,024 tokens after six
+verified reads. GPT-OSS low and medium did separate searches after all
+six files were present. The existing LFM3 budget gate passed the expanded
+archive replay. Give the GPT-OSS final-only comparison its fresh native
+window after the prior RAM stop. Qwen3 Q8 reasoning still holds its
+standalone reservation.
+[Exact comparison and queued controls](../../../reports/2026-12-15-six-file-completion-after-source-delivery.md)
+
 **15 December · connect repeated settings merges to the canonical matrix.**
 The matrix now carries the six new checks under the original configurations
 for 37 exact replies. Qwen4 Q4 led at 6/6. A Qwen3.5 9B cap-1024 arm

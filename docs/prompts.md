@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+**15 December · finish the pending Qwen3 sampler-only retest.**
+Retried the previous unresolved logging symbol in an isolated harness.
+Verified the upstream controls and the two exact reasoning budgets with
+authored tokens. The weighted observer retains its original RAM floors.
+[Sampler and model-request status](../reports/2026-12-15-qwen3-q8-event-reasoning-controls.md)
+
+**15 December · verify what the file models did after reading instructions.**
+Replayed the retained LFM3, GPT-OSS and compact Qwen requests and streams.
+Confirmed which requests carried all six bodies, measured post-read tool
+turns and verified the existing final-budget gate across all four LFM3
+catalogs. [Evidence](../reports/2026-12-15-six-file-completion-after-source-delivery.md)
+
 **15 December · carry the practical JavaScript checks into the model matrix.**
 Reused the frozen archive and its verified configuration bindings. Published
 two new columns across all configurations while keeping partial guest grades

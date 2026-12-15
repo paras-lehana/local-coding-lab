@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**15 December · locate the six-file bottleneck across four Q4 catalogs.**
+Eager-3 reached exact source delivery in 66.73 seconds of request time.
+The other catalogs took 102.75 to 132.36 seconds. All four supplied six
+file bodies and used all 1,024 final tokens without visible text. The
+archived controls justify holding the file phase fixed and comparing
+the queued post-read reasoning cap and larger total output allowance.
+[Comparative evidence](../../../reports/2026-12-15-six-file-completion-after-source-delivery.md)
+
 **14 December · reopen the Q6 file case in HotRod's waiting window.**
 The same reviewed 8K CPU f16 request can start with 5 to under 6 GiB
 available RAM while HotRod stays prelaunch and has sufficient runway.

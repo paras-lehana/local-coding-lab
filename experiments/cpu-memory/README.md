@@ -1,5 +1,20 @@
 # Bounded Windows CPU preparation stages
 
+## Verify native reasoning budget transitions without weights
+
+Build the [small C++ harness](qwen_reasoning_budget_smoke.cpp) as a
+separate executable with `common/reasoning-budget.cpp`, `common/trie.cpp`
+and `common/unicode.cpp` from b11838 at `4231b23dc2c46661d01157aac5245bdcf03ce4b1`.
+Use the pinned source's `include`, `common`, `ggml/include` and `tests`
+include directories, C++17 and the `LLAMA_SHARED` and `GGML_SHARED` defines.
+On Windows, link the build's `llama.lib` and `ggml-base.lib` and place the
+matching CPU DLL directory on the executable's loader path. Verify all
+12 upstream cases, the UTF-8 checks and both added budget cases. The
+unrestricted arm uses `INT_MAX` inside the standalone sampler. A server
+may omit that sampler for an unrestricted request depending on the other
+controls. [Pinned sampler construction](https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/common/sampling.cpp#L310-L326)
+· [Windows execution receipt](../../reports/2026-12-15-qwen3-q8-model-free-sampler.json)
+
 **11 December · prepare direct Qwen4 cache residency measurements.** The pinned b13016 CPU build has separate attention, sparse-index and recurrent buffers. The opt-in trace records their host address ranges for page queries. The isolated patch applied cleanly and its two reconstructed sources match byte for byte. The 47 stock link inputs and 10 runtime files passed their hash checks. A two-object replacement build waits for the exact Magistral replay to close or defer. The linked DLL, runtime parity and live page measurements are pending. [Trace patch and controls](../../reports/2026-12-11-qwen4-host-arena-trace-preflight.json)
 
 ## Sample Windows paging during a known workload
