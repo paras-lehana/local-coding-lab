@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Measure the second occupied-context rung.** The ledger has
+2,483 attempts across 1,942 settings. At 8,201 input tokens, Qwen3 Q8 used
+about the same process memory as at 4,118. The cold request took 375.33
+seconds and its exact repeat took 26.05. The repeated answer kept all
+seven facts and four of six citations. The focused edit reused 4,004
+tokens and returned the changed rule. Both omissions were exact.
+[8K measurements](../../../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
 **16 December. Close the live 4K compact context test.** The ledger holds
 2,475 sealed attempts across 1,934 settings for 58 checkpoints with observed
 responses. The Qwen3 Q8 repeat finished about 7.4 times faster than its cold

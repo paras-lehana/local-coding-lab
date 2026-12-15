@@ -1,5 +1,17 @@
 # December article follow-up and experiment cursor
 
+**16 December. Complete the 8K rung across the original and focused scopes.**
+The old cold request took 375.33 seconds and its exact repeat took
+26.05 seconds. One wrong citation and one omission brought citation
+accuracy to 4/6. The edited turn restored 4,004 tokens and reached its
+deadline during prefill. A fresh scope primed exactly those tokens and
+the edited request finished in 272.45 seconds with the current rule and
+4/6 citations. Both omissions returned exact `UNKNOWN`. The weighted
+Qwen4, LFM3 and Qwen3.5 observer remains first. A verified standby can
+take over after an empty natural close. The actual 12K rung stays open.
+[8K measurements and follow-ups](../../../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+· [Live standby receipt](../../../reports/2026-12-16-after-8k-weighted-standby.json)
+
 **16 December. Complete the compact Qwen3 4K occupied rung.**
 The 16K CPU profile reused 4,117 tokens of an identical 4,118-token
 request and 1,963 after a middle change. The model gave seven exact facts

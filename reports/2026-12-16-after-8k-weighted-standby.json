@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "state": "standby-waiting-for-exact-predecessor-close",
+  "standby_controller_sha256": "b2b3fb0fef289e00ac54a4923390388c217d8ac6df71be291da9baddc1b21c2d",
+  "standby_plan_sha256": "ad7ef72afbb0b2913e67e2a72928ef766296f7c8c2762cc45d760cfc6215eb6a",
+  "standby_marker_sha256": "291a147ddc539ac8b5a59f3c8df919d54a2d19898036a7d85f69e8c2eb4f5bb8",
+  "previous_marker_sha256": "ad0aa073d0651b1a43939372e25d9e1b8c80fc2fd480cd7c8f56da8694eebcea",
+  "same_predecessor_identity_confirmed": true,
+  "predecessor_alive": true,
+  "standby_alive": true,
+  "standby_resident_bytes": 29216768,
+  "previous_dispatches": 0,
+  "carry_controls_passed": 5,
+  "profiles_in_original_order": [
+    "qwen4",
+    "lfm3",
+    "q8-control",
+    "q6-extended",
+    "q4-extended",
+    "q8-extended"
+  ],
+  "latest_sample_utc": "2026-12-15T22:12:33.476972+00:00",
+  "latest_available_ram_gib": 5.227146148681641,
+  "latest_available_commit_gib": 6.057796478271484,
+  "sample_count_at_snapshot": 721,
+  "peak_available_commit_gib": 6.620903015136719,
+  "weighted_available_commit_floor_gib": 12,
+  "compact_available_commit_floor_gib": 6.75,
+  "requires_empty_natural_terminal_and_no_dispatch_markers": true,
+  "weighted_engine_started_by_standby": false
+}

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete the Qwen3 Q8 occupied-8K comparison.** The cold
+request took 375.33 s. Its identical repeat reused 8,200 tokens and
+finished in 26.05 s with the same answer. Both answers had 7/7 facts
+and 4/6 citations. The edited request restored the exact 4,004-token
+prefix and reached its remaining deadline. A focused retry primed
+those tokens, returned the current rule and kept 7/7 facts. Both
+omission checks returned exact `UNKNOWN`.
+[Native evidence and follow-up](../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
 **16 December. Run the Qwen3 Q8 4K occupied-context comparison.**
 Four terminal responses confirmed cold, identical, changed-middle and
 omitted-source behavior. The identical request reused 4,117 tokens, and

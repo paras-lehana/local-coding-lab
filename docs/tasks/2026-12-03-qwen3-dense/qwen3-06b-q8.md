@@ -1,10 +1,18 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Complete the 8,201-token occupied-context cases.** The cold,
+repeated and primed edit answers finished with 7/7 facts and 4/6 citations.
+The repeat reused 8,200 tokens. The first edit reached its deadline with
+1,125 fresh tokens left. The focused edit reused 4,004 tokens and returned
+the changed rule in 272.45 seconds after priming. Both omission requests
+returned exact `UNKNOWN`. The 952 MiB KV allocation stayed the same.
+[8K context evidence](../../../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
 **16 December. Complete the 4K occupied-context diagnostic.** A 16K CPU
 slot retained all seven facts after a middle edit and withheld a value
 when the source was absent. Five of six citations were exact in each
 source-backed answer. The cold request took 111.73 seconds and the exact
-repeat took 15.03. The 8K and 12K occupied cases remain open.
+repeat took 15.03. See the newer 8K result above.
 [Four native results](../../../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
 
 **16 December.** Both exact Q8 1,536-token retries exhausted the

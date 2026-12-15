@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the occupied-context and next-model queue.**
+[8K results and changed-rule control](#16-december-2026--qwen3-q8-8k-occupied-context)
+
 **16 December. Continue the live plan at the next admitted context setting.**
 [Qwen3 occupied context, exact grading and handoff](#16-december-2026--qwen3-q8-occupied-context)
 
@@ -10695,3 +10698,53 @@ the 120-second compact measurements as a distinct diagnostic cohort.
 The local model passed all required fact checks at 4K input and reused nearly
 the entire prompt on an exact repeat. It missed one required source citation.
 The CPU Job closed cleanly, and the next-model queue is live.
+
+## 16 December 2026 — Qwen3 Q8 8K occupied context
+
+Continue the authorized comparisons while retaining the existing memory
+and process guards. Move to the next weighted profile when it qualifies.
+
+### A. Business summary
+
+The 8K cold reply took 375 seconds. The cached repeat took 26 seconds
+and returned the same answer, with all seven facts and four citations.
+
+### B. Technical summary
+
+Ran 8,201 native input tokens at the same 16K CPU q8_0 settings as the
+4K comparison. The initial edit reused 4,004 tokens and stopped during
+prefill at its 172-second deadline. The process still held about 1.596 GiB
+resident and the log showed a 952 MiB KV allocation. The Job closed safely.
+[Changed-rule follow-up](../reports/2026-12-16-qwen3-q8-8k-edit-prefix.json)
+[Measured data](../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check resource limits | Reused the previous launch thresholds and preserved the event record. |
+| Test the next context size | Collected two complete 8K answers and one deadline, then finished the edit and omission in focused scopes. |
+| Keep the model plan moving | The main observer resumed after each Job. A standby is waiting for a verified empty close. |
+
+### D. Additional finding
+
+The expired edit had 1,125 fresh tokens left at its last progress record.
+The runtime emitted one primer token with a zero-token request. The
+explicit one-token retry primed 4,004 exact tokens and the edit then
+completed in 272.45 seconds, with the changed rule verified.
+
+### E. Pending
+
+The 12K cases and weighted model profiles remain pending.
+
+### F. Next decision
+
+Keep the 8K timeout and the completed edit as separate outcomes. Yield
+to the weighted observer when its next profile qualifies. The standby
+requires a terminal receipt and zero prior dispatches. [Standby evidence](../reports/2026-12-16-after-8k-weighted-standby.json)
+
+### G. Manager copy block
+
+The 8K repeat was about fourteen times faster than the cold request.
+The focused retry returned the changed rule and each complete source
+answer missed two required citations. The weighted observer has priority.

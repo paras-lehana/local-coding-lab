@@ -1,5 +1,25 @@
 # Experiment coverage index
 
+**16 December. Add the five focused 8K edit and omission requests.**
+The ledger holds **2,483 sealed attempts across 1,942 configurations**.
+The two omission requests and the primed changed-rule request have grades.
+The two primer records capture input and output counts as diagnostics.
+All 2,478 previous seals are intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-8k-prefix-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-8k-prefix-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-8k-prefix-canonical-adoption.json)
+· [Native comparison](../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
+**16 December. Add the three Qwen3 Q8 occupied-8K attempts.**
+The matrix holds **2,478 sealed attempts and 1,937 configurations**.
+Cold and repeat responses completed. The changed-rule request reached
+its deadline after restoring a 4,004-token prefix and remains ungraded.
+All 2,475 prior seals are intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-occupied-8k-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-occupied-8k-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-occupied-8k-canonical-adoption.json)
+· [Native results](../reports/2026-12-16-qwen3-q8-occupied-8k-context.md)
+
 **16 December. Add the four Qwen3 Q8 occupied-context cases.**
 The matrix holds **2,475 sealed attempts and 1,934 configurations**.
 The 16K CPU slot served a 4,118-token cold request, identical repeat,
