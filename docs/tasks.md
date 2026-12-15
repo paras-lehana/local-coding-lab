@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**15 December. Reread the eleven articles and resume the native queue.**
+Revised the preferred Qwen4 precision, occupied context, Windows Tandem,
+Strata 0.2.31 and compact model cases against the benchmark approach.
+Reverified the open Qwen release identity and pinned Strata release
+metadata. Published three native Qwen3.5 2K CPU attempts with exact input
+and clean Job closure. Q6 and Q4 hit the cap, and Q8 stopped at the
+physical RAM floor. The 2,468 attempts across 1,929 configurations still
+cover 58 trained checkpoints. Qwen4 and LFM3 retain the next weighted
+opportunities. [Eleven reviews](../articles.md#december-article-by-article-review)
+· [Rank and next tests](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
+· [Matched compact results](../reports/2026-12-15-qwen35-2k-matched-event-native.md)
+
 **15 December. Verify RAM accounting and prepare the next precision
 comparison.** An independent Windows API matched the benchmark's
 available-commit counter. Standby was 98.86% of available physical RAM in

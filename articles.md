@@ -149,6 +149,33 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**15 December · reread all eleven and check current releases.** The
+[article table](#december-article-by-article-review) records the claims,
+limitations and local decision for each article. The apparent **435B**
+title describes the already-tested **Qwen4-35B-A3B**. Qwen lists a 35B
+trunk, about 3B active, a separate 20B lookup and a 2B draft head.
+The published Q5 and Q6 GGUFs exist. Use the same IQ4_NL lookup for the
+trunk comparison, since the stock higher-precision packages also change
+the lookup. [Official model card](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+· [Exact shard and table plan](reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
+
+Strata 0.2.31 says the app now loads an installed model in place and
+improves the v2 to v3 update. Changes to context, KV, drafting or Loop
+still trigger a preparation step. We verified the two small release
+manifest hashes and resolved the exact Windows Control ZIP from the
+release metadata. The earlier 0.2.30 plan defects remain valid for that
+version. Exercise recorded local inventory, versioned package selection
+and download accounting before a weighted 0.2.31 run.
+[Release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)
+· [Lab follow-up](docs/tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md#decisions-from-the-recheck)
+
+An independent H100 study saw MTP gains on several engines and did
+not reproduce a gain in its llama.cpp condition. Its KV formats and
+throughput belong to that hardware and runtime. Keep no draft as the
+3080 baseline, then try one and two proposals with the exact same
+prompt, budget and draft head. Grade useful code and final delivery
+alongside prefill and generation. [H100 study](https://arxiv.org/abs/2612.17856v1)
+
 **15 December · test Tandem's Windows policy claims.** The pinned v0.7.0
 source accounted for all routed experts in 20 CPU policy cases. Frequency
 based fetch can help a hot set survive cold scans. The gain disappeared on
@@ -356,6 +383,8 @@ medium or xhigh effort. Low may render on this template, and Prism says its
 behavior is close to xhigh. Score an actual native low response only if testing
 that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-guides/getting-started/text-generation-models) ·
 [PrismML model card](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
+
+### December article-by-article review
 
 | Supplied article | What the author reports | What it means on our RTX 3080 | Experiment or decision |
 |---|---|---|---|

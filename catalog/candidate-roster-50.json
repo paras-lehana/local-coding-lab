@@ -1669,7 +1669,7 @@
         "scope": "Exact artifact metadata; existing verified local downloads only where linked reports attest. New rows are not downloaded."
       },
       "fit_tier": "small",
-      "runtime_gate": "Own Q8 and Q4 CPU0/16K/q8_0 KV/think-off greeting and 1K qualifiers observed. Exact Q4 frozen coding reached all prompts. Q6 and extended context, file, media, Indic and editor coverage remain open.",
+      "runtime_gate": "Own Q8 and Q4 CPU0/16K/q8_0 KV/think-off greeting and 1K qualifiers observed. Q4, Q6 and Q8 each generated on the matched 2K CPU coding profile. Extended context, file, media, Indic and editor work remains open.",
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "status": "incomplete",
@@ -1678,7 +1678,7 @@
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
         "common_coding": "Q4 delivered ten frozen replies and did not pass a whole task. The archived Q8 pool returned three passes among nine bounded verdicts. The Infinity guest CPU interruption preceded a cleanup assertion and the case has no verdict. Windows Node confirmed 3/9 independently scored cases. The first-rejection behavior failed, the process rejection monitor passed for that scenario, and Infinity hit the V8 heap limit. The original combined-suite grade remains unset. Supplemental weighted scheduling: CPU Q8 returned 0 correct profits in 5 numerical verdicts and preserved 3 of five inputs. CPU Q8 passed 0/4 complete dependency-scale cases.",
         "long_context": "Q4 and Q8 have native 1,029-token controls. Q4 recovered facts but missed strict paths. The separate 0.75 GiB resident 4,125-token Q4 rung closed without inference after 297 samples and no consecutive passing pair. The original 36 Q4/Q6/Q8 cases subsequently deferred without a model request after 474 samples peaked at 4.91 GiB available. Those context cases remain unfinished.",
-        "useful_precision_and_settings": "Q6/Q8 matched Indic admission deferred. CPU Q4 is measured at 16K, q8_0 KV and thinking off. The exact 4,096-output replay deferred after 480 samples reached a 4.37 GiB peak against its 6 GiB floor. The TypeScript and JavaScript requests remain pending. The separate 2K event comparison verified all eight serialized tokenizer records across the installed Q4, Q6 and Q8 files and projected 352 prompt tokens. Its Q6-first window closed before load. Q4 and Q8 remain pending at 2K, and the separate 16K precision comparisons retain their existing conditions.",
+        "useful_precision_and_settings": "All three 2K CPU runs received an identical 352-token rendering and used q8_0 KV with thinking off. Q6 and Q4 emitted unfinished source at the 1,024-token cap in 50.09 and 63.81 seconds. Q8 streamed partial source before the physical RAM stop at 2.972 GiB. No complete source grades. The separate 16K precision, Q6/Q8 Indic, and 4,096-output TypeScript and JavaScript comparisons remain open.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "partial-or-not-tried",
@@ -1709,8 +1709,8 @@
           "evidence_sha256": "0090aba9f4e662d446ee8bcfb2f4bdb75cad34d26d4b69cfa65907924440fdbc"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.json",
-          "evidence_sha256": "cdb81df302e4fffddfc0ac70d3c120401b09a4727a1869951541a34badf3a836"
+          "evidence_reference": "reports/2026-12-15-qwen35-2k-matched-event-native.json",
+          "evidence_sha256": "f3013f5f5511857815fd913f9ec0dc42f870b1f806b1f873d404dfdd6d744e39"
         },
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",

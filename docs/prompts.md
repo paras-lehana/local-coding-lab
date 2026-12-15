@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Reread the eleven model articles, revise the active plan,
+and continue the tests.** [Article review, ledger and current leads](#15-december-2026--eleven-article-recheck-and-live-compact-trial)
+
 **15 December. Continue the model comparison safely with apps open.**
 Verify the running queue and check whether Windows already counts
 reusable memory. Prepare the smaller CPU-only comparison in a separate
@@ -9978,3 +9981,69 @@ sessions. The existing queue retained Bolt, then LFM3, then HotRod. No app
 was closed and no native model answer or quality score was added in this
 pass. [Current status](tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md)
 · [Measured limits](../reports/2026-12-14-sync-planner-native-token-budget.md)
+
+
+## 15 December 2026 ? eleven-article recheck and live compact trial
+
+The owner asked to reread the benchmark approach, review eleven supplied
+articles, use them to revise the plan, keep testing, and report the current
+leaders and open work. Reviewed the local copies of ten articles and the
+Strata article supplied in the message. Checked primary sources and current
+release metadata. [Article decisions](../articles.md#december-article-by-article-review)
+
+### A. Business summary
+
+Qwen4 35B leads this PC's multi-file instruction test and saved editor
+change. Original Flint leads the broad coding suite. Qwen3.6 35B leads the
+verified long two-turn test. The new articles improve the comparison plan.
+
+### B. Technical summary
+
+The matched 2K Qwen3.5 0.8B CPU run used identical 352-token input,
+q8_0 K/V and thinking off. Q6 and Q4 stopped at 1,024 tokens after 50.09
+and 63.81 seconds. Q8 streamed partial code before stopping at 2.972 GiB
+available RAM. All three Jobs closed cleanly. No code grades were assigned.
+We verified the Windows Strata 0.2.31 metadata, the public Qwen4 release
+identity and the existing current metric evidence. [Exact local report](../reports/2026-12-15-qwen35-2k-matched-event-native.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Reread approach and review every supplied article | Done. Each claim has a summary, limit and local decision. |
+| Update the plan and give current ranks | Done. Added the occupied-context, fixed-table precision, build and compact-runtime decisions. |
+| Resume the testing | In progress. Three native compact runs sealed. Weighted Qwen4 and LFM3 remain in the serial queue. |
+
+### D. Additional finding
+
+The article titled 435B describes the released 35B model already tested
+in the lab. Strata's 0.2.31 release fixes installed-model loading behavior,
+while changing context, KV, drafting or Loop still prepares the pack.
+
+### E. Pending and deferred
+
+| Work left | Condition |
+|---|---|
+| Weighted Qwen4 and LFM3, changed-rule saved edit and occupied context | Fresh admission with one Job and exact input and output evidence. |
+| Higher precision, Tandem, Strata, Flash, Inkling and Bonsai | Continue the registered sequential arms with the documented fit and runtime checks. |
+
+### F. Agent suggestions
+
+Keep the measured Qwen4 Q4 high profile with the 512-token reasoning cap
+for the next code comparison. Escalate effort on the same inputs only
+when it gives a measurable improvement in completed work.
+
+### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- We reviewed all eleven articles and updated the testing plan for this PC.
+- Qwen4 leads on following project instructions and saving a correct edit. Flint leads the broad coding suite. Qwen3.6 leads the measured long conversation test.
+- We ran three smaller-model settings. Two ran out of answer space, and one stopped when available memory fell. All three results are recorded.
+
+Suggested next steps
+- Run the next Qwen4 test when memory allows, then check whether it rereads a changed rule and saves the correct edit.
+- Compare longer conversations and higher-precision models on the same tasks before choosing a replacement.
+```

@@ -1,6 +1,12 @@
 # 5 December 2026 experiment plan · Qwen4-35B-A3B versus Flash-Next
 
-**Current checkpoint, 9 December.** [Start here for measured standings, the next live edit, quant and engine trials](2026-12-09-research-and-resume.md).
+**Current checkpoint, 15 December.** [Active run order and open cases](../2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+· [Article decisions and measured standings](../2026-12-11-december-article-review/2026-12-14-post-article-status.md).
+The next weighted Qwen4 probe compares stock and compact runtimes. The
+changed-rule editor save, occupied-context ladder and fixed-table
+precision comparison follow the runtime qualification.
+
+**9 December checkpoint.** [Measured standings, the next live edit, quant and engine trials as recorded on 9 December](2026-12-09-research-and-resume.md).
 
 **Current handoff.** Start with the [owner-switch checkpoint and next-phase matrix](2026-12-06-next-phase.md). It overrides the older launch and queue states below. Qwen4 Q4_K_M is installed and remains the first model on resume.
 

@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**15 December. Add the three matched Qwen3.5-0.8B CPU coding attempts.**
+The matrix holds **2,468 sealed attempts and 1,929 configurations**
+and preserves all **2,465 previous seals**. Q6 and Q4 exhausted their
+output budget. Q8 stopped at the physical RAM guard after streaming
+partial source. All three used the same 352-token prompt and share one
+trained checkpoint. The measured model rankings are unchanged.
+[Tables](../reports/2026-12-15-experiment-tables-qwen35-event-precision-v1/index.md)
+· [Manifest](../reports/2026-12-15-experiment-tables-qwen35-event-precision-v1/manifest.json)
+· [Adoption](../reports/2026-12-15-qwen35-event-precision-adoption.json)
+· [Native report](../reports/2026-12-15-qwen35-2k-matched-event-native.md)
+
 **15 December. Seal the unrestricted Qwen3 extended attempt.**
 The matrix has **2,465 attempts across 1,926 configurations** and
 preserves all **2,463 previous seals**. The new configuration retains a

@@ -1,5 +1,18 @@
 # December article review and running comparison
 
+**15 December. Recheck the eleven articles against the current lab.**
+The retained corpus has 58 trained checkpoints with a native reply,
+2,468 sealed attempts and 1,929 configurations. All 58 expanded
+checklists still have work. The matched Qwen3.5 0.8B trial closed with
+two output caps and one RAM stop, leaving all three code grades unset.
+Qwen4 leads the
+instruction-heavy and saved-edit tests. Flint leads the broad frozen
+coding suite. Qwen3.6 leads the measured long two-turn test. This
+is a task-by-task ranking because the three results use different tests.
+[Current ledger](../../experiment-matrix.md)
+· [Latest matched trial](../../../reports/2026-12-15-qwen35-2k-matched-event-native.md)
+· [Serial resume cursor](2026-12-14-article-followup-and-resume.md)
+
 **15 December. Source-only wording on the Qwen3 compact control.**
 The 0.6B Q4 reply still opened a fence and ran out of output before
 finishing. That removes this exact phrasing as a fix on the frozen
@@ -82,6 +95,14 @@ E: to **12.72 GiB free**. The earlier model quality ranks still apply.
 
 [Longer reviews and evidence by article](../../../articles.md#9-december-2026--eleven-articles-on-local-coding)
 
+## Decisions from the recheck
+
+1. **Keep Qwen4 Q4 high with a 512-token reasoning cap as the coding reference.** The six-file task checks source facts and citations. The next live test adds a changed rule, two saved files and independent tests of their contents. Capture the actual bytes Continue sends. Require an answer that correctly incorporates the changed rule and refuses to invent a missing rule. Use low or off for simple requests and compare xhigh on the harder cases with the same answer reserve. A result that exhausts the budget while reasoning has no complete implementation. [Measured settings](../../tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md)
+2. **Treat long context as an occupied working set.** At one 16K slot, replay cold, identical, changed-middle and omitted-source turns on the frozen input before escalating actual occupancy to 32K, 64K and 128K. Record model-weight placement, n-gram table, private commit, available and resident RAM, dedicated and shared VRAM, KV allocation, occupied tokens and prefix reuse. Compare q8 KV placement first. Change KV precision or the physical microbatch in separate runs. The 1M model limit and the reported H100 NVFP4 pool are architecture and backend evidence. The local result needs the complete source and all held-out recalls. [Qwen architecture](https://huggingface.co/Qwen/Qwen4-35B-A3B#model-overview) · [H100 experiments](https://arxiv.org/abs/2612.17856v1)
+3. **Separate precision from placement and lookup.** Published Q5 and Q6 with a constant IQ4_NL table need 35.89 and 37.91 GiB respectively. The pinned stock Q5 and Q6 sets use 39.47 and 47.45 GiB and change the table too. Verify the native same-table path, reuse the verified table where practical, and add the disk reserve before each transfer. Compare Q4/Q5/Q6 on source use, executable code and the saved change. Use the smaller whole-package quants only as a separate fit comparison. [Exact byte and loader evidence](../../../reports/2026-12-10-qwen4-constant-engram-precision-preflight.json)
+4. **Benchmark stock expert caching before the forks and draft heads.** Use the linked Windows stock/Tandem pair on the installed Qwen4, single slot, exact routing and draft off. Run stock cache-off, stock cache-on and Tandem at the same cache budget. Test v0.7.0 frequency/LRU and lending once its full build is ready. Keep Linux direct SSD reads in their own cohort. Strata 0.2.31 adds a useful regression case for starting an installed pack versus changing its settings. The verified release metadata pins the Windows Control 0.1.80 ZIP to **63,731,451 bytes** and SHA-256 `4fc1cac2b13fc1d9d7691c318e629ff433e6815c7b40ea1c6b56d4cf40681374`. It pins the Windows app to **104,591,822 bytes** and SHA-256 `df876ed7f56df56ad8ae438dde10e5d1af76836c102dac664c1ea3cae1fc0c81`. Only the small manifest and checksum files were fetched here. For sealed evidence of package behavior, check installed-load, same-setting, changed-setting and missing-engine paths before allowing any automatic pack transfer. [Tandem maintainer's raw results](https://github.com/ewhacc/tandem.cpp/blob/main/docs/results.md) · [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)
+5. **Keep both compact candidates, with evidence before fine-tuning.** Try native Inkling at the released three passes and ordinary Q4, then its separately packaged 5.4 GB candidate. Score visible completion within a fixed output budget plus a separate extended diagnostic. For Bonsai, compare its existing trained packings and current native settings before adding training. Both must show a correct saved diff, recovery from an absent file and literal Devanagari path handling. The Flash two-pass adapter remains a controlled test at the same quant, effort and draft-off setting. Start with stock medium and xhigh. Compare correct completed tasks per hour alongside reasoning-token counts. [Inkling release](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [PrismML packings](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md#bonsai-25-formats) · [Flash adapter](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next)
+
 ## Measured leaders
 
 | Task | Result and limit |
@@ -104,11 +125,11 @@ without visible text. A matched changed-rule save could change its rank.
 
 ## Next eligible runs
 
-The queue below records the 14 December admission order. On 15 December
-the HotRod direct, Bolt vision and matched Qwen3 Q4 windows closed without
-launching. The only active model reservation is the standalone Qwen3 Q8
-reasoning observer. Its floor is 4.45 GiB before review and 4.25 GiB at
-load. The observer sampled 2.28 GiB. [Current admission and sequencing](2026-12-14-article-followup-and-resume.md)
+The current serial observer has closed all three compact Qwen3.5
+profiles and retains Qwen4 and LFM3 as the next eligible native runs.
+The table below preserves the 14 December order. The HotRod direct,
+Bolt vision and earlier Qwen3 Q4 windows closed without launching.
+[Current admission and sequencing](2026-12-14-article-followup-and-resume.md)
 
 | Order | Work | Current state |
 |---|---|---|
