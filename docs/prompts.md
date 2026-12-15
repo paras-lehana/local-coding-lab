@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Continue the live plan and check safe memory recovery.**
+[Measured reference and next native cases](#15-december-2026--answer-budget-and-serial-handoff)
+
 **15 December. Reread the eleven model articles, revise the active plan,
 and continue the tests.** [Article review, ledger and current leads](#15-december-2026--eleven-article-recheck-and-live-compact-trial)
 
@@ -10046,4 +10049,67 @@ What's done
 Suggested next steps
 - Run the next Qwen4 test when memory allows, then check whether it rereads a changed rule and saves the correct edit.
 - Compare longer conversations and higher-precision models on the same tasks before choosing a replacement.
+```
+
+## 15 December 2026 — Answer budget and serial handoff
+
+The owner asked to continue the full test plan, check whether memory
+could safely be freed, and proceed to the next eligible model. The prior
+turn added three native compact observations and the first serial
+observer still owns its window.
+
+### A. Business summary
+
+The known-correct answer fits the original budget. An extended comparison
+will check whether extra answer space helps the observed compact models
+finish. The waiting successor preserves the weighted-model priority.
+
+### B. Technical summary
+
+The 12/12 authored source uses 470 tokens. The verified offline tokenizer
+reproduced all 352 native prompt IDs. A 1,536-token output and 128-token
+reserve fit in 2K with 32 positions left. Simulated dispatch checked four
+compact settings and two weighted routes. The successor waited on the exact
+first observer's process handle and verified its terminal report, then
+began sampling both weighted and all four compact profiles.
+[Exact measurement and plan](../reports/2026-12-15-qwen35-event-answer-budget-followup.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safe memory recovery | Done. Verified the two exact observer processes and zero loaded lab engines. Desktop applications stayed open. |
+| Continue tuning and the next model | In progress. Four compact controls are registered behind the two weighted candidates and verified with stubbed calls. |
+| Complete every checklist | In progress. This turn adds a measured answer budget and dispatch evidence before the next real launch. |
+
+### D. Additional finding
+
+The current two observers accounted for 54.9 MiB of private memory
+combined at verification. The Qwen3.5 model test compares answer
+completion separately from executable behavior.
+
+### E. Pending and deferred
+
+| Remaining work | Admission or next action |
+|---|---|
+| Qwen4 and LFM3 weighted tests | Fresh 12 GiB commit window and 7 or 5 GiB RAM, respectively. |
+| Qwen3.5 Q8 retry, then Q6/Q4/Q8 extended | Existing compact memory floors and a single native Job. Test complete source only in the isolated runner. |
+
+### F. Agent suggestions
+
+Keep the original Q8 replay as a control. Compare the larger allowance
+in the same slot before changing context or reasoning. A verified
+complete reply qualifies for the twelve behavior checks.
+
+### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- A known-correct answer fits within the original answer allowance. We registered a longer test to see whether the smaller model can finish its code with more room.
+- We found no idle lab model to unload. The two waiting processes use little memory, and desktop applications stayed open.
+
+Suggested next steps
+- Run Qwen4 or LFM3 when enough memory is available. In a smaller window, retry the interrupted Q8 case and compare the three smaller-model settings with a longer answer allowance.
 ```

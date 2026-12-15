@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the serial handoff on the actual Windows
+processes.** The predecessor closed after 415 samples, below weighted
+admission. The successor proved the closure, carried Qwen4 and LFM3
+forward, and started fresh sampling for the six cases.
+[Handoff and memory evidence](../reports/2026-12-15-qwen35-event-answer-budget-followup.md)
+
+**15 December. Measure the event answer budget and register the next
+serial CPU window.** The exact 12/12 authored solution uses 470 tokens
+and the offline tokenizer reproduces all 352 native input IDs. A 1,536
+token answer plus the 128-token margin leaves 32 positions in the
+2K slot. The live successor waits on the existing observer's exact
+Windows handle, with unattempted Qwen4 and LFM3 ahead of the Q8
+control and three extended profiles. A process inventory found zero
+loaded lab engines. [Measured budget and dispatch checks](../reports/2026-12-15-qwen35-event-answer-budget-followup.md)
+
 **15 December. Reread the eleven articles and resume the native queue.**
 Revised the preferred Qwen4 precision, occupied context, Windows Tandem,
 Strata 0.2.31 and compact model cases against the benchmark approach.
