@@ -7,6 +7,15 @@ The original base and external draft still pass their model loaders
 with weight allocation disabled. The weighted comparison remains open.
 [Allocation sizes and Windows Job receipts](2026-12-15-bonsai-dry-allocator-reservation.json)
 
+The pinned Prism scheduler formula reconstructs the larger
+**550,227,616-byte** target arena and the **103,500,240-byte** draft arena
+exactly. It uses separate scheduler instances for their **27,232** and
+**5,120** node capacities. A single-backend compact arena is a candidate
+for a separate Prism test. Applying the equivalent formula predicts
+about **622 MiB** less combined scheduler reservation.
+[Prism scheduler source](https://github.com/PrismML-Eng/llama.cpp/blob/ba8becbe83fc7026ead9775f9f9696b576f64417/ggml/src/ggml-backend.cpp#L2113-L2128)
+· [Exact reconstruction of the archived requests](2026-12-15-bonsai-prism-scheduler-source-match.json)
+
 The same 4K target context subsequently passed with a **704 MiB process
 limit and 736 MiB Job limit**. Windows recorded **647.20 MiB** peak Job
 commit. Model, KV and recurrent buffers remained at zero. The CPU-only

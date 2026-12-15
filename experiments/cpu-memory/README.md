@@ -1,5 +1,15 @@
 # Bounded Windows CPU preparation stages
 
+## Compare native cache precision on authored inputs
+
+Compile the [cache control](ggml-cache-precision-smoke.cpp) with C++17,
+`GGML_SHARED` and the pinned b13016 `ggml/include` directory. On Windows,
+link `ggml.lib` and `ggml-base.lib` and run beside the corresponding CPU
+DLLs. Pass the absolute path to the matching CPU backend DLL. The test
+compares indexer selections and Flash Attention outputs with F16
+references and requires no model files.
+[Scope, settings and results](../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
 ## Check the compact single-CPU scheduler
 
 Apply the [opt-in patch](llama-b13016-cpu-compact-sched.patch) with

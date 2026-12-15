@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · verify CPU cache precision plans and graph output.**
+Completed 13 Qwen4 dry profiles across 16K, 64K and 128K and the native
+indexer and attention kernel controls. Matched the stock Prism scheduler
+formula to both previous Bonsai requests for the next model investigation.
+[Qwen4 results](../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+· [Bonsai source match](../reports/2026-12-15-bonsai-prism-scheduler-source-match.json)
+
 **15 December · qualify a compact single-CPU scheduler through 128K.**
 Verified the candidate imports and 699 exports against its build parent.
 Stock and both candidate modes each passed eight graphs. All six Qwen4 dry

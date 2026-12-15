@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · measure the effect of CPU K and V types.** Kept Qwen4's
+weights, compact scheduler and batch fixed while changing K and V types.
+All 13 fresh dry plans matched the expected allocation. Ran authored
+native indexer and Flash Attention graphs against F16 and checked Bonsai's
+earlier allocation requests against its own pinned scheduler source.
+[Cache precision evidence](../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
 **15 December · investigate the fixed CPU scheduler RAM reservation.**
 Built an opt-in DLL, pinned its matched stock comparison and verified each
 arithmetic control. Qwen4 reached dry context readiness at 16K, 64K and

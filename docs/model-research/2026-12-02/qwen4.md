@@ -1,5 +1,12 @@
 # Qwen4 release research · hosted Max and open 35B-A3B
 
+**15 December · measure the cache precision trade-off.** All 13 dry
+configurations passed with the same CPU Qwen4 artifact. At 128K, Q8/Q4
+reduces the cache plan by 320 MiB compared with Q8/Q8. Q4 keys changed
+more top-eight indexer selections in the authored test. Compare Q8/Q4
+and Q8/F16 with Q8/Q8 on the weighted rule and code task.
+[Cache plans and native controls](../../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
 **15 December · measure a smaller CPU-only scheduler arena.** The opt-in
 DLL passed arithmetic parity against its matched stock build. The six
 Qwen4 CPU dry contexts through 128K used a 1.20 MiB scheduler arena. The

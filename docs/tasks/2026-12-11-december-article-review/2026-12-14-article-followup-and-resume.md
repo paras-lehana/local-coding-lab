@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**15 December · compare Qwen4 CPU cache types and trace Bonsai's next gate.**
+All 13 fresh dry Qwen4 contexts passed. Q8 keys with Q4 values save
+320 MiB of nominal cache at 128K while keeping the Q8 sparse index.
+The authored CPU controls give Q8 keys better top-eight agreement with
+F16. The pinned Prism scheduler formula matches both Bonsai allocator
+requests exactly. A bounded Bonsai observer is waiting for the stock
+2.50 GiB dry control. Qwen3 retains weighted priority.
+[Qwen4 cache matrix](../../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+· [Bonsai source and allocation match](../../../reports/2026-12-15-bonsai-prism-scheduler-source-match.json)
+
 **15 December · measure Qwen4 with the opt-in compact CPU scheduler.**
 The matched stock and both candidate modes passed eight arithmetic
 checks each. Six dry probes through 128K allocated a 1.20 MiB scheduler arena.

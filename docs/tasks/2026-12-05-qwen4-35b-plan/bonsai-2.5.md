@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · tie both dry allocator failures to the Prism scheduler.**
+The stock source formula reproduces the 550,227,616-byte target request
+and the 103,500,240-byte draft request. A compact single-CPU scheduler
+is a separate Prism experiment. A bounded observer is waiting for the
+stock pair's 2.50 GiB dry admission window.
+[Exact allocation reconstruction](../../../reports/2026-12-15-bonsai-prism-scheduler-source-match.json)
+
 **15 December · exercise the exact Prism loader before generation.**
 Both model objects and the standalone 1,024-token external MTP context
 passed with weight allocation disabled. The dry target graph stopped

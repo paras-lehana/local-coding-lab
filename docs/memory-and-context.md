@@ -1,5 +1,11 @@
 # RAM, VRAM, quantization and context
 
+**15 December · compare Qwen4's CPU cache precision.** At 128K, the native
+planner reports **3,263.09 MiB** for F16/F16, **1,763.09 MiB** for Q8/Q8,
+**1,443.09 MiB** for Q8/Q4 and **963.09 MiB** for Q4/Q4. Q8/Q4 preserves
+the Q8 sparse index. The paired authored CPU graph controls recorded
+larger output differences with Q4 values. [Native plans and scores](../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
 **15 December · measure Qwen4's native CPU memory plans at 16K, 64K and 128K.**
 With Q8 K and V, nominal attention KV grows from 170 to 680 to 1,360 MiB.
 The sparse index grows from 42.5 to 170 to 340 MiB. Recurrent state stays

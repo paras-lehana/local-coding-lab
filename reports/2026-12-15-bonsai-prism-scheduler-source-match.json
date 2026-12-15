@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "scope": "Pinned Prism source and archived native allocation replay",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "native_generation_requests_this_check": 0,
+  "allocation_inputs": {
+    "max_split_inputs": 30,
+    "tensor_descriptor_size": 336,
+    "graph_struct_size": 96,
+    "object_size": 32
+  },
+  "cases": [
+    {
+      "context": "4K target",
+      "nodes": 27232,
+      "hash_slots": 65537,
+      "stock_request_bytes": 550227616,
+      "reconstructed_request_bytes": 550227616,
+      "compact_arena_formula_bytes": 1230496,
+      "predicted_bytes_removed": 548997120,
+      "stock_native_log_sha256": "3dbd1f6fb47bc59a4919a1275301944e206591ff7423b56c70494e5fc8f76ce7"
+    },
+    {
+      "context": "1K external draft",
+      "nodes": 5120,
+      "hash_slots": 16411,
+      "stock_request_bytes": 103500240,
+      "reconstructed_request_bytes": 103500240,
+      "compact_arena_formula_bytes": 281040,
+      "predicted_bytes_removed": 103219200,
+      "stock_native_log_sha256": "05fb8620d32ef4fa9a632b984989f994ab58fc75f0e0f8db2c0703ade9b382f4"
+    }
+  ],
+  "two_scheduler_predicted_bytes_removed": 652216320,
+  "references": {
+    "stock_ggml_scheduler": "https://github.com/PrismML-Eng/llama.cpp/blob/ba8becbe83fc7026ead9775f9f9696b576f64417/ggml/src/ggml-backend.cpp#L2113-L2128",
+    "stock_cpu_null_optimize_hook": "https://github.com/PrismML-Eng/llama.cpp/blob/ba8becbe83fc7026ead9775f9f9696b576f64417/ggml/src/ggml-cpu/ggml-cpu.cpp#L177-L194"
+  },
+  "status": "native_archive_requests_reproduced_prism_compact_variant_pending",
+  "stock_dry_entry_ram_bytes": 2684354560,
+  "stock_paired_dry_observation": {
+    "watch_record_sha256": "1be174dfa700cd4c342f34f877c4bfda15338e8ec58ac7ed5de90ebdf4ccbd04",
+    "status_at_recording": "live-waiting",
+    "maximum_wait_seconds": 900,
+    "job_limit_bytes": 939524096,
+    "process_limit_bytes": 905969664,
+    "yield_priority": "existing Qwen3 Q8 weighted operation"
+  }
+}
