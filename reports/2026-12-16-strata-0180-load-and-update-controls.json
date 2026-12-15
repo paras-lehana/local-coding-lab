@@ -1,0 +1,167 @@
+{
+  "date_local": "2026-12-16",
+  "scope": "Model-free release policy, context-reader and update/rollback tests. No desktop install and no native inference.",
+  "release": {
+    "app_version": "0.2.31",
+    "control_version": "0.1.80",
+    "source_commit": "53f58154dc32c889d34be7ccd2a0985fc4fa97c7",
+    "asset": "https://github.com/Niko1221/Strata/releases/download/v0.2.31/strata-control-0.1.80-windows-x86_64.zip",
+    "asset_bytes": 63731451,
+    "asset_sha256": "4fc1cac2b13fc1d9d7691c318e629ff433e6815c7b40ea1c6b56d4cf40681374",
+    "selected_source_bytes": 6375782,
+    "source_receipt_sha256": "549991045141ed68e08d8f1dbef479723f23aa169c1758375d8bf90daae56537",
+    "app_and_test_files": {
+      "app/host/src/lib/load-decision.ts": {
+        "bytes": 2465,
+        "git_blob": "2501186c9d925ee344f9c2e4857a484f6233cf05",
+        "sha256": "d847c1ff0a35ebe0dade3dbfcc7211cdcc4130ae499fcc98d2f155bf67d422cc"
+      },
+      "app/host/src/components/NativeModels.tsx": {
+        "bytes": 61327,
+        "git_blob": "15e33c40be1d000b516841334f81b7fef6914e7b",
+        "sha256": "2b113da2667f407bc8805fd01b09d8ab4c476625177b3bb9fb0e06634eae5e46"
+      },
+      "app/host/tests/load-decision.test.mjs": {
+        "bytes": 7195,
+        "git_blob": "d362ad56c556c94bfbaaa2726d554168bbc6dc8d",
+        "sha256": "6086788ea35d41504118252a093c895b63ac0ae48eb587946e3053870bcf86e6"
+      },
+      "terminal/tests/terminal/test_load_context_reader.py": {
+        "bytes": 4008,
+        "git_blob": "da394b0246758bf3b466fc38ea49fb9ddefc4425",
+        "sha256": "8f931d9b3c8f01666f3d633bcb20ed4b5057010806079a35c011b64226c1641e"
+      },
+      "terminal/tests/terminal/test_qwen4_v3_update.py": {
+        "bytes": 53711,
+        "git_blob": "1131d594a527e4ceaf8bb17bdadf7f880c534bdc",
+        "sha256": "5ed22dc290eeb7ff760dde7e85312a2b13e979a414df3d66217c2229938e3692"
+      }
+    }
+  },
+  "reader_comparison": {
+    "old": {
+      "context": null,
+      "control_context": null,
+      "kv": "int8",
+      "ready": true,
+      "images": "off",
+      "ready_with_missing_engine": false,
+      "missing_engine_reported": true,
+      "context_flag": "--max-ctx",
+      "fixture_files_only": true
+    },
+    "new": {
+      "context": 131072,
+      "control_context": "131072",
+      "kv": "int8",
+      "ready": true,
+      "images": "off",
+      "ready_with_missing_engine": false,
+      "missing_engine_reported": true,
+      "context_flag": "--max-ctx",
+      "fixture_files_only": true
+    }
+  },
+  "tests": {
+    "exact_publisher_python": {
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "node_assertions": {
+      "tests": 7,
+      "pass": 7,
+      "fail": 0,
+      "skipped": 0
+    },
+    "node_test_note": "Six upstream groups use Node native type stripping in place of esbuild. The seventh group passes the two actual Control rows to the unchanged decision function.",
+    "full_load_receipt_sha256": "e0779ce23a4aa5c69e57ffc0c35a8406554ffade1cbff4859a0f06cccc4c4360",
+    "test_job_receipts": {
+      "new-reader": {
+        "receipt_sha256": "f9a672ac5bbda91738b035d450eaea417515d37529d832982666827ac60ce5f7",
+        "stdout_sha256": "b49db6f155bb0793b8f4b0ec7aac710867555ea48d257fa0be133fc9047f5597",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_job_commit_bytes": 43483136
+      },
+      "old-reader": {
+        "receipt_sha256": "3d1ccc4b43e5b80d32dc664c9b7ed76851d942a0ba7c5585b722cd046ac79958",
+        "stdout_sha256": "b302dc7130d21a6e020865c49de619190ecd1c9351ea467b36d58e0ed85d33cd",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_job_commit_bytes": 42455040
+      },
+      "publisher": {
+        "receipt_sha256": "7012975ca37a3f49af4181d4069802205125bfb9ae13f4467c063a0e05d5de44",
+        "stdout_sha256": "6bb5f1f863b9103052f2608ddb94c49dcacb856d9de8957963fe9128d55428db",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_job_commit_bytes": 100036608
+      },
+      "node": {
+        "receipt_sha256": "1c9ab4c6385e017de10eb7bae5c8ad8af45261c6fd97ce8f44ea31b8689a6596",
+        "stdout_sha256": "0ff745e7f03115f5fda6b788bb626d9b3b3f6b58faedd7cbf94c1adb70fce9fa",
+        "exit_code": 0,
+        "owned_job_empty": true,
+        "peak_job_commit_bytes": 40292352
+      }
+    }
+  },
+  "engine_preview": {
+    "installed-verified": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": true,
+      "engine_update": {
+        "version": "0.1.79",
+        "gb": 0.91,
+        "installed": "0.1.77"
+      }
+    },
+    "missing": {
+      "gb": 0,
+      "engine_missing": true,
+      "engine_usable": false,
+      "engine_update": {
+        "version": "0.1.79",
+        "gb": 0.91,
+        "installed": "0.1.77"
+      }
+    },
+    "integrity-rejected": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": false,
+      "engine_update": {
+        "version": "0.1.79",
+        "gb": 0.91,
+        "installed": "0.1.77"
+      }
+    },
+    "unexpected-read-error": {
+      "gb": 0,
+      "engine_missing": false,
+      "engine_usable": true,
+      "engine_update": {
+        "version": "0.1.79",
+        "gb": 0.91,
+        "installed": "0.1.77"
+      }
+    }
+  },
+  "engine_preview_job_receipt_sha256": "edb9357c6a04afa8a0657406c5f7d8abac662434f0e5b7784f758104cced1bd8",
+  "engine_preview_receipt_sha256": "e8d7942a7f49db4a8a3b06944db87be917b94e50c9710ecca1105f977bf28110",
+  "engine_preview_gate": "An unknown inventory exception leaves engine_usable true. A zero model-download estimate does not establish engine availability or update cost. Verify component identity independently before launch.",
+  "active_native_queue": {
+    "exact_observer_live_at_seal": true,
+    "observed_samples": 154,
+    "weighted_or_compact_dispatches": [],
+    "last_available_ram_bytes": 3998973952,
+    "last_available_commit_bytes": 7157084160,
+    "last_disk_free_bytes": 13955538944
+  },
+  "model_requests": 0,
+  "weights_transferred": 0,
+  "gpu_engines_started": 0
+}

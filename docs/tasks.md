@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December. Qualify Strata Control 0.1.80 without model weights.**
+The pinned Windows package reported the saved 131,072-token context
+from an installed Qwen4 fixture. The real app function selected direct
+load for unchanged settings and preparation for changed settings. All
+32 selected publisher checks and seven app route checks passed. A
+planner error still falls back to a usable-engine indication, so the
+later benchmark requires a separate engine inventory check. The
+weighted observer remained live with desktop apps open.
+[Control results and exact hashes](../reports/2026-12-16-strata-0180-load-and-update-controls.md)
+
 **16 December. Verify the serial handoff on the actual Windows
 processes.** The predecessor closed after 415 samples, below weighted
 admission. The successor proved the closure, carried Qwen4 and LFM3

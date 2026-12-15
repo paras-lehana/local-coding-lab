@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue native admission and check the Strata loader.**
+[Pinned release fixture results and queue state](#16-december-2026--strata-loader-confirmation-and-native-admission)
+
 **15 December. Continue the live plan and check safe memory recovery.**
 [Measured reference and next native cases](#15-december-2026--answer-budget-and-serial-handoff)
 
@@ -10112,4 +10115,62 @@ What's done
 
 Suggested next steps
 - Run Qwen4 or LFM3 when enough memory is available. In a smaller window, retry the interrupted Q8 case and compare the three smaller-model settings with a longer answer allowance.
+```
+
+## 16 December 2026 — Strata loader confirmation and native admission
+
+The owner asked to continue the full model test plan, check for memory
+that can safely be released, and move on whenever the next case can run.
+
+### A. Business summary
+
+The pinned Strata update correctly recognizes the saved configuration of
+the Qwen4 fixture. Changing settings still asks for preparation. The
+native benchmark queue remains active.
+
+### B. Technical summary
+
+Control 0.1.79 returned a null context, and Control 0.1.80 returned
+131,072 for the same fixture. The app route checks used both actual rows.
+All 32 selected publisher Python checks and seven route checks passed
+in bounded Jobs with fixture files. A simulated unexpected inventory
+error can still produce `engine_usable: true` in the plan. [Exact report](../reports/2026-12-16-strata-0180-load-and-update-controls.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safely reclaimable memory | Done. No idle lab inference engine was present, and desktop applications stayed open. |
+| Continue model and setting tests | In progress. Recorded new Strata readiness and update evidence while the native observer sampled. |
+
+### D. Additional finding
+
+The fixture's zero model-download estimate still listed a separate 0.91
+GB engine offer. Check both the package and engine before a native run.
+
+### E. Pending and deferred
+
+| Work | Condition |
+|---|---|
+| Qwen4 and LFM3 native probes | Need the weighted memory floors. |
+| Qwen3.5 retry and extended coding | Need the existing compact memory window. |
+| Actual Strata load and matched coding/long-context cases | Need a separately admitted native engine and weight pack. |
+
+### F. Agent suggestions
+
+Use the signed version and verified engine inventory for the Strata
+baseline. Run the unchanged native profile before changing settings so
+load success and generated-answer quality can be measured separately.
+
+### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- We verified that the Strata update recognizes the saved Qwen4 settings. All 39 selected loading, update and routing checks passed.
+- No idle lab model was available to unload. The next model tests are still queued.
+
+Suggested next steps
+- Continue the native queue when enough memory is available. Verify the actual Strata engine before comparing model answers.
 ```

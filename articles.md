@@ -167,6 +167,14 @@ release metadata. The earlier 0.2.30 plan defects remain valid for that
 version. Exercise recorded local inventory, versioned package selection
 and download accounting before a weighted 0.2.31 run.
 [Release notes](https://github.com/Niko1221/Strata/releases/tag/v0.2.31)
+
+**16 December loader check.** The pinned Control 0.1.80 fixture reports
+the saved Qwen4 context and the app chooses direct load for an unchanged
+configuration. All 32 selected publisher checks and seven app route
+checks passed. The zero model-download estimate still carries a separate
+engine offer, and an unexpected inventory error can be reported as a
+usable engine. Verify the actual signed engine before a weighted run.
+[Exact fixture outcomes](reports/2026-12-16-strata-0180-load-and-update-controls.md)
 · [Lab follow-up](docs/tasks/2026-12-11-december-article-review/2026-12-14-post-article-status.md#decisions-from-the-recheck)
 
 An independent H100 study saw MTP gains on several engines and did
