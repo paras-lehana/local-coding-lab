@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Reconcile exact retirement receipts before another transfer.**
+Fifteen roster restore routes have verified pins, including the repaired
+LFM2.5 QAD link. Use the measured 0.486 GiB above the E: reserve for the
+next fit decision. The smallest retired weight needs another 0.803 GiB
+before scratch. Keep the existing Qwen4, LFM3 and compact queue.
+[Exact storage review](../../../reports/2026-12-16-storage-retirement-restore-reconciliation.md)
+
 **16 December. Prepare streaming evidence for the next Bonsai MTP pair.**
 Add the same timing option in all four arms. The pinned Prism sources
 emit running draft counts, and the reviewer passes five controls. The

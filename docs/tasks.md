@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify retired model weights and repair a pinned download.**
+Matched 15 roster files to earlier retirement receipts. Fourteen weights
+were retired and one E: duplicate has an existing C: copy. All 15 pinned
+restore routes passed the partial-byte and publisher-hash checks, including
+an exact LiquidAI replacement revision after HTTP 404. The separate Q8_0
+candidate also has a verified replacement pin. E: has 0.486 GiB
+above its reserve and the smallest retired file needs 0.803 GiB more before
+scratch. Native checklist cases stay open.
+[Restore evidence](../reports/2026-12-16-storage-retirement-restore-reconciliation.md)
+
 **16 December. Make Bonsai draft counters observable on partial streams.**
 The pinned Prism sources show that the chat timing option sends
 cumulative draft counts during generation. Replayed all 1,271 saved

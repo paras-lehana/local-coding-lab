@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the queue and verify storage for revisiting models.**
+[Exact rotation receipts and corrected download](#16-december-2026--retired-weights-and-pinned-restores)
+
 **16 December. Continue the queue and capture Bonsai draft progress.**
 [Original streams and future timing payload](#16-december-2026--bonsai-streaming-draft-counters)
 
@@ -10390,4 +10393,53 @@ outputs.
 
 ```text
 Bonsai's next benchmark is set up to record draft proposal and acceptance counts during generation. The earlier runs had no counts before their stops. The other model tests are still waiting for sufficient Windows memory.
+```
+
+## 16 December 2026 ? Retired weights and pinned restores
+
+Continue the model plan without further approval and rotate exact artifacts
+after preserving their reports and reproducible settings.
+
+### A. Business summary
+
+The roster now identifies which reviewed weights can be restored and
+where to get them. Two old LiquidAI download links returned 404. The
+replacement revision points to the same QAD Q4_0 and Q8_0 objects.
+
+### B. Technical summary
+
+Compared 15 retirement receipts against the exact roster names and retained
+inventory. Verified 14 historical restore pins and one replacement using
+bounded GGUF reads, full object lengths and publisher-linked SHA-256.
+[Restore report](../reports/2026-12-16-storage-retirement-restore-reconciliation.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Review disk before restoring a model | Reconciled 14 retired weights and one retired E: duplicate with a surviving C: copy. |
+| Preserve detailed checklists and tested configurations | Added 15 retirement references. Remaining benchmark cells stay open. |
+| Continue the planned model trials | The serial Qwen4, LFM3 and compact observer continues its admission checks. |
+
+### D. Additional finding
+
+E: has 0.486 GiB above the existing reserve. Even the smallest reviewed
+retired file needs 0.803 GiB more before scratch space.
+
+### E. Pending
+
+The six serial cases need their corresponding RAM and commit windows.
+The LiquidAI Q8 artifact has a working pin and still needs its first native request.
+
+### F. Next decision
+
+Start with the installed candidates when they qualify. Before transferring
+a retired variant, recheck total write demand, reserve and exact digest.
+
+### G. Manager Copy Block
+
+```text
+Fifteen exact weight variants have verified restore links. The old LiquidAI
+QAD and Q8 links returned 404. Both replacements serve the same files. The
+current E: headroom is too small to restore even the smallest retired variant.
 ```
