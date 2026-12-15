@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · exercise the exact Prism loader before generation.**
+Both model objects and the standalone 1,024-token external MTP context
+passed with weight allocation disabled. The dry target graph stopped
+alone as well as in the paired probe. Start the next reviewed weighted
+window with the plain base so the ordinary target load has its own verdict.
+[Native loader and reservations](../../../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
+
 **15 December · install the compact external draft without moving the base.**
 The 769 MiB file preserves the exact 15 MTP tensors and the three shared
 root tensors. The installed Prism library verified their full GGUF

@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-15",
+  "artifact_report_sha256": "b00c7a1e907c889ac0ffe2171f2fc8693a3f3c325e9a5a2b1afedf9213bf7032",
+  "prism_runtime_source_commit": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "current_harness_sha256": "296aff926f1b0b4ffd82ae38f19f63d3c9fadf88646f34a5efb490be4a58cfd1",
+  "prism_context_source_sha256": "cdf157ff7d949b4c2edd9a7741db8d7545478b6529c7929797915ae72319292b",
+  "cpu_only_isolated_dll_closure": true,
+  "weighted_generation_requests": 0,
+  "results": {
+    "separate_contexts": {
+      "scope": "Prism model-loader no-allocation CPU proof",
+      "source_sha256": "bcb6db97a1e0f854eecd1f25e1fc8d586ac0d5b5b879f5c70e611330c5fc7d9f",
+      "headers_sha256": {
+        "ggml-alloc.h": "d114067f9099c4a0e2bbc0625c676d4894d9cf0ea27168ee072c7de0e71bb51d",
+        "ggml-backend.h": "6926bee0487ed349cce290466bbd4b24e2f9af2758f6fac3cd77adef3a421799",
+        "ggml-cpp.h": "bc15ba002c68685df23faae42df0d2b3d58032011f88b649021ab92485862c72",
+        "ggml-cpu.h": "316279e004cdeb8e6ef78599acb602bf79a8abdf897fed9fd1914808c1518c6e",
+        "ggml-opt.h": "3586de1bc8a934b5c72339e2b6937b0641e8f149b512231e666f67de0736eea2",
+        "ggml.h": "b3e035d1e503330771e0d2665a511d8639e94ca10250b1a8630fa02c1e3d66b1",
+        "gguf.h": "e56714aab702e5ce62ee587a409643c08f7e93e8fbb77f48ef7cc85075f96fa4",
+        "llama.h": "24719bd7d8c919f75c4d44c0b70adb74631d35cfb7bdd2006a502181f1f0674f"
+      },
+      "probe_exe_sha256": "eb0ed544a77a16383f6116edb1c162ba71f90b8e11370d849db3450c848d1e39",
+      "runtime_dll_sha256": {
+        "ggml-base.dll": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+        "ggml.dll": "06062389cbb2331f59cfc942d31b8c8164c78dddac61fb9cfbc8bc7daf69c278",
+        "llama.dll": "c9feccdd774c4f93247465a1e772d467160743392e3a1c6399ccb985f8fdc108",
+        "ggml-cpu-x64.dll": "6f00170f0ec4b3ebae98c0472e6c04b191f7c9ba72112d2af413c84162e466bf"
+      },
+      "artifact_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+      "cpu_backend_count": 1,
+      "cuda_available_to_child": false,
+      "model_no_alloc": true,
+      "model_mmap": false,
+      "successful_contexts": 1,
+      "native_inference_requests": 0,
+      "stages": {
+        "compile": {
+          "job_receipt_sha256": "8af495a9f999f319a81781ac4e63ac8c9a20b55ec2ac3c36b91fd8e55cd70922",
+          "log_sha256": "8f2e5eaeed5e50f56f0a50d29fc5cb7ece140da3c70c42b06cd7ac7b3a575feb",
+          "peak_commit_bytes": 50405376,
+          "seconds": 0.7656775999930687,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null
+        },
+        "link": {
+          "job_receipt_sha256": "d2963d11d25a86d05bc28f66e9052500aa22d84a751ae291d88730bca9ed042d",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "peak_commit_bytes": 11427840,
+          "seconds": 0.12963250000029802,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null
+        },
+        "target": {
+          "job_receipt_sha256": "3ddf4d43e4d1839f72bfa083982d37407f377f6b2ed4ff8ee844dd5350d3e3fb",
+          "log_sha256": "1a851be014223359e0437fc5da74b3db74b7e8f88063e5c509b0154a8ec2c617",
+          "peak_commit_bytes": 104779776,
+          "seconds": 0.7906104000285268,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null,
+          "marker": "mode=target nextn=0 declared_bytes=5982713856 declared_params=26895998464 cpu_devices=1",
+          "model_buffer_mib": [
+            0.0
+          ]
+        },
+        "external": {
+          "job_receipt_sha256": "f661cbe4143c2e5e218a78616752b7cf822161f606d7678e4fd262563c955494",
+          "log_sha256": "ca17999dd0e655cb92f8894b2b37bb6d2923dffea69c4ec852ef22afd5ed2de9",
+          "peak_commit_bytes": 103444480,
+          "seconds": 0.6485410999739543,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null,
+          "marker": "mode=external nextn=1 declared_bytes=795240448 declared_params=2967501312 cpu_devices=1",
+          "model_buffer_mib": [
+            0.0
+          ]
+        },
+        "target-context": {
+          "job_receipt_sha256": "65c667a602fee8f59908cb874a71f14dfc11a460ea8b71f5052c3dfb07afb67c",
+          "log_sha256": "18ee57dae995a09ef041a08193a1f4a4e01dac2012f4e9cec7e632135259db64",
+          "peak_commit_bytes": 123232256,
+          "seconds": 6.160200699989218,
+          "owned_job_empty": true,
+          "exit_code": 3221226505,
+          "observer_stop_reason": null,
+          "marker": null,
+          "allocator_assert_seen": true,
+          "model_buffer_mib": [
+            0.0
+          ]
+        },
+        "external-context": {
+          "job_receipt_sha256": "ff3af746d21c6d0fca33f1e4fd8f0a865238d9c624a84714d18ee865b393b252",
+          "log_sha256": "5bca161a0cc56889e4384de0561b1f30e39847ca186b979515a0807f285dbefd",
+          "peak_commit_bytes": 198225920,
+          "seconds": 0.7184694000170566,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null,
+          "marker": "mode=external-context ctx=1024 ubatch=128 cpu_devices=1",
+          "allocator_assert_seen": false,
+          "model_buffer_mib": [
+            0.0
+          ]
+        }
+      }
+    },
+    "target_512_context": {
+      "scope": "Prism model-loader no-allocation CPU proof",
+      "source_sha256": "296aff926f1b0b4ffd82ae38f19f63d3c9fadf88646f34a5efb490be4a58cfd1",
+      "headers_sha256": {
+        "ggml-alloc.h": "d114067f9099c4a0e2bbc0625c676d4894d9cf0ea27168ee072c7de0e71bb51d",
+        "ggml-backend.h": "6926bee0487ed349cce290466bbd4b24e2f9af2758f6fac3cd77adef3a421799",
+        "ggml-cpp.h": "bc15ba002c68685df23faae42df0d2b3d58032011f88b649021ab92485862c72",
+        "ggml-cpu.h": "316279e004cdeb8e6ef78599acb602bf79a8abdf897fed9fd1914808c1518c6e",
+        "ggml-opt.h": "3586de1bc8a934b5c72339e2b6937b0641e8f149b512231e666f67de0736eea2",
+        "ggml.h": "b3e035d1e503330771e0d2665a511d8639e94ca10250b1a8630fa02c1e3d66b1",
+        "gguf.h": "e56714aab702e5ce62ee587a409643c08f7e93e8fbb77f48ef7cc85075f96fa4",
+        "llama.h": "24719bd7d8c919f75c4d44c0b70adb74631d35cfb7bdd2006a502181f1f0674f"
+      },
+      "probe_exe_sha256": "10e792462cf4a5fec5df354453e1b8c24022cada2f2bdb037d7d9fe1fa9b52f2",
+      "runtime_dll_sha256": {
+        "ggml-base.dll": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+        "ggml.dll": "06062389cbb2331f59cfc942d31b8c8164c78dddac61fb9cfbc8bc7daf69c278",
+        "llama.dll": "c9feccdd774c4f93247465a1e772d467160743392e3a1c6399ccb985f8fdc108",
+        "ggml-cpu-x64.dll": "6f00170f0ec4b3ebae98c0472e6c04b191f7c9ba72112d2af413c84162e466bf"
+      },
+      "artifact_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+      "cpu_backend_count": 1,
+      "cuda_available_to_child": false,
+      "model_no_alloc": true,
+      "model_mmap": false,
+      "successful_contexts": 0,
+      "native_inference_requests": 0,
+      "stages": {
+        "compile": {
+          "job_receipt_sha256": "fe9e4ccb5834f28be9eb626511771e88e01a2fd4c82bcce8e8b5733ff0af52c2",
+          "log_sha256": "8f2e5eaeed5e50f56f0a50d29fc5cb7ece140da3c70c42b06cd7ac7b3a575feb",
+          "peak_commit_bytes": 50405376,
+          "seconds": 0.7533096999977715,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null
+        },
+        "link": {
+          "job_receipt_sha256": "a13e97a7e5fd0871fdcccfd0bc553c656783de1e92611da955ce8e12ec42af00",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "peak_commit_bytes": 11448320,
+          "seconds": 0.114519199996721,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null
+        },
+        "target": {
+          "job_receipt_sha256": "7d8862c1143682908cbc6603f6539c4189f398182418e9c296bc99ae6c7f1908",
+          "log_sha256": "f4a6c1929d28ed3d4a26a89db729896ec38c96492be96d8307cd2a0737cb5e7b",
+          "peak_commit_bytes": 104751104,
+          "seconds": 0.707858000008855,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null,
+          "marker": "mode=target nextn=0 declared_bytes=5982713856 declared_params=26895998464 cpu_devices=1",
+          "model_buffer_mib": [
+            0.0
+          ]
+        },
+        "external": {
+          "job_receipt_sha256": "2cf97cc03a518652879f4dcec695d55d7298d58de8f4705e2799bb7701fa554d",
+          "log_sha256": "086006613d19f58da69ca8bdee6b9bdc3534a1b3105072c863be95398b88afcb",
+          "peak_commit_bytes": 103448576,
+          "seconds": 0.6373022000188939,
+          "owned_job_empty": true,
+          "exit_code": 0,
+          "observer_stop_reason": null,
+          "marker": "mode=external nextn=1 declared_bytes=795240448 declared_params=2967501312 cpu_devices=1",
+          "model_buffer_mib": [
+            0.0
+          ]
+        },
+        "target-small-context": {
+          "job_receipt_sha256": "17241f337ce3273af11e0250473db8ea4a3eb5c536ee04c46c76dfccbc04b6a1",
+          "log_sha256": "4badf387424b0f7ec9287384aae269015b8f2af631ea9711bca5147117176a42",
+          "peak_commit_bytes": 124878848,
+          "seconds": 5.613892299996223,
+          "owned_job_empty": true,
+          "exit_code": 3221226505,
+          "observer_stop_reason": null,
+          "marker": null,
+          "allocator_assert_seen": true,
+          "model_buffer_mib": [
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "paired_context_attempts": {
+    "auto": {
+      "job_receipt_sha256": "37e9b425a796f0170650a11a9b254ea1cd98a855ccd2e7aa956f44846e6456ec",
+      "log_sha256": "be4137384d39a4f1f1cb38035ae1f4a42dc6d787e5b3479b8d7ab7531208c348",
+      "exit_code": 3221226505,
+      "owned_job_empty": true,
+      "target_context_tokens": 4096,
+      "draft_context_reached": false,
+      "assertion": "GGML_ASSERT(ctx->mem_buffer != NULL)",
+      "peak_commit_bytes": 201302016
+    },
+    "enabled": {
+      "job_receipt_sha256": "4a4d14ca85cd11de7d1fda584b167ceb64e6dfc9c464403668e5905eaa5beb01",
+      "log_sha256": "ea11187cf3308e3afdc2e0a1487a0a27a096640a22fc92b0faca4b3f761ffd5c",
+      "exit_code": 3221226505,
+      "owned_job_empty": true,
+      "target_context_tokens": 4096,
+      "draft_context_reached": false,
+      "assertion": "GGML_ASSERT(ctx->mem_buffer != NULL)",
+      "peak_commit_bytes": 201093120
+    }
+  }
+}

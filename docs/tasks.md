@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**15 December · verify the Bonsai draft's CPU context without model weights.**
+The artifact passed Prism's native loader and standalone MTP graph
+reservation. The target-only and paired dry contexts reproduced the
+same allocator assertion on the target side. Preserve these outcomes
+and start the next qualifying weighted trial with the plain base.
+[Native and Windows Job receipts](../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
+
 **15 December · install the Bonsai external MTP artifact.**
 All 18 tensors matched their source ranges. The native header job verified
 offsets, types and sizes. The 769 MiB artifact preserved the base and the

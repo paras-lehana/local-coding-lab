@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · qualify the Bonsai external draft through its native loader.**
+Verified both model descriptors and the separate external MTP context.
+Isolated the dry target-context assertion with same-settings and 512-token
+controls. The actual weighted comparison remains pending.
+[Native control results](../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
+
 **15 December · stage the Bonsai draft inside the current disk allowance.**
 Assembled a separate external MTP file from the verified installed base
 and exact publisher ranges. Confirmed the artifact directory through the

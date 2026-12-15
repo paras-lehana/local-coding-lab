@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · advance Bonsai through the Prism loader.**
+The external MTP file now has an accepted standalone 1,024-token CPU
+context with weight allocation disabled. The paired dry run stopped
+in target reservation, as did the isolated target controls. Preserve
+that result and start the next reviewed weighted Bonsai window with
+the plain target. Qwen3 retains its live RAM reservation.
+[Native check and next matched run](../../../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
+
 **15 December · stage Bonsai's separate MTP head inside the disk reserve.**
 The existing plain PTQ1_0 base and exact pinned draft ranges produced
 a 769 MiB external GGUF. The installed Prism parser verified all 18

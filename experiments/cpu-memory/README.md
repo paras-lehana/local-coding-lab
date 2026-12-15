@@ -1,5 +1,17 @@
 # Bounded Windows CPU preparation stages
 
+## Check a Prism external draft without allocating its weights
+
+Compile the [Prism reservation harness](prism_model_reservation_smoke.cpp)
+against the pinned ba8becbe83fc7026ead9775f9f9696b576f64417 headers on
+Windows. Use a closure containing only the matching ggml-base, ggml,
+llama and ggml-cpu-x64 DLLs. The executable takes the model file, a
+probe mode and the absolute CPU backend DLL path. Use external-context
+for the single MTP graph, target-context for the 4K target control,
+or paired with a fourth argument naming the external draft. Keep
+the bounded Job and capture its output. The harness never decodes.
+[Exact DLL hashes, settings and results](../../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
+
 ## Verify native reasoning budget transitions without weights
 
 Build the [small C++ harness](qwen_reasoning_budget_smoke.cpp) as a

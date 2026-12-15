@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B external MTP artifact
 
+**Loader follow-up.** Prism accepted both files with allocation disabled,
+and the external file built a standalone 1,024-token MTP context.
+The target's dry context reservation stopped at an allocator assertion
+with and without the draft present. Allocated paired inference remains
+open. [Native loader results](2026-12-15-bonsai-prism-noalloc-loader.md)
+
 The installed Bonsai PTQ1_0 base now has a separate, verified **769 MiB**
 MTP draft. Keeping the base and this draft consumed **5.05 GiB less**
 additional disk space than keeping the base beside a full inline-MTP
