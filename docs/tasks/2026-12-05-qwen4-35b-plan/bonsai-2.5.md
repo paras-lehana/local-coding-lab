@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · initialize both Bonsai dry contexts with the patch.**
+The 4K target and 1K external draft built on the CPU with zero allocated
+weight and KV storage. The successful stock Job peaked at 825.63 MiB
+commit. The patched Job peaked at 172.77 MiB. Pinned and qualified the
+CPU-only server launcher for the next weighted comparison.
+[Paired dry model evidence](../../../reports/2026-12-15-bonsai-prism-patched-paired-dry.md)
+
 **15 December · build the patched scheduler and measure both arenas.**
 Both DLLs passed the ABI comparison and all 24 graphs passed. The linked
 candidate allocated 1,230,496 bytes and 281,040 bytes at the archived graph

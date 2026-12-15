@@ -1,5 +1,22 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December · run both reasoning budgets at the 1 GiB cap.** Both
+requests hit 1,024 generated tokens. The 384 cap showed partial Python
+after 29.88 s, and the unrestricted request returned reasoning only.
+Peak resident memory was 0.781 GiB. A separate 1,536-token diagnostic
+reached 1,114 generated tokens before the host RAM guard stopped it.
+[Native reply and output-limit evidence](../../../reports/2026-12-15-qwen3-q8-resident1-native-pair.md)
+
+**15 December · observe the 384-token reasoning run.** The request
+reached generation. Windows available RAM fell to 2.406 GiB and stopped
+the Job before a complete answer. Leave the coding grade open.
+[Native run and memory evidence](../../../reports/2026-12-15-qwen3-q8-reasoning-384-ram-stop.md)
+
+**15 December · queue a separate 1 GiB working-set comparison.** Six
+historical RAM stretches qualify at the smaller profile's preflight
+threshold. The two native reasoning requests remain queued behind the
+existing reservations. [Exact replay and settings](../../../reports/2026-12-15-qwen3-q8-resident1-admission.md)
+
 **15 December · advance the compact event queue to Q8.**
 Q4 closed at 4.744 GiB available RAM against a 4.75 GiB launch minimum.
 The Q8 event window now uses the proven b11838 CPU profile and retains

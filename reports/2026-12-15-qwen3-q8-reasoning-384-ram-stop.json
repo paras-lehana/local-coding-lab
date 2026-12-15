@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "model": "Qwen3-0.6B Q8_0",
+  "profile": "Original 1.75 GiB resident CPU-only mmap reasoning comparison",
+  "status": "native-job-closed-after-low-physical-ram",
+  "native": {
+    "generation_requests_sent": 1,
+    "reasoning_budget": 384,
+    "rendered_input_tokens": 337,
+    "last_reported_generated_tokens": 196,
+    "time_to_ready_seconds": 5.953,
+    "job_wall_seconds_including_cleanup": 36.359,
+    "available_ram_at_admission_gib": 4.5399627685546875,
+    "available_ram_stop_floor_gib": 2.5,
+    "lowest_sampled_available_ram_gib": 2.406177520751953,
+    "peak_process_working_set_gib": 0.7794570922851562,
+    "peak_process_private_gib": 0.22719955444335938,
+    "sample_count": 24,
+    "last_three_available_ram_gib": [2.9569473266601562, 2.685375213623047, 2.406177520751953],
+    "last_three_process_working_sets_gib": [0.7794303894042969, 0.7794303894042969, 0.7794303894042969],
+    "last_three_process_private_gib": [0.22716140747070312, 0.22716140747070312, 0.22716140747070312],
+    "complete_response_saved": false,
+    "unrestricted_generation_sent": false,
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "hardware_events_before_and_after_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0",
+    "request_sha256": "5e73ac424253ed7046131bdc3fba81c469d742d552ee97ea2cca2fe6626f2588",
+    "native_job_sha256": "99eb2e618de03bb94743485c22121665cffb37dd67404b3b13821eec3f192f47",
+    "native_log_sha256": "9035c1b71d6f835339fdc9b15402f58b4e760b104bd9dc5a890895dfe2cecbc0",
+    "memory_log_sha256": "01c879521eddf47528a4da626466225b66b88966ad2e1b6c2ccc48a2e6d9576d",
+    "native_result_sha256": "c1f88bc44a4ddd3136a5711b13f2c6b9b41e2403eb144cb2b122afa4d4ab5170",
+    "terminal_receipt_sha256": "c3063eb0ecff902ac595a647c1be759fdfcb0c96a95d1879b3b2c02afc9760d9"
+  },
+  "followup": {
+    "stock_then_patched_dry_observer_status_at_recording": "live",
+    "observer_receipt_sha256": "1be7d1c25e8d290f7a9c5949f266bd5e3485aa1642b5ea771af0ac7cfc3d846d",
+    "host_stop_floor_changed": false,
+    "coding_score_added": false
+  }
+}

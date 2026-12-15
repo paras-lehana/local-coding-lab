@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-15",
+  "model": "Bonsai 2.5 27B PTQ1_0 with external MTP",
+  "scope": "CPU-only dry target and draft context initialization",
+  "configuration": {
+    "target_context_tokens": 4096,
+    "draft_context_tokens": 1024,
+    "microbatch_tokens": 128,
+    "job_limit_bytes": 939524096,
+    "entry_ram_bytes": 2684354560,
+    "entry_commit_bytes": 8589934592,
+    "weight_allocation_enabled": false,
+    "kv_storage_allocated_bytes": 0
+  },
+  "patched": {
+    "status": "accepted",
+    "target_scheduler_arena_bytes": 1230496,
+    "draft_scheduler_arena_bytes": 281040,
+    "peak_job_commit_bytes": 181157888,
+    "seconds_including_cleanup": 1.2598349999752827,
+    "pair_marker": "target_ctx=4096 draft_ctx=1024 ubatch=128 cpu_devices=1",
+    "process_exit_code": 0,
+    "job_receipt_sha256": "3663e2b8f4608fa446c6fe1622a4810cb41ff80a531f2e2dc0641edd0d4b036f",
+    "native_log_sha256": "e2eb63264b852d8ae500e2adf0af189f2062843e98ddbbe6e8b0e3c74722a0f7",
+    "owns_empty_closed_job": true
+  },
+  "stock_attempts": [
+    {"status": "host-guard-stop-before-graph", "peak_job_commit_bytes": 47292416,
+      "job_receipt_sha256": "7cc10ac43b81ac1f750b025acf2d52eebc0ffc8717df9db2de974220c00be795"},
+    {"status": "host-guard-stop-before-graph", "peak_job_commit_bytes": 83779584,
+      "job_receipt_sha256": "3e0480f2324dcaf16d8104f6bb915c850112663b462ccea6d28a3fd80920dccb"}
+  ],
+  "paired_attempts_sha256": "532142c407ee7bb28faa9a3ad96c2d3f149a47fa649c4665e1e55791ebc855d1",
+  "stock_retry_sha256": "423f4a0c255943532c43fd2f297983481775b7e555aba9521df6bd2b19b53feb",
+  "stock_buffered": {
+    "status": "accepted",
+    "entry_commit_reserve_bytes": 9529458688,
+    "peak_job_commit_bytes": 865738752,
+    "seconds_including_cleanup": 1.2972370999632403,
+    "pair_marker": "target_ctx=4096 draft_ctx=1024 ubatch=128 cpu_devices=1",
+    "job_receipt_sha256": "df27c5ef65ec4fbfaf13dc631e9c6a0fd44343b062e729553886855514d2de3a",
+    "native_log_sha256": "c56ebab142a0434360c93408fd7f52ed152d61186211ed3d6399b6ab4ecba0df",
+    "terminal_receipt_sha256": "8b9409f509cffab68c9f57cdc4d40d5d0fd3af330085187d4cd2923f3bc10f51",
+    "owned_job_empty": true
+  },
+  "matched_peak_job_commit_reduction_bytes": 684580864,
+  "supersession": {
+    "idle_lab_timers_retired": 3,
+    "summed_pre_stop_working_set_bytes": 115617792,
+    "proof_sha256": "a2b08e80f6545c57765081f9ad6bb0ec7c1efe54905ab771c1a6724493486452"
+  },
+  "cpu_server_preflight": {
+    "asset": "llama-prism-b12303-ba8becb-bin-win-cpu-x64.zip",
+    "asset_bytes": 21717679,
+    "asset_sha256": "495f37680dd4e462391a8ef7feddb1354b743f0eda028448dd56ca8c639b21c5",
+    "closure_files": 9,
+    "installation_manifest_sha256": "0c9d71e03ba8f591c51c055853670fd1dc8f95d2818f11e4558c49e4cc27e188",
+    "native_help_receipt_sha256": "9e8a52340513b1e4bf6228b628cebb462a0d6a114b9d49b62baf1f70065cb662",
+    "stock_help_exit_code": 0,
+    "patched_help_exit_code": 0,
+    "accelerator_pe_imports": [],
+    "verified_options": ["--spec-type", "--spec-draft-model", "--spec-draft-n-max", "--spec-draft-depth-max", "--no-kv-offload"],
+    "base_weight_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+    "external_draft_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+    "uncached_weight_verification_receipt_sha256": "7afab48a55e809d93669d0f4af637298868605cd7200473adb341b7ad0a0c9c4"
+  },
+  "native_generation_requests": 0,
+  "coding_quality_score_added": false,
+  "matched_stock_and_patched_peak_comparison_available": true
+}

@@ -1,5 +1,29 @@
 # Task log — Local Coding Lab
 
+**15 December · run the 1 GiB Qwen3 reasoning pair.** Both native
+requests reached their output limit. The 384-token cap yielded partial
+Python, while unrestricted thinking used the reply for reasoning.
+The separate larger-output request stopped at the host RAM guard.
+[Memory, latency and delivery evidence](../reports/2026-12-15-qwen3-q8-resident1-native-pair.md)
+
+**15 December · build both patched Bonsai dry contexts.** The 4K target
+and 1K draft initialized together. The buffered stock retry passed.
+Stock used 825.63 MiB of Job commit and the patch used 172.77 MiB.
+The official CPU server and the patched CPU closure both passed a
+weight-free startup help probe.
+[Actual dry model results](../reports/2026-12-15-bonsai-prism-patched-paired-dry.md)
+
+**15 December · capture the Qwen3 reasoning RAM stop.** Verified real
+prefill and generation, the clean Job closure and unchanged hardware
+events. Opened a fresh stock-then-patched Bonsai dry window.
+[Exact stop and successor](../reports/2026-12-15-qwen3-q8-reasoning-384-ram-stop.md)
+
+**15 December · register the lower-residency Qwen3 reasoning pair.**
+Replayed 360 exact samples against the original and 1 GiB profiles.
+The smaller profile qualifies in six separate stretches. Native
+launch and coding results remain pending.
+[Matched request and resource checks](../reports/2026-12-15-qwen3-q8-resident1-admission.md)
+
 **15 December · build and run the Prism CPU scheduler experiment.** The
 matched libraries passed export and arithmetic checks. Measured 622 MiB
 less arena allocation across the target and draft graph capacities.

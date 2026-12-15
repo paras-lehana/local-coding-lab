@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**15 December · follow the original Qwen3 reasoning Job to closure.**
+Keep the partial 384-token case unscored. Use the exact clean Job receipt
+to enable a new Bonsai dry run with the existing limits.
+[Run and queue evidence](../reports/2026-12-15-qwen3-q8-reasoning-384-ram-stop.md)
+
+**15 December · find a compact Qwen3 profile for apps-open use.** Keep the
+original reservation, compare a 1 GiB resident cap on the same event
+prompt and preserve the 2.5 GiB RAM stop floor. Recheck exact
+predecessor closures before starting. [Admission evidence](../reports/2026-12-15-qwen3-q8-resident1-admission.md)
+
 **15 December · measure the linked Bonsai scheduler.** Configure each GGML
 tree under a CMake parent project, compile one object per Job and verify
 stock and candidate exports. Repeat the small arithmetic graphs and

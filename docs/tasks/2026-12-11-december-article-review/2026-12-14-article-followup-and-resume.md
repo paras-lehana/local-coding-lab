@@ -1,5 +1,30 @@
 # December article follow-up and experiment cursor
 
+**15 December · run the Qwen3 pair at the smaller resident cap.** Both
+requests reached the 1,024-token limit. The capped request produced an
+incomplete implementation, and unrestricted thinking showed no final
+text. The separate 1,536-token diagnostic hit the host RAM stop after
+the last reported progress at 1,114 tokens.
+[Native results](../../../reports/2026-12-15-qwen3-q8-resident1-native-pair.md)
+
+**15 December · pass Bonsai's paired dry model initialization.** The
+patched DLL built both CPU contexts at 172.77 MiB of Job commit. The
+buffered stock retry passed at 825.63 MiB. Transferred the 1 GiB Qwen3
+comparison to the closed successor queue.
+[Patched pair and stock retry evidence](../../../reports/2026-12-15-bonsai-prism-patched-paired-dry.md)
+
+**15 December · close the original Qwen3 reasoning run and hand off to
+Bonsai.** The 384-token case reached generation. The RAM guard stopped
+the Job before a response and the event inventory matched. Verified the
+empty Job and opened a fresh stock-then-patched dry Bonsai comparison.
+[Native receipt and handoff](../../../reports/2026-12-15-qwen3-q8-reasoning-384-ram-stop.md)
+
+**15 December · add a lower-residency Qwen3 follow-up.** The 1 GiB
+working-set cap keeps the 2.5 GiB live RAM floor. Six historical
+windows meet its profile and none meet the original preflight. The
+new observer follows the current weighted and dry reservations.
+[Queue and memory replay](../../../reports/2026-12-15-qwen3-q8-resident1-admission.md)
+
 **15 December · run the linked Prism scheduler.** Both CPU DLLs were built
 in separate compiler stages. They share the same 712 exported names and
 ordinals, and the three arithmetic arms passed 24/24. Both large dry

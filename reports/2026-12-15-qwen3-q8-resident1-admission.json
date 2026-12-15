@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15",
+  "model": "Qwen3-0.6B Q8_0",
+  "scope": "Separate 1 GiB working-set reasoning comparison and historical admission replay",
+  "original_weighted_profile_unchanged": true,
+  "settings": {
+    "context": 2048,
+    "threads": 4,
+    "cache_type_k": "q8_0",
+    "cache_type_v": "q8_0",
+    "working_set_cap_gib": 1.0,
+    "ram_reserve_gib": 2.5,
+    "native_minimum_ram_gib": 3.5,
+    "preflight_ram_gib": 3.7,
+    "live_stop_ram_gib": 2.5,
+    "commit_entry_gib": 2.25,
+    "commit_stop_gib": 1.0,
+    "disk_reserve_gib": 12.5,
+    "thinking_budgets": [384, -1],
+    "total_output_tokens": 1024,
+    "case_seconds": 90,
+    "job_seconds": 180
+  },
+  "historical_replay": {
+    "sample_count": 360,
+    "first_unix": 1797338189.7228224,
+    "last_unix": 1797341780.4518774,
+    "peak_available_ram_bytes": 4482105344,
+    "original": {"preflight_gib": 4.45, "qualifying_samples": 0, "windows": 0, "separate_stretches": 0},
+    "resident1": {"preflight_gib": 3.7, "qualifying_samples": 49, "windows": 15, "separate_stretches": 6, "longest_streak": 7},
+    "source_samples_sha256": "08f0c2b8c40f236d9d69cc65f255eb1bf91781fa76f59e078f6d0517dda7d23c",
+    "receipt_sha256": "46c7937eab78be72b062822b653505d1acf7f348acec7df482564ba66f794fe5"
+  },
+  "serial_observer": {
+    "status_at_recording": "live-waiting-for-predecessors",
+    "predecessors": ["original Qwen3 reasoning reservation", "stock Bonsai dry pair", "patched Bonsai dry pair"],
+    "original_plan_sha256": "a30331de40207920306621e2d3e4749334e8a96b83c180e851eb2cbf5175230b",
+    "profile_sha256": "d270ccfb1b509f147783443b1337dce8cc0464eff9a45c4b6572a4cc16878c69",
+    "plan_sha256": "f7ac4d38d1c180ede9a366b5f6bd0bf871ee879338fc2d84eaa0265fdafd9df6",
+    "watcher_sha256": "e64f1a6c24da47715b47da7def4b32ecf4bc26b69c6fccc893a863e71f0ffdf7"
+  },
+  "reclaim_check": {"ollama_loaded_models": 0, "wsl_running_distributions": 0, "ram_intervention": false},
+  "native_generation_requests": 0,
+  "coding_score_added": false
+}
