@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-15",
+  "previous_noalloc_evidence_sha256": "49883cc264eb15bab87acfcc134673ddc12d21fd0b472944e6ed8a3b8f823c32",
+  "crt_diagnostic": {
+    "scope": "CPU-only model context allocation with original Job ceilings",
+    "bound_source_sha256": "ba3a46df8877825bad40e62224547fe7aaf7da0b5a1f08774dfd78e7f76aae3c",
+    "probe_sha256": "21f9b2c10ce7604a2c3a0e9a413c7671a22edf86ab0d42b605373a2b260530ac",
+    "runtime_dll_sha256": {
+      "ggml-base.dll": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+      "ggml.dll": "06062389cbb2331f59cfc942d31b8c8164c78dddac61fb9cfbc8bc7daf69c278",
+      "llama.dll": "c9feccdd774c4f93247465a1e772d467160743392e3a1c6399ccb985f8fdc108",
+      "ggml-cpu-x64.dll": "6f00170f0ec4b3ebae98c0472e6c04b191f7c9ba72112d2af413c84162e466bf"
+    },
+    "process_commit_limit_bytes": 268435456,
+    "job_commit_limit_bytes": 301989888,
+    "model_weights_allocated": false,
+    "new_model_requests": 0,
+    "stages": {
+      "compile": {
+        "job_receipt_sha256": "70d315bad6f2d6b35afc566786afb4dc0e53ff12552ba4ce1d5da89d70fd747e",
+        "log_sha256": "06875c7ed9b8ad01e055bcbab724bc99031305699a3bb094c7d229e06a34ced3",
+        "peak_commit_bytes": 50565120,
+        "seconds": 1.1182586000068113,
+        "exit_code": 0,
+        "observer_stop_reason": null,
+        "owned_job_empty": true
+      },
+      "link": {
+        "job_receipt_sha256": "4152caa0974331498f14316e275a168d595f73bfcc3bc4e50246ca725ae3e0aa",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "peak_commit_bytes": 11440128,
+        "seconds": 0.15284070000052452,
+        "exit_code": 0,
+        "observer_stop_reason": null,
+        "owned_job_empty": true
+      },
+      "allocator-control": {
+        "job_receipt_sha256": "e3ab637777a8299ce3e84feba1097342ca77c8a205b74fb7e4f17507b2c6e8ad",
+        "log_sha256": "138f5e41749ded00a2514bf72668f832dfdd28fab0f5161b4e04fc9a63f23e05",
+        "peak_commit_bytes": 1961984,
+        "seconds": 0.08453880000161007,
+        "exit_code": 0,
+        "observer_stop_reason": null,
+        "owned_job_empty": true,
+        "allocation_failures": [
+          {
+            "requested_bytes": 335544391,
+            "private_commit_bytes": 700416
+          }
+        ],
+        "allocator_assert_seen": false,
+        "context_accepted": false,
+        "control_returned_null": true
+      },
+      "target-context": {
+        "job_receipt_sha256": "1433fbe519132adc43486ddc1267f4c79161b68c0028fcff2fa84267785b82f5",
+        "log_sha256": "3dbd1f6fb47bc59a4919a1275301944e206591ff7423b56c70494e5fc8f76ce7",
+        "peak_commit_bytes": 123043840,
+        "seconds": 6.206008800014388,
+        "exit_code": 3221226505,
+        "observer_stop_reason": null,
+        "owned_job_empty": true,
+        "allocation_failures": [
+          {
+            "requested_bytes": 550227616,
+            "private_commit_bytes": 121802752
+          },
+          {
+            "requested_bytes": 550227687,
+            "private_commit_bytes": 121851904
+          }
+        ],
+        "allocator_assert_seen": true,
+        "context_accepted": false,
+        "control_returned_null": false
+      },
+      "target-small-context": {
+        "job_receipt_sha256": "3ab170c6922a86154a223aa8c66173a5427ecb4f053de60ea591bdd6c2cddde8",
+        "log_sha256": "949c4c35b4a80d9788079b4f88d8fa4f09395f25532acafbe6924eb4a39ab9f0",
+        "peak_commit_bytes": 123576320,
+        "seconds": 5.597818799957167,
+        "exit_code": 3221226505,
+        "observer_stop_reason": null,
+        "owned_job_empty": true,
+        "allocation_failures": [
+          {
+            "requested_bytes": 550227616,
+            "private_commit_bytes": 122257408
+          },
+          {
+            "requested_bytes": 550227687,
+            "private_commit_bytes": 122396672
+          }
+        ],
+        "allocator_assert_seen": true,
+        "context_accepted": false,
+        "control_returned_null": false
+      },
+      "external-context": {
+        "job_receipt_sha256": "11f87bceb06873682867fb8ef632f836ca2b8f7bcc322b4c766d140ebe9c972d",
+        "log_sha256": "51ac5d744d369b5aecc77250a206120ff17e279c519496e8273cfb9ea7301b7d",
+        "peak_commit_bytes": 198385664,
+        "seconds": 0.7022129999822937,
+        "exit_code": 0,
+        "observer_stop_reason": null,
+        "owned_job_empty": true,
+        "allocation_failures": [],
+        "allocator_assert_seen": false,
+        "context_accepted": true,
+        "control_returned_null": false
+      }
+    }
+  },
+  "right_sized_offline_retry": {
+    "source_probe_sha256": "21f9b2c10ce7604a2c3a0e9a413c7671a22edf86ab0d42b605373a2b260530ac",
+    "old_limits_unchanged_for_weighted_runs": true,
+    "model_no_alloc": true,
+    "cpu_only": true,
+    "new_model_requests": 0,
+    "results": {
+      "target_4k": {
+        "status": "admission-deferred",
+        "entry_ram_bytes": 2516582400,
+        "job_limit_bytes": 771751936
+      }
+    }
+  },
+  "identical_large_requests_at_both_target_contexts": [
+    550227616,
+    550227687
+  ],
+  "target_reserve_max_nodes_both_cases": 27232,
+  "new_model_generation_requests": 0,
+  "right_sized_retry_after_ram_recovered": {
+    "source_probe_sha256": "21f9b2c10ce7604a2c3a0e9a413c7671a22edf86ab0d42b605373a2b260530ac",
+    "old_limits_unchanged_for_weighted_runs": true,
+    "model_no_alloc": true,
+    "cpu_only": true,
+    "new_model_requests": 0,
+    "results": {
+      "target_4k": {
+        "status": "accepted",
+        "marker": "mode=target-context ctx=4096 ubatch=128 cpu_devices=1",
+        "allocation_failures": [],
+        "process_limit_bytes": 738197504,
+        "job_limit_bytes": 771751936,
+        "entry_ram_bytes": 2516582400,
+        "initial_ram_bytes": 2544164864,
+        "lowest_sample_ram_bytes": 2395590656,
+        "peak_job_commit_bytes": 678637568,
+        "model_buffers_mib": [
+          0.0
+        ],
+        "exit_code": 0,
+        "job_receipt_sha256": "54db88d5310fbae233d9f1414d204daff3b97417ad39f54cc88f497faceb6d6c",
+        "log_sha256": "241b10921b1cf2698e96e101b40197ae09b95199d73aa60f0e75aec6e479219a",
+        "owned_job_empty": true,
+        "scheduler_planned_compute_mib": 134.76
+      },
+      "paired_4k_1k": {
+        "status": "admission-deferred",
+        "entry_ram_bytes": 2583691264,
+        "job_limit_bytes": 838860800
+      }
+    }
+  }
+}

@@ -1,11 +1,50 @@
 // Exercise the pinned Prism model loader with a CPU backend and no allocated weights.
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
+#include <psapi.h>
 #include <cstdio>
 #include <cstdlib>
 #include <cwchar>
+#include <malloc.h>
+#include <new.h>
 #include <string>
 #include "llama.h"
+
+char * decimal(char * out, size_t number) {
+    char reverse[32];
+    size_t count = 0;
+    do {
+        reverse[count++] = static_cast<char>('0' + number % 10);
+        number /= 10;
+    } while (number);
+    while (count) {
+        *out++ = reverse[--count];
+    }
+    return out;
+}
+
+char * literal(char * out, const char * value) {
+    while (*value) {
+        *out++ = *value++;
+    }
+    return out;
+}
+
+int __cdecl report_failed_allocation(size_t bytes) {
+    PROCESS_MEMORY_COUNTERS_EX usage = {};
+    const auto sampled = K32GetProcessMemoryInfo(GetCurrentProcess(),
+        reinterpret_cast<PROCESS_MEMORY_COUNTERS *>(&usage), sizeof(usage));
+    char line[120];
+    auto out = literal(line, "ALLOC_FAILURE requested_bytes=");
+    out = decimal(out, bytes);
+    out = literal(out, " private_commit_bytes=");
+    out = decimal(out, sampled ? usage.PrivateUsage : 0);
+    *out++ = '\n';
+    DWORD written = 0;
+    WriteFile(GetStdHandle(STD_ERROR_HANDLE), line, static_cast<DWORD>(out - line), &written, nullptr);
+    // Preserve the runtime's original failed-allocation path.
+    return 0;
+}
 
 template <typename T>
 T symbol(HMODULE dll, const char * name) {
@@ -42,6 +81,19 @@ llama_context_params probe_context(llama_context_params settings) {
 }
 
 int main(int argc, char ** argv) {
+    _set_new_handler(report_failed_allocation);
+    _set_new_mode(1);
+    if (argc == 2 && std::string(argv[1]) == "allocator-control") {
+        // This request exceeds the independent hard Job ceiling. Never touch the buffer.
+        constexpr size_t bytes = 320 * 1024 * 1024;
+        auto value = _aligned_malloc(bytes, 64);
+        if (value) {
+            _aligned_free(value);
+            return 25;
+        }
+        std::printf("ALLOC_CONTROL_EXPECTED_NULL payload_bytes=%zu\n", bytes);
+        return 0;
+    }
     if (argc < 4 || argc > 5 || (!SetDefaultDllDirectories(LOAD_LIBRARY_SEARCH_APPLICATION_DIR | LOAD_LIBRARY_SEARCH_SYSTEM32))) {
         return 2;
     }

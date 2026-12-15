@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · locate the denial in the Bonsai target's dry graph.**
+The target requested 524.74 MiB under a 256 MiB process ceiling at
+both context sizes. The external context still passed. The 4K target
+passed in the larger dry Job once RAM qualified, peaking at 647.20 MiB.
+[Exact allocation sizes and follow-up](../reports/2026-12-15-bonsai-dry-allocator-reservation.md)
+
 **15 December · verify the Bonsai draft's CPU context without model weights.**
 The artifact passed Prism's native loader and standalone MTP graph
 reservation. The target-only and paired dry contexts reproduced the

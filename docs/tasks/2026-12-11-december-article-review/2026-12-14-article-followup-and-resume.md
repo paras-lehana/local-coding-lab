@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · size the Bonsai dry graph Job from its denied request.**
+The original 256 MiB process cap rejected a 524.74 MiB graph allocation
+at both context sizes. The 4K target passed after admission to the
+736 MiB diagnostic Job. Keep the Qwen3 weighted reservation and
+original model-entry thresholds.
+[Measured request and capacity gates](../../../reports/2026-12-15-bonsai-dry-allocator-reservation.md)
+
 **15 December · advance Bonsai through the Prism loader.**
 The external MTP file now has an accepted standalone 1,024-token CPU
 context with weight allocation disabled. The paired dry run stopped

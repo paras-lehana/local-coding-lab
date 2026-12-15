@@ -12,6 +12,12 @@ or paired with a fourth argument naming the external draft. Keep
 the bounded Job and capture its output. The harness never decodes.
 [Exact DLL hashes, settings and results](../../reports/2026-12-15-bonsai-prism-noalloc-loader.md)
 
+The harness also logs the requested size when the Windows CRT allocator
+returns null. Use the allocator-control argument inside the 256 MiB
+process and 288 MiB Job used by the dry probe. It requests a 320 MiB
+aligned block to verify that the callback records a denied allocation.
+[Measured callback and follow-up limits](../../reports/2026-12-15-bonsai-dry-allocator-reservation.md)
+
 ## Verify native reasoning budget transitions without weights
 
 Build the [small C++ harness](qwen_reasoning_budget_smoke.cpp) as a

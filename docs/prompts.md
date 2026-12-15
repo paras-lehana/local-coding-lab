@@ -1,5 +1,12 @@
 # Prompt log — Local Coding Lab
 
+**15 December · measure the allocation that stopped the Bonsai dry graph.**
+The controlled CRT trace reproduced the same request at 4,096 and 512
+context and verified it exceeded the diagnostic process limit. The
+right-sized offline retry passed the 4K target once RAM qualified.
+Weighted gates carry forward.
+[Allocator and resource evidence](../reports/2026-12-15-bonsai-dry-allocator-reservation.md)
+
 **15 December · qualify the Bonsai external draft through its native loader.**
 Verified both model descriptors and the separate external MTP context.
 Isolated the dry target-context assertion with same-settings and 512-token

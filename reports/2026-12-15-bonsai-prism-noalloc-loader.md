@@ -1,5 +1,12 @@
 # Bonsai external draft passes the Prism MTP context check
 
+**Allocator follow-up.** Both target context sizes requested the same
+524.74 MiB graph allocation under the original 256 MiB process cap.
+The external draft context still passed. The same 4K target passed
+in a larger diagnostic Job once the host admitted it. The weighted
+comparison remains open.
+[Exact requests and controlled follow-up](2026-12-15-bonsai-dry-allocator-reservation.md)
+
 The pinned Prism loader accepted the exact installed Bonsai PTQ1_0 base
 and compact external draft with weight allocation disabled. The external
 file reported one MTP layer and then built its standalone **1,024-token
