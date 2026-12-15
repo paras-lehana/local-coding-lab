@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Prioritize the mixed-cache changed-rule comparison.**
+Q8 preserved 63/64 F16 winners against 48/64 for Q4 in the scalar
+near-tie fixture. Keep the same input and compare Q8/Q8 against Q8/Q4
+before Q4/Q4. The native key-margin replay still needs an offline
+8 GiB commit window. The serial Qwen4, LFM3 and compact model order
+continues.
+[Reference scores and exact admission](../../../reports/2026-12-16-qwen4-key-margin-reference.md)
+
 **16 December. Verify the leaner Windows controller preflight.**
 There is now one broad WMI query before the launcher, with the
 launcher's own final check still in place. Three paired measurements

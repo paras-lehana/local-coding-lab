@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**16 December. Stress close cache-key rankings.** A scalar comparison
+reproduced the six archived native calibration counts. For the new
+near-tie data, Q8 keys retained 63/64 F16 winners and Q4 retained 48/64.
+The native replay deferred before launch. Use Q8/Q8 for the first
+changed-rule comparison and Q8/Q4 as the first lower-memory arm. Measure
+literal rule and citation retention before evaluating Q4/Q4.
+[Exact key-margin experiment](../../../reports/2026-12-16-qwen4-key-margin-reference.md)
+
 **15 December. Close the first compact weighted admission window.**
 Fifteen samples peaked at 6.277 GiB free physical RAM and 9.022 GiB
 available commit against the 7 and 12 GiB entry requirements. The

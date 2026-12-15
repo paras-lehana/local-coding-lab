@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Compare Qwen4 key quantization on close retrieval scores.**
+The portable scalar reference retained 63/64 winners with Q8 keys
+and 48/64 with Q4. It matched the six calibration counts from the
+original native controls. The new native probe deferred at 6.185 GiB
+peak available commit against 8 GiB. The live model queue remains
+active. Test Q8/Q4 ahead of Q4/Q4 on the changed-rule case.
+[Fixture, measured results and admission](../reports/2026-12-16-qwen4-key-margin-reference.md)
+
 **16 December. Reduce repeated process checks in benchmark startup.**
 The Windows controller now uses one full WMI scan for initial
 admission. Three live pairs measured 3.361 s before and 1.847 s after

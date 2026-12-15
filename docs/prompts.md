@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the model plan and evaluate Qwen4 cache keys.**
+[Near-tie replay and native queue](#16-december-2026--qwen4-cache-key-retrieval-sensitivity)
+
 **16 December. Continue model tests and check safe RAM recovery.**
 [Controller change, live validation and queue](#16-december-2026--single-windows-inventory-and-native-queue)
 
@@ -10227,4 +10230,54 @@ probe observational until it covers access-denied process identity.
 
 ```text
 The Windows benchmark preflight fell from 3.361 to 1.847 seconds in three paired observations. There was no idle model to unload. The queue remains active and will take the next eligible case.
+```
+
+
+## 16 December 2026 · Qwen4 cache-key retrieval sensitivity
+
+Continue the active model experiment plan, check safely reclaimable
+memory, and take the next available useful case without owner action.
+
+### A. Business summary
+
+The Qwen4 cache experiment now includes two similar candidates that
+could represent competing versions of a source. The Q8 scalar settings
+preserved the expected winner more often. The model tests are in progress.
+
+### B. Technical summary
+
+The scalar GGML reference retained 63/64 winners using Q8 keys and
+48/64 using Q4 keys. The inputs rotate across eight row positions
+per gap and cover one head. The replay matched six original native
+rank counts and ran twice with identical outputs. A 40 MiB native
+Job waited for its existing available-commit floor and deferred
+before launch. [Evidence](../reports/2026-12-16-qwen4-key-margin-reference.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Continue all model and settings combinations | In progress. Completed the scalar key-margin cases and prepared the matched native case. |
+| Check memory that can safely be freed | In progress. The serial queue kept sampling with no eligible weighted profile. |
+| Move to the next candidate autonomously | The running serial observer retains its model order and will dispatch an eligible case. |
+
+### D. Additional finding
+
+The fixture tests explicit near-ties. A prior planted top-one test
+with larger score gaps cannot answer the same sensitivity question.
+
+### E. Pending
+
+The native key-margin comparison needs 8 GiB of available commit.
+The weighted file relay, editor saves and model checklists remain open.
+
+### F. Next decision
+
+Start the changed-rule cache comparison with Q8 keys held fixed.
+Measure the source and citation before choosing a smaller cache.
+
+### G. Manager Copy Block
+
+```text
+In a scalar stress test of 64 close retrieval matches, Q8 keys preserved 63 expected winners and Q4 preserved 48. Q8 keys stay in the first lower-memory comparison. Native tests still await their memory windows.
 ```
