@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**15 December. Verify RAM accounting and prepare the next precision
+comparison.** An independent Windows API matched the benchmark's
+available-commit counter. Standby was 98.86% of available physical RAM in
+the WMI snapshot. The local Ollama service reported zero loaded models.
+The two native admission windows closed with zero requests. Verified
+the installed Q6 file, the three quants' tokenizer records, and the
+compact event projection, then started one serial observer.
+[Resource check](../reports/2026-12-15-windows-commit-and-standby-check.md)
+[Matched comparison and admission](../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md)
+
 **15 December. Resume the undispatched Qwen3 Q8 extended case.**
 After the first reviewed window deferred, the verified staged review
 admitted the exact unrestricted request. The occupied prefix matched

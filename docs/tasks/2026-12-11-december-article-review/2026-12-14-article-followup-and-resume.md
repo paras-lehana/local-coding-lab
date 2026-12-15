@@ -1,5 +1,16 @@
 # December article follow-up and experiment cursor
 
+**15 December. Close both admission windows and start one serial
+observer.** Qwen4 and LFM3 peaked at 8.333 GiB available commit in 300
+samples against 12 GiB required. The 84 compact Q6 samples never
+met the separate 2K profile's review conditions. Keep Qwen4 and LFM3
+first, followed by the exact Qwen3.5 0.8B Q6, Q4 and Q8 event cases.
+The offline token projection matched three archived native controls
+and leaves 544 tokens after the output reserve and margin. The new
+observer rechecks these settings before sending a request.
+[Prior closeouts and serial handoff](../../../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md)
+[Read-only Windows resource verification](../../../reports/2026-12-15-windows-commit-and-standby-check.md)
+
 **15 December. Run the remaining extended Qwen3 reasoning arm.**
 The exact unrestricted request extended the shorter stream through
 1,166 tokens on the last progress log. It emitted no visible code.

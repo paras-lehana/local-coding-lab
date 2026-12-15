@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**15 December. Pin the Qwen3.5 0.8B 2K comparison inputs.**
+The active roster now links the Q4, Q6 and Q8 shared tokenizer proof and
+the first Q6 admission result. The native 2K cases and the older 16K
+precision comparisons stay open. No new quality grade or observed
+checkpoint was added.
+[Exact profile and calibration](../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.json)
+
 **15 December. Update four model checklists across eleven items.**
 Qwen3 records the matched Q4/Q8 code results, both capped reasoning
 replies and the Indic JSON check. Qwen4 adds the JavaScript reapplication

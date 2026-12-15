@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-15",
+  "scope": "Read-only host commit and standby accounting and exact installed compact Q6 file validation",
+  "source_pins": {
+    "win32_api_samples_sha256": "b48a7bde408c7b7c2e8137fcc0526ac4ad9ac43bcd08d201ef80f41e2d581992",
+    "wmi_sha256": "133b79a3729381b49bfdbdbb4a6a1002f8fa774e037020042ea3886a808fa1a4",
+    "inventory_sha256": "e84f88a203f91709e9cf9ac37eea573f57c243656e9efd808ce88d17909a0b03",
+    "uncached_verification_sha256": "f56cce2367aa3a5d0a54f4a57d457590567998234cc4e0b684c699f5f989678d",
+    "publisher_artifact_report_sha256": "7b842cf6a23f2a6cb4915dee07cea4db130190f0a3c06a0481b775e3da407d18"
+  },
+  "api_samples": [
+    {
+      "unix": 1797356322.890482,
+      "sampler_available_commit_bytes": 5794734080,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94855725056,
+      "system_available_commit_bytes": 5794734080,
+      "sampler_available_ram_bytes": 3189161984,
+      "system_available_ram_bytes": 3189161984
+    },
+    {
+      "unix": 1797356323.391812,
+      "sampler_available_commit_bytes": 5828333568,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94822125568,
+      "system_available_commit_bytes": 5828333568,
+      "sampler_available_ram_bytes": 3196297216,
+      "system_available_ram_bytes": 3196305408
+    },
+    {
+      "unix": 1797356323.892972,
+      "sampler_available_commit_bytes": 5884153856,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94766305280,
+      "system_available_commit_bytes": 5884153856,
+      "sampler_available_ram_bytes": 3182694400,
+      "system_available_ram_bytes": 3182694400
+    },
+    {
+      "unix": 1797356324.39425,
+      "sampler_available_commit_bytes": 5909016576,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94741442560,
+      "system_available_commit_bytes": 5909016576,
+      "sampler_available_ram_bytes": 3191267328,
+      "system_available_ram_bytes": 3191271424
+    },
+    {
+      "unix": 1797356324.8953595,
+      "sampler_available_commit_bytes": 5913710592,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94736748544,
+      "system_available_commit_bytes": 5913710592,
+      "sampler_available_ram_bytes": 3190571008,
+      "system_available_ram_bytes": 3190571008
+    },
+    {
+      "unix": 1797356325.3964944,
+      "sampler_available_commit_bytes": 5914800128,
+      "system_commit_limit_bytes": 100650459136,
+      "system_commit_used_bytes": 94735970304,
+      "system_available_commit_bytes": 5914488832,
+      "sampler_available_ram_bytes": 3196723200,
+      "system_available_ram_bytes": 3196723200
+    }
+  ],
+  "wmi_snapshot": {
+    "AvailableBytes": 3193544704,
+    "CommitLimit": 100650459136,
+    "CommittedBytes": 94842781696,
+    "FreeAndZeroPageListBytes": 36474880,
+    "StandbyCacheCoreBytes": 27332608,
+    "StandbyCacheNormalPriorityBytes": 3128053760,
+    "StandbyCacheReserveBytes": 1683456
+  },
+  "maximum_sampler_to_system_differences_bytes": {
+    "available_commit": 311296,
+    "available_ram": 8192
+  },
+  "standby_available_ram_bytes": 3157069824,
+  "standby_plus_free_equals_available_ram": true,
+  "directly_reclaimable_model_weights_bytes": 0,
+  "verified_local_ollama_api_loaded_model_count": 0,
+  "owned_model_or_wsl_processes_during_capture": 0,
+  "owner_apps_closed": 0,
+  "machine_settings_changed": false,
+  "native_model_requests": 0,
+  "q6_direct_full_file_verification": {
+    "artifact": "Qwen3.5-0.8B-Q6_K.gguf",
+    "bounded_buffer_bytes": 4194304,
+    "before": {
+      "unix": 1797356375.1224215,
+      "ram_bytes": 3768217600,
+      "commit_bytes": 6534483968,
+      "disk_bytes": 14050295808
+    },
+    "after": {
+      "unix": 1797356375.7105713,
+      "ram_bytes": 3733774336,
+      "commit_bytes": 6490882048,
+      "disk_bytes": 14050291712
+    },
+    "elapsed_seconds": 0.5880267999600619,
+    "file_identity": {
+      "sha256": "8408c5c222111cec253682b49eece2a02ed641ded68490001ec4ee160e71098e",
+      "bytes": 639029504,
+      "unbuffered_bytes": 639029248,
+      "buffered_tail_bytes": 256,
+      "logical_sector_bytes": 512,
+      "buffer_alignment_bytes": 4096
+    },
+    "native_inference_requests": 0
+  },
+  "microsoft_api_reference": "https://learn.microsoft.com/en-us/windows/win32/api/sysinfoapi/ns-sysinfoapi-memorystatusex"
+}

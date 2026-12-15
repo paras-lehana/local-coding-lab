@@ -1,5 +1,27 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Continue the model comparison safely with apps open.**
+Verify the running queue and check whether Windows already counts
+reusable memory. Prepare the smaller CPU-only comparison in a separate
+slot size and retain Qwen4 and LFM3 as the first weighted cases.
+[Memory evidence](../reports/2026-12-15-windows-commit-and-standby-check.md)
+[Next comparison](../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md)
+
+#### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- We checked available Windows memory two ways. The figures agree, and the local model service had no model loaded. The memory already available includes the standby pages.
+- The Qwen4 and LFM3 tests could not start during the sampled window. The compact Qwen3.5 trial also stayed below its entry thresholds. All desktop applications stayed open.
+- We verified the installed Qwen3.5 Q6 file, checked that the three weight formats share the same tokenizer, and calibrated their common coding prompt.
+
+Next tests
+- One observer is waiting for the next eligible window. It gives Qwen4 and LFM3 priority, then tests the compact Q6, Q4 and Q8 formats under matched settings.
+- Keep the existing model rankings until the new coding results can be graded.
+```
+
 **15 December. Finish the remaining unrestricted reasoning attempt.**
 Use the unused exact review and the existing stop limits. Compare the
 longer native stream with the shorter run and preserve any missing

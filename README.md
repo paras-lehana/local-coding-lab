@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**15 December. Verify the next compact coding comparison.**
+The three installed Qwen3.5 0.8B quants share identical tokenizer
+records. Their pending 2K coding test and the weighted Qwen4 and LFM3
+tests now share one serial observer. The Windows memory cross-check
+found no loaded model to unload and confirmed the commit readings.
+[Windows resource check](reports/2026-12-15-windows-commit-and-standby-check.md) | [Profiles and verified input](reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md)
+
 **15 December. Finish the unrestricted Qwen3 extension attempt.**
 The matrix has **2,465 sealed attempts across 1,926 configurations**.
 Qwen3 Q8 generated past the original output limit, then stopped on the
