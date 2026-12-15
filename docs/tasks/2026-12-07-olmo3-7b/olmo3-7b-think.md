@@ -1,5 +1,10 @@
 # Olmo 3 7B Think · first CPU results
 
+**16 December. Match the next read-only editor request.** The 192-token
+response identified the active rule and nested mutation. A shared 1,024-token
+allowance tests whether the model can complete the full answer.
+[Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 The verified IQ4_XS weight made Olmo 3 7B Think the campaign's **35th response-observed trained identity**. The two short requests streamed actual model text. They reached a 96-token cap at the useful residency setting without a complete answer. The shipped template also omitted an OpenAI `read_file` schema. Those are the first issues to resolve before comparing coding quality. [Matched run evidence](../../../reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json) · [Trial plan](../../model-research/2026-12-07/olmo3-7b-think-plan.md)
 
 ## Working-set comparison

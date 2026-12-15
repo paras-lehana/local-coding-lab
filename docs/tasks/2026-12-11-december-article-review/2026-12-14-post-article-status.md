@@ -1,5 +1,14 @@
 # December article review and running comparison
 
+**16 December. Update the editor evidence and current coverage.** There are
+58 response-observed checkpoints, 2,471 sealed attempts and 1,930 measured
+or planned configurations. All 58 expanded checklists are open. Qwen4 holds
+the only complete grade across six recorded Continue attachment requests.
+The fresh comparison now has a common 1,024-token allowance and a request
+verifier. At the 270-sample snapshot, the live Qwen4, LFM3 and compact queue
+had sent zero requests. [Editor comparison](../../../reports/2026-12-16-continue-matched-read-only.md)
+· [Current ledger](../../experiment-matrix.md)
+
 **15 December. Recheck the eleven articles against the current lab.**
 The retained corpus has 58 trained checkpoints with a native reply,
 2,468 sealed attempts and 1,929 configurations. All 58 expanded

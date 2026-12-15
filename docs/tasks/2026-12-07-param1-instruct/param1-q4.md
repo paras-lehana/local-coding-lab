@@ -1,5 +1,10 @@
 # Param-1 2.9B Instruct · Q4 and Q6 on CPU
 
+**16 December. Match the next read-only editor request.** Q4's 192-token reply
+named the wrong active rule before reaching its cap. The matched replay gives
+1,024 output tokens with the same four source bodies and no earlier chat.
+[Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 **9 December · fresh CPU qualification.** The same Q4 again returned the literal Hindi filename (1.828 s) and missed the exact greeting (1.360 s). Startup took 5.109 s and the process peaked at 1.733 GiB resident. The Job closed with all 19 reviewed stopping events preserved. [Native measurements and settings](../../../reports/2026-12-09-param1-q4-cpu-short.json)
 
 BharatGen's bilingual instruction checkpoint is the **34th response-observed identity** in the lab. The post-reboot CPU-only Q4 and Q6 conditions both returned the exact Hindi filename and missed a simple exact-format greeting. Q4 returned Python but passed four of 34 cache checks. The first Q6 attempt timed out in repetitive output. Both results limit its value as a coding agent on this setup. [Publisher card](https://huggingface.co/bharatgenai/Param-1-2.9B-Instruct) · [Q6 comparison](../../../reports/2026-12-07-param1-2p9b-q6-cpu-2k-precision-pair.json)

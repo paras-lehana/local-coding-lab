@@ -1,5 +1,10 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**16 December. Match the next read-only editor request.** Dory's recorded
+384-token answer reached its cap after three correct items. Repeat with the
+shared 1,024-token allowance and fresh chat when the exact weight and profile
+qualify. [Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 **14 December ? replay the TTL cache at three capacities.**
 The exact Q5 reply passed all nine larger-cache checks. Its 16 inserts used
 1,264 traced lines at capacity 32 and 16,624 at capacity 512. The separate

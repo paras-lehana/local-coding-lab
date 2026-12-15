@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the next model and fix the editor comparison.**
+[Wire evidence and matched request](#16-december-2026--matched-editor-attachment-request)
+
 **16 December. Retry both exact Qwen3 Q8 reasoning budgets.**
 [Native output and restored queue](#16-december-2026--qwen3-q8-matched-reasoning-retries)
 
@@ -10591,3 +10594,52 @@ comparison once its existing admission limits are met.
 Two real CPU coding attempts closed safely. A smaller reasoning allowance
 made the output visible sooner. Both answers reached the total token cap,
 so they retain no coding score.
+
+## 16 December 2026 — Matched editor attachment request
+
+Continue the plan, keep the next model eligible, and test the actual editor
+workflow against the same coding and instruction requirements.
+
+### A. Business summary
+
+One of six recorded editor answers finished and scored 6/6. The others ran out
+of output or lost the connection. Their next comparison has the same output
+allowance for each model.
+
+### B. Technical summary
+
+Rebuilt six original request and stream receipts. Checked exact synthetic source
+bytes and measured each captured system message and prior turn. Added a request
+builder, a capture verifier and four focused controls. Linked five model
+checklists to the verified evidence. [Detailed evidence](../reports/2026-12-16-continue-matched-read-only.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Verify actual VS Code file delivery | Verified four exact source bodies on each original request. |
+| Compare under the same settings | Froze the cold direct endpoint packet. The fresh editor capture and model replies remain pending. |
+| Continue the planned queue | Observed a live serial queue with zero dispatches after 270 samples. |
+
+### D. Additional finding
+
+All six editor captures carried the same system message. Earlier chat ranged
+from 34 to 630 UTF-8 bytes. Gemma 3 and Coder 14B had different attachment-label
+whitespace, with matching source bytes.
+
+### E. Pending
+
+The fresh captured read-only comparison, changed-rule save and Copilot save
+remain open. The higher-weight native tests still need their admission window.
+
+### F. Next decision
+
+Record the actual fresh editor request before comparing models. Give an
+extension-generated prompt its own matched editor cohort when it differs from
+the cold direct packet.
+
+### G. Manager copy block
+
+We verified six real editor captures and set up a fairer retry. Qwen4 still
+holds the only completed grade for this question. The CPU observer kept its
+original run order and stayed below the evaluated memory limits.

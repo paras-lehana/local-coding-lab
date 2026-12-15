@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the six editor requests and freeze a matched replay.**
+The captured system message was identical. Prior chat ranged from 34 to
+630 bytes, and output limits ranged from 192 to 1,024 tokens. Qwen4's
+6/6 remains the only complete read-only grade. Five more roster entries
+link to exact evidence. The next read-only trial has one 1,024-token
+allowance and a request verifier that checks the actual delivered bytes.
+[Editor benchmark](../reports/2026-12-16-continue-matched-read-only.md)
+
 **16 December. Run both exact Qwen3 Q8 1,536-token retries.**
 Unrestricted reasoning reproduced the prior partial stream and reached
 the output cap with zero visible text. The 384-token cap emitted

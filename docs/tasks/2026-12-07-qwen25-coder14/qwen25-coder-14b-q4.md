@@ -1,5 +1,10 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**16 December. Match the next read-only editor request.** The four exact files
+arrived with one attachment-label whitespace variant. The stream interrupted
+within a 512-token allowance. The new comparison uses an identical prompt and
+1,024 tokens. [Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 **14 December · confirm worker-pool settlement in Windows Node.**
 The archived Q4 answer passed **0/3**, matching the virtual-time grade.
 It settles before a replacement worker completes and loses a null

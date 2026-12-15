@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify the next editor comparison at the wire.**
+Rebuilt six original Continue records and pinned five previously
+unlinked model checklist fields. Freeze the first fresh extension
+request for editor-only comparison, and use the supplied cold replay
+for the exact endpoint comparison. Capture complete answers before
+grading. The serial observer remained live and had not dispatched
+at the 270-sample snapshot. Qwen4, LFM3 and the four compact Qwen3.5
+settings retain their order.
+[Exact request and next editor checks](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 **16 December. Finish the two Qwen3 Q8 matched transport retries.**
 The unrestricted and 384-token reasoning arms both reached 1,536
 output tokens. The second made text visible but did not finish the

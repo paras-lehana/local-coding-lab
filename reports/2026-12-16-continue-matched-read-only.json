@@ -1,0 +1,248 @@
+{
+  "schema": "continue-read-only-matched-request-v1",
+  "date": "2026-12-16",
+  "archive": "reports/2026-12-13-continue-four-attachment-wire-comparison.json",
+  "archive_sha256": "d51747da28b647ef20efa51c2e06c687e3766f013dbaaaee45c66ea958e1c410",
+  "archive_rows": {
+    "M53": {
+      "model": "Qwen4-35B-A3B Q4",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 630,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "latest_user_utf8_bytes": 2184,
+      "request_capture_sha256": "ee34cb38d8366c37192ae5b32e825ba16a868e9405895b8beee3c5d287b3e528",
+      "response_capture_sha256": "5ddfb6e99352fbb57a24a9d366f8595a92fce949562be911311b3fd2448eccb0",
+      "matches_frozen_user_message": true,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "messages",
+        "reasoning_budget_tokens"
+      ],
+      "max_tokens": 1024,
+      "stop": "stop",
+      "done": true,
+      "outcome": "complete-answer",
+      "first_visible_seconds": 128.42199999999139,
+      "elapsed_seconds": 193.31299999999464,
+      "quality_score_of_six": 6,
+      "visible_correct_items_of_six": 6
+    },
+    "M19": {
+      "model": "Dory 4B Q5",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 383,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "latest_user_utf8_bytes": 2184,
+      "request_capture_sha256": "c2ac3ea71593f0d12440629dfc04977879909d02376b332c7a38d53eaa974d02",
+      "response_capture_sha256": "6e84584ced8d8fb5fcc723e6f733eb79d7ab3c80fee93b1931bf64d1495a18b3",
+      "matches_frozen_user_message": true,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "max_tokens",
+        "messages"
+      ],
+      "max_tokens": 384,
+      "stop": "length",
+      "done": true,
+      "outcome": "output-limited",
+      "first_visible_seconds": 88.34399999999732,
+      "elapsed_seconds": 191.42199999999866,
+      "quality_score_of_six": null,
+      "visible_correct_items_of_six": 3
+    },
+    "M49": {
+      "model": "Gemma 3 12B QAT",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 34,
+      "latest_user_text_sha256": "bf3ef7e51980ff8cff16690acb40877c36d3a7e466ee4a4fc8200feb2a964ee3",
+      "latest_user_utf8_bytes": 2185,
+      "request_capture_sha256": "92bff0a5984d413dc8c2dc9dca7d77ab626fe204ccb93495c07128888bf43151",
+      "response_capture_sha256": "c266c709222d41ed5d68b86a628806e1fe7142ae4b48c1bce1071e7eab95ada5",
+      "matches_frozen_user_message": false,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "max_tokens",
+        "messages"
+      ],
+      "max_tokens": 512,
+      "stop": null,
+      "done": false,
+      "outcome": "transport-incomplete",
+      "first_visible_seconds": 210.48399999999674,
+      "elapsed_seconds": 389.5939999999973,
+      "quality_score_of_six": null,
+      "visible_correct_items_of_six": 3
+    },
+    "M48": {
+      "model": "Olmo 3 7B IQ4_XS",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 34,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "latest_user_utf8_bytes": 2184,
+      "request_capture_sha256": "9c215c6e9d3c94ad96ff4d1122cfcab19b80be7d6d20ecee899267bcc4877aee",
+      "response_capture_sha256": "de03f349097876bd989051a1e5c69596597b9253023af861ad2d603f5b2859f5",
+      "matches_frozen_user_message": true,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "max_tokens",
+        "messages"
+      ],
+      "max_tokens": 192,
+      "stop": "length",
+      "done": true,
+      "outcome": "output-limited",
+      "first_visible_seconds": 89.06199999999808,
+      "elapsed_seconds": 141.34300000000076,
+      "quality_score_of_six": null,
+      "visible_correct_items_of_six": 2
+    },
+    "M55": {
+      "model": "Param-1 2.9B Q4",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 184,
+      "latest_user_text_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+      "latest_user_utf8_bytes": 2184,
+      "request_capture_sha256": "3ea4820dcd8cd8e634c5d5ed272f1f1313da2bd99fc8a5086d943f96b8f6de94",
+      "response_capture_sha256": "b9afe4815904d8f40924659814fdf0d6f87f1d45c41f2abd85ead5fa60ef7790",
+      "matches_frozen_user_message": true,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "max_tokens",
+        "messages"
+      ],
+      "max_tokens": 192,
+      "stop": "length",
+      "done": true,
+      "outcome": "output-limited",
+      "first_visible_seconds": 26.32800000000134,
+      "elapsed_seconds": 51.734000000004016,
+      "quality_score_of_six": null,
+      "visible_correct_items_of_six": 0
+    },
+    "M36": {
+      "model": "Qwen2.5-Coder-14B Q4",
+      "actual_message_roles": [
+        "system",
+        "user",
+        "assistant",
+        "user"
+      ],
+      "system_message_sha256": "90bdd350dbf6cca881d3d19c0d29108f44f67431b54954e8a4c7ffb027847721",
+      "system_utf8_bytes": 2136,
+      "prior_chat_utf8_bytes_including_reasoning": 34,
+      "latest_user_text_sha256": "bf3ef7e51980ff8cff16690acb40877c36d3a7e466ee4a4fc8200feb2a964ee3",
+      "latest_user_utf8_bytes": 2185,
+      "request_capture_sha256": "96c6ab15260f22080487251858cf644b9f24d3b433de41c1662fc73db2a80351",
+      "response_capture_sha256": "35e77963e4790356f2687f6c43f70d3084bf5d51137b5a1395e1c2a3d37830ff",
+      "matches_frozen_user_message": false,
+      "mismatched_fields_for_new_replay": [
+        "cache_prompt",
+        "max_tokens",
+        "messages"
+      ],
+      "max_tokens": 512,
+      "stop": null,
+      "done": false,
+      "outcome": "transport-incomplete",
+      "first_visible_seconds": 171.46899999999732,
+      "elapsed_seconds": 393.2809999999954,
+      "quality_score_of_six": null,
+      "visible_correct_items_of_six": 3
+    }
+  },
+  "archive_system_message_variants": 1,
+  "canonical_request_example_sha256": "7fad2ee528ed779955f40f246722ed0ce20d1a5dc9ea85c754ca7846c96af960",
+  "canonical_user_message_sha256": "6bffd74804d94a4c0b950deaf9f29f1665f613dff2c4ce091dddd594d785ac14",
+  "request_builder_source_sha256": "21828315b4efed7da8ce6ad14ee3933c267054f7bb84bf7ac806b7691732469c",
+  "fixtures": {
+    ".claude/CLAUDE.md": {
+      "decoded_utf8_bytes": 425,
+      "sha256": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d"
+    },
+    ".github/instructions/v2/python.md": {
+      "decoded_utf8_bytes": 313,
+      "sha256": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8"
+    },
+    "docs/config-contract.md": {
+      "decoded_utf8_bytes": 548,
+      "sha256": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "src/config_loader.py": {
+      "decoded_utf8_bytes": 378,
+      "sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+    }
+  },
+  "new_cohort": {
+    "transport": "cold read-only exact request replay",
+    "slot_count": 1,
+    "max_tokens": 1024,
+    "deadline_s": 1200,
+    "context_headroom_tokens_after_generation": 128,
+    "score_allowed_if": [
+      "request captured with no mismatched fields",
+      "single slot verified",
+      "model prompt tokens plus output and margin fit",
+      "complete stop stream within deadline"
+    ],
+    "live_editor_save_completed_fresh": false,
+    "production_changes": false
+  },
+  "live_queue": {
+    "sample_count": 270,
+    "samples_eligible": 0,
+    "peak_ram_gib": 5.600830078125,
+    "peak_commit_gib": 6.620903015136719,
+    "latest_ram_gib": 4.8512725830078125,
+    "latest_commit_gib": 6.018104553222656,
+    "latest_disk_gib": 12.949024200439453,
+    "latest_sample_utc": "2026-12-15T21:04:41.651962+00:00",
+    "weighted_commit_floor_gib": 12,
+    "compact_commit_floor_gib": 6.75,
+    "pending": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ],
+    "native_jobs_dispatched": 0
+  },
+  "new_native_model_requests": 0,
+  "new_editor_actions": 0
+}

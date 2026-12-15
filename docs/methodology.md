@@ -39,6 +39,14 @@ successor in a fresh scope.
 
 ## Freeze inputs before asking the model
 
+**Matched read-only editor benchmark.** Generate the pinned four-attachment
+packet with `scripts/verify_continue_attachment_request.py` and compare the
+actual serialized body before interpreting model quality. A fresh capture
+with an extension-provided system message needs its own matched editor
+cohort. Record natural completion, output limits and interrupted transport
+separately. Keep accepted saves and changed-rule rereads as separate checks.
+[Exact protocol and archive](../reports/2026-12-16-continue-matched-read-only.md)
+
 **Two-phase workspace edits.** Run the [sync planner collector](../benchmarks/checks/sync-planner-v1/README.md)
 on one independently owned slot. Use before/after hashes for saved files and
 check the exact tool responses in completed streams before grading claims.

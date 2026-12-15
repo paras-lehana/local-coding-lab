@@ -1136,6 +1136,10 @@
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json",
           "evidence_sha256": "cc9fede29b1815a1139c9dffb86ebe9b0eb4a3b2da2bb33f87e85d22b9574248"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
+          "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
         }
       }
     },
@@ -2389,6 +2393,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
+          "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
         }
       }
     },
@@ -3114,7 +3122,13 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
-      "evidence_reference": "reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json"
+      "evidence_reference": "reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json",
+      "checklist_evidence": {
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
+          "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
+        }
+      }
     },
     {
       "roster_id": "M49",
@@ -3167,6 +3181,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
+          "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
         }
       }
     },
@@ -3581,7 +3599,13 @@
       },
       "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
       "lineage_review": "The independently trained Param-1 instruction checkpoint has distinct provenance from Param2. Its GGUF quants add no further identities.",
-      "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json"
+      "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json",
+      "checklist_evidence": {
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
+          "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
+        }
+      }
     },
     {
       "roster_id": "M56",

@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**16 December. Freeze the fresh read-only baseline.** Qwen4's earlier 6/6
+answer used 630 UTF-8 bytes of prior chat and a 512-token reasoning ceiling.
+The new read-only comparison preserves the last user message in a fresh chat.
+The original saved edit is separately verified, and the changed-rule save
+remains pending. [Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 **16 December.** The three cold six-file requests at temperature
 0.2 differ from one another only by seed. The pinned renderer and
 literal tokenizer reproduced the original 1,765 IDs. Actual

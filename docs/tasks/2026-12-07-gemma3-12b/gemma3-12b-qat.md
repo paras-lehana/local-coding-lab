@@ -1,5 +1,10 @@
 # Gemma 3 12B QAT-derived Q4_0 on Windows
 
+**16 December. Match the next read-only editor request.** The original stream
+interrupted with three correct items. It reversed the falsy-value rule. The
+new comparison uses the same four file bodies and 1,024 output tokens.
+[Wire evidence and replay](../../../reports/2026-12-16-continue-matched-read-only.md)
+
 Gemma 3 12B is the campaign's **37th response-observed identity**. The Windows CPU tests returned exact `READY` and copied `logs/आज.txt` at all three residency settings. The 8.5 GiB ceiling improved Hindi decode from **0.25 to 2.12 tok/s**, with the same native arguments and requests. [First native text result](../../../reports/2026-12-07-gemma3-12b-qat-cpu-2k-short.json) · [Storage and trial plan](../../model-research/2026-12-07/gemma3-12b-qat-plan.md)
 
 ## Exact scope
