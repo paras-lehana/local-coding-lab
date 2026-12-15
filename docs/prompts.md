@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · recover storage for later tests through identical libraries.**
+Checked five inactive DLL pairs by full hash and metadata, then verified
+that their existing filenames share the expected allocation. Updated
+the precision-download margins and checked the live Qwen3 reservation.
+[Exact receipt and remaining limits](../reports/2026-12-15-idle-runtime-disk-recovery.md)
+
 **15 December · finish the pending Qwen3 sampler-only retest.**
 Retried the previous unresolved logging symbol in an isolated harness.
 Verified the upstream controls and the two exact reasoning budgets with

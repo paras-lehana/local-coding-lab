@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · recover 1,307.22 MiB from five idle DLL copies.**
+The two historical GPU runtime families kept their established DLL paths.
+The shared copies pass full SHA-256, ACL and metadata checks. E: now has
+14.09 GiB free. The 12.5 GiB reserve and the weighted Qwen3 RAM gates
+carry forward. [Storage receipt](../reports/2026-12-15-idle-runtime-disk-recovery.md)
+
 **15 December · close the native sampler-only check.**
 The 12 upstream tests, UTF-8 checks and explicit 384-token and unlimited
 controls passed. All build and execution Jobs exited cleanly. These

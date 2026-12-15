@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**15 December · recover storage without retiring a pending model.**
+Five exact CUDA DLL copies now share allocation. E: has 14.09 GiB
+free and keeps the 12.5 GiB reserve. Qwen4 Q6 is still 25.59 GiB short
+with the lookup reused and no model retirements. The installed Qwen3 Q8
+has its original live reservation and still needs qualifying RAM.
+[Verified files and current transfer margins](../../../reports/2026-12-15-idle-runtime-disk-recovery.md)
+
 **15 December · close the model-free Qwen3 sampler test.**
 The linker retry and executable passed all upstream checks. Forced
 closure at 384 and unrestricted behavior across 1,024 authored tokens
