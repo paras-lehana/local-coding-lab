@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify Qwen4's editor follow-up across dropped history.**
+The grader now uses all captured continuations to check the latest
+requested read and conflicting source returns. Five cases ran through
+the real capture hook with the archived opening and authored SSE. The
+exact source case passed and the four invalid histories lost reread
+credit. Qwen4 remains first in the weighted admission queue.
+[Current grader and evidence](../../../reports/2026-12-16-qwen4-editor-reread-continuity.md)
+
 **16 December. Close the two citation and Lantern windows.** The 4K
 observer finished below its physical RAM floor and issued zero requests.
 The older-runtime Lantern replay finished five requests and matched the

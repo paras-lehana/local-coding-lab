@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Verify editor reread continuity and run the Lantern cue.**
+[Results, memory checks and next queue](#16-december-2026--editor-reread-and-lantern-reminder)
+
 **16 December. Finish the matched Lantern compatibility replay.**
 [Native replies, report and next queue](#16-december-2026--native-lantern-compatibility-replay)
 
@@ -10999,3 +11002,53 @@ and prompt control.
 The Lantern replay confirmed that valid JSON did not resolve the missing
 rule or arithmetic. The two CPU runtimes produced the same answers.
 The weighted model queue remains active.
+
+## 16 December 2026 — Editor reread and Lantern reminder
+
+### A. Executive summary
+
+Fixed the editor grader so a dropped later read or earlier conflicting
+return cannot earn fresh-rule credit. The Lantern prompt cue improved
+direct-rule arithmetic to four of five delays and left all cases below
+the complete pass criteria.
+
+### B. Technical summary
+
+The Qwen4 capture hook reproduced the verified fresh case and rejected
+four authored stale, contradictory or incomplete histories. All four
+editor profiles rebound with the same floors. The Qwen3 Q8 run held the
+runtime, sampler, files, schemas and response cap fixed. Only one user
+prompt cue changed.
+[Editor proof](../reports/2026-12-16-qwen4-editor-reread-continuity.md)
+· [Native comparison](../reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Keep testing admitted combinations | Three more native requests completed with verified Job cleanup. |
+| Qualify editor evidence | Seventeen focused tests and five authored capture replays checked the rule reread. |
+| Continue to the next model | The weighted Qwen4, LFM3 and Qwen3.5 observer resumed. |
+
+### D. Additional finding
+
+The arithmetic cue caused the omitted-rule response to fabricate a
+citation and delays. Its baseline had placed the right refusal literal
+inside an invalid JSON envelope.
+
+### E. Pending
+
+The Qwen4 actual same-chat follow-up, the next weighted configurations,
+and longer occupied runs still need native evidence. A process check
+found one user Code tree and no idle model to release.
+
+### F. Next decision
+
+Carry the revised verifier into a freshly bound editor run. Keep direct
+policy, replacement and absent-rule cases separate in model comparisons.
+
+### G. Manager copy block
+
+The compact model improved calculation on the direct rule, but it still
+needed stronger source grounding and abstention. The Qwen4 editor grader
+now checks that fresh reads actually survive to the final request.

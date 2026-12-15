@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Add a prompt intervention and verify the editor grader.**
+The ledger has 2,505 attempts across 1,964 settings. The compact Qwen3
+cue improved direct-rule arithmetic, with wrong citations and missed
+fallback still evident. Qwen4's actual editor follow-up remains pending.
+The revised capture hook now checks returns across the whole follow-up.
+[Native prompt results](../../../reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.md)
+· [Editor evidence](../../../reports/2026-12-16-qwen4-editor-reread-continuity.md)
+
 **16 December. Verify the Lantern replay across runtime versions.**
 The ledger now holds **2,502 attempts and 1,961 configurations**. Both
 typed Qwen3 Q8 replies met the shape and missed the source and all five

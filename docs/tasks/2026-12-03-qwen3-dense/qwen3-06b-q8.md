@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Test a source and calculation reminder.** The direct
+Lantern case improved from 0/5 to 4/5 correct delays. The model still cited
+the wrong file, gave no correct fallback delays and invented delays after
+the absent-rule input. All three calls completed under the same 2K CPU
+profile as the earlier comparison.
+[Matched native evidence](../../../reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.md)
+
 **16 December. Complete the b11838 Lantern replay.** The two typed
 replies met the schema and returned no correct delays. The recovered
 reply cited the missing file, and the no-rule reply fenced its refusal.

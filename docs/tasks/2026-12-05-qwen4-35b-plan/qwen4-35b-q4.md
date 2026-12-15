@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**16 December. Verify continuity across the changed-rule chat turn.**
+The new grading controls reject a dropped latest read even if a previous
+exact return survived. They also reject conflicting contents under the
+same read ID across requests. The original 6/6 saved edit stands. The
+live updated-rule response and Copilot save remain open.
+[Continue capture controls](../../../reports/2026-12-16-qwen4-editor-reread-continuity.md)
+
 **16 December. Freeze the fresh read-only baseline.** Qwen4's earlier 6/6
 answer used 630 UTF-8 bytes of prior chat and a 512-token reasoning ceiling.
 The new read-only comparison preserves the last user message in a fresh chat.

@@ -60,15 +60,16 @@ checks the read-only follow-up against the original request, the pinned changed
 rule, and the actual request and response bodies. Pass `--wire`, `--first`,
 `--last`, `--initial-request`, `--packet`, `--fresh-rule`, and `--output`.
 The first and last indices are inclusive and cover only the changed-rule
-question and its tool continuations. The verifier requires a backend-issued
-read in that window, exact source bytes in the latest bound rule return in
-the final request, and an exact two-field JSON answer. A stale later return
-or contradictory returns under the latest call ID prevent a passing grade.
-The receipt records any exact delivery, latest-return match, and answer
-accuracy separately. Exit code 2 means that a verified receipt has an
-incomplete or incorrect result. The changed-rule second-save grade is part
-of the separate Canvas exercise.
-[Control results](../reports/2026-12-13-qwen4-continue-reread-verifier.json)
+question and its tool continuations. The verifier identifies the latest
+backend response that issued a read for the rule. The final request must
+carry exact returns for all rule reads from that response and end its rule
+history with one of them. A conflict under one of those call IDs anywhere
+in the captured window prevents a passing grade. The final reply must be
+the exact two-field JSON answer. The receipt records any exact delivery,
+latest-read evidence, and answer accuracy separately. Exit code 2 means
+the verified receipt has an incomplete or incorrect result. The changed-rule
+second-save grade is part of the separate Canvas exercise.
+[Continuity controls](../reports/2026-12-16-qwen4-editor-reread-continuity.md)
 
 A passing finite suite is not proof of a correct implementation. The frozen
 private merge checks missed local-only keys and nested mutable values inside

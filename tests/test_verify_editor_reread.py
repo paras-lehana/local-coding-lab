@@ -110,6 +110,44 @@ class EditorRereadTests(unittest.TestCase):
         self.assertFalse(proof["latest_rule_tool_return_matches"])
         self.assertFalse(proof["verified_reread_and_answer"])
 
+    def test_older_return_cannot_replace_the_latest_read(self):
+        earlier = self.chain()
+        later_call = deepcopy(self.call) | {"id": "read-current-again"}
+        self.capture(6, earlier, "tool_calls", calls=[later_call])
+        self.capture(7, earlier, "stop", self.answer)
+        proof = self.grade(7)
+        self.assertTrue(proof["new_rule_tool_return_in_final_request"])
+        self.assertEqual(proof["latest_rule_read_request_number"], 6)
+        self.assertFalse(proof["all_latest_rule_reads_match_in_final_request"])
+        self.assertFalse(proof["verified_reread_and_answer"])
+
+    def test_compaction_cannot_hide_conflicting_returns_for_the_latest_read(self):
+        history = self.chain()
+        stale = self.returned | {"content": "Label: old-oak\n"}
+        related_call = deepcopy(self.call) | {"id": "read-root"}
+        related_call["function"]["arguments"] = json.dumps({"filepath": "AGENTS.md"})
+        self.capture(6, [*history[:-1], stale], "tool_calls", calls=[related_call])
+        self.capture(7, history, "stop", self.answer)
+        proof = self.grade(7)
+        self.assertTrue(proof["new_rule_tool_return_in_final_request"])
+        self.assertTrue(proof["conflicting_latest_rule_tool_returns"])
+        self.assertFalse(proof["verified_reread_and_answer"])
+
+    def test_parallel_latest_reads_must_both_reach_the_final_request(self):
+        second = self.call | {"id": "read-in-parallel"}
+        self.capture(5, [self.first, self.question], "tool_calls", calls=[self.call, second])
+        requests = [self.first, self.question, {"role": "assistant", "tool_calls": [self.call, second]},
+                    self.returned]
+        self.capture(6, requests, "stop", self.answer)
+        self.assertFalse(self.grade()["verified_reread_and_answer"])
+
+    def test_parallel_latest_reads_with_both_fresh_returns_pass(self):
+        second = self.call | {"id": "read-in-parallel"}
+        self.capture(5, [self.first, self.question], "tool_calls", calls=[self.call, second])
+        self.capture(6, [self.first, self.question, {"role": "assistant", "tool_calls": [self.call, second]},
+                         self.returned, self.returned | {"tool_call_id": second["id"]}], "stop", self.answer)
+        self.assertTrue(self.grade()["verified_reread_and_answer"])
+
     def test_fresh_later_read_supersedes_earlier_stale_return(self):
         earlier = self.chain()
         earlier[-1] = self.returned | {"content": "Label: old-oak\n"}

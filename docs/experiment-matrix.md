@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add the three Lantern prompt-reminder requests.** There
+are **2,505 sealed attempts across 1,964 configurations**. The direct
+policy case returned four correct delays, while the fallback and omission
+cases failed. The previous 2,502 seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-lantern-read-and-calculate-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-lantern-read-and-calculate-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-lantern-read-and-calculate-adoption.json)
+· [Native comparison](../reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.md)
+
 **16 December. Add five Lantern compatibility requests.** The matrix
 now holds **2,502 sealed attempts across 1,961 configurations**. It keeps
 all 2,497 previous seals. The b11838 nested schema fixed the output shape

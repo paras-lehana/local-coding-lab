@@ -4,7 +4,9 @@ import json
 from pathlib import Path
 
 from prepare_canvas_navigator_trial import digest, write_receipt
-from record_canvas_navigator_evidence import matches_file_return, read_wire, text_parts, verify_wire
+from record_canvas_navigator_evidence import (
+    matches_file_return, read_file_path, read_wire, text_parts, verify_wire,
+)
 
 
 def unique_fields(pairs):
@@ -29,17 +31,28 @@ def verify(wire, first, last, initial_request, packet, rule):
     rule_path = packet["rule"]
     expected_rule = rule.decode("utf-8")
     result = {}
+    observed_returns = {}
+    latest_reads = ()
+    latest_read_request = None
 
     def followup(number, messages, returns, reads, text, calls, attachments):
+        nonlocal latest_reads, latest_read_request
         users = [list(text_parts(row)) for row in messages if row["role"] == "user"]
         if (len(users) != 2 or users[0] != initial
                 or any(marker in part for part in users[1])):
             raise ValueError("The follow-up does not preserve the original user message and marker boundary")
+        rule_returns = [
+            (call_id, matches_file_return(parts, path, expected_rule))
+            for call_id, path, parts in returns if path == rule_path
+        ]
+        for call_id, matches in rule_returns:
+            observed_returns.setdefault(call_id, set()).add(matches)
+        issued = tuple(dict.fromkeys(
+            call["id"] for call in calls if read_file_path(call["function"]) == rule_path
+        ))
+        if issued:
+            latest_reads, latest_read_request = issued, number
         if number == last:
-            rule_returns = [
-                (call_id, matches_file_return(parts, path, expected_rule))
-                for call_id, path, parts in returns if path == rule_path
-            ]
             result.update(visible=text, outstanding_calls=len(calls),
                           rule_returns=rule_returns)
 
@@ -51,11 +64,12 @@ def verify(wire, first, last, initial_request, packet, rule):
     fresh_return_present = rule_path in final["verified_model_read_paths"]
     rule_returns = result["rule_returns"]
     latest_call, latest_matches = rule_returns[-1] if rule_returns else (None, False)
-    # Identical repeats leave the content of a call unambiguous.
-    latest_outcomes = {
-        matches for call_id, matches in rule_returns if call_id == latest_call
-    }
-    conflicting_latest_returns = latest_outcomes == {False, True}
+    fresh_calls = {call_id for call_id, matches in rule_returns if matches}
+    latest_reads_present = bool(latest_reads) and fresh_calls.issuperset(latest_reads)
+    latest_matches = latest_matches and latest_call in latest_reads and latest_reads_present
+    conflicting_latest_returns = any(
+        observed_returns.get(call_id) == {False, True} for call_id in latest_reads
+    )
     terminal = final["finish_reason"] == "stop" and not result["outstanding_calls"]
     try:
         visible = json.loads(result["visible"], object_pairs_hook=unique_fields)
@@ -72,6 +86,8 @@ def verify(wire, first, last, initial_request, packet, rule):
         "wall_seconds": seconds,
         "final_stop": terminal,
         "new_rule_tool_return_in_final_request": fresh_return_present,
+        "latest_rule_read_request_number": latest_read_request,
+        "all_latest_rule_reads_match_in_final_request": latest_reads_present,
         "latest_rule_tool_return_matches": latest_matches,
         "conflicting_latest_rule_tool_returns": conflicting_latest_returns,
         "exact_answer": exact_answer,

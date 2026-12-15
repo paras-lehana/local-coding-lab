@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Test a Lantern calculation cue and fix editor grading.**
+The cue improved Qwen3's direct rule to 4/5 delays while missing the
+citation, fallback and omission requirements. The Qwen4 editor grader
+rejected dropped and conflicting rule reads across authored continuations.
+The real Qwen4, LFM3 and Qwen3.5 queue resumed after the compact Job closed.
+[Prompt comparison](../reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.md)
+· [Editor continuity controls](../reports/2026-12-16-qwen4-editor-reread-continuity.md)
+
 **16 December. Run Lantern on the older CPU runtime.** The five b11838
 replies matched the archived b13016 replies byte for byte. Required JSON
 shape passed on both typed requests. All attempted source paths and retry

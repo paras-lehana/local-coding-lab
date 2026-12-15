@@ -1,0 +1,277 @@
+{
+  "original_opening_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+  "changed_rule_sha256": "f93400fc96759d5ef0758ba2222b03ad67a545368d8dd3afa0fa9892908bc1c5",
+  "controller_sha256": "c8ee9ecb8adaa6b7870bfe7dbbd8e2e1c8f24a6fba79f56fc29a24cfbc59a7e3",
+  "previous_editor_plan_sha256": "ae71e35ca907e3be419e80556edcae1d8690697a47f2a33fc5a503004655e96d",
+  "previous_scope_terminal_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+  "new_verifier_sha256": "0dc2b38d3ec83123882576452f9cd219f857984080d58ba1011b01d0cc177d9a",
+  "case_results": {
+    "fresh": {
+      "latest_rule_read_request_number": 6,
+      "new_rule_tool_return_in_final_request": true,
+      "all_latest_rule_reads_match_in_final_request": true,
+      "latest_rule_tool_return_matches": true,
+      "conflicting_latest_rule_tool_returns": false,
+      "exact_final": true,
+      "verified_reread_and_answer": true,
+      "followup_requests": [
+        {
+          "request_number": 6,
+          "request_sha256": "39badb733e49808aa8bf58a3e3922e2c5f3a4ae3a7bf82571eb1069c02bca34a",
+          "response_sha256": "7574aa29d2ac5912f13d42fc049ad0082430dbd4057dbe493567c8f49ca7ccba",
+          "started_utc": "2026-12-13T15:00:12+00:00",
+          "finished_utc": "2026-12-13T15:00:13+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 7,
+          "request_sha256": "124fc11fd11502cc44223b432d6245280c935fbd8898679121889f13df3b815a",
+          "response_sha256": "98410df3b4b3f02e8dd89790f24f3adb2735360dc5dad43068bc300b45cbf8e3",
+          "started_utc": "2026-12-13T15:00:14+00:00",
+          "finished_utc": "2026-12-13T15:00:15+00:00",
+          "finish_reason": "stop",
+          "visible_text_present": true,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        }
+      ]
+    },
+    "older-last": {
+      "latest_rule_read_request_number": 7,
+      "new_rule_tool_return_in_final_request": true,
+      "all_latest_rule_reads_match_in_final_request": false,
+      "latest_rule_tool_return_matches": false,
+      "conflicting_latest_rule_tool_returns": false,
+      "exact_final": true,
+      "verified_reread_and_answer": false,
+      "followup_requests": [
+        {
+          "request_number": 6,
+          "request_sha256": "39badb733e49808aa8bf58a3e3922e2c5f3a4ae3a7bf82571eb1069c02bca34a",
+          "response_sha256": "7574aa29d2ac5912f13d42fc049ad0082430dbd4057dbe493567c8f49ca7ccba",
+          "started_utc": "2026-12-13T15:00:12+00:00",
+          "finished_utc": "2026-12-13T15:00:13+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 7,
+          "request_sha256": "124fc11fd11502cc44223b432d6245280c935fbd8898679121889f13df3b815a",
+          "response_sha256": "f5c83c931e34c877cb8eabc7c25face403af3e38b7f5bcb2f8c6fb62f0c6595e",
+          "started_utc": "2026-12-13T15:00:14+00:00",
+          "finished_utc": "2026-12-13T15:00:15+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        },
+        {
+          "request_number": 8,
+          "request_sha256": "c0f63f139106f4376ad1e500df70efc770a24d9993b889ce2b7eb6518eb89d53",
+          "response_sha256": "98410df3b4b3f02e8dd89790f24f3adb2735360dc5dad43068bc300b45cbf8e3",
+          "started_utc": "2026-12-13T15:00:16+00:00",
+          "finished_utc": "2026-12-13T15:00:17+00:00",
+          "finish_reason": "stop",
+          "visible_text_present": true,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        }
+      ]
+    },
+    "conflicting-copy": {
+      "latest_rule_read_request_number": 6,
+      "new_rule_tool_return_in_final_request": true,
+      "all_latest_rule_reads_match_in_final_request": true,
+      "latest_rule_tool_return_matches": true,
+      "conflicting_latest_rule_tool_returns": true,
+      "exact_final": true,
+      "verified_reread_and_answer": false,
+      "followup_requests": [
+        {
+          "request_number": 6,
+          "request_sha256": "39badb733e49808aa8bf58a3e3922e2c5f3a4ae3a7bf82571eb1069c02bca34a",
+          "response_sha256": "7574aa29d2ac5912f13d42fc049ad0082430dbd4057dbe493567c8f49ca7ccba",
+          "started_utc": "2026-12-13T15:00:12+00:00",
+          "finished_utc": "2026-12-13T15:00:13+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 7,
+          "request_sha256": "14dcde20889d6990792b846192ed733ce37869782c48a1776ec65bd46d77ee50",
+          "response_sha256": "98410df3b4b3f02e8dd89790f24f3adb2735360dc5dad43068bc300b45cbf8e3",
+          "started_utc": "2026-12-13T15:00:14+00:00",
+          "finished_utc": "2026-12-13T15:00:15+00:00",
+          "finish_reason": "stop",
+          "visible_text_present": true,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        }
+      ]
+    },
+    "dropped-latest": {
+      "latest_rule_read_request_number": 7,
+      "new_rule_tool_return_in_final_request": true,
+      "all_latest_rule_reads_match_in_final_request": false,
+      "latest_rule_tool_return_matches": false,
+      "conflicting_latest_rule_tool_returns": false,
+      "exact_final": true,
+      "verified_reread_and_answer": false,
+      "followup_requests": [
+        {
+          "request_number": 6,
+          "request_sha256": "39badb733e49808aa8bf58a3e3922e2c5f3a4ae3a7bf82571eb1069c02bca34a",
+          "response_sha256": "73bc0abc6791ab857faa1e1e7d5d2036e86ac50b490b81f916a99276365cddfd",
+          "started_utc": "2026-12-13T15:00:12+00:00",
+          "finished_utc": "2026-12-13T15:00:13+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 7,
+          "request_sha256": "6439dbbac188c4944d7e1db5d14318765b7783e8d84ffdaac1941c5c0e859207",
+          "response_sha256": "85da3a757135c2330df93f422235f73639682cb29ec7f67ae75bbb52cf3f4508",
+          "started_utc": "2026-12-13T15:00:14+00:00",
+          "finished_utc": "2026-12-13T15:00:15+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        },
+        {
+          "request_number": 8,
+          "request_sha256": "6439dbbac188c4944d7e1db5d14318765b7783e8d84ffdaac1941c5c0e859207",
+          "response_sha256": "98410df3b4b3f02e8dd89790f24f3adb2735360dc5dad43068bc300b45cbf8e3",
+          "started_utc": "2026-12-13T15:00:16+00:00",
+          "finished_utc": "2026-12-13T15:00:17+00:00",
+          "finish_reason": "stop",
+          "visible_text_present": true,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        }
+      ]
+    },
+    "compressed-conflict": {
+      "latest_rule_read_request_number": 6,
+      "new_rule_tool_return_in_final_request": true,
+      "all_latest_rule_reads_match_in_final_request": true,
+      "latest_rule_tool_return_matches": true,
+      "conflicting_latest_rule_tool_returns": true,
+      "exact_final": true,
+      "verified_reread_and_answer": false,
+      "followup_requests": [
+        {
+          "request_number": 6,
+          "request_sha256": "39badb733e49808aa8bf58a3e3922e2c5f3a4ae3a7bf82571eb1069c02bca34a",
+          "response_sha256": "73bc0abc6791ab857faa1e1e7d5d2036e86ac50b490b81f916a99276365cddfd",
+          "started_utc": "2026-12-13T15:00:12+00:00",
+          "finished_utc": "2026-12-13T15:00:13+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 7,
+          "request_sha256": "36791d3aff9dee2de73e0a0340d68bb0da0200950b9ef9c4c45eacd162ccd8ca",
+          "response_sha256": "f0624eafbd8452d733087599449cb9e7911b479359f8c41e0f95abacd3fbef47",
+          "started_utc": "2026-12-13T15:00:14+00:00",
+          "finished_utc": "2026-12-13T15:00:15+00:00",
+          "finish_reason": "tool_calls",
+          "visible_text_present": false,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": []
+        },
+        {
+          "request_number": 8,
+          "request_sha256": "6439dbbac188c4944d7e1db5d14318765b7783e8d84ffdaac1941c5c0e859207",
+          "response_sha256": "98410df3b4b3f02e8dd89790f24f3adb2735360dc5dad43068bc300b45cbf8e3",
+          "started_utc": "2026-12-13T15:00:16+00:00",
+          "finished_utc": "2026-12-13T15:00:17+00:00",
+          "finish_reason": "stop",
+          "visible_text_present": true,
+          "exact_attachment_paths": [],
+          "verified_model_read_paths": [
+            ".github/instructions/v2/python.md"
+          ]
+        }
+      ]
+    }
+  },
+  "native_requests": 0,
+  "live_editor_requests": 0,
+  "scope": "Qwen4 Continue changed-rule verifier using the archived first request and authored follow-up SSE",
+  "date": "2026-12-16",
+  "authored_capture_report_sha256": "681a15c41efa4c2a35ef32b4579fd9d91904eb16c4c84ef6ed9c64c7c6fe750c",
+  "rehearsal_sha256": "87de1b9cae504ad2b7c09e88de415ff10fc9d56c0d4e619560d3992cde120f8d",
+  "focused_unit_tests": 17,
+  "unit_fixture_sha256": "7d5adb5cf219f51bff14fcf4cdfc6eaac2a8eb406210fe733f930d4bb69a48a3",
+  "previous_two_failed_controls": [
+    "later read dropped",
+    "conflicting source return omitted after compaction"
+  ],
+  "fresh_profile_binding": {
+    "receipt_sha256": "03523d39491f8c03a56c00fedf82d7d3eb15ad25067ccc7bc38b2daf5397ae30",
+    "scope": "Profile and grader binding only",
+    "verified_profiles": [
+      {
+        "working_set_gib": 3.0,
+        "available_ram_gib": 9.0
+      },
+      {
+        "working_set_gib": 2.0,
+        "available_ram_gib": 8.0
+      },
+      {
+        "working_set_gib": 1.25,
+        "available_ram_gib": 7.25
+      },
+      {
+        "working_set_gib": 1.0,
+        "available_ram_gib": 7.0
+      }
+    ],
+    "admission_and_stop": {
+      "load_min_ram_free_gib": 9.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "fresh_profile_preflight_plan_sha256": "0532b862adaf7cffaf94ee596849ba336b1063446e9809420e266c85a331089b",
+    "archived_verifier_sha256": "f5b500beb41d2aeda61620463278b941fb20dd2e6d9b1a0ee591739c6a5a63c7",
+    "updated_verifier_sha256": "0dc2b38d3ec83123882576452f9cd219f857984080d58ba1011b01d0cc177d9a",
+    "archived_terminal_sha256": "72b332cd511157cc29d26d26b8bafac64aa1fc78a778f93e85b265a4a3f6c184",
+    "capture_controls_sha256": "681a15c41efa4c2a35ef32b4579fd9d91904eb16c4c84ef6ed9c64c7c6fe750c",
+    "predecessor_weighted_plan_sha256": "a79f28a8cbdc79d16e6fb55f23bce2e156b303c5ccba50534f85753ae2b99dd6",
+    "launched_workbenches": 0,
+    "native_requests": 0
+  },
+  "previous_model_evidence": {
+    "2026-12-11-qwen4-continue-exact-saved-merge-behavior.json": "bb4331f7c57b17e33c3ca28c8d0389c347f9edbc20cd84073a1c83f5f8bcda9c",
+    "2026-12-14-qwen4-editor-window-closed-cache-advanced.json": "9c1aaab1ce54eaf6e3fecbb5b7cfee7932b8f0d3ae19be07379015a6d8b19208"
+  }
+}
