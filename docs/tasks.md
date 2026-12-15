@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**15 December. Resume the undispatched Qwen3 Q8 extended case.**
+After the first reviewed window deferred, the verified staged review
+admitted the exact unrestricted request. The occupied prefix matched
+the short run. The server reached 1,166 generated tokens before the
+2.5 GiB RAM guard stopped it. [Native result](../reports/2026-12-15-qwen3-q8-unrestricted-1536-ram-stop.md)
+
+**15 December. Pin the current four-model checklist and review two
+remaining settings.** Linked eleven checklist items to their exact
+reports and retained all original responses. The Qwen4 split-batch dry
+build deferred below 8.22 GiB available commit. The unrestricted Qwen3
+extended case reached its final review and deferred at 4.395 GiB
+physical RAM against a 4.45 GiB entry margin.
+[Checklist evidence](../reports/2026-12-15-four-model-current-checklist-evidence.json)
+[Scope and admission evidence](../reports/2026-12-15-remaining-batch-and-reasoning-admission.json)
+
 **15 December. Rehearse the next six-file request and measure admission.**
 LFM3 Q6's six-file harness replay matched the original opening hash.
 Both native candidates remained prelaunch throughout the eight-minute

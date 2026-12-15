@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**15 December. Run the remaining 1,536-token unrestricted arm.**
+The CPU server reached 1,166 generated tokens before the existing
+physical RAM stop. The prior capped stream's 1,022 reasoning fragments
+matched the start of the longer stream. It contained zero visible answer
+characters and remains ungraded. [Native evidence](../../../reports/2026-12-15-qwen3-q8-unrestricted-1536-ram-stop.md)
+
 **15 December. Try Q4 with the exact event task and explicit code-only wording.**
 Q4 still used an opening fence and reached 1,024 tokens in repetitive
 validation logic. The original Q8 result remains 1/12 on this one case.

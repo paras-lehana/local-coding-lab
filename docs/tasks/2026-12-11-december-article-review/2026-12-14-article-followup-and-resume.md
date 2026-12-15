@@ -1,5 +1,27 @@
 # December article follow-up and experiment cursor
 
+**15 December. Run the remaining extended Qwen3 reasoning arm.**
+The exact unrestricted request extended the shorter stream through
+1,166 tokens on the last progress log. It emitted no visible code.
+The native Job closed at the existing physical RAM stop. Keep the
+two extended reasoning arms open for terminal answers, and continue
+the weighted Qwen4 or LFM3 comparison at its original memory floor.
+[Extended native result](../../../reports/2026-12-15-qwen3-q8-unrestricted-1536-ram-stop.md)
+
+**15 December. Pin four model checklists and prepare the remaining
+batch and reasoning settings.** The exact 18-cell Qwen4 planner matrix
+crosses 16K, 64K and 128K with six batch/microbatch settings, including
+224/219 and 224/220 around the archived checkpoint boundary. The first
+compile deferred on an obsolete reservation path. After verifying its
+Job was closed and following the live queue, the fresh compiler window
+peaked at 7.804 GiB available commit against 8.219 GiB required.
+The separate Qwen3 unrestricted 1,536-output request deferred after
+review at 4.395 GiB available RAM. Retain its verified unused review
+for a fresh admission check. Keep stock and compact Qwen4 and LFM3 Q6
+as the higher priority weighted cases.
+[Updated checklist evidence](../../../reports/2026-12-15-four-model-current-checklist-evidence.json)
+[Two admission records](../../../reports/2026-12-15-remaining-batch-and-reasoning-admission.json)
+
 **15 December. Close the weighted scheduler and LFM3 admission window.**
 The 80 samples peaked at 6.261 GiB physical RAM and 9.165 GiB available
 commit. Every sample met LFM3's physical floor and none met the 12 GiB
@@ -672,4 +694,4 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,461 sealed attempts, 1,924 configurations and zero fully closed expanded checklists**. The latest entries include the matched Qwen3 event pair and the short Bonsai controls. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+Current totals are **58 trained checkpoints with a response, 2,465 sealed attempts, 1,926 configurations and zero fully closed expanded checklists**. The latest ledger includes the Qwen3 direct-source replay, and the roster pins the updated checklist evidence. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)

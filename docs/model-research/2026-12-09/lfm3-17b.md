@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**15 December. Verify the Q6 opening for the exact six-file case.**
+The authored transport replay reproduced the earlier eager-3 opening hash
+and its six tool returns. All 80 samples in the reviewed live window
+cleared the 5 GiB physical RAM floor, but available commit peaked at
+9.165 GiB against 12 GiB required. The Q6 native source grade remains
+open. [Rehearsal and admission](../../../reports/2026-12-15-qwen4-or-lfm3-grounding-admission.json)
+
 **15 December · locate the six-file bottleneck across four Q4 catalogs.**
 Eager-3 reached exact source delivery in 66.73 seconds of request time.
 The other catalogs took 102.75 to 132.36 seconds. All four supplied six

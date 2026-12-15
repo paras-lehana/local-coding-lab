@@ -1,5 +1,14 @@
 # Evidence records for every model
 
+**15 December. Update four model checklists across eleven items.**
+Qwen3 records the matched Q4/Q8 code results, both capped reasoning
+replies and the Indic JSON check. Qwen4 adds the JavaScript reapplication
+grade and dry scheduler and cache evidence. Bonsai adds the CPU greeting
+and unfinished MTP controls. LFM3 records six exact reads in four Q4
+routes and the deferred Q6 comparison. The verifier checked 98 distinct
+checklist reports. All 58 expanded checklists have remaining work.
+[Exact roster and evidence pins](../reports/2026-12-15-four-model-current-checklist-evidence.json)
+
 **14 December · pin Qwen3 0.6B Q8 Indic behavior.** The CPU short-output
 cohort delivered six finished replies. Five deterministic contracts failed,
 two replies stopped at the cap, and the separate translation rubric passed

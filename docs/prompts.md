@@ -1,5 +1,34 @@
 # Prompt log — Local Coding Lab
 
+**15 December. Finish the remaining unrestricted reasoning attempt.**
+Use the unused exact review and the existing stop limits. Compare the
+longer native stream with the shorter run and preserve any missing
+terminal answer without assigning a coding grade.
+[Exact stop and archived-prefix comparison](../reports/2026-12-15-qwen3-q8-unrestricted-1536-ram-stop.md)
+
+#### G. Manager Copy Block
+
+```text
+Local coding model comparison
+
+What's done
+- We ran the remaining extended Qwen3 reasoning case. It passed the previous 1,024-token allowance and continued reasoning until available Windows RAM fell below the existing stop limit. It delivered no visible code.
+- Eleven checklist entries across four models now link to the measured outcomes. The full comparison has 58 checkpoints with observed replies, and the expanded checklists remain open.
+- Qwen4 remains the first choice for instruction-heavy coding based on the measured six-file and editor tests. This round adds no result that changes the ranking.
+
+Next tests
+- Continue the weighted Qwen4 and LFM3 comparison once Windows has enough memory, with the user's apps kept open.
+- Run the Qwen4 changed-rule editor test and compare long-history settings with the same source material before changing the default profile.
+```
+
+**15 December. Continue the full model plan with apps open.** Record
+the verified outcomes against each active model's checklist. Prepare the
+Qwen4 split-batch planner and try the undispatched unrestricted Qwen3
+arm at the registered output allowance. Keep weighted inference,
+allocation probes, and admission results distinct.
+[Checklist report](../reports/2026-12-15-four-model-current-checklist-evidence.json)
+[Batch and reasoning admission evidence](../reports/2026-12-15-remaining-batch-and-reasoning-admission.json)
+
 **15 December. Keep Qwen3's coding task fixed and clarify output.**
 Append one code-only instruction, preserve the same sampler, limit and
 CPU runtime, and verify the actual rendered prompt. Compare completed

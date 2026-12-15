@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-14",
+  "review_date": "2026-12-15",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
   "counting_note": "58 distinct response-observed identities across 58 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
@@ -3260,10 +3260,10 @@
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
         "actual_file_grounding": "The native Q8 replay preserved five of six exact source bodies and the failed Claude-router lookup. The original returned 3/9 facts and 0/8 grounded citations. Removing seven repeated successful reads returned three unexecuted requests and no visible final. Fresh independent source discovery remains open.",
-        "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending.",
+        "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending. On the matched b13016 event task, CPU Q8 finished naturally and reproduced the exact earlier 1/12 implementation. CPU Q4 exhausted the output cap with unfinished source. One explicit code-only wording change also exhausted the cap. Both incomplete Q4 replies are unscored.",
         "long_context": "Measured 4K and 8K CPU cache allocations/residency at up to 3072 actual tokens. The separate allocated 16K slot delivered around 1K source tokens.",
-        "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open.",
-        "model_specific_usp": "not-tried",
+        "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open. The separate resident-1 GiB Q8 reasoning pair exhausted 1,024 output tokens with both the 384-token reasoning budget and the unrestricted control. No new code grade. The b13016 Q4/Q8 event pair held the source, sampler, and 2K q8_0 K/V setup fixed.",
+        "model_specific_usp": "On five Q8 Indic cases selected because the baseline was fenced, JSON object mode produced strict JSON in 5/5 and exact deterministic answers in 2/5. The remaining factual misses persisted. Expanded Indic and live editor cases remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "partial-weights-retained",
@@ -3275,8 +3275,16 @@
           "evidence_sha256": "06076a0a510b847cda02c4729d8178924342fb09531ba9278bbdf0346774b232"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-qwen3-q8-2k-matched-final-native.json",
-          "evidence_sha256": "c2c87d88b0989278aee2f7956fdcdd10b2e91edacb2a70e65849c019ef0556d7"
+          "evidence_reference": "reports/2026-12-15-qwen3-q8-resident1-native-pair.json",
+          "evidence_sha256": "4ffeff02fc618f9858ca91ff835416d2254fed5b1ff387c43f89b8072428efc8"
+        },
+        "common_coding": {
+          "evidence_reference": "reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.json",
+          "evidence_sha256": "f4e4fdded703eae7a07909d785dccde9d537402c4baf676f150d046e6e0f01ce"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-14-qwen3-q8-indic-format-and-length.json",
+          "evidence_sha256": "68e4b18a87fecc9d86c489f9ff2e25a24405dd0a89f7041371caead97f7ca447"
         }
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",
@@ -3329,9 +3337,9 @@
         "artifact_identity": "done: all three GGUFs verified and loaded",
         "native_response": "done: guarded cold and repeated READY, plus exact CPU greetings at both 4 and 6 GiB working-set ceilings",
         "actual_file_grounding": "Six exact file sources, 9/9 facts and 8/8 citations. With all six paths supplied up front, Qwen4 still read the root, both linked instructions, then the policies in order. A root-only opener is staged. Live changed-rule delivery remains open.",
-        "common_coding": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline. Separate CSV boundary checks on exact archived sources: Qwen4 35B Q4, high/512 12/32. Supplemental weighted scheduling: Four-expert Q4 high returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs. Four-expert Q4 high passed 4/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 experts4 high/512 3/5. Real-timer Windows Node settlement: Q4 CPU q8 KV reasoning cap 512 passed 1/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture. A Windows Node replay confirmed a missing full-suite verdict and 8/10 passing named cases with a 250 ms liveness deadline (2 explicit liveness deadlines).",
-        "long_context": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open. The exact 12,267-token four-checkpoint versus zero-checkpoint comparison is staged behind the current Continue run. It preserves the original runtime, four calibrated inputs and 10 GiB entry floor.",
-        "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open.",
+        "common_coding": "Four-expert Q4 default high passed all seven fully graded tasks, including strict TypeScript at 26/26. Four other requests hit the output cap and TTL/LRU stopped at screening. Separate capped grades and CPU retries retain their conditions. Both matching GPU JavaScript request checks passed offline. Separate CSV boundary checks on exact archived sources: Qwen4 35B Q4, high/512 12/32. Supplemental weighted scheduling: Four-expert Q4 high returned 5 correct profits in 5 numerical verdicts and preserved 5 of five inputs. Four-expert Q4 high passed 4/4 complete dependency-scale cases. Supplemental clock and eviction cases: Q4 experts4 high/512 3/5. Real-timer Windows Node settlement: Q4 CPU q8 KV reasoning cap 512 passed 1/3 on its exact archived reply. The process monitor recorded zero unhandled rejections on this fixture. A Windows Node replay confirmed a missing full-suite verdict and 8/10 passing named cases with a 250 ms liveness deadline (2 explicit liveness deadlines). The separate reapplication test passed 6/6 on the exact archived capped CPU Q4 JavaScript merge. The original fenced delivery still failed the raw-source contract.",
+        "long_context": "The 12,267-token supplied-history cohort completed cold, repeat, edited-rule and omission controls. At 6,236 input tokens, four checkpoints at 1,024-token spacing reused 3,009 of 3,027 common-prefix tokens and preserved the edited rule and all source mappings. Larger occupied inputs and editor retention remain open. The exact 12,267-token four-checkpoint versus zero-checkpoint comparison is staged behind the current Continue run. It preserves the original runtime, four calibrated inputs and 10 GiB entry floor. The compiled checkpoint selector reproduced native 6,236-token repeat and changed-file restores. In the three authored late-edit layouts, batch/microbatch 256/256 left 256 input tokens to process. Native occupied-context timing and source grades for those layouts remain open.",
+        "useful_precision_and_settings": "The matched Q4 archive has four complete finals with high/512 versus one without the explicit reasoning ceiling. Frozen behavior and format results differ by task. The full local IQ4_NL lookup-table digest matches the publisher's standalone table. Compiled same-table loading, the fixed-table Q4/Q5/Q6 comparison and the native effort sweep remain open. The isolated compact CPU scheduler passed its installed-binary ABI and help checks. The five K/V formats were compared in a dry plan. CPU Q8/Q4 reduces the 128K context plan from 1,763.09 MiB to 1,443.09 MiB relative to Q8/Q8. The matched weighted scheduler and cache reply comparisons remain open.",
         "model_specific_usp": "incomplete: 12/12 screenshot fields, 6/6 deterministic Indic checks and 9/9 isolated bilingual code checks. Image omission was detected but raw JSON failed. Video is pending",
         "live_vscode_latest": "The original Continue save passed six independent merge groups. The same-chat changed-rule trial verified the compact closeout and began RAM admission with a 7 GiB minimum. The new live editor save and the Copilot save and reread remain open. The December 14 observer ended after 597 samples below the 7 GiB entry floor. This produced no fresh-rule grade. The matched cache observer verified closure and took over.",
         "seeds_and_held_out": "Archived interval answer passed all 20 supplemental result and input-preservation cases. The four controlled coordinate transforms do not represent model sampling seeds. The three-seed inference and other held-out tasks remain open. Archived SQLite result-schema and data holdout sql_islands 5/5, sql_report 5/5. Three-seed inference and the remaining held-out checks are open. The archived pagination reply also passed 14/14 mixed-field cases, compiled strictly and exported parsePagination and Result. Archived inventory transaction results 18/18 sequential and 18/18 independently reset. Native sampling across three seeds remains open.",
@@ -3347,16 +3355,16 @@
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json",
-          "evidence_sha256": "0a55a126ff895f73c8b08b068f49cd5484277ca42b24f05d8d566dadba90abe9"
+          "evidence_reference": "reports/2026-12-15-js-merge-reapplication.json",
+          "evidence_sha256": "8cf41c882c17fe604a707cf9d96b4a30ad432805d9c8f170c4ab727c90c114c4"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-13-qwen4-12267-after-editor-registration.json",
-          "evidence_sha256": "b5b401b2cc378fd6f9614e73d1c52a6274722618c8a1f868a0a5e9fe3a5ff21f"
+          "evidence_reference": "reports/2026-12-15-qwen4-checkpoint-source-placement-replay.json",
+          "evidence_sha256": "f5ced600b67fe816227390bfa1b1da74d45558e0da33000ac5f0738665ec4764"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-qwen4-q4-matched-reasoning-ceiling-review.json",
-          "evidence_sha256": "7e659a84e963a58380b588dcf1de20e1c3f4e6c721ee994f5f6063819c98e87c"
+          "evidence_reference": "reports/2026-12-15-qwen4-compact-scheduler-installed-abi.json",
+          "evidence_sha256": "c773a77916d42803a4f3223e9f80cdef3d5e02b7d845cb6a0d9740da4b04ef1a"
         },
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-14-qwen4-editor-window-closed-cache-advanced.json",
@@ -3403,11 +3411,11 @@
       "checklist": {
         "status": "incomplete",
         "artifact_identity": "fully locally verified",
-        "native_response": "six exact native greetings across GPU30 and GPU40",
+        "native_response": "six exact native greetings across GPU30 and GPU40 The CPU no-prefetch profile with slot checkpoints disabled also returned exact READY in 17.19 seconds on one 4K slot.",
         "actual_file_grounding": "Six exact source bodies, 8/9 facts and 7/8 citations. Bonsai requested all six advertised paths in its first turn, before it received the root. A root-only opener is staged.",
-        "common_coding": "isolated TTL/LRU 34/34, source-format and supplemental NaN failures Supplemental clock and eviction cases: PTQ1_0 GPU30 5/5.",
+        "common_coding": "isolated TTL/LRU 34/34, source-format and supplemental NaN failures Supplemental clock and eviction cases: PTQ1_0 GPU30 5/5. The four compact CPU event layouts produced partial streams without a complete solution or behavior grade. Three reached the request deadline and the three-proposal arm stopped on commit.",
         "long_context": "997 actual tokens with all four f16 controls passed; CPU q8 replay interrupted",
-        "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending",
+        "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending The bounded no-prefetch CPU loader qualified for one short reply with checkpoints disabled. The 32-token draft controls closed with no requests, leaving draft acceptance and paired performance open. The first GPU quarantine remains in effect.",
         "model_specific_usp": "The three-turn known-path tool workflow finished and preserved the full read inventory. The final cache path substituted U+0905 for the source U+0906. Fresh source discovery and recovery remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3419,16 +3427,16 @@
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
       "checklist_evidence": {
         "native_response": {
-          "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-gpu40-qualification-pair.json",
-          "evidence_sha256": "003fc1809db9e2b47317b4daea8db59c96a5aba24be9fb62573c49ed46995022"
+          "evidence_reference": "reports/2026-12-15-bonsai-prism-weighted-loader-controls.json",
+          "evidence_sha256": "f05af60ec1be7802d75e0c49b84ad3600e84618ce633715d38b8dbf111c0c109"
         },
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
         },
         "common_coding": {
-          "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
-          "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+          "evidence_reference": "reports/2026-12-15-bonsai-mtp-weighted-commit-stops.json",
+          "evidence_sha256": "81ac4f3ec9ef96efea5bf3bea4fd25c1abdd8011104ff1a2852e3c093f556b0a"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu40-context1k-cpuf16.json",
@@ -3437,6 +3445,10 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
+        },
+        "useful_precision_and_settings": {
+          "evidence_reference": "reports/2026-12-15-bonsai-short-draft-counter-closeout.json",
+          "evidence_sha256": "1a250ab01d8661c75ec784051b4962395befcc40ed5803367addaac40b2a5e8e"
         }
       }
     },
@@ -3524,10 +3536,10 @@
         "status": "incomplete",
         "artifact_identity": "Publisher artifact pinned and the full installed file verified",
         "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
-        "actual_file_grounding": "The four archived Q4 tool routes delivered all six exact files and exhausted the 1,024-token final allowance. The matched three-package window ended at 5.17 GiB versus 5.25 GiB required with zero requests. The original QAD awake and QAD/Q4/Q6 real-tool sequence is restored after the current Qwen4 cache and compact owners close.",
+        "actual_file_grounding": "The four archived Q4 tool routes delivered all six exact files and exhausted the 1,024-token final allowance. The matched three-package window ended at 5.17 GiB versus 5.25 GiB required with zero requests. The original QAD awake and QAD/Q4/Q6 real-tool sequence is restored after the current Qwen4 cache and compact owners close. The archived Q4 tool workflow delivered six exact file bodies in all four routes. Each subsequent final used 1,024 tokens in reasoning and emitted no visible answer. Eager-3 reached exact source delivery fastest at 66.73 seconds of completed request time.",
         "common_coding": "The original base Q4 CPU8K thinking-off cohort completed three of 12 prompts at the 3,072-token cap. Three complete invoice replies reproduced frozen scores of 9/15, 8/15 and 9/15, and each scored zero held-out joint passes. The two JavaScript merge alternatives scored 4/8 and 0/8 in the frozen replay. TypeScript scored 23/26 and 12/14 in held-out runtime checks with the requested export absent. Base Q6 and QAD invoices and SQLite have separate reports. The queued inventory and worker-pool comparison remains open.",
         "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
-        "useful_precision_and_settings": "Matched Q6 and Q4 awake cache controls scored 4/4 and 2/4. Q6 also completed the native 1 GiB idle-history check. Its separate file-tool retry was refused at the final 4.84 GiB admission against the unchanged 5 GiB floor. The three-package comparison remains queued.",
+        "useful_precision_and_settings": "Matched Q6 and Q4 awake cache controls scored 4/4 and 2/4. Q6 also completed the native 1 GiB idle-history check. Its separate file-tool retry was refused at the final 4.84 GiB admission against the unchanged 5 GiB floor. The three-package comparison remains queued. The exact Q6 eager-3 request replay matched the archived opening through a test transport. All 80 later observations met LFM3's 5 GiB physical RAM floor and none met the 12 GiB available commit floor. The native Q6 six-file test remains open.",
         "model_specific_usp": "Compact CPU KV and recurrent allocation measured. Both native deferred routes discovered the reader before reading the root and delivering all six exact files. Final facts, citations and matched precision remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
@@ -3538,16 +3550,16 @@
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
         "actual_file_grounding": {
-          "evidence_reference": "reports/2026-12-13-lfm3-after-current-qwen4-cache-registration.json",
-          "evidence_sha256": "df11eaffe8cb515404849b4f7b2843ae861136c14949e6d3f738fa54a5ff8a14"
+          "evidence_reference": "reports/2026-12-15-six-file-completion-after-source-delivery.json",
+          "evidence_sha256": "8f28625db7c5fda676d66e0a4a649753cc6515a5715e0321e217986f448edc48"
         },
         "common_coding": {
           "evidence_reference": "reports/2026-12-15-lfm3-q4-common-coding-checklist-evidence.json",
           "evidence_sha256": "c78297aa3ff2bf7722d70f4fd1f51376c428ffa989d65db05f82352b75eb3cda"
         },
         "useful_precision_and_settings": {
-          "evidence_reference": "reports/2026-12-13-lfm3-q6-ws1-after-trim-admission-closeout.json",
-          "evidence_sha256": "2343b657b09c63a661eed423f89276aea1e28e95f432bdad8755cd963817efac"
+          "evidence_reference": "reports/2026-12-15-qwen4-or-lfm3-grounding-admission.json",
+          "evidence_sha256": "b99dd22dc391cbfbab077ff940685bdf1bd189d070c455fdcf4e1fbd47c45db5"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-13-lfm3-awake-prefix-cache-matched-quants.json",

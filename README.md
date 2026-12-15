@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**15 December. Finish the unrestricted Qwen3 extension attempt.**
+The matrix has **2,465 sealed attempts across 1,926 configurations**.
+Qwen3 Q8 generated past the original output limit, then stopped on the
+physical RAM guard with no visible code. Eleven checklist entries
+across four models now point to the latest verified evidence.
+[Native result](reports/2026-12-15-qwen3-q8-unrestricted-1536-ram-stop.md) | [Checklist evidence](reports/2026-12-15-four-model-current-checklist-evidence.json) | [Matrix](docs/experiment-matrix.md)
+
 **15 December. Source-only wording and next-model admission.** The
 matrix now has **2,463 sealed attempts across 1,925 configurations**.
 The extra source-only wording did not produce complete Qwen3 Q4 code.

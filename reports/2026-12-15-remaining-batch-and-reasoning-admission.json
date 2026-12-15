@@ -1,0 +1,60 @@
+{
+  "scope": "First Qwen4 split-batch planner and Qwen3 Q8 unrestricted output admission closeouts",
+  "qwen4": {
+    "late_edit_probe_registrations": 18,
+    "first_disposition": "An old native directory remained after confirmed Job closure. The inherited live guard deferred before sampling.",
+    "old_scope": {
+      "sha256": "c935b6d81c436a9e464766a6b4d37afc1fa583dda035271ae09d6ddf250d1910",
+      "bytes": 528
+    },
+    "binding": {
+      "previous_zero_dispatch_sha256": "c935b6d81c436a9e464766a6b4d37afc1fa583dda035271ae09d6ddf250d1910",
+      "closed_qwen3_job_sha256": "99eb2e618de03bb94743485c22121665cffb37dd67404b3b13821eec3f192f47",
+      "current_watcher_plan_sha256": "92bc3bab24c66832caebf278350085a46e6b951219982c6f929bf8ae1e3fde89",
+      "original_offline_ram_live_floor_bytes": 1610612736,
+      "original_offline_available_commit_stop_floor_bytes": 8589934592,
+      "weighted_queue_has_priority": true
+    },
+    "fresh_compile": {
+      "entry_ram_bytes": 1845493760,
+      "entry_commit_bytes": 8824815616,
+      "peak_admission_ram_bytes": 5547491328,
+      "peak_admission_commit_bytes": 8379387904,
+      "process_limit_bytes": 83886080,
+      "job_limit_bytes": 100663296,
+      "status": "admission-deferred",
+      "started": false,
+      "reason": "no-offline-window"
+    },
+    "fresh_scope": {
+      "sha256": "8e7bc73b740ffe2ceebeda220b4f6b592a691798c781943d53ca0ed78f49bd02",
+      "bytes": 663
+    },
+    "model_allocations_or_measurements": 0
+  },
+  "qwen3_q8": {
+    "original_case_sent": false,
+    "reasoning_budget": -1,
+    "total_output_cap": 1536,
+    "duration_limit_seconds": 150,
+    "review": {
+      "sha256": "0daee4883bb9f2d7249ec56348f57d25557412a2ffad1b12785a29c87f17ddfc",
+      "bytes": 14728
+    },
+    "entry_ram_gib": 4.45,
+    "observed_available_ram_gib": 4.394622802734375,
+    "observed_available_commit_gib": 7.069042205810547,
+    "original_live_ram_stop_gib": 2.5,
+    "working_set_cap_gib": 1,
+    "terminal": {
+      "sha256": "f9d074653e9e2f45e2bb690a837dcca5b1430cefaedf00e4c5572cded5f3edab",
+      "bytes": 90
+    },
+    "final_result": {
+      "outcome": "capacity-or-priority-deferred-after-review",
+      "native_requests": 0
+    }
+  },
+  "new_model_requests": 0,
+  "new_quality_grades": 0
+}

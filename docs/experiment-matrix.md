@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**15 December. Seal the unrestricted Qwen3 extended attempt.**
+The matrix has **2,465 attempts across 1,926 configurations** and
+preserves all **2,463 previous seals**. The new configuration retains a
+prelaunch deferral and a native physical-RAM stop, with zero scored code.
+[Tables](../reports/2026-12-15-experiment-tables-qwen3-unrestricted-v1/index.md)
+[Table manifest](../reports/2026-12-15-experiment-tables-qwen3-unrestricted-v1/manifest.json)
+[Adoption receipt](../reports/2026-12-15-qwen3-unrestricted-canonical-adoption.json)
+
 **15 December. Add the Qwen3 Q4 direct-source replay.** The matrix
 contains **2,463 sealed attempts across 1,925 configurations** and
 preserves all **2,461 previous seals**. The new configuration records
