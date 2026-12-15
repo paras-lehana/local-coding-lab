@@ -60,10 +60,9 @@ The first five-request Job used `response_format.schema` with
 for that type. The first run therefore exercised generic JSON mode, and
 the three source-format requests each scored 4/6 citations. The replay
 changed only the wrapper on those three requests. Both unconstrained
-answers matched byte for byte. A source check found the same wrapper
-requirement in the earlier Lantern runtime, so its completed grades
-stay recorded as a generic JSON comparison.
-[First Job](2026-12-16-qwen3-q8-1k-citation-controls-native.json) · [Pinned parser](https://github.com/ggml-org/llama.cpp/blob/4231b23dc2c46661d01157aac5245bdcf03ce4b1/tools/server/server-common.cpp#L1379-L1397) · [Lantern correction](2026-12-14-compact-qwen3-lantern-schema.md)
+answers matched byte for byte. The earlier Lantern profile used b13016,
+whose parser also accepts flat schemas. Its typed results stand.
+[First Job](2026-12-16-qwen3-q8-1k-citation-controls-native.json) · [Version-specific parser audit](2026-12-16-response-schema-version-audit.md)
 
 Both Jobs closed empty and preserved the monitored Windows events. The
 corrected run used one 2,048-token CPU slot, a 384-token output cap and

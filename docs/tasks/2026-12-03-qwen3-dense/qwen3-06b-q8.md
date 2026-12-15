@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Complete the b11838 Lantern replay.** The two typed
+replies met the schema and returned no correct delays. The recovered
+reply cited the missing file, and the no-rule reply fenced its refusal.
+All five visible replies matched b13016 byte for byte.
+[Exact run and comparison](../../../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
 **16 December. Correct the JSON schema request and measure citations.**
 In the 1,111-token test, required keys restored the missing archive
 citation. Shape-only and path-constrained requests both scored 5/6.

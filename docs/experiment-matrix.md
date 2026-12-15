@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add five Lantern compatibility requests.** The matrix
+now holds **2,502 sealed attempts across 1,961 configurations**. It keeps
+all 2,497 previous seals. The b11838 nested schema fixed the output shape
+and left the source and delay failures intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-lantern-nested-schema-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-lantern-nested-schema-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-lantern-nested-schema-adoption.json)
+· [Native comparison](../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
 **16 December. Add the two compact citation-format Jobs.**
 There are **2,497 sealed attempts across 1,956 configurations**. Both
 five-request Jobs are retained. The nested schema made every required

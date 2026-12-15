@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**16 December. Run Lantern on the older CPU runtime.** The five b11838
+replies matched the archived b13016 replies byte for byte. Required JSON
+shape passed on both typed requests. All attempted source paths and retry
+delays still failed the policy checks. The 4K observer expired before
+loading. A standby is registered behind the live weighted queue.
+[Native results and admission](../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
+**16 December. Audit schema compatibility across both CPU runtimes.**
+Reconstructed 18 replies and proved the version difference. All 12
+b13016 replies used the submitted typed schema. On b11838, the three
+flat-wrapper replies used generic JSON and three nested replies used the
+typed shape. The next Lantern run compares plain and nested responses on
+b11838 after the 4K observer releases its slot.
+[Source, requests and stream evidence](../reports/2026-12-16-response-schema-version-audit.md)
+
 **16 December. Run and verify the two 1K citation-format comparisons.**
 The first request wrapper activated generic JSON. The corrected nested
 schema recovered the missing citation, moving Qwen3 Q8 from 4/6 to 5/6.

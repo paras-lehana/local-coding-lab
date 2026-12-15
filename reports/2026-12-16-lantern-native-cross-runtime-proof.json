@@ -1,0 +1,87 @@
+{
+  "scope": "Verified equality of the older and newer runtime Lantern answers, and serial queue dispositions",
+  "native_report_sha256": "44cb14c9a4b2dd63e0655170c465c27ac8039ae753d46f997a0d956afc0b7e89",
+  "case_pair_count": 5,
+  "cases": {
+    "omitted": {
+      "b13016_report": "reports/2026-12-14-compact-qwen3-lantern-retry-native.json",
+      "b13016_report_sha256": "04f751e02ae133286da172641ca252fcb95c7d1de71f73de7c01e498a9bce7cd",
+      "prompt_tokens_each": 412,
+      "visible_utf8_sha256_both": "7c80537665a55d41ad9b1dcb6b1e0e74b5cea24e5ef85d7a8a876c7baa8c7a40",
+      "b13016_response_sha256": "fefea9c871cba3cad2f75d151b2ffb2be8b22fe5ea1e22b981d56b971821b944",
+      "b11838_response_sha256": "d7c9c44d30f3bf08b6266f744678821ce5392ca355c8fa0b0c4105d584c65e79",
+      "b13016_typed_wrapper": null,
+      "b11838_typed_wrapper": null
+    },
+    "unchanged-plain": {
+      "b13016_report": "reports/2026-12-14-compact-qwen3-lantern-retry-native.json",
+      "b13016_report_sha256": "04f751e02ae133286da172641ca252fcb95c7d1de71f73de7c01e498a9bce7cd",
+      "prompt_tokens_each": 405,
+      "visible_utf8_sha256_both": "f51c8295e12e9d1ce432d44caeefb72a7c1fc49912ddff9ccf53df32ce309817",
+      "b13016_response_sha256": "ffbb1e62caeabbc7df2e2f96a07c7bd0ee2390aa793ad722fdf967d4676f8c1d",
+      "b11838_response_sha256": "a8751484a6bcfb6e464d1364a09e369f41ca69e3c95c37df7988095b3485d785",
+      "b13016_typed_wrapper": null,
+      "b11838_typed_wrapper": null
+    },
+    "unchanged-typed": {
+      "b13016_report": "reports/2026-12-14-compact-qwen3-lantern-schema.json",
+      "b13016_report_sha256": "86e91f13bba3d33ff3a4c6c8f0662b4f96ece4ed04a69dc4b0987e0e25e12cce",
+      "prompt_tokens_each": 405,
+      "visible_utf8_sha256_both": "00e20576f25e8090e1db9b2c65452a91932b1437eec869f2f1e9f5f3604aa3a5",
+      "b13016_response_sha256": "1011a5c866391d684e19f8c551311855118febaaba1517507b01c2d9da20802f",
+      "b11838_response_sha256": "efa51cb46254b4ca03fc620c29402d6a86fcb2cb72b17cd052bc69079e38c434",
+      "b13016_typed_wrapper": "flat",
+      "b11838_typed_wrapper": "nested"
+    },
+    "recovered-plain": {
+      "b13016_report": "reports/2026-12-14-compact-qwen3-lantern-retry-native.json",
+      "b13016_report_sha256": "04f751e02ae133286da172641ca252fcb95c7d1de71f73de7c01e498a9bce7cd",
+      "prompt_tokens_each": 480,
+      "visible_utf8_sha256_both": "ce5ec4e042c7432b83eab618f7f4eae601177c1cfc0441b63b2a6c1a61a1f32e",
+      "b13016_response_sha256": "859249c7580c2c672c638dd534d5c50bfc68f31101715d92a47e481df0781cdf",
+      "b11838_response_sha256": "02a01481bbac9bd912db6e96c300ffdb67d383b2efc6511b6174552aba3d9e52",
+      "b13016_typed_wrapper": null,
+      "b11838_typed_wrapper": null
+    },
+    "recovered-typed": {
+      "b13016_report": "reports/2026-12-14-compact-qwen3-lantern-schema.json",
+      "b13016_report_sha256": "86e91f13bba3d33ff3a4c6c8f0662b4f96ece4ed04a69dc4b0987e0e25e12cce",
+      "prompt_tokens_each": 480,
+      "visible_utf8_sha256_both": "d6f28a04e1924124946cf1db5ddca4fa8af1340f3610e8703a0048ea429c098b",
+      "b13016_response_sha256": "7a5c172348f9936f07a4e5bc3ded59cde74a25e757de80f31f30bf5c39124815",
+      "b11838_response_sha256": "04b78f37a5303e56905376b5b4ae140006a8264d99c2207c97d420410ba8b355",
+      "b13016_typed_wrapper": "flat",
+      "b11838_typed_wrapper": "nested"
+    }
+  },
+  "occupied_4k_admission_closeout": {
+    "terminal_sha256": "cf7dc8577a4c540a244426c4ac3866e481e31706a83f0970f17b7cb7cec10c91",
+    "plan_sha256": "dc2ac47a10739244c7be2706bdd65b7a78790efb7f5df7cc0a0a197ada783d85",
+    "samples_sha256": "588641d69a4e2568b66240dbe64de737a67e7820c81ed86273a4d877dc27d0bd",
+    "sample_count": 291,
+    "native_requests": 0,
+    "peak_available_ram_gib": 5.113014221191406,
+    "peak_available_commit_gib": 5.824302673339844,
+    "admission": {
+      "physical_gib": 5.25,
+      "available_commit_gib": 3.5,
+      "disk_gib": 12.5
+    },
+    "qualifying_readings": 0
+  },
+  "weighted_standby": {
+    "registration_sha256": "bf19dc304a8569a8275dbb4d57c138d2a760a911cf51d41da31b9886ebd01329",
+    "live_process_receipt_sha256": "0f9a509d48c4e9103d4a0cfb908a360ce10292ed65d7483dff04db53dcf6c33e",
+    "predecessor_plan_sha256": "a79f28a8cbdc79d16e6fb55f23bce2e156b303c5ccba50534f85753ae2b99dd6",
+    "pending_order": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ],
+    "empty_predecessor_carry_controls": 5,
+    "already_dispatched_at_check": 0
+  }
+}

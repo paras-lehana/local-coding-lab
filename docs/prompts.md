@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Finish the matched Lantern compatibility replay.**
+[Native replies, report and next queue](#16-december-2026--native-lantern-compatibility-replay)
+
+**16 December. Continue the queue and audit schema compatibility.**
+[Exact parser differences and preserved grades](#16-december-2026--schema-compatibility-audit)
+
 **16 December. Run the citation-format comparison and fix its schema.**
 [Native results and corrected settings](#16-december-2026--native-citation-format-comparison)
 
@@ -10899,3 +10905,97 @@ path evidence separately from JSON format in future editor trials.
 The corrected schema restored one missing citation. Even with six keys
 and three allowed file paths, the compact model still chose the wrong
 source for one fact. The lab preserved both runs and resumed the queue.
+
+## 16 December 2026 — Schema compatibility audit
+
+### A. Executive summary
+
+The earlier Lantern and LFM3 typed results stand. b13016 accepts both
+schema wrappers. The flat wrapper exercised generic JSON mode only in
+the reviewed b11838 run.
+
+### B. Technical summary
+
+Bound both parser sources to their installed manifests and reconstructed
+18 terminal streams from their archived request and response bytes.
+Twelve b13016 flat requests and three b11838 nested requests reached
+their submitted typed schemas. Three b11838 flat requests reached a
+generic object. [Exact archive and source audit](../reports/2026-12-16-response-schema-version-audit.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Verify the previous model trials | The Qwen3 and LFM3 archived schema observations retain their correct runtime interpretation. |
+| Keep running the pending tests | A five-request b11838 Lantern comparison is registered behind the corrected 4K observer. |
+| Preserve the next model order | Qwen4, LFM3 and Qwen3.5 remain in the live weighted queue. |
+
+### D. Additional finding
+
+The previous report had applied b11838's wrapper rule to b13016. The
+correction preserves the original scores and links the two exact source
+versions.
+
+### E. Pending
+
+The 4K and older-runtime Lantern native comparisons await their admitted
+windows. The weighted queue still has first priority.
+
+### F. Next decision
+
+Use the nested wrapper for requests shared across runtime versions.
+Grade source attribution and retry behavior separately from valid JSON.
+
+### G. Manager copy block
+
+A source and stream audit verified the earlier typed Lantern and LFM3
+results. The wrapper issue affects the reviewed older-runtime Qwen3
+request, and the matched Lantern compatibility replay is queued.
+
+## 16 December 2026 — Native Lantern compatibility replay
+
+### A. Executive summary
+
+Five new Qwen3 Q8 replies matched the earlier runtime byte for byte.
+Both nested-schema replies met the required shape and failed the
+source and delay checks.
+
+### B. Technical summary
+
+Each matched plain and typed pair had the same prompt tokens, sampler
+and output cap. The recovered typed reply cited the missing primary
+file. The model delivered zero correct delays and fenced its no-rule
+literal. The replay supplied the frozen file reads inline. Native tool
+and editor checks remain separate.
+[Exact native streams and verdicts](../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Test the safe combinations | Both plain and typed cases ran with the original 2K CPU profile. |
+| Check available memory | The 4K window reached 5.11 GiB, below its 5.25 GiB launch floor. |
+| Continue to the next model | The weighted observer resumed and its standby bound the pending order. |
+
+### D. Additional finding
+
+The older runtime reproduced the newer runtime's exact replies when
+each received a supported schema wrapper. JSON shape and policy
+accuracy require independent grades.
+
+### E. Pending
+
+The 4K native citation cases remain open. Qwen4, LFM3 and Qwen3.5
+remain in the weighted order.
+
+### F. Next decision
+
+Keep the exact source and behavior requirements for larger candidates.
+The compact model's formatting result leaves it useful as a transport
+and prompt control.
+
+### G. Manager copy block
+
+The Lantern replay confirmed that valid JSON did not resolve the missing
+rule or arithmetic. The two CPU runtimes produced the same answers.
+The weighted model queue remains active.

@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Verify the Lantern replay across runtime versions.**
+The ledger now holds **2,502 attempts and 1,961 configurations**. Both
+typed Qwen3 Q8 replies met the shape and missed the source and all five
+delays. The five b11838 replies matched b13016 byte for byte. Qwen4's
+linked-rule and verified-edit lead stands. The larger weighted cases await
+memory and have a successor on standby.
+[Lantern report and queue](../../../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
 **16 December. Separate output format from file attribution.**
 Ten new native requests bring the ledger to **2,497 attempts and 1,956
 configurations**. The nested schema recovered one missing citation in

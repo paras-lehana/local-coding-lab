@@ -1,12 +1,28 @@
 # December article follow-up and experiment cursor
 
+**16 December. Close the two citation and Lantern windows.** The 4K
+observer finished below its physical RAM floor and issued zero requests.
+The older-runtime Lantern replay finished five requests and matched the
+newer runtime's original answers byte for byte. The weighted observer
+resumed, with an exact-identity standby for an empty natural expiry. The
+4K native cases and the weighted candidate order remain open.
+[Results and live queue proof](../../../reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.md)
+
+**16 December. Separate the b11838 and b13016 schema results.**
+The runtime and stream audit verified that all 12 sampled flat-wrapper
+requests on b13016 used their typed schemas. Three older-build flat
+requests used generic JSON and the three nested replays used the full
+schema. The b11838 Lantern comparison is registered behind the corrected
+4K observer. Qwen4, LFM3 and Qwen3.5 retain the weighted admission order.
+[Parser and archived trial audit](../../../reports/2026-12-16-response-schema-version-audit.md)
+
 **16 December. Close both compact format Jobs.**
 The corrected schema produced complete field sets and five correct
 citations out of six. Restricting each citation to the supplied paths
 left the same wrong `enabled` link. The corrected 4K observer uses the
 existing 5.25 GiB physical RAM floor. The weighted Qwen4, LFM3 and compact
-Qwen3.5 order is unchanged. Repeat the earlier Lantern typed-schema
-comparison with the nested wrapper at its registered memory floors.
+Qwen3.5 order is unchanged. Check the earlier Lantern schema results
+against their exact server build before any replay.
 [Native results and settings](../../../reports/2026-12-16-qwen3-context-citation-attribution.md)
 
 **16 December. Follow up the compact model's citation failures.**

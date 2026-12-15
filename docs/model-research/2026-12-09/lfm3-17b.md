@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Verify the earlier typed source trials.** All six archived
+Q4, Q6 and QAD source replies used the flat wrapper on b13016. That build
+supports both wrappers, so the typed-source comparisons retain their
+original interpretation. The next weighted Q6 case stays in the queue.
+[Runtime and request evidence](../../../reports/2026-12-16-response-schema-version-audit.md)
+
 **15 December. Verify the Q6 opening for the exact six-file case.**
 The authored transport replay reproduced the earlier eager-3 opening hash
 and its six tool returns. All 80 samples in the reviewed live window
