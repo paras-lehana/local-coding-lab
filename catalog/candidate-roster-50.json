@@ -1398,7 +1398,7 @@
         "native_response": "observed-raw-continuations",
         "actual_file_grounding": "unsupported-base-workflow",
         "common_coding": "two-raw-python-completions-syntax-pass-1-of-6-isolated-checks",
-        "long_context": "7642-token-inline-path-fails-exact-copy-in-all-four-cache-arms",
+        "long_context": "All four cache arms evaluated the one edited Hindi token after a 3,825-token cache prefix. The 7,642-token occupied workload returned 0/12 exact paths. Only the GPU Q8 omission arm hit the output cap.",
         "useful_precision_and_settings": "2k-4k-8k-allocations-and-matched-gpu-ram-f16-q8-replay-measured",
         "model_specific_usp": "two-city-answers-correct-demo-paths-pass-plain-and-long-copies-fail",
         "live_vscode_latest": "unsupported-base-agent-workflow",
@@ -1407,7 +1407,17 @@
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md",
-      "evidence_reference": "reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json"
+      "evidence_reference": "reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json",
+      "checklist_evidence": {
+        "long_context": {
+          "evidence_reference": "reports/2026-12-16-sarvam1-raw-path-audit.json",
+          "evidence_sha256": "1e36aadf9ea5b088df8abfb3290838b79feb6a9cf9f5e0d8a01218a41749a771"
+        },
+        "model_specific_usp": {
+          "evidence_reference": "reports/2026-12-16-sarvam1-raw-path-audit.json",
+          "evidence_sha256": "1e36aadf9ea5b088df8abfb3290838b79feb6a9cf9f5e0d8a01218a41749a771"
+        }
+      }
     },
     {
       "roster_id": "M24",

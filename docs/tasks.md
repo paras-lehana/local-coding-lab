@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Trace Sarvam-1's changed Hindi filename through cache reuse.**
+Verified 24 archived request and reply pairs against the pinned GGUF
+vocabulary. The one changed token was outside the 3,825-token cached
+prefix in all four cache arms. None of the 12 occupied path replies
+preserved the literal Hindi filename. Both short worked-example replies
+did. The GPU Q8 omitted-source control reached its output cap.
+[Sarvam-1 input and output evidence](../reports/2026-12-16-sarvam1-raw-path-audit.md)
+
 **16 December. Compare Qwen4 key quantization on close retrieval scores.**
 The portable scalar reference retained 63/64 winners with Q8 keys
 and 48/64 with Q4. It matched the six calibration counts from the

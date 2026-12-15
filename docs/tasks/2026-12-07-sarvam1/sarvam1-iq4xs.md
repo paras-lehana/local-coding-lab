@@ -1,5 +1,13 @@
 # Sarvam-1 IQ4_XS · RTX 3080 base completion report
 
+**16 December. Verify the exact Hindi path in the processed input.** The
+middle edit changed one native token. The output used a different
+filename spelling despite all four caches evaluating that changed
+token. Both short examples used a different demonstration path from
+their target and reproduced the target exactly. A same-wording
+comparison is due at short and occupied lengths.
+[Twenty-four archived request and reply checks](../../../reports/2026-12-16-sarvam1-raw-path-audit.md)
+
 The pinned **1,384,249,184-byte** IQ4_XS file produced native continuations on the RTX 3080. Sarvam-1 contributes a compact Indic-language base model to the lab. Its short Hindi and English city examples passed, and both exact Unicode-path examples failed consistently. It is suitable for further Indic tokenizer and raw completion checks. The publisher describes it as a base completion model, so these trials occupy a separate cohort from the instruction and tool workflow. [Publisher card](https://huggingface.co/sarvamai/sarvam-1) · [Selection plan and alternate quants](../../model-research/2026-12-07/sarvam-1-device-control.md) · [Measured outputs and launch evidence](../../../reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json)
 
 | Original prefix | Visible continuation, trimmed | Input tokens excluding special tokens | Local result |

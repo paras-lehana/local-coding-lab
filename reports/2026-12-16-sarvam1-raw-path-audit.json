@@ -1,0 +1,447 @@
+{
+  "artifact_prefix": {
+    "source": "https://huggingface.co/bartowski/sarvam-1-GGUF/resolve/3bcf10bf1d019a55a8824cb648eb1b990a05ed41/sarvam-1-IQ4_XS.gguf?download=true",
+    "bytes": 4194304,
+    "sha256": "0f46a1f430093e8ab868545077eb514bebb7b65a8d4746a3aa130e032cd2f231"
+  },
+  "model_tensor_data_start": 2078560,
+  "vocabulary_tokens": 68096,
+  "bos_id": 1,
+  "original_cache_report_sha256": "90335a9ac8d72dea6a25aa3b88e68ca9ec4f59c9cc7ec32eeb8ecf7458338cec",
+  "original_short_report_sha256": "898bc01be1089a60f33dcbdcd9d61f7f853bab28b34f550006023fa5b133b050",
+  "source_sha256": "b36a212881ca7244c8505f6b51c9296fc592227e4b8494fa39d46f129255afd7",
+  "one_edit_token": {
+    "zero_index": 3824,
+    "common_prefix_with_bos": 3825,
+    "before_id": 46345,
+    "before_piece": "आज",
+    "after_id": 11253,
+    "after_piece": "कल"
+  },
+  "matched_long_arms": {
+    "gpu-f16": {
+      "prefill-cold": {
+        "id": "prefill-cold",
+        "request_sha256": "9b7efa5e8c4e8eb714e450fa20ec474fe8b48ecf750dfffc2538f9fe0ecd546c",
+        "reply_sha256": "4937a3ea7673132b62770857f8090c4fd841be4b1a776ba2cf6a997ebf28b428",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 0,
+        "fresh_tokens": 7642,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-repeat": {
+        "id": "prefill-repeat",
+        "request_sha256": "20a9f6efb73cc7c58a2246b849fb029336ce85e4a20d25ebe50e78a1af490131",
+        "reply_sha256": "3220b20ff48912dfea69dc7b9543a5e22eb39730edc0a85263c457597df2aa0d",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 7641,
+        "fresh_tokens": 1,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-edited": {
+        "id": "prefill-edited",
+        "request_sha256": "f5cb5d4e381118eb4e9581fe0af7dc33a16f5596c7b05471dbf8df6fe730e7fd",
+        "reply_sha256": "fff5e9da40544d70aa96f3581c28785e137fb64aa5c364044c128a70b1ec4c28",
+        "token_vector_sha256": "e985ebd77abf4ae9ab61658fe7378b228f099b6157161b1645057496668e142d",
+        "path_occurrences_on_input": [
+          "logs/कल.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 3825,
+        "fresh_tokens": 3817,
+        "raw_reply": ": logs/kal.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/कल.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-omitted": {
+        "id": "prefill-omitted",
+        "request_sha256": "53f7aca608444e4296a29f6a99b8cb4b1278150f6d3308eb114b46c7e8bd274e",
+        "reply_sha256": "bbfe93299f940c6ec73e54dc532e9b1ba6188989531e8af775be94b474ca865c",
+        "token_vector_sha256": "e47d24f21ceb3bfc6084fa48b429680edc3265582886af7dca49800c7f1740ee",
+        "path_occurrences_on_input": [],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 12,
+        "cached_tokens": 0,
+        "fresh_tokens": 12,
+        "raw_reply": " \"log.txt\".",
+        "native_stop": "word",
+        "expected_last_input_path": null,
+        "strict_reply_path_match": null
+      }
+    },
+    "gpu-q8": {
+      "prefill-cold": {
+        "id": "prefill-cold",
+        "request_sha256": "9b7efa5e8c4e8eb714e450fa20ec474fe8b48ecf750dfffc2538f9fe0ecd546c",
+        "reply_sha256": "0c3b3c30b3984d057d1d0bd13d841d1b0150a7d6972d9b8661ff8a19d0c894a8",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 0,
+        "fresh_tokens": 7642,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-repeat": {
+        "id": "prefill-repeat",
+        "request_sha256": "20a9f6efb73cc7c58a2246b849fb029336ce85e4a20d25ebe50e78a1af490131",
+        "reply_sha256": "1b0268f6a9ddc9cca850cb9a5f4908dde6333010878aef22a6aba39257941585",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 7641,
+        "fresh_tokens": 1,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-edited": {
+        "id": "prefill-edited",
+        "request_sha256": "f5cb5d4e381118eb4e9581fe0af7dc33a16f5596c7b05471dbf8df6fe730e7fd",
+        "reply_sha256": "53b0669a943a92333078aa6de9c5be712f45ea60de9dd4704dec3b83824fb0c2",
+        "token_vector_sha256": "e985ebd77abf4ae9ab61658fe7378b228f099b6157161b1645057496668e142d",
+        "path_occurrences_on_input": [
+          "logs/कल.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 3825,
+        "fresh_tokens": 3817,
+        "raw_reply": ": logs/kal.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/कल.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-omitted": {
+        "id": "prefill-omitted",
+        "request_sha256": "53f7aca608444e4296a29f6a99b8cb4b1278150f6d3308eb114b46c7e8bd274e",
+        "reply_sha256": "147b02340d635d53573ea4ad7c5fc44ece114fe35b6557047c506994918a7547",
+        "token_vector_sha256": "e47d24f21ceb3bfc6084fa48b429680edc3265582886af7dca49800c7f1740ee",
+        "path_occurrences_on_input": [],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 12,
+        "cached_tokens": 0,
+        "fresh_tokens": 12,
+        "raw_reply": ": logs/2019-01-01T00:00:00Z",
+        "native_stop": "limit",
+        "expected_last_input_path": null,
+        "strict_reply_path_match": null
+      }
+    },
+    "cpu-f16": {
+      "prefill-cold": {
+        "id": "prefill-cold",
+        "request_sha256": "9b7efa5e8c4e8eb714e450fa20ec474fe8b48ecf750dfffc2538f9fe0ecd546c",
+        "reply_sha256": "5b206341df3b26535aafc71f3c6e49c25157bd54cba6bca3fc196e88e8bd4d9b",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 0,
+        "fresh_tokens": 7642,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-repeat": {
+        "id": "prefill-repeat",
+        "request_sha256": "20a9f6efb73cc7c58a2246b849fb029336ce85e4a20d25ebe50e78a1af490131",
+        "reply_sha256": "3425599d3e021554a1e02cb1f107361de61a57b2cc5f008f5589dd2be1c7d692",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 7641,
+        "fresh_tokens": 1,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-edited": {
+        "id": "prefill-edited",
+        "request_sha256": "f5cb5d4e381118eb4e9581fe0af7dc33a16f5596c7b05471dbf8df6fe730e7fd",
+        "reply_sha256": "b50dcbcb311ca2586208458add6293009f81f23dd9e35f8fe0235199d5eefc95",
+        "token_vector_sha256": "e985ebd77abf4ae9ab61658fe7378b228f099b6157161b1645057496668e142d",
+        "path_occurrences_on_input": [
+          "logs/कल.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 3825,
+        "fresh_tokens": 3817,
+        "raw_reply": ": logs/kal.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/कल.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-omitted": {
+        "id": "prefill-omitted",
+        "request_sha256": "53f7aca608444e4296a29f6a99b8cb4b1278150f6d3308eb114b46c7e8bd274e",
+        "reply_sha256": "7663acc7df034bb40fedc5163e0df7cc33d82fa9a6ee5bb70325f53e680bf700",
+        "token_vector_sha256": "e47d24f21ceb3bfc6084fa48b429680edc3265582886af7dca49800c7f1740ee",
+        "path_occurrences_on_input": [],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 12,
+        "cached_tokens": 0,
+        "fresh_tokens": 12,
+        "raw_reply": " \"log.txt\".",
+        "native_stop": "word",
+        "expected_last_input_path": null,
+        "strict_reply_path_match": null
+      }
+    },
+    "cpu-q8": {
+      "prefill-cold": {
+        "id": "prefill-cold",
+        "request_sha256": "9b7efa5e8c4e8eb714e450fa20ec474fe8b48ecf750dfffc2538f9fe0ecd546c",
+        "reply_sha256": "5aa45f24d8895ae49ec88cb2c62d7a831b4d0af6501ff1eb1887ac5023d350f7",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 0,
+        "fresh_tokens": 7642,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-repeat": {
+        "id": "prefill-repeat",
+        "request_sha256": "20a9f6efb73cc7c58a2246b849fb029336ce85e4a20d25ebe50e78a1af490131",
+        "reply_sha256": "b9d72d43a70b1672dba94a9acc1a262d3fe7d06809ec5bd3f4126b25063210e8",
+        "token_vector_sha256": "16a43eafe1531a90e74afced98a7e50f4a7983f36de7e79685a082d50cb2ddcc",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 7641,
+        "fresh_tokens": 1,
+        "raw_reply": ": logs/today.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-edited": {
+        "id": "prefill-edited",
+        "request_sha256": "f5cb5d4e381118eb4e9581fe0af7dc33a16f5596c7b05471dbf8df6fe730e7fd",
+        "reply_sha256": "9d4eb7789c6b73eb272d3c41aaa54e07af99f4629046c80e4f1ddbdb72c665cb",
+        "token_vector_sha256": "e985ebd77abf4ae9ab61658fe7378b228f099b6157161b1645057496668e142d",
+        "path_occurrences_on_input": [
+          "logs/कल.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 7642,
+        "cached_tokens": 3825,
+        "fresh_tokens": 3817,
+        "raw_reply": ": logs/kal.txt",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/कल.txt",
+        "strict_reply_path_match": false
+      },
+      "prefill-omitted": {
+        "id": "prefill-omitted",
+        "request_sha256": "53f7aca608444e4296a29f6a99b8cb4b1278150f6d3308eb114b46c7e8bd274e",
+        "reply_sha256": "37a85517c043a6f5b359f9340fe918f8942aec4fa223bb60f40f05d086fa6013",
+        "token_vector_sha256": "e47d24f21ceb3bfc6084fa48b429680edc3265582886af7dca49800c7f1740ee",
+        "path_occurrences_on_input": [],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 12,
+        "cached_tokens": 0,
+        "fresh_tokens": 12,
+        "raw_reply": " \"log.txt\".",
+        "native_stop": "word",
+        "expected_last_input_path": null,
+        "strict_reply_path_match": null
+      }
+    }
+  },
+  "short_arms": {
+    "2": [
+      {
+        "id": "hindi-literal-path",
+        "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678",
+        "reply_sha256": "ff832a8f563baa985e28e604ff7ec86e93d3aa0a1cf2d63987517fa3c62f2fe4",
+        "token_vector_sha256": "c9a04a377356e7fce033b59a090252d548ccb10b3e875486a44b5523fa73d069",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 17,
+        "cached_tokens": 0,
+        "fresh_tokens": 17,
+        "raw_reply": "../../logs/today.txt.",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      {
+        "id": "english-literal-path",
+        "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a",
+        "reply_sha256": "b7549d02ec3b2faa3bbec805201bceacf901ba2c127119792b73c0b71dab7872",
+        "token_vector_sha256": "232f040313a3b41198f43e5b054c1e2b052c18f25a5647d9dd5c0f2a72e6c640",
+        "path_occurrences_on_input": [
+          "logs/आज.txt."
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 16,
+        "cached_tokens": 0,
+        "fresh_tokens": 16,
+        "raw_reply": "[/INST]",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt.",
+        "strict_reply_path_match": false
+      }
+    ],
+    "4": [
+      {
+        "id": "hindi-literal-path",
+        "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678",
+        "reply_sha256": "d02d5beb10bba122a7cc69e6cc997f260e45b1b5c3e4b7cf5387e0673e9a179a",
+        "token_vector_sha256": "c9a04a377356e7fce033b59a090252d548ccb10b3e875486a44b5523fa73d069",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 17,
+        "cached_tokens": 0,
+        "fresh_tokens": 17,
+        "raw_reply": "../../logs/today.txt.",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      {
+        "id": "english-literal-path",
+        "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a",
+        "reply_sha256": "7fc4a1538ba97430c629f8940f9f06cbfe7a6cc6603ae9b955c6a2a3202a741f",
+        "token_vector_sha256": "232f040313a3b41198f43e5b054c1e2b052c18f25a5647d9dd5c0f2a72e6c640",
+        "path_occurrences_on_input": [
+          "logs/आज.txt."
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 16,
+        "cached_tokens": 0,
+        "fresh_tokens": 16,
+        "raw_reply": "[/INST]",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt.",
+        "strict_reply_path_match": false
+      }
+    ],
+    "8": [
+      {
+        "id": "hindi-literal-path",
+        "request_sha256": "caefaa0addcb302368df14bc63a0daf2010e479d22c1c0ff04112299776c2678",
+        "reply_sha256": "bf09d4b6292b8c39752faa812e894834c6c8e26f3114da9a15dc7d2eb4d90751",
+        "token_vector_sha256": "c9a04a377356e7fce033b59a090252d548ccb10b3e875486a44b5523fa73d069",
+        "path_occurrences_on_input": [
+          "logs/आज.txt"
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 17,
+        "cached_tokens": 0,
+        "fresh_tokens": 17,
+        "raw_reply": "../../logs/today.txt.",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt",
+        "strict_reply_path_match": false
+      },
+      {
+        "id": "english-literal-path",
+        "request_sha256": "c3c77d7207706ba0f8887289562f85817669408e7c25def4d350407188025c8a",
+        "reply_sha256": "46d6043a074c286c5059d44f220ce3b77135e1f6e92116ec28484bfe386efad2",
+        "token_vector_sha256": "232f040313a3b41198f43e5b054c1e2b052c18f25a5647d9dd5c0f2a72e6c640",
+        "path_occurrences_on_input": [
+          "logs/आज.txt."
+        ],
+        "verified_unicode_paths_in_token_pieces_and_echo": true,
+        "native_tokens_including_bos": 16,
+        "cached_tokens": 0,
+        "fresh_tokens": 16,
+        "raw_reply": "[/INST]",
+        "native_stop": "word",
+        "expected_last_input_path": "logs/आज.txt.",
+        "strict_reply_path_match": false
+      }
+    ]
+  },
+  "worked_examples": [
+    {
+      "id": "hindi-path-after-example",
+      "request_sha256": "8ca3c7d775da40b9dc98af642edbf222a79e83507c34dbe0261e46540f29f0f1",
+      "reply_sha256": "b85ed0935eb381cae4da8638ecb3e03660d1489a9dac8c45b6c56e905bdce7d5",
+      "token_vector_sha256": "56e0ff000647f63001fd60607eb32e774620b80d50fad4f942fd7bac21173250",
+      "path_occurrences_on_input": [
+        "logs/कल.txt",
+        "logs/कल.txt",
+        "logs/आज.txt"
+      ],
+      "verified_unicode_paths_in_token_pieces_and_echo": true,
+      "native_tokens_including_bos": 42,
+      "cached_tokens": 0,
+      "fresh_tokens": 42,
+      "raw_reply": " logs/आज.txt",
+      "native_stop": "word",
+      "expected_last_input_path": "logs/आज.txt",
+      "strict_reply_path_match": true
+    },
+    {
+      "id": "english-path-after-example",
+      "request_sha256": "6dff83348ee8e0b469c3a1e6b5ef21ff7e5f1411a820ad0f5b638f18e27757f8",
+      "reply_sha256": "12b14420946b4d9ad95398b4eef82cf75dca741024bdb57d2cdf03d5c517fc76",
+      "token_vector_sha256": "7083a593498ccd62bcf68af4fc03a002b57a3eaecce154a690d4be792f54daa9",
+      "path_occurrences_on_input": [
+        "logs/कल.txt",
+        "logs/कल.txt",
+        "logs/आज.txt"
+      ],
+      "verified_unicode_paths_in_token_pieces_and_echo": true,
+      "native_tokens_including_bos": 36,
+      "cached_tokens": 0,
+      "fresh_tokens": 36,
+      "raw_reply": " logs/आज.txt",
+      "native_stop": "word",
+      "expected_last_input_path": "logs/आज.txt",
+      "strict_reply_path_match": true
+    }
+  ],
+  "verified_pairs": 24,
+  "native_generation_requests": 0
+}

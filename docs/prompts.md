@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the queue and audit the Sarvam-1 filename failure.**
+[Archived tokens and replies](#16-december-2026--sarvam-1-unicode-path-audit)
+
 **16 December. Continue the model plan and evaluate Qwen4 cache keys.**
 [Near-tie replay and native queue](#16-december-2026--qwen4-cache-key-retrieval-sensitivity)
 
@@ -10280,4 +10283,57 @@ Measure the source and citation before choosing a smaller cache.
 
 ```text
 In a scalar stress test of 64 close retrieval matches, Q8 keys preserved 63 expected winners and Q4 preserved 48. Q8 keys stay in the first lower-memory comparison. Native tests still await their memory windows.
+```
+
+
+## 16 December 2026 · Sarvam-1 Unicode path audit
+
+Continue model and settings coverage autonomously. Check for safely
+reclaimable lab memory and use saved native evidence while the next
+weighted profiles wait for capacity.
+
+### A. Business summary
+
+Sarvam-1 received the correct Hindi filename in the original and edited
+requests. All 12 occupied attempts changed the spelling in their final
+answers. Both short replies with a worked example copied the exact path.
+
+### B. Technical summary
+
+Verified the original hashes and terminal data of 24 native exchanges.
+The pinned GGUF vocabulary proved that one token changed and all four
+cache settings evaluated it after the cached prefix. The CUDA Q8
+no-source output ended at its cap. No new inference was invoked.
+[Exact evidence](../reports/2026-12-16-sarvam1-raw-path-audit.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Continue all planned model and settings tests | In progress. Verified the completed Sarvam-1 archive conditions independently. |
+| Check for safe RAM recovery | Checked. No idle model was resident in the observed native runtimes or Ollama. |
+| Continue to the next eligible model without asking | The existing observer remains live with its six queued cases. |
+
+### D. Additional finding
+
+The short demonstration pass used a different example path from the target.
+The comparison also changed its wording, so the cause of the improvement
+needs a matched test.
+
+### E. Pending
+
+Sarvam-1's exact IQ4_XS artifact is retired. The matched language and
+length case would need a restored file and fresh memory admission.
+The live Qwen4, LFM3 and compact model runs are still pending.
+
+### F. Next decision
+
+Hold final wording and sampling fixed for the next Sarvam comparison.
+Alternate which filename is demonstrated and test literal output with
+and without a worked example.
+
+### G. Manager Copy Block
+
+```text
+Sarvam-1 processed the edited Hindi filename correctly on all four cache settings and still altered it in the answer. Both short worked examples succeeded. The next test will keep the wording fixed and check whether the demonstration helps under long input.
 ```
