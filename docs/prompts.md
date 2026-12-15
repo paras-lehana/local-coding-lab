@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the queue and capture Bonsai draft progress.**
+[Original streams and future timing payload](#16-december-2026--bonsai-streaming-draft-counters)
+
 **16 December. Continue the queue and audit the Sarvam-1 filename failure.**
 [Archived tokens and replies](#16-december-2026--sarvam-1-unicode-path-audit)
 
@@ -10336,4 +10339,55 @@ and without a worked example.
 
 ```text
 Sarvam-1 processed the edited Hindi filename correctly on all four cache settings and still altered it in the answer. Both short worked examples succeeded. The next test will keep the wording fixed and check whether the demonstration helps under long input.
+```
+
+
+## 16 December 2026 · Bonsai streaming draft counters
+
+Continue all planned models and settings autonomously, check safely
+recoverable memory, and use the waiting time to advance the next
+measurement.
+
+### A. Business summary
+
+The next Bonsai comparison can capture draft proposals and acceptance
+before the end of a request. Earlier runs could lose those measurements
+when they ran out of time or memory.
+
+### B. Technical summary
+
+Verified the pinned Prism request schema and stream serialization.
+Reviewed 1,271 events from all four prior profiles. Prepared the same
+352-token request with the timing flag as the only change and verified
+the new reviewer with five controls.
+[Replay and method](../reports/2026-12-16-bonsai-stream-draft-telemetry.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check for safely reclaimable lab memory | The live observer was waiting with no active inference child. |
+| Continue the planned combinations | In progress. All four Bonsai timing arms are prepared and native counts remain open. |
+| Proceed without asking the owner | The serial Qwen4, LFM3 and compact observer continues sampling. |
+
+### D. Additional finding
+
+The streaming request flag can provide counters on a partial result.
+Earlier missing fields cannot establish zero proposals.
+
+### E. Pending
+
+Bonsai requires a reviewed native window for actual timed drafts.
+The weighted queue has pending Qwen4, LFM3 and Qwen3.5 cases.
+
+### F. Next decision
+
+Use the timing flag in every matched arm. Compare counters at the same
+generated-token position and reserve correctness scores for complete
+outputs.
+
+### G. Manager Copy Block
+
+```text
+Bonsai's next benchmark is set up to record draft proposal and acceptance counts during generation. The earlier runs had no counts before their stops. The other model tests are still waiting for sufficient Windows memory.
 ```

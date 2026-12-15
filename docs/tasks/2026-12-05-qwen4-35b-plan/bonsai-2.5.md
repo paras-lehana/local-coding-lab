@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**16 December. Capture MTP counts before the request deadline.** The
+pinned Prism build supports `timings_per_token` for chat streaming.
+Replaying 1,271 legacy events verified that all four saved coding
+streams lack timing snapshots. The new body adds only the timing
+flag. Compare cumulative counts at a shared generation position and
+keep interrupted observations out of final coding scores.
+[Exact replay and telemetry settings](../../../reports/2026-12-16-bonsai-stream-draft-telemetry.md)
+
 **15 December. Close the short sequence diagnostics.** Three Jobs
 stopped at the commit floor during startup. The remaining arm deferred
 after review. No prompt was sent, so draft acceptance remains open on

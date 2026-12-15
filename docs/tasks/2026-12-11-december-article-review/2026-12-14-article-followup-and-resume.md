@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Prepare streaming evidence for the next Bonsai MTP pair.**
+Add the same timing option in all four arms. The pinned Prism sources
+emit running draft counts, and the reviewer passes five controls. The
+original 1,271 events establish that the earlier collection captured no
+counts. Real attempt and acceptance counts still need the next native
+window. Qwen4, LFM3 and the compact Qwen3.5 cases retain their order.
+[Prepared telemetry and archived replay](../../../reports/2026-12-16-bonsai-stream-draft-telemetry.md)
+
 **16 December. Prioritize the mixed-cache changed-rule comparison.**
 Q8 preserved 63/64 F16 winners against 48/64 for Q4 in the scalar
 near-tie fixture. Keep the same input and compare Q8/Q8 against Q8/Q4

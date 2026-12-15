@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December. Make Bonsai draft counters observable on partial streams.**
+The pinned Prism sources show that the chat timing option sends
+cumulative draft counts during generation. Replayed all 1,271 saved
+events from four native profiles. The earlier requests had no timing
+option, so acceptance remains unknown. The prepared request adds
+one timing flag and preserves every other field. Five controls pass
+on the stream reviewer.
+[Archived streams, prepared payload and verifier](../reports/2026-12-16-bonsai-stream-draft-telemetry.md)
+
 **16 December. Trace Sarvam-1's changed Hindi filename through cache reuse.**
 Verified 24 archived request and reply pairs against the pinned GGUF
 vocabulary. The one changed token was outside the 3,825-token cached
