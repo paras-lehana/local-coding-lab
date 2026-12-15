@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Close the live 4K compact context test.** The ledger holds
+2,475 sealed attempts across 1,934 settings for 58 checkpoints with observed
+responses. The Qwen3 Q8 repeat finished about 7.4 times faster than its cold
+request. The changed-rule turn used the new fact. One missing citation kept
+all three source-backed answers from passing the full schema. The existing
+instruction and coding leaders retain their measured results.
+[Four native context results](../../../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
 **16 December. Update the editor evidence and current coverage.** There are
 58 response-observed checkpoints, 2,471 sealed attempts and 1,930 measured
 or planned configurations. All 58 expanded checklists are open. Qwen4 holds

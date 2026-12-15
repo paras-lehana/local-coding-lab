@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Complete the compact Qwen3 4K occupied rung.**
+The 16K CPU profile reused 4,117 tokens of an identical 4,118-token
+request and 1,963 after a middle change. The model gave seven exact facts
+per source turn and an exact omission answer. One missed citation kept
+all three source replies below the schema requirement. The renewed
+weighted observer resumed with its original Qwen4, LFM3 and Qwen3.5
+priority. Future compact rungs still need actual 8K and 12K captures.
+[Native readings and scores](../../../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
 **16 December. Verify the next editor comparison at the wire.**
 Rebuilt six original Continue records and pinned five previously
 unlinked model checklist fields. Freeze the first fresh extension

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the live plan at the next admitted context setting.**
+[Qwen3 occupied context, exact grading and handoff](#16-december-2026--qwen3-q8-occupied-context)
+
 **16 December. Continue the next model and fix the editor comparison.**
 [Wire evidence and matched request](#16-december-2026--matched-editor-attachment-request)
 
@@ -10643,3 +10646,52 @@ the cold direct packet.
 We verified six real editor captures and set up a fairer retry. Qwen4 still
 holds the only completed grade for this question. The CPU observer kept its
 original run order and stayed below the evaluated memory limits.
+
+## 16 December 2026 — Qwen3 Q8 occupied context
+
+Continue the currently authorized model plan and use the original resource
+gates to run eligible comparisons. Keep the serial queue live.
+
+### A. Business summary
+
+The compact model read the longer prompt, applied a changed rule and withheld
+an answer when the sources were missing. Its cached repeat took 15 seconds.
+Three source-backed answers each omitted one citation.
+
+### B. Technical summary
+
+Ran four requests in one owned 16K CPU q8_0 slot. The 4,118-token cold request
+reused zero tokens, the repeat reused 4,117 and the middle edit reused 1,963.
+Verified terminal streams, applied the frozen context rubric and preserved all
+2,471 prior attempt seals. The Windows event records were unchanged.
+[Native results](../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check safe memory | The live inventory found no idle lab model to close. The editor had one normal process tree. |
+| Continue a real test | All four occupied-context responses completed and were graded. |
+| Keep advancing the model plan | The weighted Qwen4, LFM3 and Qwen3.5 observer resumed. |
+
+### D. Additional finding
+
+The CPU runtime reserved 952 MiB of KV within its configured slot. The entire
+process peaked at 1.595 GiB resident and 1.045 GiB private commit. Prefill
+accounted for most of the timing gap across source-backed requests.
+
+### E. Pending
+
+Qwen3's 8K and 12K occupied requests, the next weighted profiles and fresh
+editor reruns remain open.
+
+### F. Next decision
+
+Use the original service order when the weighted queue qualifies. Keep
+the 120-second compact measurements as a distinct diagnostic cohort.
+
+### G. Manager copy block
+
+The local model passed all required fact checks at 4K input and reused nearly
+the entire prompt on an exact repeat. It missed one required source citation.
+The CPU Job closed cleanly, and the next-model queue is live.

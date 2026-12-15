@@ -3361,7 +3361,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "The native Q8 replay preserved five of six exact source bodies and the failed Claude-router lookup. The original returned 3/9 facts and 0/8 grounded citations. Removing seven repeated successful reads returned three unexecuted requests and no visible final. Fresh independent source discovery remains open.",
         "common_coding": "Observed TTL definition-time failure and JavaScript 0/8. Remaining common cases pending. On the matched b13016 event task, CPU Q8 finished naturally and reproduced the exact earlier 1/12 implementation. CPU Q4 exhausted the output cap with unfinished source. One explicit code-only wording change also exhausted the cap. Both incomplete Q4 replies are unscored.",
-        "long_context": "Measured 4K and 8K CPU cache allocations/residency at up to 3072 actual tokens. The separate allocated 16K slot delivered around 1K source tokens.",
+        "long_context": "CPU KV allocation and residency were measured with 4K and 8K slots at up to 3,072 actual tokens. The separate 16K CPU slot completed 4,118-token cold, repeat and changed-middle cases. It returned all seven facts and five of six citations per source-backed turn, and exact UNKNOWN on omission. Actual 8K and 12K occupied cases remain open.",
         "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open. The separate resident-1 GiB Q8 reasoning pair exhausted 1,024 output tokens with both the 384-token reasoning budget and the unrestricted control. No new code grade. The b13016 Q4/Q8 event pair held the source, sampler, and 2K q8_0 K/V setup fixed. The matched Q8 1536-token retries both reached the cap. Unrestricted reasoning produced no visible answer. The 384-token cap first emitted visible source text at 21.06 s and left its Python fence unfinished.",
         "model_specific_usp": "On five Q8 Indic cases selected because the baseline was fenced, JSON object mode produced strict JSON in 5/5 and exact deterministic answers in 2/5. The remaining factual misses persisted. Expanded Indic and live editor cases remain open.",
         "live_vscode_latest": "not-tried",
@@ -3385,6 +3385,10 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-14-qwen3-q8-indic-format-and-length.json",
           "evidence_sha256": "68e4b18a87fecc9d86c489f9ff2e25a24405dd0a89f7041371caead97f7ca447"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-16-qwen3-q8-occupied-4k-context.json",
+          "evidence_sha256": "b3781a2b189241f5467393b51ef465c21fbf853954be4eb4daf2f0686deb7a71"
         }
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",

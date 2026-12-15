@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**16 December. Add the four Qwen3 Q8 occupied-context cases.**
+The matrix holds **2,475 sealed attempts and 1,934 configurations**.
+The 16K CPU slot served a 4,118-token cold request, identical repeat,
+changed-middle turn and omitted-source control. All 2,471 prior seals
+remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-occupied-4k-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-occupied-4k-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-occupied-4k-canonical-adoption.json)
+· [Native results](../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
 **16 December. Add the matched Qwen3 Q8 reasoning retries.**
 The matrix holds **2,471 sealed attempts and 1,930 configurations**.
 Two fresh native requests reached their output caps. A third added

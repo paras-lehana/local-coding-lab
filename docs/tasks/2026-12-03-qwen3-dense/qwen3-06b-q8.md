@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Complete the 4K occupied-context diagnostic.** A 16K CPU
+slot retained all seven facts after a middle edit and withheld a value
+when the source was absent. Five of six citations were exact in each
+source-backed answer. The cold request took 111.73 seconds and the exact
+repeat took 15.03. The 8K and 12K occupied cases remain open.
+[Four native results](../../../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
 **16 December.** Both exact Q8 1,536-token retries exhausted the
 output limit. Unrestricted reasoning emitted zero visible characters.
 The 384-token cap first yielded visible text at 21.06 s and ended with

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Run the Qwen3 Q8 4K occupied-context comparison.**
+Four terminal responses confirmed cold, identical, changed-middle and
+omitted-source behavior. The identical request reused 4,117 tokens, and
+the edit reused 1,963. All seven facts were right on each source-backed
+turn. One omitted citation prevented a complete schema pass. The CPU Job
+closed and the weighted observer resumed.
+[Timing, memory and exact grades](../reports/2026-12-16-qwen3-q8-occupied-4k-context.md)
+
 **16 December. Verify the six editor requests and freeze a matched replay.**
 The captured system message was identical. Prior chat ranged from 34 to
 630 bytes, and output limits ranged from 192 to 1,024 tokens. Qwen4's
