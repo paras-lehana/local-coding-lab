@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Audit inference seeds and verify matched finalist inputs.**
+All 2,468 seals verify. Only K2's literals have an effective seed other
+than 73. Its IQ2 Hindi result changed from capped at 73 to exact at 74.
+Staged four K2 seed-75 and three Qwen4 sampling packets. The Qwen4
+native renderer and literal tokenizer reproduce the original 1,765 IDs.
+[Exact seed evidence](../reports/2026-12-16-matched-seed-audit-and-finalist-packets.md)
+
 **16 December. Qualify LiquidAI QAD Q2 against QAD Q4 and Q8.**
 QAD Q2 is 8.88 GiB and saves 3.77 GiB over QAD Q4. Twelve CPU
 vocabulary-only runs isolated one extra automatic BOS on Q4 and Q8.

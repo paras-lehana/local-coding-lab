@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify matched seed inputs on K2 and Qwen4.**
+K2 IQ2's Hindi literal changed from output cap to exact between
+publisher seeds 73 and 74. The four seed-75 packets wait for exact
+weight restore. The three Qwen4 cold packets all render to the
+same 1,765 prompt IDs at temperature 0.2. Keep the live queue
+first and grade the new sampling cohort separately. The standby
+observer renews the window only after verified closure with no dispatch.
+[Evidence and exact packets](../../../reports/2026-12-16-matched-seed-audit-and-finalist-packets.md)
+
 **16 December. Qualify the compact LiquidAI QAD alternative.**
 QAD Q2 saves 3.77 GiB over QAD Q4. Match one BOS in actual
 server tokens before the shared coding and changed-source tests.

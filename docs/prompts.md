@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Continue the plan and audit effective inference seeds.**
+[Matched controls and live queue](#16-december-2026--matched-inference-seeds)
+
 **16 December. Continue the live queue and qualify LiquidAI QAD Q2.**
 [Tokenizer checks, fit and quality plan](#16-december-2026--liquidai-qad-q2-tokenizer-and-fit)
 
@@ -10491,3 +10494,49 @@ runtime, then vary reasoning ceilings and occupied context.
 The official LiquidAI QAD Q2 file saves 3.77 GiB over QAD Q4. One
 automatic start token differs on the older files. The first matched
 coding run will verify the same prompt tokens before grading.
+
+## 16 December 2026 ? Matched inference seeds
+
+Continue the model plan autonomously and retain every checklist criterion.
+
+### A. Business summary
+
+K2 copied the exact Hindi path at seed 74 after failing to finish at 73.
+The next seed check uses the same input and sampler.
+
+### B. Technical summary
+
+Verified 296 ledger parts and 2,468 attempt seals. Replayed eight
+archived K2 requests. Prepared seven new requests. Native render and
+literal tokenization verified the three Qwen4 requests against the
+same 1,765-token archive.
+[Full evidence](../reports/2026-12-16-matched-seed-audit-and-finalist-packets.md)
+
+### C. User pointer status
+
+| Request | Status |
+|---|---|
+| Check RAM before testing | No idle lab inference child or loaded Ollama model was found. |
+| Test all documented combinations | Verified two existing K2 seeds and staged the third. Qwen4's three new requests are prepared for generation. |
+| Continue without prompting | Preserved the independent Qwen4, LFM3 and compact queue. |
+
+### D. Additional finding
+
+The default tokenizer CLI processed escaped text and returned 1,748
+tokens. Literal mode reproduced the archived 1,765 IDs.
+
+### E. Pending
+
+K2 seed 75 needs exact weight restore. Qwen4's three sampling runs
+and the changed-rule editor case need fresh admission.
+
+### F. Next decision
+
+Require exact server token IDs before grading. Score controlled seed
+runs separately from behavioral holdouts on existing answers.
+
+### G. Manager copy block
+
+The exact seed audit is published. K2's Hindi literal is sensitive to
+the two tested draws. The next Qwen4 prompts are calibrated and await
+the weighted run.

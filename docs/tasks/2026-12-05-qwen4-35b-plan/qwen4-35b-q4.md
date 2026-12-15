@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**16 December.** The three cold six-file requests at temperature
+0.2 differ from one another only by seed. The pinned renderer and
+literal tokenizer reproduced the original 1,765 IDs. Actual
+sampling and changed-source saved edits remain open.
+[Exact three-seed preflight](../../../reports/2026-12-16-matched-seed-audit-and-finalist-packets.md)
+
 **16 December. Stress close cache-key rankings.** A scalar comparison
 reproduced the six archived native calibration counts. For the new
 near-tie data, Q8 keys retained 63/64 F16 winners and Q4 retained 48/64.

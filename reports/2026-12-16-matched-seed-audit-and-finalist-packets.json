@@ -1,0 +1,383 @@
+{
+  "date_local": "2026-12-16",
+  "audit": {
+    "scope": "Canonical ledger snapshot. A recorded effective seed is a setting, not proof of a complete answer. Missing fields remain unknown.",
+    "ledger_index_sha256": "9ca3e689b679e3c13f6c4c2dcb1f876f71e0f96884d0f794532d5d15a2b8c667",
+    "ledger_data_sha256": "e53037357106710fed89751e939f5c56df092680f7d47dd63ab2142231b77ba1",
+    "parts_verified": 296,
+    "attempt_seals_verified": 2468,
+    "configurations": 1929,
+    "candidate_groups": 141,
+    "seed_counts": {
+      "requested": {
+        "missing": 426,
+        "73": 2038,
+        "74": 4
+      },
+      "effective": {
+        "missing": 488,
+        "73": 1976,
+        "74": 4
+      },
+      "effective_completed": {
+        "missing": 339,
+        "73": 1677,
+        "74": 2
+      }
+    },
+    "non_default_effective_rows": [
+      {
+        "id": "k2-mova-36b-q1-0.cpu2k-ws3p5-sampler-hi-publisher-74.r1",
+        "configuration_id": "k2-mova-36b-q1-0.cpu2k-ws3p5-sampler-hi-publisher-74",
+        "status": "reported",
+        "outcome": "output-limited",
+        "benchmark_id": "literal-ready-hindi-v1",
+        "integrity_sha256": "a19a4494a04685f071e99b8de1da663eb1ea04ec8afb4a0f22660bd68818c936",
+        "effective_seed": 74
+      },
+      {
+        "id": "k2-mova-36b-q1-0.cpu2k-ws3p5-sampler-hindi-publisher-74.r1",
+        "configuration_id": "k2-mova-36b-q1-0.cpu2k-ws3p5-sampler-hindi-publisher-74",
+        "status": "reported",
+        "outcome": "partial",
+        "benchmark_id": "literal-ready-hindi-v1",
+        "integrity_sha256": "55e71c2c3dbabd7f56c9d12465e1ce394ffdc7c7546dadfe773dc4ec18cb9cf4",
+        "effective_seed": 74
+      },
+      {
+        "id": "k2-mova-36b-iq2-xxs.cpu2k-ws3p5-sampler-hi-publisher-74.r1",
+        "configuration_id": "k2-mova-36b-iq2-xxs.cpu2k-ws3p5-sampler-hi-publisher-74",
+        "status": "reported",
+        "outcome": "completed",
+        "benchmark_id": "literal-ready-hindi-v1",
+        "integrity_sha256": "00ba61609ae188603d6126023d7e21f26f16771e202855107fe1d375b5214af4",
+        "effective_seed": 74
+      },
+      {
+        "id": "k2-mova-36b-iq2-xxs.cpu2k-ws3p5-sampler-hindi-publisher-74.r1",
+        "configuration_id": "k2-mova-36b-iq2-xxs.cpu2k-ws3p5-sampler-hindi-publisher-74",
+        "status": "reported",
+        "outcome": "completed",
+        "benchmark_id": "literal-ready-hindi-v1",
+        "integrity_sha256": "8b788892f1dc1e77ae7d1dbf720d98290899470940283f24296cf890a82b3eec",
+        "effective_seed": 74
+      }
+    ],
+    "archive_interval_seeded_metric_rows": 21
+  },
+  "preparation": {
+    "k2": {
+      "q1_0": {
+        "report": "reports/2026-12-11-k2-q1-publisher-sampling-closed.json",
+        "report_sha256": "ad5ad8fc8477bd506241ad3b27efbbd640a65d0c5b634700e10bec807c033f92",
+        "native_receipt_sha256": "9d2911d0a8c5087b1f9f1f1bb41083c37f802278118b53a219c2664e13ba777b",
+        "cases": [
+          {
+            "fixture": "hi",
+            "expected": "READY",
+            "runs": [
+              {
+                "seed": 73,
+                "finish": "length",
+                "exact_completed_literal": false,
+                "prompt_tokens": 17,
+                "completion_tokens": 192,
+                "request_sha256": "b264a78c01e31950564c0e2d368e03a605cd44a553d6faf11d5445aaf669cb4a",
+                "response_sha256": "f0c7cf5efa22189419f4891441563488ba8d3cea6aa511a0d5fafcc8f9205c11",
+                "stream_sha256": "e125e049762456899287502014507e0181497be8f3d14c465c66dfe9246e72d5"
+              },
+              {
+                "seed": 74,
+                "finish": "length",
+                "exact_completed_literal": false,
+                "prompt_tokens": 17,
+                "completion_tokens": 192,
+                "request_sha256": "30d25e6eafa66dab3b7b928e479dad1e3a7695681071558d98e8b063fce1b960",
+                "response_sha256": "c7aaaf3266227d87d7d31be89998608823a41a63f29c2f4c39e7dfe953e20c7b",
+                "stream_sha256": "b87978ee65ae3ce05ebf05434c3c6594615eda43cef0e0ba30763f28e760de52"
+              }
+            ],
+            "third_seed_packet": {
+              "filename": "k2-q1_0-hi-seed75.payload.json",
+              "sha256": "abad76147a81e8e0943d9ceff0dd620c4c46505529a5a29854001ee282293f24",
+              "bytes": 406
+            }
+          },
+          {
+            "fixture": "hindi",
+            "expected": "logs/आज.txt",
+            "runs": [
+              {
+                "seed": 73,
+                "finish": "length",
+                "exact_completed_literal": false,
+                "prompt_tokens": 34,
+                "completion_tokens": 192,
+                "request_sha256": "d45dfece2a7be511102ddaff3525b6f02c60abfb260fe6404bee75c880f15c0d",
+                "response_sha256": "e6d5289c0dc7dd63314e85b9fd78a81e640fc4da9fab4f8ea6db35f2f6d7e396",
+                "stream_sha256": "9baea2cdd4a87722c2fcb9b7fe6120093041c412efe67eb77243fe3855c61dcc"
+              },
+              {
+                "seed": 74,
+                "finish": "stop",
+                "exact_completed_literal": false,
+                "prompt_tokens": 34,
+                "completion_tokens": 6,
+                "request_sha256": "ed26b667f655d5ff73b089eed4ea0579177f262ebb5209719304a6f6f5b0b0e3",
+                "response_sha256": "e205276a5866c721a70a0a98a0a38b825ab042873a25ab73b1c767d97b0331cd",
+                "stream_sha256": "dea2b110134bb67899a0c549f86d0950613ead99f466d85fbc231b5bb4fb5b15"
+              }
+            ],
+            "third_seed_packet": {
+              "filename": "k2-q1_0-hindi-seed75.payload.json",
+              "sha256": "3f6e570e13eae7a9f03bdb639917bb80186770a77c39338f3a830b4d5b91fcf4",
+              "bytes": 579
+            }
+          }
+        ]
+      },
+      "iq2_xxs": {
+        "report": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
+        "report_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca",
+        "native_receipt_sha256": "cbe72640575ce5f3ec044c3c050db24d760d695b10931eaf800a0893351af433",
+        "cases": [
+          {
+            "fixture": "hi",
+            "expected": "READY",
+            "runs": [
+              {
+                "seed": 73,
+                "finish": "stop",
+                "exact_completed_literal": true,
+                "prompt_tokens": 17,
+                "completion_tokens": 131,
+                "request_sha256": "875e1a01fd0ec505f298cc4e2a4a13eb370338d33f8ceb208a36bbea86cb78af",
+                "response_sha256": "f3a93fbe4713a67644584a26f3255d53a285f8a6b3ba5a4b6d0018e360b675eb",
+                "stream_sha256": "b49cfafcbe94daca51817d88ddaddaf1ae523d72e3788e59edf8fd186775a277"
+              },
+              {
+                "seed": 74,
+                "finish": "stop",
+                "exact_completed_literal": true,
+                "prompt_tokens": 17,
+                "completion_tokens": 52,
+                "request_sha256": "7e23df38d783e9975d192a282cc1dda4fcaaee840fba5df2fdc62a030eab7e9e",
+                "response_sha256": "f7b3b9a6a5e562dfaffe355376056395ee364ccd9b05c87e22778cf1227cba8e",
+                "stream_sha256": "56430dbb5b864886b84aff99d62c6c1c5f641fa4aa9dcaca0eaab481f5275acc"
+              }
+            ],
+            "third_seed_packet": {
+              "filename": "k2-iq2_xxs-hi-seed75.payload.json",
+              "sha256": "871bdd7cbea4d28a573e2204f650de1af477d41df85042bb0cb29e1b6b69e942",
+              "bytes": 405
+            }
+          },
+          {
+            "fixture": "hindi",
+            "expected": "logs/आज.txt",
+            "runs": [
+              {
+                "seed": 73,
+                "finish": "length",
+                "exact_completed_literal": false,
+                "prompt_tokens": 34,
+                "completion_tokens": 192,
+                "request_sha256": "60f1af3304f4c6d4ee5b4e31c665510fd9e77d33cb75fc0080ce2211c4cf7527",
+                "response_sha256": "e9f2d7c61f36e735381826ab5b7e6b2edc8c08cb42c1c46a68665eeb45656214",
+                "stream_sha256": "01f1982d296f40d23a93ec8cdfc58fb01e041b2eff884059f52b1f7d333b3f5b"
+              },
+              {
+                "seed": 74,
+                "finish": "stop",
+                "exact_completed_literal": true,
+                "prompt_tokens": 34,
+                "completion_tokens": 62,
+                "request_sha256": "32f2dc37efa1753071c1e4e06e2c1c518ed6d26fbf6bd6884ceff06c1ee08421",
+                "response_sha256": "f411f689adacb5be43343954b8db9a4b8a4779c1bcbcb659760094dcf8f8bdbd",
+                "stream_sha256": "7e7c4ba10e049c134cc364eaa2a6965eae10b6c556727e83286a724b473c7940"
+              }
+            ],
+            "third_seed_packet": {
+              "filename": "k2-iq2_xxs-hindi-seed75.payload.json",
+              "sha256": "0eea9025a96ed43b83847c3115ab2d3ced2b8d601c43724eef0835c04c37e4f5",
+              "bytes": 578
+            }
+          }
+        ]
+      }
+    },
+    "qwen4": {
+      "source_request_sha256": "03ed74eccd3785e596ddb581adced90dfb635e158d7a3d04c9c0ad9e5f783142",
+      "source_temperature": 0,
+      "new_matched_temperature": 0.2,
+      "source_snapshot_files_verified": 6,
+      "existing_render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+      "existing_token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6",
+      "existing_input_tokens": 1765,
+      "original_reasoning_budget": 512,
+      "original_output_tokens": 1024,
+      "cases": [
+        {
+          "seed": 73,
+          "packet": {
+            "filename": "qwen4-cold-auto-seed73.payload.json",
+            "sha256": "c9102978fd93903937c6e9d2e70c4f5df828451484f195d4512a8f4bec1e838e",
+            "bytes": 8320
+          }
+        },
+        {
+          "seed": 74,
+          "packet": {
+            "filename": "qwen4-cold-auto-seed74.payload.json",
+            "sha256": "c5e9913e69cdc6074b73557dfcda069fe7873ae083e73a3eae9d7f651ff87efd",
+            "bytes": 8320
+          }
+        },
+        {
+          "seed": 75,
+          "packet": {
+            "filename": "qwen4-cold-auto-seed75.payload.json",
+            "sha256": "9fd0d2cc0451722ae00be13f41e1a58618898a61f9c53123fd18bea8a080b745",
+            "bytes": 8320
+          }
+        }
+      ]
+    },
+    "e_drive_free_bytes": 13910249472,
+    "k2_transfer_preflight": {
+      "q1_0": {
+        "artifact": {
+          "filename": "K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+          "bytes": 5758698688,
+          "url": "https://huggingface.co/NANI-Nithin/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a/K2-Horizon-MoVA-36B-A4B-Q1_0.gguf",
+          "revision": "345b2b44f6fa6c1de0afd7a4e32d2ffb3db3a08a",
+          "sha256": "2d952179ee86f720c449c7c7c1266d7e795e1cc2e76fd8071f26f111915f1025"
+        },
+        "original_weight_present": false,
+        "needed_additional_free_bytes_before_scratch": 5270222016
+      },
+      "iq2_xxs": {
+        "artifact": {
+          "bytes": 10640708064,
+          "filename": "K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "revision": "67c2e8af33a85a9cb168bbb10df0da5020b5c863",
+          "url": "https://huggingface.co/bartowski/K2-Horizon-MoVA-36B-A4B-GGUF/resolve/67c2e8af33a85a9cb168bbb10df0da5020b5c863/K2-Horizon-MoVA-36B-A4B-IQ2_XXS.gguf",
+          "sha256": "fbb995491ce8b999d644f53ec47cfee931e9e4f40f2e09c5f59af1223ee9e397"
+        },
+        "original_weight_present": false,
+        "needed_additional_free_bytes_before_scratch": 10152231392
+      }
+    },
+    "native_requests": 0,
+    "prepared_packets": 7
+  },
+  "native_render": {
+    "scope": "Pinned CPU render and zero-tensor tokenization, no inference.",
+    "renderer_sha256": "aa89265b83a55e97a6860cb261566d8b9c19bcf55740669a188bb2a46f0a4385",
+    "template_sha256": "32f281fe8dda4d01939d4e09d77804c507b5217f341525ec1b1e495638e9c64b",
+    "vocab_gguf_sha256": "f146ef94397c50c9a96827cbc5066c5847f0bd290ed27a5bd432f5f70a9241af",
+    "cpu_runtime_file_sha256": {
+      "ggml-cpu-x64.dll": "4fe46649484769843f1d740e7766d81d212c16c695398c40e24c117f3afcfa7c",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+      "llama-tokenize.exe": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+      "llama.dll": "1e0a094d41dd4a166622545f4f67d68b836e688de1338928831c988b914eec16",
+      "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+      "llama-common.dll": "412d2edcbe5dde351fcd2c29fc364e21f7c27afea8fedf216c0ae34ff4f5df72"
+    },
+    "rows": [
+      {
+        "seed": 73,
+        "render_bytes": 6614,
+        "render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "execution_status": "exited-zero",
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "peak_process_bytes": 2633728,
+        "receipt_sha256": "28eaf277e4218189f5b5301f34d37a979316a614b7996e87b872a383b5ea00fd",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "seed": 74,
+        "render_bytes": 6614,
+        "render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "execution_status": "exited-zero",
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "peak_process_bytes": 2609152,
+        "receipt_sha256": "cd94aa869b910bda119fd4955182c4d56b0de47678b9a289bde5fe1bac0eca4d",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "seed": 75,
+        "render_bytes": 6614,
+        "render_sha256": "df0cdaf6cca7df27b816f20f74f1c52673aadd78f621404d4563a5873ae0ce47",
+        "execution_status": "exited-zero",
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "peak_process_bytes": 2633728,
+        "receipt_sha256": "4fd87f619cbcb8db9fdb4af7291138aea3dc77279aae7454c4e6840c9e968362",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "tokenization": {
+      "execution_status": "exited-zero",
+      "owned_job_empty": true,
+      "owned_process_exited": true,
+      "peak_process_bytes": 124305408,
+      "receipt_sha256": "5b2876e0d967cfb1c10b87d0be92098e703559d30c9c5fdec2bfe6bba2bf7220",
+      "log_sha256": "5bab0f7ef4255a8752affa3b1a8ce3ab0748a96c207968bed4efbd7d8ac3125f",
+      "exact_ids": 1765,
+      "token_vector_sha256": "fe2b7ca481c3a11d9fe2f1af7cc8973ec202c9c55add310070d14111725334a6"
+    },
+    "weighted_native_requests": 0,
+    "escape_processing_negative_control": {
+      "default_cli_token_count": 1748,
+      "default_cli_token_vector_sha256": "d92e30e0fd8598c8ab20561f4841bb877b9a58d7095614e8d9c2c15af806dbb2",
+      "same_rendered_prompt_bytes": true,
+      "literal_escape_cli_token_count": 1765,
+      "receipt_sha256": "5eb46e3e3de5dc1d3174af62c4d7438fc15e74d8a2a31d9efb722056987efa1d",
+      "log_sha256": "551e595971db074b0f40f80490401d72d0f3d9dfb4c4b00fa2cafeceb14ce5b5",
+      "encoded_newline_occurrences_in_prompt": 60
+    }
+  },
+  "previous_checklist_evidence": {
+    "M20": {
+      "seed_and_held_out_text": "Matched short sampler seeds were exercised. The archived high/512 Python candidate failed the two targeted held-out input types. Broader repeated and held-out checks remain open.",
+      "prior_report": {
+        "evidence_reference": "reports/2026-12-11-k2-high512-heldout-and-compact-queue-closure.json",
+        "evidence_sha256": "6becc4f1a501558eeeb4da12c11d69b7a0059651b115e3fd26b14a10f8172446"
+      }
+    },
+    "M53": {
+      "seed_and_held_out_text": "Archived interval answer passed all 20 supplemental result and input-preservation cases. The four controlled coordinate transforms do not represent model sampling seeds. The three-seed inference and other held-out tasks remain open. Archived SQLite result-schema and data holdout sql_islands 5/5, sql_report 5/5. Three-seed inference and the remaining held-out checks are open. The archived pagination reply also passed 14/14 mixed-field cases, compiled strictly and exported parsePagination and Result. Archived inventory transaction results 18/18 sequential and 18/18 independently reset. Native sampling across three seeds remains open.",
+      "prior_report": {
+        "evidence_reference": "reports/2026-12-14-inventory-transaction-holdout-wasi.json",
+        "evidence_sha256": "7b8c59563651e132673a8f67f234563d4829744861f3dad8048f4b4e363c7186"
+      }
+    }
+  },
+  "native_generation_requests": 0,
+  "added_model_quality_grades": 0,
+  "completed_expanded_checklists": 0,
+  "serial_queue_followup": {
+    "predecessor_pid_verified_live": true,
+    "successor_pid_verified_live": true,
+    "successor_native_admission_started_at_check": false,
+    "predecessor_dispatches_at_check": 0,
+    "predecessor_marker_sha256": "d0ef8eca14ff96699a863f4073b33d7cc5c74b6b4d6cd3344039560f657ac445",
+    "successor_marker_sha256": "ad0aa073d0651b1a43939372e25d9e1b8c80fc2fd480cd7c8f56da8694eebcea",
+    "successor_source_sha256": "16a65afbfa6927edc595a55d70c5592eab3eff4c391937f767f2a43380a2f645",
+    "profiles": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ],
+    "selector_controls": 12,
+    "handoff_controls": 4,
+    "decision": "Wait for exact process closure and a natural terminal receipt with no dispatch before opening a fresh window."
+  }
+}
