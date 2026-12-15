@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**15 December · install the compact external draft without moving the base.**
+The 769 MiB file preserves the exact 15 MTP tensors and the three shared
+root tensors. The installed Prism library verified their full GGUF
+directory without allocating model tensors. The next step is a paired
+native load and same-base baseline, zero-attempt, one-token and three-token
+comparison. [Artifact and exact conditions](../../../reports/2026-12-15-bonsai-external-mtp-artifact.md)
+
 **14 December · verify the complete draft and the PTQ1_0 upgrade.** All
 15 complete draft tensor spans match across the three MTP files. The
 installed plain PTQ1_0 backbone and publisher ranges reproduced the

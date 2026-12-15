@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**15 December · stage Bonsai's separate MTP head inside the disk reserve.**
+The existing plain PTQ1_0 base and exact pinned draft ranges produced
+a 769 MiB external GGUF. The installed Prism parser verified all 18
+tensors. Run the external-head baseline and draft-depth comparisons in
+their next reviewed window, keeping the full inline condition open.
+The Qwen3 reasoning observer remains first in the live queue.
+[Artifact and matched run order](../../../reports/2026-12-15-bonsai-external-mtp-artifact.md)
+
 **15 December · recover storage without retiring a pending model.**
 Five exact CUDA DLL copies now share allocation. E: has 14.09 GiB
 free and keeps the 12.5 GiB reserve. Qwen4 Q6 is still 25.59 GiB short

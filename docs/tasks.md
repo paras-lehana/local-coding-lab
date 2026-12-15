@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**15 December · install the Bonsai external MTP artifact.**
+All 18 tensors matched their source ranges. The native header job verified
+offsets, types and sizes. The 769 MiB artifact preserved the base and the
+disk reserve. The paired load and exact coding comparison remain open.
+[Build and verification receipts](../reports/2026-12-15-bonsai-external-mtp-artifact.md)
+
 **15 December · recover 1,307.22 MiB from five idle DLL copies.**
 The two historical GPU runtime families kept their established DLL paths.
 The shared copies pass full SHA-256, ACL and metadata checks. E: now has

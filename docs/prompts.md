@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**15 December · stage the Bonsai draft inside the current disk allowance.**
+Assembled a separate external MTP file from the verified installed base
+and exact publisher ranges. Confirmed the artifact directory through the
+installed native parser and recorded the remaining paired decoding runs.
+[Exact storage and validation](../reports/2026-12-15-bonsai-external-mtp-artifact.md)
+
 **15 December · recover storage for later tests through identical libraries.**
 Checked five inactive DLL pairs by full hash and metadata, then verified
 that their existing filenames share the expected allocation. Updated

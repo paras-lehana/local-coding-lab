@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-15",
+  "scope": "derived external Bonsai 2.5 27B PTQ1_0 MTP, no inference",
+  "source_repo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "source_revision": "28a7093cc25bc151cc2b284c5570f12ce343fdcf",
+  "official_base": {
+    "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+    "bytes": 5993834848,
+    "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe"
+  },
+  "official_inline_mtp": {
+    "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf",
+    "bytes": 6232818944,
+    "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+  },
+  "original_verified_prefix_sha256": "c374bd489125aa619a31d7a745f37c4dc73d1e52dfb985baab87ffeda59070ec",
+  "prism_runtime_source_commit": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "prism_source_checksums": {
+    "server-context.cpp": "052a723472a0361787a38c5ae926e8ecb50495cae86c154feceb6bdcde7b1735",
+    "common.cpp": "c5e24ff95a0c7bdec5817ca8f1b86009d7baf98c860901e41b5e9ba4931a5339",
+    "speculative.cpp": "31c5472bcdb44f24281362ae82a6d82d7a7de556c5250862e543ab745ee3fbd5",
+    "llama-model-loader.cpp": "480d4ad418131ce4e979ae1b692b38ba086c36083f0f0c2d67209502dac3be1d",
+    "common/arg.cpp": "0e6b24588727a9e4ab3b39b712c1b84af426a643afb371d74cd8a9725152844c"
+  },
+  "external_draft_filename": "Ternary-Bonsai-2.5-27B-PTQ1_0-external-MTP-lab.gguf",
+  "artifact_bytes": 806300448,
+  "artifact_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+  "data_payload_bytes": 795240448,
+  "all_18_tensor_lfs_or_source_ranges_verified": true,
+  "draft_payload_sha256": "ba49a88fc1129bd625f8bc91770487ad9d604a8f6f5f7bf3e6c71171fef2fbb9",
+  "remote_ranges": 15,
+  "changed_metadata_only": {
+    "prism.hadamard.weight_names": {
+      "names_before": 401,
+      "names_after": [
+        "output.weight"
+      ]
+    }
+  },
+  "all_other_metadata_bytes_verified": 48,
+  "source_base_tensor_bytes": {
+    "output.weight": {
+      "base_offset": 11120992,
+      "bytes": 278118400,
+      "sha256": "854dae0e8030000a9078d0528756d53be037c76ab442d64dc325afb081195865"
+    },
+    "output_norm.weight": {
+      "base_offset": 289239392,
+      "bytes": 20480,
+      "sha256": "fc7e6c8a35808e1017268dedc8dfbdd4045cef12294c252e03cd8597fa9ae07f"
+    },
+    "token_embd.weight": {
+      "base_offset": 289259872,
+      "bytes": 278118400,
+      "sha256": "0335a0c3c3017a718ad3f720a58bb9eb12cc5a440bd5318813c17ccc92eee061"
+    }
+  },
+  "output_tensors": {
+    "output.weight": {
+      "offset": 11060000,
+      "bytes": 278118400,
+      "sha256": "854dae0e8030000a9078d0528756d53be037c76ab442d64dc325afb081195865",
+      "ggml_type": 143,
+      "shape": [
+        5120,
+        248320
+      ]
+    },
+    "output_norm.weight": {
+      "offset": 289178400,
+      "bytes": 20480,
+      "sha256": "fc7e6c8a35808e1017268dedc8dfbdd4045cef12294c252e03cd8597fa9ae07f",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    },
+    "token_embd.weight": {
+      "offset": 289198880,
+      "bytes": 278118400,
+      "sha256": "0335a0c3c3017a718ad3f720a58bb9eb12cc5a440bd5318813c17ccc92eee061",
+      "ggml_type": 143,
+      "shape": [
+        5120,
+        248320
+      ]
+    },
+    "blk.64.attn_k.weight": {
+      "offset": 567317280,
+      "bytes": 2949120,
+      "sha256": "cdd8b8082b2c2b2bc7e1557291823a4ee588605b2380a7c37fa115b5bb1b7235",
+      "ggml_type": 2,
+      "shape": [
+        5120,
+        1024
+      ]
+    },
+    "blk.64.attn_k_norm.weight": {
+      "offset": 570266400,
+      "bytes": 1024,
+      "sha256": "17ea71d79ea38c13bb2de8af590b188c389f5fea3433108144a4da1a97c572dc",
+      "ggml_type": 0,
+      "shape": [
+        256
+      ]
+    },
+    "blk.64.attn_norm.weight": {
+      "offset": 570267424,
+      "bytes": 20480,
+      "sha256": "c37183e116d660ddaea35559eba5a8d6a643ac76c7b079883d7f6c1e899bde0d",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    },
+    "blk.64.attn_output.weight": {
+      "offset": 570287904,
+      "bytes": 17694720,
+      "sha256": "c00d5f1ef7b5f07bee92c1989ccfb9baf1a03ac8ff46ed78a82f209ff6b32b00",
+      "ggml_type": 2,
+      "shape": [
+        6144,
+        5120
+      ]
+    },
+    "blk.64.attn_q.weight": {
+      "offset": 587982624,
+      "bytes": 35389440,
+      "sha256": "dbe8d867c3fb95fb590c9ea5272f0c4ef285d9339ebe5b935b9eb6ec9487bab1",
+      "ggml_type": 2,
+      "shape": [
+        5120,
+        12288
+      ]
+    },
+    "blk.64.attn_q_norm.weight": {
+      "offset": 623372064,
+      "bytes": 1024,
+      "sha256": "6314567d4193717ead2fb632d7f5deff70774faa23d1c6683510b0f9fb8ab36e",
+      "ggml_type": 0,
+      "shape": [
+        256
+      ]
+    },
+    "blk.64.attn_v.weight": {
+      "offset": 623373088,
+      "bytes": 2949120,
+      "sha256": "3c7dd97bfae6359f6e772bad00d4cdd1f311ff6c3045e4b818f89d9ff6c3fbac",
+      "ggml_type": 2,
+      "shape": [
+        5120,
+        1024
+      ]
+    },
+    "blk.64.ffn_down.weight": {
+      "offset": 626322208,
+      "bytes": 50135040,
+      "sha256": "b174ddee4b2a52a20a4ed2390bf3894f693360e80079cc3ab82e702592203c75",
+      "ggml_type": 2,
+      "shape": [
+        17408,
+        5120
+      ]
+    },
+    "blk.64.ffn_gate.weight": {
+      "offset": 676457248,
+      "bytes": 50135040,
+      "sha256": "524c80a883abdf6870608702fde73862a13eff0c18977fa687cb3bb0e13737a3",
+      "ggml_type": 2,
+      "shape": [
+        5120,
+        17408
+      ]
+    },
+    "blk.64.ffn_up.weight": {
+      "offset": 726592288,
+      "bytes": 50135040,
+      "sha256": "e300ccbdc706d4e46acc424306d354bff6bd66ac2f83f3e0b338aae9d99096dc",
+      "ggml_type": 2,
+      "shape": [
+        5120,
+        17408
+      ]
+    },
+    "blk.64.nextn.eh_proj.weight": {
+      "offset": 776727328,
+      "bytes": 29491200,
+      "sha256": "252eb14f385e15821021c921a274a5ac5e19a11ab1feb61ad48e07eb4be6e4ad",
+      "ggml_type": 2,
+      "shape": [
+        10240,
+        5120
+      ]
+    },
+    "blk.64.nextn.enorm.weight": {
+      "offset": 806218528,
+      "bytes": 20480,
+      "sha256": "7873cfc65509c27d69595b1468bf6839eb9c90961cc5adb6c8559c004c58664a",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    },
+    "blk.64.nextn.hnorm.weight": {
+      "offset": 806239008,
+      "bytes": 20480,
+      "sha256": "a81e908eee532aae2c88d736dbe36b343bb19ccc9d609483011605742f7dad06",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    },
+    "blk.64.nextn.shared_head_norm.weight": {
+      "offset": 806259488,
+      "bytes": 20480,
+      "sha256": "9015cccc09d03901b8abb5c54885404aa874d923c142f6c5d4a83ae721d212a4",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    },
+    "blk.64.post_attention_norm.weight": {
+      "offset": 806279968,
+      "bytes": 20480,
+      "sha256": "281e05fcc615febcc9f259911166630bb7a5518a033628451c4dd1ef9ea10d8b",
+      "ggml_type": 0,
+      "shape": [
+        5120
+      ]
+    }
+  },
+  "disk_space_before_bytes": 15124918272,
+  "disk_space_after_bytes": 14318067712,
+  "reserve_held_bytes": 13421772800,
+  "new_model_requests": 0,
+  "base_file_changed": false,
+  "native_metadata_only": {
+    "ggml_base_dll_sha256": "e059991f5c40c651f6f45a1914c5c89c4d15847d021f0dec6bb7b4a01ff68688",
+    "gguf_api_source_sha256": "e56714aab702e5ce62ee587a409643c08f7e93e8fbb77f48ef7cc85075f96fa4",
+    "artifact_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+    "native_data_offset": 11060000,
+    "native_tensors": {
+      "output.weight": {
+        "type": 143,
+        "absolute_offset": 11060000,
+        "bytes": 278118400
+      },
+      "output_norm.weight": {
+        "type": 0,
+        "absolute_offset": 289178400,
+        "bytes": 20480
+      },
+      "token_embd.weight": {
+        "type": 143,
+        "absolute_offset": 289198880,
+        "bytes": 278118400
+      },
+      "blk.64.attn_k.weight": {
+        "type": 2,
+        "absolute_offset": 567317280,
+        "bytes": 2949120
+      },
+      "blk.64.attn_k_norm.weight": {
+        "type": 0,
+        "absolute_offset": 570266400,
+        "bytes": 1024
+      },
+      "blk.64.attn_norm.weight": {
+        "type": 0,
+        "absolute_offset": 570267424,
+        "bytes": 20480
+      },
+      "blk.64.attn_output.weight": {
+        "type": 2,
+        "absolute_offset": 570287904,
+        "bytes": 17694720
+      },
+      "blk.64.attn_q.weight": {
+        "type": 2,
+        "absolute_offset": 587982624,
+        "bytes": 35389440
+      },
+      "blk.64.attn_q_norm.weight": {
+        "type": 0,
+        "absolute_offset": 623372064,
+        "bytes": 1024
+      },
+      "blk.64.attn_v.weight": {
+        "type": 2,
+        "absolute_offset": 623373088,
+        "bytes": 2949120
+      },
+      "blk.64.ffn_down.weight": {
+        "type": 2,
+        "absolute_offset": 626322208,
+        "bytes": 50135040
+      },
+      "blk.64.ffn_gate.weight": {
+        "type": 2,
+        "absolute_offset": 676457248,
+        "bytes": 50135040
+      },
+      "blk.64.ffn_up.weight": {
+        "type": 2,
+        "absolute_offset": 726592288,
+        "bytes": 50135040
+      },
+      "blk.64.nextn.eh_proj.weight": {
+        "type": 2,
+        "absolute_offset": 776727328,
+        "bytes": 29491200
+      },
+      "blk.64.nextn.enorm.weight": {
+        "type": 0,
+        "absolute_offset": 806218528,
+        "bytes": 20480
+      },
+      "blk.64.nextn.hnorm.weight": {
+        "type": 0,
+        "absolute_offset": 806239008,
+        "bytes": 20480
+      },
+      "blk.64.nextn.shared_head_norm.weight": {
+        "type": 0,
+        "absolute_offset": 806259488,
+        "bytes": 20480
+      },
+      "blk.64.post_attention_norm.weight": {
+        "type": 0,
+        "absolute_offset": 806279968,
+        "bytes": 20480
+      }
+    },
+    "no_tensor_context_requested": true,
+    "new_model_requests": 0,
+    "job": {
+      "job_sha256": "5340e66ba1edc7df9908888e5354e93da32463161c2b94bbd447da9e7fa59794",
+      "native_output_sha256": "37085243e250a8372f0b675d09dfbf532b6d061624da4b00c3f30efbcda6e48d",
+      "peak_commit_bytes": 45056000,
+      "wall_seconds": 0.32054410001728684,
+      "owned_job_empty": true
+    }
+  }
+}
