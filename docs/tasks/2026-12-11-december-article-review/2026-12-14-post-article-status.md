@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Complete the third occupied-context rung.** The ledger has
+2,487 attempts across 1,946 settings. At 12,249 input tokens, the compact
+Qwen3 Q8 process stayed near 1.60 GiB resident. Cold and repeat took
+911.03 and 37.88 seconds. The changed-rule case passed its fact check and
+all three source cases had four of six citations. Qwen4 retains its measured
+lead for instruction-heavy editing. The new weighted observer is live.
+[12K result and handoff](../../../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 **16 December. Measure the second occupied-context rung.** The ledger has
 2,483 attempts across 1,942 settings. At 8,201 input tokens, Qwen3 Q8 used
 about the same process memory as at 4,118. The cold request took 375.33

@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**16 December. Seal all four Qwen3 Q8 occupied-12K requests.**
+The ledger has **2,487 sealed attempts across 1,946 configurations**.
+The cold, repeat and changed-rule answers had all seven facts and four
+of six citations. The source omission returned `UNKNOWN`. All 2,483
+prior seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-occupied-12k-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-occupied-12k-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-occupied-12k-canonical-adoption.json)
+· [Native results](../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 **16 December. Add the five focused 8K edit and omission requests.**
 The ledger holds **2,483 sealed attempts across 1,942 configurations**.
 The two omission requests and the primed changed-rule request have grades.

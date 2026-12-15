@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Complete the 12,249-token context rung.** The cold
+request took 911.03 seconds. The exact repeat reused 12,248 tokens and
+finished in 37.88 seconds. The changed-rule turn restored 6,028 tokens
+and used the new rule. Each source answer had 7/7 facts and 4/6 citations.
+The omission reply was exact. The 952 MiB CPU KV allocation stayed fixed.
+[12K timings and grades](../../../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 **16 December. Complete the 8,201-token occupied-context cases.** The cold,
 repeated and primed edit answers finished with 7/7 facts and 4/6 citations.
 The repeat reused 8,200 tokens. The first edit reached its deadline with

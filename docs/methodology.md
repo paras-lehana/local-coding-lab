@@ -37,6 +37,14 @@ absence of attempted successor work before re-registering an expired
 successor in a fresh scope.
 [Measured Qwen and LFM3 handoff](../reports/2026-12-13-qwen-lfm3-late-handoff-recovery.json)
 
+An observer can reach its natural deadline immediately after resume from
+a long owned Job. When the observer exits before the liveness check,
+verify the owned Job closure, unchanged Windows event inventory, exact
+predecessor terminal receipt, and the successor's hash-bound handoff.
+Confirm the successor has the original pending order and is collecting
+fresh admission samples before treating the queue transfer as complete.
+[Verified 12K release and observer transfer](../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 ## Freeze inputs before asking the model
 
 **Matched read-only editor benchmark.** Generate the pinned four-attachment

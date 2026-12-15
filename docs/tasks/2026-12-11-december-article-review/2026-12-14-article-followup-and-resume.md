@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Close the 12K rung and verify the next intake window.**
+Qwen3 Q8 held 12,249 actual input tokens in the 16K CPU slot. The cold,
+repeat and edited turns had all seven facts and four of six citations.
+The omission check passed. The original weighted observer expired at
+release, and its standby verified the empty terminal record and resumed
+sampling all six pending profiles. Follow the successor in
+`2026-12-16-after-8k-weighted-standby` for the next actual weighted run.
+[12K results and verified queue transfer](../../../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 **16 December. Complete the 8K rung across the original and focused scopes.**
 The old cold request took 375.33 seconds and its exact repeat took
 26.05 seconds. One wrong citation and one omission brought citation

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Complete the 12K context rung and continue weighted intake.**
+[12K grades and successor handoff](#16-december-2026--qwen3-q8-12k-occupied-context)
+
 **16 December. Continue the occupied-context and next-model queue.**
 [8K results and changed-rule control](#16-december-2026--qwen3-q8-8k-occupied-context)
 
@@ -10748,3 +10751,51 @@ requires a terminal receipt and zero prior dispatches. [Standby evidence](../rep
 The 8K repeat was about fourteen times faster than the cold request.
 The focused retry returned the changed rule and each complete source
 answer missed two required citations. The weighted observer has priority.
+
+## 16 December 2026 — Qwen3 Q8 12K occupied context
+
+Continue the model-checklist campaign. Check the live weighted queue and
+use the already eligible CPU profile for the remaining occupied-context rung.
+
+### A. Business summary
+
+The 12K comparison completed every case. The repeat took 38 seconds and the
+cold request took more than 15 minutes. All seven facts were correct, with
+four of six required citations in each source answer.
+
+### B. Technical summary
+
+The same CPU q8_0 slot processed 12,249 tokens in the longer reviewed Job.
+The repeat reused 12,248 tokens and the edit reused 6,028. The 952 MiB cache
+allocation stayed fixed. All four native streams and 2,483 older seals
+were verified. [Native report](../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Check memory safely | The existing admission and stop floors were used. Owned processes closed after inference. |
+| Finish the planned 12K combinations | Cold, repeat, changed-middle and omitted-source cases completed and were graded. |
+| Move to the next model | The verified successor received all six pending weighted profiles in their original order. |
+
+### D. Additional finding
+
+The longer Job ended after the original observer's deadline. The wrapper
+reported the prior process had already exited. Independent terminal receipts
+proved natural expiry with zero dispatches and a successful standby handoff.
+
+### E. Pending
+
+The Qwen4, LFM3 and compact Qwen3.5 configurations still await admission in
+the new live window. Other model checklist cases remain open.
+
+### F. Next decision
+
+Follow the verified successor's admission log and preserve the existing
+order and resource checks. Keep the 12K results as a CPU context diagnostic.
+
+### G. Manager copy block
+
+All four 12K tests finished. Cache reuse made an identical repeat fast, while
+the cold and changed-source turns still took minutes. The next weighted queue
+has already taken over.

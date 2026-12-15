@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete the 12K occupied context run and hand off.**
+Qwen3 Q8 finished all four requests at up to 12,249 actual tokens. The
+repeat reused 12,248 tokens and the edit reused 6,028. All source-backed
+answers gave seven exact facts and four of six citations. The reviewed
+CPU Job closed. The previous weighted observer reached natural expiry
+after resume, and the verified successor began sampling all six profiles.
+[Native evidence and handoff](../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
+
 **16 December. Complete the Qwen3 Q8 occupied-8K comparison.** The cold
 request took 375.33 s. Its identical repeat reused 8,200 tokens and
 finished in 26.05 s with the same answer. Both answers had 7/7 facts
