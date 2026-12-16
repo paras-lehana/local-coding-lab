@@ -1,0 +1,264 @@
+{
+  "schema": "local-coding-lab/inkling32-frozen-sql-v1",
+  "profile": "inkling32-frozen-sql-4k",
+  "context_tokens": 4096,
+  "command": [
+    "llama-server.exe",
+    "--model",
+    "Inkling-2-Mini-8GB-32K.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-inkling-mini-compact32-cpu4k",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning-effort",
+    "minimal",
+    "--reasoning-budget",
+    "128"
+  ],
+  "artifact": {
+    "repo": "drofn/Inkling-2-Mini-8GB-GGUF",
+    "revision": "1101a9e52698296910262e191abde703e4f9e2ea",
+    "filename": "Inkling-2-Mini-8GB-32K.gguf",
+    "bytes": 7324162368,
+    "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+    "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/resolve/1101a9e52698296910262e191abde703e4f9e2ea/Inkling-2-Mini-8GB-32K.gguf",
+    "prefix_sha256": "fe581df9a46b7f55c7b40e25cf23d42f6dafd4e2d1fbeb362a650616d6381100",
+    "range_bytes": 4096
+  },
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "case": {
+    "task": "sql_islands",
+    "status": "complete",
+    "finish_reason": "stop",
+    "request_sha256": "a83c445c4b27d8166067807c2ed884370c912d2571ea4be81c2c529d15cdf762",
+    "response_sha256": "d8e9270f0998b76486ed5e1aafdac1513fd63a30d74747d2e15571f0f0765639",
+    "usage": {
+      "completion_tokens": 238,
+      "prompt_tokens": 137,
+      "total_tokens": 375,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 137,
+      "prompt_ms": 21001.751,
+      "prompt_per_token_ms": 153.29745255474452,
+      "prompt_per_second": 6.5232656077105196,
+      "predicted_n": 238,
+      "predicted_ms": 103966.424,
+      "predicted_per_token_ms": 438.6768945147679,
+      "predicted_per_second": 2.279582108162151
+    },
+    "wire": {
+      "wall_seconds": 125.01599999994505,
+      "finish_reason": "stop",
+      "first_event_seconds": 21.046999999904074,
+      "first_content_seconds": 80.31199999991804,
+      "error": null
+    },
+    "input_tokens": 137,
+    "worker_error": null,
+    "behavior_grade": null
+  },
+  "native_log_sha256": "f16b4108ca95f3be0ff23458b73798f1ebdecd98ba147e3e587fe5bd38800934",
+  "reasoning_budget_activated": true,
+  "cpu_kv_mib": [
+    128.0,
+    200.0
+  ],
+  "recurrent_mib": [
+    3.66
+  ],
+  "owned_job_sha256": "360add1fb371acd467766fce109645d1f8d1c055b8f8de78fd45142ab30c67b5",
+  "native_result_sha256": "32472f51c6c2f97ae58a17b6a14ce0c54930e622e713db4b9b95810ff80bab39",
+  "portable_comparison_report_sha256": "3f063598629b4e10f88be88ee93fccb533ba621fef80ba4ea6aa55738d188cce",
+  "same_render_as_portable": true,
+  "native_render": {
+    "template_sha256": "43948e52f41e7609351fe700ba818342a03ebf1f0c5d82a26f5dda403bffc119",
+    "tokens": 137
+  },
+  "case_deadline_seconds": 780,
+  "event_history_unchanged": true,
+  "complete_terminal_verified": true,
+  "grading": {
+    "status": "graded",
+    "sqlite_version": "3.42.0",
+    "receipt": {
+      "status": "exited",
+      "exit_code": 0,
+      "wall_seconds": 3.98499999998603,
+      "packet_sha256": "d3055e8522440412ce642bed27f94a7a5772681149eedc9f1638acb14ae4de2e",
+      "stdout_sha256": "e6e4c9deca912b5e8a28824fcb88d76b4258e18165294a75705fbed8c2258178",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runtime_pins_sha256": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+      "fuel": 3900000000,
+      "ram_min_bytes": 8566267904,
+      "peak_working_set_bytes": 309207040
+    },
+    "source_sha256": "4c6d21a02d7b4644e7be8860d49dfc8935f3e44ded0bfa351a46ed88eef23281",
+    "raw_sql_only": true,
+    "compact_grade": {
+      "passed": 0,
+      "total": 20,
+      "checks": [
+        {
+          "label": "database fixture 0",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -15, 76), ('b', 77, 93), ('c', -11, 96), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 59, 82), ('a', 72, 87), ('a', 100, 110), ('b', -15, 13), ('b', -3, 76), ('b', 1, 3), ('b', 20, 58), ('b', 77, 93), ('c', -11, 95), ('c"
+        },
+        {
+          "label": "database fixture 1",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -8, 110), ('b', 1, 3), ('b', 9, 66), ('b', 72, 82), ('c', -17, 47), ('x', 1000000000000, 1000000000010)], got [('a', -8, 42), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 52, 88), ('a', 100, 110), ('b', 1, 3), ('b', 9, 66), ('b', 35, 57), ('b', 72, 82), ('c', -17, 47), ('c', 7,"
+        },
+        {
+          "label": "database fixture 2",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -3, 110), ('b', 1, 3), ('b', 12, 99), ('c', 1, 51), ('x', 1000000000000, 1000000000010)], got [('a', -3, 45), ('a', 0, 100), ('a', 2, 21), ('a', 10, 20), ('a', 30, 40), ('a', 100, 110), ('b', 1, 3), ('b', 12, 57), ('b', 39, 99), ('b', 49, 99), ('c', 1, 51), ('c', 26, 45), ('x', 10000"
+        },
+        {
+          "label": "database fixture 3",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', 1, 3), ('b', 13, 87), ('c', -15, 74), ('x', 1000000000000, 1000000000010)], got [('a', 0, 77), ('a', 0, 100), ('a', 4, 71), ('a', 10, 20), ('a', 27, 97), ('a', 30, 40), ('a', 65, 79), ('a', 85, 90), ('a', 100, 110), ('b', 1, 3), ('b', 13, 50), ('b', 30, 73), ('b', 40, "
+        },
+        {
+          "label": "database fixture 4",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -9, 99), ('c', 23, 65), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 8, 46), ('a', 10, 40), ('a', 30, 50), ('a', 100, 110), ('b', -9, 88), ('b', -9, 99), ('b', 1, 3), ('b', 7, 98), ('b', 60, 91), ('c', 23, 65), ('c', 30, 41), ('x', 1000000000000, 100"
+        },
+        {
+          "label": "database fixture 5",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -20, 110), ('b', 0, 97), ('c', -17, 98), ('x', 1000000000000, 1000000000010)], got [('a', -20, 91), ('a', -6, 27), ('a', -3, 59), ('a', 0, 100), ('a', 6, 79), ('a', 10, 20), ('a', 17, 20), ('a', 30, 40), ('a', 49, 92), ('a', 100, 110), ('b', 0, 97), ('c', -17, 87), ('c', -14, 95), ('"
+        },
+        {
+          "label": "database fixture 6",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -20, -2), ('a', 0, 110), ('b', 1, 3), ('b', 36, 82), ('c', 61, 81), ('x', 1000000000000, 1000000000010)], got [('a', -20, -2), ('a', 0, 100), ('a', 10, 20), ('a', 14, 42), ('a', 30, 40), ('a', 73, 91), ('a', 100, 110), ('b', 1, 3), ('b', 36, 69), ('b', 64, 82), ('c', 61, 81), ('x', 1"
+        },
+        {
+          "label": "database fixture 7",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -14, 30), ('c', -14, 96), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 17, 33), ('a', 30, 40), ('a', 51, 89), ('a', 53, 54), ('a', 100, 110), ('b', -14, 8), ('b', -1, 30), ('b', 1, 3), ('c', -14, 96), ('c', -8, 26), ('c', -5, 8), ('c',"
+        },
+        {
+          "label": "database fixture 8",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -10, -3), ('a', 0, 110), ('b', -9, 95), ('c', -9, 95), ('x', 1000000000000, 1000000000010)], got [('a', -10, -3), ('a', 0, 100), ('a', 4, 70), ('a', 10, 20), ('a', 27, 28), ('a', 29, 62), ('a', 38, 42), ('a', 54, 83), ('a', 100, 110), ('b', -9, 42), ('b', -7, 64), ('b', 1, 3), ('b', "
+        },
+        {
+          "label": "database fixture 9",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -6, -4), ('a', 0, 110), ('b', -3, 70), ('c', -20, 98), ('x', 1000000000000, 1000000000010)], got [('a', -6, -4), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 72, 81), ('a', 100, 110), ('b', -3, 3), ('b', 1, 2), ('b', 1, 70), ('b', 6, 66), ('b', 15, 23), ('c', -20, 23), ('c', -1"
+        },
+        {
+          "label": "database fixture 10",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -15, 90), ('c', -16, 78), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 36, 58), ('a', 39, 84), ('a', 100, 110), ('b', -15, 54), ('b', -11, 11), ('b', 1, 3), ('b', 16, 85), ('b', 78, 90), ('c', -16, 34), ('c', 13, 38), ('"
+        },
+        {
+          "label": "database fixture 11",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -9, 110), ('b', 1, 3), ('b', 21, 36), ('b', 37, 45), ('c', -17, 79), ('x', 1000000000000, 1000000000010)], got [('a', -9, 48), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 100, 110), ('b', 1, 3), ('b', 21, 36), ('b', 37, 45), ('c', -17, 79), ('c', -10, 38), ('c', 0, 59), ('c', "
+        },
+        {
+          "label": "database fixture 12",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -18, 110), ('b', 1, 3), ('b', 14, 64), ('c', 31, 82), ('x', 1000000000000, 1000000000010)], got [('a', -18, 97), ('a', -11, 45), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 34, 36), ('a', 53, 84), ('a', 84, 97), ('a', 100, 110), ('b', 1, 3), ('b', 14, 64), ('c', 31, 82), ('x',"
+        },
+        {
+          "label": "database fixture 13",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -4, 88), ('c', -5, 93), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 42, 94), ('a', 62, 73), ('a', 100, 110), ('b', -4, 87), ('b', 1, 3), ('b', 17, 67), ('b', 25, 88), ('c', -5, 24), ('c', -2, 91), ('c', 26, 93), ('c', 8"
+        },
+        {
+          "label": "database fixture 14",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -19, 110), ('b', -17, -10), ('b', 1, 3), ('b', 6, 91), ('x', 1000000000000, 1000000000010)], got [('a', -19, 63), ('a', -5, 56), ('a', 0, 50), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 58, 69), ('a', 100, 110), ('b', -17, -10), ('b', 1, 3), ('b', 6, 89), ('b', 25, 83), ('b',"
+        },
+        {
+          "label": "database fixture 15",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -19, 110), ('b', 1, 3), ('b', 8, 24), ('b', 36, 82), ('c', -16, 89), ('x', 1000000000000, 1000000000010)], got [('a', -19, 46), ('a', 0, 100), ('a', 10, 20), ('a', 23, 39), ('a', 30, 40), ('a', 42, 87), ('a', 100, 110), ('b', 1, 3), ('b', 8, 19), ('b', 13, 24), ('b', 36, 52), ('b', 5"
+        },
+        {
+          "label": "database fixture 16",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -20, 33), ('b', 38, 62), ('c', -15, 16), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 17, 18), ('a', 24, 43), ('a', 30, 40), ('a', 100, 110), ('b', -20, 32), ('b', 1, 3), ('b', 13, 33), ('b', 38, 56), ('b', 40, 41), ('b', 46, 62), ('c'"
+        },
+        {
+          "label": "database fixture 17",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -1, 110), ('b', -6, 97), ('c', -13, 92), ('x', 1000000000000, 1000000000010)], got [('a', -1, 100), ('a', 10, 29), ('a', 30, 40), ('a', 100, 110), ('b', -6, 97), ('b', 1, 3), ('c', -13, -3), ('c', -5, 92), ('c', 6, 22), ('c', 33, 83), ('c', 48, 64), ('x', 1000000000000, 1000000000010"
+        },
+        {
+          "label": "database fixture 18",
+          "passed": false,
+          "error": "AssertionError: expected [('a', -5, 110), ('b', 1, 93), ('c', -5, 85), ('x', 1000000000000, 1000000000010)], got [('a', -5, 64), ('a', 0, 100), ('a', 10, 20), ('a', 30, 40), ('a', 42, 60), ('a', 100, 110), ('b', 1, 41), ('b', 5, 12), ('b', 7, 71), ('b', 38, 93), ('b', 56, 70), ('c', -5, 21), ('c', 14, 85), ('c', 31"
+        },
+        {
+          "label": "database fixture 19",
+          "passed": false,
+          "error": "AssertionError: expected [('a', 0, 110), ('b', -18, 97), ('c', -15, 92), ('x', 1000000000000, 1000000000010)], got [('a', 0, 100), ('a', 10, 20), ('a', 13, 32), ('a', 30, 40), ('a', 100, 110), ('b', -18, -8), ('b', -18, 52), ('b', 1, 3), ('b', 14, 86), ('b', 36, 64), ('b', 53, 97), ('c', -15, 80), ('c', -5, 45), ('"
+        }
+      ]
+    },
+    "control_scores": {
+      "portable": 0,
+      "positive": 20,
+      "negative": 0
+    }
+  },
+  "output_allowance": 2048,
+  "stream_sha256": "84a67c959d801a74c35e2e2506c37a55df6ce62a3bad138905e8eb380b62a857",
+  "visible_sha256": "4c6d21a02d7b4644e7be8860d49dfc8935f3e44ded0bfa351a46ed88eef23281"
+}

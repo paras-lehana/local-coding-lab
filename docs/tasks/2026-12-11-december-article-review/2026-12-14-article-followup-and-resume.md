@@ -1775,6 +1775,17 @@ The successor checks Qwen4 16K, Inkling 4K SQL and then the separately
 reviewed Inkling 2K SQL condition with a 1,024-token output allowance.
 [Verified full ladder](../../../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md)
 
+**17 December 01:11 IST.** The compact Inkling 4K case verified the same
+137 rendered tokens as the portable SQL trial. It returned complete
+source in 125.02 s and passed 0/20. The engine logged activation and
+exhaustion of its 128-token reasoning budget. The next owner prioritizes
+Qwen4 16K at 10 GiB RAM and 12 GiB available commit. Its second arm
+compares compact Inkling 4K with only the reasoning budget raised to
+512 at 5.625 GiB RAM and 12 GiB commit. The compact 2K 128-token case
+has its own 1,024-token output limit at 5.125 GiB RAM and 10 GiB
+commit. Treat the 2K case as a lower-resource test.
+[Paired compact SQL result](../../../reports/2026-12-17-inkling32-compact-frozen-sql.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

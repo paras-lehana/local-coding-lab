@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 01:11 IST. Seal compact Inkling's frozen SQLite comparison.**
+The compact pack finished in 125.02 s with complete SQL and passed 0/20.
+The isolated evaluator reproduced the portable pack's 0/20 and passed
+all 20 positive controls. The runtime exhausted its 128-token reasoning
+budget. The next serial decision keeps the Qwen4 changed-rule task first
+and checks the 4K compact 512-token reasoning arm and 2K fallback.
+[Inkling report](../reports/2026-12-17-inkling32-compact-frozen-sql.md) · [Configuration matrix](experiment-matrix.md)
+
 **17 December 00:58 IST. Close and grade the 30,724-token batch-16 ladder.**
 The cold answer took 991.50 s. The exact repeat used 30,720 cached
 tokens and returned the same answer in 15.09 s. The middle edit

@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+
+**17 December. Grade the compact Inkling SQL replay.**
+Both packs completed the exact 137-token prompt and passed 0/20
+behavior checks. Compact32 lowered wall time from 282.94 s to 125.02 s.
+The roster records the executable grade and keeps the other coding,
+editor and retained-context checks open.
+[Model checklist](../catalog/candidate-roster-50.json) · [Paired experiment](../reports/2026-12-17-inkling32-compact-frozen-sql.md)
+
 **17 December. Verify the four-case 30K context ladder.**
 The exact repeat returned byte-identical text while reusing 30,720
 tokens. The edited case returned the new region and its correct

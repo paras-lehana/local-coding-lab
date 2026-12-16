@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December Windows follow-up.** Compact32 answered the frozen raw SQL
+request in 125.02 s. Its larger portable IQ2_XXS counterpart took
+282.94 s under the same 4K context and native 128-token reasoning cap.
+Both scored 0/20. Compact32's row-number grouping splits overlapping
+intervals. The matched 512-token budget comparison follows.
+[Compact32 and portable SQL](../../../reports/2026-12-17-inkling32-compact-frozen-sql.md)
+
 **16 December · verify the compact pack's native literals.** At the
 same 2K CPU settings, the 32K compact file returned exact English and
 Hindi literals in 19.42 and 63.80 s. The older portable pack took 33.05
@@ -189,7 +196,8 @@ Qualify Mini IQ4_NL at 8K with low/high reasoning controls and a separate bare g
 | Small resident fit | Rejected by artifact size estimate, not an attempted OOM |
 | Small SSD-backed usability | Unverified; not tried |
 | Mini repository tools and Hindi | Six exact links read at 4K with no visible final before the deadline. Exact Hindi literal passed at 2K. |
-| Mini executable coding and vision | Pending |
+| Mini executable coding | Original TTL/LRU 4/34. Portable and Compact32 SQLite both 0/20. |
+| Mini vision | Pending |
 | Native image generation | Not applicable; these releases generate text |
 
 The recorded CPU profile has a qualification score for short requests. A complete linked-instruction answer and deployment recommendation remain open.

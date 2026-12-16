@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 01:11 IST | Complete the compact Inkling coding trial and continue the instruction-heavy queue | [Paired SQL result](../reports/2026-12-17-inkling32-compact-frozen-sql.md) · [Configuration matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Compact Inkling returned a readable SQL answer in about two minutes. Both Inkling packs failed all twenty interval-merging checks.
+- The next trial checks whether raising the reasoning budget changes SQL correctness. Qwen4 remains the first priority when its memory requirement is met.
+```
+
 | 2026-12-17 00:58 IST | Finish the batch-16 30K context ladder, verify exact outputs and advance the model queue | [Ladder report](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md) · [Configuration matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+
+**17 December. Seal the matched compact Inkling SQL trial.**
+The ledger has **2,733 attempts across 2,170 configurations**.
+Compact32 completed the same cold 137-token SQLite prompt in 125.02 s
+and scored 0/20. All 2,732 earlier seals were preserved.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-compact-frozen-sql-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-compact-frozen-sql-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-compact-frozen-sql-adoption.json)
+
 **17 December. Seal the complete 30,724-token same-slot ladder.**
 The ledger has **2,732 attempts across 2,169 configurations**.
 Cold, exact repeat and middle edit each scored 7/7 facts and 3/6
