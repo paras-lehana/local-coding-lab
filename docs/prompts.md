@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 20:09 IST | Finish the Q4 screenshot and omission contrast, verify the Q4 and Q8 inventory cohorts, and advance to the Bonsai plain-stream control | [Three vision quants](../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) ? [Inventory sampling comparison](../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-native.md) |
+
 | 2026-12-16 19:54 IST | Compare Q6 stock to the QAD response envelope and continue the Q4 screenshot and omission control | [Q6 and QAD matched code output](../reports/2026-12-16-lfm3-qad-four-source-schema.md) ? [Qwen3 native workflow adoption](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue-adoption.json) |
 
 | 2026-12-16 19:47 IST | Measure one-call source recovery, check both changed-rule phases and continue the stock Q6 comparison | [Native Qwen3 cue results](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md) |

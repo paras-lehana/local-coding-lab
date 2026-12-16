@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Seal the Q4 visual and Q4 inventory controls.** The ledger
+has **2,682 snapshots across 2,135 configurations**. Two Qwen3.5 Q4
+vision cases and five Qwen3 Q4 inventory requests add seven native
+attempts. The exact seed-75 repeat remains a second attempt on the same
+configuration. Both adoptions preserve all prior attempt seals.
+[Q4 visual adoption](../reports/2026-12-16-qwen35-q4-4k-typed-severity-adoption.json)
+? [Q4 inventory adoption](../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-adoption.json)
+? [Current table pages](../reports/2026-12-16-experiment-tables-qwen3-q4-inventory-matched-seeds-v1/index.md)
+
 **16 December. Seal the single-read workflow and matched Q6 schema run.**
 The ledger has **2,675 snapshots across 2,129 configurations**. The
 Qwen3 workflow contains four native requests and no saved code. The Q6

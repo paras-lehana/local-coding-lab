@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**16 December 20:09 IST. Close Q4 vision and inventory, then queue Bonsai.**
+Qwen3.5 Q4 extracted 12/12 fields and supplied one invented warning when
+the image was omitted. Q6 and Q8 passed both conditions. The matched
+Qwen3 Q4 inventory cohort improved one carried-balance score to 9/18
+with a median of 3/18, tied with Q8. Its five requests retained the exact
+164-token input and equivalent sampler settings. Both native Jobs closed
+and released cooperative ownership. The original Bonsai plain-stream
+control now samples for 9.5 GiB available commit.
+[Vision across three quants](../reports/2026-12-16-qwen35-q4-4k-typed-severity.md)
+? [Matched inventory seeds](../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-native.md)
+
 **16 December 19:54 IST. Seal the Q6 comparator and advance to Q4 visual.**
 Stock LFM3 Q6 finished the same 499-token JSON source request in 138.45
 seconds and returned the same buggy Python string as QAD. It raised the

@@ -1,0 +1,34 @@
+# Qwen3.5 Q4 matches image extraction and fails image omission
+
+At 4K CPU context with the same projector and severity enum, Qwen3.5 0.8B
+Q4_K_M extracted **12/12** diagnostic fields from the screenshot. It also
+returned one invented warning when the request contained no image. Q6_K
+and Q8_0 both returned the exact empty list on that control. All three
+replies were valid JSON and preserved null for the redacted build commit.
+
+| Weight | Screenshot fields | No-image diagnostics | Image / omission wall time | Peak working set |
+|---|---:|---:|---:|---:|
+| Q4_K_M | 12/12 | **1 invented** | 19.21 s / 2.98 s | 0.933 GiB |
+| Q6_K | 12/12 | 0 | 20.50 s / 1.37 s | 1.032 GiB |
+| Q8_0 | 12/12 | 0 | 23.58 s / 2.75 s | 1.191 GiB |
+
+The request payloads matched except for the model aliases. All three
+models decoded **882 native media tokens in 56 batches** for the image.
+The no-image requests decoded zero media tokens. These are separate
+runs of one fixture, so the observed wall times do not establish a
+stable speed ranking. Q4's actual collector allowance was **75 seconds**
+in a **240-second** Job. The Q6 and Q8 collector allowance was 600 seconds.
+Every reply shown here completed within 75 seconds, preserving the useful
+comparison of response behavior. The Q4 model also used the same working
+set and Job commit caps as the Q8 pair.
+
+The extra path, line, column and warning in Q4's no-image response have
+no source in the request. A valid object and a perfect screenshot score
+therefore do not establish correct abstention when media is missing.
+The isolated Q4 Job closed empty, tracked Windows events matched, and
+the weighted queue resumed.
+
+[Exact Q4 capture](2026-12-16-qwen35-q4-4k-typed-severity-native.json)
+? [Source and native-media audit across Q4, Q6 and Q8](2026-12-16-qwen35-q4-4k-typed-severity-audit.json)
+? [Q8 and Q6 comparison](2026-12-16-qwen35-q8-4k-typed-severity.md)
+? [Canonical adoption](2026-12-16-qwen35-q4-4k-typed-severity-adoption.json)

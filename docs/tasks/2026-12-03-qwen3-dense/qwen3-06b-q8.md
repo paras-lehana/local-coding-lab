@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Match Q4 and Q8 on five inventory requests.** Q4's seed
+73 reached 9/18 carried cases. All other responses in both precision
+cohorts scored 3/18. Q8 still beat Q4 on the single frozen greedy reply
+at 6/10 versus 2/10. Every reply was fenced. The captured seed-75
+repeats were exact within each run.
+[Matched precision and sample-level results](../../../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-native.md)
+
 **16 December. The single-read cue fixes the first tool turn but no code
 changes follow.** Under the same 16K Q8 slot and one-tool catalog, a
 single opening instruction reduced the model's two conflicting calls to

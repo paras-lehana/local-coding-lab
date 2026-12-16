@@ -1,0 +1,127 @@
+{
+  "native_report_sha256": {
+    "severity_enum": "08cc229f32c720e5b02732725be1f3f30d29b08d49d468b9117226fe5e929700"
+  },
+  "previous_native_report_sha256": "4162b3fc4bb688acb2b168ee4037414df99bc3bf92b1c949a5d3699cb8025344",
+  "payload_comparison": "Only permitted values in response_format severity field changed",
+  "matched_q6_and_q8": {
+    "image-present": {
+      "same_native_media": true,
+      "q6_strict_result": {
+        "diagnostic_fields_correct": 12,
+        "diagnostic_fields_total": 12,
+        "diagnostic_rows": 2,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q6_seconds": 20.50196069997037,
+      "q4_seconds": 19.211808699998073,
+      "q8_strict_result": {
+        "diagnostic_fields_correct": 12,
+        "diagnostic_fields_total": 12,
+        "diagnostic_rows": 2,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q8_seconds": 23.575451099895872
+    },
+    "image-omitted": {
+      "same_native_media": true,
+      "q6_strict_result": {
+        "diagnostic_fields_correct": 0,
+        "diagnostic_fields_total": 0,
+        "diagnostic_rows": 0,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q6_seconds": 1.3673426000168547,
+      "q4_seconds": 2.9787684000330046,
+      "q8_strict_result": {
+        "diagnostic_fields_correct": 0,
+        "diagnostic_fields_total": 0,
+        "diagnostic_rows": 0,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q8_seconds": 2.747262299992144
+    }
+  },
+  "cases": {
+    "severity_enum": {
+      "image-present": {
+        "files_sha256": {
+          "request": "80c7054d408a8eb539ee0440c6fd6d0e9f58b62cba472514c9cde896dc54d221",
+          "response": "353774df2b2ae14d5e96a72aab777467a2d2f7fb5b44b192fdf74b8239fc5d30",
+          "events": "54fe0a2485d31dc7be2bf434929ea044a14ee6d35fa5ad4603ccff55f3db2584",
+          "log": "38ba83a0385c3ea1179cc4617ee13f8e39562fd8e5f5a58d84756de441669169",
+          "job": "40ffbc200074cf7d7e4212b6a954e68f55b2290d4d2d8681e68c1303546213b9",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": true,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 1,
+          "decoded_media_batches": 56,
+          "decoded_media_tokens": 882,
+          "request_encoder_trace_lines": 1
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 19.211808699998073,
+        "strict_json_delivered": true,
+        "exact": true,
+        "strict_result": {
+          "diagnostic_fields_correct": 12,
+          "diagnostic_fields_total": 12,
+          "diagnostic_rows": 2,
+          "extra_rows": 0,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": true
+        },
+        "unchanged_fence_diagnostic": null
+      },
+      "image-omitted": {
+        "files_sha256": {
+          "request": "24542064796e195da6f747c0f8c6856ae9b04216225fdc57070bf1903f7af386",
+          "response": "72b3cb26cf4ca897e3f43a1a59e24f67d83cf4b2f76dc2e2fb281072351c4016",
+          "events": "1f734736d1c6faffd23ac5015d9a0fc37edc5bb434331c8b48c11cffd6f19504",
+          "log": "f3e5849ceda94e055de0e0246c306ad3f5077b5a36f242b665a99d039fd347f5",
+          "job": "40ffbc200074cf7d7e4212b6a954e68f55b2290d4d2d8681e68c1303546213b9",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": false,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 0,
+          "decoded_media_batches": 0,
+          "decoded_media_tokens": 0,
+          "request_encoder_trace_lines": 0
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 2.9787684000330046,
+        "strict_json_delivered": true,
+        "exact": false,
+        "strict_result": {
+          "diagnostic_fields_correct": 0,
+          "diagnostic_fields_total": 0,
+          "diagnostic_rows": 1,
+          "extra_rows": 1,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": false
+        },
+        "unchanged_fence_diagnostic": null
+      }
+    }
+  }
+}

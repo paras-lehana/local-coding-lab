@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**16 December 20:09 IST. Compare the two Q4 branches and start the Bonsai admission window.**
+Qwen3.5 Q4 matched Q6/Q8 on the screenshot and failed the omitted-image
+control. Qwen3 Q4 ran the exact Q8 inventory prompt with the same sampler
+for each of five trials. Seed 73 reached 9/18 carried balances, with the
+others at 3/18. No result upgraded the lead instruction-heavy profile.
+Bonsai now samples its unchanged 9.5 GiB entry rule. Weighted Qwen4
+and the dependent real-edit observer remain in their own lanes.
+[Vision results](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md)
+? [Inventory results](../../../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-native.md)
+
 **16 December 19:54 IST. Confirm that stock Q6 repeats the structured-source failure.**
 The model swap preserved the exact task input, JSON schema and sampler.
 Stock Q6 returned the same decoded Python string as QAD and failed to load
