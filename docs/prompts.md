@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:11 IST | Preserve the full Bonsai closeout path and pin the remaining drafting and residency combination | [Bonsai model record](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Both plain Bonsai runs reached 512 matching tokens. At 3.5 GiB resident the boundary arrived 4m 7s earlier.
+- I verified the closeout exporter on the prior closed, graded run and prepared the next ledger entry.
+- The 3.5 GiB one-proposal arm is pinned with the same prompt, draft head and deadline. Its native run remains open.
+```
+
 | 2026-12-17 05:05 IST | Preserve the next model capability test behind the native editor queue | [Bolt audio plan and admission](model-research/2026-12-09/nemotron-bolt-e4b.md) |
 
 #### G. Manager Copy Block

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 05:11 IST. Pin the remaining Bonsai residency and drafting arm.**
+The 3.5 GiB plain run reached the same 512 visible tokens 246.64 seconds
+earlier than the 2.75 GiB control. The 3.5 GiB one-proposal arm now has
+verified static pins for the same request and original draft command.
+The closed-result exporter passed the prior native reply and grade
+self-check. The ledger adopter is staged for the next verified receipt.
+[Bonsai residency and drafting matrix](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **17 December 05:05 IST. Queue Bolt E4B audio after the editor.**
 The Bolt observer is live. It verified the three original audio
 request identities, their CPU command and unchanged Windows stopping

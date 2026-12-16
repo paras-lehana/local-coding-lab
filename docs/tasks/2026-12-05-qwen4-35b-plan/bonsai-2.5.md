@@ -1,5 +1,24 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Both variables on the same cache task.** The registered
+3.5 GiB one-proposal arm uses the original draft head, rendered request,
+F16 K/V, token allowance and deadline. Its launch will recheck the full
+draft digest. The runtime will require 6.2 GiB RAM at review, 6.0 GiB at
+native admission and 9.5 GiB commit at entry.
+
+| CPU working-set ceiling | Plain | One MTP proposal |
+|---|---|---|
+| 2.75 GiB | Completed and graded 34/34 | Completed and graded 34/34 with identical output |
+| 3.5 GiB | Active, matching the 2.75 GiB plain stream through 512 tokens | Registered with exact draft and launch settings |
+
+At 512 matching tokens the higher-residency plain arm reached the
+boundary in 1,324.14 s versus 1,570.78 s. The CPU attention arena stays
+at 256 MiB. The 3.5 GiB draft arm measures whether the benefit also
+holds with MTP and its extra weight file. Its registered plan SHA-256
+is `f2142e2d0c24563edd42c9f89d8c83af65c266d8ee243f2d642567303924afbc`.
+[Live higher-residency evidence](../../../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md) ·
+[Closed 2.75 GiB pair](../../../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md)
+
 **17 December. Close the full plain and one-proposal comparison.**
 Both extended replies completed at 788 tokens and matched byte for
 byte. The independently repeated frozen grade was 34/34. Plain took
