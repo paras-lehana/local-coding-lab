@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Test the citation vocabulary on the Lantern retry rule.**
+Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
+after constraining citations to paths from successful supplied reads.
+The primary still got 4/5 delays and recovery got 0/5. Both chose the
+wrong permitted file. The ledger now has 2,590 attempts and 2,044
+configurations.
+[Matched native comparison](../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
+
 **16 December. Restore validated per-model checklist evidence.**
 All 58 checkpoint checklists now pass the roster evidence audit after
 restoring 12 missing rows. The audit verified 122 report pins. All

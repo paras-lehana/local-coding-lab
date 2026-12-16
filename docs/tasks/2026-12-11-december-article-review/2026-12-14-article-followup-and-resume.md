@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Test the citation vocabulary on the Lantern retry rule.**
+Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
+after constraining citations to paths from successful supplied reads.
+The primary still got 4/5 delays and recovery got 0/5. Both chose the
+wrong permitted file. The ledger now has 2,590 attempts and 2,044
+configurations.
+[Matched native comparison](../../../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
+
 **16 December. Verify the Q4/Q4 launch gate and register its successor.**
 The first worker reached review after seven qualifying samples and
 measured 4.764 GiB available physical RAM at its launch check. It sent no

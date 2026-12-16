@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Test the citation vocabulary on the Lantern retry rule.**
+Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
+after constraining citations to paths from successful supplied reads.
+The primary still got 4/5 delays and recovery got 0/5. Both chose the
+wrong permitted file. The ledger now has 2,590 attempts and 2,044
+configurations.
+[Matched native comparison](../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
+
 **16 December. Repair compact roster coverage and retry Q4 keys and values.**
 The audit had 12 evidence pins with missing checklist rows. Restored those
 rows using their existing records and tied four more items to recent

@@ -11793,3 +11793,11 @@ checkpoint meets this fixture's citation requirements.
   its worker measured 4.764 GiB available RAM before load.
   [Checklist reconciliation](../reports/2026-12-16-compact-model-mixed-cache-and-source-checklists.json)
   [Exact launch receipt](../reports/2026-12-16-qwen35-q4-q4-cache-launch-admission.json)
+
+## 16 December 2026 — Restrict Lantern citations to successful reads
+
+- Keep the two typed source-and-arithmetic requests byte identical
+  outside the citation vocabulary. Exclude known failed paths but retain
+  every successful path as a candidate. Verify rendered tokens and grade
+  file attribution and delays separately.
+  [Matched results](../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
