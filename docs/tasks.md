@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 04:14 IST. Measure plain Bonsai page faults and register a residency control.**
+Ten passive samples recorded a median of 453,962 process page faults
+per second with zero system disk-backed page reads in eight samples.
+The 3.5 GiB follow-up binds the same prompt and command, raises the
+entry RAM accordingly, and preserves existing stop rules. The plain
+stream still matched the drafted reply at 512 tokens. A grader is
+waiting for closure and will reuse the source review only if the
+complete answer matches the previously reviewed bytes exactly.
+[Memory readings and closeout gates](../reports/2026-12-17-bonsai-plain-residency-and-page-faults.md)
+
 **17 December 04:05 IST. Preserve Qwen4's full context test and queue the smaller editor case.**
 The authored Qwen4 xhigh two-save history needs 11,797 tokens with its
 fixed reply allowance and margin. The full 16K profile stays registered.

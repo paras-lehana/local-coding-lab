@@ -1,0 +1,69 @@
+{
+  "schema": "local-coding-lab/bonsai-plain-residency-and-page-faults-v1",
+  "scope": "passive sampling during the owned 2.75 GiB plain Bonsai extended inference",
+  "run_request_sha256": "f546e2ebf291fd939320be5bb6d250e40594315c83f9b476a69d7e5afaacbfee",
+  "original_passive_window_sha256": "c9843b93aabaa7dc4cc64bd701fd9f5caaeba72f63b7e241c83364af20035e0f",
+  "grade_registration_sha256": "783fc2a2b04d93ce5ee76c52f71ac547b0b749b52730a9532e3409ad70e9262e",
+  "first_sample_ist": "2026-12-17T04:11:19.8613106+05:30",
+  "last_sample_ist": "2026-12-17T04:11:48.2678197+05:30",
+  "sample_count": 10,
+  "counters": {
+    "system_page_reads_per_sec": {
+      "minimum": 0,
+      "median": 0.0,
+      "maximum": 931,
+      "zero_samples": 8
+    },
+    "system_pages_input_per_sec": {
+      "minimum": 0,
+      "median": 0.0,
+      "maximum": 2889,
+      "zero_samples": 8
+    },
+    "owned_page_faults_per_sec": {
+      "minimum": 439404,
+      "median": 453962.0,
+      "maximum": 502829,
+      "zero_samples": 0
+    },
+    "owned_io_read_bytes_per_sec": {
+      "minimum": 0,
+      "median": 0.0,
+      "maximum": 0,
+      "zero_samples": 10
+    },
+    "working_set_bytes": {
+      "minimum": 2952491008,
+      "median": 2952687616.0,
+      "maximum": 2952814592,
+      "zero_samples": 0
+    },
+    "private_bytes": {
+      "minimum": 613326848,
+      "median": 613326848.0,
+      "maximum": 613326848,
+      "zero_samples": 0
+    },
+    "system_available_mib": {
+      "minimum": 4815,
+      "median": 4895.5,
+      "maximum": 5006,
+      "zero_samples": 0
+    },
+    "system_commit_available_bytes": {
+      "minimum": 11468718080,
+      "median": 11532013568.0,
+      "maximum": 11589890048,
+      "zero_samples": 0
+    },
+    "standby_bytes": {
+      "minimum": 4835594240,
+      "median": 4985540608.0,
+      "maximum": 5050327040,
+      "zero_samples": 0
+    }
+  },
+  "steady_state_disk_attribution_to_process": false,
+  "result_still_open": true,
+  "memory_settings_changed": false
+}

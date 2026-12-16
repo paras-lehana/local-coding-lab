@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:14 IST | Verify Bonsai paging behavior and prepare the exact-answer closeout | [Counters and follow-up](../reports/2026-12-17-bonsai-plain-residency-and-page-faults.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai's plain answer still matched the drafted run through 512 visible tokens. Drafting reached that point 8 minutes 31 seconds sooner.
+- Ten passive readings recorded a median of 453,962 page faults per second for Bonsai. System disk-backed page reads were zero in eight readings. The 3.5 GiB residency control is registered.
+- The closeout grader waits for the owned run to finish. It can grade automatically if the full output matches source we already reviewed. The next Strata and Qwen4 tasks remain queued.
+```
+
 | 2026-12-17 04:05 IST | Verify the Qwen4 context budget and advance the editor queue | [Budget, roster and handoff](../reports/2026-12-17-qwen4-reread-and-two-save-budget.md) |
 
 #### G. Manager Copy Block
