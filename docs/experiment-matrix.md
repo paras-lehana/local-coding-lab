@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the matched plain Bonsai coding prefix.**
+The ledger has **2,736 attempts across 2,173 configurations**. The
+1,200-second plain run reached 383 tokens. The visible bytes match
+the one-proposal arm through that boundary. Both arms lack a frozen
+behavior grade. All 2,735 earlier seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-plain-frozen-ttl-lru-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-bonsai-plain-frozen-ttl-lru-v1/manifest.json) · [Adoption](../reports/2026-12-17-bonsai-plain-frozen-ttl-lru-adoption.json)
+
 **17 December. Seal the larger compact Inkling reasoning budget.**
 The ledger has **2,735 attempts across 2,172 configurations**.
 The matched 4K setting changed only the reasoning budget, from 128

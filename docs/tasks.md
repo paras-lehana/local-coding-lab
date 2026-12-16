@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**17 December 01:58 IST. Open the exact Compact32 GGUF in Strata.**
+The staged 0.1.83 release passed its manifest checks. With CUDA
+masked, the native metadata path completed at a 4 GiB process cap
+and peaked at 3.928 GiB. Smaller caps failed fast. Inference still
+needs its own admission and result.
+[Native loader controls](../reports/2026-12-17-strata-233-inkling-compact32-metadata.md)
+
+**17 December 01:50 IST. Close the matched plain Bonsai coding arm.**
+The 1,200-second deadline ended its stream after 383 tokens. One
+proposal reached the same byte-identical prefix in 924.44 s versus
+1,199.02 s plain. The owned Job closed with unchanged monitored
+events. The new observer retains the Qwen4-first extended queue.
+[Matched Bonsai result](../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md) · [Configuration matrix](experiment-matrix.md)
+
 **17 December 01:43 IST. Register extended Bonsai and inspect Strata GGUF routes.**
 The fresh 1,536-token Bonsai control follows the matched plain run.
 The new Windows Job helper passed both smoke checks. Strata can

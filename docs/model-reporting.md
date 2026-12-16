@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**17 December. Record the Bonsai plain deadline and matched prefix.**
+Both streams used the same 164-token input and 512-token output
+allowance. The 383-token shared prefix gives a tracked speed comparison
+while the coding grade and extended completion checks remain open.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Matched Bonsai evidence](../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md)
+
 **17 December. Grade Compact32 with a larger reasoning budget.**
 The matched 4K case took 331.66 s and generated 683 tokens. Its new
 SQL again failed all 20 checks. Higher precision and the remaining

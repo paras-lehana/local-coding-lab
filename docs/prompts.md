@@ -1,5 +1,18 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 01:50 IST | Close Bonsai's matched coding comparison and advance the test queue | [Matched result](../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md) · [Configuration matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai produced identical text through 383 tokens. One draft proposal reached that point in 15 minutes 24 seconds, compared with 19 minutes 59 seconds with drafting off. Both coding answers remained incomplete.
+- The longer Bonsai test preserves the same task with room for a complete reply. Qwen4 keeps first priority when it fits.
+- The signed Strata engine opened the installed Compact32 Inkling file after the CPU metadata budget was raised to 4 GiB. The inference comparison is still open.
+- The current ledger covers 58 tested checkpoints, 2,736 attempts and 2,173 configurations. The expanded checklists remain open.
+```
+
 | 2026-12-17 01:28 IST | Grade the larger reasoning budget and advance to Qwen4 or matched Bonsai | [Inkling reasoning comparison](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md) · [Current ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 
 #### G. Manager Copy Block

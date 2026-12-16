@@ -3635,14 +3635,15 @@
         "actual_file_grounding": "Six exact source bodies, 8/9 facts and 7/8 citations. Bonsai requested all six advertised paths in its first turn, before it received the root. A root-only opener is staged.",
         "common_coding": "isolated TTL/LRU 34/34, source-format and supplemental NaN failures Supplemental clock and eviction cases: PTQ1_0 GPU30 5/5. The four compact CPU event layouts produced partial streams without a complete solution or behavior grade. Three reached the request deadline and the three-proposal arm stopped on commit.",
         "long_context": "997 actual tokens with all four f16 controls passed; CPU q8 replay interrupted",
-        "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending The bounded no-prefetch CPU loader qualified for one short reply with checkpoints disabled. The 32-token draft controls closed with no requests, leaving draft acceptance and paired performance open. The first GPU quarantine remains in effect.",
+        "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending The bounded no-prefetch CPU loader qualified for one short reply with checkpoints disabled. The four 32-token controls and the paired frozen CPU code prefix are measured. At the same 383-token boundary, one proposal took 924.44 s and plain took 1,199.02 s. The first GPU quarantine remains in effect.",
         "model_specific_usp": "The three-turn known-path tool workflow finished and preserved the full read inventory. The final cache path substituted U+0905 for the source U+0906. Fresh source discovery and recovery remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "initial evidence published; weights retained",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean and float capacity and correctly handled fractional expiry. It accepted NaN and retained the value afterward.",
         "matched_short_stream_speculation": "Plain, loaded-and-blocked, one-proposal and three-proposal CPU controls emitted identical 32-token prefixes. One accepted 15/15 with 104.32 s wall time. Three accepted 22/24 with 104.20 s wall time and a later first token. These are telemetry controls.",
-        "frozen_ttl_lru_one_proposal_cpu": "The 4K F16 CPU run reached its 512-token cap in 1,179.13 seconds. The stream accepted 250 of 261 proposed tokens and ended inside put with an open Markdown fence. No complete implementation or frozen behavior score. The paired plain and three-proposal coding cases remain open.",
+        "frozen_ttl_lru_one_proposal_cpu": "The 4K F16 CPU run reached its 512-token cap in 1,179.13 seconds. The stream accepted 250 of 261 proposed tokens and ended inside put with an open Markdown fence. No complete implementation or frozen behavior score. The paired plain case ended at the deadline after 383 tokens. Three-proposal and extended completion cases remain open.",
+        "frozen_ttl_lru_plain_cpu": "The plain 4K CPU reply hit the deadline after 383 streamed tokens. Its visible bytes matched the one-proposal prefix. No frozen behavior grade.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
@@ -3650,6 +3651,7 @@
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
       "checklist_evidence": {
         "frozen_ttl_lru_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json", "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"},
+        "frozen_ttl_lru_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-frozen-ttl-lru-native.json", "evidence_sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"},
         "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_response": {

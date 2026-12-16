@@ -1,0 +1,90 @@
+{
+  "schema": "local-coding-lab/strata-233-inkling-compact32-metadata-v1",
+  "release_feed_sequence": 158,
+  "staged_archive_sha256": "5329765f6c694defde52efd0084480e485a16265a2ab29dda41a75685becfa96",
+  "staged_manifest_sha256": "fd543c2748b828ab42e690bbb35f3c802f5d6ee8dd12ba84ba0654249340350c",
+  "staged_executable_sha256": "1a8a00e12439d5b96801262700dc4dc2c8fbb63473d5d02b3d1a4da4a3c9bb7c",
+  "verified_manifest_files": 11,
+  "extracted_bytes": 578472262,
+  "help_control": {
+    "exit_code": 0,
+    "receipt_sha256": "be341cfe89f2c79f14bad2e0dbb7340c91a7a48c9327f60fad134bcbf9a76139"
+  },
+  "source_git_blobs": {
+    "engine/src/inkling2/ink_main.cpp": "c4c7804436566b3162f94892bb5efec32795d462",
+    "engine/src/inkling2/ink_gguf_loader.h": "5982bfb15a0167edfe81a11b1efd4d5753eb524e"
+  },
+  "source_preflight_sha256": "17f874df4756e153403123971503e043fd53ad99505fdb826c97063d553df520",
+  "metadata_controls": [
+    {
+      "command_mode": "metadata with CUDA masked",
+      "exit_code": 3221226505,
+      "status": "exited",
+      "model_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+      "receipt_sha256": "4912e10d49251008775624caf310753e7aaeaaaa9f0e3862440e9560dc33a99e",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_requests": 0,
+      "hardware_event_guard_passed": true,
+      "process_limit_bytes": 402653184,
+      "job_limit_bytes": 536870912,
+      "peak_process_bytes": 313012224,
+      "log_bytes": 0,
+      "elapsed_seconds": 7.390999999945052,
+      "windows_exception_code": "0xC0000409"
+    },
+    {
+      "command_mode": "metadata with CUDA masked",
+      "exit_code": 3221226505,
+      "status": "exited",
+      "model_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+      "receipt_sha256": "d0bd29c2b4a5cb759ac0b25432031818cfa2502c42e265d8d34dda3b4804bfb5",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_requests": 0,
+      "hardware_event_guard_passed": true,
+      "process_limit_bytes": 805306368,
+      "job_limit_bytes": 1073741824,
+      "peak_process_bytes": 775782400,
+      "log_bytes": 0,
+      "elapsed_seconds": 9.188000000081956,
+      "windows_exception_code": "0xC0000409"
+    },
+    {
+      "command_mode": "metadata with CUDA masked",
+      "exit_code": 3221226505,
+      "status": "exited",
+      "model_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+      "receipt_sha256": "d3d38fb16fcd64ea330cc3d92e0e21273f60e650f7d00ea38f339ebe96dd3948",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "native_requests": 0,
+      "hardware_event_guard_passed": true,
+      "process_limit_bytes": 2147483648,
+      "job_limit_bytes": 2415919104,
+      "peak_process_bytes": 2048958464,
+      "log_bytes": 0,
+      "elapsed_seconds": 11.59299999999348,
+      "windows_exception_code": "0xC0000409"
+    },
+    {
+      "command_mode": "metadata with CUDA masked",
+      "exit_code": 0,
+      "status": "exited",
+      "model_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+      "receipt_sha256": "941ed7e5634dea4cde7680d711afb75273a36521cc839e680365cfde11cd6090",
+      "log_sha256": "be6dd21ded37837b1a17e0b47d0b3cc9fa6725adf4308fba9586e6d77b2c50bc",
+      "native_requests": 0,
+      "hardware_event_guard_passed": true,
+      "process_limit_bytes": 4294967296,
+      "job_limit_bytes": 4831838208,
+      "peak_process_bytes": 4217966592,
+      "log_bytes": 199,
+      "elapsed_seconds": 8.23499999998603,
+      "native_identification": "arch=inkling2_loop format=gguf build=GGUF-IQ1_S layers=24 visits=48 hidden=2304 vocab=200058 experts=128 eos=200006 drafter=none images=1 image_pad=200054 parallel=64 spec_opts=1 dspark_f32_widen=1"
+    }
+  ],
+  "native_requests": 0,
+  "verified_windows_application_error": {
+    "event": 1000,
+    "module": "ucrtbase.dll",
+    "status": "0xC0000409"
+  }
+}

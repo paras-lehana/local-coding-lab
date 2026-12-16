@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Compare the plain and one-proposal coding streams.**
+Plain reached 383 visible tokens before the 1,200-second deadline.
+The text matched the one-proposal prefix exactly. The same token
+boundary took 924.44 s with one proposal versus 1,199.02 s plain.
+The CPU coding grade remains open, with the 1,536-token case staged.
+[Matched coding comparison](../../../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md)
+
 **17 December. Run the one-proposal frozen TTL/LRU prompt on CPU.**
 The 4K F16 run delivered first text in 138.86 seconds. It accepted
 250/261 draft proposals and used all 512 output tokens in 1,179.13

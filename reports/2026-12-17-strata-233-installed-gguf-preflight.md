@@ -38,3 +38,7 @@ review the rendered tokens, effort and F16 cache before calling the
 result a matched comparison. The existing CPU grade is **0/20** at
 both 128 and 512 reasoning tokens. The new backend's score is open.
 [CPU reference](2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md)
+The signed package was subsequently staged in an isolated E:
+directory. The actual Compact32 metadata open succeeded with
+CUDA masked at a 4 GiB process cap and peaked at 3.928 GiB.
+[Native loader and memory controls](2026-12-17-strata-233-inkling-compact32-metadata.md)

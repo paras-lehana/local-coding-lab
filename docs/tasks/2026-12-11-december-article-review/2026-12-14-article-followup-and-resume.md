@@ -1844,6 +1844,21 @@ Stage the signed engine after the timed native scope, then verify an
 owned metadata open before requesting a completion.
 [Installed GGUF preflight](../../../reports/2026-12-17-strata-233-installed-gguf-preflight.md)
 
+**17 December 01:50 IST.** The plain Bonsai CPU arm hit its request
+deadline. Its 383 streamed tokens match the one-proposal arm byte
+for byte. The shared boundary took 1,199.02 s plain and 924.44 s
+with one proposal. Preserve both as incomplete coding observations.
+The next owner checks Qwen4 first and the extended Bonsai arm second.
+[Verified prefix and closed Job](../../../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md)
+
+**17 December 01:58 IST.** The signed Strata Compact32 metadata
+open succeeded with CUDA masked after raising the process Job cap
+to 4 GiB. The native peak was 3.928 GiB. The 384 MiB, 768 MiB and
+2 GiB runs failed fast, and the no-model help control passed.
+Keep this as model-open evidence. Plan inference separately with
+the measured host peak and the existing GPU event checks.
+[Native Strata loader controls](../../../reports/2026-12-17-strata-233-inkling-compact32-metadata.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
