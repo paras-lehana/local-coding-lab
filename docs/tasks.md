@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 13:20 IST. Close the LFM3 continuation and verify the next coding dispatch.**
+The original six-source rendering used 2,048 output tokens without visible
+text. The independent audit confirmed one length terminal and the matching
+usage event. The weighted Q4 coding extension ran after the two earlier
+weighted checks deferred before generation.
+[LFM3 result](../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December 13:12 IST. Close the fourth long context setting and advance to LFM3.**
 Sealed the exact Q4/Q8 finals and the twelve-answer path audit. The duplicate
 citation key leaves two fact and citation grades unset. LFM3 Q6's 2,048-token

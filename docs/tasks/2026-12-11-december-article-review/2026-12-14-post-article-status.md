@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December 13:20 IST. Seal the longer LFM3 cap.** The six-source replay used
+2,048 output tokens and returned zero visible text. Ledger coverage is
+2,616 attempts, 2,070 configurations and 58 checkpoints with native replies.
+The weighted Q4 and Q8 coding follow-ups remain a separate review.
+[Exact LFM3 result](../../../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December 13:12 IST. Complete the long four-setting cache comparison.**
 Two Q4/Q8 finals had duplicate citation keys. The edited reply got 7/7 facts
 and 3/6 exact paths. Q4/Q4 used 108 MiB and kept the same measured grades as

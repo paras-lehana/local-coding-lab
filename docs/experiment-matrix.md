@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal the LFM3 Q6 2,048-token file continuation.** The exact
+2,117-token input reached a verified length terminal without a visible
+reply. Its behavioral grade stays unset. The ledger has **2,616 attempts
+across 2,070 configurations**.
+[Evidence and token-limit audit](../reports/2026-12-16-lfm3-q6-final-output2048.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q6-final-output2048-v1/index.md)
+
 **16 December. Close the four-setting 18,421-token CPU cache comparison.**
 Q4-key/Q8-value cold and repeat produced duplicate JSON keys. Both retain
 strict format failure and unset fact and citation grades. The edited reply

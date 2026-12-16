@@ -12021,3 +12021,8 @@ six archived source returns as the earlier capped runs. It requests 2,048
 output tokens. Verify its terminal stream and score complete visible output.
 [Four cache results](../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
 · [LFM3 exact launch](../reports/2026-12-16-lfm3-q6-final-output2048-launch.json)
+
+The LFM3 stream subsequently ended at the output limit in 224.73 seconds.
+An independent replay verified 2,048 used output tokens and zero visible
+answer characters. The weighted queue picked up the next Q4 coding case.
+[Verified LFM3 stop](../reports/2026-12-16-lfm3-q6-final-output2048.md)

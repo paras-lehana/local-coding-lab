@@ -1,5 +1,10 @@
 # Local Coding Lab
 
+**16 December. Close LFM3's longer file replay.** The original 2,117 input
+tokens used the full 2,048-token output allowance without producing visible
+text. The ledger records 2,616 attempts and 2,070 configurations.
+[Verified token-limit result](reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December. Complete all four cache settings at 18,421 occupied tokens.**
 Q4/Q4 preserved the Q8/Q8 scores and saved 96 MiB of CPU KV. Q4/Q8 repeated
 a citation key twice, then returned seven facts and three exact paths on

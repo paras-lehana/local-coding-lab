@@ -3723,14 +3723,19 @@
         "source_instruction_schema_controls": "With all six reads successful, the added instruction alone reproduced 7/8 citations. The nullable schema alone retained 1/8 citations.",
         "q6_bounded_real_files": "The live Q6 chain returned six exact file bodies. Its final output limit left the 1,024-token reply without visible text.",
         "q6_verified_final_reasoning": "The 128-token cap ended hidden reasoning and shifted analysis into visible text. The overall cap still stopped the three tested continuations without a valid final.",
-        "q6_longer_answer_admission": "The 1,536-output observer saw two successive qualifying samples against five required and dispatched zero requests. The larger output is still unmeasured.",
+        "q6_longer_answer_admission": "The first 1,536-output observer saw two successive qualifying samples against five required and dispatched zero requests. Later windows completed the 1,536- and 2,048-output runs.",
         "override_tool_result_status_cue": "The matched QAD status cue raised unresolved null values from 1/7 to 4/7, with 0/7 null citations in both replies. The successful arm fell from 9/9 facts and 7/8 citations to 3/9 and 1/8. All four native streams reported the same grammar with explicit null alternatives in all fourteen relevant fields. Live retrieval and an accepted save remain open.",
         "q6_longer_final_answer": "The matched Q6 replay used 1,536 output tokens in 189.65 s on six verified archived tool returns. It reached the output limit with zero visible text. Grammar, facts, citations and actual editor checks remain open.",
+        "q6_final_2048_limit": "The same 2,117-token rendering with the six archived tool responses used all 2,048 output tokens in 224.73 s. A separate replay of 2,016 events confirmed the length terminal, usage and zero visible characters. There is no complete final-answer grade.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "q6_final_2048_limit": {
+          "evidence_reference": "reports/2026-12-16-lfm3-q6-final-output2048-limit-audit.json",
+          "evidence_sha256": "11db2141e169c2f0b96321533383704924ca1442cb115f38cd0e3bb672b10af8"
+        },
         "q6_longer_final_answer": {
           "evidence_reference": "reports/2026-12-16-lfm3-q6-final-output1536-native.json",
           "evidence_sha256": "274d6c399894f83edb6a2966c902269bb41cbc932d76c4a21cc750abdb21e5ac"

@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · close the 2,048-token Q6 final-turn replay.** The model
+used all 2,048 tokens in 224.73 seconds after the same six archived file
+returns. The stream contained 7,654 reasoning characters and zero visible
+answer characters. The `length` terminal and final usage were independently
+verified. Grade only a separately completed visible answer.
+[Measured outcome](../../../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December · start the matched 2,048-token Q6 file continuation.**
 The native render matches the earlier capped Q6 run at 2,117 input tokens
 and six archived file returns. The model loaded with 5.68 GiB available

@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:20 IST. Close LFM3's 2,048-token replay and resume the weighted code cases.**
+LFM3 reached its output limit in 224.73 seconds with zero visible text.
+The full stream, usage and Windows Job verified. The weighted Q8 control
+and Q6 extension deferred before their first requests. Its next Q4 extension
+delivered a capped coding stream. Review those exact results independently
+and close the remaining weighted arms before retrying the deferred Q6 case.
+[LFM3 outcome](../../../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December 13:12 IST. Close the last 18,421-token cache arm and admit LFM3.**
 Q4/Q8 returned two strict JSON failures from repeated citation keys. The
 middle edit returned 7/7 facts and 3/6 paths. All four cache settings now
