@@ -477,12 +477,29 @@ coding measurement with a different compact artifact from the
 5.4 GB pack mentioned in the article.
 [Matched local grading](reports/2026-12-17-inkling32-compact-frozen-sql.md)
 
+On the six-file task, Compact32 Inkling completed at 32 reasoning
+tokens with 7/9 facts and 6/8 citations. Doubling the reply allowance
+while keeping the 128-token reasoning setting still left a partial
+answer. The run that passed 34/34 cache checks used a separate coding
+fixture. This puts a reasoning-budget check ahead of a longer context
+or a fine-tune for Inkling's file work.
+[File results](reports/2026-12-17-inkling32-linked-budget-output-controls.md) ·
+[Coding result](reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128.md)
+
+The local Bonsai plain and one-proposal MTP pair returned identical
+788-token code and independently passed all 34 frozen cache checks.
+One proposal reduced total time from 39m 15s to 26m 26s. The output
+format and both constructor defects persisted. This supports trying
+drafting for long outputs. The three packings still need the same
+grounding, tool recovery and saved-edit comparison.
+[Matched Bonsai comparison](reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md)
+
 The staged Strata CUDA engine also opened the exact Compact32 artifact
 in a CPU-only metadata trial, peaking at 3.928 GiB of working set.
 The signed engine then stopped on the host RAM guard. The patched
 engine borrowed 2.03 GiB of trunk data and reached the resident expert
 allocation before it exited. Neither completed the four-token smoke.
-A complete SQL answer still needs an admitted generation run.
+A Strata SQL result still needs an admitted generation run.
 [Strata loader](reports/2026-12-17-strata-233-inkling-compact32-metadata.md) ·
 [Exact-input registration](reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md) ·
 [Patched CUDA outcome](reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)

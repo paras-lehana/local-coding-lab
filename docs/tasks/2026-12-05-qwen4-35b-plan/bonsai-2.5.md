@@ -11,8 +11,8 @@ Boolean capacity in the supplemental source tests.
 **17 December. Measure memory behavior during the extended plain run.**
 The owned process stayed at 2.75 GiB resident with a median 453,962
 page faults/s. Eight of ten system samples showed zero disk-backed
-page reads. The full plain answer and isolated grade remain open. A
-3.5 GiB resident follow-up keeps the same prompt and runtime settings.
+page reads. A 3.5 GiB resident follow-up keeps the same prompt and
+runtime settings as the completed pair above.
 [Measured counters and residency control](../../../reports/2026-12-17-bonsai-plain-residency-and-page-faults.md)
 
 **17 December. Verify the extended decoding prefix.** At 128 tokens,

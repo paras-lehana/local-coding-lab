@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 04:36 IST. Advance the December article experiment queue.**
+Strata deferred its build after 105 samples peaked at 11.678 GiB
+available commit. The dependent GPU probe sent zero requests. Qwen4's
+8K Continue observer began a fresh window. The ranking now links the
+matched MTP and context controls and distinguishes the pending 16K
+second save from the smaller editor test.
+[Current ranks and experiment order](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) ·
+[Eleven article reviews](../articles.md#december-article-by-article-review)
+
 **17 December 04:29 IST. Close and grade the extended plain Bonsai run.**
 Plain and one-proposal MTP completed the same 788-token answer. Both
 isolated frozen evaluations passed 34/34. Plain took 39m 15s and MTP

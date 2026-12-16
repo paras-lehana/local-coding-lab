@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:36 IST | Revisit the December articles and advance the queued comparisons | [Article decisions and current ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4 Q4 leads for linked instructions and verified edits. The article index covers all eleven pieces and records which claims still need local measurements.
+- Strata's build window peaked at 11.678 GiB available commit against 12 GiB required. No build or GPU request started. Qwen4's live reread is taking fresh readings.
+- The full two-save Qwen4 test keeps its 16K slot. Bonsai's larger CPU residency replay follows the Qwen4 observer. Both pending runs retain their original workload and limits.
+```
+
 | 2026-12-17 04:29 IST | Finish the Bonsai comparison, grade its exact output and release the next admission checks | [Final comparison and handoff](../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md) |
 
 #### G. Manager Copy Block

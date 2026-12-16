@@ -1,5 +1,49 @@
 # December 16 article decisions and local model ranking
 
+## December 17 experiment order
+
+Strata's seven-minute build admission collected 105 samples. Available
+physical RAM ranged from 7.356 to 7.885 GiB and available commit ranged
+from 11.176 to 11.678 GiB. The 12 GiB commit floor held. Disk free space
+remained 15.517 GiB. The compiler stayed idle and the dependent GPU
+probe closed with zero requests. The 8K Qwen4 editor observer verified
+that handoff and began sampling. The allocation telemetry remains ready
+for the next eligible build window.
+
+| Step | Evidence required | What the result decides |
+|---|---|---|
+| 1. Strata expert allocation | Build the staged Windows SM86 telemetry source once the registered commit floor clears. On a clean build, run the exact four-token request and save the expert allocation counters. | Identify the failing allocation before changing placement. Keep the SSD expert path and same-GGUF coding comparison pending until a full smoke passes. |
+| 2. Qwen4 live Continue reread | Verify that the editor reads the changed rule, preserve the actual tool return and check the resulting behavior. The 8K retry and the full 16K two-save workflow each have their own fixture and allowance. | Establish whether the leading profile can refresh file content during a working session. The authored two-save history needs 11,797 tokens including reply reserve, which makes 16K the next full-workflow size to validate. [Exact budget and registrations](../../../reports/2026-12-17-qwen4-reread-and-two-save-budget.md) |
+| 3. Bonsai CPU residency | Replay the exact 164-token input with the 3.5 GiB working-set ceiling and compare first answer, fixed token boundaries, fault counters, and the original output. Keep the 2.75 GiB plain and MTP outputs as controls. | Measure whether additional physical residency helps the same workload before giving the bigger ceiling to other Bonsai tasks. [Registered comparison](../../../reports/2026-12-17-bonsai-plain-residency-and-page-faults.md) |
+| 4. Matched runtime and model comparisons | On the same Qwen4 weights, compare stock expert cache off/on, then Tandem on Windows at the matched cache budget. Run Flash-Next and its loop variant on the same file and coding workload at supported efforts. | Compare time to a correct saved edit, including cold turns and a middle edit. Match prompt, reply limit and deadline. Count an engine or model as scored only after generation and grading. [Article decisions](../../../articles.md#december-article-by-article-review) |
+
+The two highest-value settings for the editor are the context actually
+occupied across turns and the budget available for final output after
+reasoning. Start with Qwen4's measured high/512 profile for the six-file
+question. Test high versus xhigh on the saved-edit fixture before
+choosing a daily default. Keep the larger history tests at matched
+content size and measure cold, repeated and changed-source replies.
+Qwen's publisher lists `off`, `low`, `high` and `xhigh` for Qwen4.
+Verify which setting the installed template rendered for each editor
+request. A longer reasoning budget can reduce room for the final.
+[The publisher's thinking controls](https://huggingface.co/Qwen/Qwen4-35B-A3B#thinking-control)
+
+On the small 32K control the engine reserved 108 MiB for the CPU
+attention cache while reusable content changed with the prefix. The
+30,724-token cold and repeated requests took 991.50 and 15.09 seconds.
+The middle edit reused 15,248 tokens. That is a measurement of the
+small model and its cache policy. The larger Qwen4 and Flash-Next
+need the same occupied-context measurement.
+[Measured context ladder](../../../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md)
+
+For the Qwen4 128K CPU plan, Q8 K/V reserves 1,763 MiB and Q8 keys
+with Q4 values reserve 1,443 MiB including the index and recurrent
+state. Those dry-run figures exclude weights, compute workspace and
+saved checkpoints. Keep Q8 K/V as the baseline and grade long-file
+recall before choosing the smaller cache. A host short on commit can
+still defer the larger slot even when the KV estimate looks small.
+[Qwen4 cache precision matrix](../../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
 **17 December · close the extended Bonsai draft comparison.** Plain
 decoding and one-proposal MTP ended with identical 788-token answers
 and separately passed 34/34 cache checks. Drafting saved 12m 50s on
