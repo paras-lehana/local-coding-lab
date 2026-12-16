@@ -7,7 +7,7 @@
 | Work | Evidence in hand | Remaining decision or test |
 |---|---|---|
 | Article intake | All eleven supplied entries have a summary, a local assessment and a test decision in the [article index](../../../articles.md#december-article-by-article-review). The two 35B spellings refer to the same open release. | Keep corrections tied to their original claims and identify the actual artifact when a new title appears. |
-| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,697 snapshots and 2,135 configurations, including 15 new isolated constructor grades. The 2,048-token QAD implementation reached its output cap. Its unchanged code block passed 6/6 separately. | Finish the source, code, save and model-specific capability rows. A load, render or capacity stop earns no quality grade. [Configuration matrix](../../experiment-matrix.md) |
+| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,705 snapshots and 2,142 configurations, including 15 new isolated constructor grades and eight matched cache or omission requests. The 2,048-token QAD implementation reached its output cap. Its unchanged code block passed 6/6 separately. | Finish the source, code, save and model-specific capability rows. A load, render or capacity stop earns no quality grade. [Configuration matrix](../../experiment-matrix.md) |
 | Visual diagnostics | Bolt E4B decoded the image before a RAM stop. Qwen3.5 Q6 and Q8 copied 10/12 fields inside fenced arrays and omitted the requested top-level object. Their no-image controls invented diagnostics. | With schema and cue, Q6 and Q8 returned identical finals, passed omission and scored 10/12 fields. Q6 with the severity enum reached 12/12. [Exact enum control](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md) Bolt audio deferred at 6.838 GiB peak available against a 7 GiB entry floor. The Q4/Q6/Q8 severity arms all scored 12/12 with the image. Q4 invented one warning without an image, while both higher quants passed exact omission. [Three-quant vision comparison](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) [Audio admission](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json) [Bolt image decode](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md) · [Matched Qwen controls](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) |
 | Qwen4 editor | Real source reads, exact citations and an initial saved edit have local evidence. The held-out Canvas workspace and both revision grades are prepared. | Verify the changed rule in a fresh read, the second saved patch and the current behavior in the browser. Repeat in Copilot and compare Flash-Next with the same fixture and request budget. |
 | Context and KV | Four CPU cache formats completed at 4,129 and 18,421 actual tokens. Q4/Q4 preserved the Q8/Q8 long-fixture grades at 108 versus 204 MiB. Q8/Q4 reached 6/6 edited citations on the original wording and 2/6 with the explicit label instruction. | Retain the original wording for the larger-model control and verify citations after an actual file edit. [All long results](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md) · [Matched wording change](../../../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md) |
@@ -75,6 +75,15 @@ buggy file with its filename and failed exact Python module load. The
 source-only prompt cue made no difference. This leaves the measured
 Qwen4 instruction-heavy lead in place.
 [QAD schema and cue control](../../../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+
+The Q4 image-omission follow-up passed with the host's absence sentence
+and also with an empty-array grammar on the original prompt. Q6 and Q8
+had already passed the original omission. For text coding, LFM3 QAD's
+Q8 K/V preserved the F16 seed-74 scores at **9/10** frozen and **13/18**
+carried-stock. Qwen3 Q8 with F16 KV improved the frozen median to **6/10**
+while every carried-stock score remained **3/18**. All three new controls
+retain their own baseline and test scope.
+[Q4 omission pair](../../../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json) · [LFM3 cache comparison](../../../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md) · [Qwen3 cache comparison](../../../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md)
 
 ## What changes on the RTX 3080
 

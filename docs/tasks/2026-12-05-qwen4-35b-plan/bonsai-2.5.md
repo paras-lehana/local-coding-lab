@@ -270,6 +270,12 @@ Keep native stream comparison, packing precision and all editor save
 checks open.
 [Startup and follow-up evidence](../../../reports/2026-12-16-bonsai-one-proposal-startup.md)
 
+The plain 32-token stream later reached its requested length cap in
+116.53 s, with first text at 26.90 s. This is the measured comparator
+for the identical input with the external MTP head. The actual
+coding and failed-read recovery checks stay separate.
+[Plain native stream](../../../reports/2026-12-16-bonsai-plain-stream-native.json)
+
 The archived perfect frozen cache rejects Boolean and float capacities.
 It still accepts NaN and retains the value after a 1,000,000-tick change.
 [Matched constructor tests](../../../reports/2026-12-16-ttl-constructors-across-archive.md)

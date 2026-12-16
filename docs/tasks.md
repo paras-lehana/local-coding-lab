@@ -1,5 +1,31 @@
 # Task log — Local Coding Lab
 
+**16 December 21:13 IST. Recover the Bonsai reservation and measure the plain stream.**
+The failed handoffs sent zero requests. The corrected layout kept its
+reservation manifest and observer trace separate from the native plan
+and admission trace. The 35-token prompt produced all 32 requested
+tokens in 116.53 s. The same payload is now registered with one draft
+proposal. Existing weighted Qwen4 and LFM3 priorities and the 16K
+Qwen4 serial profile retain their original resource floors.
+[Recovery evidence](../reports/2026-12-16-bonsai-reservation-recovery.json) · [Plain stream](../reports/2026-12-16-bonsai-plain-stream-native.json)
+
+**16 December 21:08 IST. Grade the reverse KV control and both Q4 omission interventions.**
+LFM3 QAD preserved both inventory grades with Q8 KV and produced a
+longer answer. The Q4 absence sentence and the empty-array grammar each
+passed the exact no-image check. The ledger has 2,705 snapshots across
+2,142 configurations. Bonsai's planner collision occurred before
+generation. Resume the verified plain-stream request under the restored
+Qwen4 weighted order and separate reservation filename.
+[QAD result](../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md) · [Q4 result](../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json)
+
+**16 December 20:56 IST. Finish the F16 cache arm and move to LFM3.**
+Five Qwen3 F16-cache replies completed at 164 exact input tokens. The
+configured 2K cache allocated 224 MiB. The frozen median improved by four
+checks and the carried-stock grades stayed at 3/18. The F16 repeat of
+seed 75 matched bytes. Publish four new settings and try Q8 K/V against
+the known F16 seed-74 result for LFM3 QAD.
+[Cache comparison](../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md) · [Updated matrix](../docs/experiment-matrix.md)
+
 **16 December 20:31 IST. Check exact archived constructors and advance to Bolt.**
 All 13 unique sources and two authored controls completed in isolated
 guests. Only the Qwen4 Q4 high/512 candidate rejected both Boolean

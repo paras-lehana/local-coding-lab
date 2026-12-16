@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 21:08 IST | Continue the matched cache and omission comparisons and recover the next Bonsai launch | [LFM3 cache comparison](../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md) · [Q4 omission controls](../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json) · [Current scope](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+
+| 2026-12-16 20:56 IST | Measure KV precision on exact native requests and follow the next model | [Matched Qwen3 responses and allocation](../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md) · [Continuing plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+
 | 2026-12-16 20:31 IST | Check safely reclaimable memory, continue model comparisons, and advance to the next eligible condition | [Windows counters](../reports/2026-12-16-available-ram-standby-sample.json) · [Exact archived constructor comparison](../reports/2026-12-16-ttl-constructors-across-archive.md) · [Current cursor](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 
 | 2026-12-16 20:09 IST | Finish the Q4 screenshot and omission contrast, verify the Q4 and Q8 inventory cohorts, and advance to the Bonsai plain-stream control | [Three vision quants](../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) ? [Inventory sampling comparison](../reports/2026-12-16-qwen3-q4-inventory-matched-seeds-native.md) |

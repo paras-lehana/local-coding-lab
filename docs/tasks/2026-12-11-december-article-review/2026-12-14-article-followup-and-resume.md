@@ -1,5 +1,35 @@
 # December article follow-up and experiment cursor
 
+**16 December 21:13 IST. Capture Bonsai's plain-stream baseline.**
+The corrected reservation and admission trace allowed all 32 requested
+tokens to stream. First visible text took 26.90 s and the capped stream
+took 116.53 s. The one-proposal arm now observes for the same request,
+with the identical 9.5 GiB entry and 8 GiB runtime commit requirements.
+The proposal-blocked and three-proposal conditions follow the first
+accepted draft measurement.
+[Bonsai plain stream](../../../reports/2026-12-16-bonsai-plain-stream-native.json) · [Handoff recovery](../../../reports/2026-12-16-bonsai-reservation-recovery.json)
+
+**16 December 21:08 IST. Finish the QAD cache and Q4 omission pairs, then recover Bonsai's handoff.**
+LFM3 QAD kept 9/10 frozen and 13/18 carried-stock at seed 74 with
+Q8 and F16 K/V. Q8 used roughly 15.41 MiB versus 29 MiB of attention
+cache. Both Q4 omission requests returned the exact empty diagnostics
+array and null build commit. When Bonsai reached its original entry
+floor, its reservation plan conflicted with the weighted controller's
+filename convention. The controller and the dependent Qwen4 observer
+were restored under the same priority and memory settings. A separate
+reservation directory now carries the verified plan alongside the
+Bonsai run directory.
+[QAD cache results](../../../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md) · [Q4 native omission results](../../../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json)
+
+**16 December 20:56 IST. Grade the matched F16 cache and advance to LFM3.**
+Qwen3 Q8 weights and all five request inputs and sampler settings stayed
+fixed. F16 raised the frozen median from 2/10 to 6/10 and allocated
+224 MiB versus 119 MiB. Both cache precisions stayed at 3/18 on
+every carried-stock case. The paired Q4 omission scope closed before
+generation twice. LFM3 QAD now runs the reverse F16-to-Q8 comparison on
+its exact seed-74 request with the existing 128-token reasoning ceiling.
+[Matched Qwen3 grades](../../../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md) · [Q4 omission admissions](../../../reports/2026-12-16-qwen35-q4-omission-pair-admission.json)
+
 **16 December 20:39 IST. Close the second Bolt audio admission and compare the omission controls.**
 Bolt sent zero requests across 175 samples. Qwen3.5 Q4 now waits for
 the same 4K, 5.25 GiB RAM and 7.4 GiB commit entry profile. The first

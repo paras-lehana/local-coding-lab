@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Compare F16 and Q8 CPU KV on the same Q8 weight file.**
+Changing both cache formats increased the allocated 2K slot from 119 to
+224 MiB. The five-request median rose from 2/10 to 6/10 on frozen
+inventory behavior, while every carried-stock result stayed at 3/18.
+The F16 seed-75 repeat matched its first reply byte for byte.
+[Matched native evidence](../../../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md)
+
 **16 December. Match Q4 and Q8 on five inventory requests.** Q4's seed
 73 reached 9/18 carried cases. All other responses in both precision
 cohorts scored 3/18. Q8 still beat Q4 on the single frozen greedy reply

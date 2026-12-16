@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Compare QAD F16 and Q8 attention cache.** The same
+seed-74 inventory request scored 9/10 frozen and 13/18 carried-stock
+with either format. Q8 reduced the allocated attention arena from
+29.00 MiB to about 15.41 MiB and produced a longer reply. Both used the
+verified 128-token native thinking cap.
+[Matched native profile and grades](../../../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md)
+
 **16 December ? match the source envelope on stock Q6.** Q6 took 138.45 s
 at the same 499 source tokens and returned byte-identical decoded Python
 as QAD. The filename at the top caused a `NameError` before checks.

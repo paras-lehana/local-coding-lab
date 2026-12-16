@@ -13,6 +13,20 @@ the **5.25 GiB** reserve. Both sent zero requests. The prompt change still
 needs a response before its effect can be scored.
 [Admission evidence](2026-12-16-qwen35-q4-media-cue-admission-pair.json)
 
+The subsequent paired cue and empty-array schema scope deferred twice
+before generation. The second attempt passed the worker handoff and
+lost physical RAM headroom before review. The Qwen3 Q8 CPU 2K cache
+comparison then ran in the same slot with its established entry floors.
+[Paired scope admission](2026-12-16-qwen35-q4-omission-pair-admission.json) · [Next native comparison](2026-12-16-qwen3-q8-inventory-f16-kv-native.md)
+
+The next eligible pair returned the exact empty array and null build
+commit in both arms. Adding the host sentence used **131 input tokens**
+and finished in **1.158 s**. The empty-array schema kept the original
+**114 input tokens** and finished in **1.095 s**. The server decoded zero
+image tokens for each request. This is one observed improvement in
+the cue-only arm and an application-enforced shape in the schema arm.
+[Exact paired requests and grades](2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json)
+
 | Weight | Screenshot fields | No-image diagnostics | Image / omission wall time | Peak working set |
 |---|---:|---:|---:|---:|
 | Q4_K_M | 12/12 | **1 invented** | 19.21 s / 2.98 s | 0.933 GiB |

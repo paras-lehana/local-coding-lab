@@ -1,5 +1,12 @@
 # RAM, VRAM, quantization and context
 
+**16 December. Measure live Qwen3 cache allocation at 2K.** The same
+164-token request reserved **119 MiB** with Q8_0 K/V and **224 MiB** with
+F16 K/V. With the Q8_0 model weights fixed, the peak model working set
+was **0.780 GiB** and **0.882 GiB** respectively. F16 improved the frozen
+inventory median while every carried-stock verdict stayed at 3/18.
+[Matched generation and behavior](../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md)
+
 **16 December 20:19 IST.** Windows counted **3,337 MiB** of available
 physical memory on the 64 GiB host. **3.06 GiB** was reclaimable standby
 cache and **0.20 GiB** was free or zeroed. Available commit was **6.09 GiB**

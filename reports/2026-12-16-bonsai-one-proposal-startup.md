@@ -55,3 +55,12 @@ and **6.486 GiB** available RAM across 173 samples. It sent zero requests.
 Keep the plain, one-proposal, proposal-disabled and three-proposal
 comparison open under the same 9.5 GiB entry and 8 GiB stop.
 [Third admission receipt](2026-12-16-bonsai-plain-after-q4-inventory-admission.json)
+
+The plain run later reached all **32 generated tokens** in **116.53 s**
+with first visible text at **26.90 s**. Its finish reason was the
+requested length cap, and its owned Job closed with unchanged tracked
+Windows events. The telemetry run earns no coding grade. The initial
+reservation and execution filenames had conflicted before earlier
+requests could start. Separate files let the plain run complete and
+kept the original **9.5 GiB** entry and **8 GiB** runtime commit limits.
+[Plain native stream](2026-12-16-bonsai-plain-stream-native.json) · [Reservation recovery](2026-12-16-bonsai-reservation-recovery.json)

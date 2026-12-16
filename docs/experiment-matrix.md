@@ -1,5 +1,19 @@
 # Experiment coverage index
 
+**16 December. Seal the QAD Q8 cache and the Q4 omission pair.** The
+ledger has **2,705 snapshots across 2,142 configurations**. The three
+new native replies were judged against the exact original controls.
+The QAD cache swap kept 9/10 and 13/18 inventory scores. The Q4 host
+cue and empty-array schema each passed exact omission.
+[Current table pages](../reports/2026-12-16-experiment-tables-qwen35-q4-omission-prompt-and-schema-v1/index.md) · [QAD adoption](../reports/2026-12-16-lfm3-qad-inventory-q8-kv-adoption.json) · [Q4 adoption](../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-adoption.json)
+
+**16 December. Add the matched Qwen3 CPU F16 cache settings.** The
+ledger has **2,702 snapshots across 2,139 configurations**. Five native
+replies and four settings add the F16 counterpart to the same Q8
+weight, input and sampler cohort. The seed-75 repeat stays attached to
+its original F16 configuration. All 2,697 previous attempt seals match.
+[Current table pages](../reports/2026-12-16-experiment-tables-qwen3-q8-inventory-f16-kv-v1/index.md) · [Adoption receipt](../reports/2026-12-16-qwen3-q8-inventory-f16-kv-adoption.json)
+
 **16 December. Seal the archived cache constructor checks.** The ledger has
 **2,697 snapshots across 2,135 configurations**. The 15 additions are
 isolated grades of earlier replies and preserve all 2,682 prior seals.

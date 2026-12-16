@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · test the effect of KV precision on code quality.**
+With fixed Qwen3 Q8 weights, F16 KV increased the 2K cache from 119 to
+224 MiB and lifted the frozen inventory median from 2/10 to 6/10. The
+carried-stock cases stayed at 3/18. On LFM3 QAD the reverse cache swap
+preserved 9/10 and 13/18 while changing answer length. Storage precision
+and cache precision each need their own quality comparison.
+[Qwen3 matched seeds](reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md) · [LFM3 matched seed](reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md)
+
 **16 December · separate Bonsai weight size from Windows commit.**
 The third plain CPU admission peaked at **9.322 GiB** available commit,
 below the measured startup comparison's **9.5 GiB** requirement. It

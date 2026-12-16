@@ -1,0 +1,36 @@
+{
+  "scope": "Bonsai short-stream reservation and restart of the passive benchmark controllers",
+  "hardware_restart_detected_in_these_scopes": false,
+  "pre_native_windows": [
+    {
+      "issue": "required reservation plan filename was absent",
+      "native_requests": 0,
+      "archive_sha256": "10f27f7a9917f90f4eca52136122df65990cf6c05067280640499cb442d00dea",
+      "recovered_weighted_queue": true
+    },
+    {
+      "issue": "attempted write to the reservation manifest",
+      "native_requests": 0,
+      "archive_sha256": "5bdcacc31fd9d59571723bf42f37bae5b943cdc28ffef007a5f71b26a11594bf",
+      "recovered_weighted_queue": true
+    },
+    {
+      "issue": "observer and worker shared the sample filename",
+      "native_requests": 0,
+      "archive_sha256": "fd61497d75c40e2438753ad2b4affe9dc9c28735db3ee7eeed5cfd9b56f6d611",
+      "recovered_weighted_queue": true
+    }
+  ],
+  "weighted_profile_order": [
+    "qwen4",
+    "lfm3"
+  ],
+  "retained_original_floors": true,
+  "serial_ram_floor_gib": 10,
+  "serial_commit_floor_gib": 12,
+  "separate_manifest_and_telemetry_verified": true,
+  "weighted_recovery_sha256": "23b5700f6ca10aef56cb95b6711a6e2ca13cc34ba4bab6afa5e1835b4776f40f",
+  "rebound_plan_sha256": "9d2d1f29e59d7de639dbb08e3aa33ae65afa1ddb5640047e330308c1b572d2db",
+  "serial_rebound_plan_sha256": "94ac28b29d6c19b2d43d4eb7b0ed710145d6d83172706ea0a7682f4092c75c95",
+  "corrected_compact_plan_sha256": "676fd589695226d0c68c0737fd9f5f3faab2d4856c16b0ee8889a0fde63ca400"
+}

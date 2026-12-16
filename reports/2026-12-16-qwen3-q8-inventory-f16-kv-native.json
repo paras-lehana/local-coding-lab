@@ -1,0 +1,4157 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3-0.6B-Q8_0",
+  "context_tokens": 2048,
+  "native_requests": 5,
+  "case_limit_seconds": 55,
+  "whole_job_seconds": 315,
+  "command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\Qwen3-0.6B-Q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen3-0.6b-q8-cpu-subset2k-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "deepseek",
+    "--predict",
+    "64",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "scope": "same weights, CPU runtime, input and sampling. F16 instead of Q8_0 for K and V.",
+  "q8_reference_sha256": "0809b9268299f129b590c629f2a1917ced31600f9202a14e31efb74293cc8213",
+  "controller_sha256": "b01252c4ee9bae596ab7777e0b37192c04f419efea981dcaba9ca5313143fa15",
+  "native_job_sha256": "646df60d3bf9da6001f677948a77cf491d42eb2bdf50562f25d342c3f042d192",
+  "native_result_sha256": "e396d0ac3d9af8f32dd9834f53d95d812e8c35fe08c3c6f29479156cc02925f6",
+  "cooperative_restore_sha256": "4245622a05d7502078ffed40fe691df52db1bc86f0222abb449ec4279cd04cc9",
+  "plan_sha256": "22db8356c55b96128b8f4b950f49ea574be4bfddccb765d96cb7ccf155a30e30",
+  "native_cache_bytes": {
+    "f16": 234881024,
+    "q8_0": 124780544
+  },
+  "native_log_sha256": {
+    "f16": "18aa15b5d23016b1ac430096cc4c71aad0237dcf5b41aa354c85e3d51482e802",
+    "q8_0": "4248c11c679c488c3882e5989b107f37936c5a93c0eb17ef75964495a238d692"
+  },
+  "exact_controls": {
+    "answer_key": {
+      "status": "observed",
+      "scenarios": {
+        "rollback_then_retry": {
+          "sequential": {
+            "success_across_skus": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "mixed_sku_overbook": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "retry_at_exact_balance": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "empty_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "known_zero_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            }
+          },
+          "independent": {
+            "success_across_skus": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "mixed_sku_overbook": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "retry_at_exact_balance": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "empty_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "known_zero_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            }
+          }
+        },
+        "validation_precedence": {
+          "sequential": {
+            "boolean_beyond_unknown_zero": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "negative_beyond_overbook": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "integral_float_beyond_missing": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "unknown_zero_with_valid_item": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "valid_after_all_rejections": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "\u7c73": 0,
+                "b": 0
+              }
+            }
+          },
+          "independent": {
+            "boolean_beyond_unknown_zero": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "negative_beyond_overbook": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "integral_float_beyond_missing": {
+              "result": "value-error",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "unknown_zero_with_valid_item": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "valid_after_all_rejections": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "\u7c73": 0,
+                "b": 0
+              }
+            }
+          }
+        },
+        "exact_integer_stock": {
+          "sequential": {
+            "large_exact_debit": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "duplicate_overbook_after_large": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "retry_exact_remainders": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            },
+            "insufficient_after_exhaustion": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            }
+          },
+          "independent": {
+            "large_exact_debit": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "duplicate_overbook_after_large": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "retry_exact_remainders": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            },
+            "insufficient_after_exhaustion": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            }
+          }
+        },
+        "interleaved_duplicate_quantities": {
+          "sequential": {
+            "duplicates_and_zeros": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "unknown_repeated_zero": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "empty_again": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "retry_in_reverse_order": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0,
+                "c": 0
+              }
+            }
+          },
+          "independent": {
+            "duplicates_and_zeros": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "unknown_repeated_zero": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "empty_again": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "retry_in_reverse_order": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0,
+                "c": 0
+              }
+            }
+          }
+        }
+      },
+      "scores": {
+        "sequential": {
+          "joint_passes": 18,
+          "return_exact": 18,
+          "stock_exact": 18,
+          "rejected_stock_untouched": 8,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        },
+        "independent": {
+          "joint_passes": 18,
+          "return_exact": 18,
+          "stock_exact": 18,
+          "rejected_stock_untouched": 8,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        }
+      }
+    },
+    "mutate_first": {
+      "status": "observed",
+      "scenarios": {
+        "rollback_then_retry": {
+          "sequential": {
+            "success_across_skus": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "mixed_sku_overbook": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 3,
+                "b": 3
+              }
+            },
+            "retry_at_exact_balance": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 1,
+                "b": 0
+              }
+            },
+            "empty_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 1,
+                "b": 0
+              }
+            },
+            "known_zero_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 1,
+                "b": 0
+              }
+            }
+          },
+          "independent": {
+            "success_across_skus": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 5,
+                "b": 3
+              }
+            },
+            "mixed_sku_overbook": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 3,
+                "b": 3
+              }
+            },
+            "retry_at_exact_balance": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "empty_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            },
+            "known_zero_after_exhaustion": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0
+              }
+            }
+          }
+        },
+        "validation_precedence": {
+          "sequential": {
+            "boolean_beyond_unknown_zero": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 6,
+                "b": 2
+              }
+            },
+            "negative_beyond_overbook": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 5,
+                "b": 2
+              }
+            },
+            "integral_float_beyond_missing": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 5,
+                "b": 2
+              }
+            },
+            "unknown_zero_with_valid_item": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 3,
+                "b": 2
+              }
+            },
+            "valid_after_all_rejections": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "\u7c73": 3,
+                "b": 0
+              }
+            }
+          },
+          "independent": {
+            "boolean_beyond_unknown_zero": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 6,
+                "b": 2
+              }
+            },
+            "negative_beyond_overbook": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 6,
+                "b": 2
+              }
+            },
+            "integral_float_beyond_missing": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 7,
+                "b": 2
+              }
+            },
+            "unknown_zero_with_valid_item": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "\u7c73": 5,
+                "b": 2
+              }
+            },
+            "valid_after_all_rejections": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "\u7c73": 0,
+                "b": 0
+              }
+            }
+          }
+        },
+        "exact_integer_stock": {
+          "sequential": {
+            "large_exact_debit": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "duplicate_overbook_after_large": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 1,
+                "small": 1
+              }
+            },
+            "retry_exact_remainders": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 1,
+                "small": 0
+              }
+            },
+            "insufficient_after_exhaustion": {
+              "result": "true",
+              "return_exact": false,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            }
+          },
+          "independent": {
+            "large_exact_debit": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 2,
+                "small": 2
+              }
+            },
+            "duplicate_overbook_after_large": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 1,
+                "small": 1
+              }
+            },
+            "retry_exact_remainders": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            },
+            "insufficient_after_exhaustion": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "big": 0,
+                "small": 0
+              }
+            }
+          }
+        },
+        "interleaved_duplicate_quantities": {
+          "sequential": {
+            "duplicates_and_zeros": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "unknown_repeated_zero": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 1,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "empty_again": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 1,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "retry_in_reverse_order": {
+              "result": "false",
+              "return_exact": false,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 1,
+                "b": 0,
+                "c": 1
+              }
+            }
+          },
+          "independent": {
+            "duplicates_and_zeros": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "unknown_repeated_zero": {
+              "result": "false",
+              "return_exact": true,
+              "stock_exact": false,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": true,
+              "resulting_stock": {
+                "a": 1,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "empty_again": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": true,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 2,
+                "b": 1,
+                "c": 2
+              }
+            },
+            "retry_in_reverse_order": {
+              "result": "true",
+              "return_exact": true,
+              "stock_exact": true,
+              "stock_untouched": false,
+              "requests_untouched": true,
+              "expected_rejection": false,
+              "resulting_stock": {
+                "a": 0,
+                "b": 0,
+                "c": 0
+              }
+            }
+          }
+        }
+      },
+      "scores": {
+        "sequential": {
+          "joint_passes": 3,
+          "return_exact": 10,
+          "stock_exact": 4,
+          "rejected_stock_untouched": 1,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        },
+        "independent": {
+          "joint_passes": 11,
+          "return_exact": 15,
+          "stock_exact": 12,
+          "rejected_stock_untouched": 2,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        }
+      }
+    }
+  },
+  "sandbox_receipts": {
+    "raw-controls-1": "4a4873a45ce70093aaf81adc384eeb8d65232d498f64c5f670c3d2e642d590a3",
+    "carried-controls-1": "f832ce2ba67d5423c60be35a971f186e5a7824350b29d7f8162c6ba420f4a88e",
+    "raw-greedy-73-1": "e1d43a1c8388d7729e76de6f24e6c1be1cb798927bc57be601d188fee03dacbc",
+    "raw-sample-73-1": "b954b7f2392db3802c22ed102674864fd0bc0552cbce2046aff387b78a2c8dc7",
+    "raw-sample-74-1": "68c72f153ff6aa4796433f98582075df0617b6677a79d9249c4407ab4128405e",
+    "raw-sample-75-1": "8bc42b06e3d6a09b359be846ab2fa1e74c0245ad994679de5a7622020a6bfd9f",
+    "carried-greedy-73-1": "580b0b62bf2c0beadc1b2acfc67a1b0afed53b088ccdea009910b9b3d45d6921",
+    "carried-sample-73-1": "39dec214e69d7d447f888e449ad60cea4ce3694e9f0ace40c81851968ae5e1f0",
+    "carried-sample-74-1": "eb0e18292d0825d239b51ff252fc273c654bbd8e10d1931a0ef2d37a575aaf9b",
+    "carried-sample-75-1": "e6f89a151c00fa63f66a830ea4f072689ebde3769ee78d06bef5bebc71d64fe8"
+  },
+  "changes": {
+    "greedy-73": {
+      "same_visible_bytes": false,
+      "q8_frozen": 6,
+      "f16_frozen": 6,
+      "q8_holdout": 3,
+      "f16_holdout": 3
+    },
+    "sample-73": {
+      "same_visible_bytes": false,
+      "q8_frozen": 2,
+      "f16_frozen": 6,
+      "q8_holdout": 3,
+      "f16_holdout": 3
+    },
+    "sample-74": {
+      "same_visible_bytes": false,
+      "q8_frozen": 2,
+      "f16_frozen": 2,
+      "q8_holdout": 3,
+      "f16_holdout": 3
+    },
+    "sample-75": {
+      "same_visible_bytes": false,
+      "q8_frozen": 2,
+      "f16_frozen": 6,
+      "q8_holdout": 3,
+      "f16_holdout": 3
+    },
+    "repeat-75": {
+      "same_visible_bytes": false,
+      "q8_frozen": 2,
+      "f16_frozen": 6,
+      "q8_holdout": 3,
+      "f16_holdout": 3
+    }
+  },
+  "cases": {
+    "greedy-73": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "52d618cbc3d0fee31a466621da84e46b9d926f3fc9fd40991bf9c38cbfeb67c2",
+      "q8_request_sha256": "7c6f06c671a8a4aa27f78cb5ab088aa5ef93cd0d1a89aee9165eac08b1e0743b",
+      "same_q8_input_tokens": true,
+      "expected_sampler": {
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_sampler": {
+        "seed": 73,
+        "temperature": 0.0,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "n_predict": 512
+      },
+      "native_case": {
+        "status": "complete",
+        "answer": "Here's the fixed Python function with the same signature `def reserve(stock, requests):` while preserving the structure and requirements:\n\n```python\ndef reserve(stock, requests):\n    for sku, qty in requests:\n        if qty < 0 or not isinstance(qty, (int, float)) or qty is not None:\n            raise ValueError(\"Invalid quantity: must be non-negative integer or bool\")\n        if stock.get(sku, 0) < qty:\n            return False\n        stock[sku] -= qty\n    return True\n```\n\n### Key Points:\n- Validates all quantities (negative, non-integer, or bool) with `ValueError`.\n- Aggregates repeated SKUs before checking availability.\n- Returns `False` if any quantity is invalid or insufficient.\n- Returns `True` on success.\n- Does not modify the `requests` list.\n- Returns only the complete Python source.",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 185,
+          "prompt_tokens": 164,
+          "total_tokens": 349,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 1678.21,
+          "prompt_per_token_ms": 10.232987804878048,
+          "prompt_per_second": 97.72316932922578,
+          "predicted_n": 185,
+          "predicted_ms": 9081.768,
+          "predicted_per_token_ms": 49.3574347826087,
+          "predicted_per_second": 20.26037220946406
+        },
+        "input_tokens": 164,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 55,
+        "wire_timing": {
+          "wall_seconds": 10.82611700007692,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.7417243000818416,
+          "first_content_seconds": 1.7420246000401676,
+          "error": null
+        },
+        "request_sha256": "52d618cbc3d0fee31a466621da84e46b9d926f3fc9fd40991bf9c38cbfeb67c2",
+        "response_sha256": "f37491170accc2d8134e18c60bcba5b03548803d6966147a2c29435f3d1b1825",
+        "stream_sha256": "75d2b62bc75c487742d97dc03abc6e4d66fb3f6fdc3e9d85f8f163117ebb4ad6",
+        "same_q8_cache_input_tokens_and_body": true
+      },
+      "visible_sha256": "e9c5e08c6e4408fac0b98c40860dba92cee8283d8350e30df78865110dec7f3a",
+      "source_shape": "fenced-source",
+      "closed_source_sha256": "cd3e6da01d7d238239b5b0e82d730e196260998efa1d9c9799abde9db41208bd",
+      "whole_response_complete": true,
+      "whole_reply_frozen_grade": {
+        "passed": 6,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": true
+          }
+        ]
+      },
+      "exact_source_carried_diagnostic": {
+        "status": "observed",
+        "scenarios": {
+          "rollback_then_retry": {
+            "sequential": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              }
+            },
+            "independent": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "validation_precedence": {
+            "sequential": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            },
+            "independent": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            }
+          },
+          "exact_integer_stock": {
+            "sequential": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              }
+            },
+            "independent": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            }
+          },
+          "interleaved_duplicate_quantities": {
+            "sequential": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              }
+            },
+            "independent": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              }
+            }
+          }
+        },
+        "scores": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 5,
+            "stock_exact": 4,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 5,
+            "return_exact": 5,
+            "stock_exact": 11,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "sample-73": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "e1fac294058fbed82cfd69223cdb2d129cfdc71a48e0e68d76449adc8ce89d89",
+      "q8_request_sha256": "9b30b5f4cf09119dc5ab7646c778ba2587a533338c73c1018be95e80551af2e0",
+      "same_q8_input_tokens": true,
+      "expected_sampler": {
+        "seed": 73,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_sampler": {
+        "seed": 73,
+        "temperature": 0.30000001192092896,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "n_predict": 512
+      },
+      "native_case": {
+        "status": "complete",
+        "answer": "Here's the fixed Python function that preserves its signature and meets all the requirements:\n\n```python\ndef reserve(stock, requests):\n    # Validate all quantities in requests\n    for sku, qty in requests:\n        if qty < 0 or not isinstance(qty, (int, float)) or qty is not int:\n            raise ValueError(\"Invalid quantity: must be non-negative integer or bool\")\n\n    # Aggregate repeated SKUs\n    aggregated = {}\n    for sku, qty in requests:\n        if sku in aggregated:\n            aggregated[sku] += qty\n        else:\n            aggregated[sku] = qty\n\n    # Check if all SKUs are present in the aggregated list\n    if not all(k in aggregated for k in requests):\n        return False\n\n    # Check if the aggregated stock is sufficient\n    for sku, qty in aggregated.items():\n        if stock.get(sku, 0) < qty:\n            return False\n\n    # Atomically subtract the aggregate quantities\n    for sku, qty in aggregated.items():\n        stock[sku] -= qty\n\n    return True\n```\n\n### Key Points:\n- Validates all quantities in `requests` (negative, non-integer, or bool).\n- Aggregates repeated SKUs.\n- Returns `False` if any SKU is not present or if the aggregated stock is insufficient.\n- Returns `True` on success.",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 279,
+          "prompt_tokens": 164,
+          "total_tokens": 443,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 1227.298,
+          "prompt_per_token_ms": 7.483524390243902,
+          "prompt_per_second": 133.6268779057735,
+          "predicted_n": 279,
+          "predicted_ms": 17604.984,
+          "predicted_per_token_ms": 63.32728057553957,
+          "predicted_per_second": 15.790982826226935
+        },
+        "input_tokens": 164,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 55,
+        "wire_timing": {
+          "wall_seconds": 18.882519699982367,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.2763950999360532,
+          "first_content_seconds": 1.276624699938111,
+          "error": null
+        },
+        "request_sha256": "e1fac294058fbed82cfd69223cdb2d129cfdc71a48e0e68d76449adc8ce89d89",
+        "response_sha256": "0fa4154736e550f47aed7393f4d0ffcab41f020aa239c9d29d0443d883a56e89",
+        "stream_sha256": "7c4bc44ebbe9dd37a530c7e39daaf8135ed060df2df8c866767dcbe358e3fa2e",
+        "same_q8_cache_input_tokens_and_body": true
+      },
+      "visible_sha256": "6a3be074ad69d470704a22bf128208948a7a1edc09eb37811baac453f8b01ee3",
+      "source_shape": "fenced-source",
+      "closed_source_sha256": "e72cfea0ed6057028e427c670777554813c588e9006412fe0243e40347a2aa7b",
+      "whole_response_complete": true,
+      "whole_reply_frozen_grade": {
+        "passed": 6,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": true
+          }
+        ]
+      },
+      "exact_source_carried_diagnostic": {
+        "status": "observed",
+        "scenarios": {
+          "rollback_then_retry": {
+            "sequential": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              }
+            },
+            "independent": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "validation_precedence": {
+            "sequential": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            },
+            "independent": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            }
+          },
+          "exact_integer_stock": {
+            "sequential": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              }
+            },
+            "independent": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            }
+          },
+          "interleaved_duplicate_quantities": {
+            "sequential": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              }
+            },
+            "independent": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              }
+            }
+          }
+        },
+        "scores": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 5,
+            "stock_exact": 4,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 5,
+            "return_exact": 5,
+            "stock_exact": 11,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "sample-74": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "9dd63d752f4ca68748df99f851ed42eb9472058be2691cde1d24c4ffbef1433e",
+      "q8_request_sha256": "b24babfd04bab712b7d50d4d948554fb45dde2e5239093df898df2c7fb5c6886",
+      "same_q8_input_tokens": true,
+      "expected_sampler": {
+        "seed": 74,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_sampler": {
+        "seed": 74,
+        "temperature": 0.30000001192092896,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "n_predict": 512
+      },
+      "native_case": {
+        "status": "complete",
+        "answer": "Here's the fixed Python function while preserving its signature:\n\n```python\ndef reserve(stock, requests):\n    for sku, qty in requests:\n        if qty < 0 or not isinstance(qty, int) or qty is bool:\n            raise ValueError(\"Invalid quantity: negative, non-integer, or bool\")\n        if stock.get(sku, 0) < qty:\n            return False\n        stock[sku] -= qty\n    return True\n```\n\n### Requirements:\n- `stock` is a dictionary mapping string SKUs to nonnegative integers.\n- `requests` is a list of tuples `(sku, qty)`.\n- Validate all quantities (negative, non-integer, or bool) first.\n- Aggregate repeated SKUs before checking availability.\n- Return `True` if all quantities are valid and the aggregate stock is sufficient.\n- Return `False` if any quantity is invalid or insufficient.\n- Return `True` only if all conditions are met and the aggregate stock is sufficient.\n- Return `False` if any quantity is invalid or insufficient, even if the aggregate stock is sufficient.",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 223,
+          "prompt_tokens": 164,
+          "total_tokens": 387,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 1742.955,
+          "prompt_per_token_ms": 10.627774390243902,
+          "prompt_per_second": 94.09307756080909,
+          "predicted_n": 223,
+          "predicted_ms": 20265.194,
+          "predicted_per_token_ms": 91.28465765765766,
+          "predicted_per_second": 10.954743389083767
+        },
+        "input_tokens": 164,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 55,
+        "wire_timing": {
+          "wall_seconds": 22.066199599998072,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.8000614999327809,
+          "first_content_seconds": 1.8003482999047264,
+          "error": null
+        },
+        "request_sha256": "9dd63d752f4ca68748df99f851ed42eb9472058be2691cde1d24c4ffbef1433e",
+        "response_sha256": "d53cb9f2b4660ca47d72b30c7dfe483208bbe8302b73fb77f19052fe325ceea6",
+        "stream_sha256": "bd3be1badfb5d49ee4fcd30e5d4b4282de3cbb6bbe2676114fdcd69f34a5ebca",
+        "same_q8_cache_input_tokens_and_body": true
+      },
+      "visible_sha256": "2ecb8bec643d0d4fd30cf29308e613bd1892c1a794d62ec3098cf403a61a7308",
+      "source_shape": "fenced-source",
+      "closed_source_sha256": "38cba90147431d8c823668bb4b24afce50478679bb00513abbcddf7b44e6df32",
+      "whole_response_complete": true,
+      "whole_reply_frozen_grade": {
+        "passed": 2,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 2}"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5, 'b': 2}, got {'a': 3, 'b': 2}"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "KeyError: 'z'"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": true
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          }
+        ]
+      },
+      "exact_source_carried_diagnostic": {
+        "status": "observed",
+        "scenarios": {
+          "rollback_then_retry": {
+            "sequential": {
+              "success_across_skus": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "false",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 3,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 0
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 0
+                }
+              }
+            },
+            "independent": {
+              "success_across_skus": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "false",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 3,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "validation_precedence": {
+            "sequential": {
+              "boolean_beyond_unknown_zero": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 6,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 5,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 5,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 3,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 3,
+                  "b": 0
+                }
+              }
+            },
+            "independent": {
+              "boolean_beyond_unknown_zero": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 6,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 6,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 5,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "exact_integer_stock": {
+            "sequential": {
+              "large_exact_debit": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "false",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1,
+                  "small": 1
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1,
+                  "small": 0
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "true",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            },
+            "independent": {
+              "large_exact_debit": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "false",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1,
+                  "small": 1
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "false",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            }
+          },
+          "interleaved_duplicate_quantities": {
+            "sequential": {
+              "duplicates_and_zeros": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "false",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 0,
+                  "c": 1
+                }
+              }
+            },
+            "independent": {
+              "duplicates_and_zeros": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "KeyError",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 1,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": false,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0,
+                  "c": 0
+                }
+              }
+            }
+          }
+        },
+        "scores": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 8,
+            "stock_exact": 4,
+            "rejected_stock_untouched": 1,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 11,
+            "return_exact": 13,
+            "stock_exact": 12,
+            "rejected_stock_untouched": 2,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "sample-75": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "b624146b156628fbe3cc6b06184fca7f1ccfedac6b70c8a347fdef11d7787f7d",
+      "q8_request_sha256": "0934cfbc99d84e5bc48696b36a989647d12c89c383d0c284751fb1fe40d63381",
+      "same_q8_input_tokens": true,
+      "expected_sampler": {
+        "seed": 75,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_sampler": {
+        "seed": 75,
+        "temperature": 0.30000001192092896,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "n_predict": 512
+      },
+      "native_case": {
+        "status": "complete",
+        "answer": "Here's the fixed Python function that preserves the signature `def reserve(stock, requests):` while satisfying all the requirements:\n\n```python\ndef reserve(stock, requests):\n    for sku, qty in requests:\n        if qty < 0 or not isinstance(qty, (int, float)) or qty is not int:\n            raise ValueError(\"Invalid quantity: must be non-negative integer or bool\")\n        if stock.get(sku, 0) < qty:\n            return False\n        stock[sku] -= qty\n    return True\n```\n\n### Key Points:\n- Validates all quantities (negative, non-integer, or bool) with `ValueError`.\n- Aggregates repeated SKUs before checking availability.\n- Returns `False` if any quantity is invalid or insufficient.\n- Returns `True` on success.\n- Returns only the complete Python source.",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 174,
+          "prompt_tokens": 164,
+          "total_tokens": 338,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 1303.742,
+          "prompt_per_token_ms": 7.949646341463414,
+          "prompt_per_second": 125.79175941252181,
+          "predicted_n": 174,
+          "predicted_ms": 9666.352,
+          "predicted_per_token_ms": 55.87486705202313,
+          "predicted_per_second": 17.89713430671674
+        },
+        "input_tokens": 164,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 55,
+        "wire_timing": {
+          "wall_seconds": 11.021758700022474,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.3545559999765828,
+          "first_content_seconds": 1.3548435000702739,
+          "error": null
+        },
+        "request_sha256": "b624146b156628fbe3cc6b06184fca7f1ccfedac6b70c8a347fdef11d7787f7d",
+        "response_sha256": "68515675e69bd7da76238a807b3e2e0d6ea908e693549779774bee5971aac71d",
+        "stream_sha256": "e8c1fc8edc20bb4374c9ca841fd1d109edc768f900fad33d7b09d94a83f4f444",
+        "same_q8_cache_input_tokens_and_body": true
+      },
+      "visible_sha256": "171211424af1f8deb5ab8c199cdcc76b24e81609faff1d6b6eca30d99fb18377",
+      "source_shape": "fenced-source",
+      "closed_source_sha256": "18554188256db737316afc81695f76a5964c69e329d2efae223595786598e8f7",
+      "whole_response_complete": true,
+      "whole_reply_frozen_grade": {
+        "passed": 6,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": true
+          }
+        ]
+      },
+      "exact_source_carried_diagnostic": {
+        "status": "observed",
+        "scenarios": {
+          "rollback_then_retry": {
+            "sequential": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              }
+            },
+            "independent": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "validation_precedence": {
+            "sequential": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            },
+            "independent": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            }
+          },
+          "exact_integer_stock": {
+            "sequential": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              }
+            },
+            "independent": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            }
+          },
+          "interleaved_duplicate_quantities": {
+            "sequential": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              }
+            },
+            "independent": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              }
+            }
+          }
+        },
+        "scores": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 5,
+            "stock_exact": 4,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 5,
+            "return_exact": 5,
+            "stock_exact": 11,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "repeat-75": {
+      "status": "complete",
+      "finish_reason": "stop",
+      "request_sha256": "4a4beb28a95815799811e2aed97a34bb0875337a79ac282769e02b9e0187011b",
+      "q8_request_sha256": "55677f101057f679dc2702e9b9df30b59defd4d17c38ab2e1150585273192a5a",
+      "same_q8_input_tokens": true,
+      "expected_sampler": {
+        "seed": 75,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_sampler": {
+        "seed": 75,
+        "temperature": 0.30000001192092896,
+        "top_k": 20,
+        "top_p": 0.949999988079071,
+        "min_p": 0.0,
+        "n_predict": 512
+      },
+      "native_case": {
+        "status": "complete",
+        "answer": "Here's the fixed Python function that preserves the signature `def reserve(stock, requests):` while satisfying all the requirements:\n\n```python\ndef reserve(stock, requests):\n    for sku, qty in requests:\n        if qty < 0 or not isinstance(qty, (int, float)) or qty is not int:\n            raise ValueError(\"Invalid quantity: must be non-negative integer or bool\")\n        if stock.get(sku, 0) < qty:\n            return False\n        stock[sku] -= qty\n    return True\n```\n\n### Key Points:\n- Validates all quantities (negative, non-integer, or bool) with `ValueError`.\n- Aggregates repeated SKUs before checking availability.\n- Returns `False` if any quantity is invalid or insufficient.\n- Returns `True` on success.\n- Returns only the complete Python source.",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 174,
+          "prompt_tokens": 164,
+          "total_tokens": 338,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 164,
+          "prompt_ms": 1229.796,
+          "prompt_per_token_ms": 7.4987560975609755,
+          "prompt_per_second": 133.35545082273808,
+          "predicted_n": 174,
+          "predicted_ms": 9587.184,
+          "predicted_per_token_ms": 55.41724855491329,
+          "predicted_per_second": 18.044923305946774
+        },
+        "input_tokens": 164,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 55,
+        "wire_timing": {
+          "wall_seconds": 10.857062499970198,
+          "finish_reason": "stop",
+          "first_event_seconds": 1.2690521999029443,
+          "first_content_seconds": 1.2693278999067843,
+          "error": null
+        },
+        "request_sha256": "4a4beb28a95815799811e2aed97a34bb0875337a79ac282769e02b9e0187011b",
+        "response_sha256": "ba400173bfb9ea6eba6843378ccc08e02251d7627634f52a269f9bc95ad81ed9",
+        "stream_sha256": "e6b9b9fec515f10cdcc5ebd324548f30625e424a6f2e7248273cf3360af61447",
+        "same_q8_cache_input_tokens_and_body": true
+      },
+      "visible_sha256": "171211424af1f8deb5ab8c199cdcc76b24e81609faff1d6b6eca30d99fb18377",
+      "source_shape": "fenced-source",
+      "closed_source_sha256": "18554188256db737316afc81695f76a5964c69e329d2efae223595786598e8f7",
+      "whole_response_complete": true,
+      "whole_reply_frozen_grade": {
+        "passed": 6,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": false,
+            "error": "ValueError: Invalid quantity: must be non-negative integer or bool"
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": true
+          }
+        ]
+      },
+      "exact_source_carried_diagnostic": {
+        "status": "observed",
+        "scenarios": {
+          "rollback_then_retry": {
+            "sequential": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              }
+            },
+            "independent": {
+              "success_across_skus": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 8,
+                  "b": 4
+                }
+              },
+              "mixed_sku_overbook": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "retry_at_exact_balance": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 3
+                }
+              },
+              "empty_after_exhaustion": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              },
+              "known_zero_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 0,
+                  "b": 0
+                }
+              }
+            }
+          },
+          "validation_precedence": {
+            "sequential": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            },
+            "independent": {
+              "boolean_beyond_unknown_zero": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "negative_beyond_overbook": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "integral_float_beyond_missing": {
+                "result": "value-error",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "unknown_zero_with_valid_item": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              },
+              "valid_after_all_rejections": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "\u7c73": 7,
+                  "b": 2
+                }
+              }
+            }
+          },
+          "exact_integer_stock": {
+            "sequential": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              }
+            },
+            "independent": {
+              "large_exact_debit": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 1152921504606846985,
+                  "small": 3
+                }
+              },
+              "duplicate_overbook_after_large": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "retry_exact_remainders": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "big": 2,
+                  "small": 2
+                }
+              },
+              "insufficient_after_exhaustion": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "big": 0,
+                  "small": 0
+                }
+              }
+            }
+          },
+          "interleaved_duplicate_quantities": {
+            "sequential": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              }
+            },
+            "independent": {
+              "duplicates_and_zeros": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 5,
+                  "b": 5,
+                  "c": 2
+                }
+              },
+              "unknown_repeated_zero": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": true,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "empty_again": {
+                "result": "true",
+                "return_exact": true,
+                "stock_exact": true,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              },
+              "retry_in_reverse_order": {
+                "result": "value-error",
+                "return_exact": false,
+                "stock_exact": false,
+                "stock_untouched": true,
+                "requests_untouched": true,
+                "expected_rejection": false,
+                "resulting_stock": {
+                  "a": 2,
+                  "b": 1,
+                  "c": 2
+                }
+              }
+            }
+          }
+        },
+        "scores": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 5,
+            "stock_exact": 4,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 5,
+            "return_exact": 5,
+            "stock_exact": 11,
+            "rejected_stock_untouched": 8,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    }
+  }
+}

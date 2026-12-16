@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "scope": "paired prompt cue and empty-array JSON-schema control, 4K CPU",
+  "native_requests": 0,
+  "quality_grades": 0,
+  "cases": [
+    "image-omitted",
+    "image-omitted-schema-only"
+  ],
+  "arms_pending": true,
+  "admission_windows": {
+    "first": {
+      "outcome": "pre-native-closed",
+      "worker_exit": null,
+      "native_requests": 0,
+      "original_entry_floors": {
+        "load_min_ram_free_gib": 5.25,
+        "stop_min_ram_free_gib": 3.25,
+        "load_min_commit_available_gib": 7.4,
+        "stop_min_commit_available_gib": 5.75,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "samples": 73,
+      "peak_physical_available_gib": 5.392581939697266,
+      "peak_commit_available_gib": 7.844230651855469,
+      "longest_eligible_streak": 3,
+      "native_scope_absent": true,
+      "weighted_observer_resumed": true,
+      "stage_reached": "cooperative slot acquired, worker admission deferred",
+      "archive_sha256": {
+        "plan.json": "a3e6ab7ed60a0cfbf7cd02e482bf96ace009c1b2686508bb6d104d268faef29f",
+        "result.json": "05a66fc9a91d6cab5e4b4d52443632810e693ff13c14b8f20c73d8d76ed7e7d5",
+        "samples.jsonl": "74b0f23b03e482836c244bf64aa96ce645f0c92725a8ef1e8d6d6db8a207e328",
+        "restoration/progress.json": "0c77e373f2133806809786033675915435151b0fca206b88a7184eab2822183f"
+      }
+    },
+    "stable_preworker_repoll": {
+      "outcome": "pre-native-closed",
+      "worker_exit": 0,
+      "native_requests": 0,
+      "original_entry_floors": {
+        "load_min_ram_free_gib": 5.25,
+        "stop_min_ram_free_gib": 3.25,
+        "load_min_commit_available_gib": 7.4,
+        "stop_min_commit_available_gib": 5.75,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "samples": 59,
+      "peak_physical_available_gib": 5.278560638427734,
+      "peak_commit_available_gib": 7.8925933837890625,
+      "longest_eligible_streak": 3,
+      "native_scope_absent": true,
+      "weighted_observer_resumed": true,
+      "stage_reached": "deferred-before-reviewed-window",
+      "review_window_samples": 32,
+      "eligible_review_window_samples": 0,
+      "archive_sha256": {
+        "plan.json": "d078fe5855af1242b03859777c1d8755c904a6af1d9c989dd720f4f1cbb1c1c4",
+        "result.json": "f90bdd86531bcd273fbaa026fcd1e77a05e192068a4b25cb1572f1e20d5a174f",
+        "samples.jsonl": "86c2143f8c770818409f7116b2fb3d800d790d9a3672d18675426118ebb6f2da",
+        "restoration/progress.json": "e6f2ee133a0681f4e2651d2cab6f1dc31a78a41ea746484f0990d11ca2b46c65",
+        "before-worker-admission.jsonl": "21d2b69ad74d460e5f719d7058af4291de268b54d3faac96d42784b65c719c44",
+        "before-review-admission.jsonl": "2e93b23bf388f4225aa0371f3739d686fa271128c07b2002bc886c4ab397ee00",
+        "collector-terminal.json": "99910a16207cfe53b7f75eb91c101bee2a6accdf5242393f7a22dc87074a75ba"
+      }
+    }
+  }
+}

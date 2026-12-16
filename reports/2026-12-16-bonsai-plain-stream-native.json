@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "model": "Bonsai 2.5 27B PTQ1_0",
+  "arm": "plain",
+  "native_requests": 1,
+  "quality_scoring": "telemetry-only",
+  "case_status": "incomplete",
+  "finish_reason": "length",
+  "native_job_sha256": "477986527f5dacbf619767a6d6c2ce021959cae1f2087e2b37845c4f5f52f23b",
+  "native_result_sha256": "68072d79ea78d6cd6ca641b5ff90243924918582c9f5aeebf8cfd70d77c9d295",
+  "input_tokens": 35,
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 35,
+    "total_tokens": 67,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "wire_timing": {
+    "wall_seconds": 116.53133350005373,
+    "finish_reason": "length",
+    "first_event_seconds": 26.90456030005589,
+    "first_content_seconds": 26.9048542000819,
+    "error": null
+  },
+  "native_timing": {
+    "cache_n": 0,
+    "prompt_n": 35,
+    "prompt_ms": 26843.97,
+    "prompt_per_token_ms": 766.9705714285715,
+    "prompt_per_second": 1.3038309907215662,
+    "predicted_n": 32,
+    "predicted_ms": 89626.56,
+    "predicted_per_token_ms": 2891.1793548387095,
+    "predicted_per_second": 0.3458796142572023
+  },
+  "stream_review": {
+    "chat_events": 35,
+    "finish_reason": "length",
+    "done_marker_seen": false,
+    "counter_snapshots": 0,
+    "timeline": [],
+    "last_snapshot": null,
+    "terminal_snapshot": null
+  },
+  "event_history_unchanged": true,
+  "load_gib": {
+    "ram": 6.165363311767578,
+    "available_commit": 9.687362670898438
+  },
+  "memory_low_gib": {
+    "ram": 3.4570579528808594,
+    "available_commit": 8.941242218017578
+  },
+  "peak_working_set_gib": 2.7500381469726562,
+  "command_plan_sha256": "35f1427782f0a6e0d0cd8d3b8a516b4250700f4adb5aea9a590b49e5b6763bf2",
+  "archive_sha256": {
+    "request.json": "f0422139e71c63975b271809e37cce75fe2842cdd80ee0d4e79719cbaeb9cea5",
+    "request.events.jsonl": "40c2c6d0a95b4959fe6bd9d3a15416fe5aaacbd60e62afe5a3b5edec8f8c2796",
+    "response.json": "2f9feabe2fa0b0d5d03c0f4e0813f0113ce87dfa25194f4e3c56a28d585c9720"
+  }
+}
