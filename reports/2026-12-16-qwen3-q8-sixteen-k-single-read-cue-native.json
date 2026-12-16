@@ -1,0 +1,225 @@
+{
+  "model": "Qwen3 0.6B Q8_0",
+  "fixture": "sync-planner-v1",
+  "context_tokens": 16384,
+  "effort": "off",
+  "only_opening_wire_change": "additional single-read instruction in system message",
+  "actual_opening_cue": "Call read_file exactly once in your first response. Send one starting line and wait for the returned source before asking to read again.",
+  "previous_opening_request_sha256": "7eed016e3115d3a63b47d93d4a2e8ba383f6b9fa5b2473ae38bf587b8c204da1",
+  "previous_opening_tool_calls": 2,
+  "cue_opening_tool_calls": 1,
+  "changed_documents_in_phase_two": {
+    "docs/current-contract.md": "bd5c067b438790bd185783ce1d7a20ef2b60910369d4a7f9d4e137000023ed2e",
+    "docs/runtime.md": "671473df24f736ea1508dfc9a5f9ce4fb3b612eb687328481fa2eb6ffd2df2c5"
+  },
+  "native_generation_requests": 4,
+  "collector_two_phase_complete": true,
+  "coding_workflow_passed": false,
+  "reported_source_and_code_phase_results": [
+    {
+      "phase": 1,
+      "protocol_terminal": "complete",
+      "wall_seconds": 24.256508699967526,
+      "turns": [
+        {
+          "request_sha256": "6075efdfa732f646079cdcf28f52a1f4c8857edbb24c9650b51db5eedf408c0f",
+          "stream_sha256": "8118d56a6d789718e8809d92055d8ecda4325abf8ff15e0bd471384e7e7d2c52",
+          "input_tokens": 344,
+          "finish_reason": "tool_calls",
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 344,
+            "total_tokens": 374,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "native_tool_calls": 1
+        },
+        {
+          "request_sha256": "0b6ba4365ca7aa2186c0d9cc3446449a701e789e95e1107de88dcc1f2b66975d",
+          "stream_sha256": "eeb95d4578237c46e424d1680147c07525b33ba6ab640fc91b710b3cb595644f",
+          "input_tokens": 711,
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 223,
+            "prompt_tokens": 711,
+            "total_tokens": 934,
+            "prompt_tokens_details": {
+              "cached_tokens": 18
+            }
+          },
+          "native_tool_calls": 0
+        }
+      ],
+      "real_delivered_file_reads": [
+        {
+          "path": "CLAUDE.md",
+          "line_start": 1,
+          "line_end": 10,
+          "tool_response_sha256": "5c6410c504e1ce91dd98d60227b618f168b12962f02fb886626234ebec4e3b4c",
+          "delivered_to_request_sha256": "0b6ba4365ca7aa2186c0d9cc3446449a701e789e95e1107de88dcc1f2b66975d"
+        }
+      ],
+      "changed_sources_read": [],
+      "workspace_saves": 0,
+      "executed_tests": 0,
+      "code_files_identical_to_before_state": true,
+      "format_review": {
+        "reply_format_pass": false,
+        "reason": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "format_review_sha256": "7c012fb9ea148391a67ea1cfc8b3c2abbc35ee578dc3eef5b1cb92070d1c589c",
+      "isolated_behavior_grade": null,
+      "collection_sha256": "81d24790320cd7ed7bbc29bfcacfad9900af281e2b52608fc51e6e0ba2f52438",
+      "final_text_sha256": "e52949c591595500f250bcf94685034b235e624c6f14a211ef63fee0277ace8c"
+    },
+    {
+      "phase": 2,
+      "protocol_terminal": "complete",
+      "wall_seconds": 26.769543300033547,
+      "turns": [
+        {
+          "request_sha256": "671e02e4749f02522046a5711a310f7f9f391071b05d8a7a7a0fa44e44237345",
+          "stream_sha256": "6ab5951bf061a96bdb361a1b1bf30a4f92b121518a17f036b79206a82587ce8e",
+          "input_tokens": 1041,
+          "finish_reason": "tool_calls",
+          "usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 1041,
+            "total_tokens": 1071,
+            "prompt_tokens_details": {
+              "cached_tokens": 707
+            }
+          },
+          "native_tool_calls": 1
+        },
+        {
+          "request_sha256": "2242bfa9ed61be4088f800732a67052ef5d6f8aa5d50df2c561db60aa484ada4",
+          "stream_sha256": "3e14e88add789a1e0529a7860e27c48eea5504679664d5c0d9115907d6d9385b",
+          "input_tokens": 1359,
+          "finish_reason": "stop",
+          "usage": {
+            "completion_tokens": 204,
+            "prompt_tokens": 1359,
+            "total_tokens": 1563,
+            "prompt_tokens_details": {
+              "cached_tokens": 1037
+            }
+          },
+          "native_tool_calls": 0
+        }
+      ],
+      "real_delivered_file_reads": [
+        {
+          "path": "CLAUDE.md",
+          "line_start": 1,
+          "line_end": 10,
+          "tool_response_sha256": "309e33cfbfd4a381db5d585eb25c8e301bdc10bd89ec4a81024ee15967bc3411",
+          "delivered_to_request_sha256": "2242bfa9ed61be4088f800732a67052ef5d6f8aa5d50df2c561db60aa484ada4"
+        }
+      ],
+      "changed_sources_read": [],
+      "workspace_saves": 0,
+      "executed_tests": 0,
+      "code_files_identical_to_before_state": true,
+      "format_review": {
+        "reply_format_pass": false,
+        "reason": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "format_review_sha256": "7c012fb9ea148391a67ea1cfc8b3c2abbc35ee578dc3eef5b1cb92070d1c589c",
+      "isolated_behavior_grade": null,
+      "collection_sha256": "d90c8a79b169cfe2b7f979d6c908e7ba018220e9ef294874f6731757889e7e11",
+      "final_text_sha256": "8dcdaa8eb55a4d2ad9c5df2b7f6655f7b2ace5edfbc343bc08e30e6e5c697f2e"
+    }
+  ],
+  "phase_deadline_seconds": 1200,
+  "worker_job_seconds": 1800,
+  "output_tokens": 2048,
+  "working_set_gib": 2.75,
+  "native_command": [
+    "E:\\llm\\runtimes\\b11838-noprefetch-cpu-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\Qwen3-0.6B-Q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen3-0.6b-q8-cpu-subset16k-lab",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "16384",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--cpu-mask",
+    "0x5554",
+    "--cpu-strict",
+    "1",
+    "--cpu-mask-batch",
+    "0x5554",
+    "--cpu-strict-batch",
+    "1",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--reasoning-format",
+    "deepseek",
+    "--predict",
+    "2048",
+    "--temp",
+    "0",
+    "--top-p",
+    "1",
+    "--top-k",
+    "0",
+    "--min-p",
+    "0",
+    "--repeat-penalty",
+    "1",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--timeout",
+    "1200",
+    "--metrics",
+    "--no-context-shift",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "profile_sha256": "01b397cffc09b22da5c56940408cb96a2588e7f192379907ebc01b3643c80934",
+  "controller_sha256": "92c61dce36288df02ca2eedba7e97f81a534cb5662eb9a122e388c372fcf46c6",
+  "native_job_sha256": "040cc30cb232c5a81cbea2d248425751af5519ee9c005d2ac581c287d4e758fa",
+  "native_result_sha256": "a78788797aeb5b57c7ff17abbf11a747f62f60dd85d289631f6548d314cee44a",
+  "cooperative_restore_sha256": "c92bf1f2232a8bb91b4b74f82eae76a4f227d5a9b6facc1c9f96dbecc349d9b9",
+  "same_tracked_windows_events": true
+}

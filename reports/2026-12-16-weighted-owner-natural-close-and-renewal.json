@@ -1,0 +1,50 @@
+{
+  "scope": "observer ownership and admission only",
+  "previous_weighted": {
+    "outcome": "observed",
+    "attempted": [],
+    "pending": [
+      "qwen4",
+      "lfm3"
+    ],
+    "results": {}
+  },
+  "previous_terminal_sha256": "41a7dc7a37e634b6ac6b7448a17f6aa69a3ffad28b90eb9731667f9fa3445067",
+  "previous_qwen4_serial_terminal_sha256": "55b9da4b3749f539788e51cc75059f5aab33bbfd8c0b8a06cd4a3f496d14d991",
+  "closed_q8_observer": {
+    "outcome": "exited-before-owning-native-job",
+    "native_requests": 0,
+    "missing_original_terminal_marker": true,
+    "lease_and_worker_claim_absent": true,
+    "observer_gone": true,
+    "weighted_owner_terminal_sha256": "41a7dc7a37e634b6ac6b7448a17f6aa69a3ffad28b90eb9731667f9fa3445067",
+    "sample_count": 82,
+    "sample_log_sha256": "a3156559105219c006ea0bffccc0360eaaf0bdb1ecee57abfd1153ba614b435b",
+    "max_streak": 2,
+    "q8_plan_sha256": "282b0c01b7234c9bd4de41d804c8ba99fb8ab452c3407de88d920311f40c1781"
+  },
+  "closed_q8_observer_sha256": "8238c1604a744ffc329cfb6b77670475d6bc947d96cc1979a18abfe315ab0563",
+  "retained_order": [
+    "qwen4",
+    "lfm3"
+  ],
+  "weighted_memory_floors_unchanged": true,
+  "qwen4_serial_native_plan_unchanged": true,
+  "qwen4_serial_parent_handoff_sha256": "afd6302fd17d5fdb9e12601e442d31c58d80888bb6e4c8e8106ac91492f1419d",
+  "new_weighted_admission_started": true,
+  "independent_serial_admission_started": true,
+  "initial_renewed_q8_standard_reserve": {
+    "native_requests": 0,
+    "scope_absent": true,
+    "claim_absent": true,
+    "retired_passive_observer": {
+      "pid": 121600,
+      "born": 1797429219.5713828
+    },
+    "sample_count": 12,
+    "max_streak": 0,
+    "sample_sha256": "22daa6acacd327148d56ecd520f53a1c05eccaa3a07df4d98364e6f02fa6bad8",
+    "plan_sha256": "4b304f7ec39aa7f4b69db43045b893962fef6e0960cb2e2d391d7e93f0c6e69d"
+  },
+  "q8_standard_window_close_sha256": "164f7d34ea741e60858b72fb1758761b89a83a6fe1d8956c09009ff2927b8d21"
+}

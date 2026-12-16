@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 19:47 IST | Measure one-call source recovery, check both changed-rule phases and continue the stock Q6 comparison | [Native Qwen3 cue results](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md) |
+
+| 2026-12-16 19:42 IST | Complete the exact compact trials after the Windows ownership inconsistency and test a single-read instruction on the next model | [Q8 vision](../reports/2026-12-16-qwen35-q8-4k-typed-severity.md) ? [QAD structured source pair](../reports/2026-12-16-lfm3-qad-four-source-schema.md) ? [Verified release receipts](../reports/2026-12-16-cooperative-compact-native-handoffs.json) |
+
+| 2026-12-16 19:25 IST | Keep Qwen4 first after a terminal weighted window and resume the exact Q8 and QAD comparisons | [Weighted and serial ownership evidence](../reports/2026-12-16-weighted-owner-natural-close-and-renewal.json) |
+
 | 2026-12-16 19:15 IST | Qualify the Q8 counterpart without displacing weighted Qwen4 and preserve measured entry versus stop limits | [Q8 screenshot admission comparison](../reports/2026-12-16-qwen35-q8-severity-admission-pair.json) |
 
 | 2026-12-16 19:12 IST | Continue the model comparison by grading the archived Indic cache draft and verify the actual constructor bugs | [Frozen Sarvam 30B draft result](../reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json) ? [Held-out constructor check](../reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json) |

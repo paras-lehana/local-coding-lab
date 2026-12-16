@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-QAD-Q4_0",
+  "case": "four-source-merge-implementation",
+  "only_request_delta": "response_format",
+  "request_sha256": "9638dd35c105ac0ad4714d417b7c35b37aba44f92e321ff37bafc2eab5c9a4ce",
+  "previous_request_sha256": "8dd01b3566663d7401f9979f7853d5fdca227a13c8d0b1b2f785b43bfc72ee14",
+  "native_result_sha256": "d8a377438957e187908865644e245f9731c2c050f4f2194b6876e34ab3ed5937",
+  "native_job_sha256": "5b606973022898d58296db577e96d640584ba8a2cf371a5a1ff1734f431df775",
+  "same_token_vector": true,
+  "native_result": {
+    "status": "complete",
+    "answer": "{\n  \"source\": \"src/config_loader.py\\n\\\"\\\"\\\"Deliberately buggy synthetic fixture. Never import this as lab code.\\\"\\\"\\\"\\n\\n\\ndef merge_config(defaults, overrides):\\n    result = defaults.copy()\\n    for key, value in overrides.items():\\n        if key in result:\\n            if isinstance(result[key], dict):\\n                result[key].update(value)\\n            elif value:\\n                result[key] = value\\n    return result\"\n}",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 233,
+      "prompt_tokens": 499,
+      "total_tokens": 732,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 9310.439,
+      "prompt_per_token_ms": 18.658194388777556,
+      "prompt_per_second": 53.59575418516785,
+      "predicted_n": 233,
+      "predicted_ms": 15471.353,
+      "predicted_per_token_ms": 66.68686637931035,
+      "predicted_per_second": 14.995456441333863
+    },
+    "input_tokens": 499,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 360,
+    "wire_timing": {
+      "wall_seconds": 24.847094199969433,
+      "finish_reason": "stop",
+      "first_event_seconds": 9.374982699984685,
+      "first_content_seconds": 17.912479599937797,
+      "error": null
+    },
+    "request_sha256": "9638dd35c105ac0ad4714d417b7c35b37aba44f92e321ff37bafc2eab5c9a4ce",
+    "response_sha256": "ab0c396110acf39ece347bf5036dd3118af0bdb881291f2802c353dc41f7f64e",
+    "stream_sha256": "d87f455e166f39c8b542435f577d10fe6c04b6adb23b9c5807dd46bb9b7a39c8",
+    "native_sampling_settings_absent": true
+  },
+  "behavior_groups_passed": null,
+  "schema_exact": true,
+  "source_review": {
+    "answer_sha256": "12cee5919de12914c1129adef5196bdc26e6fd1d53096d6862584d79150a8a03",
+    "fenced_blocks": 0,
+    "raw_source_only": true,
+    "status": "parsed",
+    "signature_matches": true,
+    "source_sha256": "12cee5919de12914c1129adef5196bdc26e6fd1d53096d6862584d79150a8a03"
+  },
+  "isolated_grades": {
+    "authored": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": true,
+        "dictionary_scalar_conflicts": true,
+        "false_and_empty_values": true,
+        "invalid_roots": true,
+        "nested_defaults_and_unknown_keys": true,
+        "repeated_calls": true
+      }
+    },
+    "original_buggy": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": false,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      }
+    },
+    "exact": {
+      "status": "load-error",
+      "exception": "NameError"
+    }
+  },
+  "sandbox_receipt_sha256": "6964e8036e7ee9283d01df0daf50689bbf64ab1d6c5b6d5ef1341cec794546ef",
+  "plan_sha256": "149a4c8dd1bb181835db3030ff317d2ce7e46404ad1bb6e1504dd57c11b90929",
+  "controller_sha256": "4cb33e49423e2a7f89ada1b8bac53ea5a6d8ea85f344854c096087983b5f93b6",
+  "native_arguments": [
+    "E:\\llm\\runtimes\\b13016-noprefetch-cpu-qwen4-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\lfm3-1p7b-qad-q4_0-cd0c74c\\LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-merge-implementation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "schema": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source"
+      ]
+    }
+  },
+  "request_sampling": {
+    "seed": 73,
+    "temperature": 0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0
+  },
+  "source_prefix_analysis": {
+    "leading_literal_path": "src/config_loader.py",
+    "remaining_source_is_original_fixture_without_final_newline": true,
+    "original_fixture_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+  },
+  "source_contract_passed": false,
+  "context_tokens": 4096,
+  "output_tokens": 2048,
+  "reasoning_budget_tokens": 128,
+  "request_deadline_seconds": 360,
+  "cooperative_restore_sha256": "89606f2b4845dd938e31b86758e5e16a7140f35994b37d02c170f578292249dc",
+  "native_admission": {
+    "time": 1797429706.9950366,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.63916015625,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 7.407188415527344,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6362.0,
+    "gpu_c": 40.75,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  }
+}

@@ -1,5 +1,38 @@
 # Task log — Local Coding Lab
 
+**16 December 19:47 IST. Close both Qwen3 Q8 phases and start the matched Q6 code control.**
+The 16K single-read cue changed the first turn from two conflicting read
+calls to an actual delivered `CLAUDE.md` read. Each phase read only that
+root, returned prose, and left both code files unchanged. No changed
+document was read and no saved-code grade was assigned. The stock LFM3
+Q6 schema comparator then took the cooperatively acknowledged slot.
+[Exact Qwen3 cue and scope](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md)
+
+**16 December 19:42 IST. Complete the compact vision and structured coding comparisons.**
+Qwen3.5 Q8 with the same severity enum as Q6 recovered all 12 fields and
+returned the exact empty diagnostic result for omitted media. LFM3 QAD
+returned valid JSON in both schema runs. Its two decoded source strings
+were byte-identical, copied the buggy file and failed to load with
+`NameError`. The before-state cue left the answer unchanged. Three
+cooperative handoffs closed owned native Jobs with unchanged tracked
+Windows events. Qwen3 Q8 has the slot for a 16K single-read opening cue.
+[Q8 visual result](../reports/2026-12-16-qwen35-q8-4k-typed-severity.md)
+? [QAD response-format pair](../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+? [Cooperative closures](../reports/2026-12-16-cooperative-compact-native-handoffs.json)
+
+**16 December 19:25 IST. Renew Qwen4 priority and resume the exact Q8 pair.**
+The previous weighted window ended with zero dispatches. The dependent
+Q8 observer exited with a missing-process error before claiming a Job.
+The first relay expected a terminal file the observer never wrote.
+Verified process closure, the trace, and absence of a native scope or
+claim, then restored the same weighted order. The new Qwen4 serial
+observer has its own process parent and the identical native plan.
+The standard Q8 entry reserve missed on the renewed window. Its next
+control uses the previously checked lower entry levels, unchanged stops,
+and the same image and omitted-image requests. The QAD structured-source
+request follows after verified Q8 closure.
+[Ownership and exact closure evidence](../reports/2026-12-16-weighted-owner-natural-close-and-renewal.json)
+
 **16 December 19:15 IST. Preserve Q8 visual admission and verify the Qwen4 successor.**
 The original Q8 screenshot and omission observer closed without a native
 request. The bounded repeat used 5.25 GiB available RAM and 7.4 GiB

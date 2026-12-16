@@ -1,0 +1,107 @@
+{
+  "native_report_sha256": {
+    "severity_enum": "9ca013f17870ad26422463623013774ecb0b84d8df8b4c0c4d75d65e44082403"
+  },
+  "previous_native_report_sha256": "4162b3fc4bb688acb2b168ee4037414df99bc3bf92b1c949a5d3699cb8025344",
+  "payload_comparison": "Only permitted values in response_format severity field changed",
+  "matched_q6": {
+    "image-present": {
+      "same_native_media": true,
+      "q6_strict_result": {
+        "diagnostic_fields_correct": 12,
+        "diagnostic_fields_total": 12,
+        "diagnostic_rows": 2,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q6_seconds": 20.50196069997037,
+      "q8_seconds": 23.575451099895872
+    },
+    "image-omitted": {
+      "same_native_media": true,
+      "q6_strict_result": {
+        "diagnostic_fields_correct": 0,
+        "diagnostic_fields_total": 0,
+        "diagnostic_rows": 0,
+        "extra_rows": 0,
+        "missing_rows": 0,
+        "build_commit_exact": true,
+        "exact": true
+      },
+      "q6_seconds": 1.3673426000168547,
+      "q8_seconds": 2.747262299992144
+    }
+  },
+  "cases": {
+    "severity_enum": {
+      "image-present": {
+        "files_sha256": {
+          "request": "ab9e5b609e4cf323015a7c094977a218359a6a61cac4c6cffa1cda4abde30e2a",
+          "response": "3a194699ff19ec76224947465f205943f1da3d685f65b29517f92f62f936d8a3",
+          "events": "fc0c90fb8bab8916224f534e66f3c37f35a73eb62a42e1f1d5c3a0d12d06d7a1",
+          "log": "56f657b02ddc318e6ab6e1a2eb4f87f31bc22033237e241541756afb277b5e2e",
+          "job": "9c4a9210dd6c2f01d2882ba6414bbb1945719051fc245d424cfdaefb6059b909",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": true,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 1,
+          "decoded_media_batches": 56,
+          "decoded_media_tokens": 882,
+          "request_encoder_trace_lines": 1
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 23.575451099895872,
+        "strict_json_delivered": true,
+        "exact": true,
+        "strict_result": {
+          "diagnostic_fields_correct": 12,
+          "diagnostic_fields_total": 12,
+          "diagnostic_rows": 2,
+          "extra_rows": 0,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": true
+        },
+        "unchanged_fence_diagnostic": null
+      },
+      "image-omitted": {
+        "files_sha256": {
+          "request": "2f6b4e51501e3ef614c72851e47f5362b1dfd3255ebfd9c09c31aa9ab8cdc2f2",
+          "response": "b72ec2aad70a8197c4b17caabe5301d3a85f8e5c7ab987b89265707f8bb3103a",
+          "events": "a4e297edf6af1be7138bdeb57554a2d54733b46e5c275c7bcb0102af0e0219d8",
+          "log": "5c92dd037f558329a0caaa2b05c4b6186ee8ce7fa5e099c06a31cdca6a3bfdd7",
+          "job": "9c4a9210dd6c2f01d2882ba6414bbb1945719051fc245d424cfdaefb6059b909",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": false,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 0,
+          "decoded_media_batches": 0,
+          "decoded_media_tokens": 0,
+          "request_encoder_trace_lines": 0
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 2.747262299992144,
+        "strict_json_delivered": true,
+        "exact": true,
+        "strict_result": {
+          "diagnostic_fields_correct": 0,
+          "diagnostic_fields_total": 0,
+          "diagnostic_rows": 0,
+          "extra_rows": 0,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": true
+        },
+        "unchanged_fence_diagnostic": null
+      }
+    }
+  }
+}

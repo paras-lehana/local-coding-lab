@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Seal the structured source and Q8 visual results.** The
+ledger has **2,673 snapshots across 2,127 configurations**, up four native
+requests. QAD's two completed envelopes failed module load before behavior
+checks. Both Q8 vision responses have verified grades. The second adoption
+preserves all 2,671 previous attempt seals, including the structured pair.
+[QAD adoption](../reports/2026-12-16-lfm3-qad-four-source-schema-adoption.json)
+? [Q8 adoption](../reports/2026-12-16-qwen35-q8-4k-typed-severity-adoption.json)
+? [Current table pages](../reports/2026-12-16-experiment-tables-qwen35-q8-4k-typed-severity-v1/index.md)
+
 **16 December. Seal the longer QAD implementation attempt.** The ledger
 has **2,669 snapshots across 2,123 configurations**. The full stream hit
 its 2,048-token cap. The only closed block passed 6/6 in a separate draft

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "scope": "exclusive serial native ownership",
+  "failed_suspension_before_native_load": {
+    "owned_watcher": {
+      "pid": 89076,
+      "born": 1797429106.2100832,
+      "script_sha256": "3871aee4a010eed3f59df7843be2000ceb06a0792edd938d1d1f66d7a5caa01c"
+    },
+    "no_native_scope_started": true,
+    "restore_before_advance_detected": true,
+    "initial_trace_age_seconds": 77.13830924034119,
+    "prior_trace_sha256": "9914ad04344ac11564133795892ac09dc6423ac65cef7ce8de69f2f324d21756",
+    "advanced_trace_sha256": "14401bedf55461f0e65f0927372c305560a2566c6f22ac6d42fcd8b453692b0e",
+    "first_new_sample": {
+      "unix": 1797429482.9366324,
+      "ram_bytes": 5534466048,
+      "commit_bytes": 7881654272,
+      "disk_bytes": 13618442240,
+      "eligible_profile": null,
+      "streak": 0
+    }
+  },
+  "active_order": [
+    "qwen4",
+    "lfm3"
+  ],
+  "weighted_handoff_sha256": "39e31bce2d6bbf978c08762392d52c63a7be316fd9365978d05c3ef5b058c73c",
+  "serial_qwen4_native_configuration_unchanged": true,
+  "serial_native_plan_sha256": "866418c668236afd3da173085fc546534c90efcfadf8abd8417a2af8b0b3b986",
+  "cooperative_closures": {
+    "lfm3_schema": {
+      "request_sha256": "dda19e6c85f684bc5b1e569394df9b8526478b615b80439c7eb0c8d710918c2b",
+      "ack_sha256": "6068bb95d7dc5d4fa900ab0372d9c1a606c2b9ed9fa9a81d8791f3b40ad6e2b6",
+      "closed_native_job_sha256": "5b606973022898d58296db577e96d640584ba8a2cf371a5a1ff1734f431df775",
+      "verified_priority_resumed": true,
+      "restoration_sha256": "89606f2b4845dd938e31b86758e5e16a7140f35994b37d02c170f578292249dc"
+    },
+    "qwen35_q8_vision": {
+      "request_sha256": "0604edf5cfd898c58b26fcb162e4e51444e66554b97b89c9a94800c6f4d1ebd8",
+      "ack_sha256": "bf64b52448c0eb0f5222f158635308b211f6b83af7cf310d465b982721f3d2bf",
+      "closed_native_job_sha256": "9c4a9210dd6c2f01d2882ba6414bbb1945719051fc245d424cfdaefb6059b909",
+      "verified_priority_resumed": true,
+      "restoration_sha256": "1e57bfb089a9ddc5768532a87d0f765a35710e74fe8524767f1f8df2f3535fc4"
+    },
+    "lfm3_schema_cue": {
+      "request_sha256": "d64e225c5dc60186c4b61c799b12b43877a64829f1b806e2d8e1ce92eaa05261",
+      "ack_sha256": "3e6ecacd31d35f0632e21f1f2600f8be3fc1db29be9b590d1e6682c66895a970",
+      "closed_native_job_sha256": "8605e657fd479d24a25eddd7e8e4d4184069f218ce71e3f84ad90f653a2ebfc0",
+      "verified_priority_resumed": true,
+      "restoration_sha256": "40654567823abe441989b32956088ed0e89dbd7300ac411ca15448eaa8d38cfa"
+    }
+  },
+  "fresh_weighted_admission_verified": true
+}

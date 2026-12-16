@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**16 December ? compare a structured implementation against the good draft.**
+The schema-only run reused all 499 native tokens. It returned valid JSON
+in 24.85 seconds. The before-state cue raised input to 548 tokens and
+returned the exact same answer in 24.00 seconds. Both copied the buggy
+source and prefixed its relative filename. The exact string hit a
+`NameError`, so neither executed behavior checks. The separate plain-text
+draft still passed its six isolated groups within an incomplete reply.
+[Matched structured and plain-source evidence](../../../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+
 **16 December. Measure stock Q6 implementation residency.** At 1.25 and
 1.50 GiB, the 4K CPU q8 slot received the same 499-token render, 128-token
 reasoning budget and 1,024-token output cap. The first visible text took

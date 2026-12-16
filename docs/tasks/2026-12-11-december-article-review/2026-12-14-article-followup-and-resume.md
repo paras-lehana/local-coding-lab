@@ -1,5 +1,35 @@
 # December article follow-up and experiment cursor
 
+**16 December 19:47 IST. Verify recovery from the first Qwen3 tool turn.**
+The opening cue changed Qwen3 Q8's read-only opener from a rejected pair
+of tool calls to a single valid root read. Both phases ended normally
+with prose. They skipped the changed contract and runtime files and did
+not save code. The same weighted queue then acknowledged the LFM3 stock
+Q6 schema run.
+[One-read comparison and source reviewer](../../../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md)
+
+**16 December 19:42 IST. Confirm the native Q8 severity pair and the QAD schema trade-off.**
+The same Q8 weights and image now score 12/12 with the lowercase severity
+enum. The no-image control stays exact. QAD's valid JSON replies at 499
+and 548 input tokens both copy the original buggy Python and produce a
+`NameError` before contract groups execute. The cooperative admission
+controller acknowledged and released each compact Job while preserving
+weighted Qwen4 priority. The next exact comparison adds a single-read
+instruction to the Qwen3 Q8 16K opening only.
+[Q8 and Q6 comparison](../../../reports/2026-12-16-qwen35-q8-4k-typed-severity.md)
+? [QAD output controls](../../../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+
+**16 December 19:25 IST. Recover the expired ownership chain and continue the exact compact controls.**
+The weighted observer's terminal result had no dispatches. Its Q8
+subordinate exited before claim, without a terminal file. Recovery checks
+the original process identities, the actual trace and absence of any
+lease or native worker. The renewed Qwen4 serial observer has an
+independent parent, so the passive observer is no longer mistaken for
+an owned inference child. The higher-weight order and Qwen4 native plan
+match their predecessors. The Q8 visual pair precedes QAD's response
+schema attempt.
+[Verified ownership and dispatch state](../../../reports/2026-12-16-weighted-owner-natural-close-and-renewal.json)
+
 **16 December 19:15 IST. Close the Q8 visual eligibility window and retain Qwen4 priority.**
 The earlier Q8 CPU run with typed output and no enum has a grade. The
 new enum repeat did not send a request. The initial gate missed both

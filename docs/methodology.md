@@ -45,6 +45,22 @@ Confirm the successor has the original pending order and is collecting
 fresh admission samples before treating the queue transfer as complete.
 [Verified 12K release and observer transfer](../reports/2026-12-16-qwen3-q8-occupied-12k-context.md)
 
+A passive serial observer needs an independent process parent when the
+active observer uses its children to detect native inference. If an
+otherwise idle downstream observer exits on a missing predecessor, bind
+its final admission trace to that predecessor's verified terminal result.
+Check the exact old PID and birth time, and verify there was no dispatch,
+worker claim or native Job before renewing the queue.
+[Measured owner expiry and renewal](../reports/2026-12-16-weighted-owner-natural-close-and-renewal.json)
+
+A process status can disagree with its admission heartbeat. Our owned
+observer reported running during a partial resume while its log stood
+still. The subsequent cooperative controller acknowledges one compact
+ownership request before dispatch. It keeps the weighted loop alive and
+waits for the isolated Job to close. Verify a fresh weighted heartbeat
+and the release receipt before admitting another model.
+[Observed suspension recovery and three cooperative releases](../reports/2026-12-16-cooperative-compact-native-handoffs.json)
+
 ## Freeze inputs before asking the model
 
 **Matched read-only editor benchmark.** Generate the pinned four-attachment

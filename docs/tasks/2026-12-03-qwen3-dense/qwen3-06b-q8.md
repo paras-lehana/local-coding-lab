@@ -1,5 +1,13 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. The single-read cue fixes the first tool turn but no code
+changes follow.** Under the same 16K Q8 slot and one-tool catalog, a
+single opening instruction reduced the model's two conflicting calls to
+one legitimate `CLAUDE.md` read. Both phases read only that root, failed
+the strict JSON reply format and saved zero code changes. The refreshed
+documents never reached the model.
+[Exact two-phase behavior and tool receipts](../../../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md)
+
 **16 December. Measure the same opening on the smaller CPU slot.** The
 2K stock arm matched the 16K render and token vector at 393 tokens.
 Five fragments arrived. The server then stopped at 2.404 GiB available
