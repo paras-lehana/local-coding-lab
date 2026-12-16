@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q6_K",
+  "case": "event-reconciliation-v1",
+  "plan_sha256": "894dba1c8182df417dbec60a499b2bacb948a2e3f3506d89839c110da4141328",
+  "terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "baseline_sha256": "f3013f5f5511857815fd913f9ec0dc42f870b1f806b1f873d404dfdd6d744e39",
+  "launch": {
+    "sample_count": 127,
+    "samples_sha256": "9ade63bbba35e3682177f6de1d0b6bd61027b424cd9f9e99d218100b7d3cc261",
+    "ram_floor_gib": 4.25,
+    "commit_floor_gib": 4.75,
+    "highest_sampled_ram_gib": 3.7195053100585938,
+    "highest_sampled_commit_gib": 4.223285675048828,
+    "longest_admission_streak": 0
+  },
+  "status": "capacity-or-priority-deferred",
+  "native_requests": 0,
+  "behavior_grade": null,
+  "next_live_admission": {
+    "model": "LFM3-1.7B Q6_K",
+    "waiting_pid": 126916,
+    "plan_sha256": "f42214f15eb557a5a0c88d19e50a75a54856709bdbe1acbcd572bce8c5397b15",
+    "verified_predecessor_release_sha256": "72321e731d5b464dcf16c399cd9788a756fba1836e0b2ac685fcb7fb0fa80454",
+    "native_requests_at_handoff": 0
+  }
+}

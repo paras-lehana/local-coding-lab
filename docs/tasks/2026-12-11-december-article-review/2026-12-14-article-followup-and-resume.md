@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Advance the serial queue to LFM3 Q6.**
+The bounded Qwen3.5 coding window closed after 127 samples and
+zero requests. Its peaks were 3.72 GiB available RAM and 4.22 GiB
+available commit against 4.25 GiB and 4.75 GiB required. The coding
+grade remains pending. The verified handoff started LFM3 1.7B Q6
+admission for the longer continuation of its six-file reply.
+[Qwen closeout and live LFM3 handoff](../../../reports/2026-12-16-qwen35-q6-event-1536-bounded-outcome.json)
+
 **16 December. Queue LFM3 after the bounded Qwen coding run.**
 LFM3 Q6 previously used 1,024 output tokens without visible text
 after receiving six archived tool results. Its 1,536-token replay
