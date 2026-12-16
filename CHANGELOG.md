@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.12 - 2026-12-16 (campaign in progress)
+
+- Add an optional shared deadline to the two-phase sync planner collector.
+  A stalled second phase retains the first-phase reply and its evidence.
+- Verify 28 loopback protocol and fixture tests. Native sync planner and
+  live editor comparison remain pending.
+
 ## 0.13.11 - 2026-12-13 (campaign in progress)
 
 - Add recorded Continue reread validation against the backend-issued tool
