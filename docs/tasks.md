@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Measure memory as a separate video encoder exits.**
+The non-lab encoder finished on its own. Across two samples six
+seconds apart, Windows reported 1.70 GiB more available RAM and
+1.82 GiB more available commit. The readings remained below both
+the mixed-cache and bounded Q6 startup requirements.
+[Passive memory observation](../reports/2026-12-16-passive-encoder-memory-rebound.json)
+
 **16 December. Queue the longer Qwen3.5 Q6 coding answer after mixed KV.**
 The exact event prompt previously used all 1,024 output tokens. The
 successor keeps the same 352-token input and native command, gives

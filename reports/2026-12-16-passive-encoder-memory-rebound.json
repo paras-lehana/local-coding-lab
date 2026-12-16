@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-16",
+  "scope": "Report a passive system-memory rebound after a non-lab video encoding process ended.",
+  "encoder": {
+    "pid": 120092,
+    "image": "ffmpeg-win-x86_64-v7.1.exe",
+    "local_process_start": "2026-12-16T11:07:48+05:30",
+    "sampled_resident_bytes": 2115198976,
+    "sampled_private_commit_bytes": 2281811968,
+    "owner_check": "Node/bash ancestry outside the E:/llm workspace",
+    "same_pid_absent_at_verification": true
+  },
+  "sample_window_sha256": "2309ea6ca816ce68c0ed198e4d18eb4bc96e78060334016ef7830c7792b561bb",
+  "sample_window": [
+    {
+      "unix": 1797399883.244968,
+      "ram_bytes": 1818030080,
+      "commit_bytes": 1855025152,
+      "disk_bytes": 13670850560,
+      "available_ram_bytes": 1818030080,
+      "available_commit_bytes": 1855025152,
+      "streak": 0
+    },
+    {
+      "unix": 1797399889.449701,
+      "ram_bytes": 3644555264,
+      "commit_bytes": 3804647424,
+      "disk_bytes": 13670850560,
+      "available_ram_bytes": 3644555264,
+      "available_commit_bytes": 3804647424,
+      "streak": 0
+    },
+    {
+      "unix": 1797399895.652628,
+      "ram_bytes": 3572359168,
+      "commit_bytes": 3636568064,
+      "disk_bytes": 13670850560,
+      "available_ram_bytes": 3572359168,
+      "available_commit_bytes": 3636568064,
+      "streak": 0
+    },
+    {
+      "unix": 1797399901.7752297,
+      "ram_bytes": 3638525952,
+      "commit_bytes": 3856957440,
+      "disk_bytes": 13670850560,
+      "available_ram_bytes": 3638525952,
+      "available_commit_bytes": 3856957440,
+      "streak": 0
+    }
+  ],
+  "first_rebound_delta_bytes": {
+    "ram_bytes": 1826525184,
+    "commit_bytes": 1949622272
+  },
+  "first_rebound_delta_gib": {
+    "ram_bytes": 1.7010841369628906,
+    "commit_bytes": 1.8157272338867188
+  },
+  "mixed_cache_entry": {
+    "ram_gib": 4.9,
+    "commit_gib": 5.0
+  },
+  "bounded_q6_entry": {
+    "ram_gib": 4.25,
+    "commit_gib": 4.75
+  },
+  "most_recent_recorded_sample": {
+    "unix": 1797399933.966802,
+    "ram_bytes": 3624439808,
+    "commit_bytes": 2894548992,
+    "disk_bytes": 13670850560,
+    "available_ram_bytes": 3624439808,
+    "available_commit_bytes": 2894548992,
+    "streak": 0
+  },
+  "observed_at": "2026-12-16T11:15:39.086348+05:30",
+  "intervention": "read-only",
+  "interpretation": "All four samples missed both model admission profiles. Other desktop work continued, so the deltas are whole-host observations."
+}
