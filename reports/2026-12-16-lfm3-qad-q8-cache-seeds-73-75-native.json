@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-QAD-Q4_0",
+  "context_tokens": 2048,
+  "reasoning_budget_tokens": 128,
+  "native_requests": 2,
+  "native_job_sha256": "d456f766302ad5f9cd136bc036987cbbaebdef5e98c9718b3677c045608fd132",
+  "native_result_sha256": "a642c0df250a6ea19776bb2a8a9c06c76fb99cdadeddd0aed1af47b6993ae694",
+  "plan_sha256": "1e1feca57401e6959442b004fbeed95e2ee94ac6ce9c0d7be84664020d9d504d",
+  "prior_f16_wasi_grade_sha256": "3fcf2bac332e361c64f5d83b8f722858e01a659b0aaa0ba42828d9fa1552b9dc",
+  "q8_wasi_grade_sha256": "e1a8cebc53bc2039d09f89e4b6114a00a168879d0de01febcac6bb707a327438",
+  "compared_seeds": {
+    "sample-73-budget": {
+      "scores": {
+        "f16": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "frozen": 9,
+          "held": 13
+        },
+        "q8_0": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "frozen": 8,
+          "held": 9
+        }
+      },
+      "same_visible_bytes": false,
+      "same_request_and_native_input_ids": true
+    },
+    "sample-75-budget": {
+      "scores": {
+        "f16": {
+          "status": "complete",
+          "finish_reason": "stop",
+          "frozen": 8,
+          "held": 9
+        },
+        "q8_0": {
+          "status": "incomplete",
+          "finish_reason": "length",
+          "frozen": null,
+          "held": null
+        }
+      },
+      "same_visible_bytes": null,
+      "same_request_and_native_input_ids": true
+    }
+  }
+}

@@ -7,6 +7,12 @@ with either format. Q8 reduced the allocated attention arena from
 verified 128-token native thinking cap.
 [Matched native profile and grades](../../../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md)
 
+The next seeds exposed a quality tradeoff. Q8 K/V dropped seed 73
+from 13/18 to 9/18 carried checks and hit the output cap at seed 75.
+The unchanged closed seed-75 block graded 9/18 separately. Retain
+F16 for the compact coding comparison.
+[Three-seed cache report](../../../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-native.md)
+
 **16 December ? match the source envelope on stock Q6.** Q6 took 138.45 s
 at the same 499 source tokens and returned byte-identical decoded Python
 as QAD. The filename at the top caused a `NameError` before checks.

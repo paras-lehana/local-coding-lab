@@ -1780,11 +1780,13 @@
         "matched_editor_attachment_api_replay": "The Q6 native API received all four fixed Continue attachments and finished in 16.44 seconds, with 2/6 review items. Live editor and accepted save stay separate.",
         "matched_editor_attachment_q4": "The Q4_K_M native API replay received the same 513-token render, finished in 15.92 seconds, and got 0/6 exact items.",
         "matched_editor_attachment_q8": "The Q8_0 native API replay received the same 513-token render, finished in 17.66 seconds, and got 1/6 exact items. Q6 remains 2/6. None establishes a real editor save.",
+        "verified_omission_interventions": "With the same Q4 4K profile, the host absence sentence and the empty-array schema each returned exact abstention with zero decoded image tokens.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "verified_omission_interventions": {"evidence_reference": "reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json", "evidence_sha256": "361ff8b1c71e24fa2bdaf4570451f0179e48ec3302a6b6ef53df784a7700411b"},
         "matched_source_implementation": {"evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json", "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"},
         "implementation_prompt_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json", "evidence_sha256": "ed540b90c3326bba576d50e3770774c9158f843544eefe6e79f6181a36f10bae"},
         "matched_editor_attachment_q8": {"evidence_reference": "reports/2026-12-16-qwen35-q8-continue-read-only-audit.json", "evidence_sha256": "6119da9f9854d38cac45c26400283700ee5ff2c7c6d158c70b6b9fd17e428832"},
@@ -3464,9 +3466,11 @@
         "sync_planner_stock_opening": "The stock 16K CPU opening returned a read and a save for CLAUDE.md in one turn. Both calls were rejected before execution. The changed-rule reread and two saved edits remain open.",
         "sync_planner_read_only_opening": "With read_file as the only offered tool, the native 16K opening proposed two reads of CLAUDE.md. The single-call rubric stopped the turn before tool execution. No source or saved-edit grade was assigned.",
         "sync_planner_opening_2k_resource_stop": "The 2K stock opening matched the earlier 16K render and produced five incomplete tool-call fragments. Available RAM crossed the 2.5 GiB running floor. The read-only condition and the full saved-edit workflow remain open.",
+        "matched_cpu_kv_precision": "Five F16-cache replies matched the Q8-cache requests. Native allocation rose from 119 to 224 MiB and the frozen median from 2/10 to 6/10; all held-out carried-stock results stayed at 3/18.",
         "full_checklist_complete": false
       },
       "checklist_evidence": {
+        "matched_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.json", "evidence_sha256": "26b72d04afcac1d92ec9180e683551542cebfdfb17def42404d9edc0754ea0a3"},
         "sync_planner_stock_opening": {"evidence_reference": "reports/2026-12-16-qwen3-q8-native-sync-16k-stock.json", "evidence_sha256": "4e0631a0db7d319a9c506983be7a1eac460579f7361ffd30d872be50f93461ff"},
         "sync_planner_read_only_opening": {"evidence_reference": "reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json", "evidence_sha256": "80b58909cd07b7ed88343b376d8f64132923901136d9606b414f2d9b51566334"},
         "sync_planner_opening_2k_resource_stop": {"evidence_reference": "reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json", "evidence_sha256": "3f47039e32f6a7486f2d3d60bdae300543669683d72cf77c963d61838ea80e06"},
@@ -3633,12 +3637,14 @@
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "initial evidence published; weights retained",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean and float capacity and correctly handled fractional expiry. It accepted NaN and retained the value afterward.",
+        "matched_short_stream_speculation": "Plain, loaded-and-blocked, one-proposal and three-proposal CPU controls emitted identical 32-token prefixes. One accepted 15/15 with 104.32 s wall time. Three accepted 22/24 with 104.20 s wall time and a later first token. These are telemetry controls.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
       "checklist_evidence": {
+        "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_response": {
           "evidence_reference": "reports/2026-12-15-bonsai-prism-weighted-loader-controls.json",
@@ -3781,11 +3787,13 @@
         "matched_qad_attachment_reasoning256": "The 256-token condition matched the 128-token render byte for byte. Its completed answer incorrectly described falsy overrides, contradicted itself on unknown keys and omitted the Claude router.",
         "matched_stock_precision_resident_caps": "Stock Q4 got 3/6 in 54.57 seconds and stock Q6 got 5/6 in 456.64 seconds at 1.25 GiB resident. The matched 1.50 GiB Q6 prefix stopped on 3.25 GiB available system RAM.",
         "matched_stock_q4_attachment_grade": "The stock Q4 finished the exact four attachments with 3/6 review items. Its source list omitted the Claude router and named the unattached prior Python rule as a source used.",
+        "qad_cpu_kv_precision": "The exact QAD seed-74 inventory replay preserved 9/10 frozen and 13/18 carried checks with Q8 and F16 cache. The allocated attention KV fell from 29.00 to 15.41 MiB with Q8.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "qad_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.json", "evidence_sha256": "5ec149614d9481a507dd7da0b0cf23e68a3d7501f1bec21e0bfe5fe205b2f247"},
         "stock_q4_source_implementation": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation.json", "evidence_sha256": "003200d2201058d595140a1b0cc4671542330c01b1e60d16a8ccfe39255e0c4c"},
         "stock_q4_implementation_larger_allowance": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-output2048.json", "evidence_sha256": "51965fd32e6ba3c6891e18df67ae66004a6e7216c6e9c102ca1f9931565b151b"},
         "stock_q4_implementation_source_only_cue": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-source-only.json", "evidence_sha256": "b6df9d84782a9ae14bbaed375b8bf14cab6aa56fdff8a2448ebfa1f32ca84fd3"},

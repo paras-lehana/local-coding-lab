@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-16",
+  "scope": "same 35-token native prompt and capped 32-token streaming output",
+  "request_body_sha256": "cee92466fa78ff8490bf1eafae9183b898393048a27157a5c143dd4580dd727c",
+  "equal_visible_bytes": true,
+  "quality_scoring": "telemetry-only",
+  "runtime_argv_variant": "same base CPU server arguments with only the MTP head and proposal configuration added",
+  "wall_gain_percent": 10.481554388073167,
+  "first_content_delay_seconds": 6.291622999939136,
+  "arms": {
+    "plain": {
+      "native_report": "reports/2026-12-16-bonsai-plain-stream-native.json",
+      "native_report_sha256": "64db8122c0caa0e7d391f6c04c1d64e2418208b8c1421ac42e2099f7d9bd775d",
+      "native_job_sha256": "477986527f5dacbf619767a6d6c2ce021959cae1f2087e2b37845c4f5f52f23b",
+      "response_visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 35,
+        "total_tokens": 67,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 116.53133350005373,
+        "finish_reason": "length",
+        "first_event_seconds": 26.90456030005589,
+        "first_content_seconds": 26.9048542000819,
+        "error": null
+      },
+      "native": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 26843.97,
+        "prompt_per_token_ms": 766.9705714285715,
+        "prompt_per_second": 1.3038309907215662,
+        "predicted_n": 32,
+        "predicted_ms": 89626.56,
+        "predicted_per_token_ms": 2891.1793548387095,
+        "predicted_per_second": 0.3458796142572023
+      },
+      "draft_counters": null,
+      "entry_gib": {
+        "ram": 6.165363311767578,
+        "available_commit": 9.687362670898438
+      },
+      "low_gib": {
+        "ram": 3.4570579528808594,
+        "available_commit": 8.941242218017578
+      },
+      "working_set_peak_gib": 2.7500381469726562
+    },
+    "one-proposal": {
+      "native_report": "reports/2026-12-16-bonsai-one-proposal-stream-native.json",
+      "native_report_sha256": "b26b126aba41bb80de6c69ad0906b8a369f00d303c42fd28901d5787730abcdb",
+      "native_job_sha256": "7c0787ef4661214fbb4911e818d6636f72d5eece4b5e01f28c70b11ae17ee2b6",
+      "response_visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 35,
+        "total_tokens": 67,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "wire": {
+        "wall_seconds": 104.31703840009868,
+        "finish_reason": "length",
+        "first_event_seconds": 33.19619370007422,
+        "first_content_seconds": 33.196477200021036,
+        "error": null
+      },
+      "native": {
+        "cache_n": 0,
+        "prompt_n": 35,
+        "prompt_ms": 33137.985,
+        "prompt_per_token_ms": 946.7995714285714,
+        "prompt_per_second": 1.0561897472040016,
+        "predicted_n": 32,
+        "predicted_ms": 71119.264,
+        "predicted_per_token_ms": 2294.1698064516127,
+        "predicted_per_second": 0.435887525495202,
+        "draft_n": 15,
+        "draft_n_accepted": 15
+      },
+      "draft_counters": {
+        "generated": 32,
+        "drafted": 15,
+        "accepted": 15
+      },
+      "entry_gib": {
+        "ram": 5.763755798339844,
+        "available_commit": 9.786094665527344
+      },
+      "low_gib": {
+        "ram": 2.9838905334472656,
+        "available_commit": 8.857959747314453
+      },
+      "working_set_peak_gib": 2.750072479248047
+    }
+  }
+}

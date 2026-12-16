@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · compare Bonsai drafting on the RTX 3080 workstation.**
+On the guarded CPU profiles, one proposal accepted 15/15 and reduced
+total time from 116.53 to 104.32 s. Three proposals accepted 22/24 and
+took 104.20 s overall. All four controls produced identical visible
+bytes. The larger head runtime footprint and slower first text remain
+important for the compact Bonsai article's fit and agent claims.
+[Four-arm telemetry](reports/2026-12-16-bonsai-four-short-streams.md)
+
 **16 December · test the effect of KV precision on code quality.**
 With fixed Qwen3 Q8 weights, F16 KV increased the 2K cache from 119 to
 224 MiB and lifted the frozen inventory median from 2/10 to 6/10. The

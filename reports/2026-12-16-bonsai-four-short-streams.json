@@ -1,0 +1,92 @@
+{
+  "scope": "matched short-stream telemetry, all caps reached",
+  "quality_scores_assigned": 0,
+  "native_replies": 4,
+  "arms": {
+    "plain": {
+      "wall_s": 116.53133350005373,
+      "first_visible_s": 26.9048542000819,
+      "decode_tps": 0.3458796142572023,
+      "draft_settings": null,
+      "draft_counter": null,
+      "working_set_gib": 2.7500381469726562,
+      "low_available_commit_gib": 8.941242218017578,
+      "visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "evidence": {
+        "report": "reports/2026-12-16-bonsai-plain-stream-native.json",
+        "sha256": "64db8122c0caa0e7d391f6c04c1d64e2418208b8c1421ac42e2099f7d9bd775d"
+      },
+      "wall_improvement_percent": 0.0,
+      "matches_plain_visible_bytes": true
+    },
+    "loaded-blocked": {
+      "wall_s": 112.99505100003444,
+      "first_visible_s": 33.98705889994744,
+      "decode_tps": 0.3923669887932141,
+      "draft_settings": {
+        "--spec-draft-n-max": "1",
+        "--spec-draft-depth-max": "1"
+      },
+      "draft_counter": {
+        "generated": 32,
+        "drafted": 0,
+        "accepted": 0
+      },
+      "working_set_gib": 2.7500381469726562,
+      "low_available_commit_gib": 8.883731842041016,
+      "visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "evidence": {
+        "report": "reports/2026-12-16-bonsai-loaded-blocked-stream-native.json",
+        "sha256": "52e8b435547a7eecd148f3515cf6d44e56687c60dd6f7b5dd1f9c5f0e9b37fb7"
+      },
+      "wall_improvement_percent": 3.034619439944597,
+      "matches_plain_visible_bytes": true
+    },
+    "one-proposal": {
+      "wall_s": 104.31703840009868,
+      "first_visible_s": 33.196477200021036,
+      "decode_tps": 0.435887525495202,
+      "draft_settings": {
+        "--spec-draft-n-max": "1",
+        "--spec-draft-depth-max": "0"
+      },
+      "draft_counter": {
+        "generated": 32,
+        "drafted": 15,
+        "accepted": 15
+      },
+      "working_set_gib": 2.750072479248047,
+      "low_available_commit_gib": 8.857959747314453,
+      "visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "evidence": {
+        "report": "reports/2026-12-16-bonsai-one-proposal-stream-native.json",
+        "sha256": "b26b126aba41bb80de6c69ad0906b8a369f00d303c42fd28901d5787730abcdb"
+      },
+      "wall_improvement_percent": 10.481554388073167,
+      "matches_plain_visible_bytes": true
+    },
+    "three-proposals": {
+      "wall_s": 104.20120180002414,
+      "first_visible_s": 39.285705300047994,
+      "decode_tps": 0.47755956831572816,
+      "draft_settings": {
+        "--spec-draft-n-max": "3",
+        "--spec-draft-depth-max": "0"
+      },
+      "draft_counter": {
+        "generated": 32,
+        "drafted": 24,
+        "accepted": 22
+      },
+      "working_set_gib": 2.7500762939453125,
+      "low_available_commit_gib": 8.31502914428711,
+      "visible_sha256": "a21408da93d875a3cf65256d217b7e4dde22c1706ca453d7829212244b2c1925",
+      "evidence": {
+        "report": "reports/2026-12-16-bonsai-three-proposals-stream-native.json",
+        "sha256": "969d1742ae611e46f0c925179d8210e0bbcd206514478183a32e64f747b0923a"
+      },
+      "wall_improvement_percent": 10.580958210714986,
+      "matches_plain_visible_bytes": true
+    }
+  }
+}

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 21:30 IST. Seal the plain, blocked and two proposal depths.**
+Bonsai's four short streams reached the same cap and emitted identical
+visible bytes. The one-proposal arm accepted 15/15. Three accepted
+22/24 with a similar wall time and a later first visible token.
+The ledger preserves 2,706 prior seals and now has 2,709 snapshots
+across 2,146 configurations. Continue to the exact QAD cache controls
+at seeds 73 and 75 under the recovered weighted queue.
+[Four-way evidence](../reports/2026-12-16-bonsai-four-short-streams.md) · [Adoption](../reports/2026-12-16-bonsai-speculation-streams-adoption.json)
+
 **16 December 21:13 IST. Recover the Bonsai reservation and measure the plain stream.**
 The failed handoffs sent zero requests. The corrected layout kept its
 reservation manifest and observer trace separate from the native plan

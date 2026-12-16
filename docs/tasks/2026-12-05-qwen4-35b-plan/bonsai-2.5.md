@@ -276,6 +276,19 @@ for the identical input with the external MTP head. The actual
 coding and failed-read recovery checks stay separate.
 [Plain native stream](../../../reports/2026-12-16-bonsai-plain-stream-native.json)
 
+The matched one-proposal stream accepted 15/15 drafts and reached the
+same 32-token prefix in 104.32 s. Its first visible token took 33.20 s.
+Compare with the head loaded and proposals blocked, then with three
+proposals, before selecting a speculation mode for real coding.
+[Matched stream comparison](../../../reports/2026-12-16-bonsai-one-proposal-vs-plain.md)
+
+All four short streams subsequently closed on the same visible bytes.
+The blocked arm proposed zero tokens. Three proposals accepted 22/24
+and effectively tied one proposal on wall time, while first text took
+6.09 s longer and available commit reached a lower minimum. Carry
+one proposal into the next capped coding and failed-read tests.
+[Four-way telemetry](../../../reports/2026-12-16-bonsai-four-short-streams.md)
+
 The archived perfect frozen cache rejects Boolean and float capacities.
 It still accepts NaN and retains the value after a 1,000,000-tick change.
 [Matched constructor tests](../../../reports/2026-12-16-ttl-constructors-across-archive.md)

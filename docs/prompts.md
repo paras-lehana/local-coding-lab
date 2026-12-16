@@ -1,5 +1,22 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 21:37 IST | Complete the four Bonsai stream controls, compare the remaining QAD cache seeds and register the next coding workload | [Bonsai four-way report](../reports/2026-12-16-bonsai-four-short-streams.md) · [QAD three-seed report](../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-native.md) · [Current plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local model testing update
+
+What's done
+- Qwen4 remains the leading option for reading project instructions, citing sources and making a verified edit.
+- Cache precision changed coding behavior even with the same weights. LFM3 was more consistent with the higher-precision cache in this test.
+- Bonsai produced identical text in four short tests. One draft proposal offered the best observed balance between time to first text and overall completion.
+
+What's continuing
+- Run the longer Bonsai coding test and verify that Qwen4 rereads a changed rule and saves the correct second edit.
+- Finish the remaining model settings and editor trials under the existing memory limits.
+```
+
 | 2026-12-16 21:08 IST | Continue the matched cache and omission comparisons and recover the next Bonsai launch | [LFM3 cache comparison](../reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.md) · [Q4 omission controls](../reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json) · [Current scope](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 
 | 2026-12-16 20:56 IST | Measure KV precision on exact native requests and follow the next model | [Matched Qwen3 responses and allocation](../reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.md) · [Continuing plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |

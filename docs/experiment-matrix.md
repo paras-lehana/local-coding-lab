@@ -1,5 +1,19 @@
 # Experiment coverage index
 
+**16 December. Seal the two additional LFM3 cache controls.** The
+ledger has **2,711 snapshots across 2,148 configurations**. Seed 73
+completed and scored 8/10 frozen and 9/18 carried-stock. Seed 75
+reached its cap. The closed block's 9/18 score is a separate metric.
+All 2,709 earlier seals match.
+[Current table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/index.md) · [Adoption](../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-adoption.json)
+
+**16 December. Seal all four Bonsai speculation controls.** The ledger
+has **2,709 snapshots across 2,146 configurations**. The three added
+streams each reached the matching 32-token cap. Their verified draft
+counts and timings are linked to the plain baseline. All 2,706 earlier
+attempt seals match.
+[Current table pages](../reports/2026-12-16-experiment-tables-bonsai-speculation-streams-v1/index.md) · [Adoption receipt](../reports/2026-12-16-bonsai-speculation-streams-adoption.json)
+
 **16 December. Record the plain Bonsai short-stream baseline.** The
 ledger has **2,706 snapshots across 2,143 configurations**. The capped
 native reply contributes one timing and memory row with an

@@ -1,5 +1,26 @@
 # December article follow-up and experiment cursor
 
+**16 December 21:37 IST. Close the QAD Q8-cache seeds and register the full Bonsai cache task.**
+Seed 73 lost four carried-stock checks with Q8 K/V. Seed 75 reached the
+output cap, though its unchanged inner code still passed 9/18 in a
+separate replay. F16 remains the reference for the small QAD model.
+The one-proposal Bonsai profile is registered against the original
+TTL/LRU coding prompt with the 1,200-second whole-request deadline.
+It uses the same 9.5 GiB entry and 8 GiB runtime commit settings as
+the four short controls. Weighted Qwen4 and the full 16K source/edit
+observer continue to sample under the restored owner.
+[QAD cache report](../../../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-native.md) · [Bonsai controls](../../../reports/2026-12-16-bonsai-four-short-streams.md)
+
+**16 December 21:30 IST. Finish all four Bonsai short controls and advance to two LFM3 seeds.**
+All four native streams reached the requested 32 tokens with identical
+visible bytes. The blocked head reports zero proposals, the single
+proposal accepts 15/15 and the three-proposal arm accepts 22/24. One and
+three have almost the same total time, with one delivering the first
+text 6.09 s earlier. The ledger now has the four telemetry rows.
+LFM3 QAD advances with Q8 KV on seeds 73 and 75. Qwen4's weighted and
+serial workspace checks remain active.
+[Bonsai controls](../../../reports/2026-12-16-bonsai-four-short-streams.md) · [Latest matrix](../../../reports/2026-12-16-experiment-tables-bonsai-speculation-streams-v1/index.md)
+
 **16 December 21:13 IST. Capture Bonsai's plain-stream baseline.**
 The corrected reservation and admission trace allowed all 32 requested
 tokens to stream. First visible text took 26.90 s and the capped stream

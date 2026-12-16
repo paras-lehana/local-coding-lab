@@ -64,3 +64,9 @@ reservation and execution filenames had conflicted before earlier
 requests could start. Separate files let the plain run complete and
 kept the original **9.5 GiB** entry and **8 GiB** runtime commit limits.
 [Plain native stream](2026-12-16-bonsai-plain-stream-native.json) · [Reservation recovery](2026-12-16-bonsai-reservation-recovery.json)
+
+The next one-proposal run finished the same prefix in **104.32 s** and
+accepted **15/15** drafts. First visible text took **33.20 s**. The raw
+final text bytes matched the plain stream. Continue with the loaded
+head and proposals blocked, then the three-proposal control.
+[Measured pair](2026-12-16-bonsai-one-proposal-vs-plain.md)
