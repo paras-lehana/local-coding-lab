@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add verified budget trials on LFM3 Q6 and QAD.**
+The ledger holds **2,536 sealed attempts and 1,990 configurations**.
+Q6 reached the cap and QAD completed. Both show an applied 128-token
+budget. The separate draft grading adds zero native model requests.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-inventory-verified-effort-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-inventory-verified-effort-v1/manifest.json)
+· [QAD adoption](../reports/2026-12-16-lfm3-qad-inventory-verified-effort-adoption.json)
+· [Q6 adoption](../reports/2026-12-16-lfm3-q6-inventory-verified-effort-adoption.json)
+
 **16 December. Record both LFM3 reasoning controls.**
 There are **2,534 sealed attempts and 1,988 configurations**.
 Two new native requests reached the cap and preserve all 2,532

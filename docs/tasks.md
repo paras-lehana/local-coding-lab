@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete LFM3 QAD on the matched coding prompt.**
+The QAD reply stopped naturally in 23.56 seconds and scored 9/10
+frozen and 13/18 carried. Q6 hit the cap. Its separately selected
+closed draft earned the same scores and exposed the same possible
+partial update on an unknown SKU of quantity zero.
+[Matched results and archived draft grading](../reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.md)
+
 **16 December. Verify that LFM3's native reasoning budget activates.**
 The enforced 128-token budget separated reasoning, but the response
 still reached its 1,024-token cap. The format-only arm reproduced its

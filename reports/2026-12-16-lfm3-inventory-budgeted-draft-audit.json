@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-16",
+  "native_requests_this_pass": 0,
+  "original_native_outcomes_changed": false,
+  "file_or_network_mounts": 0,
+  "exact_draft_cases": {
+    "q4": {
+      "native_report_sha256": "cf736239c690e6ecbd24c669267990a5d6ae1362c04a1de01f2ce8364c6c7611",
+      "exact_native_response_sha256": "3ddd13e2532e5edf4d63e06af8527661c524997cd81e95859f1bec79429cb799",
+      "visible_sha256": "4fd03144db94f4d43f1873667b469931e4e5be0fd4cbc8febd8cb689089ea8e2",
+      "terminal": "length",
+      "count_matching_complete_fences": 1,
+      "tested_whole_reply": false,
+      "status": "archive-draft",
+      "source_sha256": "63c53008c7e67cfc5f1af2327174557521d1741f1a6230986adedcb5cafcf82a",
+      "visible_block_span": [
+        0,
+        1953
+      ],
+      "reviewed_type_name_only": true,
+      "screened_dunder_attributes": 1,
+      "frozen_behavior": {
+        "passed": 0,
+        "total": 1,
+        "checks": [
+          {
+            "label": "compile/load",
+            "passed": false,
+            "error": "ValueError: introspection is not allowed in a pure coding task"
+          }
+        ]
+      },
+      "type_name_diagnostic": {
+        "evaluator_sha256": "d436533193e82b3235243b748aacf8c4dcdda472a4e360cc30fc195e8dc61494",
+        "frozen_behavior": {
+          "passed": 6,
+          "total": 10,
+          "checks": [
+            {
+              "label": "atomic case 0",
+              "passed": true
+            },
+            {
+              "label": "atomic case 1",
+              "passed": false,
+              "error": "AssertionError: expected {'a': 5, 'b': 2}, got {'a': 3, 'b': 2}"
+            },
+            {
+              "label": "atomic case 2",
+              "passed": false,
+              "error": "AssertionError: expected False, got None"
+            },
+            {
+              "label": "atomic case 3",
+              "passed": false,
+              "error": "AssertionError: expected True, got None"
+            },
+            {
+              "label": "atomic case 4",
+              "passed": false,
+              "error": "AssertionError: expected True, got None"
+            },
+            {
+              "label": "validate all before mutation -1",
+              "passed": true
+            },
+            {
+              "label": "validate all before mutation 1.2",
+              "passed": true
+            },
+            {
+              "label": "validate all before mutation True",
+              "passed": true
+            },
+            {
+              "label": "validate all before mutation '2'",
+              "passed": true
+            },
+            {
+              "label": "validate all before mutation None",
+              "passed": true
+            }
+          ]
+        },
+        "carried_stock": {
+          "sequential": {
+            "joint_passes": 3,
+            "return_exact": 7,
+            "stock_exact": 3,
+            "rejected_stock_untouched": 7,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          },
+          "independent": {
+            "joint_passes": 5,
+            "return_exact": 6,
+            "stock_exact": 8,
+            "rejected_stock_untouched": 5,
+            "requests_untouched": 18,
+            "total": 18,
+            "rejected": 8
+          }
+        }
+      }
+    },
+    "q6": {
+      "native_report_sha256": "94bee604c9782b89a13440aa3ed338307f79f7bacc23840ab752ac6d80987f1e",
+      "exact_native_response_sha256": "c79cc4c4c17865960f4ac20175fd7bf4e6ca229a5303286743a5361fca04c2e9",
+      "visible_sha256": "8e69a49edd8ca9cbb668d87c4602d4bd2cb77888d6daddfded734e4945bab61b",
+      "terminal": "length",
+      "count_matching_complete_fences": 1,
+      "tested_whole_reply": false,
+      "status": "archive-draft",
+      "source_sha256": "e23a381397719e211d65b8bcc2327047348bd1c3118a3e799b15cdcb5125ecba",
+      "visible_block_span": [
+        0,
+        2999
+      ],
+      "reviewed_type_name_only": false,
+      "screened_dunder_attributes": 0,
+      "carried_stock": {
+        "sequential": {
+          "joint_passes": 13,
+          "return_exact": 14,
+          "stock_exact": 13,
+          "rejected_stock_untouched": 6,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        },
+        "independent": {
+          "joint_passes": 16,
+          "return_exact": 16,
+          "stock_exact": 16,
+          "rejected_stock_untouched": 6,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        }
+      },
+      "frozen_behavior": {
+        "passed": 9,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": true
+          },
+          {
+            "label": "atomic case 1",
+            "passed": true
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "AssertionError: expected False, got True"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": true
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": true
+          }
+        ]
+      }
+    },
+    "qad": {
+      "native_report_sha256": "708f63472e328ebefb05216296c09980f9ae063e1bb9229da9227b5918253b9c",
+      "status": "has-own-terminal-grade",
+      "terminal": "stop"
+    }
+  },
+  "wasi_receipts": {
+    "frozen": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.412,
+      "peak_sampled_working_set_bytes": 310190080,
+      "available_ram_before_bytes": 5546614784,
+      "available_ram_minimum_bytes": 5291126784,
+      "stdin_sha256": "cd88b10e7564cbb98b8c8a2b008667c0d6a13091caaedefded516120464ca2f4",
+      "stdout_sha256": "2b35cd2bf80c134570a87480686c6cb4bfc76a102f5831918da4a68a54cda041",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "heldout-controls": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.427,
+      "peak_sampled_working_set_bytes": 310108160,
+      "available_ram_before_bytes": 5553553408,
+      "available_ram_minimum_bytes": 5318791168,
+      "stdin_sha256": "9c4f0526ed58ef59e52ac2f242887e9f055818ab562ab3a3b0e6d3f422a10680",
+      "stdout_sha256": "baccb536a4f40b2ffc2358846c1229284b89244beead0a4434a05287a01c893d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "heldout-unmodified": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.291,
+      "peak_sampled_working_set_bytes": 309530624,
+      "available_ram_before_bytes": 5573898240,
+      "available_ram_minimum_bytes": 5142069248,
+      "stdin_sha256": "df6c234f99b12d7b2951ce90ee703a19ead2f205b7da9dae07edf54550c2e218",
+      "stdout_sha256": "47484c12dabd1512896d7cd64e30f0bf7576226242d7639b12fc0dbb6d60a534",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "q4-exact-screen": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.119,
+      "peak_sampled_working_set_bytes": 310353920,
+      "available_ram_before_bytes": 5493194752,
+      "available_ram_minimum_bytes": 5193396224,
+      "stdin_sha256": "70eea3ea1758f488de4fb075532ba0c67ed417aab7e73b1055cda7c7269f24a4",
+      "stdout_sha256": "cd3705e949d24f2fab1b9e309fca4519b24a7937ec9ea50606949262f8da82b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "q4-exact-heldout": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.21,
+      "peak_sampled_working_set_bytes": 309915648,
+      "available_ram_before_bytes": 5449187328,
+      "available_ram_minimum_bytes": 5236539392,
+      "stdin_sha256": "641b780cd09f5492b6e1218bb7e5f2488e2ba54c48a616eeb0b0d65049dcbacc",
+      "stdout_sha256": "f96af849710ea48063128e1d348d608380de3261ca1b9bdfe4bb9d1c302c3a75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "wasi_artifacts": {
+    "wasmtime-v50.0.4-x86_64-windows.zip": {
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.4/wasmtime-v50.0.4-x86_64-windows.zip",
+      "bytes": 13163526,
+      "sha256": "6ce6b561ed9c0453dea9d996cc96df7e577abb00cd66334039232b615dec8ba1"
+    },
+    "python-3.12.0.wasm": {
+      "url": "https://github.com/vmware-labs/webassembly-language-runtimes/releases/download/python/3.12.0%2B20231211-040d5a6/python-3.12.0.wasm",
+      "bytes": 26267204,
+      "sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "wasmtime.exe": {
+      "bytes": 39529984,
+      "sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48"
+    }
+  },
+  "original_checks_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+  "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "grading_scope": "One complete fenced function selected by exact archived bytes, without changing the native final grade."
+}

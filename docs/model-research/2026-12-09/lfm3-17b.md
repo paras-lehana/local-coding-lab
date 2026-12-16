@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Compare QAD, Q6 and Q4 with the same native budget.**
+QAD delivered a finished inventory answer in 23.56 s. It scored
+9/10 frozen and 13/18 carried-stock, with an unknown-zero bug and
+a source-format failure. Q6 reproduced those behavior scores only
+in the separately isolated fenced draft after the capped reply.
+Q4's reviewed draft had 6/10 frozen and 3/18 carried-stock.
+[Full checkpoint comparison](../../../reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.md)
+
 **16 December. Confirm the actual LFM3 reasoning cutoff.**
 The native sampler enforced 128 reasoning tokens and routed 554
 characters separately. Both the format-only arm and the bounded

@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Measure QAD's completed code against the same prompt.**
+LFM3 QAD reached 9/10 frozen and 13/18 carried on a natural finish.
+The capped Q6 run reached the same grades only in a separately
+measured draft. Both leave the earlier larger-model 18/18 result
+ahead on carried stock. The ledger has **2,536 attempts and 1,990
+settings** across **58 response-observed checkpoints**.
+[Results and resource settings](../../../reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.md)
+
 **16 December. Route LFM3's budgeted reasoning into its own field.**
 The native budget worked. Neither Q4 effort case finished the code
 under 1,024 total tokens. The ledger holds **2,534 attempts and

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Close the budgeted LFM3 precision comparison.**
+[Completed QAD result and the Q6 draft](#16-december-2026--lfm3-qad-versus-q6-and-q4)
+
 **16 December. Separate LFM3 reasoning with a verified native budget.**
 [Evidence and Q6 follow-up](#16-december-2026--lfm3-reasoning-budget-and-format)
 
@@ -11371,3 +11374,46 @@ precision test. Record residency separately.
 
 LFM3 Q4 respected the native reasoning budget and still ran out of
 reply tokens. Preserve the two outcomes without an inferred code score.
+
+## 16 December 2026 — LFM3 QAD versus Q6 and Q4
+
+### A. Executive summary
+
+LFM3 QAD completed the inventory prompt with 9/10 frozen and 13/18
+carried-stock behavior. Q6 and Q4 did not finish.
+
+### B. Technical summary
+
+The three runs used the same 170 input IDs, seed and verified
+128-token budget. Isolated drafting tests found that Q6 already
+contained a complete fenced function despite its capped response.
+Stage timing and resident memory are reported by deployment.
+[Complete evidence](../reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Continue through precision variants | Q6 and QAD each added a native budgeted attempt. |
+| Judge code behavior | QAD 9/10 frozen and 13/18 carried. Q6 matched the draft scores with the terminal status preserved. |
+| Test instruction-heavy work next | Reuse the exact six-source tool returns with independent provenance. |
+
+### D. Additional finding
+
+The shared edge case is a missing SKU requested with quantity zero.
+Checking available quantity alone can permit a partial update.
+
+### E. Pending
+
+The six-source continuation, actual live file discovery, heavier
+models, and the rest of the expanded checklists.
+
+### F. Next decision
+
+Reproduce the delivered six-file context and grade facts and
+citations. Keep current file discovery claims tied to observed reads.
+
+### G. Manager copy block
+
+QAD answered in 23.56 seconds. Its fenced inventory code had useful
+behavior and still failed the exact format and atomicity edge case.
