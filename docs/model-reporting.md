@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**17 December. Grade the 30,724-token cold answer.** Qwen3.5 Q4
+finished at the longer allowance. Its seven exact facts and three
+citations matched the earlier 18K grade. The checklist keeps changed
+sources, exact repeat and source omission open at this input length.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Native cold result](../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md)
+
 **16 December. Seal the stock LFM3 Q6 tool workflow.** This 8K F16 CPU
 configuration delivered all six frozen sources and reached its final
 output limit. The checklist records a successful retrieval and an

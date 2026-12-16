@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 00:03 IST. Close and grade the 30,724-token cold retry.**
+It matched all input token IDs and returned 7/7 facts and 3/6 citations
+in 1,100.67 seconds. The CPU attention arena stayed at 108 MiB and the
+runtime saved three 19.27 MiB checkpoints. The next observer prioritizes
+Qwen4 changed-rule, compact Inkling SQLite and then Bonsai's one-proposal
+TTL/LRU test at their reviewed memory floors.
+[Cold result](../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md) · [Matrix](experiment-matrix.md)
+
 **16 December 23:45 IST. Start the larger-batch 30,724-token request.**
 The Qwen4 and Inkling admission window peaked at 10.952 GiB available
 commit against their 12 GiB floor. It closed with zero requests. The lower

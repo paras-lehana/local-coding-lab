@@ -1,5 +1,18 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 00:03 IST | Finish the 30,724-token cold context retry and advance the serial model queue | [Cold result](../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md) · [Current matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen3.5 completed the 30,724-token case in 18 minutes 21 seconds, with all seven facts and three of six citations correct.
+- The attention cache stayed at 108 MiB. Three additional checkpoints used about 58 MiB combined.
+- LFM3 Q6 read all six instruction files and ran out of output before giving an answer.
+- Qwen4 remains the strongest measured choice for instruction-heavy coding. The queue advances to Qwen4, Inkling or Bonsai as memory permits.
+```
+
 | 2026-12-16 23:40 IST | Continue the live LFM3 six-file run and move to the next verified candidate | [LFM3 result](../reports/2026-12-16-lfm3-q6-eager-grounding-review.md) · [Queue and checkpoints](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 
 #### G. Manager Copy Block

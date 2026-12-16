@@ -1741,6 +1741,15 @@ and began prefill with 6.287 GiB available RAM and 10.491 GiB available
 commit. Reopen the Qwen4 and Inkling rows at their reviewed floors after
 the cold request closes. [Admission and verified launch](../../../reports/2026-12-16-30k-batch32-launch-and-admission.json)
 
+**17 December 00:03 IST.** The batch-32 cold trial processed all 30,724
+tokens. It passed 7/7 facts and 3/6 citations in 1,100.67 seconds.
+The fresh successor checks Qwen4 API, compact Inkling SQL and then the
+Bonsai one-proposal frozen TTL/LRU request. Bonsai retains its reviewed
+5.45 GiB available-RAM and 9.5 GiB available-commit entry window.
+For context, the next exact repeat needs a fresh process that retains
+the complete cold prompt in its slot. Follow it with the middle edit
+and a separate omission control. [Completed cold report](../../../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

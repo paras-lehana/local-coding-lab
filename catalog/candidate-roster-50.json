@@ -1759,6 +1759,7 @@
         "report_retirement_review": "Historical Q8 retirement is documented. Both Q8_0 and Q6_K are now retained for the same-runtime comparison. Expanded tests remain open.",
         "supplied_source_replay": "The Q4 citation-enum continuation supplied six archived source bodies and finished with 3/9 facts and 1/8 exact citations. It executed no new file reads.",
         "context_kv_precision_controls": "In a matched 16K CPU checkpoint test, F16 and Q8 reused the same tokens. Q8 reserved 90 MiB less KV. Both formats retained other incomplete schema or citation checks.",
+        "occupied_30724_batch32_cold": "The 32K Q4/Q4 CPU slot processed all 30,724 verified input tokens and finished in 1,100.67 seconds. Exact result 7/7 facts and 3/6 citations. The attention arena stayed at 108 MiB and the runtime saved three 19.27 MiB recurrent checkpoints. Repeat, changed source and omission are pending at this input length.",
         "context_message_boundary_control": "An earlier user-message boundary restored 1,951 of 4,129 input tokens after a middle source edit.",
         "context_message_boundary_8212": "The 8,212-token split restored 3,992 tokens after a source edit and 8,208 on exact repeat.",
         "context_message_boundary_12260": "The 12,260-token split restored 6,016 tokens after a source edit and 12,256 on exact repeat.",
@@ -1786,6 +1787,7 @@
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "occupied_30724_batch32_cold": {"evidence_reference": "reports/2026-12-16-qwen35-q4-30724-batch32-cold-native.json", "evidence_sha256": "6c125806959b6c8893b52c29cf9dcc83e04dab54bab52a529b0a21522aabee01"},
         "verified_omission_interventions": {"evidence_reference": "reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json", "evidence_sha256": "361ff8b1c71e24fa2bdaf4570451f0179e48ec3302a6b6ef53df784a7700411b"},
         "matched_source_implementation": {"evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json", "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"},
         "implementation_prompt_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json", "evidence_sha256": "ed540b90c3326bba576d50e3770774c9158f843544eefe6e79f6181a36f10bae"},

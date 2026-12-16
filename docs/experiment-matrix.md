@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**17 December. Seal the completed 30,724-token cold request.**
+The ledger has **2,727 snapshots across 2,164 configurations**.
+The batch-32 Q4/Q4 CPU run scored 7/7 facts and 3/6 citations. It
+preserves all 2,726 preceding seals.
+[Current tables](../reports/2026-12-16-experiment-tables-qwen35-q4-30724-batch32-cold-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-30724-batch32-cold-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen35-q4-30724-batch32-cold-adoption.json)
+
 **16 December. Seal the original LFM3 Q6 six-file attempt.**
 The ledger has **2,726 snapshots across 2,163 configurations**.
 The six delivered tool bodies and final output cap are recorded.

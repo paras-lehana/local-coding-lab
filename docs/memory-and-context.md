@@ -1,5 +1,13 @@
 # RAM, VRAM, quantization and context
 
+**17 December. Measure real CPU cache use through 30,724 input tokens.**
+Qwen3.5's 32K slot kept its Q4/Q4 attention allocation at 108 MiB.
+It saved 19.27 MiB recurrent checkpoints at input positions 15,248,
+30,692 and 30,720. The server reached 0.796 GiB sampled working set
+and 0.524 GiB sampled private memory. Windows reached 3.80 GiB available
+RAM. The request finished in 1,100.67 seconds with 7/7 facts and
+3/6 citations. [Paired context and RAM results](../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md)
+
 **16 December. Measure live Qwen3 cache allocation at 2K.** The same
 164-token request reserved **119 MiB** with Q8_0 K/V and **224 MiB** with
 F16 K/V. With the Q8_0 model weights fixed, the peak model working set
