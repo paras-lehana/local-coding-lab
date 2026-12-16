@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 14:51 IST. Close the matched Qwen3.5 screenshot Jobs.**
+Both quants copied 10/12 fields in fenced arrays. Both invented
+diagnostics on the matched controls without an image. The typed Q6
+follow-up keeps the screenshot and the question unchanged.
+[Matched image and omission evidence](../reports/2026-12-16-qwen35-q6-q8-4k-screenshot.md)
+
 **16 December 14:44 IST. Verify Bolt media and switch to the compact projector.**
 Bolt decoded 253 image tokens and crossed the host RAM stop before
 a complete OCR reply. Its zero-image control invented diagnostics.

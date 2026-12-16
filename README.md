@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Score Qwen3.5 screenshot reads across Q6 and Q8.** Both
+decoded 882 image tokens and copied 10/12 fields in fenced arrays.
+Both omitted-image responses invented diagnostics. The ledger has
+2,633 attempts and 2,087 configurations.
+[Matched vision evidence](reports/2026-12-16-qwen35-q6-q8-4k-screenshot.md)
+
 **16 December. Verify Bolt E4B image delivery on CPU.** It decoded
 253 image tokens before the available-RAM stop. Its no-image answer
 invented two rows. The ledger has 2,629 attempts and 2,083 configurations.

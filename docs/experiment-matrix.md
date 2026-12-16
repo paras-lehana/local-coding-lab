@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal Qwen3.5 Q6 and Q8 native screenshot results.** Both
+scored 10/12 fields inside the unchanged fenced arrays. Both failed
+the raw output contract and missed abstention. The ledger has
+**2,633 attempts across 2,087 configurations**.
+[Matched vision comparison](../reports/2026-12-16-qwen35-q6-q8-4k-screenshot.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q6-q8-4k-screenshot-v1/index.md)
+
 **16 December. Record the first Bolt E4B CPU screenshot pair.** The
 projector decoded 253 image tokens before an available-RAM stop.
 The complete omission reply failed abstention. The ledger has

@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December 14:51 IST. Complete the compact native screenshot pair.**
+Both Qwen3.5 quants decoded the same 882 image tokens and copied
+10/12 fields inside fenced arrays. They both failed the no-image
+condition. The next Q6 scope changes only the response schema. The
+weighted Qwen4 and LFM3 profiles remain first in the admission queue.
+[Native screenshot comparison](../../../reports/2026-12-16-qwen35-q6-q8-4k-screenshot.md)
+
 **16 December 14:44 IST. Move from Bolt's screenshot to the compact Qwen projector.**
 Bolt E4B decoded 253 image tokens before the available-RAM stop.
 The omitted-image reply invented two diagnostics and a build commit.
