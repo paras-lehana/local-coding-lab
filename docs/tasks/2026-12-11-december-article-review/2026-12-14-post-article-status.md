@@ -1,5 +1,23 @@
 # December article review and running comparison
 
+**16 December. Check the newest source and context results against the leaders.**
+The ledger has **2,596 sealed attempts across 2,050 configurations**.
+There are **58 trained checkpoints with native replies** and **zero fully
+closed expanded checklists**. The latest diagnostics do not change the
+measured editor, SQLite, or long-history leaders below.
+
+| Follow-up | Current evidence and next test |
+|---|---|
+| Instruction recovery | LFM3 QAD's added cue recovered 4/7 required null values after a failed read with 0/7 null citations. On a successful read, it fell from 9/9 facts and 7/8 citations to 3/9 and 1/8. Keep the original wording as the success baseline and require the live editor to demonstrate real recovery. |
+| Occupied history | At 4,129 supplied tokens in a single 32K CPU slot, Qwen3.5 Q4 weights reserved 204 MiB at Q8/Q8, 156 MiB at Q8/Q4 and 108 MiB at Q4/Q4. The three formats reused the same tokens. The Q8/Q8 18,421-token reference recovered 7/7 facts and 3/6 citations per source-backed turn. The matched Q4/Q4 test has registered for a fresh launch check. |
+| Next weighted model | The six-setting observer retains Qwen4, LFM3 Q6 and the queued Qwen3.5 controls. Qwen4 needs 7 GiB available RAM and 12 GiB available commit. The compact observer checks its own 4.90 and 5.0 GiB floors before claiming the serial slot. |
+| Alternative engines | Tandem v0.7.2 has verified source and a passing Windows header test. The full CUDA configure still needs 12.25 GiB available commit. Strata's signed Windows Qwen4 package passed source routing and needs 38.87 GiB free for the fresh Compact route. Neither run has added a comparable weighted result. |
+
+[LFM3 cue and grammar](../../../reports/2026-12-16-lfm3-qad-override-error-cue.md)
+[Three KV formats](../../../reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv.md)
+[18,421-token baseline](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+[Serial cursor](2026-12-14-article-followup-and-resume.md)
+
 **16 December. Measure mixed cache precision on the 32K slot.**
 The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
 204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive
