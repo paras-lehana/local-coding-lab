@@ -1,0 +1,44 @@
+{
+  "queue_identity": {
+    "pid": 125292,
+    "born": 1797372722.960179
+  },
+  "restoration_marker_sha256": "2060a79f716466b023349e26581082b5ccb2515a3ee2907f65097871ed791444",
+  "closed_native_job_sha256": "2a3592e14de8a618515760d24a7322e820302baf8951e53ec57765f052a23356",
+  "reported_status_before": "stopped",
+  "windows_thread_before": [
+    {
+      "id": 106264,
+      "state": "Wait",
+      "reason": "Suspended"
+    }
+  ],
+  "windows_thread_after": [
+    {
+      "id": 106264,
+      "state": "Wait",
+      "reason": "UserRequest"
+    }
+  ],
+  "last_sample_before": {
+    "unix": 1797381601.591926,
+    "ram_bytes": 5214007296,
+    "commit_bytes": 5751156736,
+    "disk_bytes": 13894103040,
+    "eligible_profile": null,
+    "streak": 0
+  },
+  "first_fresh_sample_observed": {
+    "unix": 1797381955.1619835,
+    "ram_bytes": 5273542656,
+    "commit_bytes": 5666705408,
+    "disk_bytes": 13891428352,
+    "eligible_profile": null,
+    "streak": 0
+  },
+  "operations_on_owned_observer": 1,
+  "other_processes_modified": 0,
+  "date": "2026-12-16",
+  "verified_against": "Exact observer PID, birth, pinned plan and complete owned Job closeout. The resumed process appended fresh resource telemetry.",
+  "new_native_requests": 0
+}

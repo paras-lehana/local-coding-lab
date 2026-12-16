@@ -1,5 +1,19 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Give LFM3 1,024 tokens for the same inventory task.**
+Both runs still ended at the output cap after about 63 seconds.
+Visible reasoning started with a literal think tag and remained
+unclosed while the reasoning field stayed empty. No answer reached
+the code grader.
+[Extended comparison and exact prefix audit](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+**16 December. Run the frozen inventory prompt at 512 output tokens.**
+All five Q4 responses hit the cap. First visible text came in
+1.50 to 1.80 seconds and peak working set was 1.159 GiB. No code
+score was awarded. The 1,024-token follow-up covers greedy and
+sampled seed 74 before the candidate is judged on the task.
+[Measured CPU profile and exact requests](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
 **16 December. Verify the earlier typed source trials.** All six archived
 Q4, Q6 and QAD source replies used the flat wrapper on b13016. That build
 supports both wrappers, so the typed-source comparisons retain their

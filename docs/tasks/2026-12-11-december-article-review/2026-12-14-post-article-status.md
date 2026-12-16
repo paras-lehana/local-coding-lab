@@ -1,5 +1,19 @@
 # December article review and running comparison
 
+**16 December. Close the extended LFM3 inventory comparison.**
+All seven LFM3 requests reached their caps. Two at 1,024 tokens
+reproduced the 512-token prefix and still showed visible thought
+without a final reply. Totals are **2,532 attempts, 1,986 settings
+and 58 checkpoints with native responses**. Measured leaders stand.
+[Extended evidence and settings](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+**16 December. Add the LFM3 bounded inventory attempt.**
+All five LFM3 replies reached 512 tokens before finishing. The ledger
+records **2,530 attempts across 1,984 settings**, with 58
+response-observed checkpoints. Reported compact and editor leaders
+remain the same. The LFM3 1,024-token case is a separate setting.
+[Current measurement](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
 **16 December. Close Qwen3.5's three-quant inventory comparison.**
 Coverage is **58 response-observed checkpoints, 2,525 sealed attempts
 and 1,980 configurations**. Q4 had the best observed behavior on this fixture, though every reply failed the raw-source

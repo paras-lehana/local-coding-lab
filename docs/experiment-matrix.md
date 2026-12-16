@@ -1,5 +1,23 @@
 # Experiment coverage index
 
+**16 December. Seal both extended LFM3 inventory attempts.**
+The matrix holds **2,532 sealed attempts and 1,986 configurations**.
+The 1,024-token settings ended at the cap and receive no correctness
+score. The preceding 2,530 seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-q4-bounded-inventory-extended-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-q4-bounded-inventory-extended-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-adoption.json)
+· [Extended results](../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+**16 December. Adopt LFM3's initial inventory runs.**
+The ledger holds **2,530 sealed attempts and 1,984 configurations**.
+The five new native requests reached their output cap across four
+settings. All 2,525 prior seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-q4-bounded-inventory-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-q4-bounded-inventory-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-q4-bounded-inventory-adoption.json)
+· [Native outcomes](../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
 **16 December. Finish the three-way bounded inventory comparison.**
 The ledger has **2,525 sealed attempts and 1,980 configurations**.
 The five Q8 requests add four settings and preserve the preceding

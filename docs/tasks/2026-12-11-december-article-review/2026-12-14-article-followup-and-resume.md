@@ -1,5 +1,26 @@
 # December article follow-up and experiment cursor
 
+**16 December. Measure LFM3 at 1,024 output tokens.**
+Greedy and sampled seed 74 extended their previous prefixes and
+reached the larger cap without delivering final code. The next
+LFM3 change should compare the `deepseek` stream format with and
+without an explicit 128-token native reasoning budget. The pinned
+server only installs that budget when its applied template exposes
+thinking end tags. Check the wire and final source for both cases.
+The weighted observer still had a suspended Windows thread after the
+cleanup receipt. An exact-identity recovery resumed it and verified a
+fresh admission sample. Use that fresh activity check in subsequent
+handoffs.
+[Observer recovery](../../../reports/2026-12-16-weighted-observer-thread-resume.json)
+[Measured extension](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+**16 December. Observe the LFM3 inventory output limit and extend it.**
+The smaller LFM3 Q4 Job fit apps-open conditions. All five native
+requests reached 512 tokens without finishing. An extended greedy
+and sampled request use 1,024 tokens and a 95-second request budget.
+The weighted Qwen4, LFM3 Q6 and Qwen3.5 event profiles keep priority.
+[Exact cutoffs and queue decision](../../../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
 **16 December. Close the bounded Qwen3.5 quant comparison.**
 Q4 beat Q6 and Q8 on this inventory fixture. Fifteen replies completed
 under the 1.25 GiB Job cap and all three repeated seed 75 exactly.
@@ -904,5 +925,5 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,525 sealed attempts, 1,980 configurations and zero fully closed expanded checklists**. The ledger includes both compact inventory seed comparisons. The roster pins the new evidence and keeps the remaining areas open.
+Current totals are **58 trained checkpoints with a response, 2,532 sealed attempts, 1,986 configurations and zero fully closed expanded checklists**. The ledger includes the three Qwen3.5 precision arms plus the 512- and 1,024-token LFM3 runs. The roster pins the new evidence and keeps the remaining areas open.
 [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md)

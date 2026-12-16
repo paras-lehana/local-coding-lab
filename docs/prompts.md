@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Extend LFM3's output cap and inspect visible reasoning.**
+[Matched prefixes and open effort issues](#16-december-2026--lfm3-at-1024-output-tokens)
+
+**16 December. Start LFM3 on the same inventory question.**
+[Output cutoffs and extended pair](#16-december-2026--lfm3-at-512-output-tokens)
+
 **16 December. Close Qwen3.5 Q8 and advance to LFM3.**
 [Matched quants, limits and next checkpoint](#16-december-2026--qwen35-q8-and-three-way-inventory-comparison)
 
@@ -11237,3 +11243,87 @@ and batch geometry as part of a model and runtime recipe comparison.
 
 The bounded profile works with desktop apps open. The three quants
 demonstrated repeatable output and substantial behavior failures.
+
+## 16 December 2026 — LFM3 at 512 output tokens
+
+### A. Executive summary
+
+Five LFM3 Q4 responses returned visible text and ended at the 512-token
+limit. The code robustness scores remain unset.
+
+### B. Technical summary
+
+The 171-token LFM3 render used native CPU F16 K/V and a 1.25 GiB Job,
+with seed and output cap confirmed in terminal settings.
+[Report and exact receipts](../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Advance to the next model | LFM3 1.7B Q4 completed five native attempts. |
+| Try settings and limits | Greedy and sample-74 are registered for 1,024 output tokens. |
+| Track everything | All five caps are logged with settings, usage and cleanup. |
+
+### D. Additional finding
+
+The source prompt yielded complete replies from every tested Qwen3.5
+quant at the same 512-token output cap.
+
+### E. Pending
+
+Complete the extended LFM3 attempt and verify any final source.
+The broader weighted, editor and context cases remain open.
+
+### F. Next decision
+
+Leave LFM3 at F16 K/V on this fixture. Compare the effect of answer
+space before changing KV or model weights.
+
+### G. Manager copy block
+
+LFM3 fit the smaller Job. The measured 512-token arm shows output
+limit behavior. It contributes no correctness verdict.
+
+## 16 December 2026 — LFM3 at 1,024 output tokens
+
+### A. Executive summary
+
+Both extended LFM3 replies reached the 1,024-token limit.
+Extra response space did not produce final code on these two trials.
+
+### B. Technical summary
+
+The 1,024-token completions matched the visible prefixes from the
+512-token trial. Visible content had an unclosed thinking tag. The
+dedicated reasoning field was empty.
+[Extended report and stream audit](../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Try a larger answer budget | Two native runs at 1,024 tokens and 95 seconds. |
+| Diagnose thinking behavior | Visible reasoning continued past the shorter cap despite the requested disabled template option. |
+| Keep the next model queue moving | The weighted owner resumed after normal Job cleanup. |
+
+### D. Additional finding
+
+A frontend that hides only the structured reasoning field may show
+this generated thinking verbatim.
+
+### E. Pending
+
+Confirm a reasoning-budget change on LFM3 with the exact request and
+a completed source reply. Keep the weighted, editor and context
+checklists open.
+
+### F. Next decision
+
+Check explicit native effort and stream separation before increasing
+the reply cap further.
+
+### G. Manager copy block
+
+All three Qwen3.5 quants finished this compact task. LFM3 reached
+its cap in all seven requests and has no score for this task.

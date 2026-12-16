@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the LFM3 failure persists at 1,024 tokens.**
+Both replies reached the larger cap and reproduced the first 512
+tokens. A literal opening think tag stayed visible and unclosed.
+No final code qualified for grading. The weighted observer resumed.
+[Extended results and field audit](../reports/2026-12-16-lfm3-q4-bounded-inventory-extended-native.md)
+
+**16 December. Move to LFM3 1.7B Q4 with the compact inventory prompt.**
+All five native cases hit the 512-token cap. Seed 75 repeated the same
+visible prefix. No complete reply was eligible for correctness grading.
+The 1,024-token greedy and seed-74 follow-up is in the serial queue.
+[Measured timings and settings](../reports/2026-12-16-lfm3-q4-bounded-inventory-native.md)
+
 **16 December. Complete all three bounded Qwen3.5 inventory quants.**
 The 15 calls finished across Q4, Q6 and Q8. Q4 leads at 6/10 frozen
 and 8/18 carried behavior. Q8 reached 4/10 and 1/18 under the original
