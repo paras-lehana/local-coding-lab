@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · measure long-prompt prefill and checkpoint memory.**
+The 30,724-token cold run reached 28,880 processed tokens at 900 seconds.
+Its 108 MiB KV allocation stayed fixed while a recurrent checkpoint added
+about 19.3 MiB of private memory. The matched 18,421-token batch trial
+changed both CPU batch settings from 16 to 32 and finished about 42 seconds
+sooner with the same reply. These observations qualify the local guide's
+context and speed heuristics on this Windows CPU profile.
+[Long-context memory](reports/2026-12-16-qwen35-q4-slot32k-occupied30724.md) · [Batch comparison](reports/2026-12-16-qwen35-q4-18421-batch32.md)
+
 **16 December · verify fit and delivery for compact Inkling and Bonsai.**
 The pinned Inkling 32K package needs 19.82 GiB free in this staging plan.
 The earlier Inkling IQ2_XXS model reached visible Python but passed only

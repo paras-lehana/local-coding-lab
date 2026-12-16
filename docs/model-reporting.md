@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**16 December. Pin the Qwen3.5 long-context and CPU batch results.**
+The 30,724-token request passed template and token verification and
+reached its prefill deadline. The matched 18,421-token batch comparison
+returned the same answer with less wall time. The evidence preserves
+cache allocation, the incremental recurrence checkpoint and both still
+open editor and longer-context checks.
+[Updated model checklist](../catalog/candidate-roster-50.json) · [Timing and memory evidence](../reports/2026-12-16-qwen35-q4-slot32k-occupied30724.md)
+
 **16 December. Update the Qwen3 cache and Inkling artifact checks.**
 Qwen3's matched 1,605-token cache arms kept the same fact and citation
 grades. Inkling's 32K GGUF is now installed with its full hash verified.

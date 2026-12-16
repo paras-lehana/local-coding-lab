@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**16 December · verify the compact pack's native literals.** At the
+same 2K CPU settings, the 32K compact file returned exact English and
+Hindi literals in 19.42 and 63.80 s. The older portable pack took 33.05
+and 112.56 s. These observations qualify basic delivery. The same
+4K SQL profile and a real six-file saved edit remain pending.
+[Matched native replies](../../../reports/2026-12-16-inkling32-cpu2k-native-literals.md)
+
 **16 December · close the first compact-weight admission.** The verified
 32K file remains installed. Across 180 samples, available commit peaked at
 9.923 GiB, 78.7 MiB short of the 10 GiB entry floor. The observer sent zero

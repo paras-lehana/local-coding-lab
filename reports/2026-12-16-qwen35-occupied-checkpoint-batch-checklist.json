@@ -1,0 +1,23 @@
+{
+  "checkpoint": "Qwen/Qwen3.5-0.8B",
+  "check": "long_context",
+  "summary": "At 30,724 verified prompt tokens in one 32K slot, the Q4 CPU control reached 28,880 prefilled tokens by its 900-second deadline. The KV arena held 108 MiB and one recurrent checkpoint used 19.27 MiB. Batch 32 subsequently reproduced the entire matched 18,421-token answer about 42 seconds sooner.",
+  "evidence": [
+    {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-4125-context-cp4-native.json",
+      "evidence_sha256": "f1db123b7bdf926d1a6483f9babe73a49e7ba01c65ba685024a1256acfe37d23"
+    },
+    {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-slot32k-occupied30724-native.json",
+      "evidence_sha256": "5fd7352db278132016f8915cea4efc8026b396335a4c1c65ef5018281cc1ba46"
+    },
+    {
+      "evidence_reference": "reports/2026-12-16-qwen35-30724-checkpoint-memory.json",
+      "evidence_sha256": "545c8e93b430d1465e3ba7de6fac61c8db82372f359fd1a114d79760cbc7dfc2"
+    },
+    {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-batch32-native.json",
+      "evidence_sha256": "5c08e5665d81c7988967f8e08d326544ec78776167a3f45ce4bce198b91b44de"
+    }
+  ]
+}

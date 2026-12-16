@@ -1685,10 +1685,22 @@ Two subsequent Inkling scopes reached review. The first had 9.894 GiB
 available commit at its final check. The second sampled after verifying
 the weights and peaked at 9.999 GiB. Both returned the lease before
 starting a model. The compact LFM3 comparison delivered valid JSON
-and failed Python syntax. The next Qwen3.5 CPU run has verified a
-30,724-token input in one 32K Q4/Q4 slot. Check cold prefill, exact repeat,
-the edited rule and omission separately.
-[Inkling launch rechecks](../../../reports/2026-12-16-inkling32-native-launch-rechecks.json) · [LFM3 constrained replies](../../../reports/2026-12-16-lfm3-qad-python-opening-constraints.md)
+and failed Python syntax. The 30,724-token Qwen3.5 CPU cold request
+reached 28,880 prefilled tokens by its 900-second deadline. The matched
+18,421-token cold batch comparison completed in 390.24 s at batch 32
+and 431.99 s at 16 with identical replies. After the Inkling admission
+retry, use batch 32 and a 1,200-second cold allowance on the
+30,724-token prompt. Keep the exact repeat, edited rule and omission in
+their own measured cases.
+[Inkling launch rechecks](../../../reports/2026-12-16-inkling32-native-launch-rechecks.json) · [LFM3 constrained replies](../../../reports/2026-12-16-lfm3-qad-python-opening-constraints.md) · [Long-context timeout](../../../reports/2026-12-16-qwen35-q4-slot32k-occupied30724.md)
+
+The next Inkling retry completed both exact literals. Keep the 4K SQL
+request and its 128-token cap for the original 12 GiB commit window.
+Qwen4's first weighted dispatch reached the child argument parser and
+exited before preparing a model. The standalone recovery invokes the
+same stock and compact CPU profiles through their own CLI. The separate
+16K changed-rule case remains queued for a fresh dispatch.
+[Compact Inkling native report](../../../reports/2026-12-16-inkling32-cpu2k-native-literals.md)
 
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.

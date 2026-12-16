@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**16 December 23:06 IST. Verify the two Inkling replies and recover Qwen4 dispatch.**
+The 32K compact file passed both literals in the matched 2K CPU profile.
+The first Qwen4 weighted dispatch exited at its CLI before model
+preparation. A standalone invocation preserves the three runtime profiles
+and their memory floors. The earlier Qwen4 changed-rule observer ended
+without an attempt after its predecessor exited.
+[Compact Inkling results](../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Exact Qwen4 recovery](../reports/2026-12-16-qwen4-weighted-cli-recovery.json) · [Continuation](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
+**16 December 22:59 IST. Close the CPU batch comparison and start real Inkling inference.**
+Batch and microbatch 32 preserved the exact 18,421-token cold reply and
+cut wall time from 431.99 to 390.24 seconds. The 30K deadline and this
+completed run brought the ledger to 2,717 seals and 2,154 configurations.
+Fresh post-verification samples finally admitted compact Inkling's two
+literal requests with the original safeguards.
+[Matched batch comparison](../reports/2026-12-16-qwen35-q4-18421-batch32.md) · [Current context evidence](../reports/2026-12-16-qwen35-q4-slot32k-occupied30724.md)
+
 **16 December 22:32 IST. Close the Inkling capacity checks and start the longer history.**
 The next Inkling reviews ended before loading because commit dropped during
 verification. The LFM3 constraint pair is sealed, including its invalid Python

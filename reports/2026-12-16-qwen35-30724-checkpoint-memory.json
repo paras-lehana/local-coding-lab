@@ -1,0 +1,46 @@
+{
+  "captured_at": "2026-12-16T22:38:53+05:30",
+  "scope": "single native long-context request before generation completed",
+  "model": "Qwen3.5-0.8B Q4_K_M",
+  "slot_tokens": 32768,
+  "occupied_prompt_tokens": 30724,
+  "cache_k": "q4_0",
+  "cache_v": "q4_0",
+  "cache_device": "CPU",
+  "allocated_kv_mib": 108.0,
+  "allocated_recurrent_mib": 19.27,
+  "checkpoint": {
+    "at_native_elapsed_seconds": 293.95828800000004,
+    "prefix_tokens": 15248,
+    "size_mib": 19.266
+  },
+  "adjacent_memory_sample_groups": {
+    "before": {
+      "samples": 15,
+      "observed_elapsed_seconds": [
+        253.95828800000004,
+        273.95828800000004
+      ],
+      "median_working_set_mib": 752.16015625,
+      "median_private_mib": 473.50390625,
+      "median_host_available_ram_gib": 5.449714660644531
+    },
+    "after": {
+      "samples": 16,
+      "observed_elapsed_seconds": [
+        308.95828800000004,
+        328.95828800000004
+      ],
+      "median_working_set_mib": 771.5546875,
+      "median_private_mib": 492.84375,
+      "median_host_available_ram_gib": 5.337207794189453
+    }
+  },
+  "private_delta_mib": 19.33984375,
+  "working_set_delta_mib": 19.39453125,
+  "time_axis_note": "Memory windows use elapsed time from first monitor sample; checkpoint time is the native process timer. Windows exclude 15 seconds before or after the clock alignment region.",
+  "calibration_sha256": "e2e1e5897a0045818be82125e60c349e598386731a646969392fc386f15d6e8e",
+  "set_up_plan_sha256": "5f97d7cd539532607a1c7f08e6b3148edf31166dfda6bf74bda3445dc17dff9f",
+  "native_input_evidence_sha256": "c8e67f39a2baa1d1f4c6f7ac7a272abb70153f1f74d22e54f9d1e8d37b1159d3",
+  "interpretation": "The observed private-memory increase is consistent with one added recurrent checkpoint. The configured KV arena stays allocated at its configured capacity. No per-page physical attribution or process-restart persistence is implied."
+}

@@ -8,15 +8,16 @@ available commit at dispatch. [Completed transfer and native registration](2026-
 
 **First native admission closed.** The 180-sample window peaked at
 9.923 GiB available commit and 5.824 GiB available RAM. The commit
-requirement was never reached. The two native replies remain pending
-and the full GGUF can be used in the next eligible window.
-[First admission receipt](2026-12-16-inkling32-first-native-admission.json)
+requirement was never reached in that window. A later retry passed the
+post-verification memory checks and returned both exact literals.
+[First admission receipt](2026-12-16-inkling32-first-native-admission.json) · [Completed native literals](2026-12-16-inkling32-cpu2k-native-literals.md)
 
 **Inkling 2 Mini 32K is the next weight-pack comparison.** Rotating the
 archived GPT-OSS 20B MXFP4 weights raised measured E: free space from
 **12.66 GiB to 23.93 GiB**. The measured transfer is for the 7,324,162,368-byte
 mixed-precision GGUF. The first 16 MiB matched the previously inspected
-header before the full-file check. Native response quality remains open.
+header before the full-file check. The new pack has exact literal grades.
+Coding and source-grounded edits remain open.
 [Pinned Inkling package](https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/tree/1101a9e52698296910262e191abde703e4f9e2ea)
 
 | Check | Outcome |

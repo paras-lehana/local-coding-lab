@@ -1,0 +1,23 @@
+{
+  "original_dispatch_sha256": "4248a1702865ce65718cdf074fa034254475ab11725733ea5edbf0c8dcefcc22",
+  "original_registration_sha256": "9d2d1f29e59d7de639dbb08e3aa33ae65afa1ddb5640047e330308c1b572d2db",
+  "serial_terminal_sha256": "6388c823e55d7ace366a1842acbbe316ec024724efdcc6cf9beda965de027480",
+  "reproduced_before_native_preparation": "usage: standby.py [-h] [--wait-seconds SECONDS]\nstandby.py: error: unrecognized arguments: observe",
+  "same_runtime_and_memory_controls": true,
+  "original_dispatch_native_requests": 0,
+  "active_recovery_plan_sha256": "4e53eb6173256a4f05983168571e537581a44dd97da8299cdb7c616dd0c05504",
+  "profiles_after_recovery": [
+    "installed",
+    "candidate-default",
+    "candidate-compact"
+  ],
+  "admission_and_stop": {
+    "load_min_ram_free_gib": 7.0,
+    "load_min_commit_available_gib": 12.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 8.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  }
+}

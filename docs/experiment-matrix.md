@@ -1,11 +1,19 @@
 # Experiment coverage index
 
+**16 December. Seal the 30K deadline and the batch comparison.** The
+ledger has **2,717 snapshots across 2,154 configurations** and preserves
+all 2,715 prior seals. The 30,724-token request reached 28,880 processed
+tokens within 900 seconds. The matched 18,421-token cold run changed
+both batch settings from 16 to 32, finished about 42 seconds sooner
+and returned identical reply bytes.
+[Current tables](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen35-30k-and-batch32-adoption.json)
+
 **16 December. Seal the two LFM3 Python-opening constraints.** The ledger
 has **2,715 snapshots across 2,152 configurations**. The direct grammar
 returned a server error during reasoning. The native JSON schema delivered
 a complete JSON object. Its Python failed syntax before behavior tests.
 All 2,713 earlier attempt seals match.
-[Current table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/manifest.json) · [Adoption](../reports/2026-12-16-lfm3-qad-python-opening-constraints-adoption.json)
+[Previous table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/manifest.json) · [Adoption](../reports/2026-12-16-lfm3-qad-python-opening-constraints-adoption.json)
 
 **16 December. Seal the matched six-file cache comparison.** The ledger has
 **2,713 snapshots across 2,150 configurations**. Two Qwen3 Q8_0 weight replies

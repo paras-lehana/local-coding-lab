@@ -1,0 +1,27 @@
+{
+  "initial_attempt": {
+    "outcome": "exact-pre-native-validator-refusal",
+    "native_requests": 0,
+    "reason": "The proposed 850-second Job envelope is unsupported; this helper admits at most 600 or exactly 1800.",
+    "owned_waiter_and_worker_exited": true,
+    "weighted_observation_resumed": true,
+    "retained_weighted_owner": {
+      "pid": 102128,
+      "born": 1797435364.9761164
+    },
+    "native_launch_started": false,
+    "archive_hashes": {
+      "released-control.json": "fd20374962136a3a34ac8e2cf92be6bda07fa5a8007528b73668fbc62d1ef656",
+      "released-acknowledgement.json": "8bd7ecbd1b964cb6a2c5b5a8d703ca58be8de798b7fb4b9bc2126d47fa83487d"
+    },
+    "job_seconds": 850,
+    "guard_log_sha256": "9b4bd93cdec396013631c1d627a346106f3e760722b8d735059e4a0c7d4a175b"
+  },
+  "corrected_profile": {
+    "plan_sha256": "0f7ba90c5469552ec0dcadc5a352d3e759764dd177677646dc43d2b21baa9b1e",
+    "job_seconds": 600,
+    "request_seconds": 540,
+    "command_and_memory_floors_equal": true
+  },
+  "workload": "Qwen3.5 0.8B Q4_K_M with both CPU batch settings at 32, 18,421 exact cold input tokens"
+}

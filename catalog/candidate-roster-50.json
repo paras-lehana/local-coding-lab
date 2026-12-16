@@ -1660,8 +1660,8 @@
       "test_question": "Looped model long-source retention and separate vision-document grounding",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact portable IQ2_XXS produced native replies after a full SHA-256 check. The exact weight is retired with a preserved restore pin. The author GGUF and other packs remain distinct. The separate 32K compact GGUF is installed with a verified full SHA-256. Its first native response remains pending.",
-        "native_response": "Two exact completed literals. READY 33.05 s, Hindi path 112.56 s.",
+        "artifact_identity": "Exact portable IQ2_XXS produced native replies after a full SHA-256 check. The exact weight is retired with a preserved restore pin. The author GGUF and other packs remain distinct. The separate 32K compact GGUF is installed with a verified full SHA-256. Two exact 2K CPU literals now qualify that pack.",
+        "native_response": "Two exact completed literals. READY 33.05 s, Hindi path 112.56 s. The verified 32K compact pack returned both exact literals in a 2K CPU slot. READY took 19.42 s and the Hindi path took 63.80 s.",
         "actual_file_grounding": "Six exact file bodies reached the final 1,789-token request. The 1,200 s deadline ended the reasoning stream with zero visible answer characters. No fact or citation grade.",
         "common_coding": "Original TTL/LRU passed 4/34. The original SQL timed out before visible code. The capped SQL finished in 282.94 s and passed 0/20. Other frozen tasks remain unrun.",
         "long_context": "Measured 264 MiB f16 attention at 2K and 328 MiB at 4K, with 3.66 MiB recurrent state in both. Configured capacity and occupied recall remain separate.",
@@ -1699,8 +1699,8 @@
           "evidence_sha256": "7e28aa78fa05995459afc93bc9607350e68a444d4b0dfee2866e306a585dca7f"
         },
         "native_response": {
-          "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
-          "evidence_sha256": "d85d7ad766a9c98a662a6cf35a9ded56b5a2b997f40dc7743688595cf1573a83"
+          "evidence_reference": "reports/2026-12-16-inkling32-literal-checklist.json",
+          "evidence_sha256": "a864f4e3b7910429442d9aaa7db9b6e0a97650ce8c70488cbefeb8b73a5f7c85"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-11-inkling-mini-cpu4k-sql-delivery-controls-measured.json",
@@ -1751,7 +1751,7 @@
         "native_response": "Q4_K_M and Q8_0 CPU0 greeting and supplied-context responses were observed in the 16K slot.",
         "actual_file_grounding": "The native file run made zero successful reads and claimed all six. The outer Markdown fence fails the raw JSON contract.",
         "common_coding": "Q4 delivered ten frozen replies and did not pass a whole task. The archived Q8 pool returned three passes among nine bounded verdicts. The Infinity guest CPU interruption preceded a cleanup assertion and the case has no verdict. Windows Node confirmed 3/9 independently scored cases. The first-rejection behavior failed, the process rejection monitor passed for that scenario, and Infinity hit the V8 heap limit. The original combined-suite grade remains unset. Supplemental weighted scheduling: CPU Q8 returned 0 correct profits in 5 numerical verdicts and preserved 3 of five inputs. CPU Q8 passed 0/4 complete dependency-scale cases.",
-        "long_context": "Q4 and Q8 have native 1,029-token controls. The 4,125-token joined layout restored 4,121 tokens on repeat and zero after a middle edit. Split profiles at 4,129, 8,212 and 12,260 tokens restored 1,951, 3,992 and 6,016 after edits, with 102 MiB K/V in a 16K CPU slot. A 32K slot with the same 4,129-token input doubled K/V to 204 MiB and matched every answer. At 18,421 occupied tokens in the 32K slot, repeat restored 18,417 tokens and the middle edit restored 9,097. The three source-backed turns scored 7/7 facts and 3/6 exact citations. Larger occupied inputs and live editor retrieval remain open.",
+        "long_context": "Q4 and Q8 have native 1,029-token controls. The 4,125-token joined layout restored 4,121 tokens on repeat and zero after a middle edit. Split profiles at 4,129, 8,212 and 12,260 tokens restored 1,951, 3,992 and 6,016 after edits, with 102 MiB K/V in a 16K CPU slot. A 32K slot with the same 4,129-token input doubled K/V to 204 MiB and matched every answer. At 18,421 occupied tokens in the 32K slot, repeat restored 18,417 tokens and the middle edit restored 9,097. The three source-backed turns scored 7/7 facts and 3/6 exact citations. Larger occupied inputs and live editor retrieval remain open. At 30,724 verified prompt tokens in one 32K slot, the Q4 CPU control reached 28,880 prefilled tokens by its 900-second deadline. The KV arena held 108 MiB and one recurrent checkpoint used 19.27 MiB. Batch 32 subsequently reproduced the entire matched 18,421-token answer about 42 seconds sooner.",
         "useful_precision_and_settings": "All three 2K CPU runs received an identical 352-token rendering and used q8_0 KV with thinking off. Q6 and Q4 emitted unfinished source at the 1,024-token cap in 50.09 and 63.81 seconds. Q8 streamed partial source before the physical RAM stop at 2.972 GiB. No complete source grades. The separate 16K precision, Q6/Q8 Indic, and 4,096-output TypeScript and JavaScript comparisons remain open.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
@@ -1857,8 +1857,8 @@
           "evidence_sha256": "6e14fdd3b4cc4500084551483e2a447c95bd9847ad91d1f46c3a84f28055dde8"
         },
         "long_context": {
-          "evidence_reference": "reports/2026-12-16-qwen35-q4-4125-context-cp4-native.json",
-          "evidence_sha256": "f1db123b7bdf926d1a6483f9babe73a49e7ba01c65ba685024a1256acfe37d23"
+          "evidence_reference": "reports/2026-12-16-qwen35-occupied-checkpoint-batch-checklist.json",
+          "evidence_sha256": "8be1dd85f1d24ac73b8d6dda0f9cecdb0eef1c94ced993eb4668c53d926a4581"
         },
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-15-qwen35-2k-matched-event-native.json",
