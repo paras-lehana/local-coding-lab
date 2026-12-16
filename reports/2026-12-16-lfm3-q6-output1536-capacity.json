@@ -1,0 +1,56 @@
+{
+  "model": "LFM3-1.7B Q6_K",
+  "purpose": "1,536-token uncapped final continuation after six verified archived sources",
+  "physical_ram_at_launch_gib": 5.2,
+  "available_commit_at_launch_gib": 5,
+  "native_requests": 0,
+  "quality_grade": null,
+  "results": [
+    {
+      "pass": 1,
+      "terminal": "capacity-deferred-after-review",
+      "native_requests": 0,
+      "samples": 110,
+      "observer_peak_ram_gib": 5.374279022216797,
+      "observer_peak_commit_gib": 5.857196807861328,
+      "launch_snapshot": null,
+      "worker_after_review_gib": [],
+      "plan_sha256": "37eabc73510c56ece91e9590cf3be4296451ef826954b16f67643a729fdf6296",
+      "terminal_sha256": "0b29e3111de7774cea44cd97639b54987a8332a6005c0988319afaa3d1957543",
+      "observer_log_sha256": "70de21a81455d45bf1f8b8a4c09c8489c6ed45086cd7e17da8aac2a763e7d839",
+      "restoration_sha256": "f5bb4fdcd4183479480945fa49220a76460723bc6a61440ba835383619cd1df2"
+    },
+    {
+      "pass": 2,
+      "terminal": "capacity-deferred-at-launch",
+      "native_requests": 0,
+      "samples": 15,
+      "observer_peak_ram_gib": 5.4230499267578125,
+      "observer_peak_commit_gib": 5.822200775146484,
+      "launch_snapshot": {
+        "time": 1797392516.3668191,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 5.132560729980469,
+        "commit_limit_gib": 93.73804473876953,
+        "commit_available_gib": 5.6104888916015625,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6478.0,
+        "gpu_c": 32.06,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.47"
+      },
+      "worker_after_review_gib": [
+        {
+          "ram": 5.247749328613281,
+          "commit": 5.6988525390625,
+          "qualified": true
+        }
+      ],
+      "plan_sha256": "5281a123cab7c9bceeee0c4558434f2c224bd8e846996ea879541a57cb3c166a",
+      "terminal_sha256": "34f5d1865ae1192cdc7b0af05b0ba539bb705f6adac724d78f95dbd76ba180cb",
+      "observer_log_sha256": "46c10354facadc808daff32ee76069f10b7c805e041cf0ee38c2a20c9609b2fd",
+      "restoration_sha256": "b432dd2f745a6905bf4893e493679fa96fa8faee8ca0519dcf9fe78a89e4347c"
+    }
+  ]
+}

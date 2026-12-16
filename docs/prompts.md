@@ -11739,3 +11739,13 @@ checkpoint meets this fixture's citation requirements.
 - The separate LFM3 1,536-output trial deferred before inference after its
   first review. With the original floors, the queued successor adds explicit
   worker-side admission samples.
+
+## 16 December 2026 — Record launch-time admission and hold a larger history
+
+- The second LFM3 longer-output attempt passed the worker's post-review
+  check. Its exact launch received 5.133 GiB RAM and deferred against 5.20
+  GiB. Keep both no-inference outcomes out of quality comparisons.
+  [Admission records](../reports/2026-12-16-lfm3-q6-output1536-capacity.json)
+- Extend the same source bundle to 18,421 measured input tokens. Preserve
+  the split before the middle rule and verify its token boundary offline.
+  Reuse the verified 32K slot with a separately declared whole-turn budget.

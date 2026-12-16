@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Read the launch-time RAM measurement and go past 16K.**
+The LFM3 longer-output control again deferred before inference. The launch
+snapshot was 5.133 GiB available RAM with a 5.20 GiB floor. Keep that
+floor and consider an admission buffer ahead of review on the next retry.
+The exact 18,421-token Qwen3.5 split has native-template offline calibration
+and an owned observer for the verified 32K CPU slot.
+[LFM3 admission receipt](../../../reports/2026-12-16-lfm3-q6-output1536-capacity.json)
+
 **16 December. Separate configured capacity from occupied context.**
 The corrected 32K CPU run matched all 16K visible answers with unchanged
 input. Configured KV rose from 102 to 204 MiB. The earlier LFM3 1,536-output

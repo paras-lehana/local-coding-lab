@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the LFM3 launch deferral and proceed beyond 16K.**
+The longer answer is still untested. The two attempts stopped before
+inference, and the second launch snapshot measured 5.133 GiB RAM against
+5.20 GiB required. The 18,421-token Qwen3.5 split input is calibrated and
+registered in the 32K scope.
+[Exact LFM3 admission evidence](../reports/2026-12-16-lfm3-q6-output1536-capacity.json)
+
 **16 December. Isolate configured slot capacity.**
 The 32K CPU slot doubled K/V allocation from 102 to 204 MiB with unchanged
 4,129-token history, exact answers and cache reuse. The separately queued

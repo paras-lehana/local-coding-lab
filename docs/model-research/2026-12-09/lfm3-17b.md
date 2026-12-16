@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Measure why the 1,536-output retry deferred.**
+The fresh review qualified at 5.248 GiB available RAM. Launch measured
+5.133 GiB against the same 5.20 GiB floor. The earlier retry deferred after
+review as well. Both Jobs released their queue leases before inference, so
+the longer answer remains untested.
+[Admission evidence](../../../reports/2026-12-16-lfm3-q6-output1536-capacity.json)
+
 **16 December. Test a final reasoning cap after the real file workflow.**
 The native 128-token cutoff ended hidden reasoning. The capped continuation
 used its remaining output for visible analysis and never delivered the
