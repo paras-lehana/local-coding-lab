@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Test the earlier Qwen3.5 message boundary.**
+A middle source edit reused 1,951 tokens and finished in 22.81 s versus
+34.00 s. All source-backed turns still scored 0/6 exact citations. Current
+coverage is **58 response-observed checkpoints**, **2,564 sealed attempts**
+and **2,018 settings**. The live-editor ranks and completion status stand.
+[Native layout comparison](../../../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
 **16 December. Measure F16 K/V against q8_0 on the checkpoint profile.**
 The two precisions reused exactly the same tokens. q8_0 kept all
 facts and reserved 90 MiB less memory. F16 gained two path citations

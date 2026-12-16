@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Restore an edited source prefix at an earlier message boundary.**
+The split reused 1,951 tokens and kept the exact updated answer. This reduced
+edited-turn time from 34.00 to 22.81 s with citations still at 0/6. Longer
+split inputs are calibrated offline. The weighted queue resumed after exit.
+[Native comparison](../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
 **16 December. Complete the F16 versus q8_0 cache comparison.**
 Both restored 4,121 tokens on exact repeat and zero after the edit.
 F16 used 192 MiB KV and dropped one fact from cold and repeat.

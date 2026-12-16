@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Adopt four split-history Qwen3.5 Q4 cases.**
+The ledger has **2,564 sealed attempts and 2,018 configurations**, preserving
+all 2,560 earlier seals. The middle edit restored 1,951 input tokens and
+finished in 22.81 s. The source-backed replies kept 7/7 facts and 0/6 citations.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4129-context-split-q8-v1/index.md)
+· [Adoption](../reports/2026-12-16-qwen35-q4-4129-context-split-q8-adoption.json)
+· [Comparison](../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
 **16 December. Adopt four F16 KV context cases.**
 The ledger has **2,560 sealed attempts and 2,014 configurations**,
 preserving all 2,556 earlier seals. Cached-token counts match the

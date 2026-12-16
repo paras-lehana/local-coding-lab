@@ -11664,3 +11664,16 @@ checkpoint meets this fixture's citation requirements.
   error. Still permit the attempted path in the grammar to detect false
   attribution. Use the same schema and amended instructions in both arms.
   [Measured citation comparison](../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)
+
+## 16 December 2026 — Place a checkpoint before an edited source
+
+- Keep the source text, model, weights and four-checkpoint CPU configuration.
+  Insert one message boundary before the region file and verify both the
+  rendered input and the first changed token against the pinned tokenizer.
+- Compare cold, repeat, changed-middle and omitted-source turns with native
+  checkpoint logs and the original strict fact and citation grader. The
+  middle edit restored 1,951 tokens. The four visible answers matched the
+  joined-layout controls byte for byte.
+- The 8,212- and 12,260-token split inputs are calibrated offline. Preserve
+  the weighted queue order and normal editor grounding as separate work.
+  [Native layout comparison](../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)

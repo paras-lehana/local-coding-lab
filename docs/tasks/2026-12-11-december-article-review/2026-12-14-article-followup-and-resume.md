@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Test whether splitting source history saves work after an edit.**
+The new message start enabled 1,951 cached tokens on the changed turn and
+preserved its byte-identical updated answer. Exact citation accuracy stayed at
+0/6. The next layout controls are calibrated at 8,212 and 12,260 input tokens.
+The weighted queue resumed in its original order.
+[Matched native layouts](../../../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
 **16 December. Compare Qwen3.5 Q4 on the held six-file context.**
 Qwen3.5 scored 3/9 facts and 0/8 citations. QAD scored 2/9 and 1/8.
 Neither met the source contract. The Qwen3.5 Unicode-only arm can
