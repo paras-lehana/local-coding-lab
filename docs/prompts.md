@@ -1,5 +1,15 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Queue Q4 keys with Q8 values after LFM3.**
+The fourth assignment uses the same four questions, Q4 weights,
+CPU runtime and 32K slot as the three measured cache assignments.
+It changes only key precision from the Q8/Q8 reference. Comparing
+it with Q8 keys and Q4 values will show whether the placement of
+the more precise cache affects exact citations in this fixture.
+The 156 MiB allocation is an estimate. The successor waits for
+the verified LFM3 closure and yields to eligible weighted work.
+[Exact comparators and verified successor](../reports/2026-12-16-qwen35-4129-q4-keys-q8-values-staging.json)
+
 **16 December. Advance the serial queue to LFM3 Q6.**
 The bounded Qwen3.5 coding window closed after 127 samples and
 zero requests. Its peaks were 3.72 GiB available RAM and 4.22 GiB
