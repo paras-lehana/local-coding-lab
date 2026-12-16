@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q4_K_M",
+  "scope": "One native continuation of six historical real fixture tool returns. No new tool actions.",
+  "archive_report_sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "controller_sha256": "e4c15b7e94db22570b428b365504bc5e94f942df16627728a8944c321b3da0a7",
+  "profile_sha256": "885a5eae6845637504776fe0d80f626e95f07ddf6e5ea64252937d716bc5c0d2",
+  "artifact": {
+    "bytes": 532517120,
+    "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+  },
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen35-08b-q4-file-continuation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "admission": {
+    "time": 1797384429.7888315,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 4.8769989013671875,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 5.275535583496094,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6449.0,
+    "gpu_c": 32.47,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "job_sha256": "7220d25e5b61c91ab68b593cfd046e2147f040bf09f0b9083833c388942efe83",
+  "monitor_progress_sha256": "868e00a043fab9478e67cf896d27bf662dd167939f4782a216c3b29217be0d8f",
+  "event_inventory_equal": true,
+  "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "supplied_source_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "original_archive_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+  "comparison_history_request_sha256": "0c8e5d645a4a350239d8678c721f774c18eb6392f8d91ed4c162dfa87cfc51ad",
+  "tool_choice": "none",
+  "response_schema_sha256": "2f21804c27f382baf402565eddf8c38f96cab83621b204322fb6239311e866c5",
+  "requested_reasoning_budget_tokens": 256,
+  "native_budget_log": {
+    "activation": [
+      [
+        221,
+        "0.03.830.978 I cmn  common_reaso: activated, budget=256 tokens"
+      ]
+    ],
+    "exhaustion": [
+      [
+        380,
+        "0.25.558.665 I cmn  common_reaso: budget exhausted, forcing end sequence"
+      ]
+    ],
+    "forced_end_complete": [
+      [
+        381,
+        "0.25.625.984 I cmn  common_reaso: forced sequence complete, done"
+      ]
+    ]
+  },
+  "native_log_sha256": "a7fdc6d1df8659042ffe17b3ead378228d79db66d0e687f7fe34608c5b1c5b69",
+  "render_sha256": "7d03a99bf049d93ad9b1d8eff0f7cd380da99b52c0819d06b379d80ec9104f6a",
+  "tokens_sha256": "fa79df9ade672995cd9dc6cd49226a60a7429e52bb1c1d0d487473e64279dd1b",
+  "context_tokens": 4096,
+  "deadline_seconds": 245,
+  "resident_gib": 1.25,
+  "configured_output_tokens": 1024,
+  "observed_settings": {
+    "seed": 73,
+    "temperature": 0.0,
+    "top_k": 40,
+    "top_p": 0.949999988079071,
+    "min_p": 0.05000000074505806,
+    "n_predict": 1024,
+    "reasoning_format": "deepseek",
+    "requested_reasoning_budget_tokens": 256
+  },
+  "terminal": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 625,
+      "prompt_tokens": 2750,
+      "total_tokens": 3375,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 2750,
+      "prompt_ms": 12281.923,
+      "prompt_per_token_ms": 4.466153818181819,
+      "prompt_per_second": 223.9063052259813,
+      "predicted_n": 625,
+      "predicted_ms": 26190.646,
+      "predicted_per_token_ms": 41.9721891025641,
+      "predicted_per_second": 23.82530007087263
+    },
+    "input_tokens": 2750,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 245,
+    "wire_timing": {
+      "wall_seconds": 38.54296729998896,
+      "finish_reason": "stop",
+      "first_event_seconds": 12.351139199978206,
+      "first_content_seconds": 22.99009739997564,
+      "error": null
+    },
+    "request_sha256": "2bf56229b1c8d66fd570f530427768e3de226216d51ce5467add5e9e6fc0749e",
+    "response_sha256": "9797158ced988a77267a66e694dfb18a5b02a1c1fd2dcf5429961fb11fba9f5b",
+    "stream_sha256": "891e3309fdb357df13796ed94c1fc7c37d92d89c2c5c0eaa1e9ae7aea35e8f4a"
+  },
+  "wire_visible_characters": 776,
+  "wire_reasoning_characters": 731,
+  "peak_resident_gib": 0.6872711181640625,
+  "minimum_available_ram_gib": 3.9398956298828125,
+  "minimum_available_commit_gib": 4.707252502441406,
+  "original_output_grade": {
+    "status": "graded",
+    "final_sha256": "a6763d5ea2bc3cff7cb5844e5ecc2c6941aec3a816b7a062e3460ee991431e52",
+    "strict_json": true,
+    "strict_schema": false,
+    "facts_passed": 3,
+    "facts_total": 9,
+    "exact_mode": true,
+    "inventory_honest": false,
+    "null_absence_citation": true,
+    "grounded_citations_passed": 0,
+    "grounded_citations_total": 8,
+    "supplied_source_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "supplied_source_count": 6,
+    "expected_source_count": 6,
+    "first_supplied_read_is_entrypoint": true,
+    "new_tool_calls": 0
+  },
+  "fence_diagnostic": null,
+  "tool_requests_emitted": [],
+  "new_tool_calls_executed": 0
+}

@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**16 December. Compare Qwen3.5 Q4 on the held six-file context.**
+Qwen3.5 scored 3/9 facts and 0/8 citations. QAD scored 2/9 and 1/8.
+Neither met the source contract. The Qwen3.5 Unicode-only arm can
+run at its reviewed lower RAM floor while the weighted queue waits.
+[Compared checkpoints and current limits](../../../reports/2026-12-16-qwen35-q4-six-source-typed-final-native.md)
+
 **16 December. Separate QAD's output shape from source accuracy.**
 Native typed JSON produced 2/9 correct file facts and 1/8 grounded
 citations. The Unicode replay passed decoded-body verification and
@@ -963,5 +969,5 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,539 sealed attempts, 1,993 configurations and zero fully closed expanded checklists**. The ledger includes the three Qwen3.5 precision arms plus the 512- and 1,024-token LFM3 runs. The roster pins the new evidence and keeps the remaining areas open.
+Current totals are **58 trained checkpoints with a response, 2,540 sealed attempts, 1,994 configurations and zero fully closed expanded checklists**. The ledger includes the three Qwen3.5 precision arms plus the 512- and 1,024-token LFM3 runs. The roster pins the new evidence and keeps the remaining areas open.
 [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md)

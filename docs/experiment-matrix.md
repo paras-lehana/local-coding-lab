@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the Qwen3.5 typed six-source comparison.**
+The ledger holds **2,540 sealed attempts and 1,994 settings**.
+All 2,539 prior seals remain. The new native reply recorded
+3/9 correct facts and 0/8 citations on six verified supplied results.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-typed-final-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-typed-final-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen35-q4-six-source-typed-final-adoption.json)
+· [Comparison](../reports/2026-12-16-qwen35-q4-six-source-typed-final-native.md)
+
 **16 December. Adopt LFM3 QAD's typed source continuation.**
 The ledger has **2,539 attempts and 1,993 configurations**. The
 native schema arm produced 2/9 facts and 1/8 citations under

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Compare Qwen3.5 with QAD on already delivered files.**
+[Cross-model comparison and Unicode follow-up](#16-december-2026--qwen35-and-lfm3-six-source-replay)
+
 **16 December. Grade QAD's typed six-source replay.**
 [Native output and Unicode follow-up](#16-december-2026--qad-typed-six-source-answer)
 
@@ -11553,3 +11556,46 @@ measure the model's facts and citations independently.
 
 The typed arm fixes parseability. It does not establish dependable
 file grounding for LFM3 QAD.
+
+## 16 December 2026 — Qwen3.5 and LFM3 six-source replay
+
+### A. Executive summary
+
+Qwen3.5 Q4 answered more facts than QAD on the same supplied history.
+It returned no grounded citations. Neither passed the original
+answer contract.
+
+### B. Technical summary
+
+The two model templates rendered the same six tool-result strings
+into different input lengths. Both used a 4K CPU slot and F16
+K/V with the same budget and typed format.
+[Matched settings and result](../reports/2026-12-16-qwen35-q4-six-source-typed-final-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Check the model's use of instruction files | Exact historical .github, .claude and project results are verified in the prompt. |
+| Measure facts and provenance | Qwen3.5 3/9 and 0/8. QAD 2/9 and 1/8. |
+| Continue on the available host | The lower-footprint Qwen3.5 Unicode-only comparison follows. |
+
+### D. Additional finding
+
+Qwen3.5 copied defaults in place of documented overrides and returned
+values rather than repository paths in the citation map.
+
+### E. Pending
+
+Verify Unicode effects, actual new file reads, editor continuity, and
+higher-priority weighted configurations.
+
+### F. Next decision
+
+Hold the Qwen3.5 runtime, prompt and schema fixed and deliver the same
+decoded tool results with literal Unicode.
+
+### G. Manager copy block
+
+A complete JSON answer can still fail file grounding. Neither compact
+checkpoint meets this fixture's citation requirements.
