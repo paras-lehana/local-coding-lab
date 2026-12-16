@@ -60,3 +60,10 @@ The retry also sent zero requests. Its implementation grade is pending.
 · [Q8 exact run](2026-12-16-qwen35-q8-attachment-implementation.json)
 · [Complete configuration matrix](2026-12-16-experiment-tables-qwen35-attachment-implementation-v1/index.md)
 · [Previous read-only comparison](2026-12-16-qwen35-four-attachment-precision.md)
+
+On Q4, adding a before-state cue produced eleven closed copies of the
+original function and then reached the output limit. Moving only the
+instruction root ahead of the source returned the byte-identical original
+file and scored 0/6. In this fixture, the prompt changes affected delivery
+while leaving the original merge bugs.
+[Exact source order, request bytes, and grades](2026-12-16-qwen35-q4-source-order-and-cue-implementation.json)

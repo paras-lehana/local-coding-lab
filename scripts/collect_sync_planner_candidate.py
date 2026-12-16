@@ -6,6 +6,7 @@ import math
 from pathlib import Path
 import subprocess
 import sys
+from threading import Event
 import time
 
 from benchmark import stream_turn, validate_endpoint
@@ -232,7 +233,19 @@ def previous_history(run: Path, workspace: Path) -> list[dict]:
     return read_json(history)
 
 
-def run(args: argparse.Namespace) -> int:
+def wait_for_phase(process: subprocess.Popen, end: float, stop: Event | None) -> int | None:
+    """Return the worker exit code, or None if the owning server cancelled the run."""
+    while stop is None or not stop.is_set():
+        seconds = max(0, end - time.monotonic())
+        try:
+            return process.wait(timeout=seconds if stop is None else min(seconds, 0.2))
+        except subprocess.TimeoutExpired:
+            if time.monotonic() >= end:
+                raise
+    return None
+
+
+def run(args: argparse.Namespace, *, stop: Event | None = None) -> int:
     """Require one actual slot, stage fresh inputs, and supervise both phases."""
     endpoint = validate_endpoint(args.endpoint)
     total_deadline = args.total_deadline
@@ -242,6 +255,8 @@ def run(args: argparse.Namespace) -> int:
             or (args.reasoning_budget is not None and not 0 <= args.reasoning_budget <= args.max_tokens)):
         raise ValueError("Invalid collection limit, slot size, or reasoning/output cap")
     end = time.monotonic() + total_deadline if total_deadline is not None else math.inf
+    if stop is not None and stop.is_set():
+        return 2
     props = request_json(endpoint, "/props", timeout=min(10, remaining(end)))
     models = request_json(endpoint, "/v1/models", timeout=min(10, remaining(end)))
     slot = props.get("default_generation_settings", {}).get("n_ctx")
@@ -273,8 +288,10 @@ def run(args: argparse.Namespace) -> int:
     phases = []
     executable = str(guard_python()) if sys.platform == "win32" else sys.executable
     for phase in (1, 2):
-        if time.monotonic() >= end:
-            phases.append({"phase": phase, "exit_code": None, "status": "total-deadline",
+        cancelled = stop is not None and stop.is_set()
+        if cancelled or time.monotonic() >= end:
+            status = "cancelled" if cancelled else "total-deadline"
+            phases.append({"phase": phase, "exit_code": None, "status": status,
                            "wall_seconds": 0, "collection_sha256": None})
             write(output / f"phase-{phase}.postflight.json", encoded(phases[-1]))
             break
@@ -285,19 +302,17 @@ def run(args: argparse.Namespace) -> int:
         with (output / f"phase-{phase}.worker.log").open("xb") as log:
             process = subprocess.Popen(command, stdout=log, stderr=log,
                                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
-            total_budget = end - time.monotonic()
+            phase_end = time.monotonic() + args.deadline
             try:
-                code = process.wait(timeout=max(0, min(args.deadline, total_budget)))
-                status = "worker-exited"
+                code = wait_for_phase(process, min(phase_end, end), stop)
+                status = "cancelled" if code is None else "worker-exited"
             except subprocess.TimeoutExpired:
-                process.kill()
-                process.wait(timeout=5)
                 code = None
-                status = "total-deadline" if total_budget < args.deadline else "deadline"
-            except BaseException:
-                process.kill()
-                process.wait(timeout=5)
-                raise
+                status = "total-deadline" if end < phase_end else "deadline"
+            finally:
+                if process.poll() is None:
+                    process.kill()
+                    process.wait(timeout=5)
         collection = output / f"phase-{phase}/collection.json"
         phases.append({"phase": phase, "exit_code": code, "status": status,
                        "wall_seconds": time.monotonic() - started,

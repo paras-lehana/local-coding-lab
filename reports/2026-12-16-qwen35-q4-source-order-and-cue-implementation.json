@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q4_K_M",
+  "benchmark": "four-source-merge-implementation-v1",
+  "baseline_native_report_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa",
+  "admission_deferrals": [
+    {
+      "terminal_sha256": "56fe44c4af9946b361fc17dfd03d13a9584fc4a494e50dbe6c9366d7c52b56c7",
+      "native_requests": 0,
+      "reason": "capacity-deferred-before-review"
+    },
+    {
+      "terminal_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+      "native_requests": 0,
+      "admission_sha256": "7ee1dbf20d23cbfff32ea8b43e3eabd55feb572dedfe2b6e4e78b6c61ca8ddb6",
+      "commit_available_gib": 4.530498504638672
+    }
+  ],
+  "cases": {
+    "before-state-cue": {
+      "label": "before-state-cue",
+      "request_delta": [
+        "messages[1].content suffix"
+      ],
+      "source_order": [
+        "src/config_loader.py",
+        ".claude/CLAUDE.md",
+        ".github/instructions/v2/python.md",
+        "docs/config-contract.md"
+      ],
+      "source_file_pins": {
+        "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+        ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+        ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+        "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+      },
+      "same_native_launch": true,
+      "plan_sha256": "ed1a23389c35c30c013568cf7441a98960f4f579673957e6e8d3579719ddc5e9",
+      "native_job_receipt_sha256": "91323adf340148d5d5246625f37ec9f89fe7e1898b828929621fd6f74b6ba530",
+      "native_result_sha256": "0637bb8684b636f213188d0a64554e542977ddc9e4a3f7961a71816e7ac3c149",
+      "packet_sha256": "942d354c02c0bcfcf22069b3653ebd3a3e09cf0de8cc17fa7bbdcc54794963d3",
+      "admission": {
+        "time": 1797421382.3472068,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 7.545276641845703,
+        "commit_limit_gib": 97.75433731079102,
+        "commit_available_gib": 7.871784210205078,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6773.0,
+        "gpu_c": 39.41,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.47"
+      },
+      "ready_seconds": 5.688000000081956,
+      "native": {
+        "status": "incomplete",
+        "answer": "```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n\n```\n\n```\n\n```\n\n```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\ndef merge_config(default",
+        "finish_reason": "length",
+        "error": "output_limit_or_empty_or_nonfinal_answer",
+        "input_tokens": 533,
+        "usage": {
+          "completion_tokens": 1024,
+          "prompt_tokens": 533,
+          "total_tokens": 1557,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 533,
+          "prompt_ms": 2640.384,
+          "prompt_per_token_ms": 4.953816135084428,
+          "prompt_per_second": 201.8645772736087,
+          "predicted_n": 1024,
+          "predicted_ms": 39031.125,
+          "predicted_per_token_ms": 38.15359237536657,
+          "predicted_per_second": 26.209851752927953
+        },
+        "wire_timing": {
+          "wall_seconds": 41.71799999999348,
+          "finish_reason": "length",
+          "first_event_seconds": 2.687000000034459,
+          "first_content_seconds": 2.687000000034459,
+          "error": null
+        },
+        "terminal_stream_verified": false,
+        "request_sha256": "9562cdd354174421b55c58c2531822c140de16b9b389ad573ceaa8d58690b349",
+        "response_sha256": "2157013962fced85d125acf6069fe1385dc7821896ee4eb6e46da3c1d2bfb636",
+        "stream_sha256": "0e9fbe9b6ca7c83030b23f3b531a3b00bc880581fcb595d1d52a60f2f7314306"
+      },
+      "closed_python_fences": 11,
+      "closed_fences_with_original_ast": 11,
+      "complete_behavior_groups_passed": null
+    },
+    "root-first": {
+      "label": "root-first",
+      "request_delta": [
+        "messages[1].content first two attachment blocks"
+      ],
+      "source_order": [
+        ".claude/CLAUDE.md",
+        "src/config_loader.py",
+        ".github/instructions/v2/python.md",
+        "docs/config-contract.md"
+      ],
+      "source_file_pins": {
+        ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+        "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+        ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+        "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+      },
+      "same_native_launch": true,
+      "plan_sha256": "d91f92f16a73088982c4e2ac57789fe0da3f0bb70d9e5f51ad3024e3c82088cc",
+      "native_job_receipt_sha256": "5a735b4682a1ab5676629060feaf60574be52234956ef7e3d795544af10bb28a",
+      "native_result_sha256": "e12b189bc5ff94dbf92246c576c006518d6fae6f15cc2e0f2586f81416ada0c5",
+      "packet_sha256": "450c75701a30ed1d850deb283efdc7fb6f2f4498f3c66a11666af0ff3b26d850",
+      "admission": {
+        "time": 1797421582.247974,
+        "platform": "win32",
+        "ram_total_gib": 63.909725189208984,
+        "ram_free_gib": 7.325214385986328,
+        "commit_limit_gib": 97.75433731079102,
+        "commit_available_gib": 8.090965270996094,
+        "vram_total_mib": 10240.0,
+        "vram_free_mib": 6754.0,
+        "gpu_c": 39.56,
+        "gpu": "NVIDIA GeForce RTX 3080",
+        "driver": "621.47"
+      },
+      "ready_seconds": 5.890999999945052,
+      "native": {
+        "status": "complete",
+        "answer": "```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\n\ndef merge_config(defaults, overrides):\n    result = defaults.copy()\n    for key, value in overrides.items():\n        if key in result:\n            if isinstance(result[key], dict):\n                result[key].update(value)\n            elif value:\n                result[key] = value\n    return result\n```",
+        "finish_reason": "stop",
+        "error": null,
+        "input_tokens": 501,
+        "usage": {
+          "completion_tokens": 87,
+          "prompt_tokens": 501,
+          "total_tokens": 588,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 501,
+          "prompt_ms": 2969.848,
+          "prompt_per_token_ms": 5.927840319361278,
+          "prompt_per_second": 168.6955022613952,
+          "predicted_n": 87,
+          "predicted_ms": 3323.434,
+          "predicted_per_token_ms": 38.64458139534884,
+          "predicted_per_second": 25.876849066357266
+        },
+        "wire_timing": {
+          "wall_seconds": 6.359000000054948,
+          "finish_reason": "stop",
+          "first_event_seconds": 3.031000000075437,
+          "first_content_seconds": 3.031000000075437,
+          "error": null
+        },
+        "terminal_stream_verified": true,
+        "request_sha256": "9c0f69989aaaa753c88e8bd018a256c31bb567075608fb11ded558d7253f1c06",
+        "response_sha256": "81517f0be8fd84613144a3f7909aa5a88977e7e239cdf814c70b5efb87fc8088",
+        "stream_sha256": "8bc23e866aeedaca1d7f14c41b17bbecd2bdf56b520e1c14d720d1f0f0eff5d3"
+      },
+      "closed_python_fences": 1,
+      "closed_fences_with_original_ast": 1,
+      "complete_behavior_groups_passed": 0,
+      "complete_behavior_groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": false,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      },
+      "isolated_receipt_sha256": "e88990245c5d9df551f34e6f27efce683e623bce1c23ce5bb2ccee39968f8cf6",
+      "extracted_source_identical_to_original": true
+    }
+  },
+  "native_requests": 2,
+  "complete_graded_cases": 1
+}

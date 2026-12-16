@@ -55,3 +55,19 @@ Available RAM peaked at 6.615 GiB and available Windows commit peaked at
 8.708 GiB. Neither candidate reached its full load conditions. The last
 sample had 4.133 GiB RAM, 5.979 GiB commit and 12.700 GiB disk available.
 The observer retained Qwen4 followed by LFM3 and dispatched neither arm.
+
+## December 16 native stop propagation
+
+The limited native job can now cancel the active collector worker directly.
+In the loopback test, phase one completed and phase two opened a silent
+stream. The owner's stop event ended the second worker, recorded `cancelled`
+and retained the first reply. The collector and fixture suites passed all
+29 tests. The shared-deadline test allows eight seconds for worker startup
+and both phases under current host contention.
+
+The stock Qwen4 16K launcher is registered against the exact occupied-context
+command. It requires the prior weighted startup receipt and retains the
+10 GiB RAM and 12 GiB available-commit load floors. It takes the remaining
+time from a 1,800-second owned server reservation with time reserved for
+shutdown. The collection still needs a native launch and a real editor run.
+[Exact native registration](2026-12-16-qwen4-native-sync-planner-registration.json)

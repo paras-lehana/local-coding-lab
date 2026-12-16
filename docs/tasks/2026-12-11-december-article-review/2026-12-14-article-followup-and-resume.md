@@ -1422,9 +1422,11 @@ working set. No observer was stopped.
 
 The three Qwen3.5 0.8B quants completed the new implementation request on
 the four exact sources. All three returned the original buggy function.
-Their full grades are sealed. Next compare LFM3 at the same task, then use a
-matched prompt that distinguishes the buggy input file from the required
-replacement. Keep the original conditions in the matrix.
+The Q4 before-state cue made the reply repeat that function and reach the
+output limit. Moving the instruction root first preserved the original
+question and led to a complete 0/6 result. The original and both controls
+are sealed. Continue to LFM3 on the same coding task and preserve Qwen4's
+weighted priority.
 [Matched implementation evidence](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
 LFM3 Q4 reached its 1,024-token cap on the matched source request. Its
@@ -1444,9 +1446,9 @@ launch reservation. The weighted Qwen4 and LFM3 profile order is retained.
 
 The held-out sync planner API comparison now has one optional wall budget
 for both phases. Keep each phase at 1,200 seconds and set the shared budget
-from the remaining approved Job time, allowing for cleanup. Run the 16K
-Qwen4 lane after admission. Its captured source and saved code have separate
-grades, and the real Continue and Copilot continuation stays open.
+from the remaining approved Job time, allowing for cleanup. The stock 16K
+Qwen4 launcher is registered and uses the server's stop event to close any
+active capture worker. Its native and live-editor grades remain open.
 [Shared-deadline protocol test and native admission](../../../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-shared-time-budget)
 
 1. **Keep the single runtime queue moving.** The Qwen4 stock-versus-compact weighted probe has first priority at 7 GiB available RAM and 12 GiB available commit. LFM3 Q6 six-file work follows at 5 GiB RAM and 12 GiB commit. A waiting successor verifies exact process closure before accepting a native slot. The first compact Qwen3.5 event-reconciliation arms have closed. The registered continuation retests Q8 unchanged, then tests Q6/Q4/Q8 at 1,536 output tokens and 150 s within the same 2K slot. Grade completed source independently. [Original admission plan](../../../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md) · [Verified follow-up](../../../reports/2026-12-15-qwen35-event-answer-budget-followup.md)

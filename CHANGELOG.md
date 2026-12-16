@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.13.13 - 2026-12-16 (campaign in progress)
+
+- The sync planner collector can stop its active phase worker when the
+  native server owner cancels the reservation. A previously finished phase
+  retains its reply and evidence.
+- Verify cancellation against a silent loopback second phase. Register the
+  stock Qwen4 16K collector with the existing CPU load and stop limits.
+
 ## 0.13.12 - 2026-12-16 (campaign in progress)
 
 - Add an optional shared deadline to the two-phase sync planner collector.

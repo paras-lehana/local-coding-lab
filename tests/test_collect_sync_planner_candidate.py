@@ -1,5 +1,6 @@
 """Exercise the sync collector over a local streamed API with no model load."""
 
+from argparse import Namespace
 from collections import deque
 from contextlib import contextmanager
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -25,7 +26,8 @@ def call(name: str, **arguments: object) -> dict:
 @contextmanager
 def loopback(actions: list[dict | str], *, break_stream: bool = False,
              context_overflow: bool = False, wrong_usage: bool = False,
-             strip_tool_text: bool = False, silent_turn: int | None = None):
+             strip_tool_text: bool = False, silent_turn: int | None = None,
+             signal_on_silent_turn: Event | None = None):
     """Serve matching template, tokenizer, and streamed completion controls."""
     pending = deque(actions)
     requests = []
@@ -86,7 +88,9 @@ def loopback(actions: list[dict | str], *, break_stream: bool = False,
                 self.send_header("Content-Type", "text/event-stream")
                 self.end_headers()
                 if len(requests) == silent_turn:
-                    release.wait(timeout=5)
+                    if signal_on_silent_turn is not None:
+                        signal_on_silent_turn.set()
+                    release.wait(timeout=20)
                     return
                 for event in events:
                     self.wfile.write(b"data: " + collect.encoded(event) + b"\n\n")
@@ -244,12 +248,27 @@ class SyncPlannerCollectorTests(unittest.TestCase):
         with TemporaryDirectory() as folder, loopback(["phase one", "unused"],
                                                        silent_turn=2) as (endpoint, sent):
             root = Path(folder) / "attempt"
-            result = self.run_cli(root, endpoint, deadline=8, total_deadline=3)
+            result = self.run_cli(root, endpoint, deadline=12, total_deadline=8)
             self.assertEqual(result.returncode, 2, result.stderr)
             self.assertEqual(len(sent), 2)
-            self.assertEqual(read_json(root / "manifest.json")["total_deadline_seconds"], 3)
+            self.assertEqual(read_json(root / "manifest.json")["total_deadline_seconds"], 8)
             self.assertEqual((root / "phase-1/answer.txt").read_text(), "phase one")
             self.assertEqual(read_json(root / "phase-2.postflight.json")["status"], "total-deadline")
             record = read_json(root / "result.json")
             self.assertFalse(record["complete"])
             self.assertFalse(record["scored"])
+
+    def test_owned_server_cancellation_preserves_first_phase(self) -> None:
+        """Stop a silent client worker when the native server owner cancels its job."""
+        stop = Event()
+        with TemporaryDirectory() as folder, loopback(["phase one", "unused"], silent_turn=2,
+                                                       signal_on_silent_turn=stop) as (endpoint, sent):
+            root = Path(folder) / "attempt"
+            args = Namespace(endpoint=endpoint, model="sync-test", output=root, slot_tokens=16384,
+                             max_tokens=2048, deadline=8, total_deadline=8,
+                             effort="high", reasoning_budget=512, extended=False)
+            self.assertEqual(collect.run(args, stop=stop), 2)
+            self.assertEqual(len(sent), 2)
+            self.assertEqual((root / "phase-1/answer.txt").read_text(), "phase one")
+            self.assertEqual(read_json(root / "phase-2.postflight.json")["status"], "cancelled")
+            self.assertFalse(read_json(root / "result.json")["scored"])

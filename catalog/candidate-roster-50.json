@@ -1735,6 +1735,7 @@
       "test_question": "Tiny standalone control and optional later draft; draft speed and standalone quality separate",
       "checklist": {
         "matched_source_implementation": "At one 2K CPU slot with q8_0 K/V and thinking disabled, Q4, Q6 and Q8 all returned the original buggy function from the same four supplied files. All three failed the requested raw-source format and passed zero of six isolated behavior groups.",
+        "implementation_prompt_controls": "The Q4 before-state cue generated eleven closed copies of the buggy implementation and hit the output cap. Moving the instruction root first with the original wording returned the exact buggy file again and passed zero of six isolated behavior groups.",
         "status": "incomplete",
         "artifact_identity": "Q4_K_M, Q6_K and restored Q8_0 are installed and full-hash verified. The Q4 header matches 320 tensor names and shapes and the tokenizer records across all three.",
         "native_response": "Q4_K_M and Q8_0 CPU0 greeting and supplied-context responses were observed in the 16K slot.",
@@ -1775,6 +1776,7 @@
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
         "matched_source_implementation": {"evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json", "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"},
+        "implementation_prompt_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json", "evidence_sha256": "ed540b90c3326bba576d50e3770774c9158f843544eefe6e79f6181a36f10bae"},
         "matched_editor_attachment_q8": {"evidence_reference": "reports/2026-12-16-qwen35-q8-continue-read-only-audit.json", "evidence_sha256": "6119da9f9854d38cac45c26400283700ee5ff2c7c6d158c70b6b9fd17e428832"},
         "matched_editor_attachment_q4": {"evidence_reference": "reports/2026-12-16-qwen35-q4-continue-read-only-audit.json", "evidence_sha256": "a590c697024d2c5e3a62d8fb653459d9b39671d7415b1d34835584eaec1904ba"},
         "native_screenshot_output_contract": {"evidence_reference": "reports/2026-12-16-qwen35-q6-4k-typed-severity-audit.json", "evidence_sha256": "8889d44d385453a28e80067b10248dbb1146ea14b5b548650c015665a5db471a"},

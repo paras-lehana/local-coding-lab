@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 17:22 IST. Close the Qwen3.5 implementation controls.**
+The before-state cue returned eleven closed copies of the original function
+and reached the output cap. The root-first ordering returned the original
+file byte for byte and passed 0/6 isolated behavior groups. Both native
+Jobs closed. Qwen4's stock 16K sync launcher is registered with bounded
+stop propagation. The larger native and live editor tasks remain open.
+[Exact prompt controls](../reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json)
+· [Stock Qwen4 registration](../reports/2026-12-16-qwen4-native-sync-planner-registration.json)
+
 **16 December 17:04 IST. Close the stock-floor LFM3 Q6 window.**
 It recorded 127 samples and zero eligible starts at the verified 5.0 GiB
 available-RAM floor. RAM peaked at 3.570 GiB. Both Q6 windows sent zero model

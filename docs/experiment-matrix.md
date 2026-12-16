@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Separate before-state wording from source order.** On
+Qwen3.5 Q4, the cue repeated the buggy function to the output cap. Moving
+the instruction root first still returned the original source and passed no
+isolated behavior groups. The ledger has **2,658 attempts across 2,112
+configurations**.
+[Exact outcomes](../reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q4-source-order-and-cue-implementation-v1/index.md)
+
 **16 December. Seal the LFM3 source-only wording control.** The first
 Python draft had a syntax error and the reply stopped at the output cap.
 The ledger has **2,656 attempts across 2,110 configurations**.
