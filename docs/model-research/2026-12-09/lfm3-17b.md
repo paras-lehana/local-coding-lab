@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Test a final reasoning cap after the real file workflow.**
+The native 128-token cutoff ended hidden reasoning. The capped continuation
+used its remaining output for visible analysis and never delivered the
+requested JSON. Both uncapped controls gave zero visible characters. All
+three reused the same six archived source bodies in fresh requests.
+[Matched native comparison](../../../reports/2026-12-16-lfm3-q6-final-budget.md)
+
 **16 December. Run the Q6_K eager three-tool source test on CPU.**
 The native case delivered 6/6 exact files and hit 1,024 final output tokens
 with zero answer text. The older Q4_K_M eager case showed the same failure.

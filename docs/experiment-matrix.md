@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Adopt three matched LFM3 Q6_K reasoning cases.**
+The ledger has **2,572 sealed attempts and 2,026 configurations**. All three
+replayed the same six sources and reached the output cap. The verified
+128-token reasoning limit produced visible analysis without a final JSON
+answer. [Tables](../reports/2026-12-16-experiment-tables-lfm3-q6-final-budget-v1/index.md)
+· [Native comparison](../reports/2026-12-16-lfm3-q6-final-budget.md)
+
 **16 December. Adopt four 8,212-token split-history cases.**
 The ledger has **2,569 sealed attempts and 2,023 configurations**. An exact
 repeat reused 8,208 tokens and the edited rule turn reused 3,992. The 16K

@@ -11697,3 +11697,15 @@ checkpoint meets this fixture's citation requirements.
   separately from the correct edit and its 0/6 citations.
 - Keep the 12,260-token calibration for the next admitted rung.
   [Native measures](../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)
+
+## 16 December 2026 — Compare a final-only native reasoning cap
+
+- Replay the exact six file returns in fresh sessions. Keep the rendered
+  inputs, weight package, slot and overall 1,024-output allowance fixed.
+  Compare the original request, the explicit transport settings, and those
+  settings with a 128-token reasoning cutoff.
+- Verify budget activation and the forced sequence from the native log.
+  Record hidden reasoning, visible analysis, and complete answer separately.
+  All three capped out before a final grade. The next arms change the overall
+  allowance or add a typed response format, one change at a time.
+  [Native results](../reports/2026-12-16-lfm3-q6-final-budget.md)

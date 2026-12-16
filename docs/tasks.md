@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the LFM3 Q6_K final reasoning cap.**
+Both uncapped arms used all 1,024 output tokens before visible text. The
+128-token cap activated and shifted analysis into the visible channel. It
+still did not deliver JSON before the overall cap. A separately bounded
+12,260-token cache test follows. [Native reasoning comparison](../reports/2026-12-16-lfm3-q6-final-budget.md)
+
 **16 December. Run the split-history 8,212-token Qwen3.5 case.**
 The 16K CPU slot kept its 102 MiB K/V allocation. It reused 8,208 input tokens
 on repeat and 3,992 after changing the middle source. The edit resolved the

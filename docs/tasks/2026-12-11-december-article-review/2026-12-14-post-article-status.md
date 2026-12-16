@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Compare LFM3 Q6 final-turn reasoning settings.**
+The 128-token cutoff activated and yielded visible analysis but no final
+JSON. Both uncapped controls returned zero visible characters. The ledger
+has **2,572 sealed attempts and 2,026 settings across 58 response-observed
+checkpoints**. All expanded checklists remain open.
+[Full conditions and findings](../../../reports/2026-12-16-lfm3-q6-final-budget.md)
+
 **16 December. Double occupied history in the same 16K CPU slot.**
 The 8,212-token test reserved the same 102 MiB K/V as 4,129 tokens. It kept
 all facts on repeat and edit, while exact citations reached 2/6 on cold and

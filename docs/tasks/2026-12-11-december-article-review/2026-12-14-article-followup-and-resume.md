@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify the final LFM3 cutoff and advance the context ladder.**
+All three fresh six-source replies hit the output cap. The 128-token limit
+activated and yielded visible analysis without a valid final. Next use the
+separate 1,536-output control and a typed-response comparison. The
+12,260-token Qwen3.5 split retains the verified CPU slot settings and gets
+a 165-second per-turn allowance for the longer prefill.
+[Reasoning cutoff evidence](../../../reports/2026-12-16-lfm3-q6-final-budget.md)
+
 **16 December. Verify reuse after source edits at 8,212 input tokens.**
 The earlier boundary restored 3,992 tokens and the updated fact. The exact
 repeat used 8,208 cached tokens. The 12,260-token rung is calibrated offline.
