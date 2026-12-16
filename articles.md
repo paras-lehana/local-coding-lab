@@ -199,6 +199,17 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**17 December · test two claims from the Inkling and Strata articles.**
+Inkling Compact32 passed the 34 frozen cache checks, but spent its
+entire 384-token reply allowance on reasoning in both six-file runs.
+This puts repeatable instruction delivery ahead of weight size when
+choosing an editor model. Strata's patched CUDA run reached expert-pool
+allocation. The pinned GGUF route sends overflow to a host arena even
+with the SSD option enabled. Test the native SQ-10 reader separately
+to evaluate the article's SSD-tier claim on this machine.
+[Inkling instruction results](reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) ·
+[Strata startup results](reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
+
 **15 December · reread all eleven and check current releases.** The
 [article table](#december-article-by-article-review) records the claims,
 limitations and local decision for each article. The apparent **435B**

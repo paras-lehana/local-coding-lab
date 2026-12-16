@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the 3K Compact32 linked-file comparison.**
+The ledger has **2,740 attempts across 2,177 configurations**. Both
+requests verified delivery of all six supplied files. Both exhausted
+their 384-token allowance with zero visible characters, leaving the
+fact and citation grades unset. All 2,738 earlier seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-cpu3k-six-supplied-instructions-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-cpu3k-six-supplied-instructions-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions-adoption.json)
+
 **17 December. Seal Compact32 Inkling's CPU cache implementation.**
 The ledger has **2,738 attempts across 2,175 configurations**. The
 completed 2K run with a 128-token reasoning budget passed 34/34 on the

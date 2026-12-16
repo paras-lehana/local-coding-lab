@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**17 December 03:27 IST. Close the Inkling linked-file pair and the patched Strata startup.**
+Both 3K requests processed the same 1,796 tokens from six instruction
+files. They used 384 generated tokens each and produced identical
+reasoning with zero visible answer text. The patched Strata build
+borrowed 2.03 GiB of trunk data, then hit a native CUDA allocation
+error in the expert pool. Both owned jobs closed with no change to the
+captured hardware event history. The lower-reasoning control reached
+prefill on the original 3K fixture.
+[Linked-file comparison](../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) ·
+[Patched Strata startup](../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
+
 **17 December 03:18 IST. Register the two matched Inkling budget controls.**
 An owned observer waits for the schema-free request and the next
 Strata smoke to close. The queued typed requests independently vary

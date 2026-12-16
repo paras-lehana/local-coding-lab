@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:27 IST | Continue the plan and verify the schema control and patched Strata load | [Linked-file comparison](../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) · [CUDA startup](../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Both Inkling linked-file requests reached 384 generated tokens with identical reasoning and no visible answer. Removing the schema made no difference in this pair.
+- The patched Strata build borrowed 2.03 GiB of trunk data and reached the expert-pool CUDA allocation. That allocation failed before generation.
+- The 32-token reasoning control is running on the original six-file prompt. The 768-token output control is queued next.
+```
+
 | 2026-12-17 03:18 IST | Queue the two single-field Inkling budget controls | [Control registration](../reports/2026-12-17-inkling32-linked-budget-output-registration.md) |
 
 #### G. Manager Copy Block

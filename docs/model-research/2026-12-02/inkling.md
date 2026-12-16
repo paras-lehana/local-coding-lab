@@ -1,5 +1,16 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December linked instructions and Strata.** Both 3K Compact32
+requests received 1,796 exact input tokens across six supplied files.
+With and without the output schema, each spent 384 generated tokens
+on the same reasoning and produced zero visible answer text. The
+32-token reasoning control and 768-token output control retain that
+same input. Separately the patched SM86 Strata build borrowed 2.03 GiB
+of trunk data before a resident expert allocation failed. Both routes
+still owe a complete linked-file grade.
+[Matched instruction results](../../../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) ·
+[Patched CUDA receipt](../../../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
+
 **17 December CPU coding.** Compact32 at 2K and cap128 scored 34/34
 on the frozen TTL/LRU fixture in 364.17 seconds. The earlier portable
 4K arm scored 4/34 on the identical rendered prompt. Weight packing,

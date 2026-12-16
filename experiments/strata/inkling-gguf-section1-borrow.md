@@ -27,8 +27,11 @@ target `strata-inkling` built successfully with MSVC 19.50.35725,
 CUDA Toolkit 13.5.37 and `86-real`. The executable is 6,307,328 bytes
 and has SHA-256
 `76e8278e698779d0464ca6cf9be6758187740fd68abea220611872340d4e67c6`.
-Runtime results require a separate receipt from this build. The public
-evidence retains the signed binary as the earlier reference.
+The guarded four-token qualification reached the runtime's borrow
+message for 2.03 GiB, then exited with CUDA error 2 at the resident
+expert-pool allocation. No token was generated. The signed binary's
+earlier host-memory stop remains the reference for startup progress.
+[Patched runtime result and next allocation control](../../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
 
 Run a guarded four-token qualification with borrowing enabled on the
 same 137 frozen input tokens and drafting disabled. If it passes, record
