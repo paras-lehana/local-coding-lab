@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3 1.7B QAD-Q4_0",
+  "scope": "Complete three matched sampled seeds for the Python inventory task",
+  "baseline_native_report_sha256": "708f63472e328ebefb05216296c09980f9ae063e1bb9229da9227b5918253b9c",
+  "baseline_seed": 74,
+  "pending_seeds": [
+    73,
+    75
+  ],
+  "only_request_difference": "seed",
+  "plan_sha256": "4c537ada54d787e61fbcb8a0d3dc8f8a3415efcadaa8057229f20c2781fc24c0",
+  "observer_source_sha256": "e9e98e79fbacef80bd8621e11594c77864427cb66d5b2d9692d0ef79f73b1b22",
+  "variant_packets_sha256": "40975343f2454b389d4d0f379018a32f75f722dfef146c0f674f704b3bbfa2f6",
+  "memory_floors": {
+    "load_min_ram_free_gib": 4.75,
+    "load_min_commit_available_gib": 4.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "hard_job_bytes": 1342177280,
+  "shared_job_seconds": 270,
+  "per_request_deadline_seconds": 95,
+  "context_tokens": 2048,
+  "reasoning_budget_tokens": 128,
+  "output_tokens": 1024,
+  "precedence": [
+    "weighted Qwen4 and LFM3 admission",
+    "existing Qwen3 16K read-only opening",
+    "QAD inventory seeds 73 and 75"
+  ],
+  "status": "observer verified standing by",
+  "native_requests_at_registration": 0
+}

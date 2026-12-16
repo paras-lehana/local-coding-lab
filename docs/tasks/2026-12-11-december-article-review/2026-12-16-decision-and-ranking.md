@@ -39,6 +39,13 @@ stopped on available RAM before a complete answer. This evidence leaves
 the current ranking in place.
 [Matched four-file implementation](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
+The three-seed inventory audit puts the compact results in context.
+Qwen3.5 Q4's 8/18 carried-stock score occurred once in three samples.
+Qwen3 Q8 scored 3/18 on all three. LFM3 QAD reached 13/18 in its only
+budgeted sample. The queued seed 73 and 75 trials test whether that
+result repeats under the same reasoning cap.
+[Verified sampled inventory comparison](../../../reports/2026-12-16-inventory-matched-seed-cohorts-audit.md)
+
 ## What changes on the RTX 3080
 
 - **Choose cache precision after testing a changed source.** The CPU Qwen3.5 0.8B arena in the 32K slot stayed at its configured allocation while the prompt filled 18,421 positions. In the Q4-key/Q8-value run the same input took 317.68 s cold and 10.94 s when repeated. A middle edit reduced reuse to 9,097 tokens and took 219.25 s. Compare all four formats on the same files and verify that the changed rule drives the resulting patch. This compact fixture cannot select a Qwen4 cache format by itself. [Matched cache and prefix evidence](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)

@@ -1,5 +1,19 @@
 # December article follow-up and experiment cursor
 
+**16 December 18:28 IST. Verify the sampled inventory results and queue QAD.**
+The audit matched 25 archived attempts to the exact wire bytes and sealed
+ledger rows. Qwen3.5 Q4's 8/18 carried-stock result came from seed 74.
+Qwen3 Q8 reached 3/18 at each of three seeds. LFM3 QAD's earlier 13/18
+result still has one sampled seed. Seeds 73 and 75 are armed with the
+unchanged seed-74 packet and native limits. The new observer waits for the
+compact Qwen3 16K scope to close and preserves the weighted order.
+[Matched seed audit](../../../reports/2026-12-16-inventory-matched-seed-cohorts-audit.md)
+
+The compact observer saw three eligible samples during a brief memory
+recovery. A fresh pre-ownership reading fell to 4.496 GiB available RAM
+against the 5.5 GiB claim threshold. It sent no native request and kept
+sampling. A new pair of non-lab video encoders was active by then.
+
 **16 December 18:17 IST. Verify the binding between the model's call and the editor reply.**
 The editor wire verifier now compares the decoded file path and read
 arguments, including line ranges. Equivalent JSON and Windows path

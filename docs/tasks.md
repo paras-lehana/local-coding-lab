@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 18:28 IST. Audit 25 matched inventory attempts and queue the QAD seeds.**
+All five archived groups matched their source, native sampler and attempt
+seals. Four groups completed five replies each. For LFM3 QAD, the two
+remaining sampled payloads differ from its successful seed-74 request
+only in `seed`. The observer is live behind the Qwen3 16K scope and the
+weighted queue. No new model grades were added during this audit.
+[Matched seed report](../reports/2026-12-16-inventory-matched-seed-cohorts-audit.md)
+
 **16 December 18:17 IST. Require the exact issued file read in editor evidence.**
 The grader now detects changed read arguments and repeated tool IDs.
 Three completed receipts from the real Continue archive and four authored
