@@ -88,6 +88,36 @@ class EditorRereadTests(unittest.TestCase):
         self.capture(5, [self.first, self.question, self.assistant, self.returned], "stop", self.answer)
         self.assertFalse(self.grade(5)["verified_reread_and_answer"])
 
+    def test_history_must_preserve_the_requested_read_range(self):
+        history = self.chain()
+        replayed = deepcopy(self.call)
+        replayed["function"]["arguments"] = json.dumps({"filepath": self.packet["rule"], "start_line": 2})
+        history[-2] = {"role": "assistant", "tool_calls": [replayed]}
+        self.capture(6, history, "stop", self.answer)
+        self.assertFalse(self.grade()["new_rule_tool_return_in_final_request"])
+
+    def test_path_spelling_and_argument_order_preserve_the_same_read(self):
+        self.call["function"]["arguments"] = json.dumps({"filepath": self.packet["rule"], "start_line": 1})
+        history = self.chain()
+        replayed = deepcopy(self.call)
+        replayed["function"]["arguments"] = json.dumps({"start_line": 1, "path": self.packet["rule"].replace("/", "\\")})
+        history[-2] = {"role": "assistant", "tool_calls": [replayed]}
+        self.capture(6, history, "stop", self.answer)
+        self.assertTrue(self.grade()["verified_reread_and_answer"])
+
+    def test_retry_reusing_a_tool_id_is_ambiguous(self):
+        history = self.chain()
+        self.capture(6, history, "tool_calls", calls=[self.call])
+        self.capture(7, history, "stop", self.answer)
+        with self.assertRaisesRegex(ValueError, "reused an earlier model tool ID"):
+            self.grade(7)
+
+    def test_repeated_assistant_call_in_current_history_is_ambiguous(self):
+        history = self.chain()
+        self.capture(6, [*history[:-1], self.assistant, self.returned], "stop", self.answer)
+        with self.assertRaisesRegex(ValueError, "repeats an issued model tool ID"):
+            self.grade()
+
     def test_final_request_must_retain_verified_current_rule(self):
         full = self.chain()
         next_call = deepcopy(self.call)

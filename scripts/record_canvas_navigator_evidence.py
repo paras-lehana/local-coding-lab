@@ -7,6 +7,7 @@ from pathlib import Path
 from prepare_canvas_navigator_trial import LOCAL, digest, git, read_frozen, write_receipt
 
 MAX_WIRE_BYTES = 64 * 1024 * 1024
+FILE_PATH_FIELDS = ("filepath", "filePath", "path")
 
 
 def read_wire(path):
@@ -25,7 +26,8 @@ def text_parts(message):
                 yield part["text"]
 
 
-def read_file_path(function):
+def read_file_request(function):
+    """Identify the requested file and all other tool arguments."""
     if function.get("name") != "read_file":
         return None
     try:
@@ -34,9 +36,19 @@ def read_file_path(function):
         return None
     if not isinstance(args, dict):
         return None
-    paths = {args[key].replace("\\", "/") for key in ("filepath", "filePath", "path")
-             if isinstance(args.get(key), str)}
-    return next(iter(paths)) if len(paths) == 1 else None
+    path_args = [args[key] for key in FILE_PATH_FIELDS if key in args]
+    if any(not isinstance(path, str) or not path for path in path_args):
+        return None
+    paths = {path.replace("\\", "/") for path in path_args}
+    if len(paths) != 1:
+        return None
+    options = {key: value for key, value in args.items() if key not in FILE_PATH_FIELDS}
+    return paths.pop(), json.dumps(options, sort_keys=True, separators=(",", ":"))
+
+
+def read_file_path(function):
+    request = read_file_request(function)
+    return request[0] if request is not None else None
 
 
 def completed_message(body):
@@ -101,7 +113,7 @@ def matches_file_return(parts: tuple[str, ...], path: str, expected: str) -> boo
     return False
 
 
-def match_deliveries(messages, prompt, expected, server_reads, read_returns=None):
+def match_deliveries(messages, prompt, expected, server_calls, read_returns=None):
     user_index = next((idx for idx in range(len(messages) - 1, -1, -1)
                        if messages[idx]["role"] == "user"), None)
     if user_index is None:
@@ -122,9 +134,12 @@ def match_deliveries(messages, prompt, expected, server_reads, read_returns=None
         if message["role"] == "assistant":
             for tool in message.get("tool_calls") or []:
                 identifier = tool.get("id")
-                path = read_file_path(tool.get("function") or {})
-                if path and server_reads.get(identifier) == path:
-                    in_history[identifier] = path
+                if identifier not in server_calls:
+                    continue
+                if identifier in in_history:
+                    raise ValueError("The current history repeats an issued model tool ID")
+                request = read_file_request(tool.get("function") or {})
+                in_history[identifier] = request[0] if request is not None and server_calls[identifier] == request else None
         if message["role"] == "tool":
             identifier = message.get("tool_call_id")
             path = in_history.get(identifier)
@@ -141,7 +156,7 @@ def match_deliveries(messages, prompt, expected, server_reads, read_returns=None
 def verify_wire(wire, first, last, alias, prompt, expected, *, trace=None):
     union_attachments = set()
     union_reads = set()
-    server_reads = {}
+    server_calls = {}
     receipts = []
     for num in range(first, last + 1):
         folder = wire / f"request-{num:04d}"
@@ -158,17 +173,15 @@ def verify_wire(wire, first, last, alias, prompt, expected, *, trace=None):
         if call["model"] != alias or not isinstance(call["messages"], list):
             raise ValueError(f"Capture {num} does not match the trial model")
         returns = [] if trace is not None else None
-        attachments, reads = match_deliveries(call["messages"], prompt, expected, server_reads, returns)
+        attachments, reads = match_deliveries(call["messages"], prompt, expected, server_calls, returns)
         finish, text, tools = completed_message(response)
-        calls = {tool["id"]: read_file_path(tool["function"]) for tool in tools}
         if trace is not None:
             trace(num, call["messages"], returns, reads, text, tools, attachments)
-        for identifier, path in calls.items():
-            if path is None:
-                continue
-            if identifier in server_reads and server_reads[identifier] != path:
-                raise ValueError(f"Capture {num} changed an earlier model tool identity")
-            server_reads[identifier] = path
+        for tool in tools:
+            identifier = tool["id"]
+            if identifier in server_calls:
+                raise ValueError(f"Capture {num} reused an earlier model tool ID")
+            server_calls[identifier] = read_file_request(tool["function"])
         union_attachments |= attachments
         union_reads |= reads
         receipts.append({

@@ -1,5 +1,18 @@
 # December article follow-up and experiment cursor
 
+**16 December 18:17 IST. Verify the binding between the model's call and the editor reply.**
+The editor wire verifier now compares the decoded file path and read
+arguments, including line ranges. Equivalent JSON and Windows path
+spellings still pass. A reused tool ID or an altered range cannot count
+as a fresh read. The archived Qwen4 Continue capture still verifies
+`docs/host.md`, and its cancelled fourth response is still rejected.
+Both authored Canvas phases reproduced their recorded receipts and saved
+source hashes. The new Qwen4 changed-rule request and second real save
+remain pending. The weighted queue and the full 16K compact observer are
+still live. Host free RAM briefly fell below 1 GiB while two non-lab video
+encoders were running, so no model request was sent in this interval.
+[Exact archived replay and source hashes](../../../reports/2026-12-16-editor-exact-tool-arguments-verification.json)
+
 **16 December 18:04 IST. Retain the full fit and record the 2K diagnostic.**
 The second 16K read-only window peaked at 4.987 GiB available RAM over
 154 samples. It sent zero requests. A separate 2K CPU test admitted at

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16",
+  "scope": "Editor wire grader revalidation of existing read evidence",
+  "source_pins": {
+    "scripts/record_canvas_navigator_evidence.py": "b0b08fc00f22dc23a8b36c3d19f7a868329a858505aeee3f5c92245453a1df85",
+    "scripts/verify_editor_reread.py": "0dc2b38d3ec83123882576452f9cd219f857984080d58ba1011b01d0cc177d9a",
+    "tests/test_verify_editor_reread.py": "12926f5bab462835bbac2003dff5772e20c4022127916ee463988e4a707538f4"
+  },
+  "real_continue": {
+    "prior_report_sha256": "738e2cdd84a486a67cdbcd7462babbb10a0171453854afa9854a4376df9f923f",
+    "matched_completed_receipts": 3,
+    "verified_read_path": "docs/host.md",
+    "fourth_cancelled_response_rejected": true,
+    "wired_window_seconds": 1135.568214
+  },
+  "authored_canvas_controls": [
+    {
+      "phase": "initial",
+      "pinned_previous_evidence_sha256": "9c5411adaa4394de2e3fd6c9a6f9cc014a992e95ed5db9c69a07d64fa9e43ca7",
+      "matched_receipt_count": 2,
+      "verified_read_path": ".github/instructions/keyboard.md",
+      "saved_source_sha256": "0db7aa48301097fe6c99369f43e6c127645343d1a3e8aa300528f484878b6940"
+    },
+    {
+      "phase": "changed-rule",
+      "pinned_previous_evidence_sha256": "2e45f1900ee3b0ed2405a8e74eff2789aff667df31038cc7fd8cfd2fa0f2b197",
+      "matched_receipt_count": 2,
+      "verified_read_path": ".github/instructions/keyboard.md",
+      "saved_source_sha256": "fd00ec3334b6acef4920486ce932250947b85a235aeaa73a263e4d9dec15895f"
+    }
+  ],
+  "targeted_tests_passed": 38,
+  "native_model_requests_this_pass": 0,
+  "new_model_grades_this_pass": 0
+}

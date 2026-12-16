@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 18:17 IST. Require the exact issued file read in editor evidence.**
+The grader now detects changed read arguments and repeated tool IDs.
+Three completed receipts from the real Continue archive and four authored
+Canvas receipts reproduce their original results. The existing cancelled
+request is rejected. All 38 editor, failed-read and Canvas preparation
+tests passed. An actual new changed-rule turn remains pending.
+[Revalidation report](../reports/2026-12-16-editor-exact-tool-arguments-verification.json)
+
 **16 December 18:07 IST. Verify the apparent HotRod disk allocation.**
 NTFS lists the two largest files in the HotRod build tree as links to
 retained Qwen4 shards. Their 30.63 GiB of file lengths are shared. E has

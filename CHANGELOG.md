@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.13.15 - 2026-12-16 (campaign in progress)
+
+- Verify editor file reads against the model-issued path and all decoded
+  tool arguments, including the requested line range. Reject reused tool
+  IDs that would make a reading ambiguous.
+- Recheck the saved Qwen4 Continue archive and both authored Canvas
+  evidence phases with the revised verifier.
+
 ## 0.13.14 - 2026-12-16 (campaign in progress)
 
 - Add a read-only opening option to the two-phase sync planner benchmark.
