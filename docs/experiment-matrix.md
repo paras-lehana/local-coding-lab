@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the larger compact Inkling reasoning budget.**
+The ledger has **2,735 attempts across 2,172 configurations**.
+The matched 4K setting changed only the reasoning budget, from 128
+to 512. Both complete replies scored 0/20. All 2,734 earlier seals
+were preserved.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-compact-4k-frozen-sql-cap512-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-compact-4k-frozen-sql-cap512-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-adoption.json)
+
 **17 December. Seal the compact Inkling 2K fallback.**
 The ledger has **2,734 attempts across 2,171 configurations**.
 The same 137-token prompt produced byte-identical SQL and 0/20 with

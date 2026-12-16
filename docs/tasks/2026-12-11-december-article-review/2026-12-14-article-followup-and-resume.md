@@ -1808,6 +1808,16 @@ draft backend fallback. Keep the Compact storage estimate conditional
 on matching payload and conversion artifacts.
 [Verified release and paired design](../../../reports/2026-12-17-strata-233-qwen4-release-pins.md)
 
+**17 December 01:28 IST.** The matched 512-token arm exhausted its
+reasoning budget and completed with 683 output tokens. Its running
+maximum included the current interval, so the connection test put
+all valid intervals for each resource into one group. The isolated
+grade remained 0/20. The successor checks Qwen4 16K first. If that
+profile does not fit, Bonsai runs the same 512-token, 1,200-second
+TTL/LRU request as the one-proposal baseline, with drafting off.
+Keep the larger Bonsai output-allowance experiment separate.
+[Inkling reasoning-budget proof](../../../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

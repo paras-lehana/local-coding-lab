@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 01:28 IST | Grade the larger reasoning budget and advance to Qwen4 or matched Bonsai | [Inkling reasoning comparison](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md) · [Current ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4 Q4 remains the strongest verified model for our instruction-heavy coding workflow. All 58 expanded model checklists remain open.
+- The 30,724-token repeat brought response time down from 16 minutes 32 seconds cold to 15 seconds warm. A middle edit correctly refreshed the changed value and its citation.
+- Increasing Inkling's reasoning budget from 128 to 512 produced a different SQL answer and took 5 minutes 32 seconds. Both answers failed all twenty tests. The queue continues with Qwen4 first and a matched Bonsai plain run as the fallback.
+```
+
 | 2026-12-17 01:17 IST | Finish the lower-memory Inkling coding check and resume the priority queue | [Inkling 2K and 4K](../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md) · [Configuration matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

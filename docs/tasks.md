@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 01:28 IST. Grade compact Inkling's larger reasoning budget.**
+Changing only the 4K reasoning budget from 128 to 512 changed the
+answer and increased wall time from 125.02 to 331.66 s. Both SQL
+answers failed all 20 checks. The successor prioritizes the Qwen4
+changed-rule request, with a matched Bonsai plain fallback.
+[Paired effort result](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md) · [Configuration matrix](experiment-matrix.md)
+
 **17 December 01:23 IST. Verify Strata 0.2.33 and recover the priority worker.**
 Signed feed 158 matches the known Ed25519 key. Record expert-order
 and draft backend controls before any engine comparison. The remaining

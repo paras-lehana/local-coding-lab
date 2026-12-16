@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**17 December. Grade Compact32 with a larger reasoning budget.**
+The matched 4K case took 331.66 s and generated 683 tokens. Its new
+SQL again failed all 20 checks. Higher precision and the remaining
+tool and editor workflows stay open.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Matched reasoning budgets](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md)
+
 **17 December. Verify identical compact Inkling SQL in a 2K slot.**
 The source bytes are identical to the 4K response and independently
 graded 0/20. The 2K slot allocated 64 MiB less F16 attention cache.

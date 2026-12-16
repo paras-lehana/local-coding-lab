@@ -10,6 +10,9 @@ The 2K slot reproduced the exact SQL and failed the same 20 checks.
 It took 121.97 s and allocated 264 MiB F16 K/V. The 512-token condition
 still needs a request after final admission deferred it.
 [Matched 2K evidence](../../../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md)
+The next qualified 4K run changed only the reasoning budget to 512.
+It spent 331.66 s and still passed 0/20. The altered SQL over-merged
+valid intervals by resource. [Matched 4K caps](../../../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md)
 
 **16 December · verify the compact pack's native literals.** At the
 same 2K CPU settings, the 32K compact file returned exact English and
