@@ -6,8 +6,9 @@ visible bytes at the 128-token boundary. The plain arm took 480.41 s,
 against 352.64 s with one proposal. Plain decoding is still active.
 The isolated source stage for Strata's allocation telemetry is ready,
 and a build observer waits for the reviewed Bonsai result and fresh
-admission. The live RAM sample showed mostly reclaimable standby and
-no idle Ollama weights to release.
+admission. The GPU observer checks the build receipt and reuses the
+original four-token request and resource gates. The live RAM sample
+showed mostly reclaimable standby and no idle Ollama weights to release.
 [Live comparison, RAM snapshot and build registration](../reports/2026-12-17-bonsai-extended-plain-prefix-and-strata-build.md)
 
 **17 December 03:44 IST. Grade both Inkling controls and admit Bonsai.**

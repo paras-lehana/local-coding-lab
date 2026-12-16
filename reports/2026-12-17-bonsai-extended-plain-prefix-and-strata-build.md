@@ -51,8 +51,16 @@ engine, compiler or grader owns the machine. Entry requires 3 GiB
 available RAM, 12 GiB available commit and the existing E: reserve with
 space for compiler outputs. The native build and GPU probe are pending.
 
-Registration SHA-256
-`072298c14891ee59098c37e5e7087a6195f3871fa7a47f85ab8239e644c46321`.
+The GPU observer waits for the verified compiler exit. Its four-token
+request keeps the previous prompt, model, borrowing mode and placement
+settings. Only the binary path changes. It requires 8 GiB available
+RAM, 11 GiB available commit and 6,144 MiB free VRAM before launching.
+The unchanged admission and hardware event checks cover this probe.
+
+| Registration | SHA-256 |
+|---|---|
+| Build | `072298c14891ee59098c37e5e7087a6195f3871fa7a47f85ab8239e644c46321` |
+| GPU probe | `f4b399e1edc0bcb35805bc4080ffb75d0ab9b14b08bd093aea6a0f53f1c3fc4f` |
 
 [Prior allocation failure](2026-12-17-strata-inkling-borrow-expert-allocation-stop.md) ·
 [Telemetry and patched source](../experiments/strata/inkling-gguf-section1-borrow.md)
