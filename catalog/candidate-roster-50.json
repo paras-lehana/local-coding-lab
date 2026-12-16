@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-15",
+  "review_date": "2026-12-17",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
   "counting_note": "58 distinct response-observed identities across 58 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
@@ -1667,6 +1667,9 @@
         "long_context": "Measured 264 MiB f16 attention at 2K and 328 MiB at 4K, with 3.66 MiB recurrent state in both. Configured capacity and occupied recall remain separate.",
         "useful_precision_and_settings": "Native minimal, high and xhigh each passed the literal pair. On the matched SQL delivery screen, native none still reasoned. The 128-token ceiling made SQL visible on both packs. The matched 512-token Compact32 arm later started after its pre-native deferral. It exhausted the larger budget and scored 0/20. The 2K fallback saved 64 MiB F16 attention and preserved the 4K cap128 answer. Ordinary higher precision, KV formats and drafting remain open.",
         "model_specific_usp": "Three-pass portable loop model copied the exact Hindi path and discovered all six sources. Its visible final, code and vision checks remain open.",
+        "compact32_supplied_file_reasoning": "With all six source bodies supplied and 1,796 input tokens in a 3K CPU slot, a 32-token per-block reasoning cap completed with 7/9 facts and 6/8 citations. Two Devanagari values and the exact file order failed. The 128-token cap exhausted 384 output tokens with zero visible text both with and without a schema. At 768 output, it produced a partial final. Live tool discovery and editor use remain separate.",
+        "compact32_frozen_ttl_lru": "Compact32 at 2K with cap128 passed all 34 frozen TTL/LRU checks in 364.17 seconds. The fenced reply failed raw formatting. The earlier portable reply scored 4/34 on the same rendered prompt under different context and reasoning settings.",
+        "strata_cuda_expert_allocation": "The patched SM86 run borrowed 2.03 GiB of trunk data. CUDA rejected its resident expert-pool allocation before four-token generation. Native SSD routing and the exact CUDA/CPU comparison remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Verified the closed IQ2_XXS removal receipt and current absent file. Restore pin and both isolated coding grades are preserved. Higher precision, full editor work and context remain open.",
@@ -1690,6 +1693,9 @@
           "evidence_reference": "reports/2026-12-16-inkling32-transfer-completed.json",
           "evidence_sha256": "fe4e9e8b7d23cdbc6eca966576c232548e61d1849822efa502671ce10f7da052"
         },
+        "compact32_supplied_file_reasoning": {"evidence_reference": "reports/2026-12-17-inkling32-linked-budget-output-controls-native.json", "evidence_sha256": "dbd799470899cfa60e5e410b83bc4967d4214293a00eadb824d3179ff686a954"},
+        "compact32_frozen_ttl_lru": {"evidence_reference": "reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-native.json", "evidence_sha256": "a4ff83b6323208e959ae9ffe2d72a421079ade839fda9318f11eb1eff08ffabf"},
+        "strata_cuda_expert_allocation": {"evidence_reference": "reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.json", "evidence_sha256": "76baadfa175b1a5a552e9f091a8c5363ee855316ceee34ec93f67fa0a1a66f73"},
         "common_coding": {
           "evidence_reference": "reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-native.json",
           "evidence_sha256": "a1d5a53a79915074fdeb37eebae9b5e580a1b8f3cec1d13b41077652c5e7252c"
@@ -3563,6 +3569,7 @@
         "seeds_and_held_out": "Archived interval answer passed all 20 supplemental result and input-preservation cases. The four controlled coordinate transforms do not represent model sampling seeds. The three-seed inference and other held-out tasks remain open. Archived SQLite result-schema and data holdout sql_islands 5/5, sql_report 5/5. Three-seed inference and the remaining held-out checks are open. The archived pagination reply also passed 14/14 mixed-field cases, compiled strictly and exported parsePagination and Result. Archived inventory transaction results 18/18 sequential and 18/18 independently reset. Native sampling across three seeds remains open. Cold six-file packets for seeds 73, 74 and 75 at temperature 0.2 render to the same 1,765 input IDs. This is a separate sampling cohort from the original greedy request. Generation remains pending.",
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "cache_constructor_behavior": "High with the 512-token reasoning cap rejected NaN TTL, Boolean capacity and float capacity and passed fractional expiry. It still failed two prior large-integer expiry cases.",
+        "native_two_save_token_budget": "The full authored two-save history reaches 9,620 actual Qwen4 tokens at high and 9,621 at xhigh. The last xhigh request requires 11,797 tokens with the fixed 2,048 reply allowance and 128-token margin. The guarded 16K native test still awaits admission. The separate 8K Continue reread retains its existing scoped fixture and admission requirements.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
@@ -3570,6 +3577,7 @@
       "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
       "checklist_evidence": {
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "native_two_save_token_budget": {"evidence_reference": "reports/2026-12-14-sync-planner-native-token-budget.json", "evidence_sha256": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
@@ -3644,6 +3652,8 @@
         "matched_short_stream_speculation": "Plain, loaded-and-blocked, one-proposal and three-proposal CPU controls emitted identical 32-token prefixes. One accepted 15/15 with 104.32 s wall time. Three accepted 22/24 with 104.20 s wall time and a later first token. These are telemetry controls.",
         "frozen_ttl_lru_one_proposal_cpu": "The 4K F16 CPU run reached its 512-token cap in 1,179.13 seconds. The stream accepted 250 of 261 proposed tokens and ended inside put with an open Markdown fence. No complete implementation or frozen behavior score. The paired plain case ended at the deadline after 383 tokens. Three-proposal and extended completion cases remain open.",
         "frozen_ttl_lru_plain_cpu": "The plain 4K CPU reply hit the deadline after 383 streamed tokens. Its visible bytes matched the one-proposal prefix. No frozen behavior grade.",
+        "frozen_ttl_lru_extended_one_proposal_cpu": "In the extended 4K CPU cohort, Bonsai completed 788 output tokens in 1,585.94 seconds, passed 34/34 frozen behaviors and accepted 383/404 draft tokens. It delivered fenced Python. The separate full plain-decoding comparison remains open.",
+        "frozen_ttl_lru_extended_constructors": "The completed one-proposal implementation accepted Boolean capacity and NaN TTL. A NaN entry remained accessible after the clock advanced to one million. Fractional TTL expired at the exact boundary.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
@@ -3652,6 +3662,8 @@
       "checklist_evidence": {
         "frozen_ttl_lru_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json", "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"},
         "frozen_ttl_lru_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-frozen-ttl-lru-native.json", "evidence_sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"},
+        "frozen_ttl_lru_extended_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-native.json", "evidence_sha256": "2f43d7f75975b28f08721ff937ac7d14d276d930a4da81764b34a1530a9438c9"},
+        "frozen_ttl_lru_extended_constructors": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-constructors.json", "evidence_sha256": "31987a979c39dc9a07dca3cff9dc968c454a379ab132adc779c085ddd1f4e749"},
         "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_response": {

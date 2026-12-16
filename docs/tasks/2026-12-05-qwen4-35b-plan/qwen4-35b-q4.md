@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**17 December. Reconcile the 8K editor reread and full 16K workflow.**
+The two-save authored xhigh trace requires 11,797 tokens with reply
+room. Its 16K native fixture stays queued. The verified 8K Continue
+reread is a separate live editor task, with the smallest existing
+profile requiring 7 GiB available RAM and 12 GiB available commit.
+[Context budget and verified handoff](../../../reports/2026-12-17-qwen4-reread-and-two-save-budget.md)
+
 **16 December.** High/512 was the only one of 15 archived deployments
 whose cache rejected both NaN TTL and Boolean capacity. Its exact
 fractional expiry passed. Two earlier large-integer expiry cases still

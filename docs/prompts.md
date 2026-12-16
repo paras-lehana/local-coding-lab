@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:05 IST | Verify the Qwen4 context budget and advance the editor queue | [Budget, roster and handoff](../reports/2026-12-17-qwen4-reread-and-two-save-budget.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai's plain and drafted runs still matched at 384 tokens. Drafting reached that boundary in 822.78 s, compared with 1,204.91 s for plain decoding. The plain run continues.
+- Qwen4's full two-save fixture needs 11,797 tokens with reply room. Its separate 8K Continue reread is queued behind Strata without changing the full test or memory floors.
+- The roster now pins the new Inkling, Bonsai and Qwen4 evidence. All 58 model checklists remain open.
+```
+
 | 2026-12-17 03:54 IST | Verify the apps-open Bonsai control and stage the Strata allocation test | [Matched prefixes and next build](../reports/2026-12-17-bonsai-extended-plain-prefix-and-strata-build.md) |
 
 #### G. Manager Copy Block

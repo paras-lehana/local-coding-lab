@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 04:05 IST. Preserve Qwen4's full context test and queue the smaller editor case.**
+The authored Qwen4 xhigh two-save history needs 11,797 tokens with its
+fixed reply allowance and margin. The full 16K profile stays registered.
+All four existing 8K Continue profiles bound to the updated verifier,
+and the separate owned reread waits for Strata's terminal handoff.
+Bonsai's live plain arm passed 384 visible tokens in 1,204.91 s with
+the same prefix produced in 822.78 s by one proposal. The checklist
+update passed all 53 response and 173 checklist report pins.
+[Qwen4 slot and queue evidence](../reports/2026-12-17-qwen4-reread-and-two-save-budget.md)
+
 **17 December 03:54 IST. Verify the extended Bonsai prefix and stage the next Strata build.**
 The plain and one-proposal runs share the 164-token render and matched
 visible bytes at the 128-token boundary. The plain arm took 480.41 s,

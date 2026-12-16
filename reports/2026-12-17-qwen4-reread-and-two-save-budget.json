@@ -1,0 +1,57 @@
+{
+  "schema": "local-coding-lab/qwen4-editor-budget-reconciliation-v1",
+  "rendered_fixture": "sync-planner-v1",
+  "source_pins": {
+    "2026-12-14-sync-planner-native-token-budget.json": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815",
+    "2026-12-16-qwen4-native-sync-planner-registration.json": "42282f783fa5620b5d5c5bc3830b7aa2c1920f84ee6bfb36cf4d8cee528296a6",
+    "2026-12-10-qwen4-q4-cpu16k-occupied-closed.json": "95ccab728b111c5246de9bce81f12728f1ec0b788c7ee7072c6c2143f35472bf",
+    "2026-12-12-qwen4-editor-1gib-fallback-and-serial-queue.json": "72622cb2f0d833117a9522859dbfc030a06fd68472d91578e4724b4a540a403e",
+    "2026-12-16-qwen4-editor-reread-continuity.json": "35fb0604a60d8e5aefb02fd5ba1bb6686e825f06a19b5c64e9ff6a23f94bdd66"
+  },
+  "output_allowance": 2048,
+  "additional_margin": 128,
+  "authored_render_budget": {
+    "high": {
+      "maximum_rendered_input_tokens": 9620,
+      "input_plus_output_and_margin": 11796,
+      "remaining_by_slot_tokens": {
+        "4096": -7700,
+        "8192": -3604,
+        "12288": 492,
+        "16384": 4588
+      }
+    },
+    "xhigh": {
+      "maximum_rendered_input_tokens": 9621,
+      "input_plus_output_and_margin": 11797,
+      "remaining_by_slot_tokens": {
+        "4096": -7701,
+        "8192": -3605,
+        "12288": 491,
+        "16384": 4587
+      }
+    }
+  },
+  "observed_16k_minus_8k_native_allocation_mib": {
+    "attention_kv_mib": 85.0,
+    "sparse_index_k_mib": 21.25,
+    "recurrent_state_mib": 0.0,
+    "compute_buffer_mib": 3.87
+  },
+  "observed_native_allocation_difference_mib": 110.12,
+  "two_save_profile": {
+    "configured_slot": 16384,
+    "minimum_available_ram_gib": 10,
+    "minimum_available_commit_gib": 12,
+    "admission_unchanged": true
+  },
+  "separate_owned_continue_reread": {
+    "configured_slot": 8192,
+    "smallest_residency_gib": 1.0,
+    "minimum_available_ram_gib": 7,
+    "minimum_available_commit_gib": 12,
+    "scope": "Same predeclared Continue changed-rule fixture with the verified wire capture. Full native two-save fixture retains separate grading."
+  },
+  "profile_changes_executed": 0,
+  "new_model_inference_requests": 0
+}
