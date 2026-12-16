@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**16 December. Seal the original LFM3 Q6 six-file attempt.**
+The ledger has **2,726 snapshots across 2,163 configurations**.
+The six delivered tool bodies and final output cap are recorded.
+No answer score was assigned. All 2,725 earlier seals were preserved.
+[Current tables](../reports/2026-12-16-experiment-tables-lfm3-q6-eager-grounding-review-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-lfm3-q6-eager-grounding-review-v1/manifest.json) · [Adoption](../reports/2026-12-16-lfm3-q6-eager-grounding-review-adoption.json)
+
 **16 December. Seal the compact Inkling and Qwen4 runtime comparisons.**
 The ledger now has **2,725 snapshots across 2,162 configurations**.
 Inkling's 32K compact file passed both exact literals in a 2K slot. All

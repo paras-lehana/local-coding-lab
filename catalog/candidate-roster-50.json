@@ -3763,6 +3763,7 @@
         "stock_q4_implementation_larger_allowance": "The 2,048-token request reproduced the first visible prefix and reached the available-RAM stop. The partial response remains ungraded.",
         "stock_q4_implementation_source_only_cue": "A cue to omit docstrings and comments still filled the 1,024-token budget. The first closed Python draft failed syntax parsing.",
         "stock_q6_implementation_residency": "The matched 1.25 and 1.50 GiB cases both stopped on the 3.25 GiB available-RAM guard. The larger cap reached the same visible prefix 4.31 times sooner. Both partial implementations remain ungraded.",
+        "stock_q6_eager_8k_ws1_grounding": "The 8K F16 CPU run delivered all six exact files in seven native requests. It used the full 1,024-token final output allowance with zero answer characters. The owned Job closed normally after 1,153.39 seconds. Final answer quality and saved-editor behavior remain open.",
         "status": "incomplete",
         "artifact_identity": "Publisher artifact pinned and the full installed file verified",
         "native_response": "Exact READY with thinking off/on: 0.406 and 4.297 seconds wire. Hindi literal reached the output limit.",
@@ -3794,6 +3795,7 @@
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
         "qad_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.json", "evidence_sha256": "5ec149614d9481a507dd7da0b0cf23e68a3d7501f1bec21e0bfe5fe205b2f247"},
+        "stock_q6_eager_8k_ws1_grounding": {"evidence_reference": "reports/2026-12-16-lfm3-q6-eager-grounding-review.json", "evidence_sha256": "9afcfa90e9e598456d54e98fe325130899c6b1d35c56b0f96faecf5446cdae32"},
         "stock_q4_source_implementation": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation.json", "evidence_sha256": "003200d2201058d595140a1b0cc4671542330c01b1e60d16a8ccfe39255e0c4c"},
         "stock_q4_implementation_larger_allowance": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-output2048.json", "evidence_sha256": "51965fd32e6ba3c6891e18df67ae66004a6e7216c6e9c102ca1f9931565b151b"},
         "stock_q4_implementation_source_only_cue": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-source-only.json", "evidence_sha256": "b6df9d84782a9ae14bbaed375b8bf14cab6aa56fdff8a2448ebfa1f32ca84fd3"},

@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 23:40 IST | Continue the live LFM3 six-file run and move to the next verified candidate | [LFM3 result](../reports/2026-12-16-lfm3-q6-eager-grounding-review.md) · [Queue and checkpoints](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- LFM3 Q6 received all six required instruction files. It hit its output limit after 19 minutes 13 seconds without answering the questions.
+- Qwen4 Q4 remains the strongest measured choice for instruction-heavy coding. Its changed-rule reread and second verified save are still open.
+- Qwen4 and Inkling waited for commit headroom. The 30,724-token Qwen3.5 batch retry is now running.
+```
+
 | 2026-12-16 23:18 IST | Complete the Qwen4 scheduler comparison, seal the compact Inkling replies and resume LFM3 Q6 source grounding | [Qwen4 native runs](../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) · [Compact Inkling](../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Current matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

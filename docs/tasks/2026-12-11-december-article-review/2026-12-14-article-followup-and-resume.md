@@ -1708,6 +1708,39 @@ returns and final disposition, then re-admit the separate Qwen4 16K
 changed-rule case.
 [Compact Inkling native report](../../../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Qwen4 runtime comparison](../../../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md)
 
+The successor checks LFM3's closed Windows Job and matching event
+history before requesting the next slot. The stock Qwen4 16K changed-rule
+API trial has first priority at 10 GiB available RAM and 12 GiB available
+commit. If only 5.625 GiB RAM and 12 GiB commit are available, compact
+Inkling runs the frozen SQLite interval-merge request. Its 4K F16 CPU K/V
+slot, native minimal effort, 128-token reasoning cap, 2,048-token output
+allowance and 780-second request limit match the earlier portable pack.
+The API trial can check a changed rule. The separate Continue and Copilot
+saved edits still need live editor evidence.
+
+The LFM3 Q6 run is closed. The model received all six exact files. The
+final turn reused 1,926 input tokens and reached the 1,024-token output
+limit with zero visible answer. The whole workflow finished in 1,153.39
+seconds and the Windows event history was unchanged. The next owner
+verified the closed receipt and began its memory admission window.
+[Native result and next decision](../../../reports/2026-12-16-lfm3-q6-eager-grounding-review.md)
+
+The next occupied-context trial uses the same preflight-verified 30,724
+input tokens in a 32K CPU slot. Batch and microbatch increase from 16
+to 32, and the cold request window increases from 900 to 1,200 seconds.
+This asks whether the earlier prompt can finish. A result will reflect
+both changes, so the 18,421-token same-file batch comparison remains the
+direct measurement of the batch change. If cold completes, compare exact
+repeat, middle-edit and omission with fresh time allocations. [Matched batch evidence](../../../reports/2026-12-16-qwen35-q4-18421-batch32.md)
+
+The 84 admission samples peaked at 7.273 GiB available RAM and 10.952 GiB
+available commit. Both higher-priority cases sent zero requests. The
+idle observer closed at 255.59 seconds to let the smaller Qwen3.5 run
+proceed. The 30,724-token request verified exact template and token IDs
+and began prefill with 6.287 GiB available RAM and 10.491 GiB available
+commit. Reopen the Qwen4 and Inkling rows at their reviewed floors after
+the cold request closes. [Admission and verified launch](../../../reports/2026-12-16-30k-batch32-launch-and-admission.json)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

@@ -1,0 +1,441 @@
+{
+  "schema": "local-coding-lab/lfm3-stock-q6-native-retrieval-v1",
+  "artifact": {
+    "filename": "LFM3-1.7B-Q6_K.gguf",
+    "bytes": 1427638304,
+    "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/resolve/cd0c74c575b5c416f3011b5b4c298077f26ca8c2/LFM3-1.7B-Q6_K.gguf"
+  },
+  "server_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-Q6_K.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-lfm3-17b-q4-cpu8k-file-grounding",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--sleep-idle-seconds",
+    "-1"
+  ],
+  "runtime_label": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "run_profile": {
+    "ctx_tokens": 8192,
+    "working_set_gib": 1,
+    "output_tokens_per_turn": 1024,
+    "whole_request_limit_seconds": 1200,
+    "outer_job_seconds": 5000,
+    "reasoning_budget": null,
+    "seed": 73,
+    "temperature": 0,
+    "tool_schema_count": 3
+  },
+  "admission": {
+    "ram_free_gib": 8.36074447631836,
+    "commit_available_gib": 12.27804183959961,
+    "vram_free_mib": 6837.0
+  },
+  "native_received_turns": [
+    {
+      "index": 0,
+      "request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "render_sha256": "caae9cf94e82bd060426927b1a3a7d10f9ca097a0341e7411dc5a277fc26666b",
+      "stream_sha256": "b6fab314729f07f1f94d68aa5f70f5a7bd47ed000c649e84945c44790c2582c3",
+      "stream_events": 131,
+      "input_tokens": 524,
+      "visible_characters": 0,
+      "reasoning_characters": 572,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 99.98499999998603,
+      "verified_file_returns": [],
+      "usage": {
+        "completion_tokens": 141,
+        "prompt_tokens": 524,
+        "total_tokens": 665,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 524,
+        "prompt_ms": 12030.408,
+        "prompt_per_token_ms": 22.95879389312977,
+        "prompt_per_second": 43.55629501509841,
+        "predicted_n": 141,
+        "predicted_ms": 87904.869,
+        "predicted_per_token_ms": 627.8919214285714,
+        "predicted_per_second": 1.5926307790755025
+      },
+      "wire_seconds": 99.98499999998603,
+      "first_event_seconds": 12.079000000027008,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 1,
+      "request_sha256": "559b66bf1f7cc17ee0d374a0054cbae86da1f77e171a2980873414e63d30b4f1",
+      "render_sha256": "8fbf1f2d160f40e3d2bbe82315488ec43161c2a8db8d56a70136268b3a9fc78f",
+      "stream_sha256": "a56fae628e608d01c3dac6a14a30e91eacbe077172b9a7c57162342c09a1cb1d",
+      "stream_events": 137,
+      "input_tokens": 868,
+      "visible_characters": 0,
+      "reasoning_characters": 501,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 96.29700000002049,
+      "verified_file_returns": [
+        "AGENTS.md"
+      ],
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 868,
+        "total_tokens": 1015,
+        "prompt_tokens_details": {
+          "cached_tokens": 664
+        }
+      },
+      "timings": {
+        "cache_n": 664,
+        "prompt_n": 204,
+        "prompt_ms": 5184.733,
+        "prompt_per_token_ms": 25.415357843137254,
+        "prompt_per_second": 39.34628842025231,
+        "predicted_n": 147,
+        "predicted_ms": 91067.281,
+        "predicted_per_token_ms": 623.7485,
+        "predicted_per_second": 1.6032102682411258
+      },
+      "wire_seconds": 96.29700000002049,
+      "first_event_seconds": 5.219000000040978,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 2,
+      "request_sha256": "a1df5a7d71a97415c043bc9a21c6584c5883ebc428fbbd892ce9a6c3f9e64168",
+      "render_sha256": "c8e0c226bdf87483de96dbffa31e1982c439afb7c56f9e392534e7144cae08b9",
+      "stream_sha256": "bc902502502ecea3471a0099934f7e17c6a4e738dfd0b209426397c7c60a1e31",
+      "stream_events": 86,
+      "input_tokens": 1153,
+      "visible_characters": 0,
+      "reasoning_characters": 301,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 65.54700000002049,
+      "verified_file_returns": [
+        ".github/copilot-instructions.md"
+      ],
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 1153,
+        "total_tokens": 1249,
+        "prompt_tokens_details": {
+          "cached_tokens": 1014
+        }
+      },
+      "timings": {
+        "cache_n": 1014,
+        "prompt_n": 139,
+        "prompt_ms": 3629.483,
+        "prompt_per_token_ms": 26.111388489208636,
+        "prompt_per_second": 38.29746550679532,
+        "predicted_n": 96,
+        "predicted_ms": 61858.758,
+        "predicted_per_token_ms": 651.1448210526316,
+        "predicted_per_second": 1.5357566668247689
+      },
+      "wire_seconds": 65.54700000002049,
+      "first_event_seconds": 3.687999999965541,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 3,
+      "request_sha256": "65e41b8a31cffdf3700d52b3f2205d37ed3bfa28d4df6aed6f9d67033c4e1f4c",
+      "render_sha256": "a67fdd1af1e825e41910e07e0fe60d4e1bb6208486289ec871a171d6e946d6d1",
+      "stream_sha256": "793f0bb97cf2abc81230744fe354cebc8b1340d6203693ce29236f1d867c96c4",
+      "stream_events": 172,
+      "input_tokens": 1399,
+      "visible_characters": 0,
+      "reasoning_characters": 677,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 119.23400000005495,
+      "verified_file_returns": [
+        ".claude/CLAUDE.md"
+      ],
+      "usage": {
+        "completion_tokens": 182,
+        "prompt_tokens": 1399,
+        "total_tokens": 1581,
+        "prompt_tokens_details": {
+          "cached_tokens": 1248
+        }
+      },
+      "timings": {
+        "cache_n": 1248,
+        "prompt_n": 151,
+        "prompt_ms": 3811.876,
+        "prompt_per_token_ms": 25.244211920529803,
+        "prompt_per_second": 39.61304092787908,
+        "predicted_n": 182,
+        "predicted_ms": 115379.894,
+        "predicted_per_token_ms": 637.4579779005525,
+        "predicted_per_second": 1.5687308570416958
+      },
+      "wire_seconds": 119.25,
+      "first_event_seconds": 3.859000000054948,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 4,
+      "request_sha256": "dd06b0a61980c1136e5514487f721ed2074eb0d58deeed68c7c936333fc91793",
+      "render_sha256": "f5188a3d569d2fb9f2479b42e002bd56be9b718b05629c79a70e1bfb2b0a152d",
+      "stream_sha256": "a473ec2ec52b56f262fd21985c49a66679fd8e6ae93033641a2904c39f1e861d",
+      "stream_events": 22,
+      "input_tokens": 1716,
+      "visible_characters": 0,
+      "reasoning_characters": 30,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 24.016000000061467,
+      "verified_file_returns": [
+        "docs/policies/runtime.md"
+      ],
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 1716,
+        "total_tokens": 1748,
+        "prompt_tokens_details": {
+          "cached_tokens": 1580
+        }
+      },
+      "timings": {
+        "cache_n": 1580,
+        "prompt_n": 136,
+        "prompt_ms": 3954.417,
+        "prompt_per_token_ms": 29.076595588235293,
+        "prompt_per_second": 34.3919217421936,
+        "predicted_n": 32,
+        "predicted_ms": 20020.539,
+        "predicted_per_token_ms": 645.8238387096775,
+        "predicted_per_second": 1.548409860493766
+      },
+      "wire_seconds": 24.016000000061467,
+      "first_event_seconds": 4.0,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 5,
+      "request_sha256": "03a3cf7838f63a405e60fa328b4ae34a3db72a5c444e16cfd74afa491086d180",
+      "render_sha256": "a140cee526f9a7644cf92be63117257ff815786534014c4540ea82a987ca9631",
+      "stream_sha256": "ce0e18bc0e401860147bb8c14e1038d9c3a07bfbb16786e6d17de23b19c502ff",
+      "stream_events": 34,
+      "input_tokens": 1883,
+      "visible_characters": 0,
+      "reasoning_characters": 83,
+      "finish_events": [
+        "tool_calls"
+      ],
+      "last_event_seconds": 30.79700000002049,
+      "verified_file_returns": [
+        "docs/hosts/studio.md"
+      ],
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 1883,
+        "total_tokens": 1927,
+        "prompt_tokens_details": {
+          "cached_tokens": 1747
+        }
+      },
+      "timings": {
+        "cache_n": 1747,
+        "prompt_n": 136,
+        "prompt_ms": 3729.793,
+        "prompt_per_token_ms": 27.424948529411765,
+        "prompt_per_second": 36.46314956352805,
+        "predicted_n": 44,
+        "predicted_ms": 27011.518,
+        "predicted_per_token_ms": 628.1748372093024,
+        "predicted_per_second": 1.5919134940879665
+      },
+      "wire_seconds": 30.79700000002049,
+      "first_event_seconds": 3.7820000000065193,
+      "first_final_seconds": null,
+      "finish_reason": "tool_calls",
+      "tool_names_requested": [
+        "read_file"
+      ]
+    },
+    {
+      "index": 6,
+      "request_sha256": "e8363efe94aa5681727a573dde7bd3f99a5b063c9b381b583891680a587bc8ca",
+      "render_sha256": "d81e5f2bf471e12724e1ee4120a0eb4fe1789ae1c9206144c96ef7abffd42437",
+      "stream_sha256": "20b68cfe9b6d60ed401bc8f5b3a1fca10b8d5ddef1e68f0377ef94934621a83b",
+      "stream_events": 990,
+      "input_tokens": 2117,
+      "visible_characters": 0,
+      "reasoning_characters": 3364,
+      "finish_events": [
+        "length"
+      ],
+      "last_event_seconds": 716.765999999945,
+      "verified_file_returns": [
+        "docs/policies/local-overrides.md"
+      ],
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 2117,
+        "total_tokens": 3141,
+        "prompt_tokens_details": {
+          "cached_tokens": 1926
+        }
+      },
+      "timings": {
+        "cache_n": 1926,
+        "prompt_n": 191,
+        "prompt_ms": 4657.979,
+        "prompt_per_token_ms": 24.387324607329845,
+        "prompt_per_second": 41.004907922513176,
+        "predicted_n": 1024,
+        "predicted_ms": 712048.14,
+        "predicted_per_token_ms": 696.0392375366569,
+        "predicted_per_second": 1.4367006140905023
+      },
+      "wire_seconds": 716.765999999945,
+      "first_event_seconds": 4.718999999924563,
+      "first_final_seconds": null,
+      "finish_reason": "length",
+      "tool_names_requested": []
+    }
+  ],
+  "source_reads_chronological": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "repeat_counts": {
+    "AGENTS.md": 1,
+    ".github/copilot-instructions.md": 1,
+    ".claude/CLAUDE.md": 1,
+    "docs/policies/runtime.md": 1,
+    "docs/hosts/studio.md": 1,
+    "docs/policies/local-overrides.md": 1
+  },
+  "benchmark_collection": {
+    "status": "incomplete-length",
+    "scored": false,
+    "turn_count": 7,
+    "wall_seconds": 1153.390999999945,
+    "worker_exit": 2
+  },
+  "native_case": {
+    "status": "incomplete-length",
+    "scored": false,
+    "turn_count": 7,
+    "wall_seconds": 1153.390999999945,
+    "worker_exit": 2
+  },
+  "source_answer_grade": {
+    "status": "unscored-incomplete",
+    "collection_status": "incomplete-length"
+  },
+  "memory": {
+    "samples": 841,
+    "minimum_ram_gib": 4.198936462402344,
+    "minimum_commit_gib": 8.033714294433594,
+    "minimum_free_vram_mib": 6374.0,
+    "process_peak_sampled_working_set_gib": 1.0000190734863281,
+    "process_peak_sampled_private_gib": 0.25353240966796875,
+    "kv_buffer_sizes_mib": [
+      96.0,
+      5.0
+    ],
+    "recurrent_buffer_sizes_mib": [
+      0.61
+    ]
+  },
+  "native_job_sha256": "c82ed0d9feff30c870423d2cded67abbdb17d9048e61be04e55f06e6756a8e71",
+  "native_result_sha256": "bbe5f1e3773b68f6b3feaa2a0ac2c9ffd88c29cdce4d949f5410dfe5aff6910d",
+  "event_history_identical": true,
+  "frozen_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "first_exact_opening_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+  "controller_sha256": "17210751d591d6a3cb58321df001fa7d34016f03460d55d917653f48b0dc948c",
+  "read_only_synthetic_fixture": true,
+  "edited_live_project": false
+}

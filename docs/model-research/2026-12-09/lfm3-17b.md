@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · replay the full six-file tool workflow on stock Q6.**
+The 8K F16 CPU run at a 1 GiB working-set cap delivered all six files.
+The model reused 1,926 of the final 2,117 input tokens, then exhausted its
+1,024-token output allowance with zero visible answer. The run closed
+cleanly in 19m 13s. Keep the retrieval pass and unscored answer as
+separate checklist results. [Source delivery and final stream](../../../reports/2026-12-16-lfm3-q6-eager-grounding-review.md)
+
 **16 December · check a Python opening on the same four-file task.**
 The direct grammar caused a server error during reasoning. Moving the
 constraint to the native JSON schema completed the structured reply

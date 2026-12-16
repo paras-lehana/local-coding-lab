@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**16 December 23:45 IST. Start the larger-batch 30,724-token request.**
+The Qwen4 and Inkling admission window peaked at 10.952 GiB available
+commit against their 12 GiB floor. It closed with zero requests. The lower
+memory 32K Qwen3.5 case matched the exact template and input IDs and began
+prefill in the owned CPU slot.
+[Serial admission and exact launch](../reports/2026-12-16-30k-batch32-launch-and-admission.json)
+
+**16 December 23:40 IST. Close the original LFM3 Q6 six-file run.**
+Verified all six file bodies in the live requests. The final turn spent
+its full 1,024-token output allowance before delivering any answer text.
+The owned Job closed cleanly after 19m 13s. The next serial owner is
+checking the Qwen4 changed-rule and Inkling SQL floors. The matched
+30,724-token Qwen3.5 cold retry is registered behind that decision.
+[LFM3 result](../reports/2026-12-16-lfm3-q6-eager-grounding-review.md) · [Serial continuation](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) · [Rank by task](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+
 **16 December 23:18 IST. Seal the six Qwen4 scheduler replies and continue LFM3.**
 All three CPU builds produced exact READY with thinking off and high.
 The compact scheduler's active marker was verified. The LFM3 Q6 runner

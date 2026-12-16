@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**16 December. Seal the stock LFM3 Q6 tool workflow.** This 8K F16 CPU
+configuration delivered all six frozen sources and reached its final
+output limit. The checklist records a successful retrieval and an
+unscored response. The live saved-edit row remains open.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Native source and stream evidence](../reports/2026-12-16-lfm3-q6-eager-grounding-review.md)
+
 **16 December. Pin the Qwen3.5 long-context and CPU batch results.**
 The 30,724-token request passed template and token verification and
 reached its prefill deadline. The matched 18,421-token batch comparison
