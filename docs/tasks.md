@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**16 December. Run the split-history 8,212-token Qwen3.5 case.**
+The 16K CPU slot kept its 102 MiB K/V allocation. It reused 8,208 input tokens
+on repeat and 3,992 after changing the middle source. The edit resolved the
+updated fact with 0/6 exact citations. [Native data](../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)
+
 **16 December. Run the bounded LFM3 Q6_K six-file comparison.**
 The CPU workflow delivered 6/6 sources and used all 1,024 final output tokens
 before any visible answer. The weighted observer resumed after the owned

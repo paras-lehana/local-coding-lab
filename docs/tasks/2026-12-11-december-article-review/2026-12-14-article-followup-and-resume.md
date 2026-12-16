@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify reuse after source edits at 8,212 input tokens.**
+The earlier boundary restored 3,992 tokens and the updated fact. The exact
+repeat used 8,208 cached tokens. The 12,260-token rung is calibrated offline.
+A separate LFM3 Q6 follow-up preserves the six real tool results to test a
+reasoning-only limit at the final turn.
+[Native history result](../../../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)
+
 **16 December. Verify Q6's exact six-file delivery and final cap.**
 LFM3 Q6 received six real fixture read results across seven native requests.
 It produced no visible final before the 1,024-token cap. The weighted queue

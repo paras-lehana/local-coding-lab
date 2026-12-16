@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Adopt four 8,212-token split-history cases.**
+The ledger has **2,569 sealed attempts and 2,023 configurations**. An exact
+repeat reused 8,208 tokens and the edited rule turn reused 3,992. The 16K
+slot retained its 102 MiB K/V allocation.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-8212-context-split-q8-v1/index.md)
+· [Native comparison](../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)
+
 **16 December. Adopt LFM3 Q6_K's native six-file test.**
 One workflow with seven native responses adds one configuration and one seal.
 The ledger has **2,565 sealed attempts and 2,019 configurations**. All six

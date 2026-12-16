@@ -11687,3 +11687,13 @@ checkpoint meets this fixture's citation requirements.
   profile. Verify process exit, event history and queue resumption. Q6
   delivered six files and returned no final when it hit the cap.
   [Run evidence](../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
+## 16 December 2026 — Expand occupied input with the 16K allocation fixed
+
+- Calibrate the split before the edited source and verify all 8,212 native
+  token IDs. Hold one CPU slot, q8_0 K/V and checkpoint settings fixed.
+- Measure actual reused tokens, first text and process memory alongside the
+  frozen fact/citation grades. Preserve the cold and repeat 2/6 citations
+  separately from the correct edit and its 0/6 citations.
+- Keep the 12,260-token calibration for the next admitted rung.
+  [Native measures](../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)

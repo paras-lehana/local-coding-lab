@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Double occupied history in the same 16K CPU slot.**
+The 8,212-token test reserved the same 102 MiB K/V as 4,129 tokens. It kept
+all facts on repeat and edit, while exact citations reached 2/6 on cold and
+repeat and 0/6 after the edit. The ledger now has **2,569 sealed attempts and
+2,023 settings across 58 response-observed checkpoints**.
+[Matched slot results](../../../reports/2026-12-16-qwen35-q4-8212-context-split-q8.md)
+
 **16 December. Measure actual LFM3 Q6 source reads.**
 All six file bodies reached Q6. The final hit the same 1,024-token cap as
 the archived Q4 run and returned no visible text. The ledger now has
