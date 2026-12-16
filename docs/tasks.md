@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Measure the LFM3 override status cue.**
+A status cue improved the failed-read values from 1/7 to 4/7 and
+left null citations at 0/7. It reduced the successful-read arm from
+9/9 facts and 7/8 citations to 3/9 and 1/8. The same native grammar
+allowed every required null. The 18,421-token cache observer took the
+serial handoff. The ledger has 2,596 attempts across 2,050 configurations.
+[Matched results and grammar](../reports/2026-12-16-lfm3-qad-override-error-cue.md)
+
 **16 December. Advance to LFM3 QAD, then retest long cache occupancy.**
 The LFM3 QAD observer took the compact handoff and is checking admission.
 The paired prompts preserve the exact successful or failed tool result

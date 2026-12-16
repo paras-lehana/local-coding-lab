@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Measure the LFM3 override status cue.**
+A status cue improved the failed-read values from 1/7 to 4/7 and
+left null citations at 0/7. It reduced the successful-read arm from
+9/9 facts and 7/8 citations to 3/9 and 1/8. The same native grammar
+allowed every required null. The 18,421-token cache observer took the
+serial handoff. The ledger has 2,596 attempts across 2,050 configurations.
+[Matched results and grammar](../../../reports/2026-12-16-lfm3-qad-override-error-cue.md)
+
 **16 December. Measure why the 1,536-output retry deferred.**
 The fresh review qualified at 5.248 GiB available RAM. Launch measured
 5.133 GiB against the same 5.20 GiB floor. The earlier retry deferred after

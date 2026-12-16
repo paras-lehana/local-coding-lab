@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Measure the LFM3 override status cue.**
+A status cue improved the failed-read values from 1/7 to 4/7 and
+left null citations at 0/7. It reduced the successful-read arm from
+9/9 facts and 7/8 citations to 3/9 and 1/8. The same native grammar
+allowed every required null. The 18,421-token cache observer took the
+serial handoff. The ledger has 2,596 attempts across 2,050 configurations.
+[Matched results and grammar](../reports/2026-12-16-lfm3-qad-override-error-cue.md)
+
 **16 December. Complete the matched Q4/Q4 cache sequence.**
 Q4 keys and values reserved 108 MiB of CPU KV in the 32K slot. Cold
 and repeat returned 7/7 facts and 2/6 exact citations. All three

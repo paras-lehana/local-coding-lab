@@ -11825,3 +11825,11 @@ checkpoint meets this fixture's citation requirements.
   floors. Queue the 18,421-token pair with both cache precisions at Q4
   behind the LFM3 owner.
   [Verified handoff and input change](../reports/2026-12-16-lfm3-qad-override-cue-and-long-cache-handoff.json)
+
+## 16 December 2026 — Test explicit override status in LFM3 QAD
+
+- Compare both frozen source histories, preserving the schema and
+  runtime options. Add only the cue that identifies the tool result's
+  error or content field. Verify the captured grammar permits every
+  required null before interpreting the attribution failures.
+  [Paired result](../reports/2026-12-16-lfm3-qad-override-error-cue.md)

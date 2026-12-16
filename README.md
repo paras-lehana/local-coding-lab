@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Test LFM3's failed-file cue with a matching success control.**
+The cue recovered four of seven required null values after a failed read
+and cut the successful-read result from nine correct facts to three. The
+campaign has 2,596 sealed attempts across 2,050 configurations.
+[Matched results and grammar](reports/2026-12-16-lfm3-qad-override-error-cue.md)
+
 **16 December. Compare three KV formats on the same 32K CPU history.**
 Q4 keys and values reserved 108 MiB of cache versus 204 MiB at Q8/Q8.
 Qwen3.5 recovered all seven facts with two exact citations on cold and
