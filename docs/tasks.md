@@ -5,7 +5,8 @@ The RTX 3080 had 6,250 MiB free when the watcher stopped Inkling
 at 2.983 GiB available host RAM during initialization. No token was
 emitted. The Job closed and monitored Windows events were unchanged.
 The fresh queue tries Qwen4 first and Compact32 Inkling CPU TTL/LRU
-as the lower-memory fallback.
+as the lower-memory fallback. At 02:38 IST, the fallback reached prefill
+with the same 198-token rendered TTL/LRU prompt as the portable arm.
 [Strata stop and CPU handoff](../reports/2026-12-17-strata-inkling-cuda-host-memory-stop.md)
 
 **17 December 02:29 IST. Close and grade the extended Bonsai CPU run.**

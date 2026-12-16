@@ -43,3 +43,14 @@ tokens. It repeats the frozen TTL/LRU prompt with 198 rendered tokens
 from the portable Inkling trial and keeps the portable 4K result separate.
 [Portable TTL/LRU grade](2026-12-11-inkling-mini-iq2-cpu4k-frozen-code-reviewed.json) ·
 [Deferred Strata serving comparison](2026-12-17-strata-inkling-reasoning-budget-preflight.md)
+
+At 02:38 IST the selected CPU fallback reached prefill in the local
+llama.cpp server. The captured request uses a 780-second deadline and
+its 198-token rendered prompt has SHA-256
+`3dc38ee6fe4a414540849c8bd4a727a149362689be2337248c160cbffbac5e61`,
+matching the portable arm's render receipt. The in-flight process had
+a 1.50 GiB working set, with 6.74 GiB RAM and 11.25 GiB commit still
+available. The first controller directory contained the engine name,
+which caused the process inventory to classify its own Python controller
+as an engine. A fresh neutrally named scope passed the same guard and
+launched. The old scope sent zero prompts. The CPU coding verdict is pending.
