@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "scope": "Qwen3.5 0.8B Q4, 32K CPU slot, q4_0 keys and values. No inference.",
+  "earlier_observer": {
+    "sample_count": 65,
+    "last_streak": 7,
+    "last_ram_available_bytes": 5266018304,
+    "observation_sha256": "0649cacddfb12b9155f2b4a33ad9f9b9ba327917dd5a85028028a5f5d4cea0f0",
+    "plan_sha256": "512deec8aaccc48b740b5f75fcd13cbd397c43bda384a17cc2562f25c0f20ee6"
+  },
+  "exact_launch_preflight": {
+    "time": 1797395599.9225054,
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 4.764190673828125,
+    "commit_available_gib": 5.5080718994140625
+  },
+  "launch_memory_floors_gib": {
+    "physical": 4.9,
+    "commit": 5.0
+  },
+  "outcome": "pre-native-closed",
+  "native_process_started": false,
+  "model_requests": 0,
+  "postflight_weighted_observer_resumed": true,
+  "weighted_resume_sha256": "2004bda6269b9c5623110d688623305a9fea7e444297cf099f0ec6edc2521410",
+  "next_registered_profile": {
+    "plan_sha256": "10a7c295abc8500fcf903fa6cae2af51f9706a10ba3b04a5183cfb4a62ac7cd4",
+    "observer_ram_reserve_gib": 5.1,
+    "same_launch_and_stop_floors": true,
+    "native_arguments_equal": true,
+    "state_at_receipt": "sampling-before-launch"
+  }
+}

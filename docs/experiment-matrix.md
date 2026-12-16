@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Restore validated per-model checklist evidence.**
+All 58 checkpoint checklists now pass the roster evidence audit after
+restoring 12 missing rows. The audit verified 122 report pins. All
+expanded checklists still have open items. Inference and quality counts
+retain their measured totals.
+[Exact restored rows and new evidence](../reports/2026-12-16-compact-model-mixed-cache-and-source-checklists.json)
+
 **16 December. Measure mixed cache precision on the 32K slot.**
 The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
 204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive

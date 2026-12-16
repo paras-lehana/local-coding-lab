@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify the Q4/Q4 launch gate and register its successor.**
+The first worker reached review after seven qualifying samples and
+measured 4.764 GiB available physical RAM at its launch check. It sent no
+requests. The successor retains the flags, the 4.90 GiB launch floor and
+the original stop floors. The observer now looks for 5.10 GiB RAM.
+[Exact launch and new registration](../../../reports/2026-12-16-qwen35-q4-q4-cache-launch-admission.json)
+
 **16 December. Measure mixed cache precision on the 32K slot.**
 The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
 204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive

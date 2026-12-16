@@ -1745,11 +1745,22 @@
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
         "seeds_and_held_out": "Observed greedy and three sampled seeds, with an exact seed-75 replay, on the frozen Q4 inventory task. Seed 74 scored 6/10 frozen and 8/18 carried-stock. Three replies were screened by the original grader and follow-up exact-source diagnostics are reported separately. The matched Q6 reached 4/10 frozen and 3/18 carried-stock, with three screened replies. The native Q8 run reached 4/10 frozen and 1/18 carried-stock, with 2/18 in a separate reviewed diagnostic. Other tasks and modes stay open.",
         "report_retirement_review": "Historical Q8 retirement is documented. Both Q8_0 and Q6_K are now retained for the same-runtime comparison. Expanded tests remain open.",
+        "supplied_source_replay": "The Q4 citation-enum continuation supplied six archived source bodies and finished with 3/9 facts and 1/8 exact citations. It executed no new file reads.",
+        "context_kv_precision_controls": "In a matched 16K CPU checkpoint test, F16 and Q8 reused the same tokens. Q8 reserved 90 MiB less KV. Both formats retained other incomplete schema or citation checks.",
+        "context_message_boundary_control": "An earlier user-message boundary restored 1,951 of 4,129 input tokens after a middle source edit.",
+        "context_message_boundary_8212": "The 8,212-token split restored 3,992 tokens after a source edit and 8,208 on exact repeat.",
+        "context_message_boundary_12260": "The 12,260-token split restored 6,016 tokens after a source edit and 12,256 on exact repeat.",
+        "context_slot32k_fixed_input": "Increasing the CPU slot from 16K to 32K raised Q8 K/V allocation from 102 to 204 MiB at identical input and preserved all four visible answers.",
+        "context_slot32k_occupied_18421": "All three 18,421-token source-backed turns retained 7/7 facts and 3/6 exact citations. Exact repeat reused 18,417 input tokens and the source edit reused 9,097.",
+        "cache_value_precision_at_32k": "Q8 keys and Q4 values allocated 156 MiB versus 204 MiB for Q8/Q8. Cold and repeat fell from 7/7 to 6/7 facts. The source edit retained 7/7 facts and 1,951 cached tokens.",
+        "workbench_source_preparation": "All three Q4 Lantern workspaces matched the frozen source bytes. Nine files changed since the earlier Q8 source review. Live requests and saved edits remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "cache_value_precision_at_32k": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv-native.json", "evidence_sha256": "29e72c660b59e09910bdd4061871f9db5406ebe2469fb2f1c4eaab52274dbc8e"},
+        "workbench_source_preparation": {"evidence_reference": "reports/2026-12-16-qwen35-editor-source-refresh.json", "evidence_sha256": "26e34bd547b823ed610f769e5f5fc67f6ed5856a3ca1759a1aafda4e90e56982"},
         "supplied_source_replay": {"evidence_reference": "reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.json", "evidence_sha256": "9dfd05f3596fe6990afaa3ee9ce84faea9e47c68b8ae29e00d9d06ec44f0d330"},
         "context_kv_precision_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4125-context-cp4-f16-native.json", "evidence_sha256": "7258ca4c04278b94a19c1fd334eba45732db41906822577fad47da9b3ec752d0"},
         "context_message_boundary_control": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-context-split-q8-native.json", "evidence_sha256": "1a7830ecab4d64b694fe1c1c9ae8e90f4b02cd2885e4ed4d761feff6c92b96a5"},
@@ -3375,9 +3386,11 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "Observed one frozen Python inventory case on b11838 with greedy seed 73, sampled seeds 73, 74 and 75, and an exact repeat. Greedy passed 6/10 and sampling 2/10. All five passed 3/18 with carried stock. Other tasks, modes and live editor remain pending.",
         "report_retirement_review": "partial-weights-retained",
+        "supplied_rule_recovery": "On supplied Lantern reads, a nested schema preserved shape and missed both citations. The matched cue raised primary arithmetic from 0/5 to 4/5, kept fallback at 0/5 and invented values in the omitted-rule case. All three full cue cases failed.",
         "full_checklist_complete": false
       },
       "checklist_evidence": {
+        "supplied_rule_recovery": {"evidence_reference": "reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.json", "evidence_sha256": "81e1db9b2df86b70708699ed41ae29af39362113a0990ecec4bba5801c9a8ba9"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json",
           "evidence_sha256": "06076a0a510b847cda02c4729d8178924342fb09531ba9278bbdf0346774b232"
@@ -3666,11 +3679,18 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "Five Q4 seed requests reached the 512-token cap and the exact repeat matched. Two further requests reached 1,024 tokens, reproduced those prefixes, and showed unclosed visible thinking. Two effort trials verified the actual 128-token control and reached the output cap. Matched QAD delivered 9/10 frozen and 13/18 carried. Q6 stayed capped and matched those scores only in its exact fenced draft. Six-file and other tasks remain open.",
         "report_retirement_review": "pending",
+        "supplied_source_replay": "The QAD citation-enum replay with six supplied tool returns recovered 9/9 facts and 1/8 grounded citations.",
+        "required_source_failure_replay": "With the required override missing, the combined failure-handling wording and nullable schema produced 1/7 required nulls and listed the failed file as read.",
+        "source_instruction_schema_controls": "With all six reads successful, the added instruction alone reproduced 7/8 citations. The nullable schema alone retained 1/8 citations.",
+        "q6_bounded_real_files": "The live Q6 chain returned six exact file bodies. Its final output limit left the 1,024-token reply without visible text.",
+        "q6_verified_final_reasoning": "The 128-token cap ended hidden reasoning and shifted analysis into visible text. The overall cap still stopped the three tested continuations without a valid final.",
+        "q6_longer_answer_admission": "The 1,536-output observer saw two successive qualifying samples against five required and dispatched zero requests. The larger output is still unmeasured.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "q6_longer_answer_admission": {"evidence_reference": "reports/2026-12-16-lfm3-sustained-to-mixed-kv-handoff.json", "evidence_sha256": "05eebf5321949e6ad6d90e98d4c70e941e41d2ff8d73df362f5feb54e45642ac"},
         "supplied_source_replay": {"evidence_reference": "reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.json", "evidence_sha256": "4c9069d7831aece65da72132589eb5c31dd9423eba65899eb0df14d711dde8c3"},
         "required_source_failure_replay": {"evidence_reference": "reports/2026-12-16-lfm3-qad-six-source-failed-override-native.json", "evidence_sha256": "3ea9a9e5ca28af9696dfa6d263ef21fb6ea664109e85c9f0bed6c68e4957df51"},
         "source_instruction_schema_controls": {"evidence_reference": "reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.json", "evidence_sha256": "99391e7ed37cf2401359052ccc94ae4da516b430b92f1cfddb450ba4cac8e432"},

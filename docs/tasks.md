@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December. Repair compact roster coverage and retry Q4 keys and values.**
+The audit had 12 evidence pins with missing checklist rows. Restored those
+rows using their existing records and tied four more items to recent
+measured or explicitly pending evidence. The Q4/Q4 worker reported
+4.764 GiB available RAM at its fresh launch check and exited before
+starting the model. The identical successor began admission with an
+observer buffer.
+[Checklist audit](../reports/2026-12-16-compact-model-mixed-cache-and-source-checklists.json)
+[Q4/Q4 launch and retry](../reports/2026-12-16-qwen35-q4-q4-cache-launch-admission.json)
+
 **16 December. Measure mixed cache precision on the 32K slot.**
 The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
 204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive

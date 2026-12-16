@@ -11785,3 +11785,11 @@ checkpoint meets this fixture's citation requirements.
   alone, report allocated memory, reuse after an edit, and exact facts
   and citations. Use Q4 keys and values as the next matched diagnostic.
   [Native evidence](../reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv.md)
+
+## 16 December 2026 — Repair checklist validation and retry Q4 keys
+
+- Match each existing evidence pin to its recorded checklist axis and
+  run the full roster validation. Reuse the exact Q4/Q4 command after
+  its worker measured 4.764 GiB available RAM before load.
+  [Checklist reconciliation](../reports/2026-12-16-compact-model-mixed-cache-and-source-checklists.json)
+  [Exact launch receipt](../reports/2026-12-16-qwen35-q4-q4-cache-launch-admission.json)

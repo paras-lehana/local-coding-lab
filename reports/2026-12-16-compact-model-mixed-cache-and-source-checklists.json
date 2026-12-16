@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-16",
+  "roster_before_sha256": "ff950cd3e1c55bb79f649743941c1410a7b5e6852e1ce9869e1b1827ad1b6853",
+  "roster_after_sha256": "7e3b04ff3aa5cb43f96c3e3648ce35ac7c9a4e2242eec2e0f84ba043f354cb98",
+  "previous_validation_error": "Invalid checklist report pin for supplied_source_replay",
+  "restored_missing_axes": {
+    "M27": {
+      "supplied_source_replay": "The Q4 citation-enum continuation supplied six archived source bodies and finished with 3/9 facts and 1/8 exact citations. It executed no new file reads.",
+      "context_kv_precision_controls": "In a matched 16K CPU checkpoint test, F16 and Q8 reused the same tokens. Q8 reserved 90 MiB less KV. Both formats retained other incomplete schema or citation checks.",
+      "context_message_boundary_control": "An earlier user-message boundary restored 1,951 of 4,129 input tokens after a middle source edit.",
+      "context_message_boundary_8212": "The 8,212-token split restored 3,992 tokens after a source edit and 8,208 on exact repeat.",
+      "context_message_boundary_12260": "The 12,260-token split restored 6,016 tokens after a source edit and 12,256 on exact repeat.",
+      "context_slot32k_fixed_input": "Increasing the CPU slot from 16K to 32K raised Q8 K/V allocation from 102 to 204 MiB at identical input and preserved all four visible answers.",
+      "context_slot32k_occupied_18421": "All three 18,421-token source-backed turns retained 7/7 facts and 3/6 exact citations. Exact repeat reused 18,417 input tokens and the source edit reused 9,097."
+    },
+    "M56": {
+      "supplied_source_replay": "The QAD citation-enum replay with six supplied tool returns recovered 9/9 facts and 1/8 grounded citations.",
+      "required_source_failure_replay": "With the required override missing, the combined failure-handling wording and nullable schema produced 1/7 required nulls and listed the failed file as read.",
+      "source_instruction_schema_controls": "With all six reads successful, the added instruction alone reproduced 7/8 citations. The nullable schema alone retained 1/8 citations.",
+      "q6_bounded_real_files": "The live Q6 chain returned six exact file bodies. Its final output limit left the 1,024-token reply without visible text.",
+      "q6_verified_final_reasoning": "The 128-token cap ended hidden reasoning and shifted analysis into visible text. The overall cap still stopped the three tested continuations without a valid final."
+    }
+  },
+  "verified_new_primary_pins": {
+    "M27": {
+      "cache_value_precision_at_32k": {
+        "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv-native.json",
+        "evidence_sha256": "29e72c660b59e09910bdd4061871f9db5406ebe2469fb2f1c4eaab52274dbc8e"
+      },
+      "workbench_source_preparation": {
+        "evidence_reference": "reports/2026-12-16-qwen35-editor-source-refresh.json",
+        "evidence_sha256": "26e34bd547b823ed610f769e5f5fc67f6ed5856a3ca1759a1aafda4e90e56982"
+      }
+    },
+    "M52": {
+      "supplied_rule_recovery": {
+        "evidence_reference": "reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.json",
+        "evidence_sha256": "81e1db9b2df86b70708699ed41ae29af39362113a0990ecec4bba5801c9a8ba9"
+      }
+    },
+    "M56": {
+      "q6_longer_answer_admission": {
+        "evidence_reference": "reports/2026-12-16-lfm3-sustained-to-mixed-kv-handoff.json",
+        "evidence_sha256": "05eebf5321949e6ad6d90e98d4c70e941e41d2ff8d73df362f5feb54e45642ac"
+      }
+    }
+  },
+  "matched_control_pins": {
+    "qwen35_q8_kv": {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-context-native.json",
+      "evidence_sha256": "247abe29e0cda41bd104077845da0145aa52a4cbde64c6bbcc11ed67e7f434b8"
+    },
+    "qwen3_lantern_nested": {
+      "evidence_reference": "reports/2026-12-16-qwen3-q8-lantern-nested-schema-native.json",
+      "evidence_sha256": "44cb14c9a4b2dd63e0655170c465c27ac8039ae753d46f997a0d956afc0b7e89"
+    },
+    "qwen35_occupied_18421": {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+      "evidence_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b"
+    },
+    "lfm3_real_reads": {
+      "evidence_reference": "reports/2026-12-16-lfm3-q6-bounded-real-files-native.json",
+      "evidence_sha256": "06e41fa986a3d0b8e9274e56099763ca442e33629f5d7beec5591da167d81b85"
+    },
+    "lfm3_reasoning_budget": {
+      "evidence_reference": "reports/2026-12-16-lfm3-q6-final-budget-native.json",
+      "evidence_sha256": "923f0146dd71704b9fda1ae8e2377f0f8d587c7d2fdaaf4a84b5db6676005249"
+    }
+  },
+  "response_observed_checkpoints": 58,
+  "fully_completed_checklists": 0,
+  "verified_checklist_pins": 122,
+  "verified_response_pins": 53,
+  "new_model_requests": 0,
+  "new_grades": 0
+}
