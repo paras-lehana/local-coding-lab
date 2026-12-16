@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Record the plain Bonsai short-stream baseline.** The
+ledger has **2,706 snapshots across 2,143 configurations**. The capped
+native reply contributes one timing and memory row with an
+`output-limited` outcome. It has no coding grade. All 2,705 earlier
+attempt seals match.
+[Current table pages](../reports/2026-12-16-experiment-tables-bonsai-plain-stream-v1/index.md) · [Adoption receipt](../reports/2026-12-16-bonsai-plain-stream-adoption.json)
+
 **16 December. Seal the QAD Q8 cache and the Q4 omission pair.** The
 ledger has **2,705 snapshots across 2,142 configurations**. The three
 new native replies were judged against the exact original controls.
