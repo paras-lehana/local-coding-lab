@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Confirm the actual LFM3 reasoning cutoff.**
+The native sampler enforced 128 reasoning tokens and routed 554
+characters separately. Both the format-only arm and the bounded
+thinking arm still reached 1,024 output tokens. No final code
+grade. The next settings comparison uses Q6_K.
+[Effective budget and wire results](../../../reports/2026-12-16-lfm3-inventory-verified-effort-native.md)
+
 **16 December. Give LFM3 1,024 tokens for the same inventory task.**
 Both runs still ended at the output cap after about 63 seconds.
 Visible reasoning started with a literal think tag and remained

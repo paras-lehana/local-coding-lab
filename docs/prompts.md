@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Separate LFM3 reasoning with a verified native budget.**
+[Evidence and Q6 follow-up](#16-december-2026--lfm3-reasoning-budget-and-format)
+
 **16 December. Extend LFM3's output cap and inspect visible reasoning.**
 [Matched prefixes and open effort issues](#16-december-2026--lfm3-at-1024-output-tokens)
 
@@ -11327,3 +11330,44 @@ the reply cap further.
 
 All three Qwen3.5 quants finished this compact task. LFM3 reached
 its cap in all seven requests and has no score for this task.
+
+## 16 December 2026 — LFM3 reasoning budget and format
+
+### A. Executive summary
+
+LFM3's 128-token budget activated and moved reasoning into a separate
+field. Both runs still hit the 1,024-token total limit.
+
+### B. Technical summary
+
+The native log shows budget exhaustion and a forced end sequence.
+The format-only arm reproduced the complete visible truncated baseline.
+[Wire and sampler evidence](../reports/2026-12-16-lfm3-inventory-verified-effort-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Test actual effort controls | The 128-token budget was enforced in the runtime. |
+| Grade finished code | No complete reply met the entry criteria. |
+| Continue across settings | A matched Q6_K precision arm follows. |
+
+### D. Additional finding
+
+Structured reasoning improves what the frontend displays. The reply
+can still spend its remaining visible tokens on unfinished code.
+
+### E. Pending
+
+Run the Q6 effort arm and the weighted six-file case. Larger
+retained-history, editor and full model checklists remain open.
+
+### F. Next decision
+
+Keep the Q6 input, native budget and output cap fixed for the matched
+precision test. Record residency separately.
+
+### G. Manager copy block
+
+LFM3 Q4 respected the native reasoning budget and still ran out of
+reply tokens. Preserve the two outcomes without an inferred code score.

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify that LFM3's native reasoning budget activates.**
+The enforced 128-token budget separated reasoning, but the response
+still reached its 1,024-token cap. The format-only arm reproduced its
+baseline. LFM3 Q6 is next on the same bounded recipe.
+[Wire comparison and native activation evidence](../reports/2026-12-16-lfm3-inventory-verified-effort-native.md)
+
 **16 December. Verify the LFM3 failure persists at 1,024 tokens.**
 Both replies reached the larger cap and reproduced the first 512
 tokens. A literal opening think tag stayed visible and unclosed.

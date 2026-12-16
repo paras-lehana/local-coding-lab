@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**16 December. Record both LFM3 reasoning controls.**
+There are **2,534 sealed attempts and 1,988 configurations**.
+Two new native requests reached the cap and preserve all 2,532
+earlier seals. The applied 128-token budget is verified in the
+budgeted row. Both correctness grades remain unset.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-inventory-verified-effort-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-inventory-verified-effort-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-inventory-verified-effort-adoption.json)
+· [Reported evidence](../reports/2026-12-16-lfm3-inventory-verified-effort-native.md)
+
 **16 December. Seal both extended LFM3 inventory attempts.**
 The matrix holds **2,532 sealed attempts and 1,986 configurations**.
 The 1,024-token settings ended at the cap and receive no correctness

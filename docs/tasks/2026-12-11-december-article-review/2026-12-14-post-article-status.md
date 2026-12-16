@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Route LFM3's budgeted reasoning into its own field.**
+The native budget worked. Neither Q4 effort case finished the code
+under 1,024 total tokens. The ledger holds **2,534 attempts and
+1,988 configurations** across **58 response-observed checkpoints**.
+The next compact comparison raises weight precision to Q6_K.
+[Source and transport verification](../../../reports/2026-12-16-lfm3-inventory-verified-effort-native.md)
+
 **16 December. Close the extended LFM3 inventory comparison.**
 All seven LFM3 requests reached their caps. Two at 1,024 tokens
 reproduced the 512-token prefix and still showed visible thought
