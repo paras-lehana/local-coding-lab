@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 05:20 IST. Close and grade Bonsai at 3.5 GiB resident.**
+The run delivered the same 788-token answer as both 2.75 GiB arms in
+33m 00.48s and independently passed 34/34 frozen checks. The higher
+working set saved 6m 15s against plain decoding. The restored Qwen4
+observer verified the grade and is checking eligibility. Bolt audio
+follows its reviewed disposition. The matrix now has 2,744 attempts
+and 2,181 configurations with all prior attempt seals intact.
+[Final Bonsai result](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md#final-result) ·
+[Current experiment matrix](experiment-matrix.md)
+
 **17 December 05:11 IST. Pin the remaining Bonsai residency and drafting arm.**
 The 3.5 GiB plain run reached the same 512 visible tokens 246.64 seconds
 earlier than the 2.75 GiB control. The 3.5 GiB one-proposal arm now has

@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:20 IST | Complete the Bonsai residency trial, grade the result and move to Qwen4 | [Verified native run and grade](../reports/2026-12-17-bonsai-plain-ws35-native.json) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai at 3.5 GiB finished the same 788-token Python answer in 33m 00s, 6m 15s faster than the 2.75 GiB plain run. It independently passed 34/34 frozen checks.
+- This preserves the earlier code defects and the format failure. The 2.75 GiB single-draft run was faster on the same task.
+- The ledger has 2,744 attempts and 2,181 configurations. Qwen4 is checking editor capacity. Bolt audio follows its disposition.
+```
+
 | 2026-12-17 05:11 IST | Preserve the full Bonsai closeout path and pin the remaining drafting and residency combination | [Bonsai model record](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
 
 #### G. Manager Copy Block

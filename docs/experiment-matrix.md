@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**17 December. Seal the 3.5 GiB Bonsai plain replay.** The ledger has
+**2,744 attempts across 2,181 configurations**. The new arm completed
+the same 788-token answer as the 2.75 GiB reference and independently
+passed all 34 frozen checks. All 2,743 earlier attempt seals remain
+intact.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-plain-ws35-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-plain-ws35-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-plain-ws35-adoption.json)
+
 **17 December. Seal the completed extended Bonsai plain comparison.**
 The ledger has **2,743 attempts across 2,180 configurations**. Plain
 decoding finished with the same 788-token answer as one-proposal MTP.
