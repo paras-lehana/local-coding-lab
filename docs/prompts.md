@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:44 IST | Seal the Inkling reasoning comparison and advance to Bonsai | [Scored controls](../reports/2026-12-17-inkling32-linked-budget-output-controls.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Inkling scored 7/9 facts and 6/8 citations with a 32-token reasoning cap. It changed two Devanagari values. At 128 reasoning and 768 output it still stopped mid-answer.
+- The patched Strata build verified the 2.03 GiB borrow and failed at the CUDA expert-pool allocation before generation.
+- Qwen4 Q4 leads the instruction-heavy work. Its changed-rule edit missed the current memory floor, and the observer advanced to the matched Bonsai plain-decoding control.
+```
+
 | 2026-12-17 03:37 IST | Verify first visible output and queue the next model after grading | [Observed response](../reports/2026-12-17-inkling32-first-visible-text-observation.json) · [Handoff registration](../reports/2026-12-17-after-inkling-linked-controls-registration.md) |
 
 #### G. Manager Copy Block

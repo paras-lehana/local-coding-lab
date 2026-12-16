@@ -1,5 +1,13 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December reasoning budget.** At 32 tokens per reasoning block,
+Compact32 returned a complete six-file answer with 7/9 facts and 6/8
+citations. It changed the two Devanagari values and returned the file
+inventory out of order. At 128 reasoning and 768 output it returned
+only 220 visible characters before length. The two budget controls
+have closed, and the smaller reasoning budget is the stronger result
+on this fixture. [Matched controls](../../../reports/2026-12-17-inkling32-linked-budget-output-controls.md)
+
 **17 December linked instructions and Strata.** Both 3K Compact32
 requests received 1,796 exact input tokens across six supplied files.
 With and without the output schema, each spent 384 generated tokens

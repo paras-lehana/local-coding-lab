@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the Inkling reasoning and reply-budget controls.**
+The ledger has **2,742 attempts across 2,179 configurations**. The
+32-token per-block control completed and scored 7/9 facts and 6/8
+citations. The 768-output control reached length with a partial answer.
+All 2,740 earlier seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-linked-budget-output-controls-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-linked-budget-output-controls-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-linked-budget-output-controls-adoption.json)
+
 **17 December. Seal the 3K Compact32 linked-file comparison.**
 The ledger has **2,740 attempts across 2,177 configurations**. Both
 requests verified delivery of all six supplied files. Both exhausted

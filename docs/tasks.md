@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 03:44 IST. Grade both Inkling controls and admit Bonsai.**
+The 32-token reasoning control passed strict JSON and recovered 7/9
+facts and 6/8 citations. Both Devanagari values changed, and the reported
+file ordering failed. At 128 reasoning and 768 output, Inkling generated
+220 visible characters before length. That answer remains ungraded.
+The owned Job closed, and the observer selected the extended Bonsai
+plain-decoding control under the current apps-open memory readings.
+[Matched and graded controls](../reports/2026-12-17-inkling32-linked-budget-output-controls.md)
+
 **17 December 03:37 IST. Record Inkling's first visible linked-file answer and queue the next model.**
 The 32-token per-block reasoning control returned 751 visible characters
 and ended naturally after 375 generated tokens. First visible text took
