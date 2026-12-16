@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December 13:54 IST. Verify literal Unicode on Q6.** The
+decoded-equal source replay saved 40 input tokens and returned
+no complete JSON. The ledger now has 2,621 attempts and 2,075
+configurations. The metric leaders are unchanged.
+[Independent stream and configuration table](../../../reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+
 **16 December 13:49 IST. Try the matched LFM3 reasoning limit.**
 The model returned visible analysis after 37.29 s and used its full
 2,048-token output allowance. There was no complete file response.

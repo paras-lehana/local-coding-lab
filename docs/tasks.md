@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 13:54 IST. Verify the Unicode variant and its final limit.**
+The Q6 replay preserved all six decoded source bodies, reduced the
+prompt to 2,077 tokens and used the full reply allowance without
+returning JSON. The next source control uses the same body with
+typed output.
+[Matched result](../reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+
 **16 December 13:49 IST. Close the capped LFM3 replay.** Native logs
 verified the 128-token reasoning limit. Visible analysis used the
 remaining allowance without completing the required JSON. The

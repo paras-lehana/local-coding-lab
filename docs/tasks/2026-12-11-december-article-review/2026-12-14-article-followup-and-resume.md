@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:54 IST. Close the literal-Unicode Q6 scope.** The tool
+content matched after decoding. The change saved 40 input tokens and
+the Q6 reply still ended at the output cap. The original grade stays
+unset. Q6's next independent arm constrains the response to typed
+JSON. The plain Bonsai telemetry observer is sampling for 9.5 GiB
+available commit. The weighted Qwen4 and LFM3 priorities remain in place.
+[Verified comparison](../../../reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+
 **16 December 13:49 IST. Close the capped LFM3 and advance to literal Unicode.**
 The 128-token native limit stopped hidden reasoning. The reply reached
 2,048 output tokens in 212.12 seconds while discussing the escaped Hindi

@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Compare escaped and literal Unicode in LFM3 Q6.** The
+literal arm saved 40 prompt tokens. Both replies exhausted 2,048 tokens
+without completing the JSON. The ledger has 2,621 attempts, 2,075
+configurations and 58 native-reply checkpoints.
+[Matched Unicode comparison](reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+
 **16 December. End LFM3's hidden reasoning and check the visible result.**
 The 128-token cap brought text at 37.29 seconds. It filled the
 2,048-token allowance with analysis and returned no complete JSON.

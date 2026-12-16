@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · compare literal Unicode on Q6.** With identical decoded
+source data, the prompt shrank from 2,117 to 2,077 tokens. The reply used
+the full 2,048 allowance and ended before returning the requested JSON.
+Test an explicit response schema on this exact literal input next.
+[Matched replay and evidence](../../../reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+
 **16 December · verify the 128-token reasoning cap at the 2,048-token ceiling.**
 The cap gave visible analysis at 37.29 seconds. It exhausted all
 2,048 tokens while trying to interpret escaped Hindi strings and

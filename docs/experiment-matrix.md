@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal LFM3's literal-Unicode control.** The Q6 replay
+received six decoded-equal source returns and exhausted its output
+budget before completing JSON. The ledger has **2,621 attempts across
+2,075 configurations**.
+[Matched comparison](../reports/2026-12-16-lfm3-q6-literal-unicode-bounded128.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q6-literal-unicode-bounded128-v1/index.md)
+
 **16 December. Seal LFM3's 128-token reasoning cap.** The six-source
 continuation streamed visible analysis and reached the 2,048-token
 output limit. The file grade remains unset. There are **2,620 attempts
