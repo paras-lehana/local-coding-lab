@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+**16 December. Compare three KV formats on the same 32K CPU history.**
+Q4 keys and values reserved 108 MiB of cache versus 204 MiB at Q8/Q8.
+Qwen3.5 recovered all seven facts with two exact citations on cold and
+repeat. The campaign now has 2,594 sealed attempts across 2,048
+configurations.
+[Matched native results](reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv.md)
+[Latest queue and open tests](docs/tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **15 December. Verify the next compact coding comparison.**
 The three installed Qwen3.5 0.8B quants share identical tokenizer
 records. Their pending 2K coding test and the weighted Qwen4 and LFM3

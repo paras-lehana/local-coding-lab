@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Advance to LFM3 QAD, then retest long cache occupancy.**
+The LFM3 QAD observer took the compact handoff and is checking admission.
+The paired prompts preserve the exact successful or failed tool result
+and add one cue to inspect the override result's error field. The
+18,421-token Qwen3.5 Q4/Q4 comparison is waiting behind that Job.
+[Verified live handoff and matched settings](../../../reports/2026-12-16-lfm3-qad-override-cue-and-long-cache-handoff.json)
+
 **16 December. Complete the matched Q4/Q4 cache sequence.**
 Q4 keys and values reserved 108 MiB of CPU KV in the 32K slot. Cold
 and repeat returned 7/7 facts and 2/6 exact citations. All three

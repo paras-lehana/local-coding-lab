@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16",
+  "captured_utc": "2026-12-16T05:07:38.651871+00:00",
+  "lfm3": {
+    "baseline_evidence_sha256": "3ea9a9e5ca28af9696dfa6d263ef21fb6ea664109e85c9f0bed6c68e4957df51",
+    "cases": {
+      "read-succeeded": {
+        "baseline_request_sha256": "f8465929f2bc84872aba2e8409428eecd39356d64574909842d09fa50b1206a4",
+        "new_payload_sha256": "19266b31d7c07ca2fe518bf98a1115ddfdc653f13ee586b1d409d8c20f4f818c",
+        "only_changed_message_index": 1,
+        "source_messages_preserved": true,
+        "native_reasoning_budget_tokens": 256
+      },
+      "read-failed": {
+        "baseline_request_sha256": "9d198179fb104429efc434b448339090c755c6bd887ca100a5926bcef2ac81d7",
+        "new_payload_sha256": "527e277a061de04ef082746ea6a9603bc5e68b8a65345f5dd3ade45fc95fa849",
+        "only_changed_message_index": 1,
+        "source_messages_preserved": true,
+        "native_reasoning_budget_tokens": 256
+      }
+    },
+    "cue": "Check the tool result for docs/policies/local-overrides.md before applying precedence. An error field means the read failed. A content field contains the returned file when the read succeeds.",
+    "plan_sha256": "af9bbe37f7b4f296115f5e7a98724b3c1afd63a9da79765b72a7103c2c86ca34",
+    "launch_floors": {
+      "load_min_ram_free_gib": 5.0,
+      "load_min_commit_available_gib": 4.75,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.25,
+      "stop_min_commit_available_gib": 3,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "state_at_capture": "live admission observer",
+    "new_native_requests": 0,
+    "success_rule": "Recover all seven required null facts and their null citations after the failed read. Keep all nine facts on the successful read."
+  },
+  "next_qwen35": {
+    "state_at_capture": "live serial handoff watcher",
+    "baseline_occupied_input_tokens": 18421,
+    "baseline_context_slot_tokens": 32768,
+    "input_preflight_sha256": "22b46fd9cf99135521a89da8656f404f9f55a99c6cb247decd8c47c8f6e7dd3e",
+    "controller_sha256": "595ccca3a735fcde9688a8d64f9a4d4599773bf3a1b228a3bc98ccd522900718",
+    "comparison_cache_precisions": [
+      "q4_0",
+      "q4_0"
+    ],
+    "new_native_requests": 0
+  },
+  "weighted_profile_order": [
+    "qwen4",
+    "lfm3",
+    "q8-control",
+    "q6-extended",
+    "q4-extended",
+    "q8-extended"
+  ]
+}

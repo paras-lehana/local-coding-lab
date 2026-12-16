@@ -11817,3 +11817,11 @@ checkpoint meets this fixture's citation requirements.
   Record the Q4/Q4 allocation, reuse, exact citations and changed-rule
   answer. Pass the serial test slot to the verified LFM3 pair.
   [Native comparison](../reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv.md)
+
+## 16 December 2026 — Continue to LFM3 and the longer cache comparison
+
+- After the Q4/Q4 Job closes, preserve the exact LFM3 QAD source replies
+  and add only the status-field cue. Keep the original launch and stop
+  floors. Queue the 18,421-token pair with both cache precisions at Q4
+  behind the LFM3 owner.
+  [Verified handoff and input change](../reports/2026-12-16-lfm3-qad-override-cue-and-long-cache-handoff.json)
