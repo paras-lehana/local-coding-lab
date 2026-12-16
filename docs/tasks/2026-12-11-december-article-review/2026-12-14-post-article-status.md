@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Compare Qwen3.5 Q4 and Q6 with exact input matched.**
+Q4 passed up to 8/18 carried-stock stages versus 3/18 for Q6.
+The higher precision did not correct transaction behavior on this
+fixture. Coverage is **2,520 attempts and 1,976 configurations** across
+58 response-observed checkpoints. Q8 is next in the compact comparison.
+[Matched findings](../../../reports/2026-12-16-qwen35-q6-bounded-inventory-native.md)
+
 **16 December. Measure coding with the tighter CPU Job budget.**
 Qwen3.5 0.8B Q4 finished all five inventory attempts under the new
 cap. One seed reached 8/18 carried-state checks. Qwen4 Q4 and

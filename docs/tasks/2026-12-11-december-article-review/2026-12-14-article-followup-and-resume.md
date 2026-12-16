@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Finish Q6 before the matched Q8 control.**
+Both compact Qwen3.5 quants finished five inventory requests under
+the same CPU Job cap. Q4 leads Q6 on frozen and carried-stock behavior.
+Carry the matching sampler and slot into Q8. The weighted Qwen4 and
+LFM3 admission order remains active.
+[Matched results](../../../reports/2026-12-16-qwen35-q6-bounded-inventory-native.md)
+
 **16 December. Move to Qwen3.5 and qualify a smaller Job.**
 Q4 finished five native inventory replies under a separately bounded
 CPU profile. The best passed 6/10 frozen and 8/18 carried checks.
@@ -889,5 +896,5 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,515 sealed attempts, 1,972 configurations and zero fully closed expanded checklists**. The ledger includes both compact inventory seed comparisons. The roster pins the new evidence and keeps the remaining areas open.
+Current totals are **58 trained checkpoints with a response, 2,520 sealed attempts, 1,976 configurations and zero fully closed expanded checklists**. The ledger includes both compact inventory seed comparisons. The roster pins the new evidence and keeps the remaining areas open.
 [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md)

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete Qwen3.5 Q6 against the same Q4 inventory cases.**
+Five more replies closed cleanly under the same 1.25 GiB Job cap.
+Q6 peaked at 4/10 frozen and 3/18 carried behavior, behind Q4 at
+6/10 and 8/18. The Q8 bounded control is next. Full-suite and editor
+qualification remain open.
+[Matched comparisons and diagnostics](../reports/2026-12-16-qwen35-q6-bounded-inventory-native.md)
+
 **16 December. Run Qwen3.5 Q4 below the original commit requirement.**
 All five inventory replies completed under the 1.25 GiB Job cap.
 Seed 74 passed 6/10 frozen and 8/18 carried-stock checks. Three replies

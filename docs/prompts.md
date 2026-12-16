@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Complete the bounded Q6 precision arm.**
+[Matched results and Q8 handoff](#16-december-2026--qwen35-q6-bounded-inventory)
+
 **16 December. Run Qwen3.5 with a tighter process cap.**
 [Qualified native replies and next quantization](#16-december-2026--qwen35-q4-bounded-inventory)
 
@@ -11149,3 +11152,44 @@ beside the frozen score.
 The smaller CPU Job let Qwen3.5 Q4 finish with apps open. Its best run
 still failed most carried-stock checks. No expanded model checklist
 closed.
+
+## 16 December 2026 — Qwen3.5 Q6 bounded inventory
+
+### A. Executive summary
+
+All five Q6 replies completed and repeated seed 75 exactly.
+Q4 scored better on this matched inventory task.
+
+### B. Technical summary
+
+The runtime, exact token vector, sampler, 2K slot, output cap and
+Windows Job limits matched. Two Q6 functions passed the original load
+screen. Two more distinct functions were reviewed in separate guests.
+[Exact report](../reports/2026-12-16-qwen35-q6-bounded-inventory-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Try another precision | Q6 completed all five native requests. |
+| Check reliability and bugs | Q6 passed at most 4/10 frozen and 3/18 carried-stock checks. |
+| Continue autonomously | The matched Q8 scope follows Q6. |
+
+### D. Additional finding
+
+A valid reservation can leave the caller's stock unchanged in the
+sampled reply, despite apparently correct aggregation.
+
+### E. Pending
+
+Q8 and the larger weighted, context and editor comparisons remain open.
+
+### F. Next decision
+
+Carry the exact token and sampler checks into Q8 and keep the
+isolated screening diagnostics separate from original scores.
+
+### G. Manager copy block
+
+Higher precision helped neither the frozen best score nor the carried
+holdout best on this one model/task comparison. Q4 remains ahead here.

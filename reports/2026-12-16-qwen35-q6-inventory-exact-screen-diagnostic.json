@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-16",
+  "native_requests": 0,
+  "original_frozen_results_changed": false,
+  "diagnostic_ast_scope": "Build the exact allowed shape inside the guest.",
+  "native_report_sha256": "9467c28820cb32b61f457f5a982c5302d5f199bd3e44b33221ed83c971750c55",
+  "permitted_attribute": "Attribute(value=Call(func=Name(id='type', ctx=Load()), args=[Name(id='qty', ctx=Load())]), attr='__name__', ctx=Load())",
+  "cases": {
+    "sample-74": {
+      "raw_source_only": false,
+      "selected_sha256": "3637ffe1700f937b7418e097a3dcdc664ee3a3d882b2812f53b42a1ccb3d37b9",
+      "allowed_attribute_count": 2,
+      "evaluator_sha256": "5e69e97d1c128bb20310e03e549fcf80bfdc23cbff44519b5cba7ddf3c6f53fb",
+      "original_screen": {
+        "label": "compile/load",
+        "passed": false,
+        "error": "ValueError: introspection is not allowed in a pure coding task"
+      },
+      "frozen_behavior_diagnostic": {
+        "passed": 2,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 2}"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5, 'b': 2}, got {'a': 3, 'b': 2}"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "ValueError: Quantity for z must be positive, got 0"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": true
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": false,
+            "error": "AssertionError: expected ValueError"
+          }
+        ]
+      },
+      "held_out_behavior_diagnostic": {
+        "sequential": {
+          "joint_passes": 2,
+          "return_exact": 8,
+          "stock_exact": 3,
+          "rejected_stock_untouched": 1,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        },
+        "independent": {
+          "joint_passes": 9,
+          "return_exact": 12,
+          "stock_exact": 11,
+          "rejected_stock_untouched": 2,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        }
+      }
+    },
+    "sample-75": {
+      "raw_source_only": false,
+      "selected_sha256": "a4739b18ce7cefe5035791da0820012630994e1e64a9a7bc5dd7f63d6e8e4644",
+      "allowed_attribute_count": 2,
+      "evaluator_sha256": "5400e634cf3fd2fab21fd29cd13131345fbf87bec545c7aba4edb28c57cbdfc9",
+      "original_screen": {
+        "label": "compile/load",
+        "passed": false,
+        "error": "ValueError: introspection is not allowed in a pure coding task"
+      },
+      "frozen_behavior_diagnostic": {
+        "passed": 2,
+        "total": 10,
+        "checks": [
+          {
+            "label": "atomic case 0",
+            "passed": false,
+            "error": "ValueError: Insufficient aggregate stock for SKU a: 2 < 3"
+          },
+          {
+            "label": "atomic case 1",
+            "passed": false,
+            "error": "ValueError: Insufficient aggregate stock for SKU b: 2 < 3"
+          },
+          {
+            "label": "atomic case 2",
+            "passed": false,
+            "error": "KeyError: 'z'"
+          },
+          {
+            "label": "atomic case 3",
+            "passed": true
+          },
+          {
+            "label": "atomic case 4",
+            "passed": true
+          },
+          {
+            "label": "validate all before mutation -1",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 3}"
+          },
+          {
+            "label": "validate all before mutation 1.2",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 3}"
+          },
+          {
+            "label": "validate all before mutation True",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 3}"
+          },
+          {
+            "label": "validate all before mutation '2'",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 3}"
+          },
+          {
+            "label": "validate all before mutation None",
+            "passed": false,
+            "error": "AssertionError: expected {'a': 5}, got {'a': 3}"
+          }
+        ]
+      },
+      "held_out_behavior_diagnostic": {
+        "sequential": {
+          "joint_passes": 3,
+          "return_exact": 8,
+          "stock_exact": 4,
+          "rejected_stock_untouched": 1,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        },
+        "independent": {
+          "joint_passes": 11,
+          "return_exact": 12,
+          "stock_exact": 12,
+          "rejected_stock_untouched": 2,
+          "requests_untouched": 18,
+          "total": 18,
+          "rejected": 8
+        }
+      }
+    },
+    "repeat-75": {
+      "identical_to": "sample-75",
+      "selected_sha256": "a4739b18ce7cefe5035791da0820012630994e1e64a9a7bc5dd7f63d6e8e4644"
+    }
+  },
+  "receipts": {
+    "sample-74-frozen": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.528,
+      "peak_sampled_working_set_bytes": 309592064,
+      "available_ram_before_bytes": 5432225792,
+      "available_ram_minimum_bytes": 5172359168,
+      "stdin_sha256": "2530c1dcf33cf0fb164ce95575e952ccca43858e688fbf6d16b07565ddbf766d",
+      "stdout_sha256": "1904c187d14599954b8bdba80c461154a7d08df01a459afa152afb0bce5866aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sample-74-held-out": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.187,
+      "peak_sampled_working_set_bytes": 310366208,
+      "available_ram_before_bytes": 5374926848,
+      "available_ram_minimum_bytes": 5095665664,
+      "stdin_sha256": "8cd6bc546223ac13b4969800d8b2dd3e4e09c0149a0d95e8ff52a335e4d4ccc3",
+      "stdout_sha256": "742cd4f1594a112f8338a27dc19fd8326e945213ad4cc5e8f14fc992dfee65e3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sample-75-frozen": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.4,
+      "peak_sampled_working_set_bytes": 309829632,
+      "available_ram_before_bytes": 5347471360,
+      "available_ram_minimum_bytes": 5151125504,
+      "stdin_sha256": "f7b944d15a33cd5fd59d98d81894061b83d0c8594b8bd2a1126ac577e56e96ca",
+      "stdout_sha256": "011f178c9fae23b47c63fad8a0348c1259685ff71a27a7bbee60387b1937275d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sample-75-held-out": {
+      "status": "exited",
+      "returncode": 0,
+      "wall_seconds": 3.459,
+      "peak_sampled_working_set_bytes": 310853632,
+      "available_ram_before_bytes": 5288783872,
+      "available_ram_minimum_bytes": 5126438912,
+      "stdin_sha256": "b70b55e1cc8262c6fe5d800edb250d43e96667c7cb58b1c867dccb091b117856",
+      "stdout_sha256": "d4e724b093222b9d237dbd34e42cd11f498582f49d5436edf6547ef6bc43312c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "guest_artifacts": {
+    "wasmtime-v50.0.4-x86_64-windows.zip": {
+      "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v50.0.4/wasmtime-v50.0.4-x86_64-windows.zip",
+      "bytes": 13163526,
+      "sha256": "6ce6b561ed9c0453dea9d996cc96df7e577abb00cd66334039232b615dec8ba1"
+    },
+    "python-3.12.0.wasm": {
+      "url": "https://github.com/vmware-labs/webassembly-language-runtimes/releases/download/python/3.12.0%2B20231211-040d5a6/python-3.12.0.wasm",
+      "bytes": 26267204,
+      "sha256": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "wasmtime.exe": {
+      "bytes": 39529984,
+      "sha256": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48"
+    }
+  },
+  "original_evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c"
+}
