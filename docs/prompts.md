@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 19:15 IST | Qualify the Q8 counterpart without displacing weighted Qwen4 and preserve measured entry versus stop limits | [Q8 screenshot admission comparison](../reports/2026-12-16-qwen35-q8-severity-admission-pair.json) |
+
 | 2026-12-16 19:12 IST | Continue the model comparison by grading the archived Indic cache draft and verify the actual constructor bugs | [Frozen Sarvam 30B draft result](../reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json) ? [Held-out constructor check](../reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json) |
 
 | 2026-12-16 19:04 IST | Test a higher output cap, grade the original closed code separately and advance to the Q8 vision enum control | [Paired QAD results](../reports/2026-12-16-lfm3-qad-attachment-implementation.md) |

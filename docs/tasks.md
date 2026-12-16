@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 19:15 IST. Preserve Q8 visual admission and verify the Qwen4 successor.**
+The original Q8 screenshot and omission observer closed without a native
+request. The bounded repeat used 5.25 GiB available RAM and 7.4 GiB
+available commit at entry, with the same runtime arguments, Job memory
+limit and stop thresholds. It did not reach four consecutive eligible
+samples before its weighted cutoff. The Qwen4 weighted observer and
+serial successor were both alive after the cutoff.
+[Original and bounded Q8 admission](../reports/2026-12-16-qwen35-q8-severity-admission-pair.json)
+
 **16 December 19:12 IST. Grade the archived Sarvam 30B cache draft.**
 The original reply exhausted 3,072 output tokens. Its one unchanged
 closed Python block passed 34/34 frozen TTL/LRU checks, then failed the

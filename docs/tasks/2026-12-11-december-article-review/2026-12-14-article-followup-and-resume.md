@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 19:15 IST. Close the Q8 visual eligibility window and retain Qwen4 priority.**
+The earlier Q8 CPU run with typed output and no enum has a grade. The
+new enum repeat did not send a request. The initial gate missed both
+memory floors. The bounded gate reduced the entry reserves using the
+observed Q8 resident window, preserved its stop limits, and reached
+fewer than the four successive readings needed to claim the slot.
+The weighted Qwen4 observer and serial successor remain registered.
+[Q8 admission comparison](../../../reports/2026-12-16-qwen35-q8-severity-admission-pair.json)
+
 **16 December 19:12 IST. Grade Sarvam's archived cache code while Q8 waits.**
 Sarvam 30B Indic's sole closed block passed all 34 frozen checks in WASI.
 The same block accepted a Boolean capacity and retained a NaN-expiry

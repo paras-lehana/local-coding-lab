@@ -1,0 +1,45 @@
+{
+  "scope": "Qwen3.5-0.8B Q8_0 typed severity screenshot and omitted image, admission only",
+  "native_requests_in_both_eligible_windows": 0,
+  "profiles": {
+    "original": {
+      "checked_sample_count": 99,
+      "sample_bytes_sha256": "e8ebe08f6a6cb28fe399b161da3f1c11d995e88f8b16c571aa26e69609324f48",
+      "peak_available_ram_gib": 5.7013397216796875,
+      "peak_available_commit_gib": 7.610694885253906,
+      "longest_consecutive_eligible_samples": 0,
+      "consecutive_entries_required": 4,
+      "native_requests_in_window": 0,
+      "full_observer_terminal_verified": true,
+      "load_ram_gib": 5.75,
+      "load_available_commit_gib": 7.75,
+      "stop_ram_gib": 3.25,
+      "stop_available_commit_gib": 5.75,
+      "job_seconds": 480,
+      "per_request_seconds": 120
+    },
+    "smaller_entry_reserve": {
+      "checked_sample_count": 22,
+      "sample_bytes_sha256": "177fa9232b6fc77d6720567bd8e258d477585038f5a9c0ca9d00836ba17f17d3",
+      "peak_available_ram_gib": 5.716777801513672,
+      "peak_available_commit_gib": 7.4621734619140625,
+      "longest_consecutive_eligible_samples": 2,
+      "consecutive_entries_required": 4,
+      "native_requests_in_window": 0,
+      "full_observer_terminal_verified": false,
+      "load_ram_gib": 5.25,
+      "load_available_commit_gib": 7.4,
+      "stop_ram_gib": 3.25,
+      "stop_available_commit_gib": 5.75,
+      "job_seconds": 240,
+      "per_request_seconds": 75
+    }
+  },
+  "bound_queue_order": [
+    "qwen4",
+    "lfm3"
+  ],
+  "shared_native_args_verified": true,
+  "bounded_eligibility_end_unix": 1797428681.547626,
+  "bounded_observed_unix": 1797428722.7792256
+}
