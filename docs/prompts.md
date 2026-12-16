@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 00:58 IST | Finish the batch-16 30K context ladder, verify exact outputs and advance the model queue | [Ladder report](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md) · [Configuration matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- All four context cases closed. The exact 30K repeat finished in 15 seconds, while the cold request took 16 minutes 32 seconds.
+- The middle edit refreshed the changed fact and preserved its correct citation. With the source history omitted, the model returned exactly UNKNOWN.
+- The queue now checks Qwen4 and Inkling memory headroom, with a compact 2K Inkling SQL condition available when the larger profiles cannot start.
+```
+
 | 2026-12-17 00:26 IST | Finish the one-proposal Bonsai coding test and advance the serial queue | [Bonsai report](../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md) · [Current matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

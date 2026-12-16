@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**17 December. Verify the four-case 30K context ladder.**
+The exact repeat returned byte-identical text while reusing 30,720
+tokens. The edited case returned the new region and its correct
+citation. The query with history omitted returned exact UNKNOWN. The
+model's live-editor evidence remains a separate checklist row.
+[Updated roster](../catalog/candidate-roster-50.json) · [Exact ladder evidence](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md)
+
 **17 December. Record Bonsai's capped one-proposal coding case.** The
 frozen Python prompt generated 512 tokens and ended inside the first
 required public method. The model checklist keeps the format miss, draft

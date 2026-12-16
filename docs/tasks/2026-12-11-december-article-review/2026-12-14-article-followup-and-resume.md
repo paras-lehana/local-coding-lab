@@ -1766,6 +1766,15 @@ Qwen4 and Inkling priority profiles stayed pending. Compare the
 batch-16 cold terminal with the published batch-32 result before
 scoring the warm and changed-source cases on their own answers.
 
+**17 December 00:58 IST.** All four batch-16 cases closed and passed
+terminal-stream and token-ID verification. Cold took 991.50 s. The
+repeat used 30,720 cached tokens and returned the identical visible
+answer in 15.09 s. The middle edit refreshed the region and cited its
+source after restoring 15,248 tokens. Omission returned exact UNKNOWN.
+The successor checks Qwen4 16K, Inkling 4K SQL and then the separately
+reviewed Inkling 2K SQL condition with a 1,024-token output allowance.
+[Verified full ladder](../../../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

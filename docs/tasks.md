@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 00:58 IST. Close and grade the 30,724-token batch-16 ladder.**
+The cold answer took 991.50 s. The exact repeat used 30,720 cached
+tokens and returned the same answer in 15.09 s. The middle edit
+restored 15,248 tokens, then recovered the changed value and its
+citation. The omission returned exact UNKNOWN. The next queue checks
+Qwen4 16K, Inkling 4K SQL and the reviewed lower-memory Inkling
+2K SQL entry.
+[Ladder report](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md) · [Configuration matrix](experiment-matrix.md)
+
 **17 December 00:29 IST. Start the matched batch-16 context ladder.**
 The dispatch samples reached 11.403 GiB available commit. The Qwen4 and
 Inkling cases retained their 12 GiB entry floor. The Qwen3.5 CPU fallback

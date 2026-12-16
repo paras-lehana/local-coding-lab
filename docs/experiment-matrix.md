@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the complete 30,724-token same-slot ladder.**
+The ledger has **2,732 attempts across 2,169 configurations**.
+Cold, exact repeat and middle edit each scored 7/7 facts and 3/6
+citations. The 57-token omission returned exact UNKNOWN.
+All 2,728 preceding seals were preserved.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-q4-30724-b16-context-ladder-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-qwen35-q4-30724-b16-context-ladder-v1/manifest.json) · [Adoption](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder-adoption.json)
+
 **17 December. Seal Bonsai's one-proposal coding stream.**
 The ledger has **2,728 snapshots across 2,165 configurations**.
 The frozen TTL/LRU request ended at its output cap. The recorded draft

@@ -1,5 +1,13 @@
 # RAM, VRAM, quantization and context
 
+**17 December. Verify warm and changed-source reuse at 30,724 tokens.**
+Qwen3.5 Q4 reused 30,720 tokens on exact repeat and 15,248 after the
+middle edit. The fixed CPU Q4/Q4 attention arena was 108 MiB. Each
+recurrent checkpoint was 19.27 MiB. The server peaked at 0.798 GiB
+working set and 0.526 GiB private memory. Windows recorded 5.59 GiB
+available physical RAM and 9.93 GiB available commit at their minima.
+[Cold, repeat, edit and omission results](../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md)
+
 **17 December. Measure real CPU cache use through 30,724 input tokens.**
 Qwen3.5's 32K slot kept its Q4/Q4 attention allocation at 108 MiB.
 It saved 19.27 MiB recurrent checkpoints at input positions 15,248,
