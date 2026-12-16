@@ -7,6 +7,13 @@ preserved its byte-identical updated answer. Exact citation accuracy stayed at
 The weighted queue resumed in its original order.
 [Matched native layouts](../../../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
 
+**16 December. Extend the Tandem acceptance criteria.**
+After CPU-only source-grounding work, compare the tuned stock baseline and
+Tandem on one identical GGUF. Repeat greedy runs with default routing and
+with a fixed CPU share. Record code and citation grades beside timings with
+actual CPU/GPU ownership and cache hits. Keep Windows and Linux SSD read
+paths in distinct comparisons. [Article follow-up and source](../../../articles.md#engine-release-follow-up)
+
 **16 December. Compare Qwen3.5 Q4 on the held six-file context.**
 Qwen3.5 scored 3/9 facts and 0/8 citations. QAD scored 2/9 and 1/8.
 Neither met the source contract. The Qwen3.5 Unicode-only arm can

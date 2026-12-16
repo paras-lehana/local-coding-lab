@@ -387,6 +387,14 @@ prompt bytes and GPU/RAM entry conditions for the draft-off experiments.
 | Cache | v0.7.0 default vs explicit LRU on Windows, then arena trim default vs disabled on Linux with eviction fixed | Effective capacity, cache hits, transfer, host pressure and semantic results. Compare lending separately where supported. |
 | Draft | Same verified draft artifact at depth zero and one supported fixed depth, then compare draft versions if both are supported | Accepted versus attempted tokens, bytes, complete-code accuracy and total time. |
 | SSD | Windows mapped path, then Linux direct reads when independently qualified | Fresh first turn, warm follow-up and process restart with correct source delivery. |
+| Repeatability | Three clean sessions on the default expert route and three with a fixed CPU share | Check exact response bytes and original grades on every repeat. Use the same workload, weights and allocator budget. Confirm the configured CPU share in native logs. |
+
+Tandem documents timing-dependent expert placement and CPU/GPU rounding as
+sources of variation under greedy sampling. Keep the default for the main
+performance arm and use a fixed share only for the matched control. The fast
+direct SSD path documented by the maintainer is Linux-specific. A Windows
+comparison measures normal mapped reads and their page-cache effects.
+[Maintainer's runtime limits](https://github.com/ewhacc/tandem.cpp#limits)
 
 The publisher's comparison has two commits beyond v0.6.0. Keep the v0.6.1
 lending fix distinct from v0.7.0 changes to frequency eviction, arena size,

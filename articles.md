@@ -410,6 +410,20 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December · repeatability on Tandem.** The maintainer documents that
+  timing-dependent CPU/GPU expert placement can change greedy output because
+  the two backends round differently. Include three clean repeats of the
+  default route and a fixed CPU-share control. Compare code tests, grounded
+  paths and output hashes. Score Windows mapped reads separately from the
+  direct SSD implementation the maintainer documents for Linux.
+  [Tandem runtime limits](https://github.com/ewhacc/tandem.cpp#limits)
+- **16 December · lookup versus chat reuse.** The local Qwen3.5 message-boundary
+  trial held weights and KV allocation fixed. It reused 1,951 tokens after a
+  source edit and still scored 0/6 on citation paths. For the Strata and
+  Qwen4 follow-ups, record chat reuse and citation correctness as separate
+  outcomes, including for the changed-rule turn.
+  [Local message-boundary result](reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
 - **Tandem article.** The newer v0.6.1 reduces the number of expert-cache slots it keeps per group when the automatic prefill reservation falls short. An explicit keep setting fixes that floor. The code patch applied to a disposable copy of the exact local v0.6.0 source and reproduced the publisher file byte for byte. The compiled baseline is still v0.6.0. Compare upstream cache off/on and v0.6.0 first, then test the lending fix with matching 4K and near-16K occupied prompts. [Pinned source change](https://github.com/ewhacc/tandem.cpp/commit/6bf15136c20b06490b2b4073669fcb0521132b56)
 - **Strata article.** Strata 0.2.30 adds Compact and Balanced v3 and prefers a RAM-expert route when a supported NVIDIA card cannot hold the pack. The publisher's RTX 5070 comparison reports **2.0–2.2×** prompt throughput with the new pack and route, while very short-context decode fell to **0.82×**. Pin the pack, table, engine and active draft head. Compare routes on the same pack where possible. Compact v3 plus its Q4 lookup requires **24.94 GiB** just for those two artifacts. [Release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) · [Pinned publisher files](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48)
 - **Qwen4 quantization.** The public ggml-org GGUF catalog remains at the existing revision, with Q2_K, Q4_K, Q4_K_M and Q8_0. The Unsloth Q6_K_XL publisher pair remains a higher-precision candidate. The Strata Q8 lookup and the Unsloth second shard have different exact fingerprints. Only reuse a table after verifying compatibility and the intended file identity. [Artifact and storage preflight](reports/2026-12-13-article-engine-release-preflight.json)
