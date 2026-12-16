@@ -29,9 +29,17 @@ All three Jobs closed empty, the observed Windows event inventories matched,
 and the weighted observer resumed between runs. Native rendered prompt
 bytes and token IDs matched across all three deployments.
 
-Try LFM3 next on the same question and supplied files. This is a direct API
-implementation. The changed-rule editor conversation, its actual file reads
-and its second saved edit remain separate checks.
+**Next model, LFM3 1.7B Q4.** The same question and source bytes rendered to
+499 tokens on LFM3. With a 128-token reasoning budget, visible text began
+after 14.70 s. The model restated several requirements inside an unfinished
+Python docstring and spent the full 1,024-token allowance in 79.66 s. It
+earned no behavior verdict. The registered 2,048-token retry keeps the same
+message, model, launch settings and reasoning budget. Its separate deadline
+allows time to use the larger generation allowance.
+[LFM3 exact output-limit result](2026-12-16-lfm3-q4-attachment-implementation.json)
+
+These are direct API implementations. The changed-rule editor conversation,
+its actual file reads and its second saved edit remain separate checks.
 
 [Q4 exact run and isolated grade](2026-12-16-qwen35-q4-attachment-implementation.json)
 · [Q6 exact run](2026-12-16-qwen35-q6-attachment-implementation.json)

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 16:34 IST. Advance the four-source task to LFM3 Q4.**
+The native request reached its 1,024-token output cap after 79.66 s.
+Its visible code fence contains unfinished deliberation. The Job closed
+empty with the same monitored event inventory. A fresh comparison uses
+a 2,048-token allowance and the same 128-token reasoning budget.
+[Exact cutoff and request evidence](../reports/2026-12-16-lfm3-q4-attachment-implementation.json)
+
 **16 December 16:30 IST. Compare implementation from four files.**
 Qwen3.5 Q4, Q6 and Q8 all completed the same native request and
 returned the original buggy code. Each failed source-only format and
