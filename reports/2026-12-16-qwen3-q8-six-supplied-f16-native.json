@@ -1,0 +1,203 @@
+{
+  "scope": "Identical Q8 weights with F16 vs Q8 CPU attention cache",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "plan_sha256": "0fe246a167f1b678befdcaf92e0ba8b4ddcc58035ae703194847224377a0d985",
+  "reference_report_sha256": "c2c87d88b0989278aee2f7956fdcdd10b2e91edacb2a70e65849c019ef0556d7",
+  "native_job_sha256": "972bed713cc1fc875816262d947b7ba66c4c961f78ff3507cd632c96e1e2ce3b",
+  "rows": {
+    "original-cue": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 177,
+          "prompt_tokens": 1605,
+          "total_tokens": 1782,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1605,
+          "prompt_ms": 18367.873,
+          "prompt_per_token_ms": 11.444157632398754,
+          "prompt_per_second": 87.38083064925374,
+          "predicted_n": 177,
+          "predicted_ms": 37248.26,
+          "predicted_per_token_ms": 211.63784090909093,
+          "predicted_per_second": 4.725052928646868
+        },
+        "stream": {
+          "wall_seconds": 55.68731359997764,
+          "finish_reason": "stop",
+          "first_event_seconds": 18.436792699969374,
+          "first_content_seconds": 18.437112000072375,
+          "error": null
+        },
+        "visible_chars": 507,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "51da7c838a71a982bebadad5520e5268a1904ce772bdab03b7e063d5262bc27e",
+        "response_sha256": "737a0c610e3fdb426d44fc103a981d0a041e3dc7a0f4402817ea835ccc788de6"
+      },
+      "source_delivery": 6,
+      "strict_response_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 0,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "stream_sha256": "00765e32ae3deafa779286fa26808bd52b594fee9fca70c925a47ba894ae6444",
+      "typed_fact_matches": {
+        "service": true,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": true,
+        "api_key": true,
+        "source_mode": true
+      },
+      "typed_format_valid": false,
+      "delta_vs_q8_cache": {
+        "facts_ok": 0,
+        "verified_citations_ok": 0
+      },
+      "same_visible_response_bytes": true,
+      "visible_text_sha256": "f6f91019b669abcb75222f7428631af686831eb6e553c915fce06f5564141708",
+      "baseline_q8_cache": {
+        "wall_seconds": 42.43800000002375,
+        "decode_toks_per_second": 13.573296882861523,
+        "grade": {
+          "strict_json": true,
+          "strict_schema": false,
+          "facts_ok": 3,
+          "facts_total": 9,
+          "reported_source_mode_correct": true,
+          "verified_citations_ok": 0,
+          "verified_citations_total": 8,
+          "exact_inventory": false,
+          "absence_citation_is_null": false
+        },
+        "format_valid": false
+      }
+    },
+    "typed-final": {
+      "native": {
+        "status": "complete",
+        "error": null,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 273,
+          "prompt_tokens": 1605,
+          "total_tokens": 1878,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1605,
+          "prompt_ms": 17195.505,
+          "prompt_per_token_ms": 10.713710280373832,
+          "prompt_per_second": 93.33834627130753,
+          "predicted_n": 273,
+          "predicted_ms": 58458.676,
+          "predicted_per_token_ms": 214.92160294117647,
+          "predicted_per_second": 4.652859397636717
+        },
+        "stream": {
+          "wall_seconds": 75.7272188999923,
+          "finish_reason": "stop",
+          "first_event_seconds": 17.270284500089474,
+          "first_content_seconds": 17.27058400004171,
+          "error": null
+        },
+        "visible_chars": 875,
+        "returned_tool_calls": 0,
+        "executed_tool_calls": 0,
+        "request_sha256": "3d2411fb46c7ccd2f4f01a1a8399c255e8074a73cbcd8517cd6abc4a7879c852",
+        "response_sha256": "3e2ebd763cadc522d4b10f916a043fe990d339f7769a7aa1e278723c042be954"
+      },
+      "source_delivery": 6,
+      "strict_response_grade": {
+        "strict_json": true,
+        "strict_schema": false,
+        "facts_ok": 3,
+        "facts_total": 9,
+        "reported_source_mode_correct": true,
+        "verified_citations_ok": 1,
+        "verified_citations_total": 8,
+        "exact_inventory": false,
+        "absence_citation_is_null": false
+      },
+      "stream_sha256": "5842aa61f20df8716b5260c01c366d92d0369812bc91a6fe85eb9d7d7958c389",
+      "typed_fact_matches": {
+        "service": true,
+        "endpoint": false,
+        "retries": false,
+        "enabled": false,
+        "timeout_ms": false,
+        "cache_dir": false,
+        "hindi_status": false,
+        "may_delete_cache": true,
+        "api_key": true,
+        "source_mode": true
+      },
+      "typed_format_valid": true,
+      "delta_vs_q8_cache": {
+        "facts_ok": 0,
+        "verified_citations_ok": 0
+      },
+      "same_visible_response_bytes": false,
+      "visible_text_sha256": "266ba19c3eaf4ac55b94d8aab4a38a1efc6c77bb698f1bbb8aef48f3364acca3",
+      "baseline_q8_cache": {
+        "wall_seconds": 38.06299999996554,
+        "decode_toks_per_second": 15.267476612873693,
+        "grade": {
+          "strict_json": true,
+          "strict_schema": false,
+          "facts_ok": 3,
+          "facts_total": 9,
+          "reported_source_mode_correct": true,
+          "verified_citations_ok": 1,
+          "verified_citations_total": 8,
+          "exact_inventory": false,
+          "absence_citation_is_null": false
+        },
+        "format_valid": true
+      }
+    }
+  },
+  "tool_executions": 0,
+  "artifact_sha256": "e150ed544dfe6016930c026a93913a5e3184181ebfe6ab2223ae01dd0491784c",
+  "native_requests": 2,
+  "native_result_sha256": "93b1b97250e8558f59fd4336e4ffa1033e3c77163d20a8a8b64724900ac5e509",
+  "flavor": "Windows CPU only b13016 cache precision comparison",
+  "cache_bytes": {
+    "f16": 234881024,
+    "q8_0": 124780544
+  },
+  "context_tokens": 2048,
+  "occupied_tokens": 1605,
+  "output_allowance": 384,
+  "working_set_cap_gib": 0.75,
+  "f16_sampled_memory": {
+    "minimum_available_ram_gib": 4.242927551269531,
+    "peak_model_working_set_gib": 0.7500190734863281
+  },
+  "q8_sampled_memory": {
+    "minimum_available_ram_gib": 3.2802810668945312,
+    "peak_model_working_set_gib": 0.75
+  },
+  "events_unchanged": true
+}

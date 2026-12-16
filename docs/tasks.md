@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**16 December 22:15 IST. Grade the two exact six-file replies and admit Inkling next.**
+F16 and Q8 CPU K/V returned the same fact and citation scores with the
+Qwen3 Q8 weights. Both F16 requests completed. The live ledger now seals
+2,713 attempts across 2,150 configurations. The installed Inkling pack
+is observing its original compact CPU memory threshold.
+[Cache evidence](../reports/2026-12-16-qwen3-q8-six-supplied-f16-native.md) · [Current plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
+**16 December 22:06 IST. Verify the downloaded Inkling 32K GGUF.**
+The resumed transfer and full SHA-256 check completed. The CPU literal
+profile is registered. When its 10 GiB commit dispatch threshold is
+unavailable, the Qwen3 six-file F16 K/V comparison can use the 8 GiB
+window. Keep Qwen4 and LFM3 ahead of both.
+[Exact transfer and native registration](../reports/2026-12-16-inkling32-transfer-completed.json)
+
 **16 December 21:57 IST. Rotate the archived GPT-OSS weight for compact Inkling.**
 The renewed Bonsai observer had one eligible sample and no dispatch.
 The 32K Inkling transfer has the pinned header and still requires the

@@ -1,0 +1,77 @@
+{
+  "schema": "local-coding-lab/inkling32-transfer-completion-v1",
+  "captured_at": "2026-12-16T22:06:55+05:30",
+  "artifact": {
+    "repo": "drofn/Inkling-2-Mini-8GB-GGUF",
+    "revision": "1101a9e52698296910262e191abde703e4f9e2ea",
+    "filename": "Inkling-2-Mini-8GB-32K.gguf",
+    "bytes": 7324162368,
+    "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+    "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/resolve/1101a9e52698296910262e191abde703e4f9e2ea/Inkling-2-Mini-8GB-32K.gguf",
+    "prefix_sha256": "fe581df9a46b7f55c7b40e25cf23d42f6dafd4e2d1fbeb362a650616d6381100",
+    "range_bytes": 4096
+  },
+  "verified_installed_file": {
+    "relative_path": "inkling-mini-8gb-32k-1101a9e6/Inkling-2-Mini-8GB-32K.gguf",
+    "size": 7324162368,
+    "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699"
+  },
+  "phase_receipts": [
+    {
+      "label": "first-transfer",
+      "result": {
+        "run": "transfer-worker-closed",
+        "complete_file": false,
+        "part_bytes": 3749707776,
+        "available_disk_bytes": 21948604416,
+        "native_requests": 0,
+        "worker_exit": 1,
+        "yielded": true
+      },
+      "result_sha256": "6e3cb0671336f7b63f867576f87d2df1eeaf569f50759a356b4ca3abbfb67c6c",
+      "weighted_release_sha256": "c0f045e49cf8ec5e0b0a64f60d87a2fd46093634630f5ac6696a46a57849d78a"
+    },
+    {
+      "label": "strict-resume",
+      "result": {
+        "run": "transfer-worker-closed",
+        "complete_file": false,
+        "part_bytes": 7324162368,
+        "available_disk_bytes": 18373046272,
+        "native_requests": 0,
+        "worker_exit": 1,
+        "yielded": true
+      },
+      "result_sha256": "fd15860330174092e705fcfe8d5dd84ff8e80fdb7c6324ba5e93a271ed792508",
+      "weighted_release_sha256": "665d053095857ad6306af90038722adcb990df91c61a21b82cda6b1dd7859b1c"
+    },
+    {
+      "label": "full-sha256-and-rename",
+      "result": {
+        "run": "transfer-worker-closed",
+        "complete_file": true,
+        "part_bytes": 0,
+        "available_disk_bytes": 18373021696,
+        "native_requests": 0,
+        "worker_exit": 0,
+        "yielded": false
+      },
+      "result_sha256": "974efde32721c2a6fd3c958176305bf94a41d6c14f42480a1a7eee2c616b6981",
+      "weighted_release_sha256": "6b7628dd0a2d8ea755baf755639f3aef73001a110edb2140a090407381aa17d2"
+    }
+  ],
+  "native_requests": 0,
+  "next_native_profile": {
+    "plan_sha256": "43f3cf86ab9fcdae0ab6ee4712eb7c29bf5fc7601921be18a5df3ee8a03a32f8",
+    "context_tokens": 2048,
+    "kv_k": "f16",
+    "kv_v": "f16",
+    "placement": "CPU only",
+    "resident_limit_gib": 1.5,
+    "minimum_available_ram_gib": 5.125,
+    "minimum_available_commit_gib": 10.0,
+    "effective_case_policy": "Native minimal; exact English greeting and Hindi path from the prior trial.",
+    "native_job_seconds": 285
+  },
+  "compact_fallback_plan_sha256": "0fe246a167f1b678befdcaf92e0ba8b4ddcc58035ae703194847224377a0d985"
+}

@@ -1,10 +1,16 @@
 # Compact Inkling transfer and Bonsai coding admission
 
+**Transfer completed and verified.** The resumed download reached the pinned
+byte length. A separate guarded file check matched the full SHA-256 and
+renamed the complete partial file. E: then had **17.11 GiB** free. The
+next CPU run requires at least **5.125 GiB** available RAM and **10 GiB**
+available commit at dispatch. [Completed transfer and native registration](2026-12-16-inkling32-transfer-completed.json)
+
 **Inkling 2 Mini 32K is the next weight-pack comparison.** Rotating the
 archived GPT-OSS 20B MXFP4 weights raised measured E: free space from
 **12.66 GiB to 23.93 GiB**. The measured transfer is for the 7,324,162,368-byte
-mixed-precision GGUF. The first 16 MiB matches the previously inspected
-header. The full SHA-256 and a native response are still required.
+mixed-precision GGUF. The first 16 MiB matched the previously inspected
+header before the full-file check. Native response quality remains open.
 [Pinned Inkling package](https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/tree/1101a9e52698296910262e191abde703e4f9e2ea)
 
 | Check | Outcome |

@@ -1,11 +1,17 @@
 # Experiment coverage index
 
+**16 December. Seal the matched six-file cache comparison.** The ledger has
+**2,713 snapshots across 2,150 configurations**. Two Qwen3 Q8_0 weight replies
+with F16 CPU K/V scored the same as Q8 K/V. The CPU cache grew from 119 to
+224 MiB. All 2,711 earlier seals were preserved.
+[Current table pages](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen3-q8-six-supplied-f16-adoption.json)
+
 **16 December. Seal the two additional LFM3 cache controls.** The
 ledger has **2,711 snapshots across 2,148 configurations**. Seed 73
 completed and scored 8/10 frozen and 9/18 carried-stock. Seed 75
 reached its cap. The closed block's 9/18 score is a separate metric.
 All 2,709 earlier seals match.
-[Current table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/index.md) · [Adoption](../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-adoption.json)
+[Previous table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/manifest.json) · [Adoption](../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-adoption.json)
 
 **16 December. Seal all four Bonsai speculation controls.** The ledger
 has **2,709 snapshots across 2,146 configurations**. The three added

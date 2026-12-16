@@ -1674,8 +1674,10 @@ working set. No observer was stopped.
 
 The older GPT-OSS reference has a checked restore pin and its archived
 SQL and incomplete source-workflow results are retained. Inkling's 32K
-pack is transferring. Verify its complete hash, run the matched 2K CPU
-literals and then use the registered SQL reasoning contrast. The renewed
+pack passed its complete hash check. Run the matched 2K CPU literals and
+then the registered SQL reasoning contrast. When the Inkling dispatch
+floor is unavailable, run the matched Qwen3 six-file F16 K/V pair below
+it in the queue. The renewed
 Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

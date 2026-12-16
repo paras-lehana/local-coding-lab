@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · verify fit and delivery for compact Inkling and Bonsai.**
+The pinned Inkling 32K package needs 19.82 GiB free in this staging plan.
+The earlier Inkling IQ2_XXS model reached visible Python but passed only
+its constructor checks. The same 2K literal profile comes first for the
+new pack. Bonsai's longer coding arm had one eligible commit sample and
+sent zero requests. [Exact next profiles and storage receipt](reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 **16 December · compare Bonsai drafting on the RTX 3080 workstation.**
 On the guarded CPU profiles, one proposal accepted 15/15 and reduced
 total time from 116.53 to 104.32 s. Three proposals accepted 22/24 and

@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December · compare the six-file prompt with two CPU cache formats.**
+Both the F16 and Q8 cache pairs reported 3/9 facts, with 0/8 free-form and
+1/8 schema-constrained citations. The 2K arena used 224 versus 119 MiB.
+The workload held the Q8_0 weights and 1,605-token inputs steady.
+[Matched file grounding comparison](../../../reports/2026-12-16-qwen3-q8-six-supplied-f16-native.md)
+
 **16 December. Compare F16 and Q8 CPU KV on the same Q8 weight file.**
 Changing both cache formats increased the allocated 2K slot from 119 to
 224 MiB. The five-request median rose from 2/10 to 6/10 on frozen

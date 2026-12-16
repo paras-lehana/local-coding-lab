@@ -1,0 +1,16 @@
+{
+  "checkpoint": "Qwen/Qwen3-0.6B",
+  "check": "useful_precision_and_settings",
+  "evidence": [
+    {
+      "evidence_reference": "reports/2026-12-16-qwen3-q8-1536-matched-reasoning-retries.json",
+      "evidence_sha256": "0349e4241a89776f8fa8b6a57c28c353462fd86638ede9bd4b4d688c6bcdd488"
+    },
+    {
+      "evidence_reference": "reports/2026-12-16-qwen3-q8-six-supplied-f16-native.json",
+      "evidence_sha256": "e263d0a0a5b543e5437165fdda7c8429a84198f1a69fbe7823cdea3b20118529"
+    }
+  ],
+  "summary": "On the 1,605-token supplied six-file prompt, the same Q8 weights with F16 and Q8 CPU K/V returned identical facts and grounded citations in both reply formats.",
+  "live_editor_still_open": true
+}

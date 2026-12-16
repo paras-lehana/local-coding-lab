@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**16 December. Update the Qwen3 cache and Inkling artifact checks.**
+Qwen3's matched 1,605-token cache arms kept the same fact and citation
+grades. Inkling's 32K GGUF is now installed with its full hash verified.
+The previous IQ2_XXS retirement and the remaining save and instruction
+checks have their own evidence records.
+[Per-model checklist data](../catalog/candidate-roster-50.json)
+
 **16 December. Verify the constructor and audio records.**
 Nine models now link the separate cache constructor results. Bolt E4B
 links its second audio admission and still owes a native audio answer.
