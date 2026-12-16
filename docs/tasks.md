@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December 20:31 IST. Check exact archived constructors and advance to Bolt.**
+All 13 unique sources and two authored controls completed in isolated
+guests. Only the Qwen4 Q4 high/512 candidate rejected both Boolean
+capacity and a NaN lifetime. Thirteen of 15 deployments held the NaN
+value past the clock advance. The first Q4 media cue and its recheck
+deferred before generation. The Bonsai plain arm also deferred, at
+9.322 GiB available commit. Bolt E4B audio observes next under the same
+serial ownership, while Qwen4 retains weighted priority.
+[Constructor comparison](../reports/2026-12-16-ttl-constructors-across-archive.md) · [Matrix adoption](../reports/2026-12-16-ttl-constructors-adoption.json) · [Current cursor](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **16 December 20:09 IST. Close Q4 vision and inventory, then queue Bonsai.**
 Qwen3.5 Q4 extracted 12/12 fields and supplied one invented warning when
 the image was omitted. Q6 and Q8 passed both conditions. The matched

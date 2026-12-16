@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "evidence_scope": "admission only",
+  "model": "Qwen3.5-0.8B-Q4_K_M",
+  "same_intended_control_prompt": true,
+  "cue_effect": "pending_native_reply",
+  "attempts": {
+    "first": {
+      "outcome": "pre-native-closed",
+      "samples": 3,
+      "max_eligible_streak": 3,
+      "ram_peak_gib": 5.435569763183594,
+      "commit_peak_gib": 8.207122802734375,
+      "memory_floors": {
+        "load_min_ram_free_gib": 5.25,
+        "stop_min_ram_free_gib": 3.25,
+        "load_min_commit_available_gib": 7.4,
+        "stop_min_commit_available_gib": 5.75,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "native_requests": 0,
+      "native_stage_absent": true,
+      "deferred_before_review": true,
+      "weighted_observer_restored": true,
+      "archive_sha256": {
+        "plan.json": "b76c9168b83650fe105c2d48bb7e56c99dfcf6bdc757341a0a00c54bad29eb41",
+        "result.json": "f90bdd86531bcd273fbaa026fcd1e77a05e192068a4b25cb1572f1e20d5a174f",
+        "samples.jsonl": "7644e5357ddc2926cb8600af1d2ec5da5f7e5461b0cb66549227a7f7404020cc",
+        "waiting.json": "3d49bbf05b49928d1ff82a50dbcda530457542a0e7b3c95bf4f1b1182bb8aa1b",
+        "run_severity.py": "ffc18387c5accf8bd5bcbe0ae755b4af4716bfacebb96293f0cca56fbf1b0b2a",
+        "collector-terminal.json": "b293705cb02df3c99a21ee05736ea9f14256592456691da6d531fabc169c29da",
+        "restoration/progress.json": "c670bf4d0d31e82650891ad679098e91e22fe4e809ec805215db868b60330eb7"
+      }
+    },
+    "recheck": {
+      "outcome": "capacity-or-priority-deferred",
+      "samples": 174,
+      "max_eligible_streak": 0,
+      "ram_peak_gib": 4.345073699951172,
+      "commit_peak_gib": 6.888755798339844,
+      "memory_floors": {
+        "load_min_ram_free_gib": 5.25,
+        "stop_min_ram_free_gib": 3.25,
+        "load_min_commit_available_gib": 7.4,
+        "stop_min_commit_available_gib": 5.75,
+        "load_min_vram_free_mib": 1024,
+        "stop_min_vram_free_mib": 400,
+        "stop_gpu_c": 84
+      },
+      "native_requests": 0,
+      "native_stage_absent": true,
+      "archive_sha256": {
+        "plan.json": "89b40fb35db2c0234c59ba8ffc35f0969f082abb3792f66e82e4db40a0967811",
+        "result.json": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+        "samples.jsonl": "dbee2a69bdc78810e3f806831357ef818d66a09466f570c148d99833827a0c26",
+        "waiting.json": "5b4eccf77c7dc779ca3a6d76a622aef636d227ce578fc84cb7cefd176c0c00ec",
+        "run_severity.py": "87e753c1c46ffe5d317e250e555f1c88496f96333edb0f198a7e4ca00b9d05fa"
+      }
+    }
+  }
+}

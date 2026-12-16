@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · separate Bonsai weight size from Windows commit.**
+The third plain CPU admission peaked at **9.322 GiB** available commit,
+below the measured startup comparison's **9.5 GiB** requirement. It
+sent zero generation requests. A separate Windows sample showed zero
+resident models and **3.06 GiB** of reclaimable standby pages already
+included in available RAM. These readings narrow the resource issue for
+the under-6-GB article without adding a quality or speed score.
+[Bonsai admission](reports/2026-12-16-bonsai-plain-after-q4-inventory-admission.json) · [Windows counters](reports/2026-12-16-available-ram-standby-sample.json)
+
 **16 December · measure whether a compact Bonsai pack can actually start drafting.**
 On our patched Windows CPU runtime, the PTQ1_0 target and one-proposal
 MTP head initialized. Available commit crossed the 8 GiB guard before the

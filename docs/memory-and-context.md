@@ -1,5 +1,14 @@
 # RAM, VRAM, quantization and context
 
+**16 December 20:19 IST.** Windows counted **3,337 MiB** of available
+physical memory on the 64 GiB host. **3.06 GiB** was reclaimable standby
+cache and **0.20 GiB** was free or zeroed. Available commit was **6.09 GiB**
+and Ollama reported zero loaded models. The sampled inference process list
+was empty. Purging standby would change the composition of already
+available RAM. The larger jobs require separate physical RAM and commit
+checks.
+[Windows counter sample](../reports/2026-12-16-available-ram-standby-sample.json)
+
 **15 December · compare Qwen4's CPU cache precision.** At 128K, the native
 planner reports **3,263.09 MiB** for F16/F16, **1,763.09 MiB** for Q8/Q8,
 **1,443.09 MiB** for Q8/Q4 and **963.09 MiB** for Q4/Q4. Q8/Q4 preserves

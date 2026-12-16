@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-16",
+  "model": "Ternary-Bonsai-2.5-27B-PTQ1_0",
+  "arm": "matched plain CPU stream",
+  "evidence_scope": "prelaunch admission only",
+  "outcome": "capacity-or-priority-deferred",
+  "native_requests": 0,
+  "samples": 173,
+  "admission_window_seconds": 537.0271716117859,
+  "first_sample_utc": "2026-12-16T14:36:04.705938+00:00",
+  "last_sample_utc": "2026-12-16T14:45:01.733109+00:00",
+  "peak_available_ram_bytes": 6964609024,
+  "peak_available_commit_bytes": 10009669632,
+  "peak_available_ram_gib": 6.486297607421875,
+  "peak_available_commit_gib": 9.32223129272461,
+  "required_consecutive_samples": 3,
+  "max_consecutive_eligible": 0,
+  "entry_commit_gib": 9.5,
+  "runtime_stop_commit_gib": 8,
+  "native_scope_absent": true,
+  "observer_pid_absent": true,
+  "weighted_watcher_heartbeat_after_window": {
+    "utc": "2026-12-16T14:50:38.571133+00:00",
+    "pid": 118804
+  },
+  "archive_sha256": {
+    "result.json": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+    "samples.jsonl": "8c2cc04bdcbcb6132be9be39d4f0fb35dc45f5085d5052b0ea91b43b29ab91db",
+    "waiting.json": "9993ac5d44d2ce9a9fb2482fb71f18f91a7f96748a6ba8d11ecaba98d9cbd476",
+    "lease-plan.json": "b7b76f134366ad968ee06c54129558a25330bcd5166a1bb138e79eb4f8ba2050",
+    "run_plain_cooperative.py": "8ee91ff3d0cbc9ab095da4034b85361414ef73b94939382d71e5fd9b098ce08c"
+  }
+}

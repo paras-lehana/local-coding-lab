@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**16 December.** High/512 was the only one of 15 archived deployments
+whose cache rejected both NaN TTL and Boolean capacity. Its exact
+fractional expiry passed. Two earlier large-integer expiry cases still
+fail because the implementation casts the lifetime to float.
+[Cross-model checks](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 **16 December. Verify continuity across the changed-rule chat turn.**
 The new grading controls reject a dropped latest read even if a previous
 exact return survived. They also reject conflicting contents under the

@@ -6,6 +6,13 @@ returned one invented warning when the request contained no image. Q6_K
 and Q8_0 both returned the exact empty list on that control. All three
 replies were valid JSON and preserved null for the redacted build commit.
 
+The exact omitted-image prompt is queued with an added host media-absence
+sentence. One attempt deferred before review after claiming the compact
+slot. Its retry collected 174 samples with a **4.345 GiB** RAM peak against
+the **5.25 GiB** reserve. Both sent zero requests. The prompt change still
+needs a response before its effect can be scored.
+[Admission evidence](2026-12-16-qwen35-q4-media-cue-admission-pair.json)
+
 | Weight | Screenshot fields | No-image diagnostics | Image / omission wall time | Peak working set |
 |---|---:|---:|---:|---:|
 | Q4_K_M | 12/12 | **1 invented** | 19.21 s / 2.98 s | 0.933 GiB |

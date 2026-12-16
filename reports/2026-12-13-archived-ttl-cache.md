@@ -1,5 +1,10 @@
 # Archived TTL/LRU cache behavior
 
+**Constructor checks.** Across the same 15 perfect frozen deployments,
+14 accepted a NaN TTL and nine accepted Boolean capacity. Qwen4 Q4
+high/512 alone rejected both. All 15 retained correct fractional expiry.
+[Supplemental constructor results](2026-12-16-ttl-constructors-across-archive.md)
+
 **Larger live capacities.** All 15 perfect frozen deployments passed the nine
 behavior checks at capacities 32, 128 and 512. Their traced insert work grew
 with capacity even on equal-length insert sequences. The new table shows

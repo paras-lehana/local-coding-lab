@@ -1,5 +1,10 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**16 December.** The archived 34/34 cache implementation rejected Boolean
+and float capacity, and passed fractional expiry. A NaN TTL was accepted
+and preserved the stored value after the clock advanced.
+[Constructor comparisons](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 **15 December · compare the complete BF16 and Q8_0 projector head.**
 Native CPU RMS normalization and two matrix layers returned 0.31%–0.53%
 relative L2 error at the output on three authored inputs. Each retained

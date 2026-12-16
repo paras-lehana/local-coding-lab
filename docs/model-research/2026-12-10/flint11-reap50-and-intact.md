@@ -1,5 +1,10 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**16 December.** Two archived intact cache replies used identical Python.
+It rejected Boolean and float capacity and passed fractional expiry.
+A NaN TTL made the entry stay readable after the clock advanced.
+[Constructor comparisons](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 **14 December ? replay the TTL cache at three capacities.**
 Both intact IQ2 residency settings returned the same archived
 implementation. It passed all nine larger-cache checks. At capacity 512, 16

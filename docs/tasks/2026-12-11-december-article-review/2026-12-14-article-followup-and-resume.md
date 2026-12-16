@@ -1,5 +1,16 @@
 # December article follow-up and experiment cursor
 
+**16 December 20:31 IST. Test constructor edge cases and resume Bolt audio.**
+The isolated replay preserves 15 original frozen scores. Qwen4 Q4
+high/512 alone rejected both NaN and Boolean capacity. The two Q4
+media-cue admissions sent zero requests. Bonsai's plain-stream commit
+peaked below its entry threshold. Bolt E4B now observes for the same
+three audio requests with its original 7 GiB physical and 8 GiB commit
+entry floors. Weighted Qwen4 and its 16K saved-edit follow-up remain
+registered. Finish the cue, Bolt audio and larger editor benchmarks on
+their next eligible windows.
+[Constructor grades](../../../reports/2026-12-16-ttl-constructors-across-archive.md) · [Q4 admission](../../../reports/2026-12-16-qwen35-q4-media-cue-admission-pair.json) · [Bonsai admission](../../../reports/2026-12-16-bonsai-plain-after-q4-inventory-admission.json)
+
 **16 December 20:09 IST. Compare the two Q4 branches and start the Bonsai admission window.**
 Qwen3.5 Q4 matched Q6/Q8 on the screenshot and failed the omitted-image
 control. Qwen3 Q4 ran the exact Q8 inventory prompt with the same sampler

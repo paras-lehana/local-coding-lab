@@ -1,5 +1,10 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**16 December.** The exact source-only cache rejects Boolean and float
+capacity and honors fractional expiry. It accepts a NaN lifetime and
+still returns the stored value after the clock advances.
+[Constructor comparisons](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 **16 December. Match the next read-only editor request.** Dory's recorded
 384-token answer reached its cap after three correct items. Repeat with the
 shared 1,024-token allowance and fresh chat when the exact weight and profile

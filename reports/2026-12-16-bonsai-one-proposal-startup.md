@@ -49,3 +49,9 @@ It exited without a native request. The 9.5 GiB entry and 8 GiB stop
 remain the matched Bonsai limits. The smaller LFM3 QAD four-source scope
 then ran and closed in the same serial queue.
 [Second admission receipt](2026-12-16-bonsai-plain-after-qad-admission.json)
+
+The next plain-control window peaked at **9.322 GiB** available commit
+and **6.486 GiB** available RAM across 173 samples. It sent zero requests.
+Keep the plain, one-proposal, proposal-disabled and three-proposal
+comparison open under the same 9.5 GiB entry and 8 GiB stop.
+[Third admission receipt](2026-12-16-bonsai-plain-after-q4-inventory-admission.json)

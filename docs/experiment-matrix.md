@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the archived cache constructor checks.** The ledger has
+**2,697 snapshots across 2,135 configurations**. The 15 additions are
+isolated grades of earlier replies and preserve all 2,682 prior seals.
+Three new metric columns record Boolean capacity, float capacity and exact
+fractional expiry. The existing NaN column retains its previously verified
+selections. Unmeasured settings default to `not-tried`.
+[Current table pages](../reports/2026-12-16-experiment-tables-ttl-constructors-v1/index.md) · [Adoption receipt](../reports/2026-12-16-ttl-constructors-adoption.json)
+
 **16 December. Seal the Q4 visual and Q4 inventory controls.** The ledger
 has **2,682 snapshots across 2,135 configurations**. Two Qwen3.5 Q4
 vision cases and five Qwen3 Q4 inventory requests add seven native

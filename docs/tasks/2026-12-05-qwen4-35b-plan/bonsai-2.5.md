@@ -262,6 +262,18 @@ A single slot removes concurrency as a variable. Temperature affects sampling. N
 
 ## Reporting checklist and disposition
 
+**16 December CPU draft comparison.** The one-proposal head initialized
+before the available-commit stop. The third matched plain-control window
+peaked at 9.322 GiB of available commit across 173 samples, below its
+9.5 GiB entry requirement. Neither of these attempts reached generation.
+Keep native stream comparison, packing precision and all editor save
+checks open.
+[Startup and follow-up evidence](../../../reports/2026-12-16-bonsai-one-proposal-startup.md)
+
+The archived perfect frozen cache rejects Boolean and float capacities.
+It still accepts NaN and retains the value after a 1,000,000-tick change.
+[Matched constructor tests](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 | Area | Verified coverage and next missing evidence |
 |---|---|
 | Identity and provenance | **Done for PTQ1_0.** Publisher model and quant revision, file size and SHA256, pinned Prism CUDA release, reviewed template and the measured launch. Continue matching the same release identity across format variants. |
