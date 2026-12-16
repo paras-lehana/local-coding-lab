@@ -6,7 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
-| 2026-12-16 | December article decisions and model ranks | Eleven article reviews, 58 reply-observed checkpoints, 2,616 attempts and 2,070 settings. Qwen4 leads linked files and a verified edit. | [Current leaders and pending checks](2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+| 2026-12-16 | December article decisions and model ranks | Eleven article reviews, 58 reply-observed checkpoints, 2,619 attempts and 2,073 settings. Qwen4 leads linked files and a verified edit. | [Current leaders and pending checks](2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 | 2026-12-14 | Active benchmark and model rankings | All 58 checkpoints have native replies. The matrix records 2,401 sealed attempts across 1,901 configurations. Every expanded checklist still has open tests. | [Current articles and resume cursor](2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) · [Matrix](../experiment-matrix.md) |
 | 2026-12-14 | Weighted HotRod lookup modes | Direct, mapped prefetch and mapped demand passed parser and startup rehearsal. Live observer follows LFM3. | [Registered comparison](../../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md) |
 | 2026-12-14 | Windows same-shard expert reads | Reproduced a 2.16–2.34× penalty at depth 48 with a view of the same GGUF. All twelve native read Jobs matched the reference. | [Depth and view controls](../../reports/2026-12-14-hotrod-windows-expert-shard-overlap.md) |

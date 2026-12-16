@@ -1,5 +1,10 @@
 # Local Coding Lab
 
+**16 December. Complete the three-quant event coding comparison.** Q4 and Q8
+hit the output cap. Q6 finished and passed 1/12 isolated behavior groups.
+The ledger has 2,619 attempts, 2,073 configurations and 58 native-reply checkpoints.
+[Measured code comparison](reports/2026-12-16-qwen35-event-1536-three-quants.md)
+
 **16 December. Close LFM3's longer file replay.** The original 2,117 input
 tokens used the full 2,048-token output allowance without producing visible
 text. The ledger records 2,616 attempts and 2,070 configurations.

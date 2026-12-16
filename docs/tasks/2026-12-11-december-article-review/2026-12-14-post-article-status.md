@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December 13:32 IST. Grade one complete response across three quants.**
+Qwen3.5 Q6 finished with a single passing isolated behavior group. Q4 and Q8
+reached the cap. Coverage is 2,619 attempts and 2,073 configurations, with the
+same 58 native-reply checkpoints. The larger-model ranking stands.
+[Matched event results](../../../reports/2026-12-16-qwen35-event-1536-three-quants.md)
+
 **16 December 13:20 IST. Seal the longer LFM3 cap.** The six-source replay used
 2,048 output tokens and returned zero visible text. Ledger coverage is
 2,616 attempts, 2,070 configurations and 58 checkpoints with native replies.

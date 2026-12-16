@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 13:32 IST. Grade the matched Q6 event reply.** The later bounded
+admission produced full fenced source. The original bytes passed 1/12
+isolated checks. Q4 and Q8 terminated at the output cap. The three actual
+conditions enter the sealed ledger separately from the start deferrals.
+[Coding outcome and evidence](../reports/2026-12-16-qwen35-event-1536-three-quants.md)
+
 **16 December 13:20 IST. Close the LFM3 continuation and verify the next coding dispatch.**
 The original six-source rendering used 2,048 output tokens without visible
 text. The independent audit confirmed one length terminal and the matching

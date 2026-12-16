@@ -12026,3 +12026,9 @@ The LFM3 stream subsequently ended at the output limit in 224.73 seconds.
 An independent replay verified 2,048 used output tokens and zero visible
 answer characters. The weighted queue picked up the next Q4 coding case.
 [Verified LFM3 stop](../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
+After the weighted Q4 and Q8 streams hit their caps, the verified closed
+weighted-arm records allowed the independent Q6 test to take a serial
+slot. Q6 returned fenced Python and passed one of twelve isolated checks.
+The three new rows take the matrix to 2,619 attempts and 2,073 settings.
+[Measured coding comparison](../reports/2026-12-16-qwen35-event-1536-three-quants.md)

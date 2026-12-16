@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**16 December. Seal three Qwen3.5 0.8B event outcomes.** Q4 and Q8 hit the
+1,536-token cap. The Q6 reply ended at 1,458 and passed 1/12 isolated groups.
+The ledger has **2,619 attempts across 2,073 configurations**.
+[Coding and native evidence](../reports/2026-12-16-qwen35-event-1536-three-quants.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-event-1536-three-quants-v1/index.md)
+
 **16 December. Seal the LFM3 Q6 2,048-token file continuation.** The exact
 2,117-token input reached a verified length terminal without a visible
 reply. Its behavioral grade stays unset. The ledger has **2,616 attempts

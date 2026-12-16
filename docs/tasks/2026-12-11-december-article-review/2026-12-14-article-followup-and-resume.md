@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:32 IST. Complete all three compact event extensions.**
+The weighted Q4 and Q8 responses hit their output caps. Q6's later
+independently admitted scope delivered complete fenced source and passed
+1/12 behavior groups. Its native and restricted grader Jobs closed.
+The weighted observer retains the larger Qwen4 and LFM3 conditions.
+[Exact coding results](../../../reports/2026-12-16-qwen35-event-1536-three-quants.md)
+
 **16 December 13:20 IST. Close LFM3's 2,048-token replay and resume the weighted code cases.**
 LFM3 reached its output limit in 224.73 seconds with zero visible text.
 The full stream, usage and Windows Job verified. The weighted Q8 control

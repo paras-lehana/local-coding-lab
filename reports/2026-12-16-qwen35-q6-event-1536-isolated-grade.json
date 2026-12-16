@@ -1,0 +1,37 @@
+{
+  "native_report_sha256": "834018847fa599536ad2876db6a7de390cc3584410bc1c29eb74f503d08460f9",
+  "candidate_source_sha256": "e1ad57686d8c7a71fb0268e373d52c045da70ce6adde2075e29691512d4e811f",
+  "raw_source_only_delivery": false,
+  "packet_sha256": "2084081a609b4b886b7201d5912ea3ae419225e733fe42a58e51da8b1281007f",
+  "wasi_job_receipt_sha256": "cdcf23f8180c3827cf27f64779dffdf0b60b76fba8aaea6b83d697f8fda82ff8",
+  "wasi_job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "wasi_peak_job_bytes": 361693184,
+  "grade": {
+    "boundary": {
+      "directory_listing": "FileNotFoundError",
+      "file_creation": "FileNotFoundError",
+      "network_socket": "OSError"
+    },
+    "candidate_sha256": "e1ad57686d8c7a71fb0268e373d52c045da70ce6adde2075e29691512d4e811f",
+    "checker_sha256": "df631069544857aeba8e50c6c74f3248137df871b6458dd422ab19e045920cb6",
+    "console_write_observed": false,
+    "groups": {
+      "test_01_empty": "pass",
+      "test_02_one_active_event": "error",
+      "test_03_duplicate_version_is_idempotent": "error",
+      "test_04_permutations_and_seeded_batches": "error",
+      "test_05_conflicting_same_revision": "error",
+      "test_06_winner_moves_account": "error",
+      "test_07_winning_deletion": "error",
+      "test_08_later_active_version_restores_event": "error",
+      "test_09_signed_cancellation_keeps_active_account": "error",
+      "test_10_sorting_identity_and_omission": "error",
+      "test_11_validate_all_records_and_exact_field_types": "error",
+      "test_12_does_not_mutate_or_reuse_results": "error"
+    },
+    "passed": 1,
+    "schema": "event-reconciliation-wasi-grade-v1",
+    "status": "graded",
+    "total": 12
+  }
+}

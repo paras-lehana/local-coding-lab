@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q6_K",
+  "case": "event-reconciliation-v1",
+  "plan_sha256": "90e3d2766b57c4104466ceaab4f27a55b2b2511a001d527afab174972741a621",
+  "terminal_sha256": "5791d6307bc2ae54600d6bf250a6d6578ebf3d5b1b8bcda84e73874a7eff9181",
+  "baseline_sha256": "f3013f5f5511857815fd913f9ec0dc42f870b1f806b1f873d404dfdd6d744e39",
+  "launch": {
+    "sample_count": 3,
+    "samples_sha256": "8defbeb533724f0a7296a59b5f4655165d936084c5d9d45f82793bc1b585c1c9",
+    "ram_floor_gib": 4.25,
+    "commit_floor_gib": 4.75,
+    "highest_sampled_ram_gib": 5.746971130371094,
+    "highest_sampled_commit_gib": 7.283805847167969,
+    "longest_admission_streak": 3
+  },
+  "status": "native-scope-closed",
+  "native_requests": 1,
+  "behavior_grade": null,
+  "native_job_sha256": "582c75aefc88ac0a4cd9cd63bcd97cab5716561fb71402162b6a73be8ebf6e90",
+  "native_result_sha256": "c5c6d386ae13ad3a58b339464452a133d8938f32c24a1f63e89c04f52612a368",
+  "native_stop_reason": "param1-cpu-short-worker-finished",
+  "native_case_recorded": true,
+  "case_metrics": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "input_tokens": 352,
+    "usage": {
+      "completion_tokens": 1458,
+      "prompt_tokens": 352,
+      "total_tokens": 1810,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 352,
+      "prompt_ms": 2303.231,
+      "prompt_per_token_ms": 6.543269886363637,
+      "prompt_per_second": 152.82878703872947,
+      "predicted_n": 1458,
+      "predicted_ms": 70765.822,
+      "predicted_per_token_ms": 48.569541523678794,
+      "predicted_per_second": 20.58903519837585
+    },
+    "terminal_stream_verified": true,
+    "request_sha256": "cf6ecf4c9d5a90668a7b640182d33f76ca4f07024ed367fca868c4098154a17c",
+    "response_sha256": "f615195123f7d4689e18644f848da169d7c902ce0f31a8e31cabb2971ba30743",
+    "stream_sha256": "b8dec5ea0ddf80d63f713258f3ce7f7f8c114f9993504f90a1aa07cd440252e3",
+    "wire_timing": {
+      "wall_seconds": 73.12121730000945,
+      "finish_reason": "stop",
+      "first_event_seconds": 2.35434159997385,
+      "first_content_seconds": 2.35459569998784,
+      "error": null
+    }
+  },
+  "source_review": {
+    "terminal_stream_verified": true,
+    "raw_source_only_delivery": false,
+    "answer_sha256": "1b4d61a8c8170024eb97c1db253616ff604fee4180c7fb5d6b4836edf0ca2506",
+    "candidate_source_sha256": "e1ad57686d8c7a71fb0268e373d52c045da70ce6adde2075e29691512d4e811f",
+    "status": "awaiting-isolated-behavior-grade"
+  },
+  "grade_packet_sha256": "2084081a609b4b886b7201d5912ea3ae419225e733fe42a58e51da8b1281007f"
+}
