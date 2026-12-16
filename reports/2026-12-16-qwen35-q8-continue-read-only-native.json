@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q8_0",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "9210c640c8f5d400cd6bafe63c5da912a775b5230a8eef0c5931b8f57bfd6fd5",
+  "plan_sha256": "c106e3a027dcc45aa4a091cd151f23728be21ef3d890519c8134c45161cdda46",
+  "profile_sha256": "44ffc2da0359e9a74b3c17abf0f8b3688fa2a5a5ef7530a40dcd5952c7aba4d3",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request": true,
+  "exact_render_verified": true,
+  "visible_answer": "The active Python rule is `.github/instructions/v2/python.md`, which mandates preserving unknown local keys and nested defaults while returning an independent object. The superseded rule `.github/instructions/python-v1.md` was superseded by this v2 specification.\n\nThree bugs in `merge_config` are:\n1. **False/0 replacement**: The rule states overrides replace defaults including lists, False, None, 0, and empty containers. However, `result[key] = value` silently replaces a non-dictionary root argument, raising `TypeError` instead of raising `TypeError` for non-dictionary roots.\n2. **Unknown override keys**: The rule requires that \"Unspecified default keys and previously unknown override keys survive.\" The current code does not check if a key exists in `result` before updating it, allowing unknown keys to be silently overwritten.\n3. **Ownership of nested data**: The rule requires the result to share no mutable dict/list with either argument. The current code does not verify that the `overrides` dict is not a mutable copy of `result` before merging, allowing unintended side effects on the original.\n\nTests should check that `result` is a deep copy of `defaults` and `overrides`, that unknown keys survive, and that no shared mutable references exist between arguments.",
+  "matched_q6_request_sha256": "53fdfe79cfcf40c7955e99d261bc1d751fb1f263115a71dbe794cc8b8299f8a5",
+  "raw": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 266,
+      "prompt_tokens": 513,
+      "total_tokens": 779,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 513,
+      "prompt_ms": 3673.316,
+      "prompt_per_token_ms": 7.160460038986354,
+      "prompt_per_second": 139.655831406827,
+      "predicted_n": 266,
+      "predicted_ms": 13932.347,
+      "predicted_per_token_ms": 52.57489433962264,
+      "predicted_per_second": 19.02048520611782
+    },
+    "input_tokens": 513,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 17.658509799977764,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.7256163000129163,
+      "first_content_seconds": 3.7259937999770045,
+      "error": null
+    },
+    "request_sha256": "4f32108de8dad6c9bc3ff0218850bbac6a5bab3e1d3fe8aaac82c4d330d28705",
+    "response_sha256": "4b1bc9ced1dab0c43963e42850876212acd75db456d1e513d132715cad02cd9c",
+    "stream_sha256": "fdc116b3caaa7d28084ce9c55b41ff520aa4d3277351c2df3607145acaa0618b",
+    "native_sampling_settings_absent": true
+  },
+  "quality_review_pending": true
+}

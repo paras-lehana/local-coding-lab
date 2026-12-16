@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "native_report_sha256": "9197bc601f31c89d2f135df92085a9491484955caa39c89ae6c645bd1c4823af",
+  "controller_sha256": "5ecf17611af072df12326d709af867f3af8932b00693aacb57eea47511da9739",
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen35-0p8b-q4-continue-read-only",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--temp",
+    "0",
+    "--reasoning",
+    "off",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+  ],
+  "quality": {
+    "exact_facets": 0,
+    "total_facets": 6,
+    "visible_words_whitespace": 245,
+    "within_250_word_limit": true,
+    "facets": {
+      "rule_precedence": {
+        "pass": false,
+        "why": "Names the active rule twice and omits the superseded path."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "why": "Confuses scalar values with the root argument and misses the truthiness guard."
+      },
+      "unknown_keys": {
+        "pass": false,
+        "why": "Attributes the bug to the recursion rule and says an unknown key has a default value. The implementation skips it."
+      },
+      "nested_ownership": {
+        "pass": false,
+        "why": "Invents a list deadlock and misses the shared nested dictionary mutated through a shallow copy."
+      },
+      "value_and_mutation_checks": {
+        "pass": false,
+        "why": "Mentions isolation but supplies no exact falsy-value check or correct nested-dictionary test."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "why": "No inventory of the four attached sources."
+      }
+    }
+  }
+}

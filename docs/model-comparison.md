@@ -1,5 +1,11 @@
 # Current model comparison
 
+**16 December. Compare single-setting Qwen3.5 precision on project sources.**
+With the same exact request Q4 reached 0/6, Q6 got 2/6 and Q8 got
+1/6. All finished in under 18 seconds. LFM3 Q6 remains the better
+completed compact result on the matched four-file question.
+[Three native quants](../reports/2026-12-16-qwen35-four-attachment-precision.md)
+
 **16 December. Grade stock LFM3 Q4 and Q6 on the same four files.**
 With the same reasoning budget the 1.25 GiB Q6 answered 5/6 in
 456.64 s and Q4 answered 3/6 in 54.57 s. Q6 at 1.50 GiB produced a

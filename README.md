@@ -1,5 +1,10 @@
 # Local Coding Lab
 
+**16 December. Complete all three compact Qwen weight controls.**
+On the same four attachments Q4 scored 0/6, Q6 scored 2/6 and Q8
+scored 1/6. The ledger has 2,650 attempts across 2,104 configurations.
+[Matched precision results](reports/2026-12-16-qwen35-four-attachment-precision.md)
+
 **16 December. Match LFM3 precision at two resident limits.**
 Q6 gave the best compact four-file review at 5/6 in 456.64 s.
 Stock Q4 got 3/6 in 54.57 s. The larger Q6 resident profile

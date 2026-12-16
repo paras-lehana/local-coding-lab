@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal Qwen3.5 Q4, Q6 and Q8 on the same files.**
+All completed with a matched 513-token prompt. Scores were 0/6,
+2/6 and 1/6. The ledger has **2,650 attempts across 2,104
+configurations**.
+[Matched precision](../reports/2026-12-16-qwen35-four-attachment-precision.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q4-continue-read-only-v1/index.md)
+
 **16 December. Seal LFM3 precision and resident-limit controls.**
 Three distinct configurations record Q4 completion, Q6 completion
 at 1.25 GiB resident, and the Q6 RAM stop at 1.50 GiB. The ledger has

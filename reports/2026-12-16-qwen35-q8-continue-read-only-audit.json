@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-16",
+  "native_report_sha256": "e4f8e587d664f1034c6d896a7919d6553a923d12b37052e5e80eae4b742a1615",
+  "controller_sha256": "109add7b8128c9af479d1a5845a4fd379c827e801061bec86790012c7fe9e646",
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen3.5-0.8B-Q8_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen35-0p8b-q8-continue-read-only",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--temp",
+    "0",
+    "--reasoning",
+    "off",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}"
+  ],
+  "quality": {
+    "exact_facets": 1,
+    "total_facets": 6,
+    "visible_words_whitespace": 180,
+    "within_250_word_limit": true,
+    "facets": {
+      "rule_precedence": {
+        "pass": true,
+        "why": "Identifies both exact active and superseded rule paths."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "why": "Fails to identify the elif value guard and gives a contradictory TypeError explanation."
+      },
+      "unknown_keys": {
+        "pass": false,
+        "why": "Claims the implementation lacks a key-existence check. The branch explicitly checks membership and skips new keys."
+      },
+      "nested_ownership": {
+        "pass": false,
+        "why": "Blames an unchecked copy of overrides instead of the shallow copy of defaults and in-place nested update."
+      },
+      "value_and_mutation_checks": {
+        "pass": false,
+        "why": "Proposes no exact falsy-value assertion and discusses sharing between the input arguments instead of checking returned-object aliases."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "why": "No inventory of all four supplied sources."
+      }
+    }
+  }
+}

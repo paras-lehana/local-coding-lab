@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 16:02 IST. Close the Qwen3.5 attachment precision trio.**
+Matched Q4 and Q8 finished at 0/6 and 1/6. Q6 remains the strongest
+of the three at 2/6. The stricter Q6 LFM3 repeat dispatched zero
+requests at 5.588 GiB peak against a 6.5 GiB available-RAM threshold.
+The weighted Qwen4 and LFM3 profiles continue sampling for their
+thresholds.
+[Direct native comparison](../reports/2026-12-16-qwen35-four-attachment-precision.md)
+· [LFM3 headroom evidence](../reports/2026-12-16-lfm3-q6-ws15-guarded-headroom-admission.json)
+
 **16 December 15:51 IST. Compare LFM3 Q4, Q6 and QAD on the same packet.**
 Stock Q6 delivered 5/6 in 456.64 s at 1.25 GiB resident. At
 1.50 GiB its last running rate reached 6.53 tok/s before the

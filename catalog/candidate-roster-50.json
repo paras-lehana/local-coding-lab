@@ -1766,11 +1766,15 @@
         "event_reconciliation_extended_q4_q8": "The two weighted Q4 and Q8 streams sent the matched event request and reached the 1,536-token cap. Exact native terminals and usage have been checked. Neither outcome has a full-source behavior grade.",
         "native_screenshot_output_contract": "Matched Q6 and Q8 returned identical finals with schema and cue. The Q6 severity enum reached 12/12 fields and preserved the exact omitted-image result. A separate screenshot remains open.",
         "matched_editor_attachment_api_replay": "The Q6 native API received all four fixed Continue attachments and finished in 16.44 seconds, with 2/6 review items. Live editor and accepted save stay separate.",
+        "matched_editor_attachment_q4": "The Q4_K_M native API replay received the same 513-token render, finished in 15.92 seconds, and got 0/6 exact items.",
+        "matched_editor_attachment_q8": "The Q8_0 native API replay received the same 513-token render, finished in 17.66 seconds, and got 1/6 exact items. Q6 remains 2/6. None establishes a real editor save.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "matched_editor_attachment_q8": {"evidence_reference": "reports/2026-12-16-qwen35-q8-continue-read-only-audit.json", "evidence_sha256": "6119da9f9854d38cac45c26400283700ee5ff2c7c6d158c70b6b9fd17e428832"},
+        "matched_editor_attachment_q4": {"evidence_reference": "reports/2026-12-16-qwen35-q4-continue-read-only-audit.json", "evidence_sha256": "a590c697024d2c5e3a62d8fb653459d9b39671d7415b1d34835584eaec1904ba"},
         "native_screenshot_output_contract": {"evidence_reference": "reports/2026-12-16-qwen35-q6-4k-typed-severity-audit.json", "evidence_sha256": "8889d44d385453a28e80067b10248dbb1146ea14b5b548650c015665a5db471a"},
         "matched_editor_attachment_api_replay": {"evidence_reference": "reports/2026-12-16-qwen35-q6-continue-read-only-audit.json", "evidence_sha256": "2f6947282142694e1a506cdfe4580fca626334afaf0b2e576e9016efe912c9f2"},
         "event_reconciliation_extended_three_quants": {

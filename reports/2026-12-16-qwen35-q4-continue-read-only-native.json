@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q4_K_M",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "c1d152c76f98c974de19f617e3e99b5bd9cbe9395f195839812f0ddd04872d37",
+  "plan_sha256": "5f4daf10fe6fb880df0cb87122fc4f5ba52bcf4872ab851928449d448c38f33c",
+  "profile_sha256": "6b0663faaeea6417e59bfe5e8bdbe191a1ed0eea6dca564fcbf10c56afcdc060",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request": true,
+  "exact_render_verified": true,
+  "visible_answer": "The active Python rule is `.github/instructions/v2/python.md`, which mandates preserving unknown local keys and nested defaults while ensuring strict ownership of mutable containers. The active rule is `.github/instructions/v2/python.md`.\n\nThree bugs in `merge_config` are:\n1. **False/0 ownership**: The rule specifies that \"Unspecified default keys and previously unknown override keys survive,\" implying they should be preserved as-is. However, the rule also states \"Do not silently replace a non-dictionary root argument: raise TypeError.\" This creates a conflict where `False` or `0` might be treated as a non-dictionary root argument, triggering a TypeError, but the rule's intent to preserve them suggests they should be kept as values rather than being replaced entirely.\n2. **Unknown override keys**: The rule states \"Recurse only when BOTH values at a key are dictionaries.\" If an override key is unknown, the rule does not recurse, meaning the default value is used. This violates the rule's requirement to \"preserve unknown override keys.\"\n3. **Nested data ownership**: The rule states \"Neither argument may change. The result must share no mutable dict/list with either argument, even under nested lists.\" This creates a deadlock if a default value is a list and an override value is a list; the override would try to modify the list while the default is still in place, violating the \"no change\" rule.\n\nTests should check that unknown override keys are preserved as values, that lists are not replaced by default values, and that the result does not share mutable containers with either argument.",
+  "matched_q6_request_sha256": "53fdfe79cfcf40c7955e99d261bc1d751fb1f263115a71dbe794cc8b8299f8a5",
+  "raw": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 513,
+      "total_tokens": 840,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 513,
+      "prompt_ms": 3160.777,
+      "prompt_per_token_ms": 6.161358674463938,
+      "prompt_per_second": 162.30186438334624,
+      "predicted_n": 327,
+      "predicted_ms": 12693.866,
+      "predicted_per_token_ms": 38.93823926380368,
+      "predicted_per_second": 25.681695395240506
+    },
+    "input_tokens": 513,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 15.92359999998007,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.22874910000246,
+      "first_content_seconds": 3.229152000043541,
+      "error": null
+    },
+    "request_sha256": "638f262223193b5bd540932e2ed7ca9eeceb6b111dbeeb94f428ddda0172cfff",
+    "response_sha256": "86442c79f9480277ec7e4fc22f0680847324a504afeea33863fc6b0d7a25af1c",
+    "stream_sha256": "42e7a090f1c4af1b674b1d5ffa88c12e1c1ff75b700cfb711c6ca390b4cca804",
+    "native_sampling_settings_absent": true
+  },
+  "quality_review_pending": true
+}

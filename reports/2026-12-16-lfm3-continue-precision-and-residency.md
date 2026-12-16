@@ -48,6 +48,8 @@ event snapshot was unchanged. The 1.25 GiB run finished with
 **4.617 GiB** minimum available RAM. Peak private Job commit was
 about 0.205 GiB in both cases. The next 1.50 GiB admission requires
 6.5 GiB available RAM to cover the observed drop plus margin.
+The measured retry peaked at 5.588 GiB and sent no requests.
+[Retry admission](2026-12-16-lfm3-q6-ws15-guarded-headroom-admission.json)
 
 The original Q6 registration transcribed an incorrect SHA-256.
 Full file verification rejected it before launch. The measured

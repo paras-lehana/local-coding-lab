@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B Q6_K",
+  "scope": "Repeat the 1.5 GiB resident run with 6.5 GiB RAM admission",
+  "native_requests": 0,
+  "quality_grades": 0,
+  "disposition": "capacity-or-priority-deferred",
+  "sample_count": 136,
+  "peak_available_ram_gib": 5.587554931640625,
+  "peak_available_commit_gib": 7.7034912109375,
+  "elapsed_sample_seconds": 417.4082360267639,
+  "entry_floors": {
+    "load_min_ram_free_gib": 6.5,
+    "load_min_commit_available_gib": 5.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "admission_samples_sha256": "37143c31245aefebcbda0ddc333c88d6f56c376e666e99f4d4ad3f88a8a756e2",
+  "plan_sha256": "336852e38cd172897837881ba5af711517bda927ec77562945cdc01abd19ef32",
+  "terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "successor_model": "Qwen3.5-0.8B Q8_0",
+  "successor_plan_sha256": "c106e3a027dcc45aa4a091cd151f23728be21ef3d890519c8134c45161cdda46"
+}

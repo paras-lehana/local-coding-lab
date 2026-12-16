@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 16:02 IST. Close the compact Qwen quant comparison.**
+Q4/Q6/Q8 gave 0/6, 2/6 and 1/6 on the same four-source packet.
+LFM3's stricter residency retry ended before load and the guarded Q8
+and Q4 trials advanced. Continue with the weighted Qwen4 scheduler
+and dedicated changed-rule save when the host meets both admission
+requirements.
+[Matched three-quants report](../../../reports/2026-12-16-qwen35-four-attachment-precision.md)
+· [LFM3 RAM eligibility](../../../reports/2026-12-16-lfm3-q6-ws15-guarded-headroom-admission.json)
+
 **16 December 15:51 IST. Finish stock LFM3 precision and queue Q6 with more headroom.**
 Stock Q6 completed 5/6 at 1.25 GiB resident. At 1.50 GiB it replicated
 the same partial wording before a 3.25 GiB host-RAM stop. Stock Q4
