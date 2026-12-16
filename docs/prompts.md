@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 19:04 IST | Test a higher output cap, grade the original closed code separately and advance to the Q8 vision enum control | [Paired QAD results](../reports/2026-12-16-lfm3-qad-attachment-implementation.md) |
+
 | 2026-12-16 18:54 IST | Continue compact model tuning with the exact four-source implementation request and compare output headroom | [LFM3 QAD implementation](../reports/2026-12-16-lfm3-qad-attachment-implementation.md) ? [Bonsai resource samples](../reports/2026-12-16-bonsai-plain-after-qad-admission.json) |
 
 | 2026-12-16 18:40 IST | Complete the native QAD seed comparison, preserve exact sampler evidence and advance to the next model | [QAD scores and corrections](../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md) · [Qwen3 read-only response](../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json) |

@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-QAD-Q4_0",
+  "scope": "native API implementation",
+  "benchmark": "four-source-merge-implementation-v1",
+  "profile_argv": [
+    "E:\\llm\\runtimes\\b13016-noprefetch-cpu-qwen4-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\lfm3-1p7b-qad-q4_0-cd0c74c\\LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-merge-implementation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "reasoning_budget_tokens": 128,
+  "context_tokens": 4096,
+  "output_token_cap": 2048,
+  "request_deadline_seconds": 360,
+  "source_only_clarification": null,
+  "working_set_gib": 1.25,
+  "native_admission": {
+    "time": 1797427680.947311,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.62457275390625,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 7.817501068115234,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6595.0,
+    "gpu_c": 44.25,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "controller_sha256": "88c86bda6abde5f38de51ef55a641a739f23f05c23ede998017292ceb57598da",
+  "plan_sha256": "783405eecedc6407c97257e60175535e9cc4d3608551f1304782e428a3a0749a",
+  "verified_matched_text": true,
+  "native_result_sha256": "323b7257f4db529f6af9b75d804e08e3c6330049cb4bc697161ddb32fe07cd61",
+  "native_result": {
+    "status": "incomplete",
+    "answer": "```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\n\ndef merge_config(defaults, overrides):\n    \"\"\"Merge *overrides* into *defaults*.\n\n    Rules from docs/config-contract.md:\n        - Recurse only when BOTH values at a key are dictionaries.\n        - Otherwise the override replaces the default (including lists,\n          False, None, 0, empty containers).\n        - Unspecified default keys and previously unknown override keys survive.\n        - Neither argument may change. The result must share no mutable dict/list\n          with either argument, even under nested lists and across repeated calls.\n        - Raise TypeError if a non-dictionary root argument is passed as both\n          defaults and overrides for the same key (i.e., trying to merge dicts into\n          non-dict values).\n\n    Parameters:\n        defaults: dict \u2013 base configuration (may contain nested dicts).\n        overrides: dict \u2013 keys/overrides to apply.\n\n    Returns:\n        A new deeply independent dictionary that is a shallow copy of *defaults*\n        with the appropriate updates applied. Mutations on the returned object\n        must not affect either *defaults* or *overrides*.\n\n    Raises:\n        TypeError: if for any key present in both arguments, the corresponding\n                    values are both dicts and we attempt to merge them (i.e.,\n                    we should recurse only when BOTH are dicts; but also raise\n                    if one is a dict and the other is not? Let's read contract:\n                    \"Recurse only when BOTH values at a key are dictionaries. Otherwise\n                    the override replaces the default, including lists, False, None,\n                    0, and empty containers.\" So we should recurse only if both are dicts.\n                    If one is dict and other not, then override replaces (i.e., assign).\n                    However, there's also \"Do not silently replace a non-dictionary root\n                    argument: raise TypeError.\" That suggests that if we try to merge two\n                    values where at least one is not a dict? Actually the phrase: \"Do not\n                    silently replace a non-dictionary root argument: raise TypeError.\"\n                    Means if both arguments are dicts, but maybe they want to ensure we don't\n                    modify original dicts. But raising TypeError for non-dict root? Let's parse.\n\n    Implementation notes:\n        - Return a new dict (deep copy of defaults) and update with overrides.\n        - For each key in overrides:\n            * If key not in result: add it (preserve unknown keys).\n            * Else if both result[key] and value are dicts: recursively merge them.\n            * Else: replace result[key] with value (override wins). But also need to ensure we don't\n              mutate the original dict or list. So we should create a new dict for the merged\n              nested dict, not modify existing.\n\n    Also add assertions for both value correctness and mutation isolation.\n\n    \"\"\"\n    # We'll implement using copy.deepcopy? But that would share mutable objects.\n    # Need to ensure no shared references: For each key, if we need to update a nested dict,\n    # we should create a new dict (shallow copy of the existing one?) Actually we want deep\n    # independent. So for merging two dicts, we can do result[key] = {**result[key], **value}\n    # but that creates new dict objects; fine.\n\n    import copy\n\n    if not isinstance(defaults, dict):\n        raise TypeError(\"defaults must be a dictionary\")\n    if not isinstance(overrides, dict):\n        raise TypeError(\"overrides must be a dictionary\")\n\n    result = copy.deepcopy(defaults)  # shallow? deep to avoid sharing nested mutable objects?\n    # But we need to preserve unknown keys and nested defaults. Using deepcopy ensures no shared\n    # references. However, deepcopy of default dict may cause issues if it contains circular refs,\n    # but fine for this fixture.\n\n    for key, value in overrides.items():\n        if key not in result:\n            # add new key with value (value could be any type)\n            result[key] = copy.deepcopy(value)  # ensure independent? If value is a dict, we want to avoid sharing.\n        else:\n            existing = result[key]\n            if isinstance(existing, dict) and isinstance(value, dict):\n                # recurse: merge nested dicts\n                result[key] = merge_config(existing, value)  # but careful about infinite recursion?\n                # However, this will call the same function with smaller defaults? Might cause issues.\n                # Better to create a new dict merging them manually:\n                merged = {**existing, **value}  # This creates new dict; but if both have nested dicts,\n                # we need to recursively merge those too. So better to use recursion properly.\n            elif value:  # override wins for non-dict values (including lists etc.)\n                result[key] = copy.deepcopy(value)\n            else:\n                # value is falsy (0, False, None, empty list, etc.) -> replace with default? Actually rule says\n                # \"Otherwise the override replaces the default, including lists, False, None, 0,\n                # and empty containers.\" So if value is truthy but not dict, we assign. If value is falsy?\n                # The phrase: \"Otherwise the override replaces the default\" suggests that for any case where\n                # both are not dicts (or at least one is not a dict), we replace with overrides.\n                # But need to consider if value is 0 or empty list, they might want to treat as falsy and thus keep default?\n                # Let's read contract: \"Recurse only when BOTH values at a key are dictionaries. Otherwise the\n                # override replaces the default, including lists, False, None, 0, and empty containers.\"\n                # So if either is not a dict, we replace with overrides (i.e., value). That includes cases where\n                # value is 0 or empty list: they still get replaced? The phrase \"including ... 0\" suggests that even if the override value is 0,\n                # it should be applied. So basically only when both are dicts we recurse; otherwise, just assign overrides.\n                result[key] = copy.deepcopy(value)\n\n    return result\n```\n\nBut this code has many issues: recursion inside loop leads to infinite loops for nested dicts? Also deepcopy of value may cause sharing if value is a dict and we later modify it. Need to ensure no shared mutable objects.\n\nLet's design properly:\n\nGoal: Return a new deeply independent object (i.e., each leaf value should be a copy). For merging, we need to create new nested dicts when both defaults and overrides have dict values at same key. Otherwise assign the override value directly (but also ensure it's a deep copy? The contract says \"Neither argument may change. The result must share no mutable dict/list with either argument\". So if we just assign `result[key] = value`, that would make result share reference to the same list/dict as overrides, violating independence. So we need to create copies of values for all assignments.\n\nThus algorithm:\n\n- Input: defaults (dict), overrides (dict).\n- Create a new dict `result` that is a shallow copy? But we also need deep copy of nested dicts. We can do:\n    - For each key in result, if both default and override are dicts -> recursively merge them.\n    - Else -> set result[key] = copy.deepcopy(overrides.get(key, defaults.get(key)))? Actually we need to handle unknown keys: \"Unspecified default keys and previously unknown override keys survive.\" Means that if a key is in overrides but not in defaults, it should be added. If a key is in defaults but not in overrides, keep default.\n\nThus for each key:\n    - If key not in result (i.e., not in defaults): add it with value from overrides? But we need to decide: if overrides has that key, then include; else maybe nothing.\n    - Else (key exists in defaults):\n        - Let existing = result[key] (default).\n        - Let override_val = overrides.get(key) (if any). If override_val is None -> keep default.\n        - Now apply merge rule:\n            - If isinstance(existing, dict) and isinstance(override_val, dict): recursively merge them: new_dict = {**existing, **override_val}? But we need to preserve unknown keys in both. The contract says \"Preserve unknown local keys and nested defaults.\" So merging should incorporate all keys from both dicts.\n            - Else: result[key] = copy.deepcopy(override_val) (since override wins). However, if override_val is None or missing? Actually we only have overrides.get(key), which may be None. But default might be something else.\n\nBut also need to handle case where existing is dict but override_val is not a dict: then override replaces",
+    "finish_reason": "length",
+    "error": "output_limit_or_empty_or_nonfinal_answer",
+    "usage": {
+      "completion_tokens": 2048,
+      "prompt_tokens": 499,
+      "total_tokens": 2547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 11010.747,
+      "prompt_per_token_ms": 22.065625250501,
+      "prompt_per_second": 45.31935934955185,
+      "predicted_n": 2048,
+      "predicted_ms": 191528.254,
+      "predicted_per_token_ms": 93.56534147532975,
+      "predicted_per_second": 10.687718168203006
+    },
+    "input_tokens": 499,
+    "terminal_stream_verified": false,
+    "case_deadline_seconds": 360,
+    "wire_timing": {
+      "wall_seconds": 202.60971490002703,
+      "finish_reason": "length",
+      "first_event_seconds": 11.080411699949764,
+      "first_content_seconds": 21.680022899992764,
+      "error": null
+    },
+    "request_sha256": "8dd01b3566663d7401f9979f7853d5fdca227a13c8d0b1b2f785b43bfc72ee14",
+    "response_sha256": "9d58e963aa16fe8d1a0416e4edbe1436671e6e591cbedcda1c0f474ed818d94d",
+    "stream_sha256": "f4e6abbdc3e40299acb80b53373cca5a1130aa90f4f03aea9e7509acfc043ac0"
+  },
+  "native_job_receipt_sha256": "9071bbc49d19e0a2612f6a0d257400fc9e3491f48e8cd1c83d4a9cf847fb2016",
+  "events_sha256": "8e1545ea07f62b629af68a9c6796180c5873701fe1fbc4774528cf4e66a54b69",
+  "behavior_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+  "qwen_reference_payload_sha256": "359467826e06c1a740d84f85f0184fdb5fd530c08999559f902f7eb326164e90",
+  "q6_control": {
+    "request_sha256": "4ad39447d3489885324d4a3736eafa1d10af3830b8033759538c2157c1d8fab0",
+    "changed_request_fields": [
+      "model",
+      "max_tokens"
+    ],
+    "same_native_prompt": true,
+    "same_token_vector": true
+  },
+  "restoration_sha256": "76ebffa1638879bc697c1b24f6d3107a76854335e9f727e2c339c9d4fd1cce2f",
+  "request_sampling": {
+    "seed": 73,
+    "temperature": 0,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0
+  },
+  "native_reasoning_termination": {
+    "process_log_sha256": "dff60262a3ed35fc253f3fe05b0e60f8f3a804877352fd2c638e2ec05c824864",
+    "budget_128_activated": true,
+    "forced_sequence_complete": true
+  },
+  "native_memory_gib": {
+    "ram_free_gib": {
+      "min": 3.6731224060058594,
+      "max": 5.64263916015625
+    },
+    "commit_available_gib": {
+      "min": 6.604549407958984,
+      "max": 7.837200164794922
+    },
+    "process_working_set_gib": {
+      "min": 0.001922607421875,
+      "max": 1.1333045959472656
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.20452499389648438
+    }
+  },
+  "server_stop_reason": "param1-cpu-short-worker-finished",
+  "partial_stream": {
+    "sha256": "f4e6abbdc3e40299acb80b53373cca5a1130aa90f4f03aea9e7509acfc043ac0",
+    "visible_characters": 8859,
+    "visible_fragments": 1919,
+    "reasoning_fragments": 128,
+    "matches_full_1024_visible_prefix": false,
+    "first_visible_seconds": 21.680022899992764,
+    "last_stream_event_seconds": 202.60916969995014,
+    "terminal_finish_reasons": [
+      "length"
+    ],
+    "visible_sha256": "e97d7d148d93419b0d9407498b9470beb4e452bf6a381d7bc7ac71facc568abd"
+  },
+  "available_ram_min_gib": 3.6731224060058594,
+  "qad_output_pair": {
+    "request_sha256": "9205db9d8a1c9235b246c94a6fea2951e8845978c3355d31e2b7432ede8fd99d",
+    "only_request_delta": "max_tokens",
+    "matched_visible_prefix_characters": 4201,
+    "first_cap_visible_characters": 4201,
+    "retry_visible_characters": 8859,
+    "first_visible_seconds": 21.680022899992764,
+    "last_stream_event_seconds": 202.60916969995014,
+    "same_token_vector": true
+  },
+  "disposition": {
+    "status": "incomplete",
+    "finish_reason": "length",
+    "behavior_groups_passed": null
+  }
+}

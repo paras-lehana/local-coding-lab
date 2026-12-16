@@ -1,0 +1,54 @@
+{
+  "scope": "diagnostic of the unchanged closed fenced block only",
+  "whole_reply_complete": false,
+  "whole_reply_grade": null,
+  "native_report_sha256": "f696d3bf80ebf7c8b8b5aa64db765dfc100ae9cf83263feb7746436197075f78",
+  "input_stream_sha256": "f4e6abbdc3e40299acb80b53373cca5a1130aa90f4f03aea9e7509acfc043ac0",
+  "format_check": {
+    "answer_sha256": "e97d7d148d93419b0d9407498b9470beb4e452bf6a381d7bc7ac71facc568abd",
+    "fenced_blocks": 1,
+    "raw_source_only": false,
+    "status": "parsed",
+    "signature_matches": true,
+    "source_sha256": "8a5072600261b218d0fd53b6aa75534e8371379100cfd951cebb6cf6ed6779d9"
+  },
+  "check_fixture_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+  "grades": {
+    "authored": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": true,
+        "dictionary_scalar_conflicts": true,
+        "false_and_empty_values": true,
+        "invalid_roots": true,
+        "nested_defaults_and_unknown_keys": true,
+        "repeated_calls": true
+      }
+    },
+    "original_buggy": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": false,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      }
+    },
+    "closed_block": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": true,
+        "dictionary_scalar_conflicts": true,
+        "false_and_empty_values": true,
+        "invalid_roots": true,
+        "nested_defaults_and_unknown_keys": true,
+        "repeated_calls": true
+      }
+    }
+  },
+  "draft_groups_passed": 6,
+  "draft_groups_total": 6,
+  "sandbox_receipt_sha256": "03b51f97314df2040726a602649227c5fecfed4c1be2f5e3d9a28263cbd0e810"
+}

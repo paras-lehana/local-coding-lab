@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**16 December 19:04 IST. Finish the QAD output-control pair and advance to Q8 vision.**
+The broad QAD observer expired with zero requests because its 1,800-second
+Job no longer fit the weighted window. The 480-second Job preserved the
+packet, memory floors and higher priority. It generated 2,048 tokens in
+202.61 seconds and still hit its cap. The original fenced block passed
+all six isolated groups. Qwen3.5 Q8 now observes the admission floors for
+the same screenshot enum that passed on Q6.
+[Output pair and separate draft grade](../../../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
+? [Exact old and new admission](../../../reports/2026-12-16-lfm3-qad-output2048-serial-admission.json)
+
 **16 December 18:54 IST. Follow the Bonsai deferral with the four-source QAD comparator.**
 Bonsai's 151 samples reached 9.410 GiB available commit against a
 9.5 GiB entry requirement. The observer exited before native dispatch.

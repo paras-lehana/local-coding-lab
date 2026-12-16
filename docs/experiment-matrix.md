@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the longer QAD implementation attempt.** The ledger
+has **2,669 snapshots across 2,123 configurations**. The full stream hit
+its 2,048-token cap. The only closed block passed 6/6 in a separate draft
+diagnostic and contributes no final behavior grade. The ledger preserves
+all 2,668 previous attempt seals.
+[Canonical adoption](../reports/2026-12-16-lfm3-qad-attachment-implementation-output2048-adoption.json)
+? [Current tables](../reports/2026-12-16-experiment-tables-lfm3-qad-attachment-implementation-output2048-v1/index.md)
+
 **16 December. Seal the QAD four-source implementation limit.** The ledger
 has **2,668 snapshots across 2,122 configurations**. The new attempt
 matched the stock Q6 native input and exhausted the 1,024-token limit.

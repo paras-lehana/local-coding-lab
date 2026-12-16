@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 19:04 IST. Verify the QAD draft and turn to Qwen3.5 Q8 vision.**
+The same QAD request with 2,048 output tokens repeated all 4,201 visible
+characters from the shorter run. It had time to close its Python block,
+then continued writing until the new cap at 202.61 seconds. The sole
+unchanged block passed 6/6 isolated behavior groups. The complete reply
+remains ungraded. Qwen3.5 Q8's matched screenshot and omission pair with
+the lowercase severity enum is registered in the existing priority queue.
+[QAD paired result and draft grade](../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
+
 **16 December 18:54 IST. Seal the QAD implementation cap and track the exact retry.**
 The CPU QAD 4K arm used the same 499 native input tokens as stock Q6.
 Its first visible code arrived at 21.53 seconds. It ran through the

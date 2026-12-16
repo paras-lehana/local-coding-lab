@@ -627,3 +627,9 @@ separate from QAD's three completed inventory samples and from the
 four-attachment question where it scored 4/6.
 [Implementation report](../../../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
 ? [Three-seed inventory scores](../../../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)
+
+The 2,048-token repeat delivered one closed function that passed all six
+isolated behavior groups. The full reply continued with extra prose and
+reached the second cap at 202.61 seconds, so it still has no final grade.
+Dedicated output framing is a candidate for a separate test.
+[Exact draft grade](../../../reports/2026-12-16-lfm3-qad-capped-attachment-draft-wasi.json)
