@@ -1818,6 +1818,14 @@ TTL/LRU request as the one-proposal baseline, with drafting off.
 Keep the larger Bonsai output-allowance experiment separate.
 [Inkling reasoning-budget proof](../../../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512.md)
 
+**17 December 01:30 IST.** Bonsai plain entered the owned CPU slot
+after the Qwen4 profile stayed below 10 GiB of available physical
+RAM in the dispatch samples. The server received the same 164
+rendered tokens as the one-proposal run. The full request payload,
+1,200-second deadline and 512-token allowance match. The commands
+differ only in the speculative settings. The evaluator waits for
+terminal evidence and closed Job ownership.
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**17 December 01:30 IST. Start the matched Bonsai plain coding request.**
+The controller chose Bonsai after Qwen4's 10 GiB physical RAM floor
+stayed above the sampled headroom. Verified identical request and
+164 rendered tokens against the one-proposal run.
+[Current test order](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **17 December 01:28 IST. Grade compact Inkling's larger reasoning budget.**
 Changing only the 4K reasoning budget from 128 to 512 changed the
 answer and increased wall time from 125.02 to 331.66 s. Both SQL
