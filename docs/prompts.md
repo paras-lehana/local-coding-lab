@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 17:32 IST | Continue the full checklist across available residency settings and advance to the next eligible model | [Matched LFM3 Q6 implementation](../reports/2026-12-16-qwen35-attachment-implementation.md) · [Current comparison and remaining cases](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+
 | 2026-12-16 17:22 IST | Continue the active benchmark plan, preserve weighted priority and run the next safe comparisons without waiting for approval | [Before-state and source-order results](../reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json) · [Native collector registration](../reports/2026-12-16-qwen4-native-sync-planner-registration.json) |
 
 | 2026-12-16 16:53 IST | Continue evaluating all model settings, keep applications open and advance the next benchmark without approval | [Attachment implementation checklist evidence](../reports/2026-12-16-attachment-implementation-checklist-evidence.json) |

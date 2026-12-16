@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the stock Qwen3 Q8 sync-planner opening.** The
+393-token native request produced two tool calls and the collector
+executed neither. No source or behavior grade was assigned. The ledger
+has **2,661 attempts across 2,115 configurations**, preserving the
+2,660 earlier seals.
+[Canonical adoption](../reports/2026-12-16-qwen3-q8-native-sync-opening-adoption.json)
+· [Configuration tables](../reports/2026-12-16-experiment-tables-qwen3-q8-native-sync-opening-v1/index.md)
+
 **16 December. Measure LFM3 Q6 implementation at two resident limits.**
 The same 499-token render at 1.25 and 1.50 GiB produced matching partial
 code. Both stopped on available RAM and neither received a behavior grade.

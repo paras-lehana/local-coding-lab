@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.13.14 - 2026-12-16 (campaign in progress)
+
+- Add a read-only opening option to the two-phase sync planner benchmark.
+  The remaining requests use the full tool catalog. An unoffered opening
+  write is rejected before a synthetic file is edited.
+- Record the original Qwen3 Q8 tool response and test the optional opening
+  scope over loopback. The standard Qwen4 run keeps the full tool catalog.
+
 ## 0.13.13 - 2026-12-16 (campaign in progress)
 
 - The sync planner collector can stop its active phase worker when the

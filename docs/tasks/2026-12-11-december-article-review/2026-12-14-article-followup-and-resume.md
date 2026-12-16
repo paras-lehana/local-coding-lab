@@ -1,5 +1,20 @@
 # December article follow-up and experiment cursor
 
+**16 December 17:44 IST. Isolate the unsafe opening tool selection.**
+Stock Qwen3 Q8 at CPU16K proposed a read and a write to `CLAUDE.md` in
+one response. Neither call ran and the weighted observer resumed.
+With the same fixture, request allowances and model settings, the next
+arm exposes only `read_file` in the first request and restores both tools
+on subsequent requests. It waits for 5.25 GiB available RAM and 3.5 GiB
+available commit. Qwen4 retains the standard full-tool benchmark.
+[Native opening and alternate collector](../../../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-native-qwen3-opening)
+
+A fresh Windows counter sample showed 5.064 GiB available physical RAM,
+including 3.522 GiB on standby lists, and 5.068 GiB available commit.
+The process inventory found no `llama-server`, Strata, Ollama or WSL
+worker in that sample. Windows already counts standby pages as available,
+so purging them would leave the available RAM and commit constraints in place.
+
 **16 December 17:32 IST. Preserve the weighted order and advance the compact queue.**
 The same four-file LFM3 Q6 coding request ran at 1.25 and 1.50 GiB.
 Both replies stopped on the 3.25 GiB host-RAM guard before a complete

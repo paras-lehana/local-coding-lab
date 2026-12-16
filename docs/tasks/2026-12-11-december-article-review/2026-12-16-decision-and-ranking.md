@@ -7,7 +7,7 @@
 | Work | Evidence in hand | Remaining decision or test |
 |---|---|---|
 | Article intake | All eleven supplied entries have a summary, a local assessment and a test decision in the [article index](../../../articles.md#december-article-by-article-review). The two 35B spellings refer to the same open release. | Keep corrections tied to their original claims and identify the actual artifact when a new title appears. |
-| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,650 attempts and 2,104 configurations. | Finish the source, code, save and model-specific capability rows. A load, render or capacity stop earns no quality grade. [Configuration matrix](../../experiment-matrix.md) |
+| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,661 attempts and 2,115 configurations. | Finish the source, code, save and model-specific capability rows. A load, render or capacity stop earns no quality grade. [Configuration matrix](../../experiment-matrix.md) |
 | Visual diagnostics | Bolt E4B decoded the image before a RAM stop. Qwen3.5 Q6 and Q8 copied 10/12 fields inside fenced arrays and omitted the requested top-level object. Their no-image controls invented diagnostics. | With schema and cue, Q6 and Q8 returned identical finals, passed omission and scored 10/12 fields. Q6 with the severity enum reached 12/12. [Exact enum control](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md) Bolt audio deferred at 6.838 GiB peak available against a 7 GiB entry floor. [Audio admission](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json) [Bolt image decode](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md) · [Matched Qwen controls](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) |
 | Qwen4 editor | Real source reads, exact citations and an initial saved edit have local evidence. The held-out Canvas workspace and both revision grades are prepared. | Verify the changed rule in a fresh read, the second saved patch and the current behavior in the browser. Repeat in Copilot and compare Flash-Next with the same fixture and request budget. |
 | Context and KV | Four CPU cache formats completed at 4,129 and 18,421 actual tokens. Q4/Q4 preserved the Q8/Q8 long-fixture grades at 108 versus 204 MiB. Q8/Q4 reached 6/6 edited citations on the original wording and 2/6 with the explicit label instruction. | Retain the original wording for the larger-model control and verify citations after an actual file edit. [All long results](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md) · [Matched wording change](../../../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md) |
@@ -29,6 +29,15 @@
 | Fast file scan and short reply | **Bolt E4B Q4** answered 7/9 facts and 6/8 citations in 98.66 s. **LFM3 Q4** returned the warm exact greeting in 0.406 s. | Bolt missed inventory and absence cases. LFM3's bigger output budgets still failed to produce a usable file answer in the Q6 replays. |
 
 [Full metric table and evidence links](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task) · [Continuing status](2026-12-14-post-article-status.md)
+
+The four-attachment implementation shows why read-only scores need a
+separate saved-code check. Qwen3.5 0.8B Q4, Q6 and Q8 all passed 0/6
+behavior groups. Putting the instruction root first reproduced the buggy
+file exactly on Q4. LFM3 stock Q6's 1.50 GiB resident arm delivered the same
+partial opening as 1.25 GiB about 4.31 times sooner. Both LFM3 replies
+stopped on available RAM before a complete answer. This evidence leaves
+the current ranking in place.
+[Matched four-file implementation](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
 ## What changes on the RTX 3080
 

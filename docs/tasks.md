@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 17:44 IST. Verify the stock native sync-planner opening.**
+Qwen3 Q8 proposed a read and a write to the rule file in the first turn.
+The collector rejected both and the owned CPU Job closed cleanly.
+A loopback test confirmed the read-only opening and catalog restoration.
+The matched native read-only arm has a separate queue reservation.
+[Native and protocol evidence](../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-native-qwen3-opening)
+
 **16 December 17:32 IST. Close the paired LFM3 Q6 residency runs.**
 Both emitted partial code and stopped below 3.25 GiB available RAM. The
 1.50 GiB profile generated the same 1,656-character prefix in 70.47 s

@@ -71,3 +71,23 @@ command. It requires the prior weighted startup receipt and retains the
 time from a 1,800-second owned server reservation with time reserved for
 shutdown. The collection still needs a native launch and a real editor run.
 [Exact native registration](2026-12-16-qwen4-native-sync-planner-registration.json)
+
+## December 16 native Qwen3 opening
+
+Qwen3 0.6B Q8 started the stock 16K CPU workflow with 5.651 GiB available
+RAM and 5.297 GiB available commit. Its first request used 393 input and
+71 output tokens. It requested both a read of `CLAUDE.md` and a save to
+that same file. The collector rejected the two-call turn before either
+tool ran. The native Job exited cleanly and the weighted queue resumed.
+The second phase and both behavior grades remain open.
+[Exact native receipt](2026-12-16-qwen3-q8-native-sync-16k-stock.json)
+
+The separate `--read-only-opening` setting exposes `read_file` on phase
+one's first request. The remaining requests use both tools. The loopback
+tests verified that the catalog restores and that an unoffered save is
+rejected. All 31 protocol and fixture tests passed. The standard Qwen4
+registration was renewed against collector SHA-256
+`53fdf05ddf48369dd3264f75690538b710695a76e4dad4060ef10ecbe34e3683`
+with the original full catalog, command and admission thresholds. The
+renewed native plan hash is
+`866418c668236afd3da173085fc546534c90efcfadf8abd8417a2af8b0b3b986`.

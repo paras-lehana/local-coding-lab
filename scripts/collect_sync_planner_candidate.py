@@ -150,7 +150,9 @@ def phase_worker(run: Path, phase: int) -> int:
     history_sha = None
     for index in range(MAX_TURNS):
         prefix = output / f"turn-{index:02d}"
-        payload = settings["request_settings"] | {"messages": messages, "tools": TOOLS}
+        opening_read = phase == 1 and index == 0 and settings.get("read_only_opening", False)
+        tools = TOOLS[:1] if opening_read else TOOLS
+        payload = settings["request_settings"] | {"messages": messages, "tools": tools}
         request = prefix.with_suffix(".request.json")
         raw = encoded(payload)
         request_sha = write(request, raw)
@@ -196,6 +198,9 @@ def phase_worker(run: Path, phase: int) -> int:
             last = "ambiguous-tool-call"
             break
         call = calls[0]
+        if opening_read and call["function"]["name"] != "read_file":
+            last = "unoffered-opening-tool"
+            break
         identifier = call["id"]
         seen_ids.add(identifier)
         messages.append(message | {"tool_calls": calls})
@@ -245,7 +250,7 @@ def wait_for_phase(process: subprocess.Popen, end: float, stop: Event | None) ->
     return None
 
 
-def run(args: argparse.Namespace, *, stop: Event | None = None) -> int:
+def run(args: argparse.Namespace, *, stop: Event | None = None, read_only_opening: bool = False) -> int:
     """Require one actual slot, stage fresh inputs, and supervise both phases."""
     endpoint = validate_endpoint(args.endpoint)
     total_deadline = args.total_deadline
@@ -284,6 +289,8 @@ def run(args: argparse.Namespace, *, stop: Event | None = None) -> int:
                 "request_settings": settings}
     if total_deadline is not None:
         manifest["total_deadline_seconds"] = total_deadline
+    if read_only_opening:
+        manifest["read_only_opening"] = True
     write(output / "manifest.json", encoded(manifest))
     phases = []
     executable = str(guard_python()) if sys.platform == "win32" else sys.executable
@@ -341,7 +348,10 @@ def main() -> int:
     parser.add_argument("--total-deadline", type=float,
                         help="Optional wall-time budget in seconds across readiness and both phases")
     parser.add_argument("--extended", action="store_true")
-    return run(parser.parse_args())
+    parser.add_argument("--read-only-opening", action="store_true",
+                        help="Expose only the read tool on the first request of phase one")
+    args = parser.parse_args()
+    return run(args, read_only_opening=args.read_only_opening)
 
 
 if __name__ == "__main__":

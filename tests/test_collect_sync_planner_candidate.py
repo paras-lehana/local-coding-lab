@@ -114,7 +114,8 @@ class SyncPlannerCollectorTests(unittest.TestCase):
     """Verify candidate boundaries and exact evidence for both phases."""
 
     def run_cli(self, output: Path, endpoint: str, *,
-                deadline: float = 8, total_deadline: float | None = None) -> subprocess.CompletedProcess:
+                deadline: float = 8, total_deadline: float | None = None,
+                read_only_opening: bool = False) -> subprocess.CompletedProcess:
         """Run the supervised collection through its normal command."""
         command = [sys.executable, "-B", "-m", collect.MODULE,
                    "--endpoint", endpoint, "--model", "sync-test",
@@ -122,7 +123,29 @@ class SyncPlannerCollectorTests(unittest.TestCase):
                    "--effort", "high", "--reasoning-budget", "512"]
         if total_deadline is not None:
             command += ["--total-deadline", str(total_deadline)]
+        if read_only_opening:
+            command.append("--read-only-opening")
         return subprocess.run(command, timeout=25, capture_output=True, check=False)
+
+    def test_read_only_opening_restores_full_catalog_on_second_request(self) -> None:
+        actions = [call("read_file", path="CLAUDE.md", start_line=1), "first reply", "second reply"]
+        with TemporaryDirectory() as folder, loopback(actions) as (endpoint, sent):
+            output = Path(folder) / "attempt"
+            result = self.run_cli(output, endpoint, read_only_opening=True)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            offered = [[item["function"]["name"] for item in json.loads(raw)["tools"]] for raw in sent]
+            self.assertEqual(offered, [["read_file"], ["read_file", "save_file"], ["read_file", "save_file"]])
+
+    def test_read_only_opening_rejects_unoffered_save(self) -> None:
+        actions = [call("save_file", path="src/planner.py", text="Unsolicited edit")]
+        with TemporaryDirectory() as folder, loopback(actions) as (endpoint, sent):
+            output = Path(folder) / "attempt"
+            result = self.run_cli(output, endpoint, read_only_opening=True)
+            self.assertEqual(result.returncode, 2, result.stderr)
+            self.assertEqual(len(sent), 1)
+            phase = read_json(output / "phase-1" / "collection.json")
+            self.assertEqual(phase["status"], "unoffered-opening-tool")
+            self.assertEqual(phase["workspace_saves"], [])
 
     def test_changed_sources_and_exact_saves_survive_two_phases(self) -> None:
         """Follow the live API through two revisions and preserve exact bytes."""

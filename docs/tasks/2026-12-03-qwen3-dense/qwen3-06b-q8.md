@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Run the native sync-planner opener at 16K.** With thinking
+off, Qwen3 produced two calls from the 393-token opening prompt. One read
+`CLAUDE.md` and the other tried to write to it. The collector rejected both
+before execution. The 16K CPU q8 K/V run peaked at 1.59 GiB resident.
+Test a second arm that exposes only the read tool on the opening request.
+This fixture still needs actual file deliveries, the changed-rule reread
+and verified code saves.
+[Exact model response and settings](../../../reports/2026-12-16-qwen3-q8-native-sync-16k-stock.json)
+
 **16 December. Restrict Lantern citations to delivered paths.**
 Both typed Q8 answers stayed byte identical with the source-and-arithmetic
 cue held fixed. The enum excluded failed reads and retained all successful
