@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 02:49 IST | Grade Compact32 Inkling and isolate a Strata startup allocation | [Coding result](../reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128.md) · [Strata patch](../experiments/strata/inkling-gguf-section1-borrow.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Compact32 Inkling passed all 34 frozen cache checks in 6 minutes 4 seconds. It used a code fence. Its earlier SQL tests still scored 0/20.
+- The Strata source copies its GGUF trunk before uploading it to the GPU. The patched Windows build can switch off that copy, and the guarded probe is checking available memory before starting.
+```
+
 | 2026-12-17 02:36 IST | Record Strata's measured startup limit and advance the CPU queue | [Strata closeout](../reports/2026-12-17-strata-inkling-cuda-host-memory-stop.md) |
 
 #### G. Manager Copy Block

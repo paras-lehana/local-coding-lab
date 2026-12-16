@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December CPU coding.** Compact32 at 2K and cap128 scored 34/34
+on the frozen TTL/LRU fixture in 364.17 seconds. The earlier portable
+4K arm scored 4/34 on the identical rendered prompt. Weight packing,
+context and reasoning limits differed across the runs. Both Compact32
+SQL reasoning-budget arms still scored 0/20.
+[CPU TTL/LRU result](../../../reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128.md)
+
 **17 December Windows follow-up.** Compact32 answered the frozen raw SQL
 request in 125.02 s. Its larger portable IQ2_XXS counterpart took
 282.94 s under the same 4K context and native 128-token reasoning cap.

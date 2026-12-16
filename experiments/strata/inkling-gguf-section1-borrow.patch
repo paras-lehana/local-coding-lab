@@ -1,0 +1,46 @@
+--- a/engine/src/inkling2/ink_manifest.h
++++ b/engine/src/inkling2/ink_manifest.h
+@@ -524,6 +524,11 @@
+         return rd.expert_directory();
+     }
+
++    // The GGUF adapter owns this arena until the model file is destroyed.
++    const std::vector<uint8_t>* gguf_section1_view() const noexcept {
++        if (kind != ModelSourceKind::Gguf || !gguf_adapter) return nullptr;
++        return &gguf_adapter->sec1_arena;
++    }
+     bool read_section1(std::vector<uint8_t>& out, std::string& err) const {
+         if (kind == ModelSourceKind::Safetensors && st_adapter) return st_adapter->read_section1(out, err);
+         if (kind == ModelSourceKind::Gguf && gguf_adapter) return gguf_adapter->read_section1(out, err);
+--- a/engine/src/inkling2/cuda/ink_runner.cuh
++++ b/engine/src/inkling2/cuda/ink_runner.cuh
+@@ -1733,8 +1733,16 @@
+
+         // 2. Read Section 1 trunk + DSpark & upload to GPU 0
+         double t0 = now_s();
+-        std::vector<uint8_t> sec1;
+-        if (!mf.read_section1(sec1, err)) return false;
++        const auto* gguf_section1 = mf.gguf_section1_view();
++        const char* force_copy = std::getenv("STRATA_INK_COPY_GGUF_SECTION1");
++        const bool borrow = gguf_section1 && !(force_copy && std::strcmp(force_copy, "1") == 0);
++        std::vector<uint8_t> owned_section1;
++        if (!borrow && !mf.read_section1(owned_section1, err)) return false;
++        const auto& sec1 = borrow ? *gguf_section1 : owned_section1;
++        if (gguf_section1) {
++            std::fprintf(stderr, "[InkCUDA] GGUF section 1: %zu bytes (%s)\n",
++                         sec1.size(), borrow ? "borrowed" : "copied");
++        }
+         trunk_bytes = sec1.size();
+         if (mf.m.embed_host_tail && !ls_active && !ep2_active) {
+             // GGUF compact trunk (GSQ-RCO files, see ink_gguf_loader.h): the embedding is the last tensor; it stays in pinned mapped host RAM (0 MiB of VRAM)
+@@ -2050,8 +2058,8 @@
+             break;
+             }   // the #7093 retry loop
+         }
+-        sec1.clear();
+-        sec1.shrink_to_fit();
++        owned_section1.clear();
++        owned_section1.shrink_to_fit();
+
+         // Determine per-expert target tier: 0=stage/GPU0 VRAM, 1=GPU1 (ep2), 2=Host RAM hybrid, 3=SSD-only (.strata)
+         size_t vf0 = 0, vt0 = 0, vf1 = 0, vt1 = 0;

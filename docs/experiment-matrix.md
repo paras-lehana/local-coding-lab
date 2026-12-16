@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**17 December. Seal Compact32 Inkling's CPU cache implementation.**
+The ledger has **2,738 attempts across 2,175 configurations**. The
+completed 2K run with a 128-token reasoning budget passed 34/34 on the
+frozen TTL/LRU fixture. All 2,737 earlier seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-cpu2k-frozen-ttl-cap128-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-cpu2k-frozen-ttl-cap128-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-adoption.json)
+
 **17 December. Seal the completed extended Bonsai CPU coding trial.**
 The ledger has **2,737 attempts across 2,174 configurations**. The
 788-token answer passed 34/34 frozen behavior checks in the extended

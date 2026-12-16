@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 02:49 IST. Grade Compact32 CPU TTL/LRU and build the Strata allocation change.**
+Compact32 passed 34/34 in 364.17 seconds on the same rendered cache
+prompt as the portable arm. The fenced source failed raw formatting.
+Strata's borrowed-trunk patch applied to the exact source, and the
+Windows sm86 target built successfully. The same-input guarded GPU
+probe started its admission window at 02:55 IST.
+[Inkling coding result](../reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128.md) ·
+[Strata allocation control](../experiments/strata/inkling-gguf-section1-borrow.md)
+
 **17 December 02:36 IST. Seal the Strata host-memory stop and advance.**
 The RTX 3080 had 6,250 MiB free when the watcher stopped Inkling
 at 2.983 GiB available host RAM during initialization. No token was

@@ -1,5 +1,9 @@
 # Strata on a 10 GB Windows GPU
 
+17 December 2026. The signed Inkling CUDA probe hit its host RAM
+floor during model startup. The [Section 1 experiment](inkling-gguf-section1-borrow.md)
+removes a redundant host copy and preserves a same-binary copy control.
+
 14 December 2026. The Qwen4 HotRod pack now has a verified Windows
 layout that reuses offsets in two installed GGUF shards. The generated
 dense file fell from **1.47 GiB** to **370.72 MiB** and all stored

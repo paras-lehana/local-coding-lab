@@ -1,0 +1,310 @@
+{
+  "schema": "local-coding-lab/inkling32-frozen-ttl-v1",
+  "profile": "inkling32-cpu2k-frozen-ttl-cap128",
+  "case": {
+    "task": "ttl_lru",
+    "status": "complete",
+    "finish_reason": "stop",
+    "request_sha256": "e55784af56eb4076620458c9bbcd51ba87d29cfbeccbea900500188767029943",
+    "response_sha256": "59e81a43bb435595f40653a843f7499032e91a3af3c2ec7e56bfc991a2115487",
+    "usage": {
+      "completion_tokens": 714,
+      "prompt_tokens": 198,
+      "total_tokens": 912,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 198,
+      "prompt_ms": 26612.536,
+      "prompt_per_token_ms": 134.40674747474748,
+      "prompt_per_second": 7.440102664398463,
+      "predicted_n": 714,
+      "predicted_ms": 337490.08,
+      "predicted_per_token_ms": 473.3381206171108,
+      "predicted_per_second": 2.112654688991155
+    },
+    "wire": {
+      "wall_seconds": 364.1720000000205,
+      "finish_reason": "stop",
+      "first_event_seconds": 26.67200000002049,
+      "first_content_seconds": 96.29700000002049,
+      "error": null
+    },
+    "input_tokens": 198,
+    "worker_error": null,
+    "behavior_grade": null
+  },
+  "complete_terminal_verified": true,
+  "owned_job_sha256": "02eec5dd564db84fae35a9df6fba5c4442b706aa8515cb2f8276232b33d44d97",
+  "native_result_sha256": "f08035d9b272b6834ed413cfe02ea4e0352d5b3ef4b3ec1d334c38349c737485",
+  "native_log_sha256": "75f2c0e184b14c4c8c16f62586fd460b7eafc899362e0c1632bfca60a4b72fc7",
+  "event_history_unchanged": true,
+  "visible_sha256": "86fecf33675ad76a8f498e77c91226b7b9a7a2232ca79ddbf73bd7a9c7fd7f8f",
+  "stream_sha256": "e3c59b5c6f7915a758bb7828f319331ea2351e9a4232083b6e332d5580cf8d78",
+  "render": {
+    "template_sha256": "3dc38ee6fe4a414540849c8bd4a727a149362689be2337248c160cbffbac5e61",
+    "tokens": 198
+  },
+  "token_vector_sha256": "e58e68893eca9908ce0e38b5c3f10574e6d04834bfa61cc80d0ba73bab8b00c9",
+  "same_render_as_portable": true,
+  "portable_report_sha256": "8ec96bf6590dadcdfc79924b24cdfa844003085e4aa9633b2c4b085dd7ff0907",
+  "artifact": {
+    "repo": "drofn/Inkling-2-Mini-8GB-GGUF",
+    "revision": "1101a9e52698296910262e191abde703e4f9e2ea",
+    "filename": "Inkling-2-Mini-8GB-32K.gguf",
+    "bytes": 7324162368,
+    "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+    "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/resolve/1101a9e52698296910262e191abde703e4f9e2ea/Inkling-2-Mini-8GB-32K.gguf",
+    "prefix_sha256": "fe581df9a46b7f55c7b40e25cf23d42f6dafd4e2d1fbeb362a650616d6381100",
+    "range_bytes": 4096
+  },
+  "command": [
+    "llama-server.exe",
+    "--model",
+    "Inkling-2-Mini-8GB-32K.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-inkling-mini-compact32-cpu2k-ttl",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "2048",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--reasoning-effort",
+    "minimal",
+    "--reasoning-budget",
+    "128"
+  ],
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "context_tokens": 2048,
+  "reasoning_budget": 128,
+  "output_allowance": 1024,
+  "deadline_seconds": 780,
+  "reasoning_budget_activated": true,
+  "reasoning_budget_exhausted": true,
+  "resources": {
+    "samples": 261,
+    "cpu_kv_mib": [
+      64.0,
+      200.0
+    ],
+    "cpu_recurrent_mib": [
+      3.66
+    ],
+    "peak_working_set_gib": 1.5000228881835938,
+    "min_available_ram_gib": 6.043277740478516,
+    "min_available_commit_gib": 10.015457153320312
+  },
+  "source_screen": {
+    "syntax_ok": true,
+    "classes": [
+      "TTLCache"
+    ],
+    "source_sha256": "e4b35146f44120b7a8a9f10d8833b8a3e81585bc7c9e68d0ae16f296b55fe86a",
+    "whole_answer": false
+  },
+  "grading": {
+    "status": "graded",
+    "receipt": {
+      "returncode": 0,
+      "wall_seconds": 4.109000000054948,
+      "working_set_peak_bytes": 325521408,
+      "available_ram_min_bytes": 8408973312,
+      "packet_sha256": "5f1dce6d379c9b460e8bad7f3eff9e8babd5845a731533cf13354782e5f586aa",
+      "stdout_sha256": "89c14795e7f0e3f9f51dd94a799bdd6657cd3962966df940a30a6c83730f3a98",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runtime_pins_sha256": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+      "evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "fuel_limit": 3900000000,
+      "guest_memory_limit_bytes": 134217728
+    },
+    "frozen_score": {
+      "passed": 34,
+      "total": 34,
+      "checks": [
+        {
+          "label": "invalid 0/1",
+          "passed": true
+        },
+        {
+          "label": "invalid -1/1",
+          "passed": true
+        },
+        {
+          "label": "invalid 1/0",
+          "passed": true
+        },
+        {
+          "label": "invalid 1/-1",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 0",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 1",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 2",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 3",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 4",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 5",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 6",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 7",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 8",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 9",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 10",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 11",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 12",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 13",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 14",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 15",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 16",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 17",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 18",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 19",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 20",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 21",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 22",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 23",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 24",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 25",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 26",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 27",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 28",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 29",
+          "passed": true
+        }
+      ]
+    }
+  }
+}
