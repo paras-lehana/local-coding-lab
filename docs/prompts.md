@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:18 IST | Queue the two single-field Inkling budget controls | [Control registration](../reports/2026-12-17-inkling32-linked-budget-output-registration.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- I queued two Inkling tests on the exact same six instruction files. One reduces the per-block reasoning allowance to 32. The other keeps it at 128 and increases total output to 768 tokens.
+- The schema-free request and the Strata admission check run first. The same-prompt grading controls are ready behind them.
+```
+
 | 2026-12-17 03:14 IST | Verify the typed output limit and reasoning-budget resets | [Typed stream observation](../reports/2026-12-17-inkling32-typed-output-limit-observation.json) |
 
 #### G. Manager Copy Block

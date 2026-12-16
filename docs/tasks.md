@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 03:18 IST. Register the two matched Inkling budget controls.**
+An owned observer waits for the schema-free request and the next
+Strata smoke to close. The queued typed requests independently vary
+the per-block reasoning budget and the total reply allowance while
+holding the exact six-file input and 3K slot fixed.
+[Reasoning and output registration](../reports/2026-12-17-inkling32-linked-budget-output-registration.md)
+
 **17 December 03:14 IST. Record the 3K typed instruction request's output limit.**
 The native stream used all 384 output tokens without visible answer
 text. The sampler reset the reasoning budget twice during the same
