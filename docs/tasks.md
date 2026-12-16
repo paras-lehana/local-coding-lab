@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 04:59 IST. Align Bonsai residency counters by token.**
+The 3.5 GiB run matched the baseline through 256 generated tokens and
+arrived 134.30 seconds earlier. Two fixed decode spans used roughly 3%
+fewer estimated faults per token and finished 17–19% sooner. Of ten
+extra passive samples, seven had no system disk-backed page reads.
+The full-grading and Qwen4 observers remain live.
+[Matched decode counters and scope](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md#matched-decode-counters)
+
 **17 December 04:56 IST. Register the next Qwen4 editor attempt.**
 The 3.5 GiB Bonsai run matched the 2.75 GiB plain answer through 199
 tokens and arrived 110.33 seconds sooner. The exact-source grader

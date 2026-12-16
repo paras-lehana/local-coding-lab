@@ -1,5 +1,11 @@
 # Bonsai 3.5 GiB residency starts after the editor admission window
 
+**04:59 IST.** The same visible output reached 256 generated tokens in
+**709.92 seconds** at 3.5 GiB and **844.22 seconds** at 2.75 GiB. On the
+first two fixed decode ranges, the larger working set reduced elapsed
+time by 17–19% and estimated page faults per token by about 3%. The
+256 MiB KV buffer stayed fixed. [Matched decode counters](#matched-decode-counters)
+
 **04:56 IST.** The runs still matched at **199 tokens**. The 3.5 GiB
 ceiling reached the boundary in **573.19 s**, versus **683.52 s**.
 The next 8K Qwen4 Continue attempt has verified all four original
@@ -40,6 +46,33 @@ have separate counters. The after-run collector waits for the exact
 Job and event receipts before recording full-answer equality.
 [Original baseline and grade](2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md) ·
 [Residency comparison design](2026-12-17-bonsai-plain-residency-and-page-faults.md)
+
+## Matched decode counters
+
+| Same token range | 2.75 GiB seconds | 3.5 GiB seconds | 2.75 GiB faults/token | 3.5 GiB faults/token |
+|---|---:|---:|---:|---:|
+| 32 to 128 | 277.52 | 223.45 | 1.338 million | 1.303 million |
+| 128 to 256 | 363.81 | 303.17 | 1.341 million | 1.303 million |
+
+The analysis aligns each Windows memory stream to the logged request
+start and interpolates the cumulative process fault counter at the
+same visible-token boundaries. Shifting the alignment by one second
+in either direction changes each estimate by fewer than 500 faults
+per token. The median working sets reached their respective caps.
+Median available physical RAM during tokens 128–256
+was 4.89 GiB at 2.75 GiB residency and 4.38 GiB at 3.5 GiB. Other
+application use can vary across the two runs.
+
+Ten additional passive samples during the 3.5 GiB decode showed
+zero system disk-backed page reads in seven intervals and zero
+counted process read bytes in all ten. Median process faults per
+second rose from 453,962 in the earlier ten-sample window to 577,739
+in this window. The two windows occurred at different decode stages.
+The token-aligned comparison shows fewer faults per completed token
+with the larger working set. Windows' system page readings cannot
+identify the process that caused a disk access or its backing file.
+[Machine-readable measurements](2026-12-17-bonsai-matched-decode-residency-telemetry.json) ·
+[Windows working-set and fault definitions](https://learn.microsoft.com/en-us/windows/win32/memory/working-set)
 
 ## Completed admission windows
 

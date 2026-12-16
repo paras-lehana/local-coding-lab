@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:59 IST | Compare Windows RAM behavior on identical decode spans | [Matched Bonsai telemetry](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md#matched-decode-counters) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai at 3.5 GiB resident matched the 2.75 GiB run through token 256. It reached that boundary at 709.92 seconds versus 844.22.
+- At matched decode boundaries the larger working set spent roughly 3% fewer page faults per token. Seven of ten extra system readings showed zero disk-backed page reads.
+- The full response is still running under its original limits. The Qwen4 successor remains gated on the closed grade and fresh available memory.
+```
+
 | 2026-12-17 04:56 IST | Preserve the native residency cursor and continue automatically to the editor | [Live cursor and verified next plan](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md) |
 
 #### G. Manager Copy Block

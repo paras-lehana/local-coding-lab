@@ -1,0 +1,87 @@
+{
+  "matched_windows": [
+    {
+      "start_token": 32,
+      "end_token": 128,
+      "baseline_2p75_gib": {
+        "seconds": 277.51599999994505,
+        "seconds_per_token": 2.8907916666660944,
+        "faults_per_token_estimate": 1337977.0769136145,
+        "faults_per_token_anchor_sensitivity": [
+          1337512.850030399,
+          1337977.0769136145
+        ],
+        "sample_count": 227,
+        "median_working_set_gib": 2.7499847412109375,
+        "median_available_ram_gib": 5.051033020019531,
+        "median_available_commit_gib": 11.103229522705078
+      },
+      "followup_3p5_gib": {
+        "seconds": 223.454000000027,
+        "seconds_per_token": 2.3276458333336145,
+        "faults_per_token_estimate": 1303366.0463418767,
+        "faults_per_token_anchor_sensitivity": [
+          1303366.0463418767,
+          1303471.9690915279
+        ],
+        "sample_count": 183,
+        "median_working_set_gib": 3.499927520751953,
+        "median_available_ram_gib": 4.39227294921875,
+        "median_available_commit_gib": 10.959835052490234
+      }
+    },
+    {
+      "start_token": 128,
+      "end_token": 256,
+      "baseline_2p75_gib": {
+        "seconds": 363.81200000003446,
+        "seconds_per_token": 2.842281250000269,
+        "faults_per_token_estimate": 1340528.2151018782,
+        "faults_per_token_anchor_sensitivity": [
+          1340460.3067104407,
+          1340714.6908102643
+        ],
+        "sample_count": 298,
+        "median_working_set_gib": 2.7499637603759766,
+        "median_available_ram_gib": 4.8948822021484375,
+        "median_available_commit_gib": 10.914474487304688
+      },
+      "followup_3p5_gib": {
+        "seconds": 303.170999999973,
+        "seconds_per_token": 2.368523437499789,
+        "faults_per_token_estimate": 1302618.2284156536,
+        "faults_per_token_anchor_sensitivity": [
+          1302618.2284156536,
+          1302811.3315180948
+        ],
+        "sample_count": 248,
+        "median_working_set_gib": 3.499927520751953,
+        "median_available_ram_gib": 4.380821228027344,
+        "median_available_commit_gib": 11.032581329345703
+      }
+    }
+  ],
+  "counter": "process page faults, including faults resolved in RAM",
+  "alignment": "first suspended process sample plus logged request offset, shifted by \u00b11 second",
+  "schema": "local-coding-lab/bonsai-matched-residency-telemetry-v1",
+  "native_request_closed": false,
+  "passive_counter_snapshot": {
+    "baseline_2p75_gib": {
+      "raw_samples_sha256": "c9843b93aabaa7dc4cc64bd701fd9f5caaeba72f63b7e241c83364af20035e0f",
+      "samples": 10,
+      "system_page_reads_zero_samples": 8,
+      "system_peak_page_reads_per_second": 931,
+      "owned_io_read_rate_zero_samples": 10,
+      "owned_median_page_faults_per_second": 453962.0
+    },
+    "followup_3p5_gib": {
+      "raw_samples_sha256": "3facb5fd80cca92ebc5df12b16e261cc590bea842dd45222c74723817b3019cd",
+      "samples": 10,
+      "system_page_reads_zero_samples": 7,
+      "system_peak_page_reads_per_second": 133,
+      "owned_io_read_rate_zero_samples": 10,
+      "owned_median_page_faults_per_second": 577738.5
+    }
+  },
+  "measurement_script_sha256": "bb922296c49af2729d78a5066abf6f03ff3feeaca6362d601e6e87c935b69b83"
+}
