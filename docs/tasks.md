@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 03:54 IST. Verify the extended Bonsai prefix and stage the next Strata build.**
+The plain and one-proposal runs share the 164-token render and matched
+visible bytes at the 128-token boundary. The plain arm took 480.41 s,
+against 352.64 s with one proposal. Plain decoding is still active.
+The isolated source stage for Strata's allocation telemetry is ready,
+and a build observer waits for the reviewed Bonsai result and fresh
+admission. The live RAM sample showed mostly reclaimable standby and
+no idle Ollama weights to release.
+[Live comparison, RAM snapshot and build registration](../reports/2026-12-17-bonsai-extended-plain-prefix-and-strata-build.md)
+
 **17 December 03:44 IST. Grade both Inkling controls and admit Bonsai.**
 The 32-token reasoning control passed strict JSON and recovered 7/9
 facts and 6/8 citations. Both Devanagari values changed, and the reported

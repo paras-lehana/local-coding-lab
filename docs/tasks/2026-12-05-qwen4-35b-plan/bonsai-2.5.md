@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Verify the extended decoding prefix.** At 128 tokens,
+one proposal was 127.77 seconds ahead of the live plain run with
+byte-identical visible text at that boundary. The full plain answer and
+isolated grade remain open.
+[Measured prefix and run status](../../../reports/2026-12-17-bonsai-extended-plain-prefix-and-strata-build.md)
+
 **17 December. Compare the plain and one-proposal coding streams.**
 Plain reached 383 visible tokens before the 1,200-second deadline.
 The text matched the one-proposal prefix exactly. The same token

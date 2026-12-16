@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:54 IST | Verify the apps-open Bonsai control and stage the Strata allocation test | [Matched prefixes and next build](../reports/2026-12-17-bonsai-extended-plain-prefix-and-strata-build.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai's plain and drafted runs matched through 128 visible tokens. One draft proposal reached that point in 352.64 s, compared with 480.41 s for plain decoding. The plain run is still active.
+- Windows showed 4.88 GiB available RAM, including 4.84 GiB already reclaimable as standby. Ollama had no loaded model to release.
+- The Strata telemetry source is staged. Its build observer waits for Bonsai's verified closeout and fresh resource checks.
+```
+
 | 2026-12-17 03:44 IST | Seal the Inkling reasoning comparison and advance to Bonsai | [Scored controls](../reports/2026-12-17-inkling32-linked-budget-output-controls.md) |
 
 #### G. Manager Copy Block
