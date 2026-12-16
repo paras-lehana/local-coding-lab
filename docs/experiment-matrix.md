@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Complete the matched Q4/Q4 cache sequence.**
+Q4 keys and values reserved 108 MiB of CPU KV in the 32K slot. Cold
+and repeat returned 7/7 facts and 2/6 exact citations. All three
+precisions reused the same tokens, and all returned zero citations
+after the source edit. The ledger has 2,594 attempts across 2,048
+configurations. The prepared LFM3 QAD source-control pair follows.
+[Allocation, timing and source grades](../reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv.md)
+
 **16 December. Test the citation vocabulary on the Lantern retry rule.**
 Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
 after constraining citations to paths from successful supplied reads.

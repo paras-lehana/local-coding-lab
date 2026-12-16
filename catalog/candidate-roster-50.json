@@ -1754,11 +1754,13 @@
         "context_slot32k_occupied_18421": "All three 18,421-token source-backed turns retained 7/7 facts and 3/6 exact citations. Exact repeat reused 18,417 input tokens and the source edit reused 9,097.",
         "cache_value_precision_at_32k": "Q8 keys and Q4 values allocated 156 MiB versus 204 MiB for Q8/Q8. Cold and repeat fell from 7/7 to 6/7 facts. The source edit retained 7/7 facts and 1,951 cached tokens.",
         "workbench_source_preparation": "All three Q4 Lantern workspaces matched the frozen source bytes. Nine files changed since the earlier Q8 source review. Live requests and saved edits remain open.",
+        "cache_key_precision_at_32k": "Q4 keys and values reduced cache allocation to 108 MiB. Cold and repeat scored 7/7 facts and 2/6 citations. The edit retrieved the changed rule with zero exact citations. Repeat and edit reused 4,125 and 1,951 tokens across all three precisions. Larger occupied input and live file retrieval remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "cache_key_precision_at_32k": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv-native.json", "evidence_sha256": "091a776a6610a453bed9a5b4d9a5b51c8a46cf6ce6296a645bf007330612b573"},
         "cache_value_precision_at_32k": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv-native.json", "evidence_sha256": "29e72c660b59e09910bdd4061871f9db5406ebe2469fb2f1c4eaab52274dbc8e"},
         "workbench_source_preparation": {"evidence_reference": "reports/2026-12-16-qwen35-editor-source-refresh.json", "evidence_sha256": "26e34bd547b823ed610f769e5f5fc67f6ed5856a3ca1759a1aafda4e90e56982"},
         "supplied_source_replay": {"evidence_reference": "reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.json", "evidence_sha256": "9dfd05f3596fe6990afaa3ee9ce84faea9e47c68b8ae29e00d9d06ec44f0d330"},

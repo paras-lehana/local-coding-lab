@@ -11809,3 +11809,11 @@ checkpoint meets this fixture's citation requirements.
   Bind the compact retry to the live renewed observer and verify the
   original weighted order and unchanged compact settings.
   [Recovered launch admission](../reports/2026-12-16-weighted-rollover-recovery.json)
+
+## 16 December 2026 — Verify Q4 keys and values in the 32K CPU slot
+
+- Use the original 4.90 GiB physical launch floor and retain the fresh
+  worker-side recheck. Match Q8/Q8 and Q8/Q4 on the exact four inputs.
+  Record the Q4/Q4 allocation, reuse, exact citations and changed-rule
+  answer. Pass the serial test slot to the verified LFM3 pair.
+  [Native comparison](../reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv.md)
