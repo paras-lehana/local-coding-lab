@@ -1,5 +1,22 @@
 # Local Coding Lab
 
+**16 December. Compare two compact models on four attached files.**
+Qwen3.5 Q6 scored 2/6 in 16.44 s. LFM3 QAD at a 128-token reasoning
+budget scored 4/6 in 55.74 s. At 256 reasoning tokens LFM3 scored 3/6. There are 2,645
+attempts across 2,099 configurations.
+[Matched native read-only results](reports/2026-12-16-qwen35-q6-continue-read-only.md)
+
+**16 December. Bound LFM3 QAD reasoning on four attached files.**
+The default spent all 1,024 tokens before showing text. A 128-token
+reasoning budget completed the same question in 55.74 s and scored
+4/6. The ledger has 2,643 attempts and 2,097 configurations.
+[Paired attachment replay](reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December. Pass the frozen screenshot with a severity enum.**
+The Qwen3.5 Q6 reply moved from 10/12 to 12/12 fields and still
+passed omission. The ledger has 2,641 attempts and 2,095 configurations.
+[Matched schema constraint](reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+
 **16 December. Repeat the screenshot omission cue on Qwen3.5 Q8.**
 Q8 and Q6 gave identical final text for the screenshot and omission.
 Both passed omission and scored 10/12 fields on the screenshot.

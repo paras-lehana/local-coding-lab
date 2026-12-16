@@ -1,5 +1,26 @@
 # Experiment coverage index
 
+**16 December. Compare compact Qwen with LFM3 on exact attachments.**
+Qwen Q6 completed with 2/6 review items in 16.44 s. LFM3 QAD at
+128 reasoning tokens got 4/6 in 55.74 s. The 256-token condition got 3/6. The ledger has **2,645
+attempts across 2,099 configurations**.
+[Four-file control](../reports/2026-12-16-qwen35-q6-continue-read-only.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q6-continue-read-only-v1/index.md)
+
+**16 December. Seal the LFM3 QAD matched attachment pair.** The
+default arm reached the output cap. The capped reasoning arm
+delivered a full 4/6 answer. The ledger has **2,643 attempts across
+2,097 configurations**.
+[Exact comparison](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-qad-continue-read-only-reasoning-v1/index.md)
+
+**16 December. Seal the Qwen3.5 Q6 severity enum.** Both original
+requests completed. The attached screenshot returned 12/12 exact
+fields and the omitted-image response passed. The ledger now has
+**2,641 attempts across 2,095 configurations**.
+[Matched enum control](../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q6-4k-typed-severity-v1/index.md)
+
 **16 December. Seal the matched Qwen3.5 Q8 abstention control.**
 Q6 and Q8 produced identical final text under the matched schema and cue.
 Each passed omission and gave 10/12 fields on the attached screenshot.

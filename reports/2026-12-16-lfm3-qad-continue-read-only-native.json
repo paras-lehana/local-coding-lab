@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B QAD Q4_0",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "bb2b4e1add40bf3e93db71502003fe4af6cd31af7572542b6a8d3248b5e65ea3",
+  "plan_sha256": "f3d3bcea8c6ef8bc6cd390a259f3a53f7c6e9543e3492166dae21abe38c46ecc",
+  "profile_sha256": "8587037ab5a7427dcf228f8e94cbcee2e2781f7d05c9b4cebcbe6999e9d5ceb8",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request": true,
+  "exact_render_verified": true,
+  "visible_answer": null,
+  "void_first_scope_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+  "raw": {
+    "status": "incomplete",
+    "finish_reason": "length",
+    "error": "output_limit_or_empty_or_nonfinal_answer",
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 507,
+      "total_tokens": 1531,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 507,
+      "prompt_ms": 8589.418,
+      "prompt_per_token_ms": 16.941652859960552,
+      "prompt_per_second": 59.02611795118133,
+      "predicted_n": 1024,
+      "predicted_ms": 66464.434,
+      "predicted_per_token_ms": 64.9701212121212,
+      "predicted_per_second": 15.391690539334165
+    },
+    "input_tokens": 507,
+    "terminal_stream_verified": false,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 75.1200127999764,
+      "finish_reason": "length",
+      "first_event_seconds": 8.65448839997407,
+      "first_content_seconds": null,
+      "error": null
+    },
+    "request_sha256": "a39e31571f9c9366235310941e5339e36b30c9936ae99c9738bb0f5bed816d32",
+    "response_sha256": "2c33dd0b32111974bfadb22f50bbe9c1371b2c9390043d48f454442f4552ac10",
+    "stream_sha256": "828558388dd55e481f09e894330708ea1c9e3407e81b8dc4f14a14b5b5274256"
+  },
+  "quality_review_pending": false
+}

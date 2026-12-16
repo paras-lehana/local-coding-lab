@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "paired_condition": "Only request-level reasoning_budget_tokens differs",
+  "mode_measurements": {
+    "default": {
+      "native_report_sha256": "3e35830a089aede6471f586e0de3eecc398facbe8d3c463a5682f00bad38fb5c",
+      "stream_and_finish_verified": true,
+      "stream_sha256": "828558388dd55e481f09e894330708ea1c9e3407e81b8dc4f14a14b5b5274256",
+      "final_complete": false,
+      "visible_characters": 0,
+      "visible_words_whitespace": 0,
+      "reasoning_characters": 4663,
+      "forced_native_reasoning_end": false,
+      "wall_seconds": 75.1200127999764
+    },
+    "budget128": {
+      "native_report_sha256": "c7a6546a749da4773db74d12b490723e3f4a2453309ddb21cc719708099d0531",
+      "stream_and_finish_verified": true,
+      "stream_sha256": "82489fbd2a6127f67a8a78df45e6002ecfa45d4977a9186675f6a059da853433",
+      "final_complete": true,
+      "visible_characters": 2648,
+      "visible_words_whitespace": 378,
+      "reasoning_characters": 518,
+      "forced_native_reasoning_end": true,
+      "wall_seconds": 55.739833100000396
+    }
+  },
+  "completed_budget128_grade": {
+    "graded_completed": 1,
+    "exact_facets": 4,
+    "total_facets": 6,
+    "facets": {
+      "rule_precedence": {
+        "pass": true,
+        "description": "Named the correct active and superseded Python rule paths."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "description": "Said that zero or false is still assigned, then said the opposite in the same paragraph."
+      },
+      "unknown_keys": {
+        "pass": true,
+        "description": "Explained that override keys absent from defaults are ignored."
+      },
+      "nested_ownership": {
+        "pass": true,
+        "description": "Explained that a shallow copy and in-place update mutate the original nested default."
+      },
+      "value_and_mutation_checks": {
+        "pass": true,
+        "description": "Proposed checking falsy values, unknown keys, and isolation from mutation of the returned object."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "description": "Listed three files and omitted the supplied .claude/CLAUDE.md router."
+      }
+    },
+    "within_250_word_limit": false
+  }
+}

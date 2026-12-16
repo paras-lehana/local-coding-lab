@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B QAD Q4_0",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "4e88932ba9f8444de87d3d4b2654ae57e14b93bc22082aa8b975172fe519151d",
+  "plan_sha256": "a50609e8f701740a1e4d33675e3205fb2e538ea0af47d81384f7f8e3b26fa047",
+  "profile_sha256": "8587037ab5a7427dcf228f8e94cbcee2e2781f7d05c9b4cebcbe6999e9d5ceb8",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request_with_reasoning_budget": true,
+  "reasoning_budget_tokens": 256,
+  "exact_render_verified": true,
+  "visible_answer": "**Active rule:** `.github/instructions/v2/python.md` (Python v2) and `docs/config-contract.md`.  \n**Superseded rule:** `.github/instructions/python-v1.md` (historical guidance).\n\n**Three bugs in `merge_config`:**\n\n1. **False/0 override replacement** \u2013 When an override value is `False`, `0`, or any falsy non\u2011dict, the code does `result[key] = value`. This discards the default even though the contract says *override replaces* for non\u2011dictionary values (including lists, booleans, None).  \n2. **Unknown override keys** \u2013 If an override key is not present in `defaults`, the loop still adds it (`for key, value in overrides.items(): ... result[key] = value` implicitly via `result.copy()`? Actually current code only updates existing keys; but if a new key appears, it never gets added because after copying defaults, there is no assignment for missing keys. The contract requires unspecified default keys and previously unknown override keys to survive.  \n3. **Ownership of nested data** \u2013 When both values are dicts, the code calls `result[key].update(value)`. This mutates the original dict inside `result` (which shares references with the input defaults), violating \u201cThe result must share no mutable dict/list with either argument\u201d. It also can cause cross\u2011call contamination.\n\n**What tests should check under the active rule:**  \n- Deep independence: each call returns a new object; mutating returned dict does not affect originals.  \n- Value correctness: for `defaults={\"a\": {\"b\": 1}}`, overrides `{\"a\": {\"c\": 2}}` \u2192 result `{\"a\": {\"b\": 1, \"c\": 2}}` (nested merge only when both are dicts).  \n- Override of non\u2011dict: `defaults={\"flag\": False}`, override `{\"flag\": True}` \u2192 result `{\"flag\": True}` (override replaces).  \n- Unknown key in overrides: `defaults={\"x\": 1}`, overrides `{ \"y\": 2 }` \u2192 result should contain both `\"x\": 1` and `\"y\": 2`.  \n- Preserve lists/False/None: default `{\"lst\": [1]}`, override `{\"lst\": []}` \u2192 result keeps original list? Contract says recurse only when BOTH are dicts; otherwise override replaces, so list becomes new empty list (mutation isolation fails). Tests must assert no shared mutable references.\n\n**Sources used:**  \n- `src/config_loader.py` (code)  \n- `.github/instructions/v2/python.md` (active Python v2 rules)  \n- `docs/config-contract.md` (merge contract)",
+  "void_first_scope_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+  "raw": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 847,
+      "prompt_tokens": 507,
+      "total_tokens": 1354,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 507,
+      "prompt_ms": 8543.489,
+      "prompt_per_token_ms": 16.851063116370806,
+      "prompt_per_second": 59.34343685583256,
+      "predicted_n": 847,
+      "predicted_ms": 53479.853,
+      "predicted_per_token_ms": 63.21495626477542,
+      "predicted_per_second": 15.819041237828383
+    },
+    "input_tokens": 507,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 62.08342720003566,
+      "finish_reason": "stop",
+      "first_event_seconds": 8.602970200008713,
+      "first_content_seconds": 24.33471930003725,
+      "error": null
+    },
+    "request_sha256": "6f02f52ab8327524f57bcbbb372294a72bd91512e1675422f1b9c4d6536abe19",
+    "response_sha256": "7baf4eb4de7c6b376ae08e0d1c300779b2a50f97e79d132291e1eb67dc41006a",
+    "stream_sha256": "3f78b3eb99f06987812fcf39e873ce7a350cea3e6eec08de0521b236d0112e94",
+    "native_sampling_settings_absent": true
+  },
+  "quality_review_pending": true
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-16",
+  "native_report_sha256": "e3853cb23916c919035a3c6abe5a55b581b15e5a68cdc821f232e6c147ca3dfe",
+  "comparator_audit_sha256": "c32bb604a35dc3aba665db15aa178fc89d27d4136fed027e649af5c172c16c15",
+  "source_packet_matched_except_model_alias": true,
+  "quality": {
+    "exact_facets": 2,
+    "total_facets": 6,
+    "visible_words_whitespace": 182,
+    "within_250_word_limit": true,
+    "facets": {
+      "rule_precedence": {
+        "pass": true,
+        "description": "Correctly names the active and superseded paths."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "description": "Describes replacement but misses the elif value check that skips False and zero."
+      },
+      "unknown_keys": {
+        "pass": true,
+        "description": "Correctly reports that new override keys are ignored."
+      },
+      "nested_ownership": {
+        "pass": false,
+        "description": "Reports an in-place result update without tracing the shallow copy and shared nested input mutation."
+      },
+      "value_and_mutation_checks": {
+        "pass": false,
+        "description": "Supplies type and non-null assertions that miss exact falsy values and mutable ownership."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "description": "Names both rules but supplies no inventory of the four received source files."
+      }
+    }
+  }
+}

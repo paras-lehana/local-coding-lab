@@ -1,5 +1,40 @@
 # Task log — Local Coding Lab
 
+**16 December 15:29 IST. Close LFM3's 256-token follow-up.**
+The same exact four-source prompt delivered a 3/6 final in 62.08 s.
+The 128-token arm remains the better result for this fixture.
+The Job closed and the weighted observer resumed.
+[Exact settings and comparison](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December 15:26 IST. Match compact Qwen on the four-source review.**
+Qwen3.5 Q6 delivered a complete 2/6 answer in 16.44 s with thinking
+off. LFM3 QAD at a 128-token reasoning budget scored 4/6 in 55.74 s.
+The next LFM3 condition changes only the native reasoning budget
+to 256. Weighted Qwen4 and LFM3 retain their priority.
+[Exact native comparison](../reports/2026-12-16-qwen35-q6-continue-read-only.md)
+
+**16 December 15:20 IST. Grade the LFM3 QAD attachment reasoning pair.**
+Default reasoning exhausted the output allowance with no visible text.
+The native 128-token budget finished in 55.74 s with 4/6 review items.
+Both exact Jobs closed. Continue with the matched compact-Qwen
+attachment control below the weighted Qwen4 and LFM3 reservations.
+[Verified source, stream and quality](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December 15:13 IST. Complete the severity comparison and advance to LFM3.**
+The lower-case enum passed all twelve screenshot fields and both
+redaction controls. LFM3 QAD starts the separate direct replay of
+the four frozen Continue attachments with 1,024 output tokens.
+[Vision evaluation](../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+· [Matched read-only fixture](../reports/2026-12-16-continue-matched-read-only.md)
+
+**16 December 15:11 IST. Defer Bolt audio and dispatch the next admission.**
+The Bolt observer ended after 99 samples. Available RAM peaked at
+6.838 GiB against the 7 GiB load floor. Zero requests were sent.
+The Qwen3.5 Q6 severity-enum observer started automatically after
+Bolt released the serial queue.
+[Admission and handoff](../reports/2026-12-16-bolt-e4b-4k-audio-admission.json)
+
+
 **16 December 15:00 IST. Finish the matched Q8 cue and advance to Bolt audio.**
 Both Qwen3.5 quants produced byte-identical finals. The attached image
 scored 10/12 and omission returned the exact empty result. Bolt's

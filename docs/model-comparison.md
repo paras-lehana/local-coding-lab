@@ -1,5 +1,32 @@
 # Current model comparison
 
+**16 December. Compare compact Qwen and LFM3 with four exact files.**
+Qwen3.5 Q6's complete answer took 16.44 s and scored 2/6. LFM3 QAD's
+bounded answer took 55.74 s and scored 4/6. Qwen4's previous live
+Continue answer retains its separate 6/6 result.
+[Native comparison and original editor evidence](../reports/2026-12-16-qwen35-q6-continue-read-only.md)
+
+**16 December. Grade LFM3 QAD on four exact attached files.**
+Default reasoning used 1,024 tokens without visible text. At a
+128-token budget the complete 4/6 report took 55.74 s and missed
+the exact falsy explanation and four-file inventory.
+[Paired direct API results](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December. Match the same screenshot with explicit severity values.**
+The Qwen3.5-0.8B Q6 response passed all 12 diagnostic fields and left
+the redacted commit null. Its omission control also passed. Use the
+earlier 10/12 result for the unconstrained severity field.
+[Matched output constraint](../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+
+**16 December. Compare exact visual diagnostics and abstention.**
+Under the same schema and explicit cue, Qwen3.5-0.8B Q6_K and Q8_0
+returned identical finals. Both got 10/12 diagnostic fields and
+passed omission. Bolt E4B verified projector delivery but hit the
+available-RAM stop before a complete screenshot answer.
+[Matched Qwen media quality](../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)
+· [Bolt native media delivery](../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
+
 **15 December · apply consecutive settings overrides to archived JavaScript answers.**
 Qwen4 35B Q4 passed **6/6**. Qwen3.5 9B Q4 cap 1024 and Qwen3 4B
 Thinking Q6 cap 512 passed **4/6** each. Both Phi-4-mini Q4 replies passed

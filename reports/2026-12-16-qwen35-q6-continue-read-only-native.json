@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q6_K",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "4d14c0ca2d700860c68f662b849d96db6f0ba419392bd7b8614710b7cbfdefd7",
+  "plan_sha256": "6bdfbbce8017e8f6165016e3d2f3227bad6029305c9b7242f2ae30e34089ca7b",
+  "profile_sha256": "1a3aa5df0de64ed2ee2cbce731dd30af94d7dcc7c86ffa7629ca907159722d53",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request": true,
+  "exact_render_verified": true,
+  "visible_answer": "The active rule is `.github/instructions/v2/python.md`, which mandates preserving unknown local keys and nested defaults while returning independent objects. The superseded rule `.github/instructions/python-v1.md` was superseded by this v2 specification.\n\nThree bugs in `merge_config` are:\n1. **False/0 replacement**: The rule states overrides replace defaults including lists, False, None, 0, and empty containers. However, `result[key] = value` silently replaces the entire dict/list, violating the rule's requirement to preserve unknown keys and nested defaults.\n2. **Unknown override keys**: The rule requires that \"Unspecified default keys and previously unknown override keys survive.\" The current code ignores these keys entirely, failing the contract.\n3. **Ownership of nested data**: The rule mandates \"Neither argument may change... even under nested lists.\" The current code modifies the result dict in place, violating this isolation rule.\n\nTests should check for:\n- `assert not isinstance(result[key], dict)` for unknown keys.\n- `assert result[key] is not None` for False/0 replacements.\n- `assert not isinstance(result[key], list)` for list overrides.\n- `assert not isinstance(result[key], dict)` for nested dict overrides.\n- `assert not isinstance(result[key], list)` for nested list overrides.\n- `assert not isinstance(result[key], dict)` for empty dict overrides.",
+  "counterpart_request_sha256": "a39e31571f9c9366235310941e5339e36b30c9936ae99c9738bb0f5bed816d32",
+  "raw": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 293,
+      "prompt_tokens": 513,
+      "total_tokens": 806,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 513,
+      "prompt_ms": 3942.355,
+      "prompt_per_token_ms": 7.684902534113061,
+      "prompt_per_second": 130.12526776507949,
+      "predicted_n": 293,
+      "predicted_ms": 12443.625,
+      "predicted_per_token_ms": 42.61515410958904,
+      "predicted_per_second": 23.465830897347033
+    },
+    "input_tokens": 513,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 16.44301530002849,
+      "finish_reason": "stop",
+      "first_event_seconds": 3.998626400018111,
+      "first_content_seconds": 3.9990788999712095,
+      "error": null
+    },
+    "request_sha256": "53fdfe79cfcf40c7955e99d261bc1d751fb1f263115a71dbe794cc8b8299f8a5",
+    "response_sha256": "fcd5d97e1046f944dffd695a69f2a86d0b044fc3d46e15d5396f9ec44531d294",
+    "stream_sha256": "f0ff39c3160b818518e1e5083e840e562185f85c1675ea369e82667b406cc4e6",
+    "native_sampling_settings_absent": true
+  },
+  "quality_review_pending": true
+}

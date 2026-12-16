@@ -19,3 +19,9 @@ For CPU context work, record native allocation, actual occupied tokens and
 sampled resident pages separately. Use the independently verified diagnostic
 build for the live allocation measurement and keep raw virtual addresses in
 local evidence. [CPU memory experiment](experiments/cpu-memory/README.md)
+
+For native media, keep verified decode, a complete final and the exact
+quality grade separate. Compare an omitted-media request before crediting
+answer grounding. Record the response schema and explicit fallback cue
+with the weight quant, then check the raw fields independently.
+[Matched Qwen3.5 media example](reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)

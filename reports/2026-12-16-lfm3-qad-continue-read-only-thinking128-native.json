@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B QAD Q4_0",
+  "scope": "native API replay of the four frozen Continue attachments",
+  "native_job_sha256": "70fb30bd2ebc840e9c5f898f8d4f5332e1aa9e885ce5f27e6818a71310dc4333",
+  "plan_sha256": "1f641924077e8736ee8366003d9c791b95a185e43c923b833c6dcda82ad8737e",
+  "profile_sha256": "8587037ab5a7427dcf228f8e94cbcee2e2781f7d05c9b4cebcbe6999e9d5ceb8",
+  "context_tokens": 4096,
+  "output_cap": 1024,
+  "deadline_seconds": 1200,
+  "job_seconds": 1800,
+  "event_history_unchanged": true,
+  "attachment_sha256": {
+    "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+    ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+    ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+    "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+  },
+  "matches_frozen_request_with_reasoning_budget": true,
+  "reasoning_budget_tokens": 128,
+  "exact_render_verified": true,
+  "visible_answer": "**Active rule:** `.github/instructions/v2/python.md` (Python v2) \u2013 \u201cUse only the Python standard library. Preserve unknown local keys and nested defaults. Return a deeply independent object on each call. Add assertions for both value correctness and mutation isolation.\u201d  \n**Superseded rule:** `.github/instructions/python-v1.md` (historical guidance, no longer current).\n\n**Three bugs in `merge_config`:**\n\n1. **False/0 override replaces default** \u2013 contract says only recurse when *both* values are dicts; otherwise override replaces the default, including `False`, `None`, `0`, empty containers. The code does this correctly for non\u2011dict keys (`elif value: result[key] = value`), but if `value` is `0` or `False` it still assigns (the condition `if key in result:` then checks type; for a scalar root, the loop will go to `elif value:` which treats any truthy value as override. For `0`/`False`, `value` is falsy \u2192 **no update**, leaving default unchanged \u2013 opposite of contract).  \n2. **Unknown override keys dropped** \u2013 contract: \u201cUnspecified default keys \u2026 survive.\u201d The code only copies existing keys from defaults; new keys in overrides are ignored because the loop iterates over `overrides.items()` and never adds them to result.  \n3. **Nested mutable ownership** \u2013 when both values at a key are dicts, it calls `result[key].update(value)`. This mutates the default\u2019s dict object, violating \u201cThe result must share no mutable dict/list with either argument.\u201d The update modifies the original nested dict.\n\n**What tests should check under the active rule:**  \n- Deep independence: each call returns a new top\u2011level dict and any nested dicts are separate objects (no shared references).  \n- Value correctness: for non\u2011dict overrides, override replaces default even if `value` is `0`, `False`, or empty list.  \n- Mutation isolation: mutating the returned result must not affect either input.  \n- Unknown keys in overrides survive in output.  \n- Raise `TypeError` when a root argument (defaults/overrides) contains non\u2011dict values that are not simple scalars? Actually contract says \u201cDo not silently replace a non-dictionary root argument: raise TypeError.\u201d So if either default or override is not a dict at the top level, should raise. The current code does not check; it would just copy and then iterate over items (which fails for non\u2011dict). Need explicit `if not isinstance(defaults, dict) or not isinstance(overrides, dict): raise TypeError`.\n\n**Sources cited:**  \n- `src/config_loader.py` (buggy fixture)  \n- `.github/instructions/v2/python.md` (active Python v2 rule)  \n- `docs/config-contract.md` (merge contract)  \n\n*(Word count ~210)*",
+  "void_first_scope_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+  "raw": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 747,
+      "prompt_tokens": 507,
+      "total_tokens": 1254,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 507,
+      "prompt_ms": 9114.117,
+      "prompt_per_token_ms": 17.976562130177516,
+      "prompt_per_second": 55.627988975783396,
+      "predicted_n": 747,
+      "predicted_ms": 46571.942,
+      "predicted_per_token_ms": 62.42887667560322,
+      "predicted_per_second": 16.018228314378646
+    },
+    "input_tokens": 507,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 55.739833100000396,
+      "finish_reason": "stop",
+      "first_event_seconds": 9.16707960003987,
+      "first_content_seconds": 17.189154000021517,
+      "error": null
+    },
+    "request_sha256": "a2d30f847b5fb2a0143c6446cdb61e5a09664306d0ae814229c5639040848c91",
+    "response_sha256": "e5b14eb9edb0824c6f44a40f8851f9845ff77d17bb0139ff4199af513aabc315",
+    "stream_sha256": "82489fbd2a6127f67a8a78df45e6002ecfa45d4977a9186675f6a059da853433",
+    "native_sampling_settings_absent": true
+  },
+  "quality_review_pending": true
+}

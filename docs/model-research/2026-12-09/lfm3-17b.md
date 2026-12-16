@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Match the four frozen Continue attachment bodies.**
+At default effort the 507-token input used the full output budget
+with no visible text. A 128-token reasoning budget completed 4/6 in
+55.74 s. It contradicted itself on falsy overrides and omitted the
+Claude router from the received sources. At 256 reasoning tokens
+the model scored 3/6 in 62.08 s. All three were direct API runs.
+[Exact stream, settings and assessment](../../../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
 **16 December · score the typed and untyped literal-source finals.**
 The typed arm finished in 67.74 s with 3/9 facts and 1/8 citations.
 It returned the defaults for several fields that had explicit

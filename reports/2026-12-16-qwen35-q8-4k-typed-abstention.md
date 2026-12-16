@@ -24,10 +24,9 @@ closed empty and the monitored Windows history was unchanged.
 Use Q6 as the control for this diagnostic. The larger Q8 file
 produced the same output and was slower in these two individual
 requests. Keep the relative timing and memory observations specific
-to these runs. The next language-output experiment can isolate a
-lowercase severity enum and verify it on a second screenshot. A
-valid response with the expected enum still needs exact code, path,
-line, column and message checks.
+to these runs. Q6 with a lowercase severity enum later passed all twelve fields on
+the same screenshot. A second screenshot remains open.
+[Controlled severity comparison](2026-12-16-qwen35-q6-4k-typed-severity.md)
 
 [Q8 native requests](2026-12-16-qwen35-q8-4k-typed-abstention-native.json)
 · [Matched input and output audit](2026-12-16-qwen35-q8-4k-typed-abstention-audit.json)

@@ -1,5 +1,15 @@
 # Evidence records for every model
 
+**16 December. Preserve visual delivery and response quality separately.**
+The Qwen3.5 0.8B evidence records exact screenshot and omitted-image
+requests in Q6 and Q8, then tests schema and abstention instructions.
+Bolt E4B confirms actual screenshot decode, with its answer still
+open after the RAM stop. Both expanded checklists retain pending
+coverage.
+[Qwen3.5 model record](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+· [Bolt E4B model record](model-research/2026-12-09/nemotron-bolt-e4b.md)
+
+
 **15 December. Pin the Qwen3.5 0.8B 2K comparison inputs.**
 The active roster now links the Q4, Q6 and Q8 shared tokenizer proof and
 the first Q6 admission result. The native 2K cases and the older 16K

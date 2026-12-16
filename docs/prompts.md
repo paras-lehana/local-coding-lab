@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 15:00 IST | Carry forward the benchmark checklist, preserve the user's open applications, and advance to the next model | [Q6 and Q8 media comparison](../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) · [Queue](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+
+
 | 2026-12-16 14:44 IST | Continue testing the next model within the current memory limits | [Bolt E4B screenshot and Qwen projector continuation](../reports/2026-12-16-bolt-e4b-4k-screenshot.md) |
 
 | 2026-12-16 14:12 IST | Continue the benchmark plan and try typed output on the literal-Unicode history before advancing to Qwen | [Typed and untyped finals](../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md) |
@@ -12038,3 +12041,67 @@ weighted-arm records allowed the independent Q6 test to take a serial
 slot. Q6 returned fenced Python and passed one of twelve isolated checks.
 The three new rows take the matrix to 2,619 attempts and 2,073 settings.
 [Measured coding comparison](../reports/2026-12-16-qwen35-event-1536-three-quants.md)
+
+## 16 December 2026 · December research and benchmark continuation
+
+**Request.** Record the article findings and decisions, continue the
+model and settings comparison with the current applications open, and
+identify the strongest options by task.
+
+**A. Summary.** Qwen4-35B-A3B Q4_K_M remains the instruction-heavy
+leader. Compact visual and read-only controls produced two usable
+changes: required response values for screenshot diagnosis and a
+bounded reasoning budget for the LFM3 attachment question.
+
+**B. Technical evidence.** Qwen3.5 Q6 and Q8 matched under the same
+projector and schema. The Q6 severity enum produced a 12/12 exact
+response. LFM3 QAD's matched 128-token reasoning arm completed 4/6.
+Bolt decoded the screenshot, then crossed the RAM stop. Its later
+audio admission ended without requests at 6.838 GiB peak available
+RAM. Original request, response, stream, model settings and owned
+Windows Job closures are linked from the experiment records.
+
+**C. Requested pointers.** Eleven article entries reviewed. Measured
+rankings current to this checkpoint. Compact benchmarks continued
+through the next model without user interaction. The expanded
+per-model deployment checklists have open rows.
+
+**D. Additional findings.** Fixed a scope deadline mismatch before
+dispatching the direct attachment request. Preserved the refused
+start as separate evidence. Updated the Claude project entry point
+to require media delivery, answer completion and exact output
+grading as separate checks.
+
+**E. Pending.** Qwen4 changed-rule reread and second accepted save,
+matched Copilot behavior, higher weight precision, extended occupied
+context and matched Strata/Tandem runs. Bolt audio awaits its entry
+headroom. The queued native trials preserve the weighted order.
+
+**F. Recommendation.** Keep the measured high/512 Qwen4 profile for
+instruction-heavy work. Judge new effort and cache settings on file
+accuracy and verified saves. Keep the smallest quality-preserving
+setting for each narrow tool.
+
+**G. Manager copy block**
+
+```text
+Local Coding Lab
+
+The latest research and benchmark results are recorded. Qwen4 remains
+the strongest tested choice for coding with linked project rules. A
+small Qwen model completed the frozen screenshot check when the output
+format specified valid severity values. LFM3 answered the four-file
+question once its reasoning budget was bounded, with four of six
+review items correct. Compact Qwen finished the same question faster
+and got two of six items correct.
+
+The next comparison checks changed project rules and a verified saved
+edit, then checks whether more context or higher precision improves
+that result. The long-context and alternative-engine comparisons
+remain in progress.
+```
+
+[Article-by-article review](../articles.md#december-article-by-article-review)
+· [Latest ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+· [Compact vision](../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+· [LFM3 attached file comparison](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)

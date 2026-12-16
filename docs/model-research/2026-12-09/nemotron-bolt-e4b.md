@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**16 December · record bounded audio admission.** The 4K control
+kept the 2 GiB resident and Job caps and the new 7 GiB available-RAM
+entry threshold. Peak available RAM was 6.838 GiB across 99 samples.
+The original, replacement and omitted WAV packets remain pinned
+for the next trial. No audio requests or quality grades were produced.
+[Exact availability and packet pins](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json)
+
+
 **16 December · verify the projector on the actual screenshot.** The
 4K CPU profile decoded 253 image tokens over 16 batches. The 3.25 GiB
 available-RAM guard closed it before a complete visual answer. With

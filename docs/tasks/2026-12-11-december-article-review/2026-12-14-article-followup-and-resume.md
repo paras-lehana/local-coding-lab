@@ -1,5 +1,47 @@
 # December article follow-up and experiment cursor
 
+**16 December 15:29 IST. Complete the matched 256-token reasoning control.**
+LFM3 QAD scored 3/6 in 62.08 s, below the earlier 128-token arm's
+4/6. The weighted Qwen4 and LFM3 observer resumed. Preserve the
+four-source prompt for the next precision comparison. The higher
+priority Qwen4 changed-rule editor save and matched engine cases
+remain open.
+[Matched three-budget comparison](../../../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December 15:26 IST. Complete compact Qwen attachments and tune LFM3.**
+The Qwen3.5 Q6 profile matched the frozen packet, finished in 16.44 s
+and scored 2/6 review items. The LFM3 QAD 256-token reasoning arm
+is registered behind the weighted queue. It keeps the same four
+attachments, maximum output and deadline as the 128-token arm.
+[Native Qwen and LFM3 comparison](../../../reports/2026-12-16-qwen35-q6-continue-read-only.md)
+
+**16 December 15:20 IST. Complete the LFM3 attachment reasoning pair.**
+The 128-token native reasoning budget turned the empty output-limited
+case into a 4/6 final. Both runs used the same 507-token render and
+four exact files. Replay the same packet on compact Qwen with its
+existing thinking-off profile, followed by the weighted Qwen4 native
+queue and dedicated editor changed-rule save when admitted.
+[Matched native replay](../../../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+**16 December 15:13 IST. Close Q6 and resume with LFM3 attachments.**
+The enum fixed both previously mismatched severity values. The
+complete screenshot and omission replies each passed the frozen
+rubric. The next low-memory scope replays the four exact Continue
+attachments on LFM3 QAD through the native endpoint. It has the
+common 1,024-token output budget and 1,200-second request deadline.
+Qwen4 and the weighted LFM3 case retain admission priority.
+[Q6 results](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
+· [Four-file benchmark](../../../reports/2026-12-16-continue-matched-read-only.md)
+
+**16 December 15:11 IST. Record Bolt audio's admission and continue.**
+Peak available RAM was 6.838 GiB across 99 samples. The 7 GiB entry
+profile sent no requests. Keep the three pinned packets for the
+next eligible window. The serial handoff registered Qwen3.5 Q6 with
+only the severity enum changed. The weighted observer retains
+Qwen4 and LFM3 at their existing thresholds.
+[Exact admission and successor plan pins](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json)
+
+
 **16 December 15:00 IST. Finish Q8 abstention and register Bolt audio.**
 Q8 reproduced Q6's two final strings exactly. Both passed omission and
 scored 10/12 diagnostic fields. The Bolt audio observer samples for
@@ -1367,7 +1409,7 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,560 sealed attempts, 2,014 configurations and zero fully closed expanded checklists**. In the matched F16 and q8_0 K/V comparison both reused 4,121 tokens for exact repeat and zero for the middle edit. F16 needed 192 MiB K/V, dropped one fact in cold and repeat, and gained two exact citations. q8_0 retained all facts and needed 102 MiB. The next test moves the edited source into a new user message to offer an earlier checkpoint. The original broad precision and weighted queues remain unfinished.
+Earlier 16 December totals were **58 trained checkpoints with a response, 2,560 sealed attempts, 2,014 configurations and zero fully closed expanded checklists**. In the matched F16 and q8_0 K/V comparison both reused 4,121 tokens for exact repeat and zero for the middle edit. F16 needed 192 MiB K/V, dropped one fact in cold and repeat, and gained two exact citations. q8_0 retained all facts and needed 102 MiB. The next test moves the edited source into a new user message to offer an earlier checkpoint. The original broad precision and weighted queues remain unfinished.
 [Matched K/V precision](../../../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
 [Matched checkpoint comparison](../../../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
 [Qwen3.5 occupied context](../../../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)

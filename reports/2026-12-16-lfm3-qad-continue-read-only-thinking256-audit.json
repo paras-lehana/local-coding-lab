@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "native_report_sha256": "7bf3b2b162c735d15447752839ff99ffd56b04ef1f3e604f285a4bbfa780887b",
+  "unchanged_render_and_exact_budget_only": true,
+  "forced_native_reasoning_end": true,
+  "reasoning_characters": 1138,
+  "visible_characters": 2307,
+  "visible_words_whitespace": 316,
+  "quality": {
+    "facets": {
+      "rule_precedence": {
+        "pass": true,
+        "description": "Names the exact active and superseded Python rules, and cites the related merge contract."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "description": "Claims falsy overrides reach the assignment. The original elif value condition skips them."
+      },
+      "unknown_keys": {
+        "pass": false,
+        "description": "First claims the loop adds the key and later says it is dropped. The explanation contradicts itself."
+      },
+      "nested_ownership": {
+        "pass": true,
+        "description": "Correctly connects in-place update to the original nested dictionary shared with defaults."
+      },
+      "value_and_mutation_checks": {
+        "pass": true,
+        "description": "Proposes exact merge values and checking that mutation of returned data does not affect inputs."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "description": "Lists only three attached files and omits the Claude router."
+      }
+    },
+    "exact_facets": 3,
+    "total_facets": 6,
+    "within_250_word_limit": false
+  }
+}

@@ -53,7 +53,13 @@ The read-only result gives no credit for an accepted edit or updated source.
 
 ## Native queue
 
-At the evidence snapshot, all 270 admission samples were below the applicable
+A later native replay held the four sources fixed on LFM3 QAD. Its default
+reasoning used the full output allowance without visible text. With a 128-token
+reasoning budget it completed a 4/6 answer in 55.74 s.
+Compact Qwen3.5 Q6 then finished the same packet in 16.44 s with 2/6.
+[Exact model comparison](2026-12-16-qwen35-q6-continue-read-only.md)
+
+At the original evidence snapshot, all 270 admission samples were below the applicable
 commit floor. Available RAM peaked at 5.60 GiB and available commit at 6.62 GiB.
 The owned observer was still live. Qwen4 and LFM3 both require 12 GiB available
 commit. The compact Qwen3.5 path requires at least 6.75 GiB. Keep the existing
