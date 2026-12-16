@@ -7,6 +7,13 @@ The original, replacement and omitted WAV packets remain pinned
 for the next trial. No audio requests or quality grades were produced.
 [Exact availability and packet pins](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json)
 
+The second observer checked the same three payloads across 175 samples.
+Peak available RAM reached **5.241 GiB** and commit reached **7.582 GiB**,
+below the respective **7.0** and **8.0 GiB** floors. It closed before
+claiming a worker. The original, replacement and omitted WAV comparison
+remains open.
+[Second admission receipt](../../../reports/2026-12-16-bolt-e4b-audio-second-admission.json)
+
 
 **16 December · verify the projector on the actual screenshot.** The
 4K CPU profile decoded 253 image tokens over 16 batches. The 3.25 GiB

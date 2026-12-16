@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 20:39 IST. Close the second Bolt audio admission and compare the omission controls.**
+Bolt sent zero requests across 175 samples. Qwen3.5 Q4 now waits for
+the same 4K, 5.25 GiB RAM and 7.4 GiB commit entry profile. The first
+arm adds the verified absence sentence. The second keeps the original
+prompt and gives the diagnostics array `maxItems: 0`. It measures what
+the serving grammar can enforce. Keep this separate from intrinsic
+omission accuracy and keep the Qwen4 weighted and 16K plans active.
+[Bolt audio admission](../../../reports/2026-12-16-bolt-e4b-audio-second-admission.json) · [Original Q4 omission](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md)
+
 **16 December 20:31 IST. Test constructor edge cases and resume Bolt audio.**
 The isolated replay preserves 15 original frozen scores. Qwen4 Q4
 high/512 alone rejected both NaN and Boolean capacity. The two Q4

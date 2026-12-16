@@ -8,6 +8,11 @@ fractional expiry. The existing NaN column retains its previously verified
 selections. Unmeasured settings default to `not-tried`.
 [Current table pages](../reports/2026-12-16-experiment-tables-ttl-constructors-v1/index.md) · [Adoption receipt](../reports/2026-12-16-ttl-constructors-adoption.json)
 
+The 98 generated Markdown and CSV table files now use about **33.94 MiB**
+less space on E after lossless NTFS compression. Every table file still
+matches its published SHA-256 and NTFS file identity.
+[Allocation and byte verification](../reports/2026-12-16-ttl-constructors-table-ntfs-compression.json)
+
 **16 December. Seal the Q4 visual and Q4 inventory controls.** The ledger
 has **2,682 snapshots across 2,135 configurations**. Two Qwen3.5 Q4
 vision cases and five Qwen3 Q4 inventory requests add seven native

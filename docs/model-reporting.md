@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**16 December. Verify the constructor and audio records.**
+Nine models now link the separate cache constructor results. Bolt E4B
+links its second audio admission and still owes a native audio answer.
+The roster audit verifies 157 distinct checklist reports alongside
+53 distinct native-response reports. There are 58 reply-observed
+checkpoints and 58 open expanded checklists.
+[Checklist roster](../catalog/candidate-roster-50.json) · [Constructor matrix](../reports/2026-12-16-ttl-constructors-across-archive.md)
+
 **16 December. Bind the compact-model attachment and modality rows.**
 Named evidence pins record Qwen3.5 image and omission quality, LFM3
 attachment precision and reasoning, and Bolt's partial image plus

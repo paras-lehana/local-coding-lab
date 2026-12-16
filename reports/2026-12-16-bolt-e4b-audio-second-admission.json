@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "model": "NVIDIA Nemotron 3.5 Bolt E4B Q4_K_M",
+  "scope": "4K CPU audio, original, replacement and omitted",
+  "native_requests": 0,
+  "sample_count": 175,
+  "elapsed_seconds": 539.9631576538086,
+  "physical_ram_peak_gib": 5.240589141845703,
+  "available_commit_peak_gib": 7.581951141357422,
+  "admission_floors": {
+    "load_min_ram_free_gib": 7.0,
+    "stop_min_ram_free_gib": 3.25,
+    "load_min_commit_available_gib": 8.0,
+    "stop_min_commit_available_gib": 5.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "request_identities": {
+    "omitted-audio": "f045fb28b011676d2fa15a5e3776d0d93fe0bb62e16f9a72aeb63f8083243b9f",
+    "spoken-config-original": "e48d9c354575530ad47159c5414ecd5ba55cfbb2b7d914ce655f44d8ade5649a",
+    "spoken-config-replacement": "ae614552139de3100dda371bf856d683672fd569416c06d60a8d15c1016d2330"
+  },
+  "native_scope_absent": true,
+  "outcome": "capacity-or-priority-deferred",
+  "previous_admission_sha256": "a064528442817cbcf113e41632be9d726afdbb300de5773c098d0f8af1ffdeb4",
+  "source_sha256": {
+    "plan.json": "19297853679e14f7288c41296093580d00b321d36ebb6de8dcbf597acae8a4a8",
+    "result.json": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+    "waiting.json": "67db33b6808f54a35f925c037f0ca9e15caa2b8cec46ad95f041410fcd6a3f99",
+    "samples.jsonl": "690d8bff5d4f0c15a344a187d8461da3faa6e8a115f44dd85dde78308d1bd6a3",
+    "run_audio_retry.py": "8d957fb2a7a48e395f26a7b52b58b201e40bdd1b05e2dbcd94da74ba90977414"
+  }
+}
