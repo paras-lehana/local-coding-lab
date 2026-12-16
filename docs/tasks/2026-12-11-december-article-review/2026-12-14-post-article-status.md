@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Establish the next signed Strata Qwen4 trial.**
+Eight source routing cases passed for Control 0.1.82. The pinned CUDA 13
+Qwen4 package supports SM86 and the RTX 3080's installed driver.
+Fresh Compact from the verified local inventory needs 38.87 GiB free.
+[Exact package and staging check](../../../reports/2026-12-16-strata-232-windows-route-and-storage.md)
+
 **16 December. Verify the native build and editor prerequisites.**
 Tandem v0.7.2 has all 4,858 upstream files staged. The configure preflight
 measured 5.07 GiB of available Windows commit against the 12.25 GiB floor.

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify the Strata 0.2.32 Qwen4 route and storage.**
+The feed signature and eight route cases passed. The Windows CUDA 13
+Qwen4 geometry package supports this Ampere card and invokes
+`strata.exe`. Fresh Compact v2 needs 38.87 GiB free including runtime,
+conversion and reserve. Only metadata and source were fetched.
+[Signed release and local disk check](../reports/2026-12-16-strata-232-windows-route-and-storage.md)
+
 **16 December. Advance from LFM3 to the mixed K/V control.**
 LFM3's 1,536-output retry reached two consecutive qualifying samples out
 of the five required for review and sent zero requests. The next observer

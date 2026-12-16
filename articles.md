@@ -410,6 +410,15 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December ? verify the Strata 0.2.32 Windows route and disk requirement.**
+  Control 0.1.82 and the Qwen4 component 0.1.81 are pinned by signed feed
+  157. The CUDA 13 package supports SM86 and the installed driver. The
+  new NVIDIA route invokes `strata.exe` from a package whose name contains
+  `q4-lite`. No reusable Compact weights or lookup of the pinned sizes
+  appeared in the lab model directories. Fresh text-only Compact v2 needs
+  38.87 GiB free in the staged comparison. E had 12.73 GiB available.
+  [Verified Windows route and storage](reports/2026-12-16-strata-232-windows-route-and-storage.md)
+
 - **16 December · stage Tandem v0.7.2 for Windows.** Verified all 4,858
   release files against the pinned Git tree, then reverified them after
   compressing the lab-owned source directory. The SM86 configure recipe

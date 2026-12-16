@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify Strata's exact Windows package and disk gate.**
+The signed feed and pinned Control route select the Qwen4 SM86 shape
+package and its `strata.exe`. The fresh Compact v2 and v3 setups need
+38.87 and 42.38 GiB free with runtime staging, conversion and the lab
+reserve. The known model directories have no matching reusable pack.
+[Signed package and local storage check](../../../reports/2026-12-16-strata-232-windows-route-and-storage.md)
+
 **16 December. Move to the mixed K/V comparison.**
 The LFM3 retry closed after 197 samples and no requests. Qwen3.5 now has
 a registered 32K CPU comparison of Q8 keys with Q4 values versus Q8 keys
@@ -95,10 +102,11 @@ paths in distinct comparisons. [Article follow-up and source](../../../articles.
 
 **16 December. Update the engine build and draft sequence.**
 Build Tandem v0.7.2 for the next full Windows comparison with v0.6.0 as
-the linked control. For Strata 0.2.32 use engine 0.1.81 on one already
-verified Compact pack before considering the 37.1–43.6 GB ISTA variants.
-Record the actual executable and draft setting. Reuse the same target
-and source fixtures for drafting off, MTP and DFlash2. The current native
+the linked control. For Strata 0.2.32 use Control 0.1.82 and the CUDA 13
+Qwen4 component 0.1.81. Start with Compact v2 when the 38.87 GiB storage
+check passes. The lab folders yielded no reusable Compact pack. Record
+the actual executable and draft setting. Reuse the same target and source
+fixtures for drafting off, MTP and DFlash2. The current native
 scores retain their recorded engines and settings.
 [Release and artifact research](../../../articles.md#engine-release-follow-up)
 

@@ -11771,3 +11771,10 @@ checkpoint meets this fixture's citation requirements.
   Q8 editor evidence. Verify the actual Git blobs and worktree bytes of
   all three existing Q4 Lantern variants against the frozen trial.
   [Current source and planned delivery](../reports/2026-12-16-qwen35-editor-source-refresh.md)
+
+## 16 December 2026 ? Pin the Strata Windows package and storage
+
+- Verify the signed feed, exact Qwen4 SM86 package and current Control
+  route before fetching weights. Check the maintained local model paths
+  for reusable artifacts and size fresh staging with conversion outputs.
+  [Windows route and storage results](../reports/2026-12-16-strata-232-windows-route-and-storage.md)

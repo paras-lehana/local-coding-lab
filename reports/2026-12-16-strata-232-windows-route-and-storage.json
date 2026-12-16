@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-16",
+  "source_commit": "5b5df5c206da229f3b68069034b8f85d7eff482b",
+  "annotated_tag": "cacff94df7ebc8e77a221ff56aa129b52d354c38",
+  "upstream_release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.32",
+  "signed_feed_sequence": 157,
+  "signed_feed_sha256": "9c04eb86b1c9318d84bf6f3fd5648b6873e342831dac7865d7e0ed7508f90d56",
+  "signed_feed_signature_sha256": "823d2925090e25dc5f7693796181aacb48b1f641412ef58abcd7cee1b0576227",
+  "key_document_sha256": "9f359cb594231e159c2829bc2cece794cc6d3ae925984a3a3873b34c80a10de6",
+  "ed25519_verified": true,
+  "mutated_feed_rejected": true,
+  "source_blobs": [
+    {
+      "path": "terminal/strata_control/engine_component.py",
+      "git_blob": "afa89dbe471483ae6e76c2b79e08bcf3f8eb3e9b",
+      "bytes": 85005,
+      "sha256": "5238102c12dc0c16894ac4a8599e9200197c4840b7c63a314fbd26df35447b0f"
+    },
+    {
+      "path": "terminal/strata_control/engine_update.py",
+      "git_blob": "79f63afdc2b2e56ee5839daaf7c5bb54a29f131e",
+      "bytes": 27631,
+      "sha256": "4076173a92522ddef753532e8b82d456407a8544c9632c00394dfef7a8c8a9f6"
+    },
+    {
+      "path": "terminal/strata_control/qwen4_family.py",
+      "git_blob": "75efb8309d4e853e9e1cba466efd82e0bd7c7c5c",
+      "bytes": 232183,
+      "sha256": "04e2df9f4276493963eb674c7f3222776bcb37705845f8558c997a9f44465fee"
+    },
+    {
+      "path": "terminal/strata_control/qwen4_fit.py",
+      "git_blob": "45e852ed03c8564c9ac0ca8accd1ff6793a8ae8f",
+      "bytes": 72055,
+      "sha256": "87f31b384a418d28839a2a2ca2f08932a06d42631fcdabf479d2f50b1d9ac57c"
+    },
+    {
+      "path": "terminal/strata_control/shape_engine.py",
+      "git_blob": "41b24dc14818216717ec3f111ed041ac25d5fc35",
+      "bytes": 44832,
+      "sha256": "d45d00bada3945cdd5794baf4ca66be47cc5f783fe4dc540cda311e3ef753a4b"
+    },
+    {
+      "path": "terminal/strata_control/strata_manifest.py",
+      "git_blob": "259883c28b53f9cc1aca4ae52c52ee1f61d0977d",
+      "bytes": 12685,
+      "sha256": "f1c0a0c7cf4ec0ed6a889e950d67920a1f64112b86ecb45e9c95bc60a98b2b5e"
+    },
+    {
+      "path": "terminal/strata_control/update_keys.json",
+      "git_blob": "006e30e5977c7bf2ed92e045df838c6a9a75d5c3",
+      "bytes": 359,
+      "sha256": "9f359cb594231e159c2829bc2cece794cc6d3ae925984a3a3873b34c80a10de6"
+    }
+  ],
+  "control_package": {
+    "entry": "strata.py",
+    "format": "zip",
+    "installed_bytes": 209143832,
+    "platform": "windows-x86_64",
+    "sha256": "31a75738cb7ec5e8c2d9c4a82d8bbfa553a66edc0e58296b18787b66cbb78fde",
+    "size": 63794388,
+    "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.32/strata-control-0.1.82-windows-x86_64.zip"
+  },
+  "qwen4_sm86_shape_packages": [
+    {
+      "archs": [
+        "sm_60",
+        "sm_61",
+        "sm_70",
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_120",
+        "sm_89",
+        "compute_89"
+      ],
+      "backend": "cuda",
+      "build_id": "fb649f5f43bb+cuda12.9",
+      "features": [
+        "strata_on_main",
+        "strata_q4s_tier",
+        "strata_spec_long_ctx"
+      ],
+      "format": "tar.gz",
+      "installed_bytes": 1246626793,
+      "manifest_sha256": "8d1513662ecf07c74c609c774c23b96b96d6c11c9582ca0ea3a4f4188a124fa0",
+      "min_driver": {
+        "nvidia": "576.02"
+      },
+      "min_runtime": "0.1.81",
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "2ee7a348d06d1cbd322b5cc9a5eb80dedfd295f35e7169c64ffd55394db75134",
+      "shape": "q4_lite",
+      "size": 794059901,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.32/strata-q4-lite-0.1.81-windows-x86_64-cuda-cuda12.tar.gz",
+      "variant": "cuda12",
+      "version": "0.1.81"
+    },
+    {
+      "archs": [
+        "sm_75",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "backend": "cuda",
+      "build_id": "fb649f5f43bb+cuda13.0",
+      "features": [
+        "strata_on_main",
+        "strata_q4s_tier",
+        "strata_spec_long_ctx"
+      ],
+      "format": "tar.gz",
+      "installed_bytes": 798860769,
+      "manifest_sha256": "e103f39636f81188d8bb81e8649d290cf8ecf3c44ae8592bf30e368be4fdb407",
+      "min_driver": {
+        "nvidia": "580.65"
+      },
+      "min_runtime": "0.1.81",
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "d2735355a69d77e145a6a6109ccf5323097e9350bc5b2a1cfee4fe9ca4056e0b",
+      "shape": "q4_lite",
+      "size": 532192509,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.32/strata-q4-lite-0.1.81-windows-x86_64-cuda-cuda13.tar.gz",
+      "variant": "cuda13",
+      "version": "0.1.81"
+    }
+  ],
+  "generic_sm86_packages_for_reference": [
+    {
+      "archs": [
+        "sm_60",
+        "sm_61",
+        "sm_70",
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_120",
+        "sm_89",
+        "compute_89"
+      ],
+      "backend": "cuda",
+      "build_id": "fb649f5f43bb+cuda12.9",
+      "format": "tar.gz",
+      "installed_bytes": 1223699292,
+      "manifest_sha256": "2c0026adb05bbcbe2ade55ea3a0e1e03e5e548e74a507622ea48822023759ca7",
+      "min_driver": {
+        "nvidia": "576.02"
+      },
+      "min_runtime": null,
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "21366b0043e3c5db3b2be4bd092bce36ed29319fbeb13a338629ce84b7d63bc3",
+      "size": 785444026,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.32/strata-engine-0.1.81-windows-x86_64-cuda-cuda12.tar.gz",
+      "variant": "cuda12",
+      "version": "0.1.81"
+    },
+    {
+      "archs": [
+        "sm_75",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "backend": "cuda",
+      "build_id": "fb649f5f43bb+cuda13.0",
+      "format": "tar.gz",
+      "installed_bytes": 785105748,
+      "manifest_sha256": "fbbaf3e77022fefc3cb8e88c2efc896e1def9f5050007b0e54ba94b8296538a1",
+      "min_driver": {
+        "nvidia": "580.65"
+      },
+      "min_runtime": null,
+      "notes": "",
+      "platform": "windows-x86_64",
+      "sha256": "9917b4fd51d591acfa1be04a80e4ca86bd31d6f40a4879c0ea57e0a895c0f8f7",
+      "size": 527247796,
+      "url": "https://github.com/Niko1221/Strata/releases/download/v0.2.32/strata-engine-0.1.81-windows-x86_64-cuda-cuda13.tar.gz",
+      "variant": "cuda13",
+      "version": "0.1.81"
+    }
+  ],
+  "windows_display_driver": "32.0.16.2147",
+  "nvidia_driver_normalized": "621.47",
+  "preferred_arm": "CUDA 13 Qwen4 geometry package running strata.exe, one slot, no draft or vision.",
+  "source_route_tests": [
+    {
+      "build": "Compact",
+      "backend": "cuda",
+      "env": {},
+      "arguments": {
+        "vram_gib": 10,
+        "ctx": 2048,
+        "ram_gib": 64
+      },
+      "program": "strata.exe"
+    },
+    {
+      "build": "Compact",
+      "backend": "cuda",
+      "env": {
+        "STRATA_QWEN4_ON_MAIN": "0"
+      },
+      "arguments": {
+        "vram_gib": 10,
+        "ctx": 131072,
+        "ram_gib": 64,
+        "parallel": 4,
+        "pictures": true
+      },
+      "program": "strata.exe"
+    },
+    {
+      "build": "Compact",
+      "backend": "cuda",
+      "env": {
+        "STRATA_QWEN4_ON_MAIN": "0",
+        "STRATA_QWEN4_SAVED_ROUTE_Q4LITE": "1"
+      },
+      "arguments": {},
+      "program": "strata-q4-lite.exe"
+    },
+    {
+      "build": "Balanced",
+      "backend": "cuda",
+      "env": {},
+      "arguments": {},
+      "program": "strata.exe"
+    },
+    {
+      "build": "Ultra",
+      "backend": "cuda",
+      "env": {},
+      "arguments": {},
+      "program": "strata.exe"
+    },
+    {
+      "build": "Compact",
+      "backend": "hip",
+      "env": {},
+      "arguments": {},
+      "program": "strata-q4-lite.exe"
+    },
+    {
+      "build": "Compact",
+      "backend": "hip",
+      "env": {
+        "STRATA_QWEN4_ON_MAIN": "1"
+      },
+      "arguments": {},
+      "program": "strata.exe"
+    },
+    {
+      "build": "Compact",
+      "backend": "sycl",
+      "env": {},
+      "arguments": {},
+      "program": "strata.exe"
+    }
+  ],
+  "checked_upstream_disk_boundary_cases": 2,
+  "storage": {
+    "free_bytes": 13664804864,
+    "reserve_bytes": 13421772800,
+    "existing_bytes_over_reserve": 243032064,
+    "control_and_cuda13_shape_archives_and_unpacked_bytes": 1603991498,
+    "upstream_compact_text_conversion_estimated_bytes": 3700000000,
+    "upstream_free_headroom_after_outputs_bytes": 5000000000,
+    "paths_checked": [
+      "E:/llm/models",
+      "E:/llm/Strata-data/models",
+      "E:/llm/Strata-data/packs"
+    ],
+    "matching_artifact_sizes_or_names": [],
+    "compact_v2": {
+      "text_payload_bytes": 23009555440,
+      "combined_bytes": 41735319738,
+      "shortfall_bytes": 28070514874
+    },
+    "compact_v3": {
+      "text_payload_bytes": 26782839792,
+      "combined_bytes": 45508604090,
+      "shortfall_bytes": 31843799226
+    }
+  },
+  "downloads": "Only release metadata and seven source files. No app, engine archive or model weights transferred.",
+  "native_requests": 0
+}
