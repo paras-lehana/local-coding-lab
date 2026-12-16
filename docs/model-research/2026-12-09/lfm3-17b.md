@@ -617,3 +617,13 @@ The offline grader waits for the closed retrieval Job. It requires the exact too
 Vision, audio and image output are inapplicable to this text checkpoint. The LFM3 family lists other checkpoints for those modalities. The native short-response screen is complete. File, coding, occupied-context, higher-precision, editor and held-out trials remain pending.
 
 On 13 December, the 1 GiB Q6 CPU file arm finished its artifact and Windows history review at 4.67 GiB available. The observer handed off at 5.01 GiB, and the worker measured 4.97 GiB against its 5 GiB entry floor. It returned before starting the server. The original LFM3 observer resumed, and this attempt produced zero model requests. [Admission measurements and control cases](../../../reports/2026-12-13-lfm3-q6-file-arm-pre-reviewed-admission.json)
+
+## 16 December ? QAD four-source implementation
+
+With the matched stock Q6 input and a 128-token enforced reasoning budget,
+QAD reached 1,024 generated tokens in 105.17 seconds. It ended inside
+`merge_config`, so there is no comparable behavior grade. This result is
+separate from QAD's three completed inventory samples and from the
+four-attachment question where it scored 4/6.
+[Implementation report](../../../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
+? [Three-seed inventory scores](../../../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)

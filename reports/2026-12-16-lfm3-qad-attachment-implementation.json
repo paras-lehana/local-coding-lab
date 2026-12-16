@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-QAD-Q4_0",
+  "scope": "native API implementation",
+  "benchmark": "four-source-merge-implementation-v1",
+  "profile_argv": [
+    "E:\\llm\\runtimes\\b13016-noprefetch-cpu-qwen4-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\lfm3-1p7b-qad-q4_0-cd0c74c\\LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-merge-implementation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "reasoning_budget_tokens": 128,
+  "context_tokens": 4096,
+  "output_token_cap": 1024,
+  "request_deadline_seconds": 1200,
+  "source_only_clarification": null,
+  "working_set_gib": 1.25,
+  "native_admission": {
+    "time": 1797427017.740207,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.345123291015625,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 7.693347930908203,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6508.0,
+    "gpu_c": 39.0,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "controller_sha256": "a81ae5a97b7f10e71e66913f889618c601afe03bf34d05d9f5e7a15f8edf1e6d",
+  "plan_sha256": "0b9438f295a270d7ffd215219dd9443d431c788f7d751332559b5676e92579b1",
+  "verified_matched_text": true,
+  "native_result_sha256": "61120ba29601538774518148dbe6236aee6affe4dd3decc7b7d6d29683fdb010",
+  "native_result": {
+    "status": "incomplete",
+    "answer": "```python\n\"\"\"Deliberately buggy synthetic fixture. Never import this as lab code.\"\"\"\n\n\ndef merge_config(defaults, overrides):\n    \"\"\"Merge *overrides* into *defaults*.\n\n    Rules from docs/config-contract.md:\n        - Recurse only when BOTH values at a key are dictionaries.\n        - Otherwise the override replaces the default (including lists,\n          False, None, 0, empty containers).\n        - Unspecified default keys and previously unknown override keys survive.\n        - Neither argument may change. The result must share no mutable dict/list\n          with either argument, even under nested lists and across repeated calls.\n        - Raise TypeError if a non-dictionary root argument is passed as both\n          defaults and overrides for the same key (i.e., trying to merge dicts into\n          non-dict values).\n\n    Parameters:\n        defaults: dict \u2013 base configuration (may contain nested dicts).\n        overrides: dict \u2013 keys/overrides to apply.\n\n    Returns:\n        A new deeply independent dictionary that is a shallow copy of *defaults*\n        with the appropriate updates applied. Mutations on the returned object\n        must not affect either *defaults* or *overrides*.\n\n    Raises:\n        TypeError: if for any key present in both arguments, the corresponding\n                    values are both dicts and we attempt to merge them (i.e.,\n                    we should recurse only when BOTH are dicts; but also raise\n                    if one is a dict and the other is not? Let's read contract:\n                    \"Recurse only when BOTH values at a key are dictionaries. Otherwise\n                    the override replaces the default, including lists, False, None,\n                    0, and empty containers.\" So we should recurse only if both are dicts.\n                    If one is dict and other not, then override replaces (i.e., assign).\n                    However, there's also \"Do not silently replace a non-dictionary root\n                    argument: raise TypeError.\" That suggests that if we try to merge two\n                    values where at least one is not a dict? Actually the phrase: \"Do not\n                    silently replace a non-dictionary root argument: raise TypeError.\"\n                    Means if both arguments are dicts, but maybe they want to ensure we don't\n                    modify original dicts. But raising TypeError for non-dict root? Let's parse.\n\n    Implementation notes:\n        - Return a new dict (deep copy of defaults) and update with overrides.\n        - For each key in overrides:\n            * If key not in result: add it (preserve unknown keys).\n            * Else if both result[key] and value are dicts: recursively merge them.\n            * Else: replace result[key] with value (override wins). But also need to ensure we don't\n              mutate the original dict or list. So we should create a new dict for the merged\n              nested dict, not modify existing.\n\n    Also add assertions for both value correctness and mutation isolation.\n\n    \"\"\"\n    # We'll implement using copy.deepcopy? But that would share mutable objects.\n    # Need to ensure no shared references: For each key, if we need to update a nested dict,\n    # we should create a new dict (shallow copy of the existing one?) Actually we want deep\n    # independent. So for merging two dicts, we can do result[key] = {**result[key], **value}\n    # but that creates new dict objects; fine.\n\n    import copy\n\n    if not isinstance(defaults, dict):\n        raise TypeError(\"defaults must be a dictionary\")\n    if not isinstance(overrides, dict):\n        raise TypeError(\"overrides must be a dictionary\")\n\n    result = copy.deepcopy(defaults)  # shallow? deep to avoid sharing nested mutable objects?\n    # But we need to preserve unknown keys and nested defaults. Using deepcopy ensures no shared\n    # references. However, deepcopy of default dict may cause issues if it contains circular refs,\n    # but fine for this fixture.\n\n    for key, value in overrides.items():\n        if key not in result:\n            # add new key with value (value could be any type)\n            result[key] = copy.deepcopy(value)  # ensure independent?",
+    "finish_reason": "length",
+    "error": "output_limit_or_empty_or_nonfinal_answer",
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 499,
+      "total_tokens": 1523,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 11748.54,
+      "prompt_per_token_ms": 23.544168336673348,
+      "prompt_per_second": 42.47336264761408,
+      "predicted_n": 1024,
+      "predicted_ms": 93345.439,
+      "predicted_per_token_ms": 91.2467634408602,
+      "predicted_per_second": 10.959292826294384
+    },
+    "input_tokens": 499,
+    "terminal_stream_verified": false,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 105.17200000002049,
+      "finish_reason": "length",
+      "first_event_seconds": 11.827999999979511,
+      "first_content_seconds": 21.531000000075437,
+      "error": null
+    },
+    "request_sha256": "9205db9d8a1c9235b246c94a6fea2951e8845978c3355d31e2b7432ede8fd99d",
+    "response_sha256": "1cc84ce8c1440a16ade05f85340347b36ec438836a9f0e3b4527d623b3382746",
+    "stream_sha256": "59d14b95e93296d3b5350ba8b2c1015af797242397c89f3c5a5110b0ff21eca7"
+  },
+  "native_job_receipt_sha256": "b10f3b637d8245bc520efc08622b8b2aba78c8f44f4ee3fd174c722d0c49c2ec",
+  "events_sha256": "8e1545ea07f62b629af68a9c6796180c5873701fe1fbc4774528cf4e66a54b69",
+  "behavior_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+  "qwen_reference_payload_sha256": "359467826e06c1a740d84f85f0184fdb5fd530c08999559f902f7eb326164e90",
+  "q6_control": {
+    "request_sha256": "4ad39447d3489885324d4a3736eafa1d10af3830b8033759538c2157c1d8fab0",
+    "changed_request_fields": [
+      "model"
+    ],
+    "same_native_prompt": true,
+    "same_token_vector": true
+  },
+  "restoration_sha256": "5634d963fd313f9e41ad941da5e58f07099f95627ce6df012c014b1ca6f01dd1",
+  "request_sampling": {
+    "seed": 73,
+    "temperature": 0,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0
+  },
+  "native_reasoning_termination": {
+    "process_log_sha256": "711ea28b72b4d535e172719afa080375172378f47468c40185165b0578c1a5c3",
+    "budget_128_activated": true,
+    "forced_sequence_complete": true
+  },
+  "native_memory_gib": {
+    "ram_free_gib": {
+      "min": 3.7629470825195312,
+      "max": 5.5035858154296875
+    },
+    "commit_available_gib": {
+      "min": 6.890567779541016,
+      "max": 8.144153594970703
+    },
+    "process_working_set_gib": {
+      "min": 0.001922607421875,
+      "max": 1.1332550048828125
+    },
+    "process_private_gib": {
+      "min": 0.0003662109375,
+      "max": 0.2037506103515625
+    }
+  },
+  "server_stop_reason": "param1-cpu-short-worker-finished",
+  "partial_stream": {
+    "sha256": "59d14b95e93296d3b5350ba8b2c1015af797242397c89f3c5a5110b0ff21eca7",
+    "visible_characters": 4201,
+    "visible_fragments": 895,
+    "reasoning_fragments": 128,
+    "matches_full_1024_visible_prefix": false,
+    "first_visible_seconds": 21.531000000075437,
+    "last_stream_event_seconds": 105.17200000002049,
+    "terminal_finish_reasons": [
+      "length"
+    ],
+    "visible_sha256": "ce143f95dca7a338a6f5a0a827e20ac190d591975faab57d80f0d06a8434d542"
+  },
+  "available_ram_min_gib": 3.7629470825195312,
+  "disposition": {
+    "status": "incomplete",
+    "finish_reason": "length",
+    "behavior_groups_passed": null
+  }
+}

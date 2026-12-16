@@ -1,5 +1,16 @@
 # December article follow-up and experiment cursor
 
+**16 December 18:54 IST. Follow the Bonsai deferral with the four-source QAD comparator.**
+Bonsai's 151 samples reached 9.410 GiB available commit against a
+9.5 GiB entry requirement. The observer exited before native dispatch.
+The QAD comparator then closed with a length finish after 1,024 generated
+tokens. The larger output request is queued at the existing limits. The
+only request field change from the QAD baseline is `max_tokens`. The
+longer collection window is limited by the oldest weighted observer's
+remaining ownership time.
+[Comparator and retry](../../../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
+? [Bonsai admission](../../../reports/2026-12-16-bonsai-plain-after-qad-admission.json)
+
 **16 December 18:40 IST. Complete the QAD inventory seed run and advance to Bonsai.**
 Seeds 73, 74 and 75 scored 13/18, 13/18 and 9/18 carried stock. The two
 new runs matched the 170-token native input and the 128-token reasoning

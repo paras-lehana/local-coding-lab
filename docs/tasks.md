@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**16 December 18:54 IST. Seal the QAD implementation cap and track the exact retry.**
+The CPU QAD 4K arm used the same 499 native input tokens as stock Q6.
+Its first visible code arrived at 21.53 seconds. It ran through the
+1,024-token cap in 105.17 seconds, ending inside the proposed function.
+The Job closed with unchanged tracked Windows events. Bonsai's plain
+control had no requests at 9.410 GiB peak available commit. The QAD
+2,048-token request now waits for an admission window long enough for
+its collection deadline.
+[Implementation record](../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
+? [Bonsai admission](../reports/2026-12-16-bonsai-plain-after-qad-admission.json)
+
 **16 December 18:40 IST. Grade the completed QAD seeds and advance to Bonsai.**
 The new QAD samples scored 13/18 and 9/18 on carried-stock behavior.
 Together with seed 74, median carried behavior is 13/18. The 16K Qwen3

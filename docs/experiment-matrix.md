@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the QAD four-source implementation limit.** The ledger
+has **2,668 snapshots across 2,122 configurations**. The new attempt
+matched the stock Q6 native input and exhausted the 1,024-token limit.
+All 2,667 prior attempt seals match. The clipped reply has no behavior
+grade.
+[Canonical adoption](../reports/2026-12-16-lfm3-qad-attachment-implementation-adoption.json)
+? [Current tables](../reports/2026-12-16-experiment-tables-lfm3-qad-attachment-implementation-v1/index.md)
+
 **16 December. Adopt the QAD seed replies and reconcile sampler metadata.**
 The ledger has **2,667 snapshots across 2,121 configurations**. The latest
 five records consist of three native requests and two metadata-only

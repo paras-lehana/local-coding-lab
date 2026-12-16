@@ -42,3 +42,10 @@ closed, the replacement admission watcher verified sixteen records
 from the closed scopes and retained the original order of Qwen4
 followed by the weighted six-file LFM3 run.
 [Exact admission and handoff](2026-12-16-bonsai-plain-admission-and-weighted-handoff.json)
+
+A second plain-control window after the QAD seed grades reached **9.410
+GiB** available commit and **7.166 GiB** available RAM across 151 samples.
+It exited without a native request. The 9.5 GiB entry and 8 GiB stop
+remain the matched Bonsai limits. The smaller LFM3 QAD four-source scope
+then ran and closed in the same serial queue.
+[Second admission receipt](2026-12-16-bonsai-plain-after-qad-admission.json)
