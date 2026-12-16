@@ -417,6 +417,17 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 | **Tandem.cpp vs Official llama.cpp**, Loengnavy | Tandem runs some expert-cache misses on CPU while others are fetched to GPU. On the cited 5070 Ti, Tandem/Strata scored 50.9/30.8 tok/s at a 32 GB RAM budget and 76.5/86.3 at 64 GB. | The ordering reverses with RAM. Recent upstream expert-cache controls also deserve a tuned baseline. A separate Windows route, moe-cache v0.3.9.2, ships a CPU/Vulkan kit with Qwen4 support and an exact-mode control. Its publisher reports no matched speed gain for this release. Keep an identical-weights stock versus plugin comparison separate from Tandem and Strata. [Pinned Windows engine check](reports/2026-12-10-windows-moe-cache-and-tandem-preflight.json) On our actual 10 GiB GPU and 31 GiB WSL guest the v0.5.3 launcher chose mmap, CPU experts and a GPU expert cache for both candidate packs. Fourteen selected launcher tests passed. No Tandem tokens were generated. [Pinned implementation](https://github.com/ewhacc/tandem.cpp/tree/59551209cc29eae785cc09cf1d9d78a4ea755acc) | Compare upstream cache off/on to the fork with the identical GGUF in the same OS, drafting and approximate routes initially off. Match cache bytes, occupancy and source workload. [Local preflight and measurement design](docs/tasks/2026-12-05-qwen4-35b-plan/2026-12-09-research-and-resume.md#engine-comparison) |
 | **Two 26B-Plus Models Under 6GB**, Anubhav | Bonsai's trained ternary PTQ1_0 is about 6 GB. The 5.4 GB custom Inkling build peaked at about 6.4 GB in the reported Apple test. The stronger Bonsai agent claim concerns recovering from failed tool results. Inkling's compact tests cover math and short Python, with a larger loss on Python. | Bonsai's three base packings store the same trained ternary weights. Our Bonsai passed 34/34 isolated cache behaviors, accepted a NaN TTL and miscopied one Devanagari value. The ordinary Mini IQ4_NL artifact is 17.63 GB. [PrismML](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) · [Compact Inkling pack](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB) · [Windows candidate](https://huggingface.co/ggml-org/Inkling-2-Mini-GGUF/tree/0bdc580634ceac4c4d921f452777bf44228de9af) | Compare PTQ1_0, Q2_0 and PQ2_0 with one slot, equal output budgets and verified request sampling. Add a separate publisher-preset rerun: Prism recommends medium or xhigh and documents low falling back near xhigh. Retest literal paths, the saved diff and recovery from a failed read. Require a repeated residual error and disjoint held-out set before fine-tuning. |
 
+In the December 16 implementation replay, moving the instruction root
+first did not repair the merge on Qwen3.5 0.8B Q4. It returned the buggy
+file byte for byte. Stock LFM3 Q6 produced a matching partial code prefix
+4.31 times sooner at a 1.50 GiB working-set cap than at 1.25 GiB, and both
+windows stopped on available RAM. The compact Qwen3 Q8 16K sync probe
+then showed a different failure: it tried to read and overwrite the rule
+file in its opening turn. These observations distinguish source order,
+memory pressure and tool behavior when testing claims about coding agents.
+[Matched implementation](reports/2026-12-16-qwen35-attachment-implementation.md)
+· [Native tool opening](reports/2026-12-16-qwen3-q8-native-sync-16k-stock.json)
+
 ### Engine release follow-up
 
 - **The Windows follow-up to the Mac app comparison.** On the same
