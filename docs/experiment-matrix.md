@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the QAD seed replies and reconcile sampler metadata.**
+The ledger has **2,667 snapshots across 2,121 configurations**. The latest
+five records consist of three native requests and two metadata-only
+corrections. The QAD additions earned two behavior grades. Both corrections
+retain the previous native evidence, and all earlier attempt seals match.
+[QAD adoption and correction counts](../reports/2026-12-16-lfm3-inventory-matched-sampler-adoption.json)
+· [Qwen3 read-only adoption](../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-adoption.json)
+· [Current tables](../reports/2026-12-16-experiment-tables-lfm3-inventory-matched-sampler-v1/index.md)
+
 **16 December. Seal the Qwen3 Q8 2K opening.** The stock catalog produced
 five stream fragments with the same 393-token render as the 16K reference.
 Available RAM crossed the stop floor before a complete call, and the

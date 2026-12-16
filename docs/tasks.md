@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December 18:40 IST. Grade the completed QAD seeds and advance to Bonsai.**
+The new QAD samples scored 13/18 and 9/18 on carried-stock behavior.
+Together with seed 74, median carried behavior is 13/18. The 16K Qwen3
+read-only arm attempted two reads before the single-call collector
+stopped. The ledger added both graded model replies, the partial Qwen3
+attempt and two separately labeled sampler corrections. Bonsai's exact
+plain control has a live observer with the previous resource limits.
+[QAD grades](../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)
+· [Read-only opening](../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json)
+
 **16 December 18:28 IST. Audit 25 matched inventory attempts and queue the QAD seeds.**
 All five archived groups matched their source, native sampler and attempt
 seals. Four groups completed five replies each. For LFM3 QAD, the two

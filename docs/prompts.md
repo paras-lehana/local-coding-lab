@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 18:40 IST | Complete the native QAD seed comparison, preserve exact sampler evidence and advance to the next model | [QAD scores and corrections](../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md) · [Qwen3 read-only response](../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json) |
+
 | 2026-12-16 18:28 IST | Keep working through model settings, verify existing seed coverage and advance the next qualifying model | [Matched inventory seed audit and QAD continuation](../reports/2026-12-16-inventory-matched-seed-cohorts-audit.md) |
 
 | 2026-12-16 18:17 IST | Continue the benchmark and verify editor evidence while available RAM prevents native dispatch | [Exact tool argument and archived replay verification](../reports/2026-12-16-editor-exact-tool-arguments-verification.json) |

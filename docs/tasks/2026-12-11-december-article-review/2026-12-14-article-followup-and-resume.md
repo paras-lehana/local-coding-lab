@@ -1,5 +1,18 @@
 # December article follow-up and experiment cursor
 
+**16 December 18:40 IST. Complete the QAD inventory seed run and advance to Bonsai.**
+Seeds 73, 74 and 75 scored 13/18, 13/18 and 9/18 carried stock. The two
+new runs matched the 170-token native input and the 128-token reasoning
+limit. The closed 16K Qwen3 read-only opener proposed two reads of
+`CLAUDE.md`. The one-call collector stopped before either read, so the
+whole edit and reread workflow stays open. Bonsai's exact plain stream
+control is sampling at 9.5 GiB available commit, behind the existing
+weighted Qwen4 and LFM3 order. The adopted sampler corrections preserve
+the older sealed rows and bind the corrected fields to their exact native
+requests.
+[QAD results and sampler corrections](../../../reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)
+· [Qwen3 read-only result](../../../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json)
+
 **16 December 18:28 IST. Verify the sampled inventory results and queue QAD.**
 The audit matched 25 archived attempts to the exact wire bytes and sealed
 ledger rows. Qwen3.5 Q4's 8/18 carried-stock result came from seed 74.

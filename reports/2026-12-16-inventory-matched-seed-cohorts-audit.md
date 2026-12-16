@@ -1,5 +1,9 @@
 # Inventory bug fix across matched sampling seeds
 
+The QAD follow-up subsequently completed. Its carried-stock results were
+13/18, 13/18 and 9/18 on seeds 73, 74 and 75.
+[QAD follow-up and corrected sampler records](2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)
+
 **The best compact score varied by seed.** Qwen3.5 0.8B Q4_K_M reached
 8/18 carried-stock checks at seed 74 and 0/18 at seeds 73 and 75. Qwen3
 0.6B Q8_0 returned 3/18 at all three sampled seeds. LFM3 QAD has a

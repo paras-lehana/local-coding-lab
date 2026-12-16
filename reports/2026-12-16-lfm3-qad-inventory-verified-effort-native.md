@@ -1,5 +1,11 @@
 # LFM3 1.7B QAD completes the budgeted inventory task
 
+The seed-73 and seed-75 follow-ups now complete the matched sampling
+cohort. Seed 73 repeated the 13/18 carried-stock score and seed 75 scored
+9/18. The actual sampled settings of this seed-74 run are confirmed in
+the follow-up and its ledger correction.
+[Full three-seed comparison](2026-12-16-lfm3-qad-inventory-matched-seeds-native.md)
+
 **QAD-Q4_0 finished in 23.56 seconds and scored 9/10 frozen and 13/18
 carried-stock.** The reply still used a Python fence. It rejects invalid
 quantities before making changes and aggregates duplicate SKUs. An

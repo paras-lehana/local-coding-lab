@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-16",
+  "scope": "LFM3 budgeted inventory seed-74 metadata",
+  "diagnosis": "The Q6_K and QAD rows inherited sampler fields from an older greedy anchor. The native reports and raw grades were already correct.",
+  "native_requests_added_by_the_corrections": 0,
+  "corrections": [
+    {
+      "configuration_id": "lfm3-1.7b-q6-k.cpu2k-q4-inventory-effort-sample-74-budget",
+      "old_attempt": "lfm3-1.7b-q6-k.cpu2k-q4-inventory-effort-sample-74-budget.r1",
+      "old_attempt_sha256": "9a7f729da0958933fee3b6c2a465d6f46e466e2cd44ac69dae87e0abd92fb307",
+      "old_index_sha256": "f6d2f44b04d28f96ec84dd29e0529e573635b6ccb18036ec6cc738d5cc32cd98",
+      "old_ledger_effective_sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0
+      },
+      "verified_sampling": {
+        "seed": 74,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_terminal": "length",
+      "native_evidence_path": "reports/2026-12-16-lfm3-q6-inventory-verified-effort-native.json",
+      "native_evidence_sha256": "94bee604c9782b89a13440aa3ed338307f79f7bacc23840ab752ac6d80987f1e",
+      "native_request_sha256": "b666989bfb5197a924d93f6628c5d81e6aaa34f38972d4e997ed64e50ef30c26",
+      "native_effective_settings_sha256": "31210a18bc2956ec9bd7f6332e75ba9a3b1fd5c8b9d0054f12bf84ff4adb1a13"
+    },
+    {
+      "configuration_id": "lfm3-1.7b-qad-q4-0.cpu2k-q4-inventory-effort-sample-74-budget",
+      "old_attempt": "lfm3-1.7b-qad-q4-0.cpu2k-q4-inventory-effort-sample-74-budget.r1",
+      "old_attempt_sha256": "55dba215d98ddef7aea8a0a636fdec65f34de0e70c293683353528b977bffd15",
+      "old_index_sha256": "f6d2f44b04d28f96ec84dd29e0529e573635b6ccb18036ec6cc738d5cc32cd98",
+      "old_ledger_effective_sampling": {
+        "seed": 73,
+        "temperature": 0,
+        "top_k": 0,
+        "top_p": 1.0,
+        "min_p": 0
+      },
+      "verified_sampling": {
+        "seed": 74,
+        "temperature": 0.3,
+        "top_k": 20,
+        "top_p": 0.95,
+        "min_p": 0
+      },
+      "native_terminal": "stop",
+      "native_evidence_path": "reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.json",
+      "native_evidence_sha256": "708f63472e328ebefb05216296c09980f9ae063e1bb9229da9227b5918253b9c",
+      "native_request_sha256": "9ccb838f49339196e3f284f8f4d1a871ee2daff41243953fc4f25dfce2f595d5",
+      "native_effective_settings_sha256": "31210a18bc2956ec9bd7f6332e75ba9a3b1fd5c8b9d0054f12bf84ff4adb1a13"
+    }
+  ]
+}

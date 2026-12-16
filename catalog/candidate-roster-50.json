@@ -3448,11 +3448,13 @@
         "supplied_rule_recovery": "On supplied Lantern reads, a nested schema preserved shape and missed both citations. The matched cue raised primary arithmetic from 0/5 to 4/5, kept fallback at 0/5 and invented values in the omitted-rule case. All three full cue cases failed.",
         "successful_read_citation_vocabulary": "Both native Lantern replies were byte identical to the cue-only comparison after the JSON schema allowed only paths from successful supplied reads. Both still cited AGENTS.md and failed the full case. Actual file traversal and a saved change remain open.",
         "sync_planner_stock_opening": "The stock 16K CPU opening returned a read and a save for CLAUDE.md in one turn. Both calls were rejected before execution. The changed-rule reread and two saved edits remain open.",
+        "sync_planner_read_only_opening": "With read_file as the only offered tool, the native 16K opening proposed two reads of CLAUDE.md. The single-call rubric stopped the turn before tool execution. No source or saved-edit grade was assigned.",
         "sync_planner_opening_2k_resource_stop": "The 2K stock opening matched the earlier 16K render and produced five incomplete tool-call fragments. Available RAM crossed the 2.5 GiB running floor. The read-only condition and the full saved-edit workflow remain open.",
         "full_checklist_complete": false
       },
       "checklist_evidence": {
         "sync_planner_stock_opening": {"evidence_reference": "reports/2026-12-16-qwen3-q8-native-sync-16k-stock.json", "evidence_sha256": "4e0631a0db7d319a9c506983be7a1eac460579f7361ffd30d872be50f93461ff"},
+        "sync_planner_read_only_opening": {"evidence_reference": "reports/2026-12-16-qwen3-q8-sync-16k-read-opening-native.json", "evidence_sha256": "80b58909cd07b7ed88343b376d8f64132923901136d9606b414f2d9b51566334"},
         "sync_planner_opening_2k_resource_stop": {"evidence_reference": "reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json", "evidence_sha256": "3f47039e32f6a7486f2d3d60bdae300543669683d72cf77c963d61838ea80e06"},
         "successful_read_citation_vocabulary": {"evidence_reference": "reports/2026-12-16-qwen3-q8-lantern-grounded-enum-native.json", "evidence_sha256": "5f46d658530e86eb35413f39a065b13299481f52a7e55770d276b5cfe0db433a"},
         "supplied_rule_recovery": {"evidence_reference": "reports/2026-12-16-qwen3-q8-lantern-read-and-calculate-native.json", "evidence_sha256": "81e1db9b2df86b70708699ed41ae29af39362113a0990ecec4bba5801c9a8ba9"},
@@ -3746,7 +3748,7 @@
         "useful_precision_and_settings": "Matched Q6 and Q4 awake cache controls scored 4/4 and 2/4. Q6 completed the native 1 GiB idle-history check. Its 1.5 GiB CPU diagnostic delivered six exact files and hit the final 1,024-token limit without visible text. In fresh final-only replays the verified 128-token reasoning cutoff yielded 3,126 characters of visible analysis, with no valid final at the overall cap. The original weighted arms remain queued.",
         "model_specific_usp": "Compact CPU KV and recurrent allocation measured. Both native deferred routes discovered the reader before reading the root and delivering all six exact files. Final facts, citations and matched precision remain open.",
         "live_vscode_latest": "not-tried",
-        "seeds_and_held_out": "Five Q4 seed requests reached the 512-token cap and the exact repeat matched. Two further requests reached 1,024 tokens, reproduced those prefixes, and showed unclosed visible thinking. Two effort trials verified the actual 128-token control and reached the output cap. Matched QAD delivered 9/10 frozen and 13/18 carried. Q6 stayed capped and matched those scores only in its exact fenced draft. Six-file and other tasks remain open.",
+        "seeds_and_held_out": "Five Q4 seed requests reached the 512-token cap. Two further requests reached 1,024 tokens. With the verified 128-token reasoning budget, QAD finished at seeds 73, 74 and 75, scoring 9/10, 9/10 and 8/10 frozen and 13/18, 13/18 and 9/18 carried. Q6 stayed capped and scored its exact fenced draft separately. Other held-out tasks and the real editor workflow remain open.",
         "report_retirement_review": "pending",
         "supplied_source_replay": "The QAD citation-enum replay with six supplied tool returns recovered 9/9 facts and 1/8 grounded citations.",
         "required_source_failure_replay": "With the required override missing, the combined failure-handling wording and nullable schema produced 1/7 required nulls and listed the failed file as read.",
@@ -3789,7 +3791,7 @@
         "source_instruction_schema_controls": {"evidence_reference": "reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.json", "evidence_sha256": "99391e7ed37cf2401359052ccc94ae4da516b430b92f1cfddb450ba4cac8e432"},
         "q6_bounded_real_files": {"evidence_reference": "reports/2026-12-16-lfm3-q6-bounded-real-files-native.json", "evidence_sha256": "06e41fa986a3d0b8e9274e56099763ca442e33629f5d7beec5591da167d81b85"},
         "q6_verified_final_reasoning": {"evidence_reference": "reports/2026-12-16-lfm3-q6-final-budget-native.json", "evidence_sha256": "923f0146dd71704b9fda1ae8e2377f0f8d587c7d2fdaaf4a84b5db6676005249"},
-        "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-verified-effort-native.json", "evidence_sha256": "708f63472e328ebefb05216296c09980f9ae063e1bb9229da9227b5918253b9c"},
+        "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-matched-seeds-native.json", "evidence_sha256": "3b17e85cc1469953442c20db3288b78991a81fb564dec2d05efc902affa21e2a"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-15-six-file-completion-after-source-delivery.json",
           "evidence_sha256": "8f28625db7c5fda676d66e0a4a649753cc6515a5715e0321e217986f448edc48"
