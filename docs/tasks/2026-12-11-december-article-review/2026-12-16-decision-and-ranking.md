@@ -134,6 +134,15 @@ plain. The frozen behavior grade remains open. The result adds
 latency evidence to the CPU draft comparison.
 [Matched Bonsai coding prefix](../../../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md)
 
+The extended Bonsai CPU run had emitted 501 tokens at 1,037.55 s by
+02:17 IST on December 17. Its visible text matched the bounded
+one-proposal arm byte for byte through that token. This is an in-flight
+observation. Final behavior and completion remain pending. The queue
+tries Qwen4's changed-rule case first when its memory checks pass, with
+the four-token Strata Inkling qualification as the fallback.
+[Extended Bonsai registration](../../../reports/2026-12-17-bonsai-extended-coding-registration.md) ·
+[Strata Inkling queue](../../../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
+
 The follow-on Strata 0.2.33 source check verified the Windows SM86
 package pins. Its new expert-order default adds a comparison with
 drafting off. The DFlash2 fix adds a backend activation check before

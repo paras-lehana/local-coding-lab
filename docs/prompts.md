@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 02:14 IST | Recover the exact Inkling input and stage the next guarded model probe | [Strata registration](../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md) · [Bonsai extended control](../reports/2026-12-17-bonsai-extended-coding-registration.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- The extended Bonsai coding run is still generating. Its final answer and isolated score are pending.
+- I recovered the exact 137-token Inkling SQL prompt and verified that it decodes back to the same bytes. The Strata GPU probe is queued behind Bonsai, with Qwen4 first if memory permits.
+- The Strata probe will generate at most four tokens to confirm the model runs. A complete SQL answer will need a separate check.
+```
+
 | 2026-12-17 01:50 IST | Close Bonsai's matched coding comparison and advance the test queue | [Matched result](../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md) · [Configuration matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

@@ -9,8 +9,10 @@ increased elapsed time by **206.64 seconds**. Both replies passed
 | 128 | 137 | 80.31 s | 125.02 s | 238 | 0/20 |
 | 512 | 137 | 251.92 s | 331.66 s | 683 | 0/20 |
 
-The verifier matched the actual 137 rendered token IDs and complete
-request payload. The launch arguments differed only by the reasoning
+The two native receipts matched on rendered text SHA-256 and the
+137-token count. The complete request payload matched. The offline
+follow-up reproduced both render receipts and recovered the exact
+token vector. [Input reconstruction](2026-12-17-strata-233-inkling-exact-prefix-registration.md) The launch arguments differed only by the reasoning
 budget. Both runs used native minimal effort and a 2,048-token output
 budget. Both stopped after complete raw SQL and had actually exhausted
 their respective reasoning budgets. The 512-token answer computes a

@@ -1,0 +1,78 @@
+{
+  "schema": "local-coding-lab/strata-233-inkling-exact-prefix-registration-v1",
+  "registration_sha256": "0283e0e1817933f4b8f92493853bcb0844fb02be9ef111a1f61ea5b9da21269a",
+  "priority_after_extended_bonsai": [
+    "qwen4-changed-rule",
+    "inkling-compact32-strata-cuda-first-four"
+  ],
+  "gpu_model": "NVIDIA GeForce RTX 3080 10 GiB",
+  "archive_render_match": {
+    "cap128": {
+      "captured_render_receipt_sha256": "d8e1462ce9ee4436631680a1a3f96022cb8fabfd17c1bc1d573188436d0ac02b",
+      "captured_request_sha256": "a83c445c4b27d8166067807c2ed884370c912d2571ea4be81c2c529d15cdf762",
+      "native_render_sha256": "43948e52f41e7609351fe700ba818342a03ebf1f0c5d82a26f5dda403bffc119",
+      "native_token_count": 137
+    },
+    "cap512": {
+      "captured_render_receipt_sha256": "d8e1462ce9ee4436631680a1a3f96022cb8fabfd17c1bc1d573188436d0ac02b",
+      "captured_request_sha256": "a61c1091685b010cd3ebb0e4bedd4d5e4b0a62c2d91ecbfaafc8bda1ccb21adc",
+      "native_render_sha256": "43948e52f41e7609351fe700ba818342a03ebf1f0c5d82a26f5dda403bffc119",
+      "native_token_count": 137
+    }
+  },
+  "native_input": {
+    "prompt_bytes": 740,
+    "prompt_sha256": "43948e52f41e7609351fe700ba818342a03ebf1f0c5d82a26f5dda403bffc119",
+    "prompt_tokens": 137,
+    "prompt_token_vector_sha256": "ce4fbca1e684b01a023e3d62ec8793dbebc6114f299096b05df3f7950ee55a41",
+    "cli_token_file_sha256": "d3bb9a3883f4b4819d4e6280cba029c6e4807a4127706f38d73e3c191e96b085",
+    "tokenizer_binary_sha256": "663c3c2cbe440325a925884a17610399d8e2d640d8244648a7fb510da3cd8d1c",
+    "tokenizer_receipt_sha256": "32e7f19c8adb8356e950dad2c7240a50e1c9b3c9271814298c91385ad8a75a23",
+    "tokenizer_log_sha256": "c9d7de5e6283bfab0813b7e4f878acbd48be5d71f3dd22ec579e4d4fb4b7337c",
+    "zero_tensor_metadata_sha256": "4724a3f47d4478a8fc6bdeccb3810d93b7d3b2fee3f426fd5088e7bfe2b9a0cf"
+  },
+  "readback": {
+    "prompt_byte_roundtrip": true,
+    "token_count": 137,
+    "decoded_prompt_sha256": "43948e52f41e7609351fe700ba818342a03ebf1f0c5d82a26f5dda403bffc119",
+    "control_token_ids": {
+      "<|message_model|>": 200001,
+      "<|content_thinking|>": 200008,
+      "<|content_text|>": 200004,
+      "<|end_message|>": 200010,
+      "<|content_model_end_sampling|>": 200006
+    },
+    "end_sampling_token_id": 200006
+  },
+  "weights_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+  "engine_sha256": "1a8a00e12439d5b96801262700dc4dc2c8fbb63473d5d02b3d1a4da4a3c9bb7c",
+  "argv_sha256": "78811f6bafee28a3d709785c3b2926f146058df7d67680866fadb364cd726fd3",
+  "guard": {
+    "load_min_ram_free_gib": 8.0,
+    "load_min_commit_available_gib": 11.0,
+    "load_min_vram_free_mib": 6144,
+    "stop_min_ram_free_gib": 3.0,
+    "stop_min_commit_available_gib": 6.0,
+    "stop_min_vram_free_mib": 1800,
+    "stop_gpu_c": 78
+  },
+  "process_commit_limit_bytes": 6442450944,
+  "job_commit_limit_bytes": 6979321856,
+  "wall_seconds": 240,
+  "max_generated_tokens": 4,
+  "settings": {
+    "context_tokens": 4096,
+    "slots": 1,
+    "kv": "FP16",
+    "temperature": 0,
+    "vram_experts_gib_setting": 1.25,
+    "ram_experts_gib_setting": 0.5,
+    "ssd_experts": true,
+    "reserve_vram_mib_setting": 2048,
+    "draft": "off",
+    "accelerator_fast_kernels": "off",
+    "tail_layer_skip": "off"
+  },
+  "preflight_native_requests": 0,
+  "quality_score": null
+}

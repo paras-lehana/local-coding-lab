@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 02:14 IST. Register the exact-input Strata GPU probe.**
+The vocabulary-only tokenization and decode round trip reproduced
+the archived Inkling SQL input. The live successor preserves Qwen4
+priority after Bonsai. The Strata fallback is limited to four tokens
+and has explicit host, commit and VRAM floors.
+[Native probe registration](../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
+
 **17 December 02:00 IST. Start the extended Bonsai CPU coding request.**
 The 1,536-token, 3,600-second request reached the native server with
 the same 164 rendered input tokens and command as the bounded

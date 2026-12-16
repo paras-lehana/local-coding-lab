@@ -1868,6 +1868,16 @@ available commit. Retain Qwen4's 16K priority on the next
 handoff and qualify the staged Strata Inkling engine separately.
 [Exact extended registration](../../../reports/2026-12-17-bonsai-extended-coding-registration.md)
 
+**17 December 02:14 IST.** The next owner is live and waiting for
+the extended Bonsai closeout. The vocabulary-only check recovered
+137 Inkling SQL prompt IDs from the exact 740-byte native render,
+verified against both CPU receipts and a byte-for-byte decode
+round trip. If Qwen4 16K cannot be admitted, the prepared Strata
+CUDA probe uses that vector, one 4K FP16 slot, drafting off and a
+four-token bound. Preserve any successful smoke as compatibility
+evidence. A complete SQL run and score follow separately.
+[GPU controls and exact input](../../../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

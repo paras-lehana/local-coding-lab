@@ -466,6 +466,14 @@ coding measurement with a different compact artifact from the
 5.4 GB pack mentioned in the article.
 [Matched local grading](reports/2026-12-17-inkling32-compact-frozen-sql.md)
 
+The staged Strata CUDA engine also opened the exact Compact32 artifact
+in a CPU-only metadata trial, peaking at 3.928 GiB of working set.
+The next GPU trial uses the reconstructed 137-token SQL prefix and a
+four-token allowance. It checks whether that engine can generate on
+the 10 GiB card. A complete answer needs a separate run.
+[Strata loader](reports/2026-12-17-strata-233-inkling-compact32-metadata.md) ·
+[Exact-input registration](reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
+
 In the December 16 implementation replay, moving the instruction root
 first did not repair the merge on Qwen3.5 0.8B Q4. It returned the buggy
 file byte for byte. Stock LFM3 Q6 produced a matching partial code prefix
