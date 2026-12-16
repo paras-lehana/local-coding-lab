@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Reproduce the QAD six-source tool detour.**
+All six previously verified file results were delivered in this
+native continuation. QAD emitted an unrelated lookup with no final
+text. The next monitored scope fixes tool choice to none without
+changing the historical source messages. The weighted queue remains
+in its established order.
+[Measured detour and resource profile](../../../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
 **16 December. Qualify one completed QAD inventory response.**
 QAD scored 9/10 frozen and 13/18 carried-state under the matched
 128-token native reasoning budget. Q6 reached the cap, though its
@@ -941,5 +949,5 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,536 sealed attempts, 1,990 configurations and zero fully closed expanded checklists**. The ledger includes the three Qwen3.5 precision arms plus the 512- and 1,024-token LFM3 runs. The roster pins the new evidence and keeps the remaining areas open.
+Current totals are **58 trained checkpoints with a response, 2,537 sealed attempts, 1,991 configurations and zero fully closed expanded checklists**. The ledger includes the three Qwen3.5 precision arms plus the 512- and 1,024-token LFM3 runs. The roster pins the new evidence and keeps the remaining areas open.
 [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md)

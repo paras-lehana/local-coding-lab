@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Continue LFM3 QAD from six verified file results.**
+The native model requested an irrelevant lookup and returned no
+answer. No new file read was executed. A matched final-only request
+is in admission monitoring.
+[Source history, tool call and observed settings](../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
 **16 December. Complete LFM3 QAD on the matched coding prompt.**
 The QAD reply stopped naturally in 23.56 seconds and scored 9/10
 frozen and 13/18 carried. Q6 hit the cap. Its separately selected

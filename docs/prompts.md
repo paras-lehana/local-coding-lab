@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Measure QAD using the archived six-file history.**
+[Observed tool detour and final-only follow-up](#16-december-2026--qad-six-source-continuation)
+
 **16 December. Close the budgeted LFM3 precision comparison.**
 [Completed QAD result and the Q6 draft](#16-december-2026--lfm3-qad-versus-q6-and-q4)
 
@@ -11417,3 +11420,45 @@ citations. Keep current file discovery claims tied to observed reads.
 
 QAD answered in 23.56 seconds. Its fenced inventory code had useful
 behavior and still failed the exact format and atomicity edge case.
+
+## 16 December 2026 — QAD six-source continuation
+
+### A. Executive summary
+
+QAD received all six earlier verified file results and asked for an
+unrelated lookup. It delivered no final answer.
+
+### B. Technical summary
+
+The 4K CPU profile processed 2,440 input tokens and activated its
+256-token reasoning budget. The exact subsequent tool request had an
+empty region code and no execution.
+[Native evidence](../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Use the actual project-like file context | Six source bodies match the frozen historical tool results. |
+| Verify model behavior after reading | One tool request and zero visible final characters. |
+| Continue the matrix | The final-only case is registered with the same history. |
+
+### D. Additional finding
+
+LFM3 redirected to a distractor tool even though the supplied files
+already answered the fixture's questions.
+
+### E. Pending
+
+Run the final-only replay. Live discovery, editor repetition and
+weighted model comparisons remain open.
+
+### F. Next decision
+
+Keep the exact history and change only the setting for the final
+tool choice.
+
+### G. Manager copy block
+
+The present round tests the use of historical file results. It
+reports no new QAD read and no grounded correctness score.

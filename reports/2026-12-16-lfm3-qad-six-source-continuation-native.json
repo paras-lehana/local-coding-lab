@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-16",
+  "model": "LiquidAI LFM3-1.7B QAD-Q4_0",
+  "scope": "One native continuation of six historical real fixture tool returns. No new tool actions.",
+  "archive_report_sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "controller_sha256": "d4338e60448f0d4dd7d80e8fbc94cdf34ecd55bb88774f64394649903c7eb693",
+  "profile_sha256": "072be5d014a7fb7463160a6e2e13c736ea63199d7a7a9eff1efe4b6b241aabad",
+  "artifact": {
+    "bytes": 1049615680,
+    "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+  },
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-file-continuation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "admission": {
+    "time": 1797383496.598326,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.086597442626953,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 5.4791412353515625,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6526.0,
+    "gpu_c": 32.53,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "job_sha256": "14bff38f737280000d8f2597857fd8c96ca55213faa6423f7d0b037175a63acc",
+  "monitor_progress_sha256": "a8fe8f0a6d25942ec1f2af9147dc1e92b39198305eef012299aa3ca4da480cf8",
+  "event_inventory_equal": true,
+  "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "supplied_source_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "original_archive_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+  "requested_reasoning_budget_tokens": 256,
+  "native_budget_log": {
+    "activation": [
+      [
+        208,
+        "0.04.193.996 I cmn  common_reaso: activated, budget=256 tokens"
+      ]
+    ],
+    "exhaustion": [
+      [
+        369,
+        "1.00.319.494 I cmn  common_reaso: budget exhausted, forcing end sequence"
+      ]
+    ],
+    "forced_end_complete": [
+      [
+        370,
+        "1.00.381.324 I cmn  common_reaso: forced sequence complete, done"
+      ]
+    ]
+  },
+  "native_log_sha256": "20646f7083c4e1256e455f9f99963b680ca0a723906bb2911309f5ef9e749350",
+  "render_sha256": "4456d601dc67a4d4a1104b978b70f1ce924afbca65e03c1e58f49e8bb85016ed",
+  "tokens_sha256": "a07deed88153a3e48e7ebafb9601190692ffbaae1e517b3e3611866f94901e5b",
+  "context_tokens": 4096,
+  "deadline_seconds": 245,
+  "resident_gib": 1.25,
+  "configured_output_tokens": 1024,
+  "observed_settings": {
+    "seed": 73,
+    "temperature": 0.0,
+    "top_k": 50,
+    "top_p": 0.949999988079071,
+    "min_p": 0.05000000074505806,
+    "n_predict": 1024,
+    "reasoning_format": "deepseek",
+    "requested_reasoning_budget_tokens": 256
+  },
+  "terminal": {
+    "status": "incomplete",
+    "finish_reason": "tool_calls",
+    "error": "worker_exit_2",
+    "usage": {
+      "completion_tokens": 274,
+      "prompt_tokens": 2440,
+      "total_tokens": 2714,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 2440,
+      "prompt_ms": 40377.301,
+      "prompt_per_token_ms": 16.54807418032787,
+      "prompt_per_second": 60.429992584199724,
+      "predicted_n": 274,
+      "predicted_ms": 16880.969,
+      "predicted_per_token_ms": 61.83505128205129,
+      "predicted_per_second": 16.172057421585215
+    },
+    "input_tokens": 2440,
+    "terminal_stream_verified": false,
+    "case_deadline_seconds": 245,
+    "wire_timing": {
+      "wall_seconds": 57.3281073999824,
+      "finish_reason": "tool_calls",
+      "first_event_seconds": 40.44556159997592,
+      "first_content_seconds": null,
+      "error": "unexpected_finish_reason"
+    },
+    "request_sha256": "f18dfaeae34ade39361d9e9c354c417bbc50c34fb6d36aabe92193f03158021a",
+    "response_sha256": "7142efc9dc959ca092025155d6edb4c4a3800487210ba13999241954e7c6ef60",
+    "stream_sha256": "b05be36cc3b726566218f41ccbfbd21e0584468ec2329a04ca908e49c24c54f8"
+  },
+  "wire_visible_characters": 0,
+  "wire_reasoning_characters": 794,
+  "peak_resident_gib": 1.1334304809570312,
+  "minimum_available_ram_gib": 3.8608932495117188,
+  "minimum_available_commit_gib": 5.02117919921875,
+  "original_output_grade": null,
+  "fence_diagnostic": null,
+  "tool_requests_emitted": [
+    {
+      "name": "lookup_region_name",
+      "arguments": {
+        "code": ""
+      }
+    }
+  ],
+  "new_tool_calls_executed": 0
+}

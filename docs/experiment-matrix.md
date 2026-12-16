@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add the LFM3 QAD six-source continuation.**
+The matrix has **2,537 attempts across 1,991 configurations**.
+One native request saw six archived file results and emitted one
+new tool request with no final text. The earlier 2,536 seals remain.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-continuation-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-continuation-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-qad-six-source-continuation-adoption.json)
+· [Native report](../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
 **16 December. Add verified budget trials on LFM3 Q6 and QAD.**
 The ledger holds **2,536 sealed attempts and 1,990 configurations**.
 Q6 reached the cap and QAD completed. Both show an applied 128-token

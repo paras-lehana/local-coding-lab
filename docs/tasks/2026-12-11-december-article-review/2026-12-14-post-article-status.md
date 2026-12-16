@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Check LFM3 QAD with six archived read results.**
+The first continuation resulted in an irrelevant tool call and no
+final. Totals are **2,537 attempts and 1,991 configurations** across
+58 response-observed checkpoints. The matched final-only case is
+waiting for its resource window. Larger-model rankings stand.
+[Native outcome](../../../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
 **16 December. Measure QAD's completed code against the same prompt.**
 LFM3 QAD reached 9/10 frozen and 13/18 carried on a natural finish.
 The capped Q6 run reached the same grades only in a separately

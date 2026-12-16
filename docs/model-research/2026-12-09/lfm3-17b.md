@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Test QAD with the actual six-file history.**
+A single native continuation saw all six verified archived results,
+used 2,440 input tokens, and called a region lookup with an empty
+code. It produced no final answer. The final-only retest disables
+tool calling after the same source history.
+[Source-delivery evidence](../../../reports/2026-12-16-lfm3-qad-six-source-continuation-native.md)
+
 **16 December. Compare QAD, Q6 and Q4 with the same native budget.**
 QAD delivered a finished inventory answer in 23.56 s. It scored
 9/10 frozen and 13/18 carried-stock, with an unknown-zero bug and
