@@ -19,3 +19,12 @@ linking, and weighted benchmarking remain separate tasks.
 [Verified source-stage receipt](2026-12-16-tandem-v072-windows-source-stage.json)
 · [Earlier Windows compiler check](2026-12-16-tandem-v072-msvc-header.md)
 · [Pinned upstream release notes](https://github.com/ewhacc/tandem.cpp/blob/8a4d3518991f087e087a18d7a988af05f3be41bc/CHANGELOG.md#v072-2026-12-15)
+
+## First configure admission check
+
+Windows reported **5.07 GiB** of available commit and **4.35 GiB** of
+available physical RAM. E: had **12.73 GiB** free and passed the staged
+disk threshold. The three model observers retained priority. The
+configured 12.25 GiB commit floor still applies. The preflight launched
+zero configure processes.
+[Exact preflight snapshot](2026-12-16-tandem-v072-configure-preflight.json)

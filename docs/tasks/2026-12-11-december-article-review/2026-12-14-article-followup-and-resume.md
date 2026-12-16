@@ -1,5 +1,20 @@
 # December article follow-up and experiment cursor
 
+**16 December. Move to the mixed K/V comparison.**
+The LFM3 retry closed after 197 samples and no requests. Qwen3.5 now has
+a registered 32K CPU comparison of Q8 keys with Q4 values versus Q8 keys
+and values. The four frozen turns keep the same artifact, input, slot and
+output allowances. The weighted queue retains its order.
+[Verified admission handoff](../../../reports/2026-12-16-lfm3-sustained-to-mixed-kv-handoff.json)
+
+**16 December. Refresh the compact editor source evidence.**
+The Q4 Lantern trial has three verified fixtures for primary success,
+fallback recovery and omission. The earlier Q8 source review has nine
+changed file pins. Preserve the live editor and coding grades as pending
+until the new workbench profile qualifies and captures actual tool reads
+and a saved edit.
+[Editor source and fixture verification](../../../reports/2026-12-16-qwen35-editor-source-refresh.md)
+
 **16 December. Stage the pinned Tandem release on Windows.**
 All 4,858 sources match their Git blobs. The SM86 recipe has the same hash
 as the earlier configure control. The source-only compression recovered

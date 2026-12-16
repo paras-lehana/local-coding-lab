@@ -1,0 +1,110 @@
+{
+  "repo_commit_examined": "62fe49dc9c56b1c42da2560bf19290db23c2f732",
+  "scope": "Read-only source and workspace verification. This receipt authorizes no launcher.",
+  "m27_q8_prior_manifest": {
+    "sha256": "9a5016d83bd48d7ac8e997fd9bd876a2df235c4fbaa9e7f3ac956f4de529b300",
+    "paths_checked": 230,
+    "unchanged": 221,
+    "changed": [
+      {
+        "path": "benchmark.py",
+        "prior_sha256": "6b9ce223f2a764fbb61f10706c79795572759f08b91ab6c9da8e0f416894afe1",
+        "current_sha256": "6a84f4d1fda31ac1d24eccc91b5d4ca964e711d37e62efd8f4fc022379072353"
+      },
+      {
+        "path": "catalog/models.json",
+        "prior_sha256": "879e6baa267be5f39bc4f609553fc4c8536eb5acf5412459336b5f8d04bbd6a8",
+        "current_sha256": "4a68a2591379787a079cb12ba5bb3b6b3b474088b4d4cf59b0020a95fd99f08d"
+      },
+      {
+        "path": "lab.py",
+        "prior_sha256": "6a2f92268fc233f7e55b485a462f4acd55b43e609f5e979302454918da0b5648",
+        "current_sha256": "2c9db6e6724dc5a075f3bceafb71c2f437f309080c854d86748835adea041f0d"
+      },
+      {
+        "path": "scripts/gguf_metadata.py",
+        "prior_sha256": "d957833c7043a756821a1df7585663f4d2f6c9b8a9cccebcb97bb2e7efecf8cf",
+        "current_sha256": "1c4f9511f5efd66355a69a7319b42f6db604ff658cee292de63cb13e95a6b1c5"
+      },
+      {
+        "path": "scripts/qwen3_dense_graph_contract.py",
+        "prior_sha256": "16df1cc01d2c91fb4389589f15a430f4493db95dbafdbd19869b1ac9def33d2f",
+        "current_sha256": "a2a9df42d1deb395890f9efa1422f86227aeb010330d8904a477ff43f5d6d422"
+      },
+      {
+        "path": "scripts/run_context_ladder_candidate.py",
+        "prior_sha256": "23b1c82e58bfa5b08c9bd791f54671c54e5e6a286886d8d8324e312635918731",
+        "current_sha256": "a2be6650fb5bc87f32a9d0be311bbf307cd5cb350a7e6109bb7840f4ca98da83"
+      },
+      {
+        "path": "scripts/run_file_probe_candidate.py",
+        "prior_sha256": "b0e7abeba8660df775e6d700658fb92585d00d818ad8b2c3ccb833c45150eb6e",
+        "current_sha256": "8c002d23cff6304d083994b80c8d30de8befb9daae039302a59be5b207a2ed99"
+      },
+      {
+        "path": "scripts/run_indic_candidate.py",
+        "prior_sha256": "3c9684d9714dfc3584df60fe8b641d48f306ebc92d934fbde99240ec8e143c39",
+        "current_sha256": "f492899a2da2017880e039cb4827261b01fbf95893b747ea3ddfbb5925cc918e"
+      },
+      {
+        "path": "tests/test_qwen3_dense_graph_contract.py",
+        "prior_sha256": "3edcbe58245c64a72c058f495625b854abaa20f83761d09334e51749431c2606",
+        "current_sha256": "b617ad47abb5c42d0f023349de0884892d9eb346975e1451833dbff82e0a7992"
+      }
+    ],
+    "missing": 0
+  },
+  "qwen35_q4_lantern": {
+    "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+    "editor_attempts": 0,
+    "model_requests": 0,
+    "arms": {
+      "unchanged": {
+        "initial_commit": "78f8992a8133750395a9dc32bed064428ec8c499",
+        "exact_file_sha256": {
+          "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+          ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+          ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+          "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+          "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683"
+        },
+        "primary_present": true,
+        "replacement_present": false,
+        "root_attachment_only": true,
+        "oracle_absent": true,
+        "working_tree_clean": true
+      },
+      "recovered": {
+        "initial_commit": "bc2fba3051086e1e253d5dc506d08a3b603be26e",
+        "exact_file_sha256": {
+          "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+          ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+          ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+          "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+          "docs/rules/index.md": "3b16ba1ab00be41e8c94207ba59701ed2b5aaec3457f563729a752e7459a6f04",
+          "docs/releases/lantern-cadence.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+        },
+        "primary_present": false,
+        "replacement_present": true,
+        "root_attachment_only": true,
+        "oracle_absent": true,
+        "working_tree_clean": true
+      },
+      "omitted": {
+        "initial_commit": "e864ec259ae412aea88253e71c00af7defbea288",
+        "exact_file_sha256": {
+          "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+          ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+          ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+          "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+          "docs/rules/index.md": "7750ad99dca8a738e76d5f388c1d1a9b6051a04e3c8d37d58658c932f557f9cd"
+        },
+        "primary_present": false,
+        "replacement_present": false,
+        "root_attachment_only": true,
+        "oracle_absent": true,
+        "working_tree_clean": true
+      }
+    }
+  }
+}

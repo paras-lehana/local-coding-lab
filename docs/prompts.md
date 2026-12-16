@@ -11764,3 +11764,10 @@ checkpoint meets this fixture's citation requirements.
   compressing the lab-owned directory, then freeze the matching SM86 configure
   wrapper. Maintain the existing Windows commit admission for the full run.
   [Verified stage and disk measurements](../reports/2026-12-16-tandem-v072-windows-source-stage.md)
+
+## 16 December 2026 ? Verify the compact editor prerequisites
+
+- Recheck the 230 recorded source pins before carrying forward the old
+  Q8 editor evidence. Verify the actual Git blobs and worktree bytes of
+  all three existing Q4 Lantern variants against the frozen trial.
+  [Current source and planned delivery](../reports/2026-12-16-qwen35-editor-source-refresh.md)

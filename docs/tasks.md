@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**16 December. Advance from LFM3 to the mixed K/V control.**
+LFM3's 1,536-output retry reached two consecutive qualifying samples out
+of the five required for review and sent zero requests. The next observer
+changes only the Qwen3.5 Q4 value cache to `q4_0` in the verified 32K
+CPU slot. Its input and scoring rules stay fixed.
+[Admission and verified handoff](../reports/2026-12-16-lfm3-sustained-to-mixed-kv-handoff.json)
+
+**16 December. Verify the next compact editor workspaces.**
+All three Q4 Lantern workspaces match the frozen sources. The earlier Q8
+review has nine changed source pins and its original profile still
+initializes CUDA. The next workbench qualification uses an independently
+reviewed CPU-only profile. Nine focused grading tests passed.
+[Source audit and exact fixtures](../reports/2026-12-16-qwen35-editor-source-refresh.md)
+
 **16 December. Stage the complete Tandem v0.7.2 source.**
 The Windows tree matched all 4,858 upstream Git blobs before and after
 compression. The existing SM86 configure wrapper is privately staged.
