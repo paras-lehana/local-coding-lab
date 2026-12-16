@@ -125,4 +125,10 @@ case deferred in the final memory check. [2K fallback](../../../reports/2026-12-
 - **Treat the loop adapter as a quality hypothesis.** The Flash-Next article's 34% reasoning reduction came with a 2.1% total-time gain. Run stock versus two passes on the same exact weights, effort and total cap, with drafting off. Include easy and hard tasks, and count correct completions and elapsed time. Try a third pass only after the two-pass comparison. The adapter is specific to its model. [Publisher adapter and evaluation](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next)
 - **Test packings before deciding on training.** For Bonsai, compare PTQ1_0 and PQ2_0 on the Prism runtime and Q2_0 on upstream. Verify `medium` versus `xhigh` explicitly. The vendor documents `low` behaving close to `xhigh`. For Inkling, keep the compact pack, the portable conventional precision and Strata variants distinct. Run failed-read recovery, executable code, exact Hindi and the verified save before contemplating fine-tuning. Fine-tuning needs a repeated error and a disjoint held-out test. [Prism model and packings](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) · [Inkling release](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Compact pack](https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB)
 
+The follow-on Strata 0.2.33 source check verified the Windows SM86
+package pins. Its new expert-order default adds a comparison with
+drafting off. The DFlash2 fix adds a backend activation check before
+any speed claim. No new runtime score is assigned.
+[Strata 0.2.33 follow-on](../../../reports/2026-12-17-strata-233-qwen4-release-pins.md)
+
 [Live serial cursor and next admissions](2026-12-14-article-followup-and-resume.md) · [Full experiment plan](2026-12-11-december-article-review-v0.13.1.md)

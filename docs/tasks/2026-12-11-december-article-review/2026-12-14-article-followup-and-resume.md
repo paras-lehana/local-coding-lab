@@ -1795,6 +1795,19 @@ the exact deferred 512-token condition. It excludes the completed 2K
 case and checks the closed Job and event history before admission.
 [Lower-memory result](../../../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md)
 
+The first successor exited during imports under system Python before
+launching an engine. The fresh attempt used the existing E: lab
+interpreter and admitted the same 4K 512-token arm. Its native log
+confirms activation and the frozen 137-token prompt.
+
+Strata 0.2.33 signed feed 158 verified. Keep 0.2.32 results pinned.
+On the next Windows Strata arm, check a flat versus calibrated
+expert profile with drafting off before timing MTP or DFlash2.
+The newer release can change the selected experts and fixes a silent
+draft backend fallback. Keep the Compact storage estimate conditional
+on matching payload and conversion artifacts.
+[Verified release and paired design](../../../reports/2026-12-17-strata-233-qwen4-release-pins.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

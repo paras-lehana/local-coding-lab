@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 01:23 IST. Verify Strata 0.2.33 and recover the priority worker.**
+Signed feed 158 matches the known Ed25519 key. Record expert-order
+and draft backend controls before any engine comparison. The remaining
+Inkling arm started under the lab interpreter and logged its 512-token
+cap after the first successor stopped at imports.
+[Strata release pins](../reports/2026-12-17-strata-233-qwen4-release-pins.md)
+
 **17 December 01:17 IST. Close the compact Inkling 2K fallback.**
 The larger reasoning arm reached 11.991 GiB of commit at its final
 entry check against the 12 GiB floor. It sent no request. The 2K case

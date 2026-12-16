@@ -479,6 +479,15 @@ memory pressure and tool behavior when testing claims about coding agents.
 
 ### Engine release follow-up
 
+**17 December.** Strata 0.2.33 fixes a case where a Qwen4 tier's
+DFlash2 selection ran MTP. It also makes calibrated expert order
+the default for NVIDIA GGUFs. On the publisher's 3060 it improved
+decode and changed some top-token choices. The separate exact-kernel
+change excludes this 10 GB 3080. We verified the signed Windows
+release feed. The benchmark now pairs flat versus calibrated expert
+order with drafting off before comparing the two drafters.
+[Locally verified release pins](reports/2026-12-17-strata-233-qwen4-release-pins.md)
+
 - **The Windows follow-up to the Mac app comparison.** On the same
   49,510-token history, standalone mapped lookup with prefetch took
   11.84 seconds across three phases, and direct lookup took 129.45.

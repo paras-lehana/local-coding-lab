@@ -1,0 +1,66 @@
+{
+  "schema": "local-coding-lab/strata-release-pins-v1",
+  "upstream": "https://github.com/Niko1221/Strata/releases/tag/v0.2.33",
+  "source_commit": "4f07a6b1821ddb9f367ed113d68341d7761b1ceb",
+  "annotated_tag": "a3b36b2abbf273b4f13967bb8f6c8a4b9074c892",
+  "published_utc": "2026-12-16T14:00:51Z",
+  "signed_feed_sequence": 158,
+  "release_files": {
+    "strata-feed.json": "f65290c7398da3f9b4b891f26911c260d84d27316ce0dfefa53fbc30dd840110",
+    "strata-feed.json.sig": "6bf9cbde0dcbd5d26a99b93ba3b813c7adc3667339f167895eee286217e355d0",
+    "latest.json": "456a1d0ae669a2cbccb144deec9548953ec6a6551baccb6efabae7a340b79c37",
+    "SHA256SUMS.txt": "4ce41a82ead50ab47b7bba87933d19a06fe74dfad360e14a54f3531103439367"
+  },
+  "manufacturer_ed25519_verified": true,
+  "modified_byte_control_rejected": true,
+  "key_id": "5d1bc23abbeffd0d",
+  "control_package": {
+    "entry": "strata.py",
+    "format": "zip",
+    "installed_bytes": 209209415,
+    "platform": "windows-x86_64",
+    "sha256": "1fc43802429150967a2bcbe511162e4c9ae7ba058a46c331e453eddb69ba6382",
+    "size": 63808642,
+    "url": "strata-control-0.1.83-windows-x86_64.zip"
+  },
+  "qwen4_engine_package": {
+    "archs": [
+      "sm_75",
+      "sm_86",
+      "sm_89",
+      "sm_120",
+      "compute_120"
+    ],
+    "backend": "cuda",
+    "build_id": "158d71b461b2+cuda13.0",
+    "features": [
+      "strata_on_main",
+      "strata_q4s_tier",
+      "strata_spec_long_ctx"
+    ],
+    "format": "tar.gz",
+    "installed_bytes": 800244705,
+    "manifest_sha256": "a48a49bb8cfc342388240658443f0cf1521e416d2c9e3c4cec425787c5767110",
+    "min_driver": {
+      "nvidia": "580.65"
+    },
+    "min_runtime": "0.1.81",
+    "notes": "",
+    "platform": "windows-x86_64",
+    "sha256": "16760826261733fd46a5707fd23f4f90011babf01a794aa394e41942aadaea3a",
+    "shape": "q4_lite",
+    "size": 532511735,
+    "url": "strata-q4-lite-0.1.83-windows-x86_64-cuda-cuda13.tar.gz",
+    "variant": "cuda13",
+    "version": "0.1.83"
+  },
+  "stage_budget": {
+    "estimate_basis": "Reuse 0.2.32 observed model payload and conversion estimate only if byte identity is confirmed for the new setup.",
+    "lab_reserve_bytes": 13421772800,
+    "engine_and_control_archives_and_expanded_bytes": 1605774497,
+    "payload_report_sha256": "3e7d1d5d3aefda85c047b8e16954ca5f476ea74010965ed6ac470c4a05b74f2e",
+    "compact_v2_conditional_bytes": 41737102737,
+    "compact_v3_conditional_bytes": 45510387089
+  },
+  "native_requests": 0
+}
