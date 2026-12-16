@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the Qwen3.5 Q6 schema and omission controls.**
+The schema alone fixed output shape. The schema plus an explicit
+cue passed the no-image condition and returned null for the redacted
+commit. The screenshot still scored 10/12 fields. The ledger has
+**2,637 attempts across 2,091 configurations**.
+[Native comparison](../reports/2026-12-16-qwen35-q6-4k-typed-vision-controls.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q6-4k-typed-vision-controls-v1/index.md)
+
 **16 December. Seal Qwen3.5 Q6 and Q8 native screenshot results.** Both
 scored 10/12 fields inside the unchanged fenced arrays. Both failed
 the raw output contract and missed abstention. The ledger has

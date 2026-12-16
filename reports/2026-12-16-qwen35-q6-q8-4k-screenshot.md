@@ -23,9 +23,9 @@ unchanged monitored Windows events.
 [Q8 native evidence](2026-12-16-qwen35-q8-4k-screenshot-native.json)
 [Independent media, stream and field checks](2026-12-16-qwen35-q6-q8-4k-screenshot-audit.json)
 
-The next comparison adds a response schema to the Q6 requests while
-holding the prompt and image bytes fixed. The schema checks the
-top-level object, field types and null support. Check missing-image
-abstention and recognized values independently of valid JSON delivery.
+A later Q6 comparison held the original prompt and image bytes fixed
+while adding a response schema. A second pair added an explicit
+missing-image and redaction cue on top of the schema.
+[Completed schema and cue controls](2026-12-16-qwen35-q6-4k-typed-vision-controls.md)
 [Ledger adoption](2026-12-16-qwen35-q6-q8-4k-screenshot-adoption.json)
 [All configurations](2026-12-16-experiment-tables-qwen35-q6-q8-4k-screenshot-v1/index.md)

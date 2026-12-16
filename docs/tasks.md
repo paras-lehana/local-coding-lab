@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 14:56 IST. Close two Qwen3.5 Q6 vision controls.**
+Schema alone gave strict JSON and three invented rows without an image.
+Adding an explicit cue fixed omission and the redacted commit. Both
+image replies scored 10/12. The next serial Q8 run applies the identical
+schema and cue behind the weighted queue.
+[Verified response, media and field checks](../reports/2026-12-16-qwen35-q6-4k-typed-vision-controls.md)
+
 **16 December 14:51 IST. Close the matched Qwen3.5 screenshot Jobs.**
 Both quants copied 10/12 fields in fenced arrays. Both invented
 diagnostics on the matched controls without an image. The typed Q6

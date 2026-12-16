@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 14:56 IST. Close the typed Q6 vision scope.**
+All four controlled requests completed. The schema fixed output shape.
+The explicit image and redaction cue fixed the omission condition and
+the build-commit value, with diagnostic extraction still at 10/12.
+The matched Q8 run has been registered, with Qwen4 and weighted LFM3
+still first at their admission thresholds. Next, retry Bolt audio
+at 7 GiB available RAM with the same 2 GiB Job and residency caps.
+[Typed Q6 evidence](../../../reports/2026-12-16-qwen35-q6-4k-typed-vision-controls.md)
+
 **16 December 14:51 IST. Complete the compact native screenshot pair.**
 Both Qwen3.5 quants decoded the same 882 image tokens and copied
 10/12 fields inside fenced arrays. They both failed the no-image

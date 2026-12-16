@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**16 December. Verify missing-image abstention on Qwen3.5 Q6.** A
+schema gave valid JSON but left three invented diagnostics on the
+omission control. Adding one explicit cue fixed omission and the
+redacted commit. The screenshot still scored 10/12 fields. The ledger
+has 2,637 attempts and 2,091 configurations.
+[Matched schema and cue](reports/2026-12-16-qwen35-q6-4k-typed-vision-controls.md)
+
 **16 December. Score Qwen3.5 screenshot reads across Q6 and Q8.** Both
 decoded 882 image tokens and copied 10/12 fields in fenced arrays.
 Both omitted-image responses invented diagnostics. The ledger has
