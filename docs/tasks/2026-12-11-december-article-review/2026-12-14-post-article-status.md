@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. The longer Q4/Q4 run completes and Q8/Q4 starts.**
+Q4/Q4 matched the long Q8/Q8 fact and citation grades with 108 MiB of KV.
+The unchanged repeat reused 18,417 tokens and the edited turn reused 9,097.
+The matched 600-second Q8/Q4 run loaded and entered cold prefill. The ledger
+has 2,607 attempts, 2,061 settings and 58 reply-observed checkpoints.
+[Current status by metric](2026-12-16-decision-and-ranking.md)
+
 **16 December. Two long-cache deadlines and current ranks.** Both 18,421-token
 reduced-precision arms reached 93% prefill within the six-minute window.
 Neither sent a final answer. Ledger coverage is 2,603 attempts, 2,057 settings

@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Complete the extended 18,421-token Q4/Q4 cache trial.**
+All four terminals passed exact stream verification. All three source-backed
+turns scored 7/7 facts and 3/6 exact paths with 108 MiB of CPU KV.
+The ledger has **2,607 attempts across 2,061 configurations**.
+[Graded extended results](../reports/2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q4-18421-slot32k-q4-kv-extended-600-v1/index.md)
+
 **16 December. Seal the two reduced-precision 18,421-token cache attempts.**
 Q4/Q4 and Q8/Q4 issued one cold request each and reached the 360-second
 limit in prefill. No answer or citation was graded. The cumulative ledger

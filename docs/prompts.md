@@ -11931,10 +11931,12 @@ result, and the original Flint leads broad frozen coding.
 
 #### B. Technical Summary
 
-Eleven article decisions and 2,603 attempts across 2,057 configurations are
+Eleven article decisions and 2,607 attempts across 2,061 configurations are
 published for 58 checkpoints with native replies. Two compact 18,421-token
 cache runs reached 93% prefill at the 360-second deadline. A replay with
 600 seconds per request kept the exact server argv and the 1,800-second Job.
+It completed all four turns, with 7/7 facts and 3/6 citations each on three
+source-backed turns. The matching Q8/Q4 replay started afterward.
 
 #### C. User Pointer Status Table
 

@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Close the 600-second Q4/Q4 trial and proceed to Q8/Q4.**
+All four native terminals and the model-side inputs verified. Each
+source-backed turn recovered 7/7 facts and 3/6 citations. The weighted
+observer resumed and then yielded to the matched 600-second Q8/Q4 run,
+which started cold prefill. Close that run before grading or staging
+another native load. Weighted candidates retain their order and floors.
+[Q4/Q4 extended evidence](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600.md)
+
 **16 December. Continue the occupied-context test past the earlier deadline.**
 The Q4/Q4 and Q8/Q4 cold requests reached 17,097 and 17,129 of 18,421 tokens
 when their six-minute windows ended. Both Jobs closed and restored the

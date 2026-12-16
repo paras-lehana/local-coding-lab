@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 12:43 IST. Close the extended cache test and run the counterpart.**
+Q4/Q4 finished all four turns under the longer request allowance and matched
+Q8/Q8's 7/7 facts and 3/6 citations. The 600-second Q8/Q4 arm loaded and entered
+cold prefill. Current ledger coverage is 2,607 attempts and 2,061 configurations.
+[Exact results and timings](../reports/2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600.md)
+
 **16 December 12:29 IST. Close the two cache deadlines and continue the plan.**
 Published the LFM3 1,536-token native limit. Both reduced-precision long
 cache requests hit the six-minute window without a source grade. The longer

@@ -410,6 +410,14 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **The Windows follow-up to the Mac app comparison.** On the same
+  49,510-token history, standalone mapped lookup with prefetch took
+  11.84 seconds across three phases, and direct lookup took 129.45.
+  A separate test with expert loads reading that same shard showed a
+  2.16–2.34× slowdown at depth 48 while the mapped view stayed open.
+  Carry both observations into the full-model comparison and record
+  file-cache conditions. [Windows lookup measurements](reports/2026-12-14-hotrod-qwen4-mapped-lookup.md)
+
 - **16 December · compare useful work per turn.** Keep the headline model
   ranking tied to six real source reads, two saved edits across a changed
   rule, and the executable checks. For the engine and loop comparisons,
