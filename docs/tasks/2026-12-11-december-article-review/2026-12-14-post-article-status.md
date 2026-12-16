@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Complete the Qwen3.5 4,125-token baseline.**
+Cold, repeat and middle edit produced 7/7 facts but 0/6 citations and
+zero cached tokens. The 57-token omission returned exact UNKNOWN.
+The current ledger has **2,552 attempts and 2,006 configurations**.
+[Native baseline and timings](../../../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)
+
 **16 December. Reproduce the seven-citation answer with only the instruction.**
 The original schema plus the added read-failure instruction yielded the
 same seven-citation final byte for byte. The nullable schema on its own

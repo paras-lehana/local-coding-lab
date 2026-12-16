@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete Qwen3.5 Q4's 4,125-token occupied context baseline.**
+All four native cases finished. The three source-backed replies got
+7/7 facts, 0/6 citations and zero token reuse. The omitted source
+returned exact UNKNOWN. The checkpoint comparison is registered.
+[Native baseline](../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)
+
 **16 December. Isolate the seven-citation result on LFM3 QAD.**
 The extra instruction alone reproduced the 7/8-citation reply. The
 nullable schema alone reproduced the 1/8 reply. Both comparisons

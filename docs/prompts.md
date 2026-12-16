@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Verify the four original Qwen3.5 4,125-token context requests.**
+[Original frozen corpus, exact native tokens and grades](../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)
+
 **16 December. Change the instruction and nullable schema independently.**
 [Four conditions and byte-identical results](../reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
 

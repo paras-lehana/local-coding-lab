@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt all four Qwen3.5 4,125-token context attempts.**
+The ledger now holds **2,552 sealed attempts and 2,006 configurations**.
+It preserves all 2,548 prior seals. The phase records zero prefix
+reuse, exact changed-middle facts, and a correct omission.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-bounded-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-bounded-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen35-q4-4125-context-bounded-adoption.json)
+? [Comparison](../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)
+
 **16 December. Add the independent LFM3 QAD instruction and schema controls.**
 The ledger has **2,548 sealed attempts and 2,002 configurations**.
 The 2,546 earlier seals remain. Each new reply repeated an existing
