@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 00:26 IST | Finish the one-proposal Bonsai coding test and advance the serial queue | [Bonsai report](../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md) · [Current matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai's one-proposal CPU test accepted 250 of 261 draft tokens. The answer ran out of output inside the cache implementation, so it received no coding score.
+- The next queue checks Qwen4 and Inkling first. The 30K context ladder is ready to measure exact repeat, a changed instruction, and omitted history in one slot.
+```
+
 | 2026-12-17 00:03 IST | Finish the 30,724-token cold context retry and advance the serial model queue | [Cold result](../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md) · [Current matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

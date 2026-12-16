@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Run the one-proposal frozen TTL/LRU prompt on CPU.**
+The 4K F16 run delivered first text in 138.86 seconds. It accepted
+250/261 draft proposals and used all 512 output tokens in 1,179.13
+seconds. It ended within `put` before writing `get`. The raw-only
+format check failed when the model opened a Markdown fence. Behavior
+remains unscored. Keep the matched plain and three-proposal cases open.
+[Full native result](../../../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md)
+
 **16 December. Close the plain telemetry admission window.** Available
 commit peaked at 8.692 GiB during 155 samples. The 9.5 GiB gate
 deferred the launch. The weighted Qwen4 and LFM3 profiles retained

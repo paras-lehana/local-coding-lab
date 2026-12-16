@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal Bonsai's one-proposal coding stream.**
+The ledger has **2,728 snapshots across 2,165 configurations**.
+The frozen TTL/LRU request ended at its output cap. The recorded draft
+acceptance was 250/261. The response had no behavior score. All 2,727
+earlier seals were preserved.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-one-proposal-frozen-ttl-lru-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-bonsai-one-proposal-frozen-ttl-lru-v1/manifest.json) · [Adoption](../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-adoption.json)
+
 **17 December. Seal the completed 30,724-token cold request.**
 The ledger has **2,727 snapshots across 2,164 configurations**.
 The batch-32 Q4/Q4 CPU run scored 7/7 facts and 3/6 citations. It

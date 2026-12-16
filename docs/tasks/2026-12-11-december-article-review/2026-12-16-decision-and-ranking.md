@@ -15,7 +15,7 @@ citation grades unchanged. [Admission and storage evidence](../../../reports/202
 | Work | Evidence in hand | Remaining decision or test |
 |---|---|---|
 | Article intake | All eleven supplied entries have a summary, a local assessment and a test decision in the [article index](../../../articles.md#december-article-by-article-review). The two 35B spellings refer to the same open release. | Keep corrections tied to their original claims and identify the actual artifact when a new title appears. |
-| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,727 snapshots and 2,164 configurations. The latest evidence includes the seven-turn LFM3 source workflow and a completed 30,724-token cold context case. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
+| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,728 snapshots and 2,165 configurations. The latest evidence includes the completed 30,724-token request and the capped Bonsai coding stream. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
 | Visual diagnostics | Bolt E4B decoded the image before a RAM stop. Qwen3.5 Q6 and Q8 copied 10/12 fields inside fenced arrays and omitted the requested top-level object. Their no-image controls invented diagnostics. | With schema and cue, Q6 and Q8 returned identical finals, passed omission and scored 10/12 fields. Q6 with the severity enum reached 12/12. [Exact enum control](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md) Bolt audio deferred at 6.838 GiB peak available against a 7 GiB entry floor. The Q4/Q6/Q8 severity arms all scored 12/12 with the image. Q4 invented one warning without an image, while both higher quants passed exact omission. [Three-quant vision comparison](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) [Audio admission](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json) [Bolt image decode](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md) · [Matched Qwen controls](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) |
 | Qwen4 editor | Real source reads, exact citations and an initial saved edit have local evidence. The held-out Canvas workspace and both revision grades are prepared. | Verify the changed rule in a fresh read, the second saved patch and the current behavior in the browser. Repeat in Copilot and compare Flash-Next with the same fixture and request budget. |
 | Qwen4 scheduler | The installed CPU build, candidate default and candidate compact each returned exact READY with thinking off and high. The compact build logged its active scheduler. Its reply times were 11.00 and 42.52 s, compared with 11.43 and 43.80 s on stock. | Use one exact coding workload with each runtime before deciding whether the compact scheduler helps beyond greetings. [Native runtime comparison](../../../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) |
@@ -99,6 +99,11 @@ from the frozen source fixture. On the final turn it used the complete
 1,024-token allowance and gave zero answer text. It took 19m 13s overall.
 This leaves the instruction-heavy rank unchanged and keeps LFM3's source
 retrieval result separate from answer quality. [Native retrieval and final](../../../reports/2026-12-16-lfm3-q6-eager-grounding-review.md)
+
+The cold Bonsai CPU coding case accepted 250/261 draft tokens and
+reached 512 output tokens in 19m 39s. Its response stopped inside
+`put`. Keep the earlier complete GPU30 frozen TTL/LRU score and the
+new CPU stream as separate entries. [Exact native coding stream](../../../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md)
 
 ## What changes on the RTX 3080
 

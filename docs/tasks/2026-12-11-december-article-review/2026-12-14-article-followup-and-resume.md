@@ -1750,6 +1750,15 @@ For context, the next exact repeat needs a fresh process that retains
 the complete cold prompt in its slot. Follow it with the middle edit
 and a separate omission control. [Completed cold report](../../../reports/2026-12-16-qwen35-q4-30724-batch32-cold.md)
 
+**17 December 00:26 IST.** Bonsai's one-proposal TTL/LRU run used all 512
+output tokens. It accepted 250/261 proposals and ended while writing
+`put`. It gave no complete code answer to grade. The next owned queue
+checks the Qwen4 and Inkling entry floors. The lower-memory fallback has
+verified three 30,724-token inputs and the 57-token omission control.
+It keeps the 1,200-second case limit and places the
+cold, exact repeat and changed source in the same 32K slot.
+[Bonsai closeout](../../../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

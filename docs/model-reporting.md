@@ -1,5 +1,11 @@
 # Evidence records for every model
 
+**17 December. Record Bonsai's capped one-proposal coding case.** The
+frozen Python prompt generated 512 tokens and ended inside the first
+required public method. The model checklist keeps the format miss, draft
+counters and unscored behavior separate.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Coding report](../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md)
+
 **17 December. Grade the 30,724-token cold answer.** Qwen3.5 Q4
 finished at the longer allowance. Its seven exact facts and three
 citations matched the earlier 18K grade. The checklist keeps changed

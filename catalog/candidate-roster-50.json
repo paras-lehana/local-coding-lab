@@ -3640,12 +3640,14 @@
         "report_retirement_review": "initial evidence published; weights retained",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean and float capacity and correctly handled fractional expiry. It accepted NaN and retained the value afterward.",
         "matched_short_stream_speculation": "Plain, loaded-and-blocked, one-proposal and three-proposal CPU controls emitted identical 32-token prefixes. One accepted 15/15 with 104.32 s wall time. Three accepted 22/24 with 104.20 s wall time and a later first token. These are telemetry controls.",
+        "frozen_ttl_lru_one_proposal_cpu": "The 4K F16 CPU run reached its 512-token cap in 1,179.13 seconds. The stream accepted 250 of 261 proposed tokens and ended inside put with an open Markdown fence. No complete implementation or frozen behavior score. The paired plain and three-proposal coding cases remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
       "checklist_evidence": {
+        "frozen_ttl_lru_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json", "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"},
         "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_response": {

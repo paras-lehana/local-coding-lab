@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 00:26 IST. Close and seal the Bonsai coding stream.**
+One-proposal CPU decoding accepted 250/261 proposals and stopped at 512
+output tokens, inside the `put` method. The owned Job closed and the
+tracked events matched before and after. The next queue tests Qwen4 and
+Inkling admission and can run the calibrated 30K context ladder in one
+slot when only the lower memory profile fits.
+[Bonsai report](../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md) · [Continuation](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **17 December 00:03 IST. Close and grade the 30,724-token cold retry.**
 It matched all input token IDs and returned 7/7 facts and 3/6 citations
 in 1,100.67 seconds. The CPU attention arena stayed at 108 MiB and the
