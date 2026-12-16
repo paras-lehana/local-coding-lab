@@ -11729,3 +11729,13 @@ checkpoint meets this fixture's citation requirements.
 - Keep the verified 4,129-token inputs and alter only the slot to 32K. Queue
   after the active LFM3 observer, preserve the weighted queue order, and compare
   allocation, residency, cached tokens and exact response bytes when admitted.
+
+## 16 December 2026 — Compare configured slot size with identical input
+
+- The corrected Qwen3.5 Q4 scope changed only `--ctx-size` to 32K. It verified
+  the exact 4,129-token prompts, reused the same checkpoint, and produced
+  identical visible answers. K/V increased from 102 MiB to 204 MiB on CPU.
+  [Four measured cases](../reports/2026-12-16-qwen35-q4-4129-slot32k-context.md)
+- The separate LFM3 1,536-output trial deferred before inference after its
+  first review. With the original floors, the queued successor adds explicit
+  worker-side admission samples.

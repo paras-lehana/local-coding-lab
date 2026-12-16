@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Separate configured capacity from occupied context.**
+The corrected 32K CPU run matched all 16K visible answers with unchanged
+input. Configured KV rose from 102 to 204 MiB. The earlier LFM3 1,536-output
+scope failed fresh admission after review and dispatched no requests. Its
+successor measures worker-side headroom using the same memory floors.
+[Measured slot-size control](../../../reports/2026-12-16-qwen35-q4-4129-slot32k-context.md)
+
 **16 December. Verify the MSVC header change and queue the slot-size test.**
 The exact Tandem Windows include fragments from v0.7.1 and v0.7.2 passed
 syntax checks. v0.7.0 failed on `strings.h`. The next full CUDA build uses

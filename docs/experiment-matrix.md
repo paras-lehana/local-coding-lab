@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**16 December. Adopt four fixed-input 32K-slot cases.**
+The ledger has **2,580 sealed attempts and 2,034 configurations**. The 32K
+slot allocated 204 MiB K/V and matched each visible answer from the 16K
+control. [Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4129-slot32k-context-v1/index.md)
+· [Comparison](../reports/2026-12-16-qwen35-q4-4129-slot32k-context.md)
+
 **16 December. Adopt four 12,260-token split-history cases.**
 The ledger has **2,576 sealed attempts and 2,030 configurations**. Repeat
 reused 12,256 tokens and a middle edit reused 6,016. The 16K CPU slot kept

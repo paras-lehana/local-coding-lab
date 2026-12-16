@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Double the CPU slot with fixed input.**
+The 32K slot reserved 204 MiB of K/V and matched all four 16K visible
+answers. The ledger has **2,580 sealed attempts and 2,034 configurations**
+across 58 response-observed checkpoints. New occupied inputs past 16K and
+the existing full editor workflow remain open.
+[Native comparison](../../../reports/2026-12-16-qwen35-q4-4129-slot32k-context.md)
+
 **16 December. Check the latest Tandem Windows build fix locally.**
 The v0.7.0 header reproduced C1083 and the v0.7.1 and v0.7.2 headers passed.
 Expert-cache source bytes match the earlier CPU fixture. A complete CUDA

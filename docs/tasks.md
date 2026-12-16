@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Isolate configured slot capacity.**
+The 32K CPU slot doubled K/V allocation from 102 to 204 MiB with unchanged
+4,129-token history, exact answers and cache reuse. The separately queued
+LFM3 output-length arm deferred after review without sending inference and
+has a fresh same-setting observer after this Job.
+[Slot-size results](../reports/2026-12-16-qwen35-q4-4129-slot32k-context.md)
+
 **16 December. Reproduce and check Tandem's Windows header fix.**
 The old fragment failed with MSVC C1083. Both successor tags passed and kept
 the same expert-cache source as the existing fixture. The full CUDA build
