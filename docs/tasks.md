@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 16:53 IST. Pin the implementation outcomes to the roster.**
+The Qwen3.5 checklist now links the matched coding grades. The LFM3
+checklist links its output cap, available-RAM stop and source-only syntax
+failure separately. All 58 response-observed checkpoints retain their
+existing completion status. The verifier checked 150 checklist evidence
+pins and 53 response evidence pins.
+[Exact roster reconciliation](../reports/2026-12-16-attachment-implementation-checklist-evidence.json)
+
 **16 December 16:45 IST. Close the LFM3 source-only wording control.**
 The 519-token prompt added a request to omit docstrings and commentary.
 LFM3 used its full 1,024-token budget in 85.02 s. The first Python block

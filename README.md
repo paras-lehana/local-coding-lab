@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Compare implementation from four project files.**
+Qwen3.5 Q4, Q6 and Q8 repeated the buggy function and passed 0/6 isolated
+behavior groups. Three LFM3 Q4 conditions stopped before a complete answer.
+The ledger has 2,656 attempts across 2,110 configurations.
+[Matched implementation results](reports/2026-12-16-qwen35-attachment-implementation.md)
+
 **16 December. Complete all three compact Qwen weight controls.**
 On the same four attachments Q4 scored 0/6, Q6 scored 2/6 and Q8
 scored 1/6. The ledger has 2,650 attempts across 2,104 configurations.

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "roster_before_sha256": "ceb011efd30ecee671012e5a572d577ab081703894722cc2a8b9cea20822e505",
+  "roster_after_sha256": "f4be150cd5acff389a4e655267f2ce61b6647135f8237d33f258c89c3fe5d5b1",
+  "exact_checklist_pins_before": 146,
+  "exact_checklist_pins_after": 150,
+  "exact_response_pins": 53,
+  "response_observed_checkpoints": 58,
+  "expanded_checklists_complete": 0,
+  "qwen_implementation_sources": {
+    "q4": {
+      "evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json",
+      "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"
+    },
+    "q6": {
+      "evidence_reference": "reports/2026-12-16-qwen35-q6-attachment-implementation.json",
+      "evidence_sha256": "405c07732064ff44413a9df2c9cedefe7c03b1ad09a2f747d3944bfa1768f901"
+    },
+    "q8": {
+      "evidence_reference": "reports/2026-12-16-qwen35-q8-attachment-implementation.json",
+      "evidence_sha256": "67e738ffba59075c50c90e011212977a41cf9882c70cc66d0f555e2b64e7dafe"
+    }
+  },
+  "lfm3_implementation_sources": {
+    "original_cap": {
+      "evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation.json",
+      "evidence_sha256": "003200d2201058d595140a1b0cc4671542330c01b1e60d16a8ccfe39255e0c4c"
+    },
+    "larger_allowance": {
+      "evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-output2048.json",
+      "evidence_sha256": "51965fd32e6ba3c6891e18df67ae66004a6e7216c6e9c102ca1f9931565b151b"
+    },
+    "source_only_cue": {
+      "evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation-source-only.json",
+      "evidence_sha256": "b6df9d84782a9ae14bbaed375b8bf14cab6aa56fdff8a2448ebfa1f32ca84fd3"
+    }
+  },
+  "changed_axes": {
+    "M27": [
+      "matched_source_implementation"
+    ],
+    "M56": [
+      "stock_q4_source_implementation",
+      "stock_q4_implementation_larger_allowance",
+      "stock_q4_implementation_source_only_cue"
+    ]
+  },
+  "reconciled_prior_native_requests": 6,
+  "new_native_requests": 0
+}
