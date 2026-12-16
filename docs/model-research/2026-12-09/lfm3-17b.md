@@ -3,9 +3,9 @@
 **16 December. Compare implementation output budgets on four exact files.**
 Stock Q4 at 128 reasoning tokens reached the 1,024-token cap inside an
 unfinished Python docstring. At 2,048 it reproduced the entire first
-visible prefix and stopped with 3.029 GiB available host RAM. Neither
-complete code nor a behavior grade is available. Keep the input and the
-short budget when testing a prompt that explicitly excludes docstrings.
+visible prefix and stopped with 3.029 GiB available host RAM. The source-only
+wording also reached 1,024 tokens and exposed a syntax error in its first
+draft. All three cases remain without a complete coding behavior grade.
 [Matched implementation compared with Qwen3.5](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
 **16 December. Compare precision and working set on four files.**

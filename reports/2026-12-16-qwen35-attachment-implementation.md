@@ -35,12 +35,15 @@ after 14.70 s. The model restated several requirements inside an unfinished
 Python docstring and spent the full 1,024-token allowance in 79.66 s. The
 2,048-token retry retained the original visible prefix and streamed through
 148.27 s. The host RAM guard stopped it at 3.029 GiB available against its
-3.25 GiB running floor. Neither run earned a behavior verdict. A format cue
-that excludes deliberation and docstrings targets the observed failure more
-directly than increasing the allowance again.
+3.25 GiB running floor. The follow-up added an explicit instruction to omit
+comments and docstrings while keeping the original output budget. It reached
+1,024 tokens in 85.02 s. Its first Python fence had a syntax error on line 14,
+and a later fence repeated the prose contract. All three LFM3 runs remain
+without a behavior grade.
 [LFM3 1,024-token result](2026-12-16-lfm3-q4-attachment-implementation.json)
 · [LFM3 2,048-token guarded stop](2026-12-16-lfm3-q4-attachment-implementation-output2048.json)
-· [Current configuration matrix](2026-12-16-experiment-tables-lfm3-q4-attachment-implementation-v1/index.md)
+· [LFM3 source-only wording control](2026-12-16-lfm3-q4-attachment-implementation-source-only.json)
+· [Current configuration matrix](2026-12-16-experiment-tables-lfm3-q4-attachment-implementation-source-only-v1/index.md)
 
 These are direct API implementations. The changed-rule editor conversation,
 its actual file reads and its second saved edit remain separate checks.

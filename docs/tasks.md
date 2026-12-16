@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 16:45 IST. Close the LFM3 source-only wording control.**
+The 519-token prompt added a request to omit docstrings and commentary.
+LFM3 used its full 1,024-token budget in 85.02 s. The first Python block
+failed syntax parsing on line 14 and the reply remains ungraded. The
+matrix now has 2,656 attempts and 2,110 configurations.
+[Native wording control](../reports/2026-12-16-lfm3-q4-attachment-implementation-source-only.json)
+
 **16 December 16:40 IST. Seal both LFM3 implementation attempts.**
 The 2,048-token condition matched the complete visible prefix of
 the 1,024-token run and stopped on the 3.25 GiB available-RAM guard.

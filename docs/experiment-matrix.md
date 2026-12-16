@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**16 December. Seal the LFM3 source-only wording control.** The first
+Python draft had a syntax error and the reply stopped at the output cap.
+The ledger has **2,656 attempts across 2,110 configurations**.
+[Source-only outcome](../reports/2026-12-16-lfm3-q4-attachment-implementation-source-only.json)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q4-attachment-implementation-source-only-v1/index.md)
+
 **16 December. Seal the LFM3 Q4 implementation budget comparison.**
 The 1,024-token run hit the output cap. The 2,048-token run preserved
 its complete visible prefix and stopped on available RAM. Both retain

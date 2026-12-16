@@ -1429,10 +1429,11 @@ replacement. Keep the original conditions in the matrix.
 
 LFM3 Q4 reached its 1,024-token cap on the matched source request. Its
 2,048-token retry reproduced the first visible prefix and stopped on host
-RAM. Keep both outcomes ungraded. The next control changes only the wording
-to exclude commentary and docstrings, with the original file bodies and
-1,024-token allowance.
-[LFM3 native cutoff and RAM stop](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+RAM. The wording control retained the 1,024-token cap, produced a first
+draft with a syntax error and also stopped at the cap. Keep these three
+outcomes ungraded. Compare LFM3 Q6 on the original implementation prompt
+at 1.25 GiB resident while retaining Qwen4 priority and the live editor work.
+[LFM3 native outcomes](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
 The held-out sync planner API comparison now has one optional wall budget
 for both phases. Keep each phase at 1,200 seconds and set the shared budget
