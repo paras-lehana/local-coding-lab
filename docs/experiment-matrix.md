@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add the inventory seed runs and exact repeat.**
+The matrix holds **2,510 sealed attempts across 1,968 configurations**.
+Four settings produced five requests and preserved all 2,505 earlier
+attempt seals. The repeat is a second attempt on the seed-75 setting.
+[Tables](../reports/2026-12-16-experiment-tables-qwen3-inventory-seeds-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen3-inventory-seeds-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen3-inventory-seeds-adoption.json)
+· [Inventory evidence](../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
 **16 December. Add the three Lantern prompt-reminder requests.** There
 are **2,505 sealed attempts across 1,964 configurations**. The direct
 policy case returned four correct delays, while the fallback and omission

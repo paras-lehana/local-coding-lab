@@ -3365,7 +3365,7 @@
         "useful_precision_and_settings": "Q8_0 ran matched CPU f16 and q8_0 cache controls. In the exact 2K CPU q8_0 six-file comparison, all four Q4/Q8 and free/schema forms scored 3/9 facts. The typed Q8 reply gained one grounded citation. Actual file retrieval and live editor coverage remain open. The separate resident-1 GiB Q8 reasoning pair exhausted 1,024 output tokens with both the 384-token reasoning budget and the unrestricted control. No new code grade. The b13016 Q4/Q8 event pair held the source, sampler, and 2K q8_0 K/V setup fixed. The matched Q8 1536-token retries both reached the cap. Unrestricted reasoning produced no visible answer. The 384-token cap first emitted visible source text at 21.06 s and left its Python fence unfinished.",
         "model_specific_usp": "On five Q8 Indic cases selected because the baseline was fenced, JSON object mode produced strict JSON in 5/5 and exact deterministic answers in 2/5. The remaining factual misses persisted. Expanded Indic and live editor cases remain open.",
         "live_vscode_latest": "not-tried",
-        "seeds_and_held_out": "not-tried",
+        "seeds_and_held_out": "Observed one frozen Python inventory case on b11838 with greedy seed 73, sampled seeds 73, 74 and 75, and an exact repeat. Greedy passed 6/10 and sampling 2/10. All five passed 3/18 with carried stock. Other tasks, modes and live editor remain pending.",
         "report_retirement_review": "partial-weights-retained",
         "full_checklist_complete": false
       },
@@ -3385,6 +3385,10 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-14-qwen3-q8-indic-format-and-length.json",
           "evidence_sha256": "68e4b18a87fecc9d86c489f9ff2e25a24405dd0a89f7041371caead97f7ca447"
+        },
+        "seeds_and_held_out": {
+          "evidence_reference": "reports/2026-12-16-qwen3-q8-inventory-seeds-native.json",
+          "evidence_sha256": "0809b9268299f129b590c629f2a1917ced31600f9202a14e31efb74293cc8213"
         },
         "long_context": {
           "evidence_reference": "reports/2026-12-16-qwen3-q8-occupied-12k-context.json",

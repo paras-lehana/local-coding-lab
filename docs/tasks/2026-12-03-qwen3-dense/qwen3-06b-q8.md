@@ -1,5 +1,14 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Complete a three-seed Python inventory test.** Five
+native replies finished within 9.85 seconds. Greedy scored 6/10 and
+the sampled replies scored 2/10 on the frozen checks. Carrying stock
+through the held-out sequences exposed failures in all five replies.
+Seed 75 reproduced its output byte for byte and every reply used a
+fence despite the bare-source instruction. The expanded checklist
+remains open.
+[Settings, source contract and exact scores](../../../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
 **16 December. Test a source and calculation reminder.** The direct
 Lantern case improved from 0/5 to 4/5 correct delays. The model still cited
 the wrong file, gave no correct fallback delays and invented delays after

@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Close the compact inventory seed comparison.**
+The verified repeat adds a fifth native request across four settings.
+The small Q8 model needs better transaction reasoning and raw code
+delivery. The weighted observer resumed with Qwen4, LFM3 and the
+compact Qwen3.5 precision arms ordered by their registered profiles.
+[Native results and independent grades](../../../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
 **16 December. Verify Qwen4's editor follow-up across dropped history.**
 The grader now uses all captured continuations to check the latest
 requested read and conflicting source returns. Five cases ran through
@@ -873,4 +880,5 @@ working set. No observer was stopped.
 6. **Compact alternatives.** Qualify portable Inkling Q4, then the isolated 5.4 GB CUDA pack when disk plus scratch fit. For Bonsai compare the supported PTQ1_0, Q2_0 and PQ2_0 runtimes, then medium/xhigh and separate MTP. Keep the interrupted exact Bonsai GPU profile quarantined. Score six-file recall, failed reads, changed rules, literal Hindi and native code. Use paired included/omitted image trials only on models with a supported media pack.
 7. **Publish closed cases and advance.** Preserve the 1,200 s cohort and record extended jobs separately. Keep exact quant, runtime, effort, slot, KV formats and placement, bytes delivered, token counts, wall time and verdict or stop reason. Preserve model reports and restore pins before exact-file rotation. Recheck the next case's disk and load admission.
 
-Current totals are **58 trained checkpoints with a response, 2,471 sealed attempts, 1,930 configurations and zero fully closed expanded checklists**. The latest ledger includes the compact Qwen3.5 precision trial, and the roster pins the updated checklist evidence. [Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
+Current totals are **58 trained checkpoints with a response, 2,510 sealed attempts, 1,968 configurations and zero fully closed expanded checklists**. The ledger includes the compact Qwen3 Q8 seed and carried-stock trial. The roster pins the new evidence and keeps the remaining areas open.
+[Coverage matrix](../../experiment-matrix.md) · [Measured ranks and fixture details](2026-12-13-article-decisions-and-current-ranks.md)

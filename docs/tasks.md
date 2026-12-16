@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Run the inventory prompt at three verified seeds.**
+Qwen3 0.6B Q8 reaches 6/10 frozen checks at temperature zero and
+2/10 for each sampled run. All five reach 3/18 with carried balances.
+Seed 75 reproduces its reply byte for byte. The weighted queue resumed.
+[Native run and isolated scores](../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
 **16 December. Test a Lantern calculation cue and fix editor grading.**
 The cue improved Qwen3's direct rule to 4/5 delays while missing the
 citation, fallback and omission requirements. The Qwen4 editor grader

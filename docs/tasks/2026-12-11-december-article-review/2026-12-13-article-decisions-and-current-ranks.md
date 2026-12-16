@@ -276,6 +276,12 @@ Qwen4 Q4 and Qwen2.5-Coder 14B Q4 both pass **18/18** carried-stock and
 balances, validation precedence and request preservation after rejection.
 [All sixteen deployments and guest receipts](../../../reports/2026-12-14-inventory-transaction-holdout-wasi.md)
 
+**16 December. Verify the compact sampling control.** Qwen3 0.6B Q8
+scored 3/18 on the carried-stock holdout on all five native calls.
+The four distinct functions ranged from 5/18 to 11/18 when balances
+reset between tests. The 18/18 leaders above retain their scores.
+[Seed comparison](../../../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
 ## Current state and next run
 
 **Before the Strata settings sweep.** Pin the exact engine, tokenizer,

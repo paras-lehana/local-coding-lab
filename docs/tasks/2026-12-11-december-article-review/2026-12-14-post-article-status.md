@@ -1,5 +1,14 @@
 # December article review and running comparison
 
+**16 December. Ground the compact coding comparison in carried state.**
+There are **58 trained checkpoints with native replies**, **2,510 sealed
+attempts across 1,968 configurations**, and zero fully closed expanded
+checklists. Greedy Qwen3 0.6B Q8 passed 6/10 frozen inventory checks.
+Each sampled reply passed 2/10, and all five managed 3/18 on carried
+stock. Existing editor, broad coding and long-history leaders stand.
+[New comparison](../../../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+? [Current continuation](2026-12-14-article-followup-and-resume.md)
+
 **16 December. Add a prompt intervention and verify the editor grader.**
 The ledger has 2,505 attempts across 1,964 settings. The compact Qwen3
 cue improved direct-rule arithmetic, with wrong citations and missed
@@ -183,10 +192,13 @@ without visible text. A matched changed-rule save could change its rank.
 
 ## Next eligible runs
 
-The current serial observer has closed all three compact Qwen3.5
-profiles and retains Qwen4 and LFM3 as the next eligible native runs.
-The table below preserves the 14 December order. The HotRod direct,
-Bolt vision and earlier Qwen3 Q4 windows closed without launching.
+The current observer checks stock Qwen4 first, then LFM3 Q6 and the
+Qwen3.5 compact follow-up settings. Qwen4 needs at least 7 GiB free
+physical RAM and 12 GiB available commit. LFM3 Q6 needs 5 GiB and
+12 GiB respectively. A separate successor waits for the empty natural
+closure. The table below preserves the 14 December order and that
+day's observations. The HotRod direct, Bolt vision and earlier Qwen3
+Q4 windows closed before loading.
 [Current admission and sequencing](2026-12-14-article-followup-and-resume.md)
 
 | Order | Work | Current state |

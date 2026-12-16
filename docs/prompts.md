@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Compare verified seeds on the frozen inventory task.**
+[Native outcomes and next priority](#16-december-2026--inventory-seeds-and-carried-balances)
+
 **16 December. Verify editor reread continuity and run the Lantern cue.**
 [Results, memory checks and next queue](#16-december-2026--editor-reread-and-lantern-reminder)
 
@@ -11052,3 +11055,49 @@ policy, replacement and absent-rule cases separate in model comparisons.
 The compact model improved calculation on the direct rule, but it still
 needed stronger source grounding and abstention. The Qwen4 editor grader
 now checks that fresh reads actually survive to the final request.
+
+## 16 December 2026 — Inventory seeds and carried balances
+
+### A. Executive summary
+
+Qwen3 0.6B Q8 produced five completed replies across four settings.
+Changing the seed changed the code. All five failed the source-only
+request and scored 3/18 on the carried-state holdout.
+
+### B. Technical summary
+
+The CPU b11838 replay used a 2K slot and the exact 164-token inventory
+prompt. Terminal stream settings confirmed the seeds and sampler.
+Four distinct extracted functions were graded in a bounded WASI
+interpreter. A fifth reply reproduced seed 75 byte for byte.
+[Native evidence and test results](../reports/2026-12-16-qwen3-q8-inventory-seeds-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Test useful combinations | Greedy and sampled seeds 73, 74 and 75 plus an exact repeat. |
+| Test buggy code | Ten frozen checks and two modes of the 18-step holdout expose early mutation and validation errors. |
+| Continue to the next model | The weighted observer resumed after the compact Job closed. |
+
+### D. Additional finding
+
+Independently resetting inventory makes the sampled variants look
+better. Keeping balances across calls exposes the cost of earlier
+incorrect decisions.
+
+### E. Pending
+
+The next weighted runs, Qwen4 editor reread and save, and broader
+compact-model checklist remain open.
+
+### F. Next decision
+
+Use carried state for any model claiming transactional correctness.
+Keep source-only delivery separate from behavior within a code fence.
+
+### G. Manager copy block
+
+Qwen3 0.6B Q8 remains a fast control. The repeated seed confirms the
+failed implementation is reproducible. The Qwen4 and Qwen2.5-Coder
+carried-stock leaders retain their 18/18 results.
