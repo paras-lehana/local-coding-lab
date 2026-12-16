@@ -1,0 +1,205 @@
+{
+  "native_report_sha256": "711ad19594fe28671f6a3f955f3d3fade92953e5c8e74312941c861e6eb48e59",
+  "baseline_report_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab",
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "only_prompt_change": "Copy only the path characters inside the source header. Omit its \"File:\" label and any space after the colon.",
+  "same_profile": true,
+  "cases": {
+    "cold": {
+      "original": {
+        "graded": true,
+        "strict_schema": true,
+        "counts": {
+          "exact": 0,
+          "correct-path-with-inline-label": 6,
+          "missing-or-non-string": 0,
+          "other-string": 0
+        },
+        "fields": {
+          "service": {
+            "emitted": "File: docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "healthPath": {
+            "emitted": "File: docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "region": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "retryLimit": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "enabled": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "archiveTag": {
+            "emitted": "File: docs/policy/end.md",
+            "expected": "docs/policy/end.md",
+            "outcome": "correct-path-with-inline-label"
+          }
+        }
+      },
+      "explicit_bare_path": {
+        "graded": false,
+        "finish_reason": "length",
+        "partial_text": {
+          "sha256": "5cc2605b8b0fe2bcea4b5932e422146cc04a2971951cfeebea5a0dc16316b727",
+          "visible_characters": 3968,
+          "inline_label_mentions": 0,
+          "citation_object_key_mentions": 10,
+          "heading_suffix_mentions": 28
+        }
+      }
+    },
+    "repeat": {
+      "original": {
+        "graded": true,
+        "strict_schema": true,
+        "counts": {
+          "exact": 0,
+          "correct-path-with-inline-label": 6,
+          "missing-or-non-string": 0,
+          "other-string": 0
+        },
+        "fields": {
+          "service": {
+            "emitted": "File: docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "healthPath": {
+            "emitted": "File: docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "region": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "retryLimit": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "enabled": {
+            "emitted": "File: docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "correct-path-with-inline-label"
+          },
+          "archiveTag": {
+            "emitted": "File: docs/policy/end.md",
+            "expected": "docs/policy/end.md",
+            "outcome": "correct-path-with-inline-label"
+          }
+        }
+      },
+      "explicit_bare_path": {
+        "graded": false,
+        "finish_reason": "length",
+        "partial_text": {
+          "sha256": "5cc2605b8b0fe2bcea4b5932e422146cc04a2971951cfeebea5a0dc16316b727",
+          "visible_characters": 3968,
+          "inline_label_mentions": 0,
+          "citation_object_key_mentions": 10,
+          "heading_suffix_mentions": 28
+        }
+      }
+    },
+    "middle-edit": {
+      "original": {
+        "graded": true,
+        "strict_schema": true,
+        "counts": {
+          "exact": 6,
+          "correct-path-with-inline-label": 0,
+          "missing-or-non-string": 0,
+          "other-string": 0
+        },
+        "fields": {
+          "service": {
+            "emitted": "docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "exact"
+          },
+          "healthPath": {
+            "emitted": "docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "exact"
+          },
+          "region": {
+            "emitted": "docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "exact"
+          },
+          "retryLimit": {
+            "emitted": "docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "exact"
+          },
+          "enabled": {
+            "emitted": "docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "exact"
+          },
+          "archiveTag": {
+            "emitted": "docs/policy/end.md",
+            "expected": "docs/policy/end.md",
+            "outcome": "exact"
+          }
+        }
+      },
+      "explicit_bare_path": {
+        "graded": true,
+        "strict_schema": true,
+        "counts": {
+          "exact": 2,
+          "correct-path-with-inline-label": 0,
+          "missing-or-non-string": 0,
+          "other-string": 4
+        },
+        "fields": {
+          "service": {
+            "emitted": "docs/policy/start.md",
+            "expected": "docs/policy/start.md",
+            "outcome": "exact"
+          },
+          "healthPath": {
+            "emitted": "docs/policy/start.md#Service record",
+            "expected": "docs/policy/start.md",
+            "outcome": "other-string"
+          },
+          "region": {
+            "emitted": "docs/policy/region.md",
+            "expected": "docs/policy/region.md",
+            "outcome": "exact"
+          },
+          "retryLimit": {
+            "emitted": "docs/policy/region.md# Regional settings",
+            "expected": "docs/policy/region.md",
+            "outcome": "other-string"
+          },
+          "enabled": {
+            "emitted": "docs/policy/region.md# Regional settings",
+            "expected": "docs/policy/region.md",
+            "outcome": "other-string"
+          },
+          "archiveTag": {
+            "emitted": "docs/policy/end.md# Archive record",
+            "expected": "docs/policy/end.md",
+            "outcome": "other-string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December 14:28 IST. Close the compact citation wording comparison.**
+The edited Qwen3.5 response recovered all seven facts. It returned
+two exact paths, down from six on the earlier wording. The cold
+and repeated responses exhausted their output allowance. The
+weighted watcher resumed sampling with Qwen4 first and weighted
+LFM3 second.
+[Verified four-turn result](../../../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md)
+
 **16 December 14:12 IST. Close LFM3's typed output pair and advance to Qwen.**
 The typed Q6 reply stopped naturally with 3/9 facts and 1/8 grounded
 citations. The matched untyped reply exhausted its output allowance.

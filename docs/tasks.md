@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 14:28 IST. Close the Qwen3.5 citation wording test.**
+Explicit bare-path wording led to two output-limited replies and
+reduced changed-rule citations from 6/6 to 2/6. Source facts
+remained 7/7 after the edit. The weighted observer resumed.
+[Measured cases and exact paths](../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md)
+
 **16 December 14:12 IST. Grade the typed file answer and queue the next model.**
 An exact LFM3 Q6 final scored 3/9 facts and 1/8 citations. The
 unconstrained same-render control reached the cap. The next Qwen3.5

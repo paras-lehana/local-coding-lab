@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal the bare-path instruction control.** The edited
+turn returned 7/7 facts and 2/6 exact citations. Cold and repeat
+reached the output limit. There are **2,627 attempts across 2,081
+configurations**.
+[Matched citation-path result](../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q8k-q4v-citation-paths-v1/index.md)
+
 **16 December. Seal the typed and untyped final-only Q6 comparison.**
 The typed arm completed valid JSON and failed source grounding.
 The untyped arm reached the output limit. There are **2,623 attempts

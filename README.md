@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Recheck exact citation wording at 18,445 input tokens.**
+The cold and repeated replies reached the output cap. The edited
+reply recovered 7/7 facts and 2/6 exact paths. The ledger has 2,627
+attempts, 2,081 configurations and 58 native-reply checkpoints.
+[Matched citation-path comparison](reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md)
+
 **16 December. Compare typed and untyped LFM3 Q6 finals.** The typed
 reply finished in 67.74 seconds and scored 3/9 facts and 1/8 exact
 citations. The untyped reply reached its token limit. The ledger has

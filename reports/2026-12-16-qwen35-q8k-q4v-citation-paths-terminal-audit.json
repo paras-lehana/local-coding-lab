@@ -1,0 +1,65 @@
+{
+  "native_report_sha256": "711ad19594fe28671f6a3f955f3d3fade92953e5c8e74312941c861e6eb48e59",
+  "cases": {
+    "cold": {
+      "terminal_reason": "length",
+      "terminal_at_seconds": 466.29905229998985,
+      "wall_seconds": 466.2996216000174,
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 18445,
+        "total_tokens": 19469,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "response_sha256": "90307457e02abcfd1c5d10ef1e8b252b8f6413b9ef74bc374105f90da100552c",
+      "stream_sha256": "fb8f2e91de8ce4fc8356fba738126ec7df0609b51ee3092f1fdc13d98b425e8a"
+    },
+    "repeat": {
+      "terminal_reason": "length",
+      "terminal_at_seconds": 74.88120629999321,
+      "wall_seconds": 74.88192509999499,
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 18445,
+        "total_tokens": 19469,
+        "prompt_tokens_details": {
+          "cached_tokens": 18441
+        }
+      },
+      "response_sha256": "05e199001cc0c577d3482c418eb5547a9baf8a20c5a48f1802c458131db9094a",
+      "stream_sha256": "3b6e61eab37e9aeaddfc82ec395a07629e01b9901613de07f2550828b6aeb27a"
+    },
+    "middle-edit": {
+      "terminal_reason": "stop",
+      "terminal_at_seconds": 292.11829650000436,
+      "wall_seconds": 292.11910559999524,
+      "usage": {
+        "completion_tokens": 174,
+        "prompt_tokens": 18445,
+        "total_tokens": 18619,
+        "prompt_tokens_details": {
+          "cached_tokens": 9097
+        }
+      },
+      "response_sha256": "7600c91b25d944bb01997dae8718b9024adfd92cb44ca0b69a114f2df09937b7",
+      "stream_sha256": "f4bec1cf108d396705de3ae7292ca155ebb033eafc6eb4aa37bec7bec0adb797"
+    },
+    "omitted-history": {
+      "terminal_reason": "stop",
+      "terminal_at_seconds": 0.4302892999839969,
+      "wall_seconds": 0.43160539999371395,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 57,
+        "total_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "response_sha256": "2572b84747d4a23cc5dbcac26906fedfc8f94c0d49ea491c4c3ef83dd2be0bd7",
+      "stream_sha256": "c488a4e0f2cacf1ee1f94cbc223d5f3d628247c1d2714433329a4708f01b4af8"
+    }
+  }
+}

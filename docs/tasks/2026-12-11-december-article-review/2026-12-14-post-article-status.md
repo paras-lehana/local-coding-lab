@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December 14:28 IST. Verify the mixed-cache citation wording effect.**
+The edited response scored 7/7 facts and 2/6 exact citations. Cold
+and repeat hit the token limit. The ledger has 2,627 attempts and
+2,081 configurations. The model leaders are unchanged.
+[Four verified native cases](../../../reports/2026-12-16-qwen35-q8k-q4v-citation-paths.md)
+
 **16 December 14:12 IST. Grade the completed LFM3 typed reply.**
 The schema delivered JSON, and the reply scored 3/9 facts and
 1/8 grounded citations. The typed and untyped rows bring the
