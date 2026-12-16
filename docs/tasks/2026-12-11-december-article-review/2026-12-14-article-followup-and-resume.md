@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**16 December. Stage the pinned Tandem release on Windows.**
+All 4,858 sources match their Git blobs. The SM86 recipe has the same hash
+as the earlier configure control. The source-only compression recovered
+about 114 MiB on E:. Wait for the existing commit threshold before starting
+configure. [Verified stage](../../../reports/2026-12-16-tandem-v072-windows-source-stage.md)
+
 **16 December. Complete 18,421 occupied tokens in the existing 32K slot.**
 The cold run finished in 281.69 s. Its repeat took 9.69 s and the changed
 source took 198.97 s. The edit recovered the updated region with 3/6 exact

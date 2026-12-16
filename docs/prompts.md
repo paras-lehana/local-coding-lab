@@ -11757,3 +11757,10 @@ checkpoint meets this fixture's citation requirements.
   source-backed turn recovered seven facts and three exact citations. Keep
   this diagnostic separate from true editor retrieval or saved-code tests.
   [Source grades and native receipts](../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+
+## 16 December 2026 — Stage the exact Tandem Windows source
+
+- Verify v0.7.2 against the pinned Git tree. Recheck all source blobs after
+  compressing the lab-owned directory, then freeze the matching SM86 configure
+  wrapper. Maintain the existing Windows commit admission for the full run.
+  [Verified stage and disk measurements](../reports/2026-12-16-tandem-v072-windows-source-stage.md)

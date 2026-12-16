@@ -410,6 +410,12 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December · stage Tandem v0.7.2 for Windows.** Verified all 4,858
+  release files against the pinned Git tree, then reverified them after
+  compressing the lab-owned source directory. The SM86 configure recipe
+  matches the earlier control. Building still waits on available commit.
+  [Source and storage receipt](reports/2026-12-16-tandem-v072-windows-source-stage.md)
+
 - **16 December · local MSVC check.** A syntax-only test reproduced the
   v0.7.0 missing-header error. The v0.7.1 and v0.7.2 release fragments passed.
   Across the three tags, the expert-cache source and extracted policy

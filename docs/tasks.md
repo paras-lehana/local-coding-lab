@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Stage the complete Tandem v0.7.2 source.**
+The Windows tree matched all 4,858 upstream Git blobs before and after
+compression. The existing SM86 configure wrapper is privately staged.
+Configuration waits for 12.25 GiB available Windows commit.
+[Verified source and storage](../reports/2026-12-16-tandem-v072-windows-source-stage.md)
+
 **16 December. Run actual occupied input above 16K.**
 The 18,421-token split used the verified 32K CPU slot and 204 MiB K/V. The
 middle edit reused 9,097 tokens and scored 7/7 facts with 3/6 exact citations.
