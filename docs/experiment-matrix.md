@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the matched LFM3 QAD literal Unicode result.**
+The ledger has **2,542 sealed attempts and 1,996 configurations**.
+All 2,541 prior seals remain. The new reply recovered all nine facts
+and one grounded citation on the same decoded six-file history.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-unicode-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-unicode-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-lfm3-qad-six-source-unicode-adoption.json)
+? [Comparison](../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)
+
 **16 December. Add the Qwen3.5 literal Unicode replay.**
 The ledger holds **2,541 sealed attempts and 1,995 configurations**.
 It preserves all 2,540 prior seals. The added comparison has identical

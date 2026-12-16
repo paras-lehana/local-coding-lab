@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Verify LFM3 QAD's literal Unicode source replay.**
+A successful fresh CPU window produced 9/9 facts and 1/8 citations in
+74.76 s. The escaped counterpart scored 2/9 and 1/8. Seven invalid path
+prefixes and the unsorted inventory still failed the strict contract.
+[Exact paired result](../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)
+
 **16 December. Compare literal and escaped Unicode in the same six files.**
 The Qwen3.5 Q4 literal arm saved 75 rendered tokens and finished in
 34.78 s. It retained 3/9 facts, gained one grounded citation and failed

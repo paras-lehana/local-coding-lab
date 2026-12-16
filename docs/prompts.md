@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Recheck LFM3 QAD with decoded-equal literal sources.**
+[Native prompt control and next citation experiment](#16-december-2026--lfm3-qad-literal-unicode-and-citation-paths)
+
 **16 December. Vary only six-source tool-result serialization.**
 [Identical decoded source values and measured answers](#16-december-2026--literal-unicode-in-tool-history)
 
@@ -11614,3 +11617,15 @@ checkpoint meets this fixture's citation requirements.
 - Observe native reasoning and final separately. Compare rendered token
   count, arrival of visible text and the complete answer.
   [Native case and escaped control](../reports/2026-12-16-qwen35-q4-six-source-unicode-native.md)
+
+## 16 December 2026 ? LFM3 QAD literal Unicode and citation paths
+
+- Replay the six verified tool results with literal Unicode in the
+  three affected strings. Freeze decoded payloads and every other setting.
+- Grade exact values, precedence, claimed file inventory and citation paths
+  as separate outcomes. Preserve the received response.
+- Next restrict only citation strings to exact delivered paths, retaining the
+  absent-source null. Keep the same source text, requested inventory and
+  original grader. Check whether native schema validation accepts this request
+  and whether the model then chooses the correct source for each field.
+  [Completed baseline pair](../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)

@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Complete the LFM3 QAD source serialization pair.**
+Literal Unicode restored all nine facts. Citations still scored 1/8,
+and the strict answer contract failed. The current matrix has
+**2,542 attempts and 1,996 configurations** across 58 response-observed
+checkpoints. The real-editor rankings stand.
+[Matched source history](../../../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)
+
 **16 December. Complete the Qwen3.5 source serialization pair.**
 The same files rendered in 2,675 tokens with literal Unicode and
 2,750 with escapes. Both arms scored 3/9 facts. The grounded citation

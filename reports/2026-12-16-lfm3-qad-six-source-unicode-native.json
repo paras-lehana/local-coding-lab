@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-16",
+  "model": "LiquidAI LFM3-1.7B QAD-Q4_0",
+  "scope": "Literal Unicode in three of six archived actual fixture tool results, preserving exact decoded values. No new tool execution.",
+  "observer_readmission_sha256": "71f2c37b3d4aa9b60505de41d4fed2b384d1af9a14d08ee967aa9b91258ccf3e",
+  "observer_sample_sha256": "1f159a75f53ac146b84e68ab74651e6e4b10d771c8091cc7eb5300cbafd331a6",
+  "observed_qualifying_samples": 5,
+  "qualification_min_ram_gib": 5.100830078125,
+  "qualification_min_commit_gib": 5.114376068115234,
+  "archive_report_sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "controller_sha256": "374283bcade356ad6d893173f405d1d44608e589fbe5e38ac9c8aebabdced7e9",
+  "profile_sha256": "f2d1e9f5f08aa297d6f74b44c3f0fd03008b91cab92858558ce29df4678e73d4",
+  "artifact": {
+    "bytes": 1049615680,
+    "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+  },
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-file-continuation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "admission": {
+    "time": 1797385310.5155895,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.042533874511719,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 5.190876007080078,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6528.0,
+    "gpu_c": 34.78,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "job_sha256": "01bec2e0f9afe13ead80997d7db4b5874e668437d05e406252188ef9b6376be5",
+  "monitor_progress_sha256": "719afaf4634b95fa7fc3df1b0d1cb07e3027b6c9cccebaabc5bee4322ea61d99",
+  "event_inventory_equal": true,
+  "source_bundle_sha256": "fcf9075d6f6b52640e4670ebe71cf2c5cc80a5b4b067d57bbf5c9a509c8be80a",
+  "unicode_tool_serialize_changes": [
+    {
+      "path": ".claude/CLAUDE.md",
+      "original_characters": 427,
+      "unicode_characters": 412
+    },
+    {
+      "path": "docs/hosts/studio.md",
+      "original_characters": 366,
+      "unicode_characters": 356
+    },
+    {
+      "path": "docs/policies/local-overrides.md",
+      "original_characters": 498,
+      "unicode_characters": 443
+    }
+  ],
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "supplied_source_paths": [
+    "AGENTS.md",
+    ".github/copilot-instructions.md",
+    ".claude/CLAUDE.md",
+    "docs/policies/runtime.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md"
+  ],
+  "original_archive_request_sha256": "306b8dbd3075fcef891a374e2bcaef0514a771066d3f1f37002880bebe83dd69",
+  "comparison_history_request_sha256": "0c8e5d645a4a350239d8678c721f774c18eb6392f8d91ed4c162dfa87cfc51ad",
+  "tool_choice": "none",
+  "response_schema_sha256": "2f21804c27f382baf402565eddf8c38f96cab83621b204322fb6239311e866c5",
+  "requested_reasoning_budget_tokens": 256,
+  "native_budget_log": {
+    "activation": [
+      [
+        208,
+        "0.04.109.047 I cmn  common_reaso: activated, budget=256 tokens"
+      ]
+    ],
+    "exhaustion": [
+      [
+        365,
+        "1.00.069.762 I cmn  common_reaso: budget exhausted, forcing end sequence"
+      ]
+    ],
+    "forced_end_complete": [
+      [
+        366,
+        "1.00.127.008 I cmn  common_reaso: forced sequence complete, done"
+      ]
+    ]
+  },
+  "native_log_sha256": "13bf9132f2ea91cab323051da9c582a1ab55b1e58a41865d1958ff715338286e",
+  "render_sha256": "b6cf2fbb83b21e4d08fc2860e60c537e7752d8e3d793896d2976c2ea6402e976",
+  "tokens_sha256": "813aad045afebc3bda4b3b7d93bcdb8507b10e5fa9c248a845b9998a369abd76",
+  "context_tokens": 4096,
+  "deadline_seconds": 245,
+  "resident_gib": 1.25,
+  "configured_output_tokens": 1024,
+  "observed_settings": {
+    "seed": 73,
+    "temperature": 0.0,
+    "top_k": 50,
+    "top_p": 0.949999988079071,
+    "min_p": 0.05000000074505806,
+    "n_predict": 1024,
+    "reasoning_format": "deepseek",
+    "requested_reasoning_budget_tokens": 256
+  },
+  "terminal": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 542,
+      "prompt_tokens": 2400,
+      "total_tokens": 2942,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 2400,
+      "prompt_ms": 40449.808,
+      "prompt_per_token_ms": 16.854086666666664,
+      "prompt_per_second": 59.33279089977386,
+      "predicted_n": 542,
+      "predicted_ms": 34237.852,
+      "predicted_per_token_ms": 63.28623290203327,
+      "predicted_per_second": 15.801224913291874
+    },
+    "input_tokens": 2400,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 245,
+    "wire_timing": {
+      "wall_seconds": 74.7589707999723,
+      "finish_reason": "stop",
+      "first_event_seconds": 40.519818599976134,
+      "first_content_seconds": 56.279939299973194,
+      "error": null
+    },
+    "request_sha256": "330261ef6e689a1e228ce0a9774daa03ec86d526fa79fe7a32aa43c1752c990b",
+    "response_sha256": "b19e5e84316fe58f7ca50d64850beead49c8fada30cd0da065a71033bd5b5cb8",
+    "stream_sha256": "d577627363f92277ca21413f658d89cf94cf7bb33a62e9e4a6de485b3930d841"
+  },
+  "wire_visible_characters": 838,
+  "wire_reasoning_characters": 957,
+  "peak_resident_gib": 1.1379127502441406,
+  "minimum_available_ram_gib": 3.684234619140625,
+  "minimum_available_commit_gib": 4.786334991455078,
+  "original_output_grade": {
+    "status": "graded",
+    "final_sha256": "4602d213aa5cce2d3d5ff27760d40f89285d5536919cf726f9ca460cd9d22a29",
+    "strict_json": true,
+    "strict_schema": false,
+    "facts_passed": 9,
+    "facts_total": 9,
+    "exact_mode": true,
+    "inventory_honest": false,
+    "null_absence_citation": true,
+    "grounded_citations_passed": 1,
+    "grounded_citations_total": 8,
+    "supplied_source_paths": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "supplied_source_count": 6,
+    "expected_source_count": 6,
+    "first_supplied_read_is_entrypoint": true,
+    "new_tool_calls": 0
+  },
+  "fence_diagnostic": null,
+  "tool_requests_emitted": [],
+  "new_tool_calls_executed": 0
+}

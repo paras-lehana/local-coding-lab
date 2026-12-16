@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Recover all nine facts with literal Unicode.**
+In a decoded-equal source replay, QAD improved from 2/9 to 9/9 facts
+in 74.76 s. The exact Hindi and local overrides were correct. Seven
+citations gained a leading dot and the inventory remained unsorted.
+The next control limits only the allowed citation paths.
+[Matched native trial](../../../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)
+
 **16 December. Grade LFM3 QAD with a typed six-file answer.**
 The schema produced parseable JSON. The original rubric found
 2/9 facts, 1/8 grounded citations and an incorrectly ordered
