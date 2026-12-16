@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 18:07 IST. Verify the apparent HotRod disk allocation.**
+NTFS lists the two largest files in the HotRod build tree as links to
+retained Qwen4 shards. Their 30.63 GiB of file lengths are shared. E has
+12.68 GiB actually free, so the signed Strata Compact v2 staging route
+still needs about 26.19 GiB more. The cache inventory found less than
+0.08 GiB of package and scratch files.
+[Exact storage calculation](../reports/2026-12-16-strata-232-windows-route-and-storage.md#storage-on-e)
+
 **16 December 18:04 IST. Record the short sync opening and automate the weighted successor.**
 The 16K read-only retry ended after 154 samples without sending a request.
 The separate 2K stock opening rendered the same 393 tokens as the 16K

@@ -40,6 +40,15 @@ temporary files need separate accounting. If an exact existing lookup or
 engine is recovered, deduct its verified reusable bytes before deciding
 on the next transfer.
 
+The later disk audit measured **12.68 GiB** actually free on E. The largest
+HotRod build directory lists **31.97 GiB** of logical file lengths, including
+**30.63 GiB** in two NTFS hardlinks. `embd.bin` and `extra.bin` resolve to the
+second and third shards of the retained Qwen4 reference model. Removing
+these alternate names would reclaim no shard bytes. The inspected package
+and scratch caches total less than **0.08 GiB**. Compact v2 therefore still
+needs about **26.19 GiB** more free space on E under the existing staging
+plan. The signed Strata package requires its own lookup artifact.
+
 Run one short text-only request with drafting off on the smallest admitted
 tier first. Then compare cold starts, exact repeats and a changed middle
 rule. Time to visible text and a correct saved change matter alongside
