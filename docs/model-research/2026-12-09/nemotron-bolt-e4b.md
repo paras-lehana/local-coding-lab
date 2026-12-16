@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**16 December · verify the projector on the actual screenshot.** The
+4K CPU profile decoded 253 image tokens over 16 batches. The 3.25 GiB
+available-RAM guard closed it before a complete visual answer. With
+zero image tokens, the separate omission reply invented two rows
+and a build commit. Retry the same image first with 7.0 GiB available
+RAM. The spoken audio controls remain separate.
+[Native media, memory and omission evidence](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
 **13 December · check source placement and thinking mode.**
 Late placement gives 10,952 matching edit-prefix tokens with thinking
 off, up from 5,493 in the middle. An on/off switch on unchanged input

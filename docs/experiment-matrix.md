@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Record the first Bolt E4B CPU screenshot pair.** The
+projector decoded 253 image tokens before an available-RAM stop.
+The complete omission reply failed abstention. The ledger has
+**2,629 attempts across 2,083 configurations**.
+[Native results](../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-bolt-e4b-4k-screenshot-v1/index.md)
+
 **16 December. Seal the bare-path instruction control.** The edited
 turn returned 7/7 facts and 2/6 exact citations. Cold and repeat
 reached the output limit. There are **2,627 attempts across 2,081

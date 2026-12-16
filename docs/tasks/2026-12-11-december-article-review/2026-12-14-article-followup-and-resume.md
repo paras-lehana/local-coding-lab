@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December 14:44 IST. Move from Bolt's screenshot to the compact Qwen projector.**
+Bolt E4B decoded 253 image tokens before the available-RAM stop.
+The omitted-image reply invented two diagnostics and a build commit.
+The next Qwen3.5 Q6 profile sends the same frozen inputs with the
+image first. Qwen4 and weighted LFM3 retain their original priority.
+[Bolt's actual image decode and exact omission grade](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
 **16 December 14:28 IST. Close the compact citation wording comparison.**
 The edited Qwen3.5 response recovered all seven facts. It returned
 two exact paths, down from six on the earlier wording. The cold

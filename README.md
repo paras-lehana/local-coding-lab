@@ -1,5 +1,10 @@
 # Local Coding Lab
 
+**16 December. Verify Bolt E4B image delivery on CPU.** It decoded
+253 image tokens before the available-RAM stop. Its no-image answer
+invented two rows. The ledger has 2,629 attempts and 2,083 configurations.
+[Native image and omission cases](reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
 **16 December. Recheck exact citation wording at 18,445 input tokens.**
 The cold and repeated replies reached the output cap. The edited
 reply recovered 7/7 facts and 2/6 exact paths. The ledger has 2,627

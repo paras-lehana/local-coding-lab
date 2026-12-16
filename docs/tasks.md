@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 14:44 IST. Verify Bolt media and switch to the compact projector.**
+Bolt decoded 253 image tokens and crossed the host RAM stop before
+a complete OCR reply. Its zero-image control invented diagnostics.
+The next serial scope is the Qwen3.5 Q6 screenshot and omission pair.
+[Media and closure evidence](../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
 **16 December 14:28 IST. Close the Qwen3.5 citation wording test.**
 Explicit bare-path wording led to two output-limited replies and
 reduced changed-rule citations from 6/6 to 2/6. Source facts
