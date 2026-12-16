@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 13:00 IST. Complete the mixed-cache case and preserve the serial handoff.**
+All four Q8/Q4 replies verified. A verbatim path audit distinguishes copied
+inline labels from incorrect files. The next cache case deferred before
+loading due to a 1.53 MiB physical RAM shortfall. Fresh admission retains
+the same floors, with the LFM3 Q6 2,048-token continuation queued afterward.
+[Measured output](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md)
+· [Verified handoff](../reports/2026-12-16-qwen35-reverse-cache-to-lfm3-recheck.json)
+
 **16 December 12:43 IST. Close the extended cache test and run the counterpart.**
 Q4/Q4 finished all four turns under the longer request allowance and matched
 Q8/Q8's 7/7 facts and 3/6 citations. The 600-second Q8/Q4 arm loaded and entered

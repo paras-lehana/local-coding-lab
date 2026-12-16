@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:00 IST. Publish the Q8/Q4 result and renew Q4/Q8 admission.**
+The four exact Q8/Q4 terminals verify and the edited answer got all six
+paths. Cold and repeat copied the `File:` label onto the six correct
+paths. The first Q4/Q8 observer stopped 1.53 MiB under the physical RAM
+floor before loading. Its fresh observer has identical arguments and
+floors. LFM3 Q6 is queued after the reverse arm for a 2,048-token replay
+of its original six archived source returns.
+[Mixed-cache result](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md)
+· [Exact stop and recovery](../../../reports/2026-12-16-qwen35-reverse-cache-to-lfm3-recheck.json)
+
 **16 December. Close the 600-second Q4/Q4 trial and proceed to Q8/Q4.**
 All four native terminals and the model-side inputs verified. Each
 source-backed turn recovered 7/7 facts and 3/6 citations. The weighted

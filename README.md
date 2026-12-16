@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Compare strict citations after a source edit.** The 18,421-token
+Q8/Q4 CPU cache test used 156 MiB and recovered all six exact paths after the
+edit. Cold and repeat selected the right files with an extra `File:` label.
+The ledger has 2,611 attempts, 2,065 configurations and 58 observed checkpoints.
+[Native result and citation audit](reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md)
+
 **16 December. Updated article decisions and measured model ranks.** Qwen4
 Q4 leads the real file-and-edit tests. The extended 18,421-token Q4/Q4 cache
 trial completed and matched the Q8/Q8 fact and citation scores. The ledger

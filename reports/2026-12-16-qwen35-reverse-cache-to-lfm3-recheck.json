@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-16",
+  "scope": "Verified zero-request capacity stop followed by renewed reverse-cache admission and a queued LFM3 continuation",
+  "reverse_first_attempt": {
+    "terminal_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+    "launch_window_sha256": "7bf8466bc147f9133750556869dd068f9764168577fb897429b9791db58929ce",
+    "available_ram_gib": 4.898502349853516,
+    "available_commit_gib": 5.7621307373046875,
+    "required_ram_gib": 4.9,
+    "required_commit_gib": 5.0,
+    "ram_shortfall_mib": 1.5335937500003638,
+    "review_sha256": "753adea4143603ef816ec8da316102dd24b6b30da1b087658c788f48e0f69d11",
+    "event_inventory_unchanged_on_recheck": true,
+    "native_requests": 0
+  },
+  "reverse_fresh_admission": {
+    "plan_sha256": "da4785570623c1bc26c2da1ee32b06f0778a3d41d9479f1d4d80795d0bcc5b41",
+    "waiting_marker_sha256": "8dccbcb3e8f1ee1dabc46be150149a78126896d12a03f34fbbc767dea0d9f072",
+    "same_native_args_and_floors_as_first_attempt": true,
+    "configured_slot_tokens": 32768,
+    "occupied_input_tokens": 18421,
+    "kv_k": "q4_0",
+    "kv_v": "q8_0",
+    "job_seconds": 1800,
+    "request_seconds": 600
+  },
+  "next_model": {
+    "model": "LFM3-1.7B Q6_K",
+    "output_allowance_tokens": 2048,
+    "previous_output_allowance_tokens": 1536,
+    "verified_archived_source_bodies": 6,
+    "preserve_prior_command_and_launch_floors": true,
+    "request_seconds": 330,
+    "job_seconds": 450,
+    "successor_marker_sha256": "7812454630cde7540ae5142f16f7afee61b1a2b3566b99237a14df4c3732a4de",
+    "new_native_requests_at_snapshot": 0
+  },
+  "weighted_queue": {
+    "samples": 109,
+    "maximum_available_ram_gib": 6.3412628173828125,
+    "maximum_available_commit_gib": 6.5773506164550781,
+    "eligible_samples": 0,
+    "dispatches": 0,
+    "order_preserved": ["qwen4", "lfm3", "q8-control", "q6-extended", "q4-extended", "q8-extended"]
+  }
+}

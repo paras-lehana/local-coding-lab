@@ -1758,11 +1758,21 @@
         "reverse_cache_precision_at_32k": "Q4 keys with Q8 values allocated 156 MiB. Cold and repeat each scored 7/7 facts and 2/6 exact citations. The edited turn scored 7/7 and 0/6. All four terminals were verified after reviewing the added informational uptime entry.",
         "context_long_cpu_reduced_precision": "With 18,421 calibrated input tokens, Q4/Q4 and Q8/Q4 reserved 108 and 156 MiB. Both cold requests reached the 360-second limit at 93% prefill with no visible result or grade. The separate longer replay keeps the same weights, server arguments and 1,800-second Job.",
         "context_long_q4_cpu_extended": "Under a 600-second per-request deadline, each of the three 18,421-token Q4/Q4 source-backed turns scored 7/7 facts and 3/6 citations. The omission returned exact UNKNOWN. Repeat reused 18,417 tokens and edit reused 9,097. All four stream terminals and the empty Job verified.",
+        "context_long_mixed_cpu_extended": "Q8 keys and Q4 values used 156 MiB of CPU KV and recovered 7/7 facts on each 18,421-token turn. Strict paths scored 0/6, 0/6 and 6/6 on cold, repeat and edit. The first two copied the inline File label onto all six otherwise correct paths. The omitted history returned exact UNKNOWN.",
+        "context_long_citation_prefix_audit": "The supplemental path audit matched nine original replies and preserved all strict grades. The reference Q8/Q8 and Q4/Q4 misattributed three citations per source-backed turn. Mixed Q8/Q4 selected the correct files in every turn but emitted the inline File label on cold and repeat.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "context_long_mixed_cpu_extended": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600-native.json",
+          "evidence_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab"
+        },
+        "context_long_citation_prefix_audit": {
+          "evidence_reference": "reports/2026-12-16-qwen35-18421-citation-prefix-audit.json",
+          "evidence_sha256": "abde10d35741253b5a9245bac75bc85dc3acccf1b59ed5634fe4822918977600"
+        },
         "context_long_q4_cpu_extended": {
           "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600-native.json",
           "evidence_sha256": "b17838a276e6c789eb41c1e78f839ef3d5f186b56841519bf3965097465d0502"

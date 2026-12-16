@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December 13:00 IST. Mixed CPU cache scores and verified next admission.**
+Q8/Q4 finished all four long-context turns. All three sourced answers got
+7/7 facts. Strict citations scored 0/6, 0/6 and 6/6. The first two cited the
+correct files with the inline label. Ledger coverage is 2,611 attempts
+and 2,065 settings, with 58 native-reply checkpoints. The larger Qwen4
+and LFM3 profiles retain priority. [The evidence and current ranks](2026-12-16-decision-and-ranking.md)
+
 **16 December. The longer Q4/Q4 run completes and Q8/Q4 starts.**
 Q4/Q4 matched the long Q8/Q8 fact and citation grades with 108 MiB of KV.
 The unchanged repeat reused 18,417 tokens and the edited turn reused 9,097.

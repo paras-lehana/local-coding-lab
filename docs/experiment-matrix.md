@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Close the extended Q8-key/Q4-value CPU case.** At 18,421 input
+tokens the mixed arena measured 156 MiB. All four replies completed. Keep
+the strict citations of 0/6, 0/6 and 6/6 on cold, repeat and edit respectively.
+The ledger has **2,611 attempts across 2,065 configurations**.
+[Native result and path audit](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q4-18421-slot32k-mixed-kv-extended-600-v1/index.md)
+
 **16 December. Complete the extended 18,421-token Q4/Q4 cache trial.**
 All four terminals passed exact stream verification. All three source-backed
 turns scored 7/7 facts and 3/6 exact paths with 108 MiB of CPU KV.

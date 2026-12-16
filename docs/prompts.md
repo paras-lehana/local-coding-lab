@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 13:00 IST | Continue the full benchmark plan and safely check RAM before admitting the next model | [Mixed-cache result and next tests](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md) |
+
 | 2026-12-16 12:29 IST | Review all eleven December articles, update the plan, continue benchmarking, and rank by metric | [Decision and ranking](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
@@ -11970,4 +11972,35 @@ precision or speculative decoding.
 
 ```text
 We reviewed the eleven articles and updated the local coding model rankings. Qwen4 leads on reading project instructions and making a verified edit. The long-context benchmark has resumed. The next comparison checks whether models reread changed rules and save a correct second edit.
+```
+
+## 16 December 2026 — Continue the model checklist and check RAM
+
+### Request
+
+Continue the full model plan. Reclaim safely available lab memory if needed.
+Test the outstanding combinations and move to the next model without an
+owner handoff.
+
+### Results and follow-up
+
+- The longer Q8/Q4 cache run completed all four replies. Each sourced
+  reply recovered seven facts. Exact citation grades were 0/6, 0/6 and
+  6/6. The first two turns emitted the six correct paths with a `File:`
+  label. The separate audit preserves the unmodified strings and scores.
+- The first Q4/Q8 attempt stopped 1.53 MiB below the unchanged physical
+  RAM launch floor and started zero requests. The renewed observer
+  and the LFM3 Q6 successor both have fresh process identities.
+- The weighted queue retains Qwen4 and LFM3 first. Its verified 109-sample
+  snapshot showed zero qualifying samples. The process inventory found
+  the live lab tree and zero loaded Ollama models.
+- Current coverage is 2,611 attempts, 2,065 configurations, and 58
+  checkpoints with native replies. Close the remaining cache arm and
+  match LFM3's 2,048-token replay against the earlier capped replies.
+
+[Measured context result](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md)
+· [Handoff and memory evidence](../reports/2026-12-16-qwen35-reverse-cache-to-lfm3-recheck.json)
+
+```text
+The mixed-cache test finished and correctly handled the changed source. The last cache setting is retrying after a small memory shortfall. The next LFM3 test is queued, and the larger models retain priority when memory permits.
 ```
