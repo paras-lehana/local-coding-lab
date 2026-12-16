@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Restrict Lantern citations to delivered paths.**
+Both typed Q8 answers stayed byte identical with the source-and-arithmetic
+cue held fixed. The enum excluded failed reads and retained all successful
+files. The model still cited `AGENTS.md` for both cases, and kept 4/5
+primary-rule delays and 0/5 fallback delays.
+[Matched CPU trial](../../../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
+
 **16 December. Complete a three-seed Python inventory test.** Five
 native replies finished within 9.85 seconds. Greedy scored 6/10 and
 the sampled replies scored 2/10 on the frozen checks. Carrying stock

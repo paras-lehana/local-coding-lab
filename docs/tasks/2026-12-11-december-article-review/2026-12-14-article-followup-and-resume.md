@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Preserve the model order at the admission rollover.**
+The weighted successor is monitoring the exact prior process and will
+carry the same pending order only after an empty terminal. The compact
+Q4/Q4 successor waits for that transfer and the earlier compact session's
+verified closure. The two largest matching file sizes in the lab model
+and build folders have identical Windows file IDs. They are the HotRod
+hard links to the existing Qwen4 shards.
+[Prior Q4/Q4 admission](../../../reports/2026-12-16-qwen35-q4-q4-cache-launch-admission.json)
+
 **16 December. Test the citation vocabulary on the Lantern retry rule.**
 Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
 after constraining citations to paths from successful supplied reads.
