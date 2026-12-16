@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete the four-way CPU KV comparison.**
+Q4 keys with Q8 values reserved 156 MiB and returned 7/7 facts and
+2/6 exact citations on cold and repeat. Every cache setting missed
+all six citations on the edited turn. The complete replies passed
+review after a Windows uptime record paused the queue. The ledger
+has 2,600 attempts across 2,054 configurations.
+[Four settings and exact evidence](../reports/2026-12-16-qwen35-q4-4129-slot32k-q4k-q8v.md)
+
 **16 December. Advance to the Q4-key, Q8-value cache comparison.**
 LFM3's longer source replay closed its 196-sample admission window
 without loading. Available RAM peaked at 2.92 GiB and available

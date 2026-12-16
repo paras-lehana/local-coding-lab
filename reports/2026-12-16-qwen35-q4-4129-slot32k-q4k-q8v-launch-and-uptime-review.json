@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-16",
+  "scope": "Prelaunch capacity stop followed by four completed requests and an audited queue release",
+  "first_attempt": {
+    "process_closed": true,
+    "terminal_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+    "reason": "final Windows commit reading below floor",
+    "failed_commit_gib": 4.997913360595703,
+    "commit_floor_gib": 5.0,
+    "native_requests": 0,
+    "prior_files": {
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/waiting.json": "6061db36a584379dee7a368cad85f768b3f2d3eaed35ac2c6293eeaec1f2eec1",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/worker-claim.json": "be66e409d51ed2abb4d1478baf69f5b29f296e4ca6f784331738b9f07dd935d6",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/successor-watch.json": "039a1d52dd0bf71e4e8ddea50da822c9f8ce6d24087881c4de47b9bdca03dc50",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/plan.json": "cf594f003796f76ae0956705bf9e7b569e9e13600b977ae81535514686818923",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/result.json": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/native-worker.log": "b3eff59fa4d1e077d95b494cfe2516b2c726048b5a05384d64d48312f4bc32b7",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/restoration/progress.json": "39a88d32b73fe80112c1769569f99ef88e7468586eca6b887f452413d97f27f7",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/native-scope/admission.json": "e2f3026ea39a9364e5e6eef3d19af23948f0d736e18ed307f3d4f8bc92ab193b",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/native-scope/engine-inventory.json": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/native-scope/events-before.json": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0",
+      "2026-12-16-qwen35-slot32k-q4k-q8v-4129/native-scope/ollama-inventory.json": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c"
+    }
+  },
+  "second_attempt_admission": {
+    "time": 1797402556.3525033,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 6.193607330322266,
+    "commit_limit_gib": 96.76077270507812,
+    "commit_available_gib": 5.309562683105469,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6062.0,
+    "gpu_c": 41.69,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "reviewed_native_closure": {
+    "outcome": "closed-owned-job-reviewed-uptime",
+    "event_added": {
+      "time": "2026-12-16T06:30:01.1141777Z",
+      "provider": "EventLog",
+      "id": 6013,
+      "level": 4,
+      "record_id": 91327
+    },
+    "event_details": {
+      "provider": "EventLog",
+      "event_id": 6013,
+      "record_id": 91327,
+      "event_utc": "2026-12-16T06:30:01.1141777Z",
+      "boot_utc": "2026-12-10T08:42:00.5000000Z",
+      "message": "The system uptime is 510480 seconds.",
+      "uptime_seconds": 510480
+    },
+    "uptime_consistent_with_boot": true,
+    "boot_interval_seconds": 510480.614177,
+    "all_previous_events_unchanged": true,
+    "no_new_stopping_record": true,
+    "before_sha256": "a1f0ece53058e610bf3162bd4b64d86ad5ff3ab168fca2e66af43696167183d0",
+    "after_sha256": "8e1545ea07f62b629af68a9c6796180c5873701fe1fbc4774528cf4e66a54b69",
+    "job_sha256": "78efd5d02f6c80ce99e50a3e43f505c3166c7c7f54affd012df80d93fb86c589",
+    "result_sha256": "da0ca8afffb8dd1cf1e2dab03c712cd9bc8d27c3218e8aabe53f5345622082c4",
+    "fresh_engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+    "fresh_ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+    "plan_sha256": "47f2002243122307a0fa67d739cf7d25a9c6a3115743fa914f1220cefe3c4fb2",
+    "weighted_pid": 126584
+  },
+  "weighted_resume": {
+    "scope": "78efd5d02f6c80ce99e50a3e43f505c3166c7c7f54affd012df80d93fb86c589",
+    "reviewed_closure_sha256": "40b4e0bab805070cba2f88334d5632a1329568e618cf4ed90311b6f177660b81",
+    "resumed_watcher": {
+      "pid": 126584,
+      "born": 1797396669.7500193
+    },
+    "sample_bytes_before": 138006,
+    "sample_bytes_after": 138155,
+    "reviewed_at_utc": "2026-12-16T06:34:55.054034+00:00"
+  },
+  "match": {
+    "native_report_sha256": "73b4e58e9ebe8b19deec9fcc7d8d77b07fae4484b1f81a179fe3ac0fdc789811",
+    "attempts_adopted": 4,
+    "known_stopping_history_unchanged": true,
+    "earlier_attempt_native_requests": 0
+  }
+}

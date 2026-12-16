@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Complete the four-way CPU KV comparison.**
+Q4 keys with Q8 values reserved 156 MiB and returned 7/7 facts and
+2/6 exact citations on cold and repeat. Every cache setting missed
+all six citations on the edited turn. The complete replies passed
+review after a Windows uptime record paused the queue. The ledger
+has 2,600 attempts across 2,054 configurations.
+[Four settings and exact evidence](../reports/2026-12-16-qwen35-q4-4129-slot32k-q4k-q8v.md)
+
 **16 December. Measure the LFM3 override status cue.**
 A status cue improved the failed-read values from 1/7 to 4/7 and
 left null citations at 0/7. It reduced the successful-read arm from
