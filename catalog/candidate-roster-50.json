@@ -3695,11 +3695,16 @@
         "q6_verified_final_reasoning": "The 128-token cap ended hidden reasoning and shifted analysis into visible text. The overall cap still stopped the three tested continuations without a valid final.",
         "q6_longer_answer_admission": "The 1,536-output observer saw two successive qualifying samples against five required and dispatched zero requests. The larger output is still unmeasured.",
         "override_tool_result_status_cue": "The matched QAD status cue raised unresolved null values from 1/7 to 4/7, with 0/7 null citations in both replies. The successful arm fell from 9/9 facts and 7/8 citations to 3/9 and 1/8. All four native streams reported the same grammar with explicit null alternatives in all fourteen relevant fields. Live retrieval and an accepted save remain open.",
+        "q6_longer_final_answer": "The matched Q6 replay used 1,536 output tokens in 189.65 s on six verified archived tool returns. It reached the output limit with zero visible text. Grammar, facts, citations and actual editor checks remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "q6_longer_final_answer": {
+          "evidence_reference": "reports/2026-12-16-lfm3-q6-final-output1536-native.json",
+          "evidence_sha256": "274d6c399894f83edb6a2966c902269bb41cbc932d76c4a21cc750abdb21e5ac"
+        },
         "override_tool_result_status_cue": {"evidence_reference": "reports/2026-12-16-lfm3-qad-override-error-cue-native.json", "evidence_sha256": "7382e06291ccbf903b679fdbb1fa05baa4e02c5581eeb6942577eabe28e5847c"},
         "q6_longer_answer_admission": {"evidence_reference": "reports/2026-12-16-lfm3-sustained-to-mixed-kv-handoff.json", "evidence_sha256": "05eebf5321949e6ad6d90e98d4c70e941e41d2ff8d73df362f5feb54e45642ac"},
         "supplied_source_replay": {"evidence_reference": "reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.json", "evidence_sha256": "4c9069d7831aece65da72132589eb5c31dd9423eba65899eb0df14d711dde8c3"},

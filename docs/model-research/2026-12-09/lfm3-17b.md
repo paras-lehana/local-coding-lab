@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
+LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
+six archived tool results, with zero visible text. The original six
+weighted profiles carried into a fresh admission window. The measured
+handoff started the previously deferred Qwen 18,421-token Q4/Q4 replay.
+The ledger has 2,601 attempts across 2,055 configurations.
+[LFM3 result and measured handoff](../../../reports/2026-12-16-lfm3-q6-final-output1536.md)
+
 **16 December. Measure the LFM3 override status cue.**
 A status cue improved the failed-read values from 1/7 to 4/7 and
 left null citations at 0/7. It reduced the successful-read arm from

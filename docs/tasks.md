@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
+LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
+six archived tool results, with zero visible text. The original six
+weighted profiles carried into a fresh admission window. The measured
+handoff started the previously deferred Qwen 18,421-token Q4/Q4 replay.
+The ledger has 2,601 attempts across 2,055 configurations.
+[LFM3 result and measured handoff](../reports/2026-12-16-lfm3-q6-final-output1536.md)
+
 **16 December. Complete the four-way CPU KV comparison.**
 Q4 keys with Q8 values reserved 156 MiB and returned 7/7 facts and
 2/6 exact citations on cold and repeat. Every cache setting missed
