@@ -1,0 +1,93 @@
+{
+  "schema": "local-coding-lab/strata-233-local-gguf-preflight-v1",
+  "release": "https://github.com/Niko1221/Strata/releases/tag/v0.2.33",
+  "source_commit": "4f07a6b1821ddb9f367ed113d68341d7761b1ceb",
+  "source_git_blobs": {
+    "terminal/setup.py": "afdde1aba6432337b49b95514fef03e56b60f35d",
+    "terminal/strata_control/models.py": "0e3cdcd5fd18d3983b991702affb0fc91ca512a8",
+    "terminal/tools/qwen4_split_gguf.py": "dc157702b7e48c1ea87aed2511eb9d2919ada429",
+    "engine/src/inkling2/cuda/ink_moe_cuda.cuh": "a4fca22dd1e4aab9a9f193d06828fef109f8629e"
+  },
+  "signed_release_feed_sha256": "f65290c7398da3f9b4b891f26911c260d84d27316ce0dfefa53fbc30dd840110",
+  "disk_free_bytes": 18325049344,
+  "lab_reserve_bytes": 13421772800,
+  "qwen4": {
+    "file_headers": [
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "verified_weight_pin_from_roster": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c",
+        "file_bytes": 10948032,
+        "architecture": "qwen4exp",
+        "tensor_count": 0,
+        "split_number": 0,
+        "layer_count": 40,
+        "file_table_bytes": 0,
+        "other_tensor_span_bytes": 0
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "verified_weight_pin_from_roster": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634",
+        "file_bytes": 27989660224,
+        "architecture": null,
+        "tensor_count": 118,
+        "split_number": 1,
+        "layer_count": null,
+        "file_table_bytes": 11520258048,
+        "other_tensor_span_bytes": 16469393408
+      },
+      {
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "verified_weight_pin_from_roster": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7",
+        "file_bytes": 4897230240,
+        "architecture": null,
+        "tensor_count": 764,
+        "split_number": 2,
+        "layer_count": null,
+        "file_table_bytes": 0,
+        "other_tensor_span_bytes": 4897182208
+      }
+    ],
+    "estimated_trunk_tensor_span_bytes": 21366575616,
+    "standard_splitter_input_tensor_count": 0,
+    "needs_multi_shard_preparation": true,
+    "standard_trunk_fits_at_sample": false
+  },
+  "inkling_compact32": {
+    "architecture": "inkling2_loop",
+    "layers": 24,
+    "tensor_count": 744,
+    "tokenizer_model": "gpt2",
+    "routed_expert_type_counts": {
+      "42": 24,
+      "19": 9,
+      "16": 6,
+      "17": 9
+    },
+    "type_codes_covered_by_cuda_source": true,
+    "weight_pin_from_native_baseline": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+    "native_baseline_report_sha256": "a1d5a53a79915074fdeb37eebae9b5e580a1b8f3cec1d13b41077652c5e7252c",
+    "engine_package": {
+      "url": "strata-inkling-0.1.83-windows-x86_64-cuda-cuda13.tar.gz",
+      "sha256": "5329765f6c694defde52efd0084480e485a16265a2ab29dda41a75685becfa96",
+      "size": 446020599,
+      "installed_bytes": 578472262,
+      "archs": [
+        "sm_75",
+        "sm_80",
+        "sm_86",
+        "sm_89",
+        "sm_120",
+        "compute_120"
+      ],
+      "min_driver": {
+        "nvidia": "580.65"
+      }
+    },
+    "control_plus_engine_archives_and_expanded_bytes": 1297510918,
+    "remaining_above_reserve_after_runtime_bytes": 3605765626,
+    "setup_reads_local_file_directly": true,
+    "native_model_metadata_opened": false
+  },
+  "binary_downloads": 0,
+  "native_requests": 0
+}

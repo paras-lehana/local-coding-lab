@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 01:43 IST. Register extended Bonsai and inspect Strata GGUF routes.**
+The fresh 1,536-token Bonsai control follows the matched plain run.
+The new Windows Job helper passed both smoke checks. Strata can
+attempt the installed single-file Compact32 Inkling after a signed
+engine metadata check. The existing Qwen4 three-shard GGUF would
+need new preparation and more storage.
+[Bonsai registration](../reports/2026-12-17-bonsai-extended-coding-registration.md) · [Strata preflight](../reports/2026-12-17-strata-233-installed-gguf-preflight.md)
+
 **17 December 01:30 IST. Start the matched Bonsai plain coding request.**
 The controller chose Bonsai after Qwen4's 10 GiB physical RAM floor
 stayed above the sampled headroom. Verified identical request and

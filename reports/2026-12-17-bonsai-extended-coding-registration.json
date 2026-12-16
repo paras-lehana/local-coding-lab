@@ -1,0 +1,51 @@
+{
+  "schema": "local-coding-lab/bonsai-extended-coding-registration-v1",
+  "priority": [
+    "qwen4-changed-rule",
+    "bonsai-one-proposal-ttl-lru-extended"
+  ],
+  "extended_diagnostic": true,
+  "request_seconds": 3600,
+  "job_seconds": 5000,
+  "max_tokens": 1536,
+  "review_floors_gib": {
+    "available_ram": 5.45,
+    "commit": 9.5
+  },
+  "native_floors": {
+    "load_min_ram_free_gib": 5.25,
+    "stop_min_ram_free_gib": 2.5,
+    "load_min_commit_available_gib": 8,
+    "stop_min_commit_available_gib": 8,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "process_working_set_limit_gib": 2.75,
+  "input_pin": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+  "gpu_reference_completion_tokens": 876,
+  "source_pins": {
+    "queue_extended.py": "a61152c3283f23ffc1fe7463bf25bbc7ab6a6c179080938b59c1a8077be2e84a",
+    "context_job_bonsai_5000.py": "6ce37bd1f4f1be6289b5ccfaeef34e0b6fa5b38955e0dc30007e97c3817a44d3",
+    "run_bonsai_extended.py": "375672ed664b6693f636fd6e6eacaab9c5e3b39357e0ee5061ef9933ab8bbec3",
+    "queue_next.py": "06e23b4ec02d603971d875ca1b76552ab31d7a4e39d7e3da9eb6f7de9cf89e11",
+    "2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a",
+    "2026-12-07-bonsai-2p5-ptq1-gpu30-ttl_lru512.json": "df22493b5ad610289bb77cf4f6018a0ff8f572b0650b0bd7b19a181a69cf2265",
+    "context_job_event_1360.py": "c416f0ae85e2c2b8592dc6ea0e51c853ab7ebec65f08aa37656684afb3a8627d",
+    "event_draft_counters_cap64.py": "a03ac73674ed6c509b69f77c01153cbc847a99a9b25656952832857ff3c24c91"
+  },
+  "registration_sha256": "0240f5fd15eb73004e1e65da1312efc24851b434dd2b63316704d93691c29c12",
+  "owned_job_smoke_controls": {
+    "smoke-natural-exit": {
+      "sha256": "1d381c7e9cd49c043535f686a50e0873dffa27978ef18cf27d50f81b190772fa",
+      "status": "exited",
+      "clean_owned_closure": true
+    },
+    "smoke-stop-signal": {
+      "sha256": "8b83341fc26a9aad610294f0214cc45ef4bfae87e845d59f5a474b6d82128873",
+      "status": "observer-stop",
+      "clean_owned_closure": true
+    }
+  },
+  "native_requests": 0
+}

@@ -1826,6 +1826,24 @@ rendered tokens as the one-proposal run. The full request payload,
 differ only in the speculative settings. The evaluator waits for
 terminal evidence and closed Job ownership.
 
+**17 December 01:43 IST.** The longer Bonsai one-proposal CPU code
+test is registered after the plain case's verified closeout. The
+request uses the same 164-token input and model profile with a
+1,536-token output allowance and 3,600-second deadline. The owned
+Job uses the reviewed 5,000-second envelope. The queue keeps Qwen4
+first. Treat the larger allowance and deadline as an extended
+completion diagnostic.
+[Registered Bonsai diagnostic](../../../reports/2026-12-17-bonsai-extended-coding-registration.md)
+
+The Strata 0.2.33 header review found a usable candidate for the
+first same-weights loader check. The existing Qwen4 GGUF stores no
+tensors in its first shard, and a prepared trunk would need around
+19.9 GiB of space. The existing Compact32 Inkling uses one file and
+its routed type identifiers all appear in the pinned CUDA source.
+Stage the signed engine after the timed native scope, then verify an
+owned metadata open before requesting a completion.
+[Installed GGUF preflight](../../../reports/2026-12-17-strata-233-installed-gguf-preflight.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

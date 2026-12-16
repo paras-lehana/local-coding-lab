@@ -488,6 +488,14 @@ release feed. The benchmark now pairs flat versus calibrated expert
 order with drafting off before comparing the two drafters.
 [Locally verified release pins](reports/2026-12-17-strata-233-qwen4-release-pins.md)
 
+The installed Qwen4 is a three-shard `ggml-org` build whose first
+shard contains zero tensors. The pinned preparation tool opens one
+input shard. A new trunk would also exceed the available space.
+The installed Compact32 Inkling takes a direct single-file route
+and its expert types appear in the CUDA dispatch. Use an owned
+metadata check on the signed engine to qualify the layout.
+[Local GGUF comparison](reports/2026-12-17-strata-233-installed-gguf-preflight.md)
+
 - **The Windows follow-up to the Mac app comparison.** On the same
   49,510-token history, standalone mapped lookup with prefetch took
   11.84 seconds across three phases, and direct lookup took 129.45.
