@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:14 IST | Verify the typed output limit and reasoning-budget resets | [Typed stream observation](../reports/2026-12-17-inkling32-typed-output-limit-observation.json) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Inkling received all six frozen instruction files. Its first 3K request used 384 output tokens without a visible answer. The 128-token reasoning budget reset twice inside that request.
+- The same-prompt test with the schema removed is running. The Strata observer will check admission after that CPU job is closed and reviewed.
+```
+
 | 2026-12-17 03:06 IST | Measure Inkling's six-file prompt and advance to a matched 3K slot | [Admission evidence](../reports/2026-12-17-inkling-linked-sources-admission.md) |
 
 #### G. Manager Copy Block

@@ -25,6 +25,22 @@ prefill was still running at the 03:10 observation, with roughly
 **1.50 GiB process working set** and **6.20 GiB available physical RAM**.
 The grade requires a complete final reply and verified Job closure.
 
+The typed request reached its output limit in **481.77 s**. It spent
+all **384 generated tokens** without a visible answer. The native log
+shows two forced endings and two subsequent reasoning blocks. In this
+llama.cpp build, the sampler resets the 128-token budget on a new
+reasoning start marker. The original-cue request began on the same
+token vector with the schema removed. The shared Job was still active.
+[Observed output-limit stream](2026-12-17-inkling32-typed-output-limit-observation.json) ·
+[Pinned sampler implementation](https://github.com/ggml-org/llama.cpp/blob/b13016/common/reasoning-budget.cpp#L140)
+
+Two follow-ups isolate different causes. Hold the 384-token reply
+allowance fixed and reduce the reasoning budget per block to 32.
+Then hold the reasoning budget at 128 and increase only the reply
+allowance to 768. The measured 1,796-token input and a 768-token
+reply fit the existing 3K slot. Grade the original sources, JSON shape,
+facts and citations only when a complete visible reply arrives.
+
 The patched Strata borrower passed three consecutive capacity samples.
 After model verification and the final ownership checks, available RAM
 fell from **8.020 GiB to 7.986 GiB**. Commit was **11.502 GiB** and

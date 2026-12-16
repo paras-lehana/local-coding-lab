@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 03:14 IST. Record the 3K typed instruction request's output limit.**
+The native stream used all 384 output tokens without visible answer
+text. The sampler reset the reasoning budget twice during the same
+request. The schema-off control started on the identical rendered
+token vector. Its response and the Job closeout remain open.
+[Typed stream evidence](../reports/2026-12-17-inkling32-typed-output-limit-observation.json)
+
 **17 December 03:06 IST. Calibrate the linked-file prompt and use a 3K slot.**
 The 2K client verified all six supplied file returns and measured
 1,796 input tokens. The 384-token response could not fit. A 3K arm
