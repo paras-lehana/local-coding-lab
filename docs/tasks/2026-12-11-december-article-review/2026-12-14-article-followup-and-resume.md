@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December 15:00 IST. Finish Q8 abstention and register Bolt audio.**
+Q8 reproduced Q6's two final strings exactly. Both passed omission and
+scored 10/12 diagnostic fields. The Bolt audio observer samples for
+7 GiB available RAM and 8 GiB available commit, with four consecutive
+eligible samples. The Qwen4 and weighted LFM3 observer remains live.
+[Matched quant validation](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)
+
 **16 December 14:56 IST. Close the typed Q6 vision scope.**
 All four controlled requests completed. The schema fixed output shape.
 The explicit image and redaction cue fixed the omission condition and

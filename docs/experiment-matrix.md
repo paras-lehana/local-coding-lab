@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal the matched Qwen3.5 Q8 abstention control.**
+Q6 and Q8 produced identical final text under the matched schema and cue.
+Each passed omission and gave 10/12 fields on the attached screenshot.
+The ledger has **2,639 attempts across 2,093 configurations**.
+[Matched comparison](../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q8-4k-typed-abstention-v1/index.md)
+
 **16 December. Seal the Qwen3.5 Q6 schema and omission controls.**
 The schema alone fixed output shape. The schema plus an explicit
 cue passed the no-image condition and returned null for the redacted

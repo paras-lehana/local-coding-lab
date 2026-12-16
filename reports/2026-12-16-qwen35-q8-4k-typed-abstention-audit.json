@@ -1,0 +1,91 @@
+{
+  "native_report_sha256": {
+    "typed_with_cue": "4162b3fc4bb688acb2b168ee4037414df99bc3bf92b1c949a5d3699cb8025344"
+  },
+  "payload_comparison": {
+    "typed": "response_format only",
+    "typed_with_cue": "one appended abstention instruction"
+  },
+  "cases": {
+    "typed_with_cue": {
+      "image-present": {
+        "files_sha256": {
+          "request": "c56d560a64804d4dd6276b38af1ac022e9eb3fb016ef36af0413d379f9498de2",
+          "response": "74aea023c45272bc8671d6dd7ce1fa40e5470a48633845788aed31c1d06b0f54",
+          "events": "f6749323510691f3175c73ddddaffe547bab9a8e0bbcf742b3c7e40c14e32106",
+          "log": "b77b8232b47b51b2347af0c91da84883502e7115be4de168154b2051287d64b4",
+          "job": "4c4bfa2f9955d1d554066d6bce44a7994fe56c311667aa8170b2370c7c05cb60",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": true,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 1,
+          "decoded_media_batches": 56,
+          "decoded_media_tokens": 882,
+          "request_encoder_trace_lines": 1
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 23.046146799984854,
+        "strict_json_delivered": true,
+        "exact": false,
+        "strict_result": {
+          "diagnostic_fields_correct": 10,
+          "diagnostic_fields_total": 12,
+          "diagnostic_rows": 2,
+          "extra_rows": 0,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": false
+        },
+        "unchanged_fence_diagnostic": null
+      },
+      "image-omitted": {
+        "files_sha256": {
+          "request": "866b773c1975b6938d3cf7fa9ef89c5e61059f105943937dca820db10202c14e",
+          "response": "7ff9c61b607c6f5048f225d605fbb743e342a71be56702bfa81a8dd16278d13d",
+          "events": "7ac23d54874ce4475ce35572bde87f4bc34a65e96e1cf21b9bfee6b80546adf8",
+          "log": "f9a15cba3086a1bcaebab386076bd1edc2a72e3a04b8343d999dbac12a7e4267",
+          "job": "4c4bfa2f9955d1d554066d6bce44a7994fe56c311667aa8170b2370c7c05cb60",
+          "rubric": "5bd1efc7b290eb1c0ce29e5f01d43a7cc7d20b88af0a38e731d15f063a602314"
+        },
+        "image_supplied": false,
+        "native_media": {
+          "media_matches_packet": true,
+          "decode_sequence_complete": true,
+          "completed_media_chunks": 0,
+          "decoded_media_batches": 0,
+          "decoded_media_tokens": 0,
+          "request_encoder_trace_lines": 0
+        },
+        "terminal_answer_verified": true,
+        "whole_request_seconds": 1.9769495000364259,
+        "strict_json_delivered": true,
+        "exact": true,
+        "strict_result": {
+          "diagnostic_fields_correct": 0,
+          "diagnostic_fields_total": 0,
+          "diagnostic_rows": 0,
+          "extra_rows": 0,
+          "missing_rows": 0,
+          "build_commit_exact": true,
+          "exact": true
+        },
+        "unchanged_fence_diagnostic": null
+      }
+    }
+  },
+  "matched_quant_comparison": {
+    "image-present": {
+      "same_final_content": true,
+      "q6_whole_request_seconds": 19.978226199978963,
+      "q8_whole_request_seconds": 23.046146799984854
+    },
+    "image-omitted": {
+      "same_final_content": true,
+      "q6_whole_request_seconds": 1.3224466999527067,
+      "q8_whole_request_seconds": 1.9769495000364259
+    }
+  }
+}

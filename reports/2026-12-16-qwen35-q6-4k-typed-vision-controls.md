@@ -27,8 +27,8 @@ was 1.033 GiB with schema only and 1.032 GiB with the cue. Peak
 Job commit was 873.56 MiB and 873.73 MiB respectively. Both Jobs
 closed empty, and the monitored Windows event histories matched
 their preflight snapshots. The exact omission result is one
-fixture-level success. The next matched Q8 run checks whether the
-same cue has the same effect at the other precision. A severity
+fixture-level success. Q8 reproduced both native final strings in the
+[matched follow-up](2026-12-16-qwen35-q8-4k-typed-abstention.md). A severity
 enum would be a separate output constraint, and another screenshot
 is needed to check generalization.
 

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 15:00 IST. Finish the matched Q8 cue and advance to Bolt audio.**
+Both Qwen3.5 quants produced byte-identical finals. The attached image
+scored 10/12 and omission returned the exact empty result. Bolt's
+next registered scope uses the original, replacement and omitted
+audio packets at 7 GiB available RAM and 8 GiB available commit.
+[Verified quant comparison](../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)
+
 **16 December 14:56 IST. Close two Qwen3.5 Q6 vision controls.**
 Schema alone gave strict JSON and three invented rows without an image.
 Adding an explicit cue fixed omission and the redacted commit. Both

@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Repeat the screenshot omission cue on Qwen3.5 Q8.**
+Q8 and Q6 gave identical final text for the screenshot and omission.
+Both passed omission and scored 10/12 fields on the screenshot.
+The ledger has 2,639 attempts and 2,093 configurations.
+[Matched Q6 and Q8 results](reports/2026-12-16-qwen35-q8-4k-typed-abstention.md)
+
 **16 December. Verify missing-image abstention on Qwen3.5 Q6.** A
 schema gave valid JSON but left three invented diagnostics on the
 omission control. Adding one explicit cue fixed omission and the
