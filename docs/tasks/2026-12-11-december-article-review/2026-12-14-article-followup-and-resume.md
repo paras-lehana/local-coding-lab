@@ -9,6 +9,12 @@ on subsequent requests. It waits for 5.25 GiB available RAM and 3.5 GiB
 available commit. Qwen4 retains the standard full-tool benchmark.
 [Native opening and alternate collector](../../../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-native-qwen3-opening)
 
+The first read-only observer's worker peaked at 5.228 GiB and sent zero
+requests. The renewed observer claims at 5.5 GiB to leave space for review.
+The native load floor stays at 5.25 GiB. Qwen4's weighted priority remains
+in force throughout.
+[Admission evidence](../../../reports/2026-12-16-qwen3-q8-sync-read-opening-admission.json)
+
 A fresh Windows counter sample showed 5.064 GiB available physical RAM,
 including 3.522 GiB on standby lists, and 5.068 GiB available commit.
 The process inventory found no `llama-server`, Strata, Ollama or WSL

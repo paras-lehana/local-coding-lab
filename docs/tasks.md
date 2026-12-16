@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 17:49 IST. Renew the read-only sync-planner opening.**
+The worker peaked at 5.228 GiB available RAM against a 5.25 GiB load floor
+and exited before review. The new observer adds 0.25 GiB at queue claim to
+cover review overhead, retaining the native load limits. Qwen4 remains first.
+[Closeout and renewed queue](../reports/2026-12-16-qwen3-q8-sync-read-opening-admission.json)
+
 **16 December 17:44 IST. Verify the stock native sync-planner opening.**
 Qwen3 Q8 proposed a read and a write to the rule file in the first turn.
 The collector rejected both and the owned CPU Job closed cleanly.
@@ -9025,6 +9031,15 @@ u32/u64/resident3/cache1536/b12069, then repeat initial baseline, sequentially.
 No new model hash/build/grading/offline tests overlap these timed requests.
 
 ## Agent Deferred
+
+### 16 December current register
+
+| Item | Date | Status | Remaining evidence |
+|---|---|---|---|
+| Qwen4 stock native sync and real editor | 2026-12-16 | Weighted admission pending | Complete the 16K two-phase collection, current-rule retrieval and second save in a dedicated Continue session. Compare a real Copilot save separately. [Current plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
+| Qwen3 Q8 native read-only opening | 2026-12-16 | Retry sampling | The first alternate arm sent zero requests. The retry retains the actual load floor and adds queue-claim headroom. [Admission record](../reports/2026-12-16-qwen3-q8-sync-read-opening-admission.json) |
+| LFM3 stock Q6 implementation | 2026-12-16 | Two resource stops | An identical 499-token request still needs a complete answer for the isolated behavior check. [Matched trials](../reports/2026-12-16-qwen35-attachment-implementation.md) |
+| Weighted engine, MTP and precision comparisons | 2026-12-16 | Partially complete | Tandem Windows build and Strata storage admission are open. Bonsai still needs matched MTP generation. Complete the Qwen4 Q5, Q6 and supported effort comparisons before changing the reference. [Current ranking](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 
 ### 2 December current register
 

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3 0.6B Q8_0",
+  "fixture": "sync-planner-v1",
+  "variant": "read-only tool catalog on the first native request",
+  "first_window": {
+    "outcome": "deferred-before-review",
+    "watch_samples": 127,
+    "worker_samples": 18,
+    "native_requests": 0,
+    "last_claim_available_ram_gib": 5.308902740478516,
+    "worker_peak_available_ram_gib": 5.228446960449219,
+    "worker_peak_available_commit_gib": 5.453426361083984,
+    "memory_receipt_sha256": "ab2462032e87395262c4facbf44fb1d53ab0d42146f652741b8961e71a75acff",
+    "restoration_sha256": "45d05110ab214711821ace8590fb6b250f3eaf342cdf0a95aa3bd2aa10f30178"
+  },
+  "retry_registered": {
+    "plan_sha256": "04919cee2cb4742f08f7e990f7f334fa59759e68ff7b6d554e1157ef80bfc680",
+    "claim_ram_gib": 5.5,
+    "unchanged_native_load_ram_gib": 5.25,
+    "unchanged_native_load_commit_gib": 3.5,
+    "weighted_priority_order": [
+      "qwen4",
+      "lfm3"
+    ],
+    "observer_sampled": true
+  }
+}

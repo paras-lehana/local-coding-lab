@@ -91,3 +91,11 @@ registration was renewed against collector SHA-256
 with the original full catalog, command and admission thresholds. The
 renewed native plan hash is
 `866418c668236afd3da173085fc546534c90efcfadf8abd8417a2af8b0b3b986`.
+
+The first read-only observation reached three eligible samples. The
+worker's subsequent 18 checks peaked at 5.228 GiB RAM against the
+5.25 GiB native floor. It returned before review and sent zero native
+requests. A fresh observer waits for 5.5 GiB before claiming the idle
+queue, leaving margin for the launch worker. The actual model load
+still requires 5.25 GiB RAM and 3.5 GiB available commit.
+[Admission closeout and renewed plan](2026-12-16-qwen3-q8-sync-read-opening-admission.json)
