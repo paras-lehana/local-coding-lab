@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5 0.8B Q4_K_M",
+  "status": "prelaunch-admission-closed",
+  "native_requests": 0,
+  "cache": {
+    "keys": "q4_0",
+    "values": "q4_0",
+    "placement": "cpu",
+    "slot_tokens": 32768
+  },
+  "frozen_input_tokens": [
+    18421,
+    18421,
+    18421,
+    57
+  ],
+  "plan_sha256": "89d18ea8503443c59ece6bde12b886895e7719cae18d715117f5d0a194c2c3ec",
+  "terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "samples_sha256": "5e84a11d483162d4b424e9b475b83199d2aaa136e7351bb6d26aa2b2e2b54f81",
+  "samples": 197,
+  "observed_seconds": 1198.2100222110748,
+  "required_streak": 5,
+  "longest_streak": 1,
+  "ram_floor_gib": 4.9,
+  "commit_floor_gib": 5.0,
+  "ram_floor_samples": 3,
+  "commit_floor_samples": 150,
+  "peak_available_ram_gib": 4.905853271484375,
+  "peak_available_commit_gib": 5.609455108642578,
+  "last_available_ram_gib": 3.971027374267578,
+  "last_available_commit_gib": 4.444087982177734,
+  "weighted_order": [
+    "qwen4",
+    "lfm3",
+    "q8-control",
+    "q6-extended",
+    "q4-extended",
+    "q8-extended"
+  ],
+  "last_weighted_eligible_profile": null,
+  "mixed_successor_watch_sha256": "4bbcf882da1abca7adf6f8880ae5cfbfd0ebd8b873c281d5c8bd185c6e3f9149",
+  "mixed_successor_released": true
+}

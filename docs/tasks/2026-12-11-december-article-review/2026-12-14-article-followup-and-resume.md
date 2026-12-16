@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Advance the 18,421-token cache comparison.**
+The Q4/Q4 observer closed after 197 samples. Three attained its
+4.90 GiB available-RAM floor, and the longest joint streak was one
+of five required. It sent zero requests. Q8/Q4 entered admission
+with the same floors, and the long Q4/Q4 grade remains pending.
+[Admission closeout](../../../reports/2026-12-16-qwen35-18421-q4-kv-admission-closeout.json)
+
 **16 December. Queue mixed cache precision at 18,421 input tokens.**
 The successor changes only V precision from Q8 to Q4 against the
 Q8/Q8 reference. It waits for a verified Q4/Q4 terminal and yields

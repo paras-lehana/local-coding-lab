@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Advance the 18,421-token cache comparison.**
+The Q4/Q4 observer closed after 197 samples. Three attained its
+4.90 GiB available-RAM floor, and the longest joint streak was one
+of five required. It sent zero requests. Q8/Q4 entered admission
+with the same floors, and the long Q4/Q4 grade remains pending.
+[Admission closeout](../../../reports/2026-12-16-qwen35-18421-q4-kv-admission-closeout.json)
+
 **16 December. Check the newest source and context results against the leaders.**
 The ledger has **2,596 sealed attempts across 2,050 configurations**.
 There are **58 trained checkpoints with native replies** and **zero fully
