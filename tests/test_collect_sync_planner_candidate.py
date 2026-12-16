@@ -25,7 +25,7 @@ def call(name: str, **arguments: object) -> dict:
 @contextmanager
 def loopback(actions: list[dict | str], *, break_stream: bool = False,
              context_overflow: bool = False, wrong_usage: bool = False,
-             strip_tool_text: bool = False, silent_stream: bool = False):
+             strip_tool_text: bool = False, silent_turn: int | None = None):
     """Serve matching template, tokenizer, and streamed completion controls."""
     pending = deque(actions)
     requests = []
@@ -85,7 +85,7 @@ def loopback(actions: list[dict | str], *, break_stream: bool = False,
                 self.send_response(200)
                 self.send_header("Content-Type", "text/event-stream")
                 self.end_headers()
-                if silent_stream:
+                if len(requests) == silent_turn:
                     release.wait(timeout=5)
                     return
                 for event in events:
@@ -110,13 +110,15 @@ class SyncPlannerCollectorTests(unittest.TestCase):
     """Verify candidate boundaries and exact evidence for both phases."""
 
     def run_cli(self, output: Path, endpoint: str, *,
-                deadline: float = 8) -> subprocess.CompletedProcess:
+                deadline: float = 8, total_deadline: float | None = None) -> subprocess.CompletedProcess:
         """Run the supervised collection through its normal command."""
-        return subprocess.run([sys.executable, "-B", "-m", collect.MODULE,
-                               "--endpoint", endpoint, "--model", "sync-test",
-                               "--output", str(output), "--deadline", str(deadline),
-                               "--effort", "high", "--reasoning-budget", "512"],
-                              timeout=25, capture_output=True, check=False)
+        command = [sys.executable, "-B", "-m", collect.MODULE,
+                   "--endpoint", endpoint, "--model", "sync-test",
+                   "--output", str(output), "--deadline", str(deadline),
+                   "--effort", "high", "--reasoning-budget", "512"]
+        if total_deadline is not None:
+            command += ["--total-deadline", str(total_deadline)]
+        return subprocess.run(command, timeout=25, capture_output=True, check=False)
 
     def test_changed_sources_and_exact_saves_survive_two_phases(self) -> None:
         """Follow the live API through two revisions and preserve exact bytes."""
@@ -229,10 +231,25 @@ class SyncPlannerCollectorTests(unittest.TestCase):
 
     def test_silent_stream_hits_the_parent_phase_deadline(self) -> None:
         """Stop the owned worker after a server accepts but never answers."""
-        with TemporaryDirectory() as folder, loopback(["unused"], silent_stream=True) as (endpoint, sent):
+        with TemporaryDirectory() as folder, loopback(["unused"], silent_turn=1) as (endpoint, sent):
             root = Path(folder) / "attempt"
             result = self.run_cli(root, endpoint, deadline=2)
             self.assertEqual(result.returncode, 2, result.stderr)
             self.assertEqual(len(sent), 1)
             self.assertEqual(read_json(root / "phase-1.postflight.json")["status"], "deadline")
             self.assertFalse((root / "advance.json").exists())
+
+    def test_second_phase_uses_remaining_collection_budget(self) -> None:
+        """Keep the first reply and stop a stalled second worker at the shared deadline."""
+        with TemporaryDirectory() as folder, loopback(["phase one", "unused"],
+                                                       silent_turn=2) as (endpoint, sent):
+            root = Path(folder) / "attempt"
+            result = self.run_cli(root, endpoint, deadline=8, total_deadline=3)
+            self.assertEqual(result.returncode, 2, result.stderr)
+            self.assertEqual(len(sent), 2)
+            self.assertEqual(read_json(root / "manifest.json")["total_deadline_seconds"], 3)
+            self.assertEqual((root / "phase-1/answer.txt").read_text(), "phase one")
+            self.assertEqual(read_json(root / "phase-2.postflight.json")["status"], "total-deadline")
+            record = read_json(root / "result.json")
+            self.assertFalse(record["complete"])
+            self.assertFalse(record["scored"])

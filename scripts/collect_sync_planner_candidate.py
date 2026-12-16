@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import math
 from pathlib import Path
 import subprocess
 import sys
@@ -234,12 +235,15 @@ def previous_history(run: Path, workspace: Path) -> list[dict]:
 def run(args: argparse.Namespace) -> int:
     """Require one actual slot, stage fresh inputs, and supervise both phases."""
     endpoint = validate_endpoint(args.endpoint)
+    total_deadline = args.total_deadline
     if (not 0 < args.deadline <= (21600 if args.extended else 1200)
             or not 0 < args.max_tokens < args.slot_tokens
-            or args.reasoning_budget is not None and not 0 <= args.reasoning_budget <= args.max_tokens):
-        raise ValueError("Invalid phase limit, slot size, or reasoning/output cap")
-    props = request_json(endpoint, "/props")
-    models = request_json(endpoint, "/v1/models")
+            or (total_deadline is not None and (not math.isfinite(total_deadline) or total_deadline <= 0))
+            or (args.reasoning_budget is not None and not 0 <= args.reasoning_budget <= args.max_tokens)):
+        raise ValueError("Invalid collection limit, slot size, or reasoning/output cap")
+    end = time.monotonic() + total_deadline if total_deadline is not None else math.inf
+    props = request_json(endpoint, "/props", timeout=min(10, remaining(end)))
+    models = request_json(endpoint, "/v1/models", timeout=min(10, remaining(end)))
     slot = props.get("default_generation_settings", {}).get("n_ctx")
     if (type(slot) is not int or slot != args.slot_tokens
             or props.get("total_slots") != 1
@@ -263,10 +267,17 @@ def run(args: argparse.Namespace) -> int:
                 "endpoint": endpoint, "deadline_seconds": args.deadline,
                 "extended_diagnostic": args.extended, "slot_tokens": slot,
                 "request_settings": settings}
+    if total_deadline is not None:
+        manifest["total_deadline_seconds"] = total_deadline
     write(output / "manifest.json", encoded(manifest))
     phases = []
     executable = str(guard_python()) if sys.platform == "win32" else sys.executable
     for phase in (1, 2):
+        if time.monotonic() >= end:
+            phases.append({"phase": phase, "exit_code": None, "status": "total-deadline",
+                           "wall_seconds": 0, "collection_sha256": None})
+            write(output / f"phase-{phase}.postflight.json", encoded(phases[-1]))
+            break
         if phase == 2:
             write(output / "advance.json", encoded(fixture.advance(output / "workspace")))
         command = [executable, "-B", "-m", MODULE, "--worker", str(phase), str(output)]
@@ -274,12 +285,15 @@ def run(args: argparse.Namespace) -> int:
         with (output / f"phase-{phase}.worker.log").open("xb") as log:
             process = subprocess.Popen(command, stdout=log, stderr=log,
                                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+            total_budget = end - time.monotonic()
             try:
-                code, status = process.wait(timeout=args.deadline), "worker-exited"
+                code = process.wait(timeout=max(0, min(args.deadline, total_budget)))
+                status = "worker-exited"
             except subprocess.TimeoutExpired:
                 process.kill()
                 process.wait(timeout=5)
-                code, status = None, "deadline"
+                code = None
+                status = "total-deadline" if total_budget < args.deadline else "deadline"
             except BaseException:
                 process.kill()
                 process.wait(timeout=5)
@@ -309,6 +323,8 @@ def main() -> int:
     parser.add_argument("--effort", choices=("off", "low", "high", "xhigh"))
     parser.add_argument("--reasoning-budget", type=int)
     parser.add_argument("--deadline", type=float, default=1200)
+    parser.add_argument("--total-deadline", type=float,
+                        help="Optional wall-time budget in seconds across readiness and both phases")
     parser.add_argument("--extended", action="store_true")
     return run(parser.parse_args())
 

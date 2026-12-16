@@ -1420,6 +1420,13 @@ working set. No observer was stopped.
 
 ## Resume in order
 
+The held-out sync planner API comparison now has one optional wall budget
+for both phases. Keep each phase at 1,200 seconds and set the shared budget
+from the remaining approved Job time, allowing for cleanup. Run the 16K
+Qwen4 lane after admission. Its captured source and saved code have separate
+grades, and the real Continue and Copilot continuation stays open.
+[Shared-deadline protocol test and native admission](../../../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-shared-time-budget)
+
 1. **Keep the single runtime queue moving.** The Qwen4 stock-versus-compact weighted probe has first priority at 7 GiB available RAM and 12 GiB available commit. LFM3 Q6 six-file work follows at 5 GiB RAM and 12 GiB commit. A waiting successor verifies exact process closure before accepting a native slot. The first compact Qwen3.5 event-reconciliation arms have closed. The registered continuation retests Q8 unchanged, then tests Q6/Q4/Q8 at 1,536 output tokens and 150 s within the same 2K slot. Grade completed source independently. [Original admission plan](../../../reports/2026-12-15-weighted-and-qwen35-2k-admission-closeouts.md) · [Verified follow-up](../../../reports/2026-12-15-qwen35-event-answer-budget-followup.md)
 2. **Finish the deferred stock lookup, HotRod and vision work.** The first ordinary-table arm ended after 597 samples without admission. Keep the ordinary and alias-backed pair, followed by the HotRod literal and its registered lookup comparisons. For the HotRod literal use one 2K slot, INT8 KV in VRAM, mmap experts, zero explicit expert cache and drafting off. Verify exact READY, timings and empty owned Job. Preserve the closed Bolt 74B vision admission record and retry both efforts when that weighted profile fits.
 3. **Stock Qwen4 editor and context.** Run the changed-rule reread and second live save in dedicated VS Code. Reopen the deferred 12,267-token cache pair with exact delivery, one 16K slot and q8 KV. Run cold, repeat, changed-middle and omitted-source arms. Record allocated KV, occupied tokens, RAM, commit and dedicated/shared VRAM at ready and after every turn. Extend to occupied 32K, 64K and 128K when preceding lengths finish correctly. Pair INT8 with K8V4 and Q4_0 on HotRod after its INT8 baseline.

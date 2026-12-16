@@ -38,3 +38,20 @@ LFM3 Q4 coding, then HotRod's lookup comparison. Run the Qwen4 16K
 collector with its own reviewed admission when the weighted slot opens.
 Use a separate editor session for saved-edit and changed-rule outcomes.
 [Experiment cursor](../docs/tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
+## December 16 shared time budget
+
+Two 1,200-second phases could exceed the approved 1,800-second native
+reservation. The collector now accepts a shared deadline. A live loopback
+protocol test completed phase one, received the next request, deliberately
+withheld its response and stopped the second worker at the shared limit.
+The receipt retained the first reply and marked the second phase
+`total-deadline`. The fixture and collector suites passed all 28 tests.
+This was a scripted HTTP peer. The first native model collection and
+the live editor result remain pending.
+
+The concurrent native observer sampled 271 times from 15:35 to 16:14 IST.
+Available RAM peaked at 6.615 GiB and available Windows commit peaked at
+8.708 GiB. Neither candidate reached its full load conditions. The last
+sample had 4.133 GiB RAM, 5.979 GiB commit and 12.700 GiB disk available.
+The observer retained Qwen4 followed by LFM3 and dispatched neither arm.

@@ -29,6 +29,11 @@ It begins with the root prompt, allows only bounded reads and the three
 permitted saves, and sends the revised prompt in the same conversation.
 Each phase has a whole-prompt deadline. Use a new attempt directory for
 each effort and keep the frozen comparison separate from extended runs.
+For a time-limited native server reservation, set `--total-deadline` to the
+available collection time in seconds, leaving time for startup and shutdown.
+Both phases and the readiness probes share that budget. A stopped second
+phase records `total-deadline` and preserves the first phase for separate
+source and code review. A partial run has no combined verdict.
 
 ```powershell
 python -m scripts.collect_sync_planner_candidate --endpoint http://127.0.0.1:8081/v1 --model OWNED_MODEL_ALIAS --output local-data/sync-a-high --slot-tokens 16384 --max-tokens 2048 --effort high --reasoning-budget 512

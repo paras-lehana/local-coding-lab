@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 16:14 IST. Verify a shared deadline for the sync planner.**
+A scripted loopback test preserved phase one's reply and stopped the
+stalled second worker within the shared budget. Both fixture suites
+passed 28 tests. The weighted observer dispatched neither candidate in
+271 samples. Qwen4 and LFM3 remain in order, with the first native sync
+planner and the live second save still pending.
+[Protocol and resource evidence](../reports/2026-12-14-sync-planner-capture-preflight.md#december-16-shared-time-budget)
+
 **16 December 16:02 IST. Close the Qwen3.5 attachment precision trio.**
 Matched Q4 and Q8 finished at 0/6 and 1/6. Q6 remains the strongest
 of the three at 2/6. The stricter Q6 LFM3 repeat dispatched zero
