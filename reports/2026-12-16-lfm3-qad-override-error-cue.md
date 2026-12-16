@@ -11,6 +11,14 @@ a default for the two cases.
 | Read succeeded | 9/9 facts, 7/8 grounded citations | 3/9 facts, 1/8 grounded citations | 77.36 to 85.59 s |
 | Read failed | 1/7 required null values, 0/7 null citations | 4/7 required null values, 0/7 null citations | 75.18 to 75.93 s |
 
+After the failed read, both replies left the Hindi status unknown.
+The cue also cleared service, endpoint and cache directory. Both replies
+still supplied unsupported values for retries, enabled and timeout. In
+the successful arm the cue made the Hindi status null and produced
+incorrect non-null values for the other five lost facts. The coding
+workflow should verify the successful tool return before using those
+settings in an edit.
+
 Both failed-read replies listed the unavailable file among successful
 reads. The new reply also cited that file. The cue asked the model to
 inspect the override tool result for an error or returned content.
