@@ -6,6 +6,14 @@ request in 125.02 s. Its larger portable IQ2_XXS counterpart took
 Both scored 0/20. Compact32's row-number grouping splits overlapping
 intervals. The matched 512-token budget comparison follows.
 [Compact32 and portable SQL](../../../reports/2026-12-17-inkling32-compact-frozen-sql.md)
+
+**17 December CUDA startup.** The signed Strata 0.1.83 engine
+opened the Compact32 path on the RTX 3080 and reached its CUDA
+cache-selection diagnostic. The host RAM floor stopped the Job at
+2.983 GiB available before prefill or generation was observed. The
+Job closed cleanly. The successor can continue with Compact32 CPU
+TTL/LRU at 2K and a 128-token reasoning budget.
+[CUDA stop receipt and next profile](../../../reports/2026-12-17-strata-inkling-cuda-host-memory-stop.md)
 The 2K slot reproduced the exact SQL and failed the same 20 checks.
 It took 121.97 s and allocated 264 MiB F16 K/V. The 512-token condition
 still needs a request after final admission deferred it.

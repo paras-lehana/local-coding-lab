@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 02:36 IST | Record Strata's measured startup limit and advance the CPU queue | [Strata closeout](../reports/2026-12-17-strata-inkling-cuda-host-memory-stop.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- The extended Bonsai CPU answer passed all 34 frozen checks in 26 minutes 26 seconds. It used a code fence and accepted invalid cache settings.
+- Strata stopped during Inkling startup at 2.98 GiB of available system RAM with 6,250 MiB of VRAM still free. The owned process closed cleanly before it generated a token.
+- The queue advances to Qwen4 if it fits, with the lower-memory Compact32 Inkling CPU coding test as fallback.
+```
+
 | 2026-12-17 02:29 IST | Grade the completed extended Bonsai CPU coding trial | [Native and isolated results](../reports/2026-12-17-bonsai-extended-frozen-ttl-lru.md) |
 
 #### G. Manager Copy Block

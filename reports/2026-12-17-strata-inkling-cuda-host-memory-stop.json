@@ -1,0 +1,38 @@
+{
+  "schema": "local-coding-lab/strata-inkling-host-memory-stop-v1",
+  "profile": "inkling-compact32-strata-cuda-first-four",
+  "registration_sha256": "16099b5fa5b2d74779a01f441cda1ba88913b8226b625c4c3a08c9d3c11b8df7",
+  "terminal_sha256": "a4dd17419ed4ad38f5e4a0dbdf376fdffd5f117aaea13bb77f469f6e7366cca0",
+  "job_sha256": "cc6d5b4b22b2b69fd85013748ec2aa068ecad9dffa5e96e6696cc8210552dd25",
+  "launch_args_sha256": "78811f6bafee28a3d709785c3b2926f146058df7d67680866fadb364cd726fd3",
+  "native_log_sha256": "6131125e790986bba8925f1b2d26d1a90bfb0e3bb9d2699503ed8a225b5dffe6",
+  "memory_samples_sha256": "28e7d0e5be39f6aa541f91b41b732ed6711859218839f8f2ef30b2e0151af8b6",
+  "event_history_sha256": "8e1545ea07f62b629af68a9c6796180c5873701fe1fbc4774528cf4e66a54b69",
+  "held_hardware_history_unchanged": true,
+  "owned_job_closed_empty": true,
+  "status": "observer-stop",
+  "cause": "ram_free_gib below 3.0 or unavailable",
+  "exit_code": 3758096385,
+  "job_wall_seconds": 11.35999999998603,
+  "process_peak_commit_bytes": 6397157376,
+  "job_peak_commit_bytes": 6398328832,
+  "memory_limit_hit": "not-inferred-without-limit-notification",
+  "admission": {
+    "ram_free_gib": 8.200916290283203,
+    "commit_available_gib": 11.986095428466797,
+    "vram_free_mib": 6457.0,
+    "gpu_c": 37.47
+  },
+  "final_sample": {
+    "ram_free_gib": 2.983234405517578,
+    "commit_available_gib": 6.247844696044922,
+    "vram_free_mib": 6250.0,
+    "gpu_c": 39.47
+  },
+  "sample_count": 9,
+  "native_log_line": "[kv] cuda: K/V cache fp16 (--kv given)",
+  "completed_prompt_prefill_observed": false,
+  "generated_tokens": 0,
+  "coding_score": null,
+  "metadata_only_peak_process_commit_bytes": 4217966592
+}
