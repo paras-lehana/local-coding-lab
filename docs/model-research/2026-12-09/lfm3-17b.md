@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · check a Python opening on the same four-file task.**
+The direct grammar caused a server error during reasoning. Moving the
+constraint to the native JSON schema completed the structured reply
+and removed the echoed filename. The returned source still ended in an
+empty `else` branch. Its syntax failed before behavior tests.
+[Exact constrained-reply comparison](../../../reports/2026-12-16-lfm3-qad-python-opening-constraints.md)
+
 **16 December. Compare QAD F16 and Q8 attention cache.** The same
 seed-74 inventory request scored 9/10 frozen and 13/18 carried-stock
 with either format. Q8 reduced the allocated attention arena from

@@ -1,0 +1,15 @@
+{
+  "checkpoint": "LiquidAI/LFM3-1.7B",
+  "check": "common_coding",
+  "evidence": [
+    {
+      "evidence_reference": "reports/2026-12-15-lfm3-q4-common-coding-checklist-evidence.json",
+      "evidence_sha256": "c78297aa3ff2bf7722d70f4fd1f51376c428ffa989d65db05f82352b75eb3cda"
+    },
+    {
+      "evidence_reference": "reports/2026-12-16-lfm3-qad-python-opening-constraints.json",
+      "evidence_sha256": "6000ae2087ec7eff72e4064294fad0031b8f5c8550275ab1457f571e8e0c556b"
+    }
+  ],
+  "summary": "On the four-source implementation request, a native schema opening removed the echoed filename, but the completed Python failed syntax before behavior could be tested."
+}

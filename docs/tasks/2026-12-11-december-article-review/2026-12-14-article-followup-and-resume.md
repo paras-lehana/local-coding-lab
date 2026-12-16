@@ -1676,9 +1676,21 @@ The older GPT-OSS reference has a checked restore pin and its archived
 SQL and incomplete source-workflow results are retained. Inkling's 32K
 pack passed its complete hash check. Run the matched 2K CPU literals and
 then the registered SQL reasoning contrast. When the Inkling dispatch
-floor is unavailable, run the matched Qwen3 six-file F16 K/V pair below
-it in the queue. The renewed
-Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
+floor is unavailable, advance compact controls. The Qwen3 six-file
+F16 K/V pair is complete. Inkling's first post-install sample window
+peaked at 9.923 GiB commit against 10 GiB. Resume it when that floor fits.
+[Inkling admission](../../../reports/2026-12-16-inkling32-first-native-admission.json) · [Qwen3 matched replies](../../../reports/2026-12-16-qwen3-q8-six-supplied-f16-native.md)
+
+Two subsequent Inkling scopes reached review. The first had 9.894 GiB
+available commit at its final check. The second sampled after verifying
+the weights and peaked at 9.999 GiB. Both returned the lease before
+starting a model. The compact LFM3 comparison delivered valid JSON
+and failed Python syntax. The next Qwen3.5 CPU run has verified a
+30,724-token input in one 32K Q4/Q4 slot. Check cold prefill, exact repeat,
+the edited rule and omission separately.
+[Inkling launch rechecks](../../../reports/2026-12-16-inkling32-native-launch-rechecks.json) · [LFM3 constrained replies](../../../reports/2026-12-16-lfm3-qad-python-opening-constraints.md)
+
+The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
 

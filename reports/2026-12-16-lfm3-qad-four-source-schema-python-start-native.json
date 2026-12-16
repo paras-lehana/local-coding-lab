@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-QAD-Q4_0",
+  "case": "four-source-merge-implementation",
+  "only_request_delta": "added the source opening pattern in the native JSON schema",
+  "request_sha256": "22327a979e18e69e28c640e135b6d1d797d9e418c1bdbf7ac7c1bd372b8f3519",
+  "previous_request_sha256": "c792f48a2c9daa6af62fed13ac8b4a74a9853a9961c1655a9ec4f4c8b036ced3",
+  "native_result_sha256": "e96e67d567d9ac7bcf8846270d55340fb191dbf8ccd2fed5113b39d064bd68ba",
+  "native_job_sha256": "66ce7c6f21a8ce0e4e9f364ed559248a77975db30ac0e20323b6320d1f5b8e64",
+  "same_token_vector": true,
+  "native_result": {
+    "status": "complete",
+    "answer": "{\n  \"source\": \"def merge_config(defaults, overrides):\\n    result = {}\\n    # We need to preserve unknown local keys and nested defaults. Return a deeply independent object on each call.\\n    # According to contract: recurse only when BOTH values at a key are dictionaries. Otherwise override replaces default, including lists, False, None, 0, empty containers.\\n    # Also raise TypeError if either argument is not dict? The contract says neither argument may change; but we need to handle missing keys and unknown overrides.\\n    for key, value in overrides.items():\\n        if key in result:\\n            existing = result[key]\\n            if isinstance(existing, dict) and isinstance(value, dict):\\n                # recurse: merge nested dicts\\n                result[key] = {**existing, **value}\\n            else:\\n                # override replaces default (including non-dict values)\\n                result[key] = value\\n        else:\\n            # unknown key from overrides: preserve? The contract says unspecified default keys and previously unknown override keys survive. So we need to add them.\\n            # But must not share mutable containers with either argument. So we should create a new dict for the new key, maybe copy value? Since it's an override key that wasn't in defaults, we just set result[key] = value (but ensure independence). However if value is a dict and we want to preserve nested unknown keys? The contract: \"}",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 445,
+      "prompt_tokens": 548,
+      "total_tokens": 993,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 548,
+      "prompt_ms": 9543.624,
+      "prompt_per_token_ms": 17.415372262773722,
+      "prompt_per_second": 57.42053542763211,
+      "predicted_n": 445,
+      "predicted_ms": 28467.381,
+      "predicted_per_token_ms": 64.11572297297297,
+      "predicted_per_second": 15.596798314534096
+    },
+    "input_tokens": 548,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 360,
+    "wire_timing": {
+      "wall_seconds": 38.05974980001338,
+      "finish_reason": "stop",
+      "first_event_seconds": 9.591761599993333,
+      "first_content_seconds": 17.831463500042446,
+      "error": null
+    },
+    "request_sha256": "22327a979e18e69e28c640e135b6d1d797d9e418c1bdbf7ac7c1bd372b8f3519",
+    "response_sha256": "0d887f2e710384cef42fe7f02be67e9c7b8fcab962dc49c8991977375775d9c8",
+    "stream_sha256": "01715bcc74cc39dcaa6cc8d8530fd46d1f9e22c0ad3713477e5cad77f8ab435e",
+    "native_sampling_settings_absent": true
+  },
+  "behavior_groups_passed": null,
+  "schema_exact": true,
+  "plan_sha256": "281f242d67b8ef5a48b1b33c497a50da8189cc01bf3afef548bf09600ef25abb",
+  "controller_sha256": "34d76d3462fbd581082ebc50755c1f618f2fd2ce593eb330acbbd28dad2727e6",
+  "native_arguments": [
+    "E:\\llm\\runtimes\\b13016-noprefetch-cpu-qwen4-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\lfm3-1p7b-qad-q4_0-cd0c74c\\LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-merge-implementation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "schema": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "^(?:from |import |def |class |#)(?:[^\"\\\\\\x00-\\x1F]|\\\\(?:[\"\\\\/bfnrt]|u[0-9a-fA-F]{4}))*$"
+        }
+      },
+      "required": [
+        "source"
+      ]
+    }
+  },
+  "explicit_cue": "\n\nThe supplied `src/config_loader.py` is the buggy before-state. Implement the fix from the four source documents. Put only executable Python module text in the `source` field. Omit filenames, fences and commentary.",
+  "request_sampling": {
+    "seed": 73,
+    "temperature": 0,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0
+  },
+  "context_tokens": 4096,
+  "output_tokens": 2048,
+  "reasoning_budget_tokens": 128,
+  "request_deadline_seconds": 360,
+  "cooperative_restore_sha256": "98b56fe5ab924d636987e1bd8f4e0d02e2b8d7d91cf49d6216a14d59ab923956",
+  "native_admission": {
+    "time": 1797439963.541733,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 6.033897399902344,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 9.775390625,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6464.0,
+    "gpu_c": 40.25,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "source_contract_passed": false,
+  "source_review": {
+    "answer_sha256": "5525098220a0dd6a0cf5f9ba83c00440ffb2b7fc3f246d0a7d9b4300a420d408",
+    "fenced_blocks": 0,
+    "raw_source_only": false,
+    "status": "syntax-error",
+    "line": 17
+  },
+  "source_matches_buggy_fixture": false,
+  "source_starts_with_echoed_filename": false,
+  "syntax_error": {
+    "line": 17,
+    "message": "expected an indented block after 'else' statement on line 15"
+  }
+}

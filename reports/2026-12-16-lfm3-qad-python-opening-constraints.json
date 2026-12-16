@@ -1,0 +1,31 @@
+{
+  "schema": "local-coding-lab/lfm3-qad-python-opening-constraints-v1",
+  "native_inputs": 548,
+  "retained_reasoning_cap_tokens": 128,
+  "retained_output_allowance": 2048,
+  "direct_grammar": {
+    "request_sha256": "03de45548c422b9a937266f7f31d6bbe8ea73c1d6be682de1ce059c295de4f1e",
+    "trace_sha256": "70d8d0ade7ee96eccb67654017b92180788f2344bddba69712b0b188702939ea",
+    "native_job_sha256": "c29056f013a0cc35d76c0fc1f175ac576206aec567b9726b55f64df9556b4d06",
+    "http_status": 500,
+    "observed_before_final": "got exception: Unexpected empty grammar stack after accepting piece: * (18)",
+    "error_at_seconds": 19.20309000008274,
+    "quality_grade": null
+  },
+  "native_schema": {
+    "request_sha256": "22327a979e18e69e28c640e135b6d1d797d9e418c1bdbf7ac7c1bd372b8f3519",
+    "native_job_sha256": "66ce7c6f21a8ce0e4e9f364ed559248a77975db30ac0e20323b6320d1f5b8e64",
+    "report_sha256": "462997bb1f65c0e7422b2519aa29e12ec33d08855ca0ab047c3d278fedc44b5e",
+    "complete_json": true,
+    "filename_prefix": false,
+    "syntax_error": {
+      "line": 17,
+      "message": "expected an indented block after 'else' statement on line 15"
+    },
+    "behavior_grade": null,
+    "wall_seconds": 38.05974980001338
+  },
+  "both_owned_jobs_closed": true,
+  "event_history_unchanged": true,
+  "native_requests": 2
+}

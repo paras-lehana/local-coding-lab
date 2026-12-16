@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 22:32 IST. Close the Inkling capacity checks and start the longer history.**
+The next Inkling reviews ended before loading because commit dropped during
+verification. The LFM3 constraint pair is sealed, including its invalid Python
+and the earlier runtime error. The Qwen3.5 cold request has verified 30,724
+input tokens and allocated 108 MiB of CPU K/V in one 32K slot.
+[Inkling rechecks](../reports/2026-12-16-inkling32-native-launch-rechecks.json) · [LFM3 source comparison](../reports/2026-12-16-lfm3-qad-python-opening-constraints.md) · [Current matrix](experiment-matrix.md)
+
 **16 December 22:15 IST. Grade the two exact six-file replies and admit Inkling next.**
 F16 and Q8 CPU K/V returned the same fact and citation scores with the
 Qwen3 Q8 weights. Both F16 requests completed. The live ledger now seals

@@ -1,5 +1,14 @@
 # Inkling 2: requested Small and separate Mini
 
+**16 December · close the first compact-weight admission.** The verified
+32K file remains installed. Across 180 samples, available commit peaked at
+9.923 GiB, 78.7 MiB short of the 10 GiB entry floor. The observer sent zero
+requests. Retry the same English and Hindi cases in the 2K slot when the
+required physical RAM and commit are available.
+Two fresh reviews also ended before launch. The final checks were
+9.894 GiB at dispatch and 9.999 GiB during the post-verification window.
+[First resource receipt](../../../reports/2026-12-16-inkling32-first-native-admission.json) · [Fresh launch receipts](../../../reports/2026-12-16-inkling32-native-launch-rechecks.json)
+
 **16 December · verify the full 32K mixed-precision weight.** The complete
 7,324,162,368-byte file matches the pinned publisher SHA-256. Use a 2K CPU slot, F16 K/V and native minimal
 effort for the original exact English and Hindi requests. This holds

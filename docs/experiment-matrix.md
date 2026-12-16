@@ -1,10 +1,17 @@
 # Experiment coverage index
 
+**16 December. Seal the two LFM3 Python-opening constraints.** The ledger
+has **2,715 snapshots across 2,152 configurations**. The direct grammar
+returned a server error during reasoning. The native JSON schema delivered
+a complete JSON object. Its Python failed syntax before behavior tests.
+All 2,713 earlier attempt seals match.
+[Current table pages](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/manifest.json) · [Adoption](../reports/2026-12-16-lfm3-qad-python-opening-constraints-adoption.json)
+
 **16 December. Seal the matched six-file cache comparison.** The ledger has
 **2,713 snapshots across 2,150 configurations**. Two Qwen3 Q8_0 weight replies
 with F16 CPU K/V scored the same as Q8 K/V. The CPU cache grew from 119 to
 224 MiB. All 2,711 earlier seals were preserved.
-[Current table pages](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen3-q8-six-supplied-f16-adoption.json)
+[Previous table pages](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen3-q8-six-supplied-f16-adoption.json)
 
 **16 December. Seal the two additional LFM3 cache controls.** The
 ledger has **2,711 snapshots across 2,148 configurations**. Seed 73

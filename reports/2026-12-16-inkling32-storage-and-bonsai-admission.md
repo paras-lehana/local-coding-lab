@@ -6,6 +6,12 @@ renamed the complete partial file. E: then had **17.11 GiB** free. The
 next CPU run requires at least **5.125 GiB** available RAM and **10 GiB**
 available commit at dispatch. [Completed transfer and native registration](2026-12-16-inkling32-transfer-completed.json)
 
+**First native admission closed.** The 180-sample window peaked at
+9.923 GiB available commit and 5.824 GiB available RAM. The commit
+requirement was never reached. The two native replies remain pending
+and the full GGUF can be used in the next eligible window.
+[First admission receipt](2026-12-16-inkling32-first-native-admission.json)
+
 **Inkling 2 Mini 32K is the next weight-pack comparison.** Rotating the
 archived GPT-OSS 20B MXFP4 weights raised measured E: free space from
 **12.66 GiB to 23.93 GiB**. The measured transfer is for the 7,324,162,368-byte
