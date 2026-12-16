@@ -479,11 +479,13 @@ coding measurement with a different compact artifact from the
 
 The staged Strata CUDA engine also opened the exact Compact32 artifact
 in a CPU-only metadata trial, peaking at 3.928 GiB of working set.
-The next GPU trial uses the reconstructed 137-token SQL prefix and a
-four-token allowance. It checks whether that engine can generate on
-the 10 GiB card. A complete answer needs a separate run.
+The signed engine then stopped on the host RAM guard. The patched
+engine borrowed 2.03 GiB of trunk data and reached the resident expert
+allocation before it exited. Neither completed the four-token smoke.
+A complete SQL answer still needs an admitted generation run.
 [Strata loader](reports/2026-12-17-strata-233-inkling-compact32-metadata.md) ·
-[Exact-input registration](reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
+[Exact-input registration](reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md) ·
+[Patched CUDA outcome](reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
 
 In the December 16 implementation replay, moving the instruction root
 first did not repair the merge on Qwen3.5 0.8B Q4. It returned the buggy
