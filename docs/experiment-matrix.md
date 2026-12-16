@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal LFM3 precision and resident-limit controls.**
+Three distinct configurations record Q4 completion, Q6 completion
+at 1.25 GiB resident, and the Q6 RAM stop at 1.50 GiB. The ledger has
+**2,648 attempts across 2,102 configurations**.
+[Matched evidence](../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q4-continue-read-only-thinking128-v1/index.md)
+
 **16 December. Compare compact Qwen with LFM3 on exact attachments.**
 Qwen Q6 completed with 2/6 review items in 16.44 s. LFM3 QAD at
 128 reasoning tokens got 4/6 in 55.74 s. The 256-token condition got 3/6. The ledger has **2,645

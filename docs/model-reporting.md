@@ -1,5 +1,13 @@
 # Evidence records for every model
 
+**16 December. Bind the compact-model attachment and modality rows.**
+Named evidence pins record Qwen3.5 image and omission quality, LFM3
+attachment precision and reasoning, and Bolt's partial image plus
+deferred audio tests. The completed API answers retain distinct
+statuses from a live editor save.
+[Per-model checklist data](../catalog/candidate-roster-50.json)
+· [LFM3 comparison](../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December. Preserve visual delivery and response quality separately.**
 The Qwen3.5 0.8B evidence records exact screenshot and omitted-image
 requests in Q6 and Q8, then tests schema and abstention instructions.

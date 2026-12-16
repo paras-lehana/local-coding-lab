@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 15:51 IST. Compare LFM3 Q4, Q6 and QAD on the same packet.**
+Stock Q6 delivered 5/6 in 456.64 s at 1.25 GiB resident. At
+1.50 GiB its last running rate reached 6.53 tok/s before the
+host RAM guard. Stock Q4 completed 3/6 in 54.57 s. The next Q6
+observer applies the measured 6.5 GiB headroom check behind Qwen4.
+[Verified streams, resource counters and quality](../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December 15:29 IST. Close LFM3's 256-token follow-up.**
 The same exact four-source prompt delivered a 3/6 final in 62.08 s.
 The 128-token arm remains the better result for this fixture.

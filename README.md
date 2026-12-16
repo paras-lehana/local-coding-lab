@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**16 December. Match LFM3 precision at two resident limits.**
+Q6 gave the best compact four-file review at 5/6 in 456.64 s.
+Stock Q4 got 3/6 in 54.57 s. The larger Q6 resident profile
+decoded faster and stopped on host RAM. The ledger has
+2,648 attempts across 2,102 configurations.
+[Exact precision and RAM comparison](reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December. Compare two compact models on four attached files.**
 Qwen3.5 Q6 scored 2/6 in 16.44 s. LFM3 QAD at a 128-token reasoning
 budget scored 4/6 in 55.74 s. At 256 reasoning tokens LFM3 scored 3/6. There are 2,645

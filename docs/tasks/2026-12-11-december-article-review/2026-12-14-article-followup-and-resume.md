@@ -1,5 +1,15 @@
 # December article follow-up and experiment cursor
 
+**16 December 15:51 IST. Finish stock LFM3 precision and queue Q6 with more headroom.**
+Stock Q6 completed 5/6 at 1.25 GiB resident. At 1.50 GiB it replicated
+the same partial wording before a 3.25 GiB host-RAM stop. Stock Q4
+completed 3/6. The weighted queue was transferred with both profiles
+still pending and retains first priority. The repeat Q6 resident arm
+requires 6.5 GiB available physical RAM. Qwen3.5 Q8 is registered
+behind its exact waiting process for the next matched four-file replay.
+[Weighted admission handoff](../../../reports/2026-12-16-weighted-four-file-coverage-handoff.json)
+[Exact comparison and admission evidence](../../../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December 15:29 IST. Complete the matched 256-token reasoning control.**
 LFM3 QAD scored 3/6 in 62.08 s, below the earlier 128-token arm's
 4/6. The weighted Qwen4 and LFM3 observer resumed. Preserve the

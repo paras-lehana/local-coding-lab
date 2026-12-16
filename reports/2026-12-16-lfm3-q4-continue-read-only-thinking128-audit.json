@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-16",
+  "native_report_sha256": "5035d1480e38f11b4a80492bee0b9a1251214c86a96cadec6e54865ce8d56d00",
+  "native_stream_verified": true,
+  "actual_visible_words_whitespace": 375,
+  "reasoning_characters": 511,
+  "controller_sha256": "dc39c5a113532f4ffca2a3dcbe5489cc61759945caeafce8fb17fe9d994a802b",
+  "output_quality": {
+    "passed": 3,
+    "total": 6,
+    "facets": {
+      "rule_precedence": {
+        "pass": true,
+        "description": "Names the exact active and superseded Python rule paths."
+      },
+      "falsy_overrides": {
+        "pass": false,
+        "description": "Does not explain that the guard skips falsy assignments. It claims falsy values discard nested defaults."
+      },
+      "unknown_keys": {
+        "pass": true,
+        "description": "Explains that the existing-key condition drops new override keys."
+      },
+      "nested_ownership": {
+        "pass": true,
+        "description": "Connects shallow copying and in-place update to mutation of the original nested default."
+      },
+      "value_and_mutation_checks": {
+        "pass": false,
+        "description": "Incorrectly says a dictionary override should replace the default dictionary instead of recursing when both values are dictionaries."
+      },
+      "received_source_inventory": {
+        "pass": false,
+        "description": "Omits the supplied Claude router and lists the superseded rule as a source used, although that file was not attached."
+      }
+    },
+    "within_250_words": false
+  },
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-q4-continue-read-only",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ]
+}

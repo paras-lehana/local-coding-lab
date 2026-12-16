@@ -1,5 +1,12 @@
 # Current model comparison
 
+**16 December. Grade stock LFM3 Q4 and Q6 on the same four files.**
+With the same reasoning budget the 1.25 GiB Q6 answered 5/6 in
+456.64 s and Q4 answered 3/6 in 54.57 s. Q6 at 1.50 GiB produced a
+matching prefix and stopped on host RAM. QAD's separate 4/6 result
+took 55.74 s.
+[Matched precision and working-set limits](../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December. Compare compact Qwen and LFM3 with four exact files.**
 Qwen3.5 Q6's complete answer took 16.44 s and scored 2/6. LFM3 QAD's
 bounded answer took 55.74 s and scored 4/6. Qwen4's previous live

@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 15:51 IST | Continue the model checklist, test the next precision and use available RAM conservatively | [LFM3 comparison](../reports/2026-12-16-lfm3-continue-precision-and-residency.md) |
+
 | 2026-12-16 15:00 IST | Carry forward the benchmark checklist, preserve the user's open applications, and advance to the next model | [Q6 and Q8 media comparison](../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) · [Queue](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 
 

@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Compare precision and working set on four files.**
+The stock Q6 at 1.25 GiB delivered 5/6 in 456.64 s. At 1.50 GiB it
+emitted an identical prefix and stopped on host RAM. Stock Q4
+finished 3/6 in 54.57 s. The QAD 128-token condition sits between the
+stock quants on this read-only rubric. A higher-headroom Q6 repeat
+is queued as a separate capability check.
+[Exact settings and results](../../../reports/2026-12-16-lfm3-continue-precision-and-residency.md)
+
 **16 December. Match the four frozen Continue attachment bodies.**
 At default effort the 507-token input used the full output budget
 with no visible text. A 128-token reasoning budget completed 4/6 in
