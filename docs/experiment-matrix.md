@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal the two reduced-precision 18,421-token cache attempts.**
+Q4/Q4 and Q8/Q4 issued one cold request each and reached the 360-second
+limit in prefill. No answer or citation was graded. The cumulative ledger
+has **2,603 attempts across 2,057 configurations**.
+[Deadline evidence](../reports/2026-12-16-qwen35-q4-18421-slot32k-cpu-cache-deadlines-native.json)
+· [All configurations](../reports/2026-12-16-experiment-tables-qwen35-q4-18421-slot32k-cpu-cache-deadlines-v1/index.md)
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six

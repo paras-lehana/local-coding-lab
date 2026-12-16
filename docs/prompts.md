@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 12:29 IST | Review all eleven December articles, update the plan, continue benchmarking, and rank by metric | [Decision and ranking](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six
@@ -11908,3 +11910,62 @@ checkpoint meets this fixture's citation requirements.
   error or content field. Verify the captured grammar permits every
   required null before interpreting the attribution failures.
   [Paired result](../reports/2026-12-16-lfm3-qad-override-error-cue.md)
+
+## 16 December 2026 — Review eleven December articles and rank the local models
+
+### Request and context
+
+Use the existing experiment approach. Review the Qwen4 Mac, deployment,
+coding and Inkling comparisons, the 57B component breakdown, the “435B”
+headline, the Flash-Next loop adapter, Strata, the December shortlist,
+Tandem.cpp and compact Bonsai/Inkling. Keep each article in the research
+index. Update the plan, continue testing and report the ranking by metric.
+The host is Windows 11 with 64 GB RAM and an RTX 3080 10 GB. Exact file
+retrieval, changed-rule use and an executable saved edit define the main rank.
+
+#### A. Business Summary
+
+Qwen4 Q4 leads the instruction-heavy workflow. Qwen3.5-9B Q4 answers faster
+with one missed citation. Longer file history favors the existing Qwen3.6
+result, and the original Flint leads broad frozen coding.
+
+#### B. Technical Summary
+
+Eleven article decisions and 2,603 attempts across 2,057 configurations are
+published for 58 checkpoints with native replies. Two compact 18,421-token
+cache runs reached 93% prefill at the 360-second deadline. A replay with
+600 seconds per request kept the exact server argv and the 1,800-second Job.
+
+#### C. User Pointer Status Table
+
+| Pointer | State |
+|---|---|
+| Article summaries, corrections, next tests and metric ranks | Complete |
+| Resume serial benchmark with new evidence | Running under the same memory floors |
+| Weighted saved-edit and engine comparisons | Pending resource admission and measurements |
+
+#### D. Additional Findings
+
+The “435B” article describes the existing Qwen4-35B checkpoint. Qwen4's
+native `high` and `xhigh` modes are verified on the short local screen.
+Its long pass remains a separate file-and-edit outcome.
+
+#### E. Pending and Deferred
+
+| Pending test | Current condition |
+|---|---|
+| Qwen4 changed-rule reread and second save, then Copilot and matched Flash | Weighted admission and correct delivered source |
+| Tandem and Strata | 12.25 GiB available commit for the build and 38.87 GiB free storage for the fresh package, respectively |
+| Inkling, Bonsai and the loop variant | Matched artifact, supported effort and hard-case results |
+
+#### F. Next decisions
+
+Grade complete finals and exact paths, then verify the second saved patch.
+Compare the serving engines on a pinned artifact before changing effort,
+precision or speculative decoding.
+
+#### G. Manager Copy Block
+
+```text
+We reviewed the eleven articles and updated the local coding model rankings. Qwen4 leads on reading project instructions and making a verified edit. The long-context benchmark has resumed. The next comparison checks whether models reread changed rules and save a correct second edit.
+```

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 12:29 IST. Close the two cache deadlines and continue the plan.**
+Published the LFM3 1,536-token native limit. Both reduced-precision long
+cache requests hit the six-minute window without a source grade. The longer
+request allowance is registered under the unchanged Job limit. The plans
+and article review retain Qwen4 as the linked-file and saved-edit leader.
+[Current decisions and open work](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six

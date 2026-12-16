@@ -410,6 +410,41 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December · compare useful work per turn.** Keep the headline model
+  ranking tied to six real source reads, two saved edits across a changed
+  rule, and the executable checks. For the engine and loop comparisons,
+  record request ingestion, first visible text, correct finished output,
+  and repeat/edit prefix reuse independently. The compact q8/q8 run kept
+  the 32K reservation at 204 MiB from 4,129 to 18,421 occupied tokens.
+  Every K/V format missed the exact citations after the short source edit.
+  An allocated context window and an accurate fresh citation are separate
+  outcomes. [Current decisions and benchmark ranks](docs/tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+
+- **Tandem's suggested free setting.** The article relays an upstream
+  expert-cache comparison on a T4 where a separately budgeted 8 GB cache
+  raised decode from about 24 to 42 tok/s while prefill stayed near
+  300 tok/s. On the 10 GiB RTX 3080, size a cache from free headroom after
+  the runtime, display and KV allocations. Use a cache-disabled control
+  and log expert misses, disk reads, prefill and decode. A newer upstream
+  guide describes a constrained in-graph microbatch path, so the article's
+  prefill result belongs to its reported build and settings. Its text also
+  prints 7.8 GB for the Flash-Next IQ3 size in one paragraph while the
+  actual Tandem benchmark lists 78 GiB with MTP. Use the pinned file list.
+  [Upstream expert-cache guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/moe-cache.md)
+  · [Tandem benchmark artifacts](https://github.com/ewhacc/tandem.cpp/blob/main/docs/results.md)
+
+- **Treatment for capped reasoning.** The loop article also reports an
+  external stock-medium comparison and differing sampling settings. Make
+  stock medium and stock xhigh explicit controls for the flash adapter
+  experiment. First compare stock xhigh and two-pass xhigh at identical
+  seed and sampling. Then compare stock medium at the same total budget
+  and repeat a failed code case with a larger cap. Record finished code
+  and hard-task correctness separately from reasoning tokens. Adapter and
+  effort should receive separate rows. The rechecked merged revision
+  lists `ckpt_final.safetensors` at 280,990,760 bytes and its matching
+  configuration at 920 bytes. Keep the separate direct-code variant out
+  of the paired thinking comparison. [Pinned adapter files](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-Flash-Next/tree/c707de020992f96d20171addb696cf5a1b5938a2)
+
 - **16 December · verify the Strata 0.2.32 Windows route and disk requirement.**
   Control 0.1.82 and the Qwen4 component 0.1.81 are pinned by signed feed
   157. The CUDA 13 package supports SM86 and the installed driver. The

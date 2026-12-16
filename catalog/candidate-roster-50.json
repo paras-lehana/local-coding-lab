@@ -1756,11 +1756,16 @@
         "workbench_source_preparation": "All three Q4 Lantern workspaces matched the frozen source bytes. Nine files changed since the earlier Q8 source review. Live requests and saved edits remain open.",
         "cache_key_precision_at_32k": "Q4 keys and values reduced cache allocation to 108 MiB. Cold and repeat scored 7/7 facts and 2/6 citations. The edit retrieved the changed rule with zero exact citations. Repeat and edit reused 4,125 and 1,951 tokens across all three precisions. Larger occupied input and live file retrieval remain open.",
         "reverse_cache_precision_at_32k": "Q4 keys with Q8 values allocated 156 MiB. Cold and repeat each scored 7/7 facts and 2/6 exact citations. The edited turn scored 7/7 and 0/6. All four terminals were verified after reviewing the added informational uptime entry.",
+        "context_long_cpu_reduced_precision": "With 18,421 calibrated input tokens, Q4/Q4 and Q8/Q4 reserved 108 and 156 MiB. Both cold requests reached the 360-second limit at 93% prefill with no visible result or grade. The separate longer replay keeps the same weights, server arguments and 1,800-second Job.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "context_long_cpu_reduced_precision": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-cpu-cache-deadlines-native.json",
+          "evidence_sha256": "d53e0f6524df6dc86cc1d4a116718c89baf8799e36e0aee65508029e5f028097"
+        },
         "reverse_cache_precision_at_32k": {
           "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-q4k-q8v-native.json",
           "evidence_sha256": "73b4e58e9ebe8b19deec9fcc7d8d77b07fae4484b1f81a179fe3ac0fdc789811"

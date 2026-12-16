@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Two long-cache deadlines and current ranks.** Both 18,421-token
+reduced-precision arms reached 93% prefill within the six-minute window.
+Neither sent a final answer. Ledger coverage is 2,603 attempts, 2,057 settings
+and 58 reply-observed checkpoints. The longer Q4/Q4 diagnostic reuses the
+original 1,800-second Job. Qwen4 remains first for file-grounded editing.
+[Current status by metric](2026-12-16-decision-and-ranking.md)
+
 **16 December. Complete the four-way CPU KV comparison.**
 Q4 keys with Q8 values reserved 156 MiB and returned 7/7 facts and
 2/6 exact citations on cold and repeat. Every cache setting missed

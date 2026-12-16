@@ -1,5 +1,17 @@
 # December article follow-up and experiment cursor
 
+**16 December. Continue the occupied-context test past the earlier deadline.**
+The Q4/Q4 and Q8/Q4 cold requests reached 17,097 and 17,129 of 18,421 tokens
+when their six-minute windows ended. Both Jobs closed and restored the
+weighted observer. A proposed 2,520-second Job was rejected at registration.
+The new Q4/Q4 admission retains the reviewed 1,800-second Job and both
+memory floors, with 600 seconds per request. An overall Job timeout can end
+the remaining sequence. Weighted profiles retain priority. Keep this cohort
+separate from the 360-second trials.
+[Native deadlines](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-cpu-cache-deadlines-native.json)
+· [Longer request launch](../../../reports/2026-12-16-qwen35-long-q4-extended-launch.json)
+· [Ranked article decisions](2026-12-16-decision-and-ranking.md)
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six

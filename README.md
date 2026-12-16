@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Updated article decisions and measured model ranks.** Qwen4
+Q4 leads the real file-and-edit tests. Two lower-precision 18,421-token CPU
+cache trials reached their six-minute prefill limit. The ledger records
+2,603 attempts, 2,057 configurations and 58 checkpoints with native replies.
+[What the articles change and current ranks](docs/tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six
