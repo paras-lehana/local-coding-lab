@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B Q6_K",
+  "scope": "Four-source implementation, original prompt",
+  "first_observer_terminal": {
+    "outcome": "capacity-or-priority-deferred",
+    "native_requests": 0
+  },
+  "first_observer_plan_sha256": "de9ec578d8f7512fef7196eae1624298b18e77f1a607e37ac011a2c4934e052b",
+  "first_observer_trace_sha256": "40f8b641ac5b13312c334785575260dba7a7222058eb0c25f6a3352a5c284b40",
+  "first_observer_terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "first_samples": 133,
+  "first_peak_ram_gib": 5.263130187988281,
+  "first_peak_commit_gib": 6.775821685791016,
+  "first_longest_run_at_5_2_gib": 2,
+  "first_longest_run_at_5_0_gib": 4,
+  "claim_samples_required": 3,
+  "actual_load_and_stop_floors_unchanged": {
+    "load_min_ram_free_gib": 5.0,
+    "load_min_commit_available_gib": 4.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "model_command_unchanged": true,
+  "request_packet_unchanged": true,
+  "same_request_sha256": "578acb3f0bd2bea3c96dd6437ef68ed5750d7f7aba8258dda03546d3db091cfc",
+  "retry_plan_sha256": "e824c74d1b912c663ea841c8cd4be9c78d74c6817fc66dbf5307aa42eb752184",
+  "retry_at_observation": {
+    "process": {
+      "pid": 133328,
+      "born": 1797420393.8056693,
+      "working_set_bytes": 42319872
+    },
+    "prefix_bytes": 12534,
+    "prefix_sha256": "fe48d52e806199084f75e3e7dc5a0b04663fd7ee879c521846c4f6a4a86e2ba9",
+    "samples": 64,
+    "last_sample": {
+      "unix": 1797420603.4211254,
+      "ram_bytes": 2906800128,
+      "commit_bytes": 4261654528,
+      "disk_bytes": 13627334656,
+      "available_ram_bytes": 2906800128,
+      "available_commit_bytes": 4261654528,
+      "streak": 0
+    },
+    "sent_model_requests": 0
+  },
+  "weighted_at_observation": {
+    "pid": 123144,
+    "born": 1797415506.5564756,
+    "working_set_bytes": 40878080,
+    "profile_order": [
+      "qwen4",
+      "lfm3"
+    ]
+  },
+  "behavior_grade": null
+}

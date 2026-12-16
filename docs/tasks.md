@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 17:00 IST. Retry LFM3 Q6 at its verified claim floor.**
+The first observer closed after 133 samples and zero requests. It recorded
+two consecutive eligible samples at 5.2 GiB free RAM and four at the verified
+5.0 GiB native floor. The retry uses that floor and retains the exact request,
+native command, commit checks and runtime stop limits. Both the retry and
+weighted priority observer were verified live at the check.
+[Exact admission evidence](../reports/2026-12-16-lfm3-q6-implementation-admission-retry.json)
+
 **16 December 16:53 IST. Pin the implementation outcomes to the roster.**
 The Qwen3.5 checklist now links the matched coding grades. The LFM3
 checklist links its output cap, available-RAM stop and source-only syntax
