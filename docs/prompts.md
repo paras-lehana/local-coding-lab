@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:49 IST | Continue from the editor admission window to the Bonsai residency control | [Handoff and live result](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4's editor check stayed below 12 GiB available commit across 35 readings. It opened no workbench and sent no requests.
+- I corrected the Bonsai launcher's repeated settings mutation and switched the retry to the existing lab environment. The 3.5 GiB profile is now running the same prompt as the 2.75 GiB plain baseline.
+- Both runs produced the same first 32 tokens. The higher-residency run reached them in 183.30 seconds versus 202.89. Its full answer and final grade remain open.
+```
+
 | 2026-12-17 04:36 IST | Revisit the December articles and advance the queued comparisons | [Article decisions and current ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 
 #### G. Manager Copy Block

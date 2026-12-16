@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 04:49 IST. Start the 3.5 GiB Bonsai residency control.**
+Qwen4's 35-sample Continue window closed below its commit threshold
+with zero requests. The Bonsai launch recovered after a repeated
+profile mutation and a missing dependency in the base interpreter.
+It now uses the lab environment, unchanged gates and the original
+164-token prompt. Both plain residency settings returned the same
+prefix through 32 tokens. The 3.5 GiB arm reached it 19.60 seconds
+sooner. The exact full-answer and Job-closure checks are waiting.
+[Handoff, receipts and live comparison](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md)
+
 **17 December 04:36 IST. Advance the December article experiment queue.**
 Strata deferred its build after 105 samples peaked at 11.678 GiB
 available commit. The dependent GPU probe sent zero requests. Qwen4's

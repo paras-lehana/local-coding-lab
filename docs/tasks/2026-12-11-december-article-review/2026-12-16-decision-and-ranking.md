@@ -7,8 +7,12 @@ physical RAM ranged from 7.356 to 7.885 GiB and available commit ranged
 from 11.176 to 11.678 GiB. The 12 GiB commit floor held. Disk free space
 remained 15.517 GiB. The compiler stayed idle and the dependent GPU
 probe closed with zero requests. The 8K Qwen4 editor observer verified
-that handoff and began sampling. The allocation telemetry remains ready
-for the next eligible build window.
+that handoff and later closed with zero requests after 35 readings
+peaked at 11.747 GiB available commit. The Bonsai 3.5 GiB replay
+qualified and reached the same 32-token prefix 19.60 seconds sooner
+than the 2.75 GiB run. The full reply is still active. The Strata
+telemetry remains staged for the next eligible build window.
+[Handoff and live measurements](../../../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md)
 
 | Step | Evidence required | What the result decides |
 |---|---|---|
