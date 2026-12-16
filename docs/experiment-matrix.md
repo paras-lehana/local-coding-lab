@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Seal the single-read workflow and matched Q6 schema run.**
+The ledger has **2,675 snapshots across 2,129 configurations**. The
+Qwen3 workflow contains four native requests and no saved code. The Q6
+case adds one native request and a verified module load error before
+behavior checks. All 2,674 seals from before the final addition match.
+[Qwen3 workflow adoption](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue-adoption.json)
+? [Q6 adoption](../reports/2026-12-16-lfm3-q6-four-source-schema-adoption.json)
+? [Current table pages](../reports/2026-12-16-experiment-tables-lfm3-q6-four-source-schema-v1/index.md)
+
 **16 December. Seal the structured source and Q8 visual results.** The
 ledger has **2,673 snapshots across 2,127 configurations**, up four native
 requests. QAD's two completed envelopes failed module load before behavior

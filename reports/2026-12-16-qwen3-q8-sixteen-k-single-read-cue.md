@@ -23,3 +23,8 @@ The cue repaired the immediate tool sequencing error. File traversal,
 changed-policy reasoning and correct saves remain open for this profile.
 [Exact native witnesses](2026-12-16-qwen3-q8-sixteen-k-single-read-cue-native.json)
 ? [Previous read-only failure](2026-12-16-qwen3-q8-sync-16k-read-opening-native.json)
+
+The ledger records this as one diagnostic workflow backed by four native
+requests, all with the original model and same source fixture. The saved
+edit and two-phase coding verdict remain incomplete.
+[Canonical workflow adoption](2026-12-16-qwen3-q8-sixteen-k-single-read-cue-adoption.json)

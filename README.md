@@ -4,7 +4,7 @@
 severity enum brought Qwen3.5 Q8's screenshot result from 10/12 to 12/12.
 LFM3 QAD's JSON source envelope completed quickly but copied the buggy
 input code with its filename, even after a corrective cue. The ledger has
-**2,673 attempts across 2,127 configurations**.
+**2,675 attempts across 2,129 configurations**.
 [Visual diagnostics](reports/2026-12-16-qwen35-q8-4k-typed-severity.md)
 ? [Structured code comparison](reports/2026-12-16-lfm3-qad-four-source-schema.md)
 

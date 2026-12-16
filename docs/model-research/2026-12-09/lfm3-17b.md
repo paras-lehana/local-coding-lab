@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December ? match the source envelope on stock Q6.** Q6 took 138.45 s
+at the same 499 source tokens and returned byte-identical decoded Python
+as QAD. The filename at the top caused a `NameError` before checks.
+Q6 reached the 1.25 GiB working-set cap. Higher precision did not fix
+this specific completion. [Native Q6 receipt](../../../reports/2026-12-16-lfm3-q6-four-source-schema-native.json)
+? [Structured comparison](../../../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+
 **16 December ? compare a structured implementation against the good draft.**
 The schema-only run reused all 499 native tokens. It returned valid JSON
 in 24.85 seconds. The before-state cue raised input to 548 tokens and

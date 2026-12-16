@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 19:54 IST. Seal the Q6 comparator and advance to Q4 visual.**
+Stock LFM3 Q6 finished the same 499-token JSON source request in 138.45
+seconds and returned the same buggy Python string as QAD. It raised the
+same `NameError` before behavior checks. The cooperative release resumed
+weighted sampling. Orchestrator identity and plan receipt now record
+Qwen3.5 Q4 as the next exact screenshot and omission pair.
+[Q6 exact receipt](../reports/2026-12-16-lfm3-q6-four-source-schema-native.json)
+? [Q6 and QAD comparison](../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+
 **16 December 19:47 IST. Close both Qwen3 Q8 phases and start the matched Q6 code control.**
 The 16K single-read cue changed the first turn from two conflicting read
 calls to an actual delivered `CLAUDE.md` read. Each phase read only that

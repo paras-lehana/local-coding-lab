@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-16",
+  "model": "LFM3-1.7B-Q6_K",
+  "case": "four-source-merge-implementation",
+  "only_request_delta": "served model alias, with matched request and different weights",
+  "request_sha256": "1d48c531c4c574779dd07e82e2eb2fa2179a666df038c78173a2d0971427c91c",
+  "previous_request_sha256": "9638dd35c105ac0ad4714d417b7c35b37aba44f92e321ff37bafc2eab5c9a4ce",
+  "native_result_sha256": "b20573a31005135f6974137a9a5c54308d668d184030ea19788018f2b28e145b",
+  "native_job_sha256": "6462338e716aaa362728dd74169e2138123bce78aebcdd21e27dbf5033b43cdc",
+  "same_token_vector": true,
+  "native_result": {
+    "status": "complete",
+    "answer": "{\n \"source\": \"src/config_loader.py\\n\\\"\\\"\\\"Deliberately buggy synthetic fixture. Never import this as lab code.\\\"\\\"\\\"\\n\\n\\ndef merge_config(defaults, overrides):\\n    result = defaults.copy()\\n    for key, value in overrides.items():\\n        if key in result:\\n            if isinstance(result[key], dict):\\n                result[key].update(value)\\n            elif value:\\n                result[key] = value\\n    return result\"\n}",
+    "finish_reason": "stop",
+    "error": null,
+    "usage": {
+      "completion_tokens": 232,
+      "prompt_tokens": 499,
+      "total_tokens": 731,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 6259.777,
+      "prompt_per_token_ms": 12.544643286573146,
+      "prompt_per_second": 79.71529976227588,
+      "predicted_n": 232,
+      "predicted_ms": 132130.869,
+      "predicted_per_token_ms": 571.995103896104,
+      "predicted_per_second": 1.7482667127543072
+    },
+    "input_tokens": 499,
+    "terminal_stream_verified": true,
+    "case_deadline_seconds": 360,
+    "wire_timing": {
+      "wall_seconds": 138.45003820001148,
+      "finish_reason": "stop",
+      "first_event_seconds": 6.318125499994494,
+      "first_content_seconds": 79.41393580008298,
+      "error": null
+    },
+    "request_sha256": "1d48c531c4c574779dd07e82e2eb2fa2179a666df038c78173a2d0971427c91c",
+    "response_sha256": "3d3dc03399730f3e37b8f7474e3d9ca10c4f1de0494ba7872c03c656ea46f191",
+    "stream_sha256": "2408e62a6d7ca5da6176deab7841c3b8c199d147eaf828237fd1380e9e5fb515",
+    "native_sampling_settings_absent": true
+  },
+  "behavior_groups_passed": null,
+  "schema_exact": true,
+  "source_review": {
+    "answer_sha256": "12cee5919de12914c1129adef5196bdc26e6fd1d53096d6862584d79150a8a03",
+    "fenced_blocks": 0,
+    "raw_source_only": true,
+    "status": "parsed",
+    "signature_matches": true,
+    "source_sha256": "12cee5919de12914c1129adef5196bdc26e6fd1d53096d6862584d79150a8a03"
+  },
+  "isolated_grades": {
+    "authored": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": true,
+        "dictionary_scalar_conflicts": true,
+        "false_and_empty_values": true,
+        "invalid_roots": true,
+        "nested_defaults_and_unknown_keys": true,
+        "repeated_calls": true
+      }
+    },
+    "original_buggy": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": false,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      }
+    },
+    "exact": {
+      "status": "load-error",
+      "exception": "NameError"
+    }
+  },
+  "sandbox_receipt_sha256": "296cea7f04a4ead105091006f5fa70c41c92ca8fe66ac360f3263229e3a565a9",
+  "plan_sha256": "50d635685ba980a09060dedce41a7f6fa665fd7961abcdea25e7fe084ef3ff5f",
+  "controller_sha256": "b5c2e0cd510d30c8726a850c41c01da741e3923364b777c6b05772a5453fd47d",
+  "native_arguments": [
+    "E:\\llm\\runtimes\\b13016-noprefetch-cpu-qwen4-v1\\llama-server.exe",
+    "--model",
+    "E:\\llm\\models\\lfm3-1p7b-q6_k-cd0c74c\\LFM3-1.7B-Q6_K.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-q6-merge-implementation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "schema": {
+    "type": "json_schema",
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "source"
+      ]
+    }
+  },
+  "request_sampling": {
+    "seed": 73,
+    "temperature": 0,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0
+  },
+  "context_tokens": 4096,
+  "output_tokens": 2048,
+  "reasoning_budget_tokens": 128,
+  "request_deadline_seconds": 360,
+  "cooperative_restore_sha256": "d3c146a93c18842647ea1f2502711600889c535c63227fd865c0974e12d9b02a",
+  "native_admission": {
+    "time": 1797430602.4466722,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.678337097167969,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 7.740242004394531,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6373.0,
+    "gpu_c": 39.97,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "qad_native_report_sha256": "0ea721fac3681142e7c257bf19591b5405904deb6241ce1909d02f608a185fa8",
+  "same_decoded_source_as_qad": true,
+  "source_contract_passed": false,
+  "min_available_ram_gib": 4.358158111572266,
+  "peak_process_working_set_gib": 1.2500152587890625,
+  "peak_sampled_process_page_fault_count": 68734443
+}

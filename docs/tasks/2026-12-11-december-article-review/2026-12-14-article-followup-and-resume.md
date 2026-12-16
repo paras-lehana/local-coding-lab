@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 19:54 IST. Confirm that stock Q6 repeats the structured-source failure.**
+The model swap preserved the exact task input, JSON schema and sampler.
+Stock Q6 returned the same decoded Python string as QAD and failed to load
+it in isolation. Qwen3 Q8's separate native workflow and the Q6 result are
+sealed. Qwen3.5 Q4 is now sampling for the same controlled visual pair
+already completed on Q6 and Q8. The weighted Qwen4 order remains active.
+[Structured Q6 comparison](../../../reports/2026-12-16-lfm3-qad-four-source-schema.md)
+? [Current configuration pages](../../../reports/2026-12-16-experiment-tables-lfm3-q6-four-source-schema-v1/index.md)
+
 **16 December 19:47 IST. Verify recovery from the first Qwen3 tool turn.**
 The opening cue changed Qwen3 Q8's read-only opener from a rejected pair
 of tool calls to a single valid root read. Both phases ended normally

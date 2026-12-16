@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 19:54 IST | Compare Q6 stock to the QAD response envelope and continue the Q4 screenshot and omission control | [Q6 and QAD matched code output](../reports/2026-12-16-lfm3-qad-four-source-schema.md) ? [Qwen3 native workflow adoption](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue-adoption.json) |
+
 | 2026-12-16 19:47 IST | Measure one-call source recovery, check both changed-rule phases and continue the stock Q6 comparison | [Native Qwen3 cue results](../reports/2026-12-16-qwen3-q8-sixteen-k-single-read-cue.md) |
 
 | 2026-12-16 19:42 IST | Complete the exact compact trials after the Windows ownership inconsistency and test a single-read instruction on the next model | [Q8 vision](../reports/2026-12-16-qwen35-q8-4k-typed-severity.md) ? [QAD structured source pair](../reports/2026-12-16-lfm3-qad-four-source-schema.md) ? [Verified release receipts](../reports/2026-12-16-cooperative-compact-native-handoffs.json) |
@@ -12202,4 +12204,63 @@ What's done
 Suggested next steps
 - Compare the leading models on the same changed-rule task and confirm that each saves a correct edit.
 - Measure time to tested code and memory use when comparing runtimes. Those measures reflect everyday coding better than generation speed alone.
+```
+
+## 2026-12-16 19:55 IST ? Continue the native model checklist
+
+#### A. Business Summary
+
+Qwen3.5 Q8 recovered all screenshot fields with the severity enum.
+Qwen3's guided opening reliably issued one read in this run, and the
+workflow still failed to read updated rules or save code. No result
+changed the larger-model choice for the instruction-heavy work.
+
+#### B. Technical Summary
+
+The ledger has 2,675 snapshots across 2,129 configurations. Native
+QAD with and without the cue and stock Q6 returned the same invalid
+code inside valid JSON. The Q8 visual collector serialized 600 seconds
+instead of the planned 75. Both requests finished within 75 seconds
+and ran inside a 240-second Job. Cooperative ownership restored the
+weighted observer after each verified native closure.
+
+#### C. User Pointer Status Table
+
+| Request | Result |
+|---|---|
+| Recheck native tests after the old window | Verified actual owner exit and recovered the serial priority. |
+| Keep testing configurations and compare quality | Ran QAD schema and cue, Q6 schema, Q8 image and omission, and Qwen3's single-read opener. |
+| Use available memory and advance automatically | Closed only owned lab activity. The Q4 visual pair is sampling for its entry floors. |
+
+#### D. Additional Findings
+
+Valid JSON can contain unusable Python. The source copied in all three
+structured arms raises a module-load error. In the Qwen3 workflow, real
+reads of the root alone were insufficient to complete the edit.
+
+#### E. Pending & Deferred Items
+
+| Item | Condition |
+|---|---|
+| Qwen3.5 Q4 visual enum | Sustained RAM and commit headroom. |
+| Qwen4 changed-rule edit and Flash-Next match | Weighted warmup and the full 16K host-memory admission. |
+| Campaign completion | Remaining expanded checklist entries still need direct evidence. |
+
+#### F. Agent Suggestions
+
+Keep Qwen4's verified coding profile as the benchmark anchor. Measure a
+correct save after changed instructions before changing the reference.
+
+#### G. Manager Copy Block
+
+```text
+Local coding evaluation, 16 December
+
+What's done
+- The small Qwen screenshot model recovered all twelve diagnostic fields and returned an empty result when there was no image.
+- The coding checks caught replies that looked correctly formatted but contained the old broken code. A separate tool-use trial read the main instruction file and still failed to make the requested edit.
+
+What's next
+- Compare the lower-precision screenshot model on the same image.
+- Keep the strongest coding model in the queue for a real changed-rule edit and save. The overall model checklist is still open.
 ```
