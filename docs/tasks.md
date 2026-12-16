@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**16 December 13:49 IST. Close the capped LFM3 replay.** Native logs
+verified the 128-token reasoning limit. Visible analysis used the
+remaining allowance without completing the required JSON. The
+decoded-equal literal Unicode successor is registered.
+[Independent stream and resource checks](../reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+
+**16 December 13:42 IST. Verify Bonsai MTP startup and advance to LFM3.**
+The Bonsai Job stopped cleanly before generation on available Windows
+commit. The next LFM3 Q6 request reserves the same context and output
+budget as the uncapped replay, with a 128-token reasoning limit.
+[Bonsai launch and resource record](../reports/2026-12-16-bonsai-one-proposal-startup.md)
+
 **16 December 13:32 IST. Grade the matched Q6 event reply.** The later bounded
 admission produced full fenced source. The original bytes passed 1/12
 isolated checks. Q4 and Q8 terminated at the output cap. The three actual

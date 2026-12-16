@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal LFM3's 128-token reasoning cap.** The six-source
+continuation streamed visible analysis and reached the 2,048-token
+output limit. The file grade remains unset. There are **2,620 attempts
+across 2,074 configurations**.
+[Native and stream evidence](../reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q6-bounded128-final2048-v1/index.md)
+
 **16 December. Seal three Qwen3.5 0.8B event outcomes.** Q4 and Q8 hit the
 1,536-token cap. The Q6 reply ended at 1,458 and passed 1/12 isolated groups.
 The ledger has **2,619 attempts across 2,073 configurations**.

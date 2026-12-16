@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 13:49 IST | Continue the article-led plan and test the next eligible profile without interrupting other apps | [Bonsai startup](../reports/2026-12-16-bonsai-one-proposal-startup.md) · [LFM3 reasoning cap](../reports/2026-12-16-lfm3-q6-bounded128-final2048.md) |
+
 | 2026-12-16 13:12 IST | Complete the remaining 18,421-token cache setting and advance to the next model | [Four-setting result and next admission](../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md) |
 
 | 2026-12-16 13:00 IST | Continue the full benchmark plan and safely check RAM before admitting the next model | [Mixed-cache result and next tests](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md) |

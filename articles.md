@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**16 December · measure whether a compact Bonsai pack can actually start drafting.**
+On our patched Windows CPU runtime, the PTQ1_0 target and one-proposal
+MTP head initialized. Available commit crossed the 8 GiB guard before the
+sequence request. The under-6-GB article's file size leaves runtime and
+head allocations to measure. The next paired trial requires 9.5 GiB
+available commit at entry with the existing stop floor.
+[Local startup evidence](reports/2026-12-16-bonsai-one-proposal-startup.md)
+[December article table](#december-article-by-article-review)
+
 **15 December · follow up on the Bonsai under-6-GB article.** The two
 dry scheduler reservations reconstruct exactly from the pinned Prism
 source. A guarded single-CPU patch predicts about 622 MiB less fixed

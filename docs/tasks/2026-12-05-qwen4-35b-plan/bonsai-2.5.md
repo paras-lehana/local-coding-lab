@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**16 December. Verify one-proposal startup under the commit guard.** The
+server logged the exact head and proposal limit. Available commit fell
+from 8.324 to 7.636 GiB before generation. The monitored Job closed
+empty. Next compare plain and one-proposal streaming after 9.5 GiB
+available commit is sustained, then complete the other proposal depths.
+[Memory and launch evidence](../../../reports/2026-12-16-bonsai-one-proposal-startup.md)
+
 **16 December. Capture MTP counts before the request deadline.** The
 pinned Prism build supports `timings_per_token` for chat streaming.
 Replaying 1,271 legacy events verified that all four saved coding

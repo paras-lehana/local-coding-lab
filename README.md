@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**16 December. End LFM3's hidden reasoning and check the visible result.**
+The 128-token cap brought text at 37.29 seconds. It filled the
+2,048-token allowance with analysis and returned no complete JSON.
+The ledger has 2,620 attempts, 2,074 configurations and 58 native-reply
+checkpoints. The literal-Unicode continuation is the next matched test.
+[Measured result](reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+
 **16 December. Complete the three-quant event coding comparison.** Q4 and Q8
 hit the output cap. Q6 finished and passed 1/12 isolated behavior groups.
 The ledger has 2,619 attempts, 2,073 configurations and 58 native-reply checkpoints.

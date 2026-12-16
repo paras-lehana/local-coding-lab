@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · verify the 128-token reasoning cap at the 2,048-token ceiling.**
+The cap gave visible analysis at 37.29 seconds. It exhausted all
+2,048 tokens while trying to interpret escaped Hindi strings and
+provided no complete JSON. Run the decoded-equal literal-Unicode arm
+under the same limits. The verified QAD serialization gain motivates
+the test and remains specific to QAD until a Q6 reply is graded.
+[Native cap and next condition](../../../reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+
 **16 December · close the 2,048-token Q6 final-turn replay.** The model
 used all 2,048 tokens in 224.73 seconds after the same six archived file
 returns. The stream contained 7,654 reasoning characters and zero visible

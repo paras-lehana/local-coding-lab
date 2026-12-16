@@ -1,5 +1,23 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:49 IST. Close the capped LFM3 and advance to literal Unicode.**
+The 128-token native limit stopped hidden reasoning. The reply reached
+2,048 output tokens in 212.12 seconds while discussing the escaped Hindi
+strings. It never delivered the complete JSON. The matched successor
+uses literal Unicode in three decoded-equal archived tool returns.
+The weighted Qwen4 and six-file LFM3 priorities are preserved.
+[Verified stream and comparison](../../../reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+
+**16 December 13:42 IST. Move from Bonsai startup to LFM3's reasoning cap.**
+The CPU Bonsai target and one-proposal head initialized, then crossed
+the 8 GiB commit floor before any request. The owned Job closed and the
+weighted watcher resumed. The serial LFM3 Q6 scope uses the identical
+2,117-token rendering, 2,048-token output ceiling and original deadlines.
+Its request adds a 128-token native reasoning limit. Qwen4 and the
+weighted LFM3 profile retain their admission priority.
+[Bonsai startup evidence](../../../reports/2026-12-16-bonsai-one-proposal-startup.md)
+[Uncapped LFM3 control](../../../reports/2026-12-16-lfm3-q6-final-output2048.md)
+
 **16 December 13:32 IST. Complete all three compact event extensions.**
 The weighted Q4 and Q8 responses hit their output caps. Q6's later
 independently admitted scope delivered complete fenced source and passed

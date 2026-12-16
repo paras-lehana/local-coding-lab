@@ -1,0 +1,34 @@
+# Bonsai 2.5 one-proposal startup on Windows CPU
+
+Bonsai PTQ1_0 loaded its external MTP head, enabled speculative decoding
+with a one-token proposal limit, and briefly opened the loopback port.
+Available Windows commit fell from **8.324 GiB to 7.636 GiB**. The
+existing **8 GiB** guard closed the Job before the collector could verify
+the listener and send the 32-token sequence request. There were zero
+generation requests and no draft acceptance or coding score.
+
+| Measurement | Result |
+|---|---:|
+| System RAM available at admission | 6.741 GiB |
+| Minimum sampled system RAM available | 6.150 GiB |
+| Peak Job commit | 831.88 MiB |
+| Job commit limit | 4 GiB |
+| Checked hardware event inventory | Unchanged |
+
+The collector reported a listener ownership failure as the guard closed
+the process. The server log records a short-lived listener and successful
+draft initialization. The owned process exited, the Job was empty, and
+the Qwen4 and LFM3 admission watcher resumed. Ollama reported zero loaded
+models when checked afterward.
+[Measured startup and closure](2026-12-16-bonsai-one-proposal-startup.json)
+
+For the next matched Bonsai pair, require **9.5 GiB available commit**
+before review and launch, and keep the **8 GiB** stop. That gives startup
+1.5 GiB of headroom against the observed 832 MiB Job peak and allows
+some variation in app activity. Run plain and one proposal on the same
+short request with streaming timing enabled. Once the collector has a
+valid stream, compare both with the head-loaded, proposal-disabled
+control and then the three-proposal profile. Compare correct source
+answers and saved code in the separate coding cases.
+[Timing capture and review](2026-12-16-bonsai-stream-draft-telemetry.md)
+[Previous four-arm disposition](2026-12-15-bonsai-short-draft-counter-closeout.md)

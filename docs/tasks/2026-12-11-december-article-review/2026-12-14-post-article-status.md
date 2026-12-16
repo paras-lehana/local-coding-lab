@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December 13:49 IST. Try the matched LFM3 reasoning limit.**
+The model returned visible analysis after 37.29 s and used its full
+2,048-token output allowance. There was no complete file response.
+The ledger has 2,620 attempts and 2,074 configurations. The serial
+follow-up changes only the Unicode serialization of source results.
+[LFM3 cap and next source condition](../../../reports/2026-12-16-lfm3-q6-bounded128-final2048.md)
+
 **16 December 13:32 IST. Grade one complete response across three quants.**
 Qwen3.5 Q6 finished with a single passing isolated behavior group. Q4 and Q8
 reached the cap. Coverage is 2,619 attempts and 2,073 configurations, with the
