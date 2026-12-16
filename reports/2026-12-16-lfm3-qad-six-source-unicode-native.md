@@ -10,12 +10,13 @@ answers scored **1/8 grounded citations**. Each condition ran once.
 | Escaped | 2,440 | 537 | 56.60 s | 76.41 s | 1.149 GiB | 2/9 | 1/8 |
 | Literal Unicode | 2,400 | 542 | 56.28 s | 74.76 s | 1.138 GiB | 9/9 | 1/8 |
 
-The literal answer named all six files out of the required order. It
-prefixed seven citation paths with `.docs/` and cited the deletion rule
-correctly. Those exact path errors left the strict schema check failing.
-The answer came from already supplied tool results. The model made zero
-new file reads and zero new tool requests. Qwen3.5 Q4's separate
-escaped/literal pair remained at 3/9 facts under this change.
+The literal answer named all six files out of the required order, which
+failed the strict schema check. A field-by-field inspection found that
+each of the seven incorrect citation paths differed from the expected path
+by one leading dot. All eight exact citation scores remain based on the
+original reply. The answer came from already supplied tool results. The
+model made zero new file reads and zero new tool requests. Qwen3.5 Q4's
+separate escaped/literal pair remained at 3/9 facts under this change.
 
 The same frozen decoded file values, 4K CPU slot, F16 K/V, one slot,
 JSON schema, tool choice none, seed 73 and 1,024-token output cap applied
