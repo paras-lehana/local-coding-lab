@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Hold the four prompts and checkpoint settings fixed across KV types.**
+[Request parity and native comparison](../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
+
 **16 December. Test four CPU checkpoints on the unchanged Qwen3.5 history.**
 [Exact repeated and edited prompt outcomes](../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
 

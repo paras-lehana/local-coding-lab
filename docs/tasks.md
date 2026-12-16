@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete the F16 versus q8_0 cache comparison.**
+Both restored 4,121 tokens on exact repeat and zero after the edit.
+F16 used 192 MiB KV and dropped one fact from cold and repeat.
+q8_0 used 102 MiB and kept every fact. The earlier message boundary
+remains the next layout control. [Matched precision results](../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
+
 **16 December. Finish Qwen3.5's matched checkpoint comparison.**
 The repeat restored 4,121/4,125 tokens and fell from 32.70 s to 5.27 s.
 The middle edit preceded both saved checkpoints and reread the prompt.

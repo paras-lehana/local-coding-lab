@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Measure F16 K/V against q8_0 on the checkpoint profile.**
+The two precisions reused exactly the same tokens. q8_0 kept all
+facts and reserved 90 MiB less memory. F16 gained two path citations
+and omitted the archive tag on cold and repeat.
+[Matched precision evidence](../../../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
+
 **16 December. Measure exact-repeat gains and the edited-prefix limit.**
 Four checkpoints cut Qwen3.5's exact repeat from 32.70 s to 5.27 s.
 The later checkpoints did not cover the middle edit. The ledger now

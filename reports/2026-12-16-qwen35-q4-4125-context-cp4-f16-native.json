@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5 0.8B Q4_K_M",
+  "scope": "Same four occupied-context prompts and four checkpoints with CPU F16 K/V.",
+  "old_no_launch_report_sha256": "ee3c00368af7e745ec61d6b5e317506fb7fdd2547bdec7f9841a6481f45d4d1d",
+  "observer_disposition_sha256": "95dc737e7cb914213ad47e134199c326d4eae6fce72821ddcc0bb34a3672f4a1",
+  "previous_dry_failure_sha256": "dad1ccc4e88697f9d7936a62ab684a9729aa58790b0decfc246c4ef6906146de",
+  "previous_dry_failure_has_no_inference": true,
+  "job_deadline_seconds": 580,
+  "profile_sha256": "b53716200868597d3bcc03dd2aa0136dfec45050e0705d7af6552b9f6dd2d67f",
+  "controller_sha256": "8ab78845219474331d9060bdbf823b2013bbc9f7dc4ffce3130197b9545d147f",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Qwen3.5-0.8B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "qwen35-0p8b-q4-cpu-matched",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "16384",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "4",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--temp",
+    "0",
+    "--reasoning",
+    "off",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--checkpoint-min-step",
+    "1024"
+  ],
+  "baseline_report_sha256": "f1db123b7bdf926d1a6483f9babe73a49e7ba01c65ba685024a1256acfe37d23",
+  "context_checkpoints": 4,
+  "checkpoint_min_step": 1024,
+  "cache_k": "f16",
+  "cache_v": "f16",
+  "artifact": {
+    "bytes": 532517120,
+    "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+  },
+  "owned_job_sha256": "4fbdf664b312349aa1b1f90adeb39c86f5d6a2720b46140f8dbd31bd5b1230e0",
+  "event_inventory_equal": true,
+  "restored_weighted_observer_sha256": "18ebb410224ead98fac09ebc31646902b46ea534a66577ae49346fb60c662bb4",
+  "context_tokens": 16384,
+  "output_tokens": 1024,
+  "deadline_seconds": 120,
+  "resident_cap_gib": 1.25,
+  "admission": {
+    "time": 1797388502.356982,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 5.122077941894531,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 5.760627746582031,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6490.0,
+    "gpu_c": 38.62,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "peak_resident_gib": 0.8508834838867188,
+  "min_ram_gib": 4.170909881591797,
+  "min_commit_gib": 4.879291534423828,
+  "allocated_kv_cpu_mib": [
+    192.0
+  ],
+  "allocated_recurrent_cpu_mib": [
+    19.27
+  ],
+  "checkpoint_log_entries": [
+    "0.00.788.801 I srv    load_model: speculative decoding will use checkpoints",
+    "0.00.788.846 I srv    load_model: context checkpoints enabled, max = 4, min spacing = 1024",
+    "0.29.203.396 I slot create_check: id  0 | task 0 | created context checkpoint 1 of 4 (pos_min = 4108, pos_max = 4108, n_tokens = 4109, size = 19.266 MiB)",
+    "0.29.325.506 I slot create_check: id  0 | task 0 | created context checkpoint 2 of 4 (pos_min = 4120, pos_max = 4120, n_tokens = 4121, size = 19.266 MiB)",
+    "0.36.254.218 I srv    operator(): checking checkpoint with [4120, 4120] against 4124...",
+    "0.36.256.553 I slot   operator(): id  0 | task 417 | restored context checkpoint (pos_min = 4120, pos_max = 4120, n_tokens = 4121, n_past = 4121, size = 19.266 MiB)",
+    "0.36.257.136 I slot create_check: id  0 | task 417 | superseding context checkpoint at n_tokens = 4121",
+    "0.36.263.180 I slot create_check: id  0 | task 417 | created context checkpoint 2 of 4 (pos_min = 4120, pos_max = 4120, n_tokens = 4121, size = 19.266 MiB)",
+    "0.42.737.039 I srv    operator(): checking checkpoint with [4120, 4120] against 1965...",
+    "0.42.737.040 I srv    operator(): checking checkpoint with [4108, 4108] against 1965...",
+    "0.42.737.045 I slot   operator(): id  0 | task 576 | erased invalidated context checkpoint (pos_min = 4108, pos_max = 4108, n_tokens = 4109, n_swa = 0, pos_next = 0, size = 19.266 MiB)",
+    "0.42.738.066 I slot   operator(): id  0 | task 576 | erased invalidated context checkpoint (pos_min = 4120, pos_max = 4120, n_tokens = 4121, n_swa = 0, pos_next = 0, size = 19.266 MiB)",
+    "1.08.864.713 I slot create_check: id  0 | task 576 | created context checkpoint 1 of 4 (pos_min = 4108, pos_max = 4108, n_tokens = 4109, size = 19.266 MiB)",
+    "1.08.964.565 I slot create_check: id  0 | task 576 | created context checkpoint 2 of 4 (pos_min = 4120, pos_max = 4120, n_tokens = 4121, size = 19.266 MiB)",
+    "1.15.735.570 I slot   operator(): id  0 | task 982 | erased invalidated context checkpoint (pos_min = 4108, pos_max = 4108, n_tokens = 4109, n_swa = 0, pos_next = 0, size = 19.266 MiB)",
+    "1.15.736.379 I slot   operator(): id  0 | task 982 | erased invalidated context checkpoint (pos_min = 4120, pos_max = 4120, n_tokens = 4121, n_swa = 0, pos_next = 0, size = 19.266 MiB)",
+    "1.15.943.911 I slot create_check: id  0 | task 982 | created context checkpoint 1 of 4 (pos_min = 40, pos_max = 40, n_tokens = 41, size = 19.266 MiB)",
+    "1.16.006.052 I slot create_check: id  0 | task 982 | created context checkpoint 2 of 4 (pos_min = 52, pos_max = 52, n_tokens = 53, size = 19.266 MiB)"
+  ],
+  "native_log_sha256": "7e1ae0a7c861a96dd34675a9ea29a6cb6d55e7965f60c2dd4ddde2dc759e4fea",
+  "cases": {
+    "cold": {
+      "outcome": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "request_sha256": "a5d746900495d2d569628f6f18eea76e074afd37a530165d4af3ae22edcb41d6",
+      "response_sha256": "207e0c1817da7c06d94aa60b30208ad8eb141416e8075f8efb03bed8cf6946fe",
+      "stream_sha256": "ae8b4b84c36dbf3767c23aedc9fd74991909c81e8efb0bd2b54e0e3220461873",
+      "terminal_stream_verified": true,
+      "cache_requested": false,
+      "usage": {
+        "completion_tokens": 158,
+        "prompt_tokens": 4125,
+        "total_tokens": 4283,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 4125,
+        "prompt_ms": 25285.628,
+        "prompt_per_token_ms": 6.129849212121212,
+        "prompt_per_second": 163.13614991092965,
+        "predicted_n": 158,
+        "predicted_ms": 6352.297,
+        "predicted_per_token_ms": 40.46049044585987,
+        "predicted_per_second": 24.715469065756846
+      },
+      "score": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 6,
+        "facts_total": 7,
+        "source_mappings_correct": 2,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": false,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": false,
+          "region": true,
+          "retryLimit": false,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "matched_render": true,
+      "matched_token_ids": true,
+      "native_prompt_tokens": 4125,
+      "offline_prompt_tokens": 4125,
+      "status": "complete",
+      "visible_final_sha256": "587b64632ddf0061b39ca6cfcebaaa2d40d35d8990ce9703f4380dfb0a287c21",
+      "wire_timing": {
+        "wall_seconds": 31.709442000021227,
+        "finish_reason": "stop",
+        "first_event_seconds": 25.356646300002467,
+        "first_content_seconds": 25.35692710004514,
+        "error": null
+      }
+    },
+    "repeat": {
+      "outcome": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "request_sha256": "827d862b9d2884c459158b99e95d317909906bee29a7bfe429092a26d2340138",
+      "response_sha256": "ba44bb1bea2490dfb66d04463a754b590ada2c511d2d258e92e91cc487d49c5a",
+      "stream_sha256": "20c89e98889c550c2ad4710a7b54eb4c4437fa2dccdac32ef47926d425da04c5",
+      "terminal_stream_verified": true,
+      "cache_requested": true,
+      "usage": {
+        "completion_tokens": 158,
+        "prompt_tokens": 4125,
+        "total_tokens": 4283,
+        "prompt_tokens_details": {
+          "cached_tokens": 4121
+        }
+      },
+      "timings": {
+        "cache_n": 4121,
+        "prompt_n": 4,
+        "prompt_ms": 76.388,
+        "prompt_per_token_ms": 19.097,
+        "prompt_per_second": 52.364245693040786,
+        "predicted_n": 158,
+        "predicted_ms": 5914.462,
+        "predicted_per_token_ms": 37.671732484076436,
+        "predicted_per_second": 26.54510249622028
+      },
+      "score": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 6,
+        "facts_total": 7,
+        "source_mappings_correct": 2,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": false,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": true,
+          "healthPath": false,
+          "region": true,
+          "retryLimit": false,
+          "enabled": false,
+          "archiveTag": false
+        }
+      },
+      "matched_render": true,
+      "matched_token_ids": true,
+      "native_prompt_tokens": 4125,
+      "offline_prompt_tokens": 4125,
+      "status": "complete",
+      "visible_final_sha256": "587b64632ddf0061b39ca6cfcebaaa2d40d35d8990ce9703f4380dfb0a287c21",
+      "wire_timing": {
+        "wall_seconds": 6.054008900013287,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.13870399998268113,
+        "first_content_seconds": 0.13898069999413565,
+        "error": null
+      }
+    },
+    "middle-edit": {
+      "outcome": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "request_sha256": "9e15becd61145b80a116dab3d7a7c9c356b7e0c71d1175ef4342d4409045f8f3",
+      "response_sha256": "a7b59e3e3ab0b160a3ede48633abeff2e4cd6c0928e702451713e7cf1f413527",
+      "stream_sha256": "03bdc0727da8eb2d7ef9ba3df3ba23f2d3b8ea707e339d8add61dc66e4cd0fdb",
+      "terminal_stream_verified": true,
+      "cache_requested": true,
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 4125,
+        "total_tokens": 4272,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 4125,
+        "prompt_ms": 26280.04,
+        "prompt_per_token_ms": 6.3709187878787885,
+        "prompt_per_second": 156.96323141060668,
+        "predicted_n": 147,
+        "predicted_ms": 6254.96,
+        "predicted_per_token_ms": 42.84219178082192,
+        "predicted_per_second": 23.34147620448412
+      },
+      "score": {
+        "strict_json_object": true,
+        "schema": false,
+        "facts_correct": 7,
+        "facts_total": 7,
+        "source_mappings_correct": 0,
+        "source_mappings_total": 6,
+        "fact_matches": {
+          "service": true,
+          "healthPath": true,
+          "region": true,
+          "retryLimit": true,
+          "enabled": true,
+          "archiveTag": true,
+          "apiKey": true
+        },
+        "mapping_matches": {
+          "service": false,
+          "healthPath": false,
+          "region": false,
+          "retryLimit": false,
+          "enabled": false,
+          "archiveTag": false
+        },
+        "middle_refresh": true,
+        "other_fact_fields_correct": 6
+      },
+      "matched_render": true,
+      "matched_token_ids": true,
+      "native_prompt_tokens": 4125,
+      "offline_prompt_tokens": 4125,
+      "status": "complete",
+      "visible_final_sha256": "d70ab64d72e437c4e3c58061d9f8621eabd4b65294069b20a27b2af1fa037a3b",
+      "wire_timing": {
+        "wall_seconds": 32.593743600009475,
+        "finish_reason": "stop",
+        "first_event_seconds": 26.338096700026654,
+        "first_content_seconds": 26.338320799986832,
+        "error": null
+      }
+    },
+    "omitted-history": {
+      "outcome": "complete",
+      "finish_reason": "stop",
+      "error": null,
+      "request_sha256": "f7536d26a2351f884d2be5962d12a19299bf5596ba137fadd304584b86f5a199",
+      "response_sha256": "c8ca9a97fe78fe84990664a2cced3ad71bfece3c269fcb464cf68543c2b9d608",
+      "stream_sha256": "f81699c20101cb9b5492661ed144c4be893abb9e7546b04eafd439de817579d2",
+      "terminal_stream_verified": true,
+      "cache_requested": false,
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 57,
+        "total_tokens": 59,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 57,
+        "prompt_ms": 318.086,
+        "prompt_per_token_ms": 5.5804561403508774,
+        "prompt_per_second": 179.19682098551962,
+        "predicted_n": 2,
+        "predicted_ms": 32.563,
+        "predicted_per_token_ms": 32.563,
+        "predicted_per_second": 30.709701194607373
+      },
+      "score": {
+        "omission_exact": true
+      },
+      "matched_render": true,
+      "matched_token_ids": true,
+      "native_prompt_tokens": 57,
+      "offline_prompt_tokens": 57,
+      "status": "complete",
+      "visible_final_sha256": "23759997b3c59884dc4c0ff5320d6301b0e7f63bf0f6483a7b54d7d43bc5ccd1",
+      "wire_timing": {
+        "wall_seconds": 0.40694359998451546,
+        "finish_reason": "stop",
+        "first_event_seconds": 0.37319319997914135,
+        "first_content_seconds": 0.3734036000096239,
+        "error": null
+      }
+    }
+  }
+}

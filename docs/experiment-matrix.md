@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt four F16 KV context cases.**
+The ledger has **2,560 sealed attempts and 2,014 configurations**,
+preserving all 2,556 earlier seals. Cached-token counts match the
+preceding q8_0 run, with different cold and repeat grades.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-cp4-f16-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-cp4-f16-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16-adoption.json)
+? [Comparison](../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
+
 **16 December. Adopt four matched Qwen3.5 Q4 checkpoint cases.**
 The ledger has **2,556 sealed attempts and 2,010 configurations**.
 All 2,552 prior seals remain. Exact repeat used 4,121 cached tokens.
