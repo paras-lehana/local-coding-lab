@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Measure actual LFM3 Q6 source reads.**
+All six file bodies reached Q6. The final hit the same 1,024-token cap as
+the archived Q4 run and returned no visible text. The ledger now has
+**2,565 sealed attempts and 2,019 settings across 58 response-observed
+checkpoints**. The recorded task leaders stand.
+[Native six-file result](../../../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
 **16 December. Test the earlier Qwen3.5 message boundary.**
 A middle source edit reused 1,951 tokens and finished in 22.81 s versus
 34.00 s. All source-backed turns still scored 0/6 exact citations. Current

@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Run the Q6_K eager three-tool source test on CPU.**
+The native case delivered 6/6 exact files and hit 1,024 final output tokens
+with zero answer text. The older Q4_K_M eager case showed the same failure.
+The next comparison isolates a final-turn reasoning limit. The preserved
+weighted profile still has a separate capacity requirement.
+[Native comparison and memory](../../../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
 **16 December. Identify the instruction behind the citation gain.**
 With all files present, adding the read-failure instruction alone
 reproduced the 7/8-citation reply exactly. The nullable schema alone

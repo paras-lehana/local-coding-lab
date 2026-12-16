@@ -1,0 +1,385 @@
+{
+  "model": "LFM3-1.7B Q6_K",
+  "scope": "Single native eager-3 six-file CPU case with real frozen tool reads",
+  "artifact": {
+    "filename": "LFM3-1.7B-Q6_K.gguf",
+    "bytes": 1427638304,
+    "sha256": "54e1bd947c77167823d45bf495f1c3e2d226ca7fb242f83cfa141ee3a6ab55c6"
+  },
+  "controller_sha256": "c99912fb402a6940347aaf2bc0d0ba271bca35526ac57994154cf4f8b5377bd8",
+  "plan_sha256": "5e09fe14069e9453adf19709590b6038113be87a2e0913909d28290729a443e7",
+  "runtime_inventory_sha256": "1e1c85e1aef777a35b7bd4ce7a4abdc1b795bbb507597353966364e349392356",
+  "native_arguments_sha256": "355b9af36aac01343b6d86a0f440026e21b4b994dfb18121bc6b34cb47bcd680",
+  "native_arguments": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-Q6_K.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-lfm3-17b-q4-cpu8k-file-grounding",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "8192",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--sleep-idle-seconds",
+    "-1"
+  ],
+  "new_hard_job_bytes": 1610612736,
+  "job_seconds": 1800,
+  "case_seconds": 1200,
+  "output_per_turn": 1024,
+  "configured_floors": {
+    "load_min_ram_free_gib": 5.2,
+    "load_min_commit_available_gib": 5.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "case": {
+    "status": "incomplete-length",
+    "scored": false,
+    "turn_count": 7,
+    "wall_seconds": 207.67135530000087,
+    "worker_exit": 2
+  },
+  "scope_error": null,
+  "stop_reason": "param1-cpu-short-worker-finished",
+  "ready_seconds": 5.3125702000106685,
+  "request_bodies_written": 7,
+  "responses_captured": 7,
+  "turns": [
+    {
+      "turn": 0,
+      "request_sha256": "1f97b822c2b35ad1cdee075c3c587a1ac0d722f199056b1c2ad9e3502a89bb6f",
+      "stream_sha256": "374925611cf05133cc98dea1dcb1dae0d089b14f6aea94c9fd23880556e60a2a",
+      "rendered_input_tokens": 524,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 17.615558699995745,
+      "first_event_seconds": 6.030368099978659,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 141,
+        "prompt_tokens": 524,
+        "total_tokens": 665,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 524,
+        "prompt_ms": 5985.547,
+        "prompt_per_token_ms": 11.42279961832061,
+        "prompt_per_second": 87.54421275114873,
+        "predicted_n": 141,
+        "predicted_ms": 11584.223,
+        "predicted_per_token_ms": 82.74445,
+        "predicted_per_second": 12.085402706767645
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 572,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 1,
+      "request_sha256": "59a53dcb9533b79eab699bd7d1d8fa0690262362add9cac859bcbb2ba0a716f0",
+      "stream_sha256": "6874b6bdf34a96997f416b46b1c3feb25b1889e65afb7a5719ce69e33eec7766",
+      "rendered_input_tokens": 868,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 13.352907199994661,
+      "first_event_seconds": 2.421479399956297,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 147,
+        "prompt_tokens": 868,
+        "total_tokens": 1015,
+        "prompt_tokens_details": {
+          "cached_tokens": 664
+        }
+      },
+      "timings": {
+        "cache_n": 664,
+        "prompt_n": 204,
+        "prompt_ms": 2368.188,
+        "prompt_per_token_ms": 11.608764705882354,
+        "prompt_per_second": 86.14180968740656,
+        "predicted_n": 147,
+        "predicted_ms": 10930.683,
+        "predicted_per_token_ms": 74.86769178082193,
+        "predicted_per_second": 13.356896362285868
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 501,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 2,
+      "request_sha256": "412b753ee5af23c646a480c1480f30c414d74ce149f44202ae120ee8e290a281",
+      "stream_sha256": "44633fcb78a89872389fbdfc7bf8e42b4d53d0b091909f00f83806b540b1b88f",
+      "rendered_input_tokens": 1153,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 11.53135070001008,
+      "first_event_seconds": 1.741310200013686,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 96,
+        "prompt_tokens": 1153,
+        "total_tokens": 1249,
+        "prompt_tokens_details": {
+          "cached_tokens": 1014
+        }
+      },
+      "timings": {
+        "cache_n": 1014,
+        "prompt_n": 139,
+        "prompt_ms": 1693.015,
+        "prompt_per_token_ms": 12.179964028776979,
+        "prompt_per_second": 82.10204871191335,
+        "predicted_n": 96,
+        "predicted_ms": 9789.115,
+        "predicted_per_token_ms": 103.04331578947368,
+        "predicted_per_second": 9.704656651801518
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 301,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 3,
+      "request_sha256": "a6d8a1f6a11dfcd62970ad9217c3123787fadff5b516a71a91346421c190e58e",
+      "stream_sha256": "940b1ebcf4ce2510f497ccb72339c6e91dd7f658d54b77a27f47791e81d804a3",
+      "rendered_input_tokens": 1399,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 48.58861099998467,
+      "first_event_seconds": 2.5623133000335656,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 182,
+        "prompt_tokens": 1399,
+        "total_tokens": 1581,
+        "prompt_tokens_details": {
+          "cached_tokens": 1248
+        }
+      },
+      "timings": {
+        "cache_n": 1248,
+        "prompt_n": 151,
+        "prompt_ms": 2501.549,
+        "prompt_per_token_ms": 16.56654966887417,
+        "prompt_per_second": 60.362599333453,
+        "predicted_n": 182,
+        "predicted_ms": 46023.622,
+        "predicted_per_token_ms": 254.27415469613263,
+        "predicted_per_second": 3.932763049374949
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 677,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 4,
+      "request_sha256": "ba2231952d003e7b33f3afbedb11ca9e596ff6df86aa3c5e8f7f35c65c627b50",
+      "stream_sha256": "4af789f1dc028adf384eca5dee0a63d435cb5d6f1a7371896546fc1f2b4e26c0",
+      "rendered_input_tokens": 1716,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 9.50544280000031,
+      "first_event_seconds": 3.9428977000061423,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 32,
+        "prompt_tokens": 1716,
+        "total_tokens": 1748,
+        "prompt_tokens_details": {
+          "cached_tokens": 1580
+        }
+      },
+      "timings": {
+        "cache_n": 1580,
+        "prompt_n": 136,
+        "prompt_ms": 3879.505,
+        "prompt_per_token_ms": 28.52577205882353,
+        "prompt_per_second": 35.05601874465943,
+        "predicted_n": 32,
+        "predicted_ms": 5561.606,
+        "predicted_per_token_ms": 179.40664516129033,
+        "predicted_per_second": 5.573929544811337
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 30,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 5,
+      "request_sha256": "d2af909b225ec18727793f839abd14df44cd331fb80d4d2ef97fc660f1cabd60",
+      "stream_sha256": "f70805d3b8cee2b5e373fcdd32056b6dcf4dff62e32be2d6aceb1086f78392ae",
+      "rendered_input_tokens": 1883,
+      "finish_reason": "tool_calls",
+      "wire_seconds": 6.759275900025386,
+      "first_event_seconds": 2.463740599981975,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 1883,
+        "total_tokens": 1927,
+        "prompt_tokens_details": {
+          "cached_tokens": 1747
+        }
+      },
+      "timings": {
+        "cache_n": 1747,
+        "prompt_n": 136,
+        "prompt_ms": 2409.758,
+        "prompt_per_token_ms": 17.71880882352941,
+        "prompt_per_second": 56.43720240787664,
+        "predicted_n": 44,
+        "predicted_ms": 4294.514,
+        "predicted_per_token_ms": 99.87241860465116,
+        "predicted_per_second": 10.01277443734029
+      },
+      "structured_tool_calls": 1,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 83,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "turn": 6,
+      "request_sha256": "b458a0596222b16fb1847b69d4ee633c30f0895da699c6a19aba7e9e757df19a",
+      "stream_sha256": "4f860b8c3509fca60c7b8e1f39f7a82d56b33d11e97c424b785fcbd303a8674e",
+      "rendered_input_tokens": 2117,
+      "finish_reason": "length",
+      "wire_seconds": 99.50200259999838,
+      "first_event_seconds": 3.6311709999572486,
+      "first_visible_answer_seconds": null,
+      "usage": {
+        "completion_tokens": 1024,
+        "prompt_tokens": 2117,
+        "total_tokens": 3141,
+        "prompt_tokens_details": {
+          "cached_tokens": 1926
+        }
+      },
+      "timings": {
+        "cache_n": 1926,
+        "prompt_n": 191,
+        "prompt_ms": 3575.724,
+        "prompt_per_token_ms": 18.721068062827225,
+        "prompt_per_second": 53.4157558021816,
+        "predicted_n": 1024,
+        "predicted_ms": 95869.76,
+        "predicted_per_token_ms": 93.714330400782,
+        "predicted_per_second": 10.670726619113266
+      },
+      "structured_tool_calls": 0,
+      "visible_output_characters": 0,
+      "reasoning_output_characters": 3364,
+      "visible_output_bytes": 0,
+      "visible_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "model_tool_names": [
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file",
+    "read_file"
+  ],
+  "verified_source_paths": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "grade": {
+    "status": "unscored-incomplete",
+    "collection_status": "incomplete-length"
+  },
+  "owned_job_receipt_sha256": "ba89d76802ce22555b07fcc3f772fe38cbd0a82c1303228eb01caf6bf4dcd595",
+  "native_event_inventory_unchanged": true,
+  "weighted_queue_resumed": true,
+  "weighted_queue_restoration_sha256": "128419907acc01fb97489c145e21c639a5250c2d04a2559b7b51f94f06b0f484",
+  "initial_ram_gib": 5.341175079345703,
+  "initial_commit_gib": 5.913581848144531,
+  "peak_resident_gib": 1.5,
+  "peak_private_gib": 0.253570556640625,
+  "min_ram_gib": 3.5541305541992188,
+  "min_commit_gib": 4.732967376708984,
+  "native_memory_lines": [
+    "llama_kv_cache:        CPU KV buffer size =    96.00 MiB",
+    "llama_kv_cache:        CPU KV buffer size =     5.00 MiB"
+  ],
+  "historical_q4_control": {
+    "sha256": "159f1aa56fb44bf0733c3f7b0fb24cdc12c8ae3cec57165ba2705e50ef34ed0c",
+    "case": {
+      "status": "incomplete-length",
+      "scored": false,
+      "turn_count": 7,
+      "wall_seconds": 131.57800000000134,
+      "worker_exit": 2
+    },
+    "grade": {
+      "status": "unscored-incomplete",
+      "collection_status": "incomplete-length"
+    },
+    "opening_matches_q4": true
+  }
+}

@@ -1,5 +1,11 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify Q6's exact six-file delivery and final cap.**
+LFM3 Q6 received six real fixture read results across seven native requests.
+It produced no visible final before the 1,024-token cap. The weighted queue
+resumed. The next source test isolates final-turn effort from output length.
+[Native result](../../../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
 **16 December. Test whether splitting source history saves work after an edit.**
 The new message start enabled 1,951 cached tokens on the changed turn and
 preserved its byte-identical updated answer. Exact citation accuracy stayed at

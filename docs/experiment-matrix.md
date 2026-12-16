@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Adopt LFM3 Q6_K's native six-file test.**
+One workflow with seven native responses adds one configuration and one seal.
+The ledger has **2,565 sealed attempts and 2,019 configurations**. All six
+required reads reached the model. The final hit the output cap without text.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-q6-bounded-real-files-v1/index.md)
+· [Run report](../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
 **16 December. Adopt four split-history Qwen3.5 Q4 cases.**
 The ledger has **2,564 sealed attempts and 2,018 configurations**, preserving
 all 2,560 earlier seals. The middle edit restored 1,951 input tokens and

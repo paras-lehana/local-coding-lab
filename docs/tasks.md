@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**16 December. Run the bounded LFM3 Q6_K six-file comparison.**
+The CPU workflow delivered 6/6 sources and used all 1,024 final output tokens
+before any visible answer. The weighted observer resumed after the owned
+process exited. [Data and comparison](../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
+
 **16 December. Restore an edited source prefix at an earlier message boundary.**
 The split reused 1,951 tokens and kept the exact updated answer. This reduced
 edited-turn time from 34.00 to 22.81 s with citations still at 0/6. Longer

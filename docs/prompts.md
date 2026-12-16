@@ -11677,3 +11677,13 @@ checkpoint meets this fixture's citation requirements.
 - The 8,212- and 12,260-token split inputs are calibrated offline. Preserve
   the weighted queue order and normal editor grounding as separate work.
   [Native layout comparison](../reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+
+## 16 December 2026 — Run LFM3 Q6 on the six-file fixture
+
+- Keep the eager three-tool opening and original source grader. Serve the
+  verified Q6 weights in one 8K CPU slot with F16 K/V and 1,024 output tokens
+  per turn. Record read responses that reach a later native turn.
+- Use the measured 1.5 GiB bounded profile without changing the weighted
+  profile. Verify process exit, event history and queue resumption. Q6
+  delivered six files and returned no final when it hit the cap.
+  [Run evidence](../reports/2026-12-16-lfm3-q6-bounded-real-files.md)
