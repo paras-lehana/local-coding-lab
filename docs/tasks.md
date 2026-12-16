@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete all three bounded Qwen3.5 inventory quants.**
+The 15 calls finished across Q4, Q6 and Q8. Q4 leads at 6/10 frozen
+and 8/18 carried behavior. Q8 reached 4/10 and 1/18 under the original
+evaluator and 2/18 after the separate type-name diagnostic. LFM3 Q4
+is the next compact comparator.
+[Three-way comparison and exact grades](../reports/2026-12-16-qwen35-q8-bounded-inventory-native.md)
+
 **16 December. Complete Qwen3.5 Q6 against the same Q4 inventory cases.**
 Five more replies closed cleanly under the same 1.25 GiB Job cap.
 Q6 peaked at 4/10 frozen and 3/18 carried behavior, behind Q4 at

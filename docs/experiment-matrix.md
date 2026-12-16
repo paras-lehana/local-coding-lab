@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**16 December. Finish the three-way bounded inventory comparison.**
+The ledger has **2,525 sealed attempts and 1,980 configurations**.
+The five Q8 requests add four settings and preserve the preceding
+2,520 seals. Three replies were screened before original behavior
+grading. The separate exact-source work adds zero native requests.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q8-bounded-inventory-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q8-bounded-inventory-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen35-q8-bounded-inventory-adoption.json)
+· [Comparison](../reports/2026-12-16-qwen35-q8-bounded-inventory-native.md)
+
 **16 December. Add the Qwen3.5 Q6 inventory run.**
 The ledger reaches **2,520 sealed attempts across 1,976 configurations**
 and retains all 2,515 preceding seals. Five new requests use four

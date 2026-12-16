@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Close Qwen3.5 Q8 and advance to LFM3.**
+[Matched quants, limits and next checkpoint](#16-december-2026--qwen35-q8-and-three-way-inventory-comparison)
+
 **16 December. Complete the bounded Q6 precision arm.**
 [Matched results and Q8 handoff](#16-december-2026--qwen35-q6-bounded-inventory)
 
@@ -11193,3 +11196,44 @@ isolated screening diagnostics separate from original scores.
 
 Higher precision helped neither the frozen best score nor the carried
 holdout best on this one model/task comparison. Q4 remains ahead here.
+
+## 16 December 2026 — Qwen3.5 Q8 and three-way inventory comparison
+
+### A. Executive summary
+
+Q4 led Q6 and Q8 on the frozen inventory task and the carried-state
+holdout. All fifteen native replies delivered visible text.
+
+### B. Technical summary
+
+Q8 matched the earlier 167-token vector, sampler, 2K slot, CPU cache
+and Job limits. The isolated guest measured screened source separately.
+[Comparative model report](../reports/2026-12-16-qwen35-q8-bounded-inventory-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Finish quantization arms | Native Q4, Q6 and Q8 seed comparisons completed. |
+| Measure precision independently | Prompt tokens and runtime parameters matched, with exact seed repeats. |
+| Advance to the next model | The bounded LFM3 Q4 comparison is registered. |
+
+### D. Additional finding
+
+Higher precision increased measured resident memory from 0.638 GiB
+to 0.898 GiB. Q8 greedy still updated a temporary aggregate.
+
+### E. Pending
+
+LFM3 Q4 native grading, the weighted Qwen4 and LFM3 Q6 arms, editor
+continuity, long context, and the rest of the full checklists.
+
+### F. Next decision
+
+Use the same frozen task on LFM3. Treat its tokenizer, cache format
+and batch geometry as part of a model and runtime recipe comparison.
+
+### G. Manager copy block
+
+The bounded profile works with desktop apps open. The three quants
+demonstrated repeatable output and substantial behavior failures.

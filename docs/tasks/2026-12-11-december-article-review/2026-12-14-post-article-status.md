@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Close Qwen3.5's three-quant inventory comparison.**
+Coverage is **58 response-observed checkpoints, 2,525 sealed attempts
+and 1,980 configurations**. Q4 had the best observed behavior on this fixture, though every reply failed the raw-source
+contract. The bounded LFM3 Q4 comparator follows.
+[Measured comparison and reports by quant](../../../reports/2026-12-16-qwen35-q8-bounded-inventory-native.md)
+
 **16 December. Compare Qwen3.5 Q4 and Q6 with exact input matched.**
 Q4 passed up to 8/18 carried-stock stages versus 3/18 for Q6.
 The higher precision did not correct transaction behavior on this
