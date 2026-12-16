@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 00:29 IST. Start the matched batch-16 context ladder.**
+The dispatch samples reached 11.403 GiB available commit. The Qwen4 and
+Inkling cases retained their 12 GiB entry floor. The Qwen3.5 CPU fallback
+verified all 30,724 cold input token IDs and began prefill. The batch-16
+and batch-32 cold requests now share the 1,200-second allowance. Exact
+repeat, middle edit and omission follow in the same slot when the
+preceding request completes.
+[Ladder and priority decision](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md)
+
 **17 December 00:26 IST. Close and seal the Bonsai coding stream.**
 One-proposal CPU decoding accepted 250/261 proposals and stopped at 512
 output tokens, inside the `put` method. The owned Job closed and the

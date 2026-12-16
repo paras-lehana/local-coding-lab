@@ -1759,6 +1759,13 @@ It keeps the 1,200-second case limit and places the
 cold, exact repeat and changed source in the same 32K slot.
 [Bonsai closeout](../../../reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru.md)
 
+**17 December 00:29 IST.** The batch-16 fallback was admitted and the
+owned CPU server matched the cold template and all 30,724 token IDs.
+The three dispatch samples reached 11.403 GiB available commit. The
+Qwen4 and Inkling priority profiles stayed pending. Compare the
+batch-16 cold terminal with the published batch-32 result before
+scoring the warm and changed-source cases on their own answers.
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
