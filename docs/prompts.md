@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:37 IST | Verify first visible output and queue the next model after grading | [Observed response](../reports/2026-12-17-inkling32-first-visible-text-observation.json) · [Handoff registration](../reports/2026-12-17-after-inkling-linked-controls-registration.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Both 128-reasoning, 384-output Inkling requests returned identical reasoning and no visible answer. The 32-reasoning control ended naturally and returned visible text. Its fact and citation grades are pending.
+- The patched Strata build borrowed 2.03 GiB of trunk data and reached the expert-pool CUDA allocation. That allocation failed before generation.
+- A verified handoff waits for the 768-output control, then tries Qwen4's changed-rule workflow or the extended Bonsai decoding control as resources allow.
+```
+
 | 2026-12-17 03:27 IST | Continue the plan and verify the schema control and patched Strata load | [Linked-file comparison](../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) · [CUDA startup](../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md) |
 
 #### G. Manager Copy Block

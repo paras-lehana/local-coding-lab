@@ -1,0 +1,48 @@
+{
+  "schema": "local-coding-lab/inkling32-first-visible-text-observation-v1",
+  "scope": "individual response observed; two-arm owned Job still live",
+  "lower_block_cap": {
+    "only_payload_change_from_typed_baseline": {
+      "reasoning_budget_tokens": 32
+    },
+    "request_sha256": "59fb5c2e58e72c0494ab47485ffeef41f9ade811709f6400079a47f1243d4ed1",
+    "response_sha256": "2b9559b9637676d023f6091816489c27cfc6a49e671eccfb36b9b4d8059e9df3",
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 375,
+      "prompt_tokens": 1796,
+      "total_tokens": 2171,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "wire": {
+      "wall_seconds": 491.530999999959,
+      "finish_reason": "stop",
+      "first_event_seconds": 274.81299999996554,
+      "first_content_seconds": 294.655999999959,
+      "error": null
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 1796,
+      "prompt_ms": 274742.147,
+      "prompt_per_token_ms": 152.974469376392,
+      "prompt_per_second": 6.537038527255885,
+      "predicted_n": 375,
+      "predicted_ms": 216723.956,
+      "predicted_per_token_ms": 579.4758181818182,
+      "predicted_per_second": 1.7256975504821441
+    },
+    "visible_characters": 751,
+    "reasoning_characters": 116,
+    "grade": null
+  },
+  "larger_output_cap": {
+    "request_sha256": "adb9d6ca491272a99287391d8ce8999c32f04696af8daf5d4a73dea877c43081",
+    "only_payload_change_from_typed_baseline": {
+      "max_tokens": 768
+    },
+    "status": "dispatched"
+  }
+}

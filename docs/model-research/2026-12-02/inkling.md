@@ -10,6 +10,9 @@ of trunk data before a resident expert allocation failed. Both routes
 still owe a complete linked-file grade.
 [Matched instruction results](../../../reports/2026-12-17-inkling32-cpu3k-six-supplied-instructions.md) ·
 [Patched CUDA receipt](../../../reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.md)
+The 32-token control ended naturally with 751 visible characters in
+491.53 s. Correctness remains open until the isolated grade.
+[Single-response observation](../../../reports/2026-12-17-inkling32-first-visible-text-observation.json)
 
 **17 December CPU coding.** Compact32 at 2K and cap128 scored 34/34
 on the frozen TTL/LRU fixture in 364.17 seconds. The earlier portable

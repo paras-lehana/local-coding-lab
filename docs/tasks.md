@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**17 December 03:37 IST. Record Inkling's first visible linked-file answer and queue the next model.**
+The 32-token per-block reasoning control returned 751 visible characters
+and ended naturally after 375 generated tokens. First visible text took
+294.66 s, and the request finished in 491.53 s. The 128-reasoning,
+768-output control is generating on the same input. The observer waits
+for the verified Job close and grades both controls, then prioritizes the
+Qwen4 changed-rule workflow. If Qwen4 misses admission, it can run the
+matched extended Bonsai plain-decoding control with the apps open.
+[Response observation](../reports/2026-12-17-inkling32-first-visible-text-observation.json) ·
+[Next-model registration](../reports/2026-12-17-after-inkling-linked-controls-registration.md)
+
 **17 December 03:27 IST. Close the Inkling linked-file pair and the patched Strata startup.**
 Both 3K requests processed the same 1,796 tokens from six instruction
 files. They used 384 generated tokens each and produced identical
