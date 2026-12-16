@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Measure mixed cache precision on the 32K slot.**
+The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
+204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive
+tag on cold and repeat and recovered all seven facts after the source
+edit. The ledger has **2,588 sealed attempts and 2,042 configurations**
+across 58 response-observed checkpoints.
+[Native sequence and grading](../reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv.md)
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4129-slot32k-mixed-kv-v1/index.md)
+
 **16 December. Adopt four cases with 18,421 occupied tokens in a 32K slot.**
 The ledger has **2,584 sealed attempts and 2,038 configurations**. The model
 restored 18,417 tokens on repeat and 9,097 after a source edit. All three

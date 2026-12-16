@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Measure mixed cache precision on the 32K slot.**
+The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
+204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive
+tag on cold and repeat and recovered all seven facts after the source
+edit. The ledger has **2,588 sealed attempts and 2,042 configurations**
+across 58 response-observed checkpoints.
+[Native sequence and grading](../../../reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv.md)
+Next compare Q4 keys and Q4 values using the same four frozen inputs.
+
 **16 December. Verify Strata's exact Windows package and disk gate.**
 The signed feed and pinned Control route select the Qwen4 SM86 shape
 package and its `strata.exe`. The fresh Compact v2 and v3 setups need

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Measure mixed cache precision on the 32K slot.**
+The 32K CPU slot used 156 MiB K/V with Q8 keys and Q4 values versus
+204 MiB at Q8/Q8. Cache reuse matched. The mixed run missed the archive
+tag on cold and repeat and recovered all seven facts after the source
+edit. The ledger has **2,588 sealed attempts and 2,042 configurations**
+across 58 response-observed checkpoints.
+[Native sequence and grading](../reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv.md)
+
 **16 December. Verify the Strata 0.2.32 Qwen4 route and storage.**
 The feed signature and eight route cases passed. The Windows CUDA 13
 Qwen4 geometry package supports this Ampere card and invokes

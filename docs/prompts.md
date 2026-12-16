@@ -11778,3 +11778,10 @@ checkpoint meets this fixture's citation requirements.
   route before fetching weights. Check the maintained local model paths
   for reusable artifacts and size fresh staging with conversion outputs.
   [Windows route and storage results](../reports/2026-12-16-strata-232-windows-route-and-storage.md)
+
+## 16 December 2026 ? Compare Q8 and Q4 value caches
+
+- Fix the four request bodies and the 32K CPU slot. Change the V cache
+  alone, report allocated memory, reuse after an edit, and exact facts
+  and citations. Use Q4 keys and values as the next matched diagnostic.
+  [Native evidence](../reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv.md)
