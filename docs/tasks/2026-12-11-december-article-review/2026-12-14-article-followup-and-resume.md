@@ -1420,6 +1420,13 @@ working set. No observer was stopped.
 
 ## Resume in order
 
+The three Qwen3.5 0.8B quants completed the new implementation request on
+the four exact sources. All three returned the original buggy function.
+Their full grades are sealed. Next compare LFM3 at the same task, then use a
+matched prompt that distinguishes the buggy input file from the required
+replacement. Keep the original conditions in the matrix.
+[Matched implementation evidence](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+
 The held-out sync planner API comparison now has one optional wall budget
 for both phases. Keep each phase at 1,200 seconds and set the shared budget
 from the remaining approved Job time, allowing for cleanup. Run the 16K

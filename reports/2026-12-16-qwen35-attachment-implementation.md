@@ -1,0 +1,40 @@
+# Qwen3.5 0.8B coding from four exact attachments
+
+**Q4, Q6 and Q8 all returned the original buggy function and passed 0/6
+behavior groups.** The earlier read-only review favored Q6 at 2/6, compared
+with Q4 at 0/6 and Q8 at 1/6. This run changed the question to request the
+complete fixed source file. The four attachments retained their exact bytes.
+All three replies preserved the signature and contained Python fences. Their
+syntax trees matched the buggy source. Q6 and Q8 returned identical text.
+
+| Weight quant | Input | Output | First visible | Complete | Behavior |
+|---|---:|---:|---:|---:|---:|
+| Q4_K_M | 501 tokens | 87 tokens | 2.78 s | 5.64 s | 0/6 |
+| Q6_K | 501 tokens | 87 tokens | 3.95 s | 7.61 s | 0/6 |
+| Q8_0 | 501 tokens | 87 tokens | 3.58 s | 8.64 s | 0/6 |
+
+The isolated test independently failed nested defaults and unknown keys,
+falsy replacements, dictionary/scalar changes, mutable isolation, repeated
+calls and invalid roots. The authored reference passed all six groups.
+The unchanged original failed all six. Each candidate was evaluated without
+modifying the code inside its fence. All three failed the requested
+source-only format.
+
+The first Q4 attempt stopped at 4.137 GiB available RAM against the 4.25 GiB
+load floor and sent zero requests. The retry waited for 4.4 GiB at the
+observer's claim, then loaded at 4.375 GiB available RAM and 6.122 GiB
+available commit using the same load floors. The CPU server ran one 2K
+slot with q8_0 K/V, disabled thinking and a 1 GiB working-set ceiling.
+All three Jobs closed empty, the observed Windows event inventories matched,
+and the weighted observer resumed between runs. Native rendered prompt
+bytes and token IDs matched across all three deployments.
+
+Try LFM3 next on the same question and supplied files. This is a direct API
+implementation. The changed-rule editor conversation, its actual file reads
+and its second saved edit remain separate checks.
+
+[Q4 exact run and isolated grade](2026-12-16-qwen35-q4-attachment-implementation.json)
+· [Q6 exact run](2026-12-16-qwen35-q6-attachment-implementation.json)
+· [Q8 exact run](2026-12-16-qwen35-q8-attachment-implementation.json)
+· [Complete configuration matrix](2026-12-16-experiment-tables-qwen35-attachment-implementation-v1/index.md)
+· [Previous read-only comparison](2026-12-16-qwen35-four-attachment-precision.md)

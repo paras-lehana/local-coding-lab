@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 16:30 IST. Compare implementation from four files.**
+Qwen3.5 Q4, Q6 and Q8 all completed the same native request and
+returned the original buggy code. Each failed source-only format and
+all six isolated merge groups. The new canonical matrix preserves
+all earlier seals. LFM3 is next on the same question and attachments.
+[Model comparison](../reports/2026-12-16-qwen35-attachment-implementation.md)
+
 **16 December 16:14 IST. Verify a shared deadline for the sync planner.**
 A scripted loopback test preserved phase one's reply and stopped the
 stalled second worker within the shared budget. Both fixture suites
