@@ -32,11 +32,15 @@ bytes and token IDs matched across all three deployments.
 **Next model, LFM3 1.7B Q4.** The same question and source bytes rendered to
 499 tokens on LFM3. With a 128-token reasoning budget, visible text began
 after 14.70 s. The model restated several requirements inside an unfinished
-Python docstring and spent the full 1,024-token allowance in 79.66 s. It
-earned no behavior verdict. The registered 2,048-token retry keeps the same
-message, model, launch settings and reasoning budget. Its separate deadline
-allows time to use the larger generation allowance.
-[LFM3 exact output-limit result](2026-12-16-lfm3-q4-attachment-implementation.json)
+Python docstring and spent the full 1,024-token allowance in 79.66 s. The
+2,048-token retry retained the original visible prefix and streamed through
+148.27 s. The host RAM guard stopped it at 3.029 GiB available against its
+3.25 GiB running floor. Neither run earned a behavior verdict. A format cue
+that excludes deliberation and docstrings targets the observed failure more
+directly than increasing the allowance again.
+[LFM3 1,024-token result](2026-12-16-lfm3-q4-attachment-implementation.json)
+· [LFM3 2,048-token guarded stop](2026-12-16-lfm3-q4-attachment-implementation-output2048.json)
+· [Current configuration matrix](2026-12-16-experiment-tables-lfm3-q4-attachment-implementation-v1/index.md)
 
 These are direct API implementations. The changed-rule editor conversation,
 its actual file reads and its second saved edit remain separate checks.

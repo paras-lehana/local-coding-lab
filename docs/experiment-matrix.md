@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the LFM3 Q4 implementation budget comparison.**
+The 1,024-token run hit the output cap. The 2,048-token run preserved
+its complete visible prefix and stopped on available RAM. Both retain
+their own dispatch evidence without a behavior grade. The ledger has
+**2,655 attempts across 2,109 configurations**.
+[Matched Qwen and LFM3 report](../reports/2026-12-16-qwen35-attachment-implementation.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q4-attachment-implementation-v1/index.md)
+
 **16 December. Seal three four-source implementation results.** Qwen3.5
 Q4, Q6 and Q8 all returned the original buggy function and scored **0/6**
 in isolated behavior tests. The ledger has **2,653 attempts across

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 16:40 IST. Seal both LFM3 implementation attempts.**
+The 2,048-token condition matched the complete visible prefix of
+the 1,024-token run and stopped on the 3.25 GiB available-RAM guard.
+The last captured fragment arrived at 148.27 s. Both unfinished
+replies remain ungraded. The matrix now has 2,655 attempts and
+2,109 configurations, with all previous seals preserved.
+[LFM3 host stop](../reports/2026-12-16-lfm3-q4-attachment-implementation-output2048.json)
+
 **16 December 16:34 IST. Advance the four-source task to LFM3 Q4.**
 The native request reached its 1,024-token output cap after 79.66 s.
 Its visible code fence contains unfinished deliberation. The Job closed

@@ -1427,11 +1427,12 @@ matched prompt that distinguishes the buggy input file from the required
 replacement. Keep the original conditions in the matrix.
 [Matched implementation evidence](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
-LFM3 Q4 reached its 1,024-token cap on the matched source request.
-The next LFM3 attempt keeps the same input and 128-token reasoning budget
-with a 2,048-token generation allowance. Keep its native termination reason
-and run behavior grading only on a complete answer.
-[First LFM3 condition](../../../reports/2026-12-16-lfm3-q4-attachment-implementation.json)
+LFM3 Q4 reached its 1,024-token cap on the matched source request. Its
+2,048-token retry reproduced the first visible prefix and stopped on host
+RAM. Keep both outcomes ungraded. The next control changes only the wording
+to exclude commentary and docstrings, with the original file bodies and
+1,024-token allowance.
+[LFM3 native cutoff and RAM stop](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
 The held-out sync planner API comparison now has one optional wall budget
 for both phases. Keep each phase at 1,200 seconds and set the shared budget

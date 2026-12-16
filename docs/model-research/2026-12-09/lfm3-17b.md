@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Compare implementation output budgets on four exact files.**
+Stock Q4 at 128 reasoning tokens reached the 1,024-token cap inside an
+unfinished Python docstring. At 2,048 it reproduced the entire first
+visible prefix and stopped with 3.029 GiB available host RAM. Neither
+complete code nor a behavior grade is available. Keep the input and the
+short budget when testing a prompt that explicitly excludes docstrings.
+[Matched implementation compared with Qwen3.5](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+
 **16 December. Compare precision and working set on four files.**
 The stock Q6 at 1.25 GiB delivered 5/6 in 456.64 s. At 1.50 GiB it
 emitted an identical prefix and stopped on host RAM. Stock Q4
