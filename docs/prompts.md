@@ -11719,3 +11719,13 @@ checkpoint meets this fixture's citation requirements.
   K/V allocation and process residency as well as current occupied tokens.
   The measured 102 MiB allocation persisted at all three occupied lengths.
   [Verified three-rung results](../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)
+
+## 16 December 2026 — Validate the Tandem header fix and prepare fixed occupancy
+
+- Reproduce the three release include blocks with the same Windows compiler,
+  independently of the model queue. Verify exact extractor bytes and owned
+  process cleanup. MSVC failed on the old block and passed the successor tags.
+  [Build evidence](../reports/2026-12-16-tandem-v072-msvc-header.md)
+- Keep the verified 4,129-token inputs and alter only the slot to 32K. Queue
+  after the active LFM3 observer, preserve the weighted queue order, and compare
+  allocation, residency, cached tokens and exact response bytes when admitted.

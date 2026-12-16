@@ -410,6 +410,13 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December · local MSVC check.** A syntax-only test reproduced the
+  v0.7.0 missing-header error. The v0.7.1 and v0.7.2 release fragments passed.
+  Across the three tags, the expert-cache source and extracted policy
+  fragments were byte-identical. Keep the existing CPU fixture and qualify the
+  full v0.7.2 Windows server separately before the matched engine experiment.
+  [Local compiler results](reports/2026-12-16-tandem-v072-msvc-header.md)
+
 - **16 December · Strata 0.2.32.** The main 0.1.81 NVIDIA engine now handles
   the Qwen4 packs previously routed to the lite binary. The release adds four
   ISTA K-quant variants whose complete app downloads are 37.1–43.6 GB before

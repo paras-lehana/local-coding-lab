@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Reproduce and check Tandem's Windows header fix.**
+The old fragment failed with MSVC C1083. Both successor tags passed and kept
+the same expert-cache source as the existing fixture. The full CUDA build
+still awaits admission. The 32K CPU slot comparison is queued behind the
+LFM3 output-length trial. [Compiler evidence](../reports/2026-12-16-tandem-v072-msvc-header.md)
+
 **16 December. Complete the 12,260-token split-history rung.**
 Cold, repeat and middle-edit replies matched their corresponding 8,212-token
 answers. The longest cold run took 161.77 s in the separately declared

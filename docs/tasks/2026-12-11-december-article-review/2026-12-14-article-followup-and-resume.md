@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Verify the MSVC header change and queue the slot-size test.**
+The exact Tandem Windows include fragments from v0.7.1 and v0.7.2 passed
+syntax checks. v0.7.0 failed on `strings.h`. The next full CUDA build uses
+v0.7.2 as specified below. The queued 32K CPU context scope will use the
+same 4,129-token inputs as the 16K control after the existing LFM3 observer
+closes. [Tandem compiler check](../../../reports/2026-12-16-tandem-v072-msvc-header.md)
+
 **16 December. Complete the measured 12,260-token occupancy rung.**
 The active 16K slot kept 102 MiB K/V. The exact repeat restored 12,256
 tokens and the changed source restored 6,016. The longest responses preserve

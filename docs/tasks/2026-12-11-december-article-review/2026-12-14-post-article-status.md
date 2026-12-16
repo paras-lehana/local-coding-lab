@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Check the latest Tandem Windows build fix locally.**
+The v0.7.0 header reproduced C1083 and the v0.7.1 and v0.7.2 headers passed.
+Expert-cache source bytes match the earlier CPU fixture. A complete CUDA
+build and weighted runs remain pending. The measured model rankings stand.
+[Native MSVC results](../../../reports/2026-12-16-tandem-v072-msvc-header.md)
+
 **16 December. Verify cache reuse at 12,260 input tokens.**
 The saved Qwen3.5 split-history answers match the 8,212-token rung, with a
 102 MiB allocation at both sizes. Bigger occupied history substantially
