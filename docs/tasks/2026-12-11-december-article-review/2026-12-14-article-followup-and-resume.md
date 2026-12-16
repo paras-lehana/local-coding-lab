@@ -1697,10 +1697,16 @@ their own measured cases.
 The next Inkling retry completed both exact literals. Keep the 4K SQL
 request and its 128-token cap for the original 12 GiB commit window.
 Qwen4's first weighted dispatch reached the child argument parser and
-exited before preparing a model. The standalone recovery invokes the
-same stock and compact CPU profiles through their own CLI. The separate
-16K changed-rule case remains queued for a fresh dispatch.
-[Compact Inkling native report](../../../reports/2026-12-16-inkling32-cpu2k-native-literals.md)
+exited before preparing a model. Its standalone recovery completed all
+six greeting requests, including the compact scheduler arm. Resume the
+LFM3 Q6 six-file run with the E: Python environment and its original
+5,000-second outer Job envelope. The selected helper's error text names
+1,800 seconds, while its validator accepts 5,000 for this scope. Native
+request limits and RAM floors stay fixed. The corrected LFM3 server has
+started the original 524-token opening in its 8K slot. Seal its tool
+returns and final disposition, then re-admit the separate Qwen4 16K
+changed-rule case.
+[Compact Inkling native report](../../../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Qwen4 runtime comparison](../../../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md)
 
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.

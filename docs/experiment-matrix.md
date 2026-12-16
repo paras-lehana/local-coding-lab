@@ -1,12 +1,19 @@
 # Experiment coverage index
 
+**16 December. Seal the compact Inkling and Qwen4 runtime comparisons.**
+The ledger now has **2,725 snapshots across 2,162 configurations**.
+Inkling's 32K compact file passed both exact literals in a 2K slot. All
+six Qwen4 scheduler greetings returned exact READY. The two updates
+preserve all 2,717 earlier attempt seals.
+[Current tables](../reports/2026-12-16-experiment-tables-qwen4-compact-scheduler-native-comparison-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen4-compact-scheduler-native-comparison-v1/manifest.json) · [Qwen4 adoption](../reports/2026-12-16-qwen4-compact-scheduler-native-comparison-adoption.json) · [Inkling adoption](../reports/2026-12-16-inkling32-cpu2k-native-literals-adoption.json)
+
 **16 December. Seal the 30K deadline and the batch comparison.** The
 ledger has **2,717 snapshots across 2,154 configurations** and preserves
 all 2,715 prior seals. The 30,724-token request reached 28,880 processed
 tokens within 900 seconds. The matched 18,421-token cold run changed
 both batch settings from 16 to 32, finished about 42 seconds sooner
 and returned identical reply bytes.
-[Current tables](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen35-30k-and-batch32-adoption.json)
+[Previous tables](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/index.md) · [Manifest](../reports/2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/manifest.json) · [Adoption](../reports/2026-12-16-qwen35-30k-and-batch32-adoption.json)
 
 **16 December. Seal the two LFM3 Python-opening constraints.** The ledger
 has **2,715 snapshots across 2,152 configurations**. The direct grammar

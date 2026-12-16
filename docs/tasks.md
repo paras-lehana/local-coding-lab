@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**16 December 23:18 IST. Seal the six Qwen4 scheduler replies and continue LFM3.**
+All three CPU builds produced exact READY with thinking off and high.
+The compact scheduler's active marker was verified. The LFM3 Q6 runner
+required the existing E: Python environment and the original
+5,000-second outer Job envelope. The 1,500- and 1,800-second alternatives
+were refused before launch by the underlying helper. The corrected
+8K LFM3 run started the original 524-token opening with the original
+request limit and 12 GiB commit floor.
+[Qwen4 native comparison](../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) · [Current matrix](experiment-matrix.md)
+
 **16 December 23:06 IST. Verify the two Inkling replies and recover Qwen4 dispatch.**
 The 32K compact file passed both literals in the matched 2K CPU profile.
 The first Qwen4 weighted dispatch exited at its CLI before model

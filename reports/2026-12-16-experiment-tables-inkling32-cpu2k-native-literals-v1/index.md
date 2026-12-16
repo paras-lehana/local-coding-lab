@@ -1,0 +1,67 @@
+# Experiment coverage pages
+
+2,156 registered configurations.
+
+[Exact metadata and table hashes](manifest.json)
+
+| Page | Rows | Markdown | CSV |
+|---|---:|---|---|
+| 1 | 47 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0001.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0001.csv) |
+| 2 | 50 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0002.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0002.csv) |
+| 3 | 47 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0003.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0003.csv) |
+| 4 | 45 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0004.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0004.csv) |
+| 5 | 39 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0005.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0005.csv) |
+| 6 | 40 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0006.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0006.csv) |
+| 7 | 41 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0007.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0007.csv) |
+| 8 | 45 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0008.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0008.csv) |
+| 9 | 41 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0009.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0009.csv) |
+| 10 | 41 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0010.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0010.csv) |
+| 11 | 41 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0011.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0011.csv) |
+| 12 | 37 | [Table](../2026-12-16-experiment-tables-qwen3-q8-inventory-f16-kv-v1/page-0012.md) | [Download](../2026-12-16-experiment-tables-qwen3-q8-inventory-f16-kv-v1/page-0012.csv) |
+| 13 | 5 | [Table](../2026-12-16-experiment-tables-qwen3-q8-inventory-f16-kv-v1/page-0013.md) | [Download](../2026-12-16-experiment-tables-qwen3-q8-inventory-f16-kv-v1/page-0013.csv) |
+| 14 | 42 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0013.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0013.csv) |
+| 15 | 45 | [Table](../2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/page-0015.md) | [Download](../2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/page-0015.csv) |
+| 16 | 3 | [Table](../2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/page-0016.md) | [Download](../2026-12-16-experiment-tables-qwen3-q8-six-supplied-f16-v1/page-0016.csv) |
+| 17 | 46 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0015.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0015.csv) |
+| 18 | 52 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0016.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0016.csv) |
+| 19 | 50 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0017.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0017.csv) |
+| 20 | 50 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0018.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0018.csv) |
+| 21 | 52 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0019.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0019.csv) |
+| 22 | 46 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0020.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0020.csv) |
+| 23 | 45 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0021.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0021.csv) |
+| 24 | 51 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0022.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0022.csv) |
+| 25 | 51 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0023.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0023.csv) |
+| 26 | 47 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0024.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0024.csv) |
+| 27 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0025.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0025.csv) |
+| 28 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0026.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0026.csv) |
+| 29 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0027.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0027.csv) |
+| 30 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0028.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0028.csv) |
+| 31 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0029.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0029.csv) |
+| 32 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0030.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0030.csv) |
+| 33 | 42 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0031.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0031.csv) |
+| 34 | 42 | [Table](../2026-12-16-experiment-tables-bonsai-speculation-streams-v1/page-0033.md) | [Download](../2026-12-16-experiment-tables-bonsai-speculation-streams-v1/page-0033.csv) |
+| 35 | 3 | [Table](../2026-12-16-experiment-tables-bonsai-speculation-streams-v1/page-0034.md) | [Download](../2026-12-16-experiment-tables-bonsai-speculation-streams-v1/page-0034.csv) |
+| 36 | 1 | [Table](../2026-12-16-experiment-tables-bonsai-plain-stream-v1/page-0034.md) | [Download](../2026-12-16-experiment-tables-bonsai-plain-stream-v1/page-0034.csv) |
+| 37 | 44 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0033.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0033.csv) |
+| 38 | 43 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0034.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0034.csv) |
+| 39 | 43 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0035.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0035.csv) |
+| 40 | 43 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0036.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0036.csv) |
+| 41 | 41 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0037.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0037.csv) |
+| 42 | 42 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0038.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0038.csv) |
+| 43 | 40 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0039.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0039.csv) |
+| 44 | 43 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0040.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0040.csv) |
+| 45 | 42 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0041.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0041.csv) |
+| 46 | 40 | [Table](../2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/page-0046.md) | [Download](../2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/page-0046.csv) |
+| 47 | 2 | [Table](../2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/page-0047.md) | [Download](../2026-12-16-experiment-tables-lfm3-qad-python-opening-constraints-v1/page-0047.csv) |
+| 48 | 2 | [Table](../2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/page-0046.md) | [Download](../2026-12-16-experiment-tables-lfm3-qad-q8-cache-seeds-73-75-v1/page-0046.csv) |
+| 49 | 1 | [Table](../2026-12-16-experiment-tables-lfm3-qad-inventory-q8-kv-v1/page-0044.md) | [Download](../2026-12-16-experiment-tables-lfm3-qad-inventory-q8-kv-v1/page-0044.csv) |
+| 50 | 43 | [Table](page-0050.md) | [Download](page-0050.csv) |
+| 51 | 2 | [Table](page-0051.md) | [Download](page-0051.csv) |
+| 52 | 43 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0044.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0044.csv) |
+| 53 | 42 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0045.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0045.csv) |
+| 54 | 40 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0046.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0046.csv) |
+| 55 | 40 | [Table](../2026-12-16-experiment-tables-qwen35-q4-omission-prompt-and-schema-v1/page-0049.md) | [Download](../2026-12-16-experiment-tables-qwen35-q4-omission-prompt-and-schema-v1/page-0049.csv) |
+| 56 | 2 | [Table](../2026-12-16-experiment-tables-qwen35-q4-omission-prompt-and-schema-v1/page-0050.md) | [Download](../2026-12-16-experiment-tables-qwen35-q4-omission-prompt-and-schema-v1/page-0050.csv) |
+| 57 | 38 | [Table](../2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/page-0056.md) | [Download](../2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/page-0056.csv) |
+| 58 | 2 | [Table](../2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/page-0057.md) | [Download](../2026-12-16-experiment-tables-qwen35-30k-and-batch32-v1/page-0057.csv) |
+| 59 | 27 | [Table](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0049.md) | [Download](../2026-12-16-experiment-tables-ttl-constructors-v1/page-0049.csv) |

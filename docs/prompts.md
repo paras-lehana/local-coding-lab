@@ -1,5 +1,22 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 23:18 IST | Complete the Qwen4 scheduler comparison, seal the compact Inkling replies and resume LFM3 Q6 source grounding | [Qwen4 native runs](../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) · [Compact Inkling](../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Current matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+What's done
+- Qwen4 remains the leading choice for instruction-heavy coding. Its three CPU builds passed all six greeting checks.
+- The compact Inkling pack passed the language and file-path checks.
+- The longer context test kept its KV allocation stable. Cold prefill reached its deadline. The larger CPU batch made the matched 18K prompt about 42 seconds faster with the same answer.
+
+What's continuing
+- LFM3 Q6 real source grounding and Qwen4's changed-rule reread and second saved edit.
+- Inkling's code behavior and the longer-context replay with a new cold deadline.
+```
+
 | 2026-12-16 23:06 IST | Grade compact Inkling literals and recover the weighted Qwen4 dispatch under the original floors | [Inkling native results](../reports/2026-12-16-inkling32-cpu2k-native-literals.md) · [Current comparison](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 | 2026-12-16 22:59 IST | Finish the native 30K prefill and the batch comparison, then load verified compact Inkling for the matched literals | [Context and memory](../reports/2026-12-16-qwen35-q4-slot32k-occupied30724.md) · [Batch result](../reports/2026-12-16-qwen35-q4-18421-batch32.md) · [Current matrix](experiment-matrix.md) |
 | 2026-12-16 22:32 IST | Recheck Inkling admission, verify syntax under the two LFM3 constraints and start the 30,724-token context comparison | [Inkling capacity](../reports/2026-12-16-inkling32-native-launch-rechecks.json) · [LFM3 report](../reports/2026-12-16-lfm3-qad-python-opening-constraints.md) · [Continuation](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
