@@ -51,9 +51,27 @@ its actual file reads and its second saved edit remain separate checks.
 LFM3 Q6's first implementation window closed after 133 samples with zero
 requests. The retry kept the same input and native settings. Across 127
 samples, available RAM peaked at 3.570 GiB against the 5.0 GiB load floor.
-The retry also sent zero requests. Its implementation grade is pending.
+The retry also sent zero requests. Two later windows admitted the same
+native request at different working-set limits. Both used the same
+499-token serialized input, 4K CPU q8 KV, 128 reasoning tokens and
+1,024-token output cap.
+
+| Resident cap | Free RAM at load | First visible text | Last fragment | Visible characters | Free RAM at stop |
+|---|---:|---:|---:|---:|---:|
+| 1.25 GiB | 7.529 GiB | 82.08 s | 303.80 s | 1,656 | 3.099 GiB |
+| 1.50 GiB | 7.256 GiB | 31.30 s | 125.09 s | 3,542 | 3.073 GiB |
+
+The 1.50 GiB run emitted an exact match for the entire 1,656-character
+opening of the first reply by 70.47 s, about **4.31× sooner**. Both replies
+stopped below 3.25 GiB available RAM and remain without a complete coding
+grade. Both owned Jobs exited and the monitored event inventories matched
+their preflight snapshots. Host memory drifted during the runs. The shared
+prefix measures observed delivery time for this workload.
 [Q6 admission evidence](2026-12-16-lfm3-q6-implementation-admission-retry.json)
-· [Q6 closeout](2026-12-16-lfm3-q6-implementation-admission-closed.json)
+· [Early admission closeout](2026-12-16-lfm3-q6-implementation-admission-closed.json)
+· [1.25 GiB native result](2026-12-16-lfm3-q6-attachment-implementation.json)
+· [1.50 GiB native result](2026-12-16-lfm3-q6-attachment-implementation-ws15.json)
+· [Matched ledger](2026-12-16-lfm3-q6-attachment-implementation-residency-adoption.json)
 
 [Q4 exact run and isolated grade](2026-12-16-qwen35-q4-attachment-implementation.json)
 · [Q6 exact run](2026-12-16-qwen35-q6-attachment-implementation.json)

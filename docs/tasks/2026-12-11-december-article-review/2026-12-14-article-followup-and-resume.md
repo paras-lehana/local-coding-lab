@@ -1,5 +1,17 @@
 # December article follow-up and experiment cursor
 
+**16 December 17:32 IST. Preserve the weighted order and advance the compact queue.**
+The same four-file LFM3 Q6 coding request ran at 1.25 and 1.50 GiB.
+Both replies stopped on the 3.25 GiB host-RAM guard before a complete
+implementation. The larger resident cap produced the shared prefix
+4.31 times sooner. Qwen4 still has priority for stock startup, the native
+16K two-phase sync fixture and the real editor changed-rule save. The next
+compact candidate is Qwen3 0.6B Q8 at the verified 16K CPU slot on the same
+two-phase sync fixture. Its earlier occupied-context pass did not exercise
+that edit-and-reread workflow.
+[Matched coding report](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+· [Weighted observer renewal](../../../reports/2026-12-16-implementation-residency-renewal.json)
+
 **16 December 16:02 IST. Close the compact Qwen quant comparison.**
 Q4/Q6/Q8 gave 0/6, 2/6 and 1/6 on the same four-source packet.
 LFM3's stricter residency retry ended before load and the guarded Q8

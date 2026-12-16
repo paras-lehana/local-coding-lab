@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Measure LFM3 Q6 implementation at two resident limits.**
+The same 499-token render at 1.25 and 1.50 GiB produced matching partial
+code. Both stopped on available RAM and neither received a behavior grade.
+The ledger has **2,660 attempts across 2,114 configurations** and preserves
+all 2,658 earlier seals.
+[Canonical adoption](../reports/2026-12-16-lfm3-q6-attachment-implementation-residency-adoption.json)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q6-attachment-implementation-residency-v1/index.md)
+
 **16 December. Separate before-state wording from source order.** On
 Qwen3.5 Q4, the cue repeated the buggy function to the output cap. Moving
 the instruction root first still returned the original source and passed no

@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 17:32 IST. Close the paired LFM3 Q6 residency runs.**
+Both emitted partial code and stopped below 3.25 GiB available RAM. The
+1.50 GiB profile generated the same 1,656-character prefix in 70.47 s
+versus 303.80 s at 1.25 GiB. The two incomplete answers remain ungraded.
+The renewed observer retained Qwen4 first and the larger LFM3 profile second.
+[Matched coding report](../reports/2026-12-16-qwen35-attachment-implementation.md)
+
 **16 December 17:22 IST. Close the Qwen3.5 implementation controls.**
 The before-state cue returned eleven closed copies of the original function
 and reached the output cap. The root-first ordering returned the original

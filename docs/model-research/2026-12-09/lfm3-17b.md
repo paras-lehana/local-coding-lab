@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Measure stock Q6 implementation residency.** At 1.25 and
+1.50 GiB, the 4K CPU q8 slot received the same 499-token render, 128-token
+reasoning budget and 1,024-token output cap. The first visible text took
+82.08 s and 31.30 s. The 1.50 GiB run emitted the same 1,656-character
+opening in 70.47 s, 4.31 times sooner. Both crossed the 3.25 GiB host-RAM
+stop and their partial code remains ungraded. Available host memory varied
+between the runs.
+[Matched coding report](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+
 **16 December. Compare implementation output budgets on four exact files.**
 Stock Q4 at 128 reasoning tokens reached the 1,024-token cap inside an
 unfinished Python docstring. At 2,048 it reproduced the entire first
