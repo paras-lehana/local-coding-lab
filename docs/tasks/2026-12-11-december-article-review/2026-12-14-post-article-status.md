@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Measure exact-repeat gains and the edited-prefix limit.**
+Four checkpoints cut Qwen3.5's exact repeat from 32.70 s to 5.27 s.
+The later checkpoints did not cover the middle edit. The ledger now
+contains **2,556 attempts and 2,010 configurations**.
+[Native comparison](../../../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
+
 **16 December. Complete the Qwen3.5 4,125-token baseline.**
 Cold, repeat and middle edit produced 7/7 facts but 0/6 citations and
 zero cached tokens. The 57-token omission returned exact UNKNOWN.

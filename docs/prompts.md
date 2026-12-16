@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Test four CPU checkpoints on the unchanged Qwen3.5 history.**
+[Exact repeated and edited prompt outcomes](../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
+
 **16 December. Verify the four original Qwen3.5 4,125-token context requests.**
 [Original frozen corpus, exact native tokens and grades](../reports/2026-12-16-qwen35-q4-4125-context-bounded.md)
 

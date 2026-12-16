@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Finish Qwen3.5's matched checkpoint comparison.**
+The repeat restored 4,121/4,125 tokens and fell from 32.70 s to 5.27 s.
+The middle edit preceded both saved checkpoints and reread the prompt.
+The F16 K/V comparison follows while an earlier user-message boundary is
+prepared. [Native checkpoint comparison](../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
+
 **16 December. Complete Qwen3.5 Q4's 4,125-token occupied context baseline.**
 All four native cases finished. The three source-backed replies got
 7/7 facts, 0/6 citations and zero token reuse. The omitted source

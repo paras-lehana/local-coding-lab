@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt four matched Qwen3.5 Q4 checkpoint cases.**
+The ledger has **2,556 sealed attempts and 2,010 configurations**.
+All 2,552 prior seals remain. Exact repeat used 4,121 cached tokens.
+The edited and omitted prompts had zero reuse.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-cp4-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-4125-context-cp4-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen35-q4-4125-context-cp4-adoption.json)
+? [Comparison](../reports/2026-12-16-qwen35-q4-4125-context-cp4.md)
+
 **16 December. Adopt all four Qwen3.5 4,125-token context attempts.**
 The ledger now holds **2,552 sealed attempts and 2,006 configurations**.
 It preserves all 2,548 prior seals. The phase records zero prefix
