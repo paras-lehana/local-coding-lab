@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add the Qwen3.5 literal Unicode replay.**
+The ledger holds **2,541 sealed attempts and 1,995 configurations**.
+It preserves all 2,540 prior seals. The added comparison has identical
+decoded file contents, 3/9 facts and 1/8 grounded citations.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-unicode-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-unicode-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen35-q4-six-source-unicode-adoption.json)
+? [Comparison](../reports/2026-12-16-qwen35-q4-six-source-unicode-native.md)
+
 **16 December. Adopt the Qwen3.5 typed six-source comparison.**
 The ledger holds **2,540 sealed attempts and 1,994 settings**.
 All 2,539 prior seals remain. The new native reply recorded

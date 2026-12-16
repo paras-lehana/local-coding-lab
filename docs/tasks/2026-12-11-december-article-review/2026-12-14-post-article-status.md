@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Complete the Qwen3.5 source serialization pair.**
+The same files rendered in 2,675 tokens with literal Unicode and
+2,750 with escapes. Both arms scored 3/9 facts. The grounded citation
+score rose from 0/8 to 1/8, and the null absence check regressed.
+The matrix has **2,541 attempts and 1,995 configurations** across
+58 response-observed checkpoints. The QAD literal arm remains open.
+[Matched evidence](../../../reports/2026-12-16-qwen35-q4-six-source-unicode-native.md)
+
 **16 December. Measure a second checkpoint on the typed source history.**
 Qwen3.5 Q4 completed with 3/9 facts and 0/8 grounded citations.
 LFM3 QAD had 2/9 and 1/8. Both failed the audited answer contract.

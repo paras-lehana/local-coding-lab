@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Compare literal and escaped Unicode in the same six files.**
+The Qwen3.5 Q4 literal arm saved 75 rendered tokens and finished in
+34.78 s. It retained 3/9 facts, gained one grounded citation and failed
+the absent-source null check. The QAD literal arm remains deferred.
+[Matched comparison](../reports/2026-12-16-qwen35-q4-six-source-unicode-native.md)
+
 **16 December. Add Qwen3.5 to the matched native six-source replay.**
 Qwen3.5 Q4 answered in 38.54 s with 3/9 correct facts and 0/8
 grounded citations. QAD reached 2/9 and 1/8 under the same output

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Vary only six-source tool-result serialization.**
+[Identical decoded source values and measured answers](#16-december-2026--literal-unicode-in-tool-history)
+
 **16 December. Compare Qwen3.5 with QAD on already delivered files.**
 [Cross-model comparison and Unicode follow-up](#16-december-2026--qwen35-and-lfm3-six-source-replay)
 
@@ -11599,3 +11602,15 @@ decoded tool results with literal Unicode.
 
 A complete JSON answer can still fail file grounding. Neither compact
 checkpoint meets this fixture's citation requirements.
+
+## 16 December 2026 ? Literal Unicode in tool history
+
+- Follow the original six-source prompt, typed schema and disabled
+  tool choice with the same seed, budget and file bodies.
+- Serialize three archived tool results with literal Unicode. Verify
+  equality of the parsed values, preserving paths and every source byte.
+- Grade the raw final for instruction precedence, exact facts, sorted
+  inventory, grounded paths and a JSON null for an absent source.
+- Observe native reasoning and final separately. Compare rendered token
+  count, arrival of visible text and the complete answer.
+  [Native case and escaped control](../reports/2026-12-16-qwen35-q4-six-source-unicode-native.md)
