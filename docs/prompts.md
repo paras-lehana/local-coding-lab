@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 01:17 IST | Finish the lower-memory Inkling coding check and resume the priority queue | [Inkling 2K and 4K](../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md) · [Configuration matrix](experiment-matrix.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4 Q4 remains the best measured model for our instruction-heavy coding workflow. The expanded checklists remain open for all 58 trained checkpoints with local replies.
+- A 30,724-token exact repeat dropped from 16 minutes 32 seconds cold to 15 seconds warm. The middle edit refreshed the correct value and citation.
+- Compact Inkling used 64 MiB less attention memory at 2K and returned the same SQL, which failed all twenty interval-merge checks. The queue is rechecking Qwen4 and the larger Inkling reasoning budget.
+```
+
 | 2026-12-17 01:11 IST | Complete the compact Inkling coding trial and continue the instruction-heavy queue | [Paired SQL result](../reports/2026-12-17-inkling32-compact-frozen-sql.md) · [Configuration matrix](experiment-matrix.md) |
 
 #### G. Manager Copy Block

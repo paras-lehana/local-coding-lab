@@ -1,5 +1,10 @@
 # Evidence records for every model
 
+**17 December. Verify identical compact Inkling SQL in a 2K slot.**
+The source bytes are identical to the 4K response and independently
+graded 0/20. The 2K slot allocated 64 MiB less F16 attention cache.
+[Updated checklist](../catalog/candidate-roster-50.json) · [Lower-memory SQL](../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md)
+
 
 **17 December. Grade the compact Inkling SQL replay.**
 Both packs completed the exact 137-token prompt and passed 0/20

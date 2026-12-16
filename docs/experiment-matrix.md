@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the compact Inkling 2K fallback.**
+The ledger has **2,734 attempts across 2,171 configurations**.
+The same 137-token prompt produced byte-identical SQL and 0/20 with
+264 MiB F16 K/V. The 512-token reasoning arm sent zero requests.
+All 2,733 earlier seals were preserved.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-compact-2k-frozen-sql-cap128-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-inkling32-compact-2k-frozen-sql-cap128-v1/manifest.json) · [Adoption](../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128-adoption.json)
+
 
 **17 December. Seal the matched compact Inkling SQL trial.**
 The ledger has **2,733 attempts across 2,170 configurations**.

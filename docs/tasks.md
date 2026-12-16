@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 01:17 IST. Close the compact Inkling 2K fallback.**
+The larger reasoning arm reached 11.991 GiB of commit at its final
+entry check against the 12 GiB floor. It sent no request. The 2K case
+completed in 121.97 s, reproduced the exact SQL and graded 0/20.
+The next serial owner rechecks Qwen4 and the unchanged 512-token arm.
+[Inkling 2K result](../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md) · [Configuration matrix](experiment-matrix.md)
+
 **17 December 01:11 IST. Seal compact Inkling's frozen SQLite comparison.**
 The compact pack finished in 125.02 s with complete SQL and passed 0/20.
 The isolated evaluator reproduced the portable pack's 0/20 and passed

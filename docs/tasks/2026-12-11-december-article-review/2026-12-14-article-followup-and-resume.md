@@ -1786,6 +1786,15 @@ has its own 1,024-token output limit at 5.125 GiB RAM and 10 GiB
 commit. Treat the 2K case as a lower-resource test.
 [Paired compact SQL result](../../../reports/2026-12-17-inkling32-compact-frozen-sql.md)
 
+**17 December 01:17 IST.** The 512-token condition had 11.991 GiB
+available commit on the final admission sample and sent zero requests.
+Compact32 at 2K completed the same 137-token task in 121.97 s and
+reproduced the exact 4K source. It again graded 0/20 with 264 MiB F16
+K/V. The next registered observer rechecks Qwen4 16K first and then
+the exact deferred 512-token condition. It excludes the completed 2K
+case and checks the closed Job and event history before admission.
+[Lower-memory result](../../../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

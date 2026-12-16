@@ -6,6 +6,10 @@ request in 125.02 s. Its larger portable IQ2_XXS counterpart took
 Both scored 0/20. Compact32's row-number grouping splits overlapping
 intervals. The matched 512-token budget comparison follows.
 [Compact32 and portable SQL](../../../reports/2026-12-17-inkling32-compact-frozen-sql.md)
+The 2K slot reproduced the exact SQL and failed the same 20 checks.
+It took 121.97 s and allocated 264 MiB F16 K/V. The 512-token condition
+still needs a request after final admission deferred it.
+[Matched 2K evidence](../../../reports/2026-12-17-inkling32-compact-2k-frozen-sql-cap128.md)
 
 **16 December · verify the compact pack's native literals.** At the
 same 2K CPU settings, the 32K compact file returned exact English and
