@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 19:12 IST | Continue the model comparison by grading the archived Indic cache draft and verify the actual constructor bugs | [Frozen Sarvam 30B draft result](../reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json) ? [Held-out constructor check](../reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json) |
+
 | 2026-12-16 19:04 IST | Test a higher output cap, grade the original closed code separately and advance to the Q8 vision enum control | [Paired QAD results](../reports/2026-12-16-lfm3-qad-attachment-implementation.md) |
 
 | 2026-12-16 18:54 IST | Continue compact model tuning with the exact four-source implementation request and compare output headroom | [LFM3 QAD implementation](../reports/2026-12-16-lfm3-qad-attachment-implementation.md) ? [Bonsai resource samples](../reports/2026-12-16-bonsai-plain-after-qad-admission.json) |
@@ -12131,3 +12133,65 @@ remain in progress.
 · [Latest ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
 · [Compact vision](../reports/2026-12-16-qwen35-q6-4k-typed-severity.md)
 · [LFM3 attached file comparison](../reports/2026-12-16-lfm3-qad-continue-read-only-reasoning.md)
+
+## 2026-12-16 19:13 IST ? Article follow-up and verified coding comparisons
+
+#### A. Business Summary
+
+Qwen4 Q4 remains first for the instruction-heavy workflow. The common
+checklist still needs fresh editor saves and changed-rule reads. All
+11 submitted article entries have a summary and a recorded test decision.
+
+#### B. Technical Summary
+
+The full ledger contains 2,669 snapshots across 2,123 configurations.
+LFM3 QAD matched 13/18, 13/18 and 9/18 on the held-out inventory checks.
+The longer merge reply capped after 2,048 tokens. The exact closed block
+passed 6/6. Sarvam's closed TTL/LRU block passed 34/34 frozen checks and
+failed NaN and Boolean constructor checks. The archive checks use the
+same isolated runner. No rank changes followed from partial replies.
+
+#### C. User Pointer Status Table
+
+| Request | Disposition |
+|---|---|
+| Review each December article, test claims where useful | Eleven entries in the article index, each with its claim, limits and test disposition. |
+| Rank models and record every live setting | The dated ranking and the configuration pages list observed scores and remaining tests. |
+| Advance autonomously under available memory | Completed matched-seed and implementation attempts, and queued the Q8 severity comparison. |
+
+#### D. Additional Findings
+
+The strongest compact inventory seed did not repeat on Qwen3.5 Q4. A
+verified 16K Qwen3 Q8 opening requested two reads of the same source file.
+The strict collector executed neither. Two previous sampler rows now have
+linked corrections with no additional requests attributed to them.
+
+#### E. Pending & Deferred Items
+
+| Item | Condition |
+|---|---|
+| Qwen4 changed-rule editor task and second save | Existing weighted and serial windows. |
+| Flash-Next and Qwen4 head-to-head | Same held-out source and saved-edit fixture. |
+| Strata versus Tandem versus stock | Same model and concrete disk or build admission. |
+| Full model coverage | 58 checkpoints have native replies, and each expanded checklist has open checks. |
+
+#### F. Agent Suggestions
+
+Use Qwen4 Q4 with the measured high-effort profile for the continuing
+reference. Compare finished, tested edits and changed-source retrieval
+before choosing a different quant or engine for this workstation.
+
+#### G. Manager Copy Block
+
+```text
+Local coding model evaluation, 16 December
+
+What's done
+- Reviewed 11 articles and linked each claim to a workstation measurement or a specific test in the plan.
+- Qwen4 remains the strongest tested choice for reading project instructions, citing files and making a verified code change.
+- Two smaller models wrote code that passed the original tests inside longer replies that ran out of output. New edge cases also exposed two bugs in one of those drafts.
+
+Suggested next steps
+- Compare the leading models on the same changed-rule task and confirm that each saves a correct edit.
+- Measure time to tested code and memory use when comparing runtimes. Those measures reflect everyday coding better than generation speed alone.
+```

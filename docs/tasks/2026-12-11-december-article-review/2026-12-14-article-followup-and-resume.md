@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December 19:12 IST. Grade Sarvam's archived cache code while Q8 waits.**
+Sarvam 30B Indic's sole closed block passed all 34 frozen checks in WASI.
+The same block accepted a Boolean capacity and retained a NaN-expiry
+value through elapsed time. The capped whole reply still has no score.
+The Q8 screenshot pair remains the next matched native control.
+[Frozen and held-out results](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md)
+
 **16 December 19:04 IST. Finish the QAD output-control pair and advance to Q8 vision.**
 The broad QAD observer expired with zero requests because its 1,800-second
 Job no longer fit the weighted window. The 480-second Job preserved the

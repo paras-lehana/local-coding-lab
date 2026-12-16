@@ -1,5 +1,15 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**16 December ? verify the previously closed TTL/LRU draft in WASI.**
+The sole exact Python fence from the 3,072-token capped response passed
+**34/34** frozen checks. The authored control passed 34/34. The same
+candidate accepted NaN TTL and Boolean capacity, and the NaN cache value
+survived the virtual clock advance. The whole response still exceeded its
+cap and violated the source-only contract. No quality rank is assigned
+from the incomplete whole reply. Both runs used the original archived
+stream and no new inference. [Frozen cache result](../../../reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json)
+? [Held-out constructor behavior](../../../reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json)
+
 **12 December · first frozen coding and precise Hindi follow-up closed.** This admitted CPU-only scope ran a 4K f16 slot with **76 MiB KV** and a **2 GiB** working-set ceiling. The TTL/LRU request started visible output at **29.84 s**, closed its first Python fence at **641.47 s**, then used the full **3,072-token** allowance in **972.52 s**. The raw reply failed the source-only contract. The first complete block parses, and source inspection found it accepts Boolean capacity and NaN TTL. The length-limited workflow has no isolated behavior grade. Both Hindi cases translated the protected filename. The extra Unicode instruction increased the input from **35 to 60 tokens** and the time from **18.67 to 31.66 s**. The cued answer also echoed the instruction. A future copy test should change one framing element and preserve this failed baseline. [Exact three-case evidence](../../../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json)
 
 **12 December · exact retry deferred before loading.** The seven samples peaked at **6.204 GiB** available, **46.8 MiB** below the **6.25 GiB** launch floor. The retry sent zero requests. Keep the frozen TTL/LRU and exact Hindi path pair open. The serial queue moved to Bolt. [Capacity receipt and sample series](../../../reports/2026-12-12-sarvam30-readiness-retry-ram-deferred.json)

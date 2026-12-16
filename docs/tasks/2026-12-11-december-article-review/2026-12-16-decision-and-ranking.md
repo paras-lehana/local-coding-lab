@@ -53,6 +53,13 @@ passed 6/6 checks, while the whole reply included extra discussion. The
 engine's 128-token thinking cutoff did not constrain that discussion.
 [Paired QAD implementation evidence](../../../reports/2026-12-16-lfm3-qad-attachment-implementation.md)
 
+Sarvam 30B Indic's sole closed cache draft passed 34/34 frozen checks.
+Its held-out NaN TTL and Boolean capacity constructors still failed,
+and NaN retained the cached value after a large clock advance. Its
+separate Hindi trial translated the protected filename. This is evidence
+for strengthening the acceptance checks before using it for repository
+operations. [Sarvam model results](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md)
+
 ## What changes on the RTX 3080
 
 - **Choose cache precision after testing a changed source.** The CPU Qwen3.5 0.8B arena in the 32K slot stayed at its configured allocation while the prompt filled 18,421 positions. In the Q4-key/Q8-value run the same input took 317.68 s cold and 10.94 s when repeated. A middle edit reduced reuse to 9,097 tokens and took 219.25 s. Compare all four formats on the same files and verify that the changed rule drives the resulting patch. This compact fixture cannot select a Qwen4 cache format by itself. [Matched cache and prefix evidence](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)

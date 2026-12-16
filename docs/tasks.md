@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**16 December 19:12 IST. Grade the archived Sarvam 30B cache draft.**
+The original reply exhausted 3,072 output tokens. Its one unchanged
+closed Python block passed 34/34 frozen TTL/LRU checks, then failed the
+NaN TTL and Boolean capacity constructor controls. The NaN entry lasted
+through the virtual time advance. Both checks ran in WASI and consumed
+zero new native requests. The original whole-reply score stays empty.
+[Exact draft and frozen grade](../reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json)
+? [Held-out constructor check](../reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json)
+
 **16 December 19:04 IST. Verify the QAD draft and turn to Qwen3.5 Q8 vision.**
 The same QAD request with 2,048 output tokens repeated all 4,201 visible
 characters from the shorter run. It had time to close its Python block,
