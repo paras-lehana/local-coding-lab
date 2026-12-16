@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Replay the same fixed citation vocabulary on Qwen3.5.**
+[Matched prompt and observed answers](../reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.md)
+
 **16 December. Grade the paired override success and error.**
 [Matched error result](../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
 

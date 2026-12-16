@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**16 December. Run the same citation vocabulary on Qwen3.5 Q4.**
+All returned paths were permitted, but the answer applied defaults and
+stayed at 3/9 facts and 1/8 grounded citations. It finished in 35.65 s.
+[Matched result](../reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.md)
+
 **16 December. Compare a successful override with a failed read.**
 LFM3 QAD reached 7/8 citations with the override present. When it
 failed, only 1/7 unresolved values was null, and the model claimed

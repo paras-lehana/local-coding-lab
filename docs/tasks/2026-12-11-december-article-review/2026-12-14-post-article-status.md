@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Complete the cross-model citation vocabulary check.**
+Qwen3.5 Q4 stayed at 3/9 facts and 1/8 grounded citations on the six
+supplied sources. The ledger has **2,546 attempts and 2,000
+configurations** across 58 response-observed checkpoints.
+[Cross-model comparison](../../../reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.md)
+
 **16 December. Test an explicit override read error.**
 LFM3 QAD's successful arm got 7/8 citations. After a read error it
 claimed the file and treated six uncertain facts as known. The ledger

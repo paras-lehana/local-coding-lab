@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the matched Qwen3.5 path-vocabulary run.**
+The ledger has **2,546 sealed attempts and 2,000 configurations**.
+All 2,545 earlier seals remain. The added native reply still scored
+3/9 facts and 1/8 grounded citations with exact permitted paths.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-citation-enum-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-six-source-citation-enum-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-qwen35-q4-six-source-citation-enum-adoption.json)
+? [Comparison](../reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.md)
+
 **16 December. Adopt both LFM3 QAD override tool-result arms.**
 The ledger has **2,545 sealed attempts and 1,999 configurations**.
 All 2,543 earlier seals remain. Failed-read abstention is recorded
