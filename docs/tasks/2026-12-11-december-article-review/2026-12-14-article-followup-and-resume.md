@@ -27,6 +27,15 @@ with a fixed CPU share. Record code and citation grades beside timings with
 actual CPU/GPU ownership and cache hits. Keep Windows and Linux SSD read
 paths in distinct comparisons. [Article follow-up and source](../../../articles.md#engine-release-follow-up)
 
+**16 December. Update the engine build and draft sequence.**
+Build Tandem v0.7.2 for the next full Windows comparison with v0.6.0 as
+the linked control. For Strata 0.2.32 use engine 0.1.81 on one already
+verified Compact pack before considering the 37.1–43.6 GB ISTA variants.
+Record the actual executable and draft setting. Reuse the same target
+and source fixtures for drafting off, MTP and DFlash2. The current native
+scores retain their recorded engines and settings.
+[Release and artifact research](../../../articles.md#engine-release-follow-up)
+
 **16 December. Compare Qwen3.5 Q4 on the held six-file context.**
 Qwen3.5 scored 3/9 facts and 0/8 citations. QAD scored 2/9 and 1/8.
 Neither met the source contract. The Qwen3.5 Unicode-only arm can

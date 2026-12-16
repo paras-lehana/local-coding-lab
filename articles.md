@@ -410,6 +410,23 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
+- **16 December · Strata 0.2.32.** The main 0.1.81 NVIDIA engine now handles
+  the Qwen4 packs previously routed to the lite binary. The release adds four
+  ISTA K-quant variants whose complete app downloads are 37.1–43.6 GB before
+  a separate draft head. The maintainer tested some of these on a 12 GB
+  RTX 3060 at 128K. Our 10 GiB result remains pending. First qualify the main
+  engine with an existing Compact pack and drafting off. Then compare MTP
+  and DFlash2 explicitly on the same target. The repository's asset list
+  still includes standalone CUDA lite packages, so verify the selected
+  executable even when the app advertises the new route.
+  [Strata release](https://github.com/Niko1221/Strata/releases/tag/v0.2.32)
+- **16 December · Tandem Windows build.** Source tag v0.7.1 fixes a build
+  failure involving a Linux-only header in the MSVC path. v0.7.2 adds memory
+  reservation for long ROCm prompts and an allocation retry. Qualify v0.7.2
+  for the next full Windows build and keep the linked v0.6.0 as the existing
+  control. A locally compiled v0.7.0 policy fixture did not exercise the
+  failing portions of the full build.
+  [Pinned changelog](https://github.com/ewhacc/tandem.cpp/blob/8a4d3518991f087e087a18d7a988af05f3be41bc/CHANGELOG.md#v072-2026-12-15)
 - **16 December · repeatability on Tandem.** The maintainer documents that
   timing-dependent CPU/GPU expert placement can change greedy output because
   the two backends round differently. Include three clean repeats of the
@@ -423,6 +440,13 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
   Qwen4 follow-ups, record chat reuse and citation correctness as separate
   outcomes, including for the changed-rule turn.
   [Local message-boundary result](reports/2026-12-16-qwen35-q4-4129-context-split-q8.md)
+- **16 December · Qwen4 drafting artifacts.** Unsloth publishes DFlash2
+  drafters in Q4_K_M (240,357,440 bytes) and Q8_0 (431,124,544 bytes). These
+  are small files alongside the main weights and lookup table. Measure
+  accepted and attempted draft tokens, prompt overhead and exact source
+  results against the draft-off control with one occupied context. Add a
+  separate draft-precision comparison once that route is verified locally.
+  [Publisher files](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77/MTP)
 
 - **Tandem article.** The newer v0.6.1 reduces the number of expert-cache slots it keeps per group when the automatic prefill reservation falls short. An explicit keep setting fixes that floor. The code patch applied to a disposable copy of the exact local v0.6.0 source and reproduced the publisher file byte for byte. The compiled baseline is still v0.6.0. Compare upstream cache off/on and v0.6.0 first, then test the lending fix with matching 4K and near-16K occupied prompts. [Pinned source change](https://github.com/ewhacc/tandem.cpp/commit/6bf15136c20b06490b2b4073669fcb0521132b56)
 - **Strata article.** Strata 0.2.30 adds Compact and Balanced v3 and prefers a RAM-expert route when a supported NVIDIA card cannot hold the pack. The publisher's RTX 5070 comparison reports **2.0–2.2×** prompt throughput with the new pack and route, while very short-context decode fell to **0.82×**. Pin the pack, table, engine and active draft head. Compare routes on the same pack where possible. Compact v3 plus its Q4 lookup requires **24.94 GiB** just for those two artifacts. [Release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) · [Pinned publisher files](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata/tree/7075570aadec5c33168c9295521d032bc2b83c48)
