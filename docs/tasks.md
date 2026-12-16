@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 05:05 IST. Queue Bolt E4B audio after the editor.**
+The Bolt observer is live. It verified the three original audio
+request identities, their CPU command and unchanged Windows stopping
+history. It waits for Qwen4 to close or defer before checking the
+established 7 GiB RAM and 8 GiB commit floor. Bonsai matched the
+reference through 424 generated tokens at the current observation.
+[Bolt experiment card](model-research/2026-12-09/nemotron-bolt-e4b.md) ·
+[Bonsai run](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md)
+
 **17 December 04:59 IST. Align Bonsai residency counters by token.**
 The 3.5 GiB run matched the baseline through 256 generated tokens and
 arrived 134.30 seconds earlier. Two fixed decode spans used roughly 3%

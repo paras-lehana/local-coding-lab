@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:05 IST | Preserve the next model capability test behind the native editor queue | [Bolt audio plan and admission](model-research/2026-12-09/nemotron-bolt-e4b.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai is still generating and matched the earlier plain reply through 424 generated tokens.
+- Qwen4 remains next for the changed-rule editor test. Bolt E4B's three audio cases are queued behind it with the original CPU, memory and request limits.
+- The Bolt observer verified the request identities and Windows event history. Native audio still needs a qualified run.
+```
+
 | 2026-12-17 04:59 IST | Compare Windows RAM behavior on identical decode spans | [Matched Bonsai telemetry](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md#matched-decode-counters) |
 
 #### G. Manager Copy Block

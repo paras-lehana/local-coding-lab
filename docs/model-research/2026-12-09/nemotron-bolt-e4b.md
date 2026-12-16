@@ -1,5 +1,22 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Queue the three audio cases after Qwen4.** The new
+serial observer verified the exact CPU command, projector metadata,
+three frozen request hashes and previous Windows event history. It
+waits for the owned Qwen4 editor disposition before checking 7 GiB
+available RAM and 8 GiB available commit. The 4K slot, 2 GiB resident
+ceiling, 2 GiB Job commit limit and 600-second request deadline match
+the earlier admissions. No audio request has started.
+
+The new observer keeps the original voice sample, a replacement with
+different field values and an omission control. A completed answer
+needs both an exact JSON grade and audio decode evidence for the two
+voice cases. The omission case must show zero decoded audio and
+return the requested null fields. [Earlier request pins and admission](../../../reports/2026-12-16-bolt-e4b-audio-second-admission.json)
+
+Current serial plan SHA-256
+`84a86c09bb5aaf31dff970f5b24bec67fb215f6a9da2b7e01a23355fdf3db82f`.
+
 **16 December · record bounded audio admission.** The 4K control
 kept the 2 GiB resident and Job caps and the new 7 GiB available-RAM
 entry threshold. Peak available RAM was 6.838 GiB across 99 samples.
