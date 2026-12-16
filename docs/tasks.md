@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December 21:57 IST. Rotate the archived GPT-OSS weight for compact Inkling.**
+The renewed Bonsai observer had one eligible sample and no dispatch.
+The 32K Inkling transfer has the pinned header and still requires the
+complete checksum before native testing. Compare it in the previous 2K
+CPU slot first and retain Qwen4 and LFM3's weighted priority.
+[Exact scope and restore plan](../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 **16 December 21:30 IST. Seal the plain, blocked and two proposal depths.**
 Bonsai's four short streams reached the same cap and emitted identical
 visible bytes. The one-proposal arm accepted 15/15. Three accepted

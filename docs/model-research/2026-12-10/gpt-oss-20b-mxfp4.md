@@ -1,5 +1,11 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**16 December · rotate the recovered MXFP4 weight for Inkling.** The full
+local hash, single NTFS link and exact immutable restore range passed.
+The bare-SQL result stays at 20/20 frozen and 5/5 held-out. Restore this
+same artifact for the post-read final, context retention and saved edit.
+[Exact restoration record](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 **15 December · account for work after all six files arrived.**
 Low spent 285.69 seconds on post-read search. Medium spent 207.20
 seconds across three searches. High reached a partial stream from a

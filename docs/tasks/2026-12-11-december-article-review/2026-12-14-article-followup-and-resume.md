@@ -1672,6 +1672,14 @@ working set. No observer was stopped.
 
 ## Resume in order
 
+The older GPT-OSS reference has a checked restore pin and its archived
+SQL and incomplete source-workflow results are retained. Inkling's 32K
+pack is transferring. Verify its complete hash, run the matched 2K CPU
+literals and then use the registered SQL reasoning contrast. The renewed
+Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
+LFM3 first if either weighted profile qualifies during the transfer.
+[Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 The three Qwen3.5 0.8B quants completed the new implementation request on
 the four exact sources. All three returned the original buggy function.
 The Q4 before-state cue made the reply repeat that function and reach the

@@ -1,5 +1,6 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 21:57 IST | Check safely reclaimable memory, close the renewed Bonsai admission, and advance to the compact Inkling pack | [Exact storage and admission](../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md) · [Current plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 | 2026-12-16 21:37 IST | Complete the four Bonsai stream controls, compare the remaining QAD cache seeds and register the next coding workload | [Bonsai four-way report](../reports/2026-12-16-bonsai-four-short-streams.md) · [QAD three-seed report](../reports/2026-12-16-lfm3-qad-q8-cache-seeds-73-75-native.md) · [Current plan](tasks/2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) |
 
 #### G. Manager Copy Block

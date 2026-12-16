@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**16 December · stage the 32K mixed-precision weight.** The first 16 MiB
+matches the pinned header. Use a 2K CPU slot, F16 K/V and native minimal
+effort for the original exact English and Hindi requests. This holds
+the prior settings steady while changing the weight pack. Full hash,
+native quality and GPU placement are separate checks.
+[Storage and test profiles](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 **14 December · verify the Windows CPU expert operator.** All three compact
 packs matched the independent dot product on real Q2_0 rows with the original
 expert scales. The probe compared two physical layers, two input paths and

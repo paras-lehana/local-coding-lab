@@ -1,5 +1,11 @@
 # December 16 article decisions and local model ranking
 
+The renewed Bonsai TTL/LRU window sent zero requests. Only one of 174
+samples met the 9.5 GiB commit floor. The older GPT-OSS 20B MXFP4 weight
+was verified and rotated to fit the 32K Inkling pack. GPT-OSS retains its
+SQL scores and restore pin. Inkling's first test compares both packs under
+the same 2K CPU literal profile. [Admission and storage evidence](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)
+
 **Qwen4-35B-A3B Q4_K_M is the current quality choice for instruction-heavy coding.** It read the six required files, recovered 9/9 facts and cited 8/8 sources. In a separate live Continue task it saved a change and passed all six behavior groups. It still owes a changed-rule reread and a second verified save, and its results include misses on CSV and asynchronous JavaScript. The historical Flash-Next checks make it a useful challenger for a longer workflow. The exact same saved-edit sequence across both remains open. [Raw editor and model evidence](2026-12-13-article-decisions-and-current-ranks.md#best-measured-model-by-task)
 
 ## Where the plan stands
