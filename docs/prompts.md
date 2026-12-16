@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 02:26 IST | Verify the next Inkling SQL comparison while Bonsai runs | [Reasoning-budget preflight](../reports/2026-12-17-strata-inkling-reasoning-budget-preflight.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai is still generating in its extended coding trial. I'll grade the final after it closes.
+- I verified Strata's direct token reader offline and found the serving-wrapper path for 128- and 512-token reasoning budgets. The four-token GPU check remains next after Qwen4's memory check.
+- Windows already counts standby pages as available RAM. The next admission uses a fresh measurement after Bonsai exits.
+```
+
 | 2026-12-17 02:14 IST | Recover the exact Inkling input and stage the next guarded model probe | [Strata registration](../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md) · [Bonsai extended control](../reports/2026-12-17-bonsai-extended-coding-registration.md) |
 
 #### G. Manager Copy Block

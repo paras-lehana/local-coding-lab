@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 02:26 IST. Pin Inkling's serving-wrapper reasoning comparison.**
+The direct token reader passed its offline transport controls. The
+serving-wrapper source gives a route to 128- and 512-token reasoning
+budgets after CUDA qualification. Compare the effective cutoff and any
+inserted continuation bytes before combining runtime results.
+[Reasoning-budget preflight](../reports/2026-12-17-strata-inkling-reasoning-budget-preflight.md)
+
 **17 December 02:14 IST. Register the exact-input Strata GPU probe.**
 The vocabulary-only tokenization and decode round trip reproduced
 the archived Inkling SQL input. The live successor preserves Qwen4
