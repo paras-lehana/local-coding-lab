@@ -410,7 +410,7 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### Engine release follow-up
 
-- **16 December ? verify the Strata 0.2.32 Windows route and disk requirement.**
+- **16 December · verify the Strata 0.2.32 Windows route and disk requirement.**
   Control 0.1.82 and the Qwen4 component 0.1.81 are pinned by signed feed
   157. The CUDA 13 package supports SM86 and the installed driver. The
   new NVIDIA route invokes `strata.exe` from a package whose name contains

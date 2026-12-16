@@ -27,5 +27,5 @@ Opening the workbench, dispatching the editor request and scoring the
 result remain pending.
 
 [Exact source and workspace hashes](2026-12-16-qwen35-editor-source-refresh.json)
-? [Earlier Q8 admission record](2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json)
-? [Measured Q4 CPU profile](2026-12-16-qwen35-q4-4129-slot32k-context.md)
+· [Earlier Q8 admission record](2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json)
+· [Measured Q4 CPU profile](2026-12-16-qwen35-q4-4129-slot32k-context.md)

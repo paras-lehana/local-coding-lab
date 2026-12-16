@@ -20,7 +20,7 @@ measured 5.07 GiB of available Windows commit against the 12.25 GiB floor.
 All three Q4 Lantern workspaces match the grading freeze. The compact
 editor request and the weighted engine comparison remain pending.
 [Windows source and configure gate](../../../reports/2026-12-16-tandem-v072-windows-source-stage.md)
-? [Editor fixtures](../../../reports/2026-12-16-qwen35-editor-source-refresh.md)
+· [Editor fixtures](../../../reports/2026-12-16-qwen35-editor-source-refresh.md)
 
 **16 December. Verify edited history past 16K occupied input.**
 Qwen3.5 Q4 completed the 18,421-token rung with seven facts and three

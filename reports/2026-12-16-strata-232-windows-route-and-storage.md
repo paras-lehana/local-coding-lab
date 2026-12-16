@@ -46,5 +46,5 @@ rule. Time to visible text and a correct saved change matter alongside
 decode throughput. Only add MTP or DFlash2 after the exact route passes.
 
 [Verified feed, packages, driver and route controls](2026-12-16-strata-232-windows-route-and-storage.json)
-? [Strata 0.2.32 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.32)
-? [Pinned route source](https://github.com/Niko1221/Strata/blob/5b5df5c206da229f3b68069034b8f85d7eff482b/terminal/strata_control/qwen4_family.py)
+· [Strata 0.2.32 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.32)
+· [Pinned route source](https://github.com/Niko1221/Strata/blob/5b5df5c206da229f3b68069034b8f85d7eff482b/terminal/strata_control/qwen4_family.py)

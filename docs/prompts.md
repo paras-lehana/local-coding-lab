@@ -11765,21 +11765,21 @@ checkpoint meets this fixture's citation requirements.
   wrapper. Maintain the existing Windows commit admission for the full run.
   [Verified stage and disk measurements](../reports/2026-12-16-tandem-v072-windows-source-stage.md)
 
-## 16 December 2026 ? Verify the compact editor prerequisites
+## 16 December 2026 — Verify the compact editor prerequisites
 
 - Recheck the 230 recorded source pins before carrying forward the old
   Q8 editor evidence. Verify the actual Git blobs and worktree bytes of
   all three existing Q4 Lantern variants against the frozen trial.
   [Current source and planned delivery](../reports/2026-12-16-qwen35-editor-source-refresh.md)
 
-## 16 December 2026 ? Pin the Strata Windows package and storage
+## 16 December 2026 — Pin the Strata Windows package and storage
 
 - Verify the signed feed, exact Qwen4 SM86 package and current Control
   route before fetching weights. Check the maintained local model paths
   for reusable artifacts and size fresh staging with conversion outputs.
   [Windows route and storage results](../reports/2026-12-16-strata-232-windows-route-and-storage.md)
 
-## 16 December 2026 ? Compare Q8 and Q4 value caches
+## 16 December 2026 — Compare Q8 and Q4 value caches
 
 - Fix the four request bodies and the 32K CPU slot. Change the V cache
   alone, report allocated memory, reuse after an edit, and exact facts
