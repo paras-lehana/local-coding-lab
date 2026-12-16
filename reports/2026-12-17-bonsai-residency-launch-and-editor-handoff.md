@@ -1,5 +1,13 @@
 # Bonsai 3.5 GiB residency starts after the editor admission window
 
+**04:56 IST.** The runs still matched at **199 tokens**. The 3.5 GiB
+ceiling reached the boundary in **573.19 s**, versus **683.52 s**.
+The next 8K Qwen4 Continue attempt has verified all four original
+working-set profiles. It waits for a successful closed Bonsai grade
+and two real resource samples meeting an existing Qwen4 launch profile
+before opening a new admission window. The dedicated workbench has
+yet to open. The 16K two-save case remains a separate test.
+
 **04:53 IST.** The 3.5 GiB replay reached **128 tokens in 406.75 s**,
 against **480.41 s** at 2.75 GiB. The full visible prefix still
 matched. A verifier is waiting for the native Job to close. It runs the
@@ -61,3 +69,4 @@ allocation measurement remain open.
 | Bonsai residency plan | `9b62c194b97caa55786481ac380dcb5cad94d2121b454c83af5b829d870bc25d` |
 | Bonsai verified request | `98cc8df69a970516a5c85d240c25279c98cd1669bbcb3c14988aaa57c4abdb5b` |
 | Shared plain prompt render | `617d7474e5a8172767567588ee8b135619a714609e2cb8db118a459722249124` |
+| Conditioned next Qwen4 editor plan | `a6cc396cbe7099f153b56551e04151c3ab8f1b51a650419dc721863e156fd768` |

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 04:56 IST. Register the next Qwen4 editor attempt.**
+The 3.5 GiB Bonsai run matched the 2.75 GiB plain answer through 199
+tokens and arrived 110.33 seconds sooner. The exact-source grader
+now waits for the closed Job. The next Qwen4 observer waits for that
+verified grade and fresh eligible resource readings before opening
+the dedicated 8K workbench admission window.
+[Live cursor and next editor plan](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md)
+
 **17 December 04:49 IST. Start the 3.5 GiB Bonsai residency control.**
 Qwen4's 35-sample Continue window closed below its commit threshold
 with zero requests. The Bonsai launch recovered after a repeated

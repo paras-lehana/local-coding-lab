@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:56 IST | Preserve the native residency cursor and continue automatically to the editor | [Live cursor and verified next plan](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- At 199 matching tokens, the 3.5 GiB Bonsai run was 110.33 seconds ahead of its 2.75 GiB plain reference.
+- The exact-answer grader waits for Job closure. The next Qwen4 observer verifies that grade and fresh resource readings before opening the 8K editor admission window.
+```
+
 | 2026-12-17 04:49 IST | Continue from the editor admission window to the Bonsai residency control | [Handoff and live result](../reports/2026-12-17-bonsai-residency-launch-and-editor-handoff.md) |
 
 #### G. Manager Copy Block
