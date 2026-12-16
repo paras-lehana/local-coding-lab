@@ -11749,3 +11749,11 @@ checkpoint meets this fixture's citation requirements.
 - Extend the same source bundle to 18,421 measured input tokens. Preserve
   the split before the middle rule and verify its token boundary offline.
   Reuse the verified 32K slot with a separately declared whole-turn budget.
+
+## 16 December 2026 — Verify the first occupied rung above 16K
+
+- The 18,421-token run completed four turns in the qualified 32K CPU slot.
+  The repeat used 18,417 cached tokens and the edited turn used 9,097. Each
+  source-backed turn recovered seven facts and three exact citations. Keep
+  this diagnostic separate from true editor retrieval or saved-code tests.
+  [Source grades and native receipts](../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)

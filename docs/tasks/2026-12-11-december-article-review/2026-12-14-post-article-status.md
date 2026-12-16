@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Verify edited history past 16K occupied input.**
+Qwen3.5 Q4 completed the 18,421-token rung with seven facts and three
+exact citations on each source-backed turn. The ledger now has **2,584
+sealed attempts and 2,038 configurations** across **58 checkpoints with
+native replies**. The full editor and weighted checklists remain open.
+[Native results](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+
 **16 December. Double the CPU slot with fixed input.**
 The 32K slot reserved 204 MiB of K/V and matched all four 16K visible
 answers. The ledger has **2,580 sealed attempts and 2,034 configurations**

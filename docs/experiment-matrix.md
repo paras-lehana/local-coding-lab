@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Adopt four cases with 18,421 occupied tokens in a 32K slot.**
+The ledger has **2,584 sealed attempts and 2,038 configurations**. The model
+restored 18,417 tokens on repeat and 9,097 after a source edit. All three
+source-backed replies got all seven facts and three exact citations.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-18421-slot32k-context-v1/index.md)
+· [Native comparison](../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+
 **16 December. Adopt four fixed-input 32K-slot cases.**
 The ledger has **2,580 sealed attempts and 2,034 configurations**. The 32K
 slot allocated 204 MiB K/V and matched each visible answer from the 16K

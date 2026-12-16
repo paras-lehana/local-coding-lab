@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Run actual occupied input above 16K.**
+The 18,421-token split used the verified 32K CPU slot and 204 MiB K/V. The
+middle edit reused 9,097 tokens and scored 7/7 facts with 3/6 exact citations.
+The scope closed and a separate LFM3 observer began sampling.
+[Native context report](../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+
 **16 December. Verify the LFM3 launch deferral and proceed beyond 16K.**
 The longer answer is still untested. The two attempts stopped before
 inference, and the second launch snapshot measured 5.133 GiB RAM against

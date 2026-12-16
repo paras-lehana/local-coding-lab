@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Complete 18,421 occupied tokens in the existing 32K slot.**
+The cold run finished in 281.69 s. Its repeat took 9.69 s and the changed
+source took 198.97 s. The edit recovered the updated region with 3/6 exact
+citations. The weighted queue resumed. The LFM3 output-length observer now
+requires a 5.35 GiB physical-RAM observation before review and retains the
+5.20 GiB launch floor.
+[Verified occupancy and grading](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-context.md)
+
 **16 December. Read the launch-time RAM measurement and go past 16K.**
 The LFM3 longer-output control again deferred before inference. The launch
 snapshot was 5.133 GiB available RAM with a 5.20 GiB floor. Keep that
