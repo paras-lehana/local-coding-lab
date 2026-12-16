@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Complete the measured 12,260-token occupancy rung.**
+The active 16K slot kept 102 MiB K/V. The exact repeat restored 12,256
+tokens and the changed source restored 6,016. The longest responses preserve
+all seven facts and leave editor retrieval and exact citations open. The
+LFM3 Q6 control with 1,536 output tokens follows under a fresh owned scope.
+[Three-rung native results](../../../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)
+
 **16 December. Verify the final LFM3 cutoff and advance the context ladder.**
 All three fresh six-source replies hit the output cap. The 128-token limit
 activated and yielded visible analysis without a valid final. Next use the

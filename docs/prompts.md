@@ -11709,3 +11709,13 @@ checkpoint meets this fixture's citation requirements.
   All three capped out before a final grade. The next arms change the overall
   allowance or add a typed response format, one change at a time.
   [Native results](../reports/2026-12-16-lfm3-q6-final-budget.md)
+
+## 16 December 2026 — Verify the 12,260-token cached history rung
+
+- Keep the verified split-history CPU launch command. Allow 165 seconds
+  per turn to cover the longer cold prefill. Verify the exact input token IDs
+  and the engine's checkpoint before the first modified token.
+- Collect cold, exact repeat, changed source and omitted source. Record CPU
+  K/V allocation and process residency as well as current occupied tokens.
+  The measured 102 MiB allocation persisted at all three occupied lengths.
+  [Verified three-rung results](../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)

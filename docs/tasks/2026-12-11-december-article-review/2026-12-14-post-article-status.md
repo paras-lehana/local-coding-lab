@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Verify cache reuse at 12,260 input tokens.**
+The saved Qwen3.5 split-history answers match the 8,212-token rung, with a
+102 MiB allocation at both sizes. Bigger occupied history substantially
+increased cold prefill. The ledger now has **2,576 sealed attempts and
+2,030 settings across 58 response-observed checkpoints**.
+[Verified timings and grades](../../../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)
+
 **16 December. Compare LFM3 Q6 final-turn reasoning settings.**
 The 128-token cutoff activated and yielded visible analysis but no final
 JSON. Both uncapped controls returned zero visible characters. The ledger

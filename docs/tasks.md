@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Complete the 12,260-token split-history rung.**
+Cold, repeat and middle-edit replies matched their corresponding 8,212-token
+answers. The longest cold run took 161.77 s in the separately declared
+165-second case window. All occupied sizes used 102 MiB K/V on CPU.
+[Three-rung comparison](../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)
+
 **16 December. Verify the LFM3 Q6_K final reasoning cap.**
 Both uncapped arms used all 1,024 output tokens before visible text. The
 128-token cap activated and shifted analysis into the visible channel. It

@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Adopt four 12,260-token split-history cases.**
+The ledger has **2,576 sealed attempts and 2,030 configurations**. Repeat
+reused 12,256 tokens and a middle edit reused 6,016. The 16K CPU slot kept
+its 102 MiB K/V allocation at all three tested occupied lengths.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-12260-context-split-q8-v1/index.md)
+· [Comparison](../reports/2026-12-16-qwen35-q4-12260-context-split-q8.md)
+
 **16 December. Adopt three matched LFM3 Q6_K reasoning cases.**
 The ledger has **2,572 sealed attempts and 2,026 configurations**. All three
 replayed the same six sources and reached the output cap. The verified
