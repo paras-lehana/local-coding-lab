@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Grade the paired override success and error.**
+[Matched error result](../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
+
 **16 December. Verify fixed citation vocabulary at identical rendered tokens.**
 [Constraint and next error control](#16-december-2026--native-citation-vocabulary-and-failed-override-pair)
 

@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt both LFM3 QAD override tool-result arms.**
+The ledger has **2,545 sealed attempts and 1,999 configurations**.
+All 2,543 earlier seals remain. Failed-read abstention is recorded
+with its own expectations in the native evidence.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-failed-override-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-failed-override-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-lfm3-qad-six-source-failed-override-adoption.json)
+? [Comparison](../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
+
 **16 December. Adopt the native citation vocabulary comparison.**
 The ledger holds **2,543 sealed attempts and 1,997 configurations**.
 All 2,542 previous seals remain. The added arm records 9/9 facts,

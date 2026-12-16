@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Compare a successful override with a failed read.**
+LFM3 QAD reached 7/8 citations with the override present. When it
+failed, only 1/7 unresolved values was null, and the model claimed
+the file was read. The Qwen3.5 citation control follows.
+[Native pair](../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
+
 **16 December. Measure a closed citation vocabulary in LFM3 QAD.**
 Every citation value was allowed, but the model still earned 1/8
 grounded citations and 9/9 facts. It cited an absent API key. A

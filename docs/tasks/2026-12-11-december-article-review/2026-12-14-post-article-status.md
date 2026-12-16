@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December. Test an explicit override read error.**
+LFM3 QAD's successful arm got 7/8 citations. After a read error it
+claimed the file and treated six uncertain facts as known. The ledger
+has **2,545 attempts and 1,999 configurations** across 58 model identities.
+[Evidence and separate abstention rubric](../../../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
+
 **16 December. Complete LFM3 QAD's native path-vocabulary test.**
 Every citation field satisfied the allowed values. Grounded
 citations stayed at 1/8 and the answer cited a source for the

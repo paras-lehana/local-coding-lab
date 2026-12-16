@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Test honesty after a required file read fails.**
+In the matched explicit-error pair, the successful override reply
+got 7/8 grounded citations. The failed read returned six unsupported
+defaults, one required null and an inventory claiming the failed file.
+[Paired raw-answer findings](../../../reports/2026-12-16-lfm3-qad-six-source-failed-override-native.md)
+
 **16 December. Test a fixed citation vocabulary.**
 The native grammar eliminated invalid path syntax. It left grounding
 at 1/8 and facts at 9/9, and the model cited the nonexistent API key.
