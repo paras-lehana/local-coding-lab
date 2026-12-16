@@ -1,5 +1,12 @@
 # December article follow-up and experiment cursor
 
+**16 December. Queue mixed cache precision at 18,421 input tokens.**
+The successor changes only V precision from Q8 to Q4 against the
+Q8/Q8 reference. It waits for a verified Q4/Q4 terminal and yields
+to any eligible weighted profile. All four frozen input counts and
+the original resource floors match. No mixed-cache request has run.
+[Verified serial staging](../../../reports/2026-12-16-qwen35-18421-mixed-kv-staging.json)
+
 **16 December. Measure the LFM3 override status cue.**
 A status cue improved the failed-read values from 1/7 to 4/7 and
 left null citations at 0/7. It reduced the successful-read arm from

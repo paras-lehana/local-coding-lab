@@ -1,0 +1,50 @@
+{
+  "recorded_date": "2026-12-16",
+  "status": "waiting-for-verified-serial-handoff",
+  "native_requests_dispatched": 0,
+  "baseline_report": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+  "baseline_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b",
+  "next_cache_settings": {
+    "K": "q8_0",
+    "V": "q4_0",
+    "device": "cpu",
+    "previous_weight": "Q4_K_M"
+  },
+  "matched_tokens": {
+    "cold": 18421,
+    "repeat": 18421,
+    "middle-edit": 18421,
+    "omitted-history": 57
+  },
+  "slot_tokens": 32768,
+  "held_controls": {
+    "job_seconds": 1800,
+    "per_case_seconds": 360,
+    "memory_floors": {
+      "load_min_ram_free_gib": 4.9,
+      "load_min_commit_available_gib": 5.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.25,
+      "stop_min_commit_available_gib": 3,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "hard_job_bytes": 1342177280,
+    "reserve_disk_gib": 12.5
+  },
+  "waiting_observer_pid": 123884,
+  "predecessor_pid": 126368,
+  "weighted_observer_pid": 126584,
+  "weighted_order": [
+    "qwen4",
+    "lfm3",
+    "q8-control",
+    "q6-extended",
+    "q4-extended",
+    "q8-extended"
+  ],
+  "observer_sha256": "4bbcf882da1abca7adf6f8880ae5cfbfd0ebd8b873c281d5c8bd185c6e3f9149",
+  "controller_sha256": "83ade080b0f93308899a26c6c899f82f4e6fd6c7c692153745a97e9090060d82",
+  "exporter_sha256": "6962ff97ac5f081b1323d916923ee6b29a90b5085f3da5dd3671ceb90bf0d155",
+  "verification": "Only --cache-type-v differs from the Q8/Q8 command. Frozen token files, the predecessor's floors and all three process identities were checked before starting the observer."
+}
