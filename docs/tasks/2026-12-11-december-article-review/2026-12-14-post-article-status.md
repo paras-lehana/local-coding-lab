@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Reproduce the seven-citation answer with only the instruction.**
+The original schema plus the added read-failure instruction yielded the
+same seven-citation final byte for byte. The nullable schema on its own
+kept 1/8 citations. There are **2,548 attempts and 2,002 configurations**
+across 58 response-observed model checkpoints.
+[Verified four-arm comparison](../../../reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
+
 **16 December. Complete the cross-model citation vocabulary check.**
 Qwen3.5 Q4 stayed at 3/9 facts and 1/8 grounded citations on the six
 supplied sources. The ledger has **2,546 attempts and 2,000

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Isolate the seven-citation result on LFM3 QAD.**
+The extra instruction alone reproduced the 7/8-citation reply. The
+nullable schema alone reproduced the 1/8 reply. Both comparisons
+matched complete output bytes on the same underlying file results.
+[Four measured conditions](../reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
+
 **16 December. Run the same citation vocabulary on Qwen3.5 Q4.**
 All returned paths were permitted, but the answer applied defaults and
 stayed at 3/9 facts and 1/8 grounded citations. It finished in 35.65 s.

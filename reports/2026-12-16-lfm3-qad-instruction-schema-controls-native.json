@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-16",
+  "model": "LiquidAI LFM3-1.7B QAD-Q4_0",
+  "scope": "Single CPU job with successful sources. One arm changes the prompt instruction; the other changes nullable schema. No new reads.",
+  "baseline_compare_sha256": "63eb7112020b15dd3c34cf007d1c1d8d1594746513ceb6410f4cd592ada0860f",
+  "runtime": "b13016-noprefetch-cpu-qwen4-v1",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "controller_sha256": "44b96314fa4686b1fadce3cd971fbb85cf74b37dfef125fc7090225db9caf42a",
+  "profile_sha256": "015c8cc24f43ee04c9dd8fab9d92641fab9a2747a166c36fa4d65886f17acb76",
+  "artifact": {
+    "bytes": 1049615680,
+    "sha256": "43a7d09a0e9cba91b63eb7052488b9564569bddfd65754d2e426465e572a7452"
+  },
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "LFM3-1.7B-QAD-Q4_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lfm3-17b-qad-file-continuation",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "32",
+    "--ubatch-size",
+    "32",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4"
+  ],
+  "configured_output_tokens": 1024,
+  "context_tokens": 4096,
+  "resident_gib": 1.25,
+  "event_inventory_equal": true,
+  "owned_job_sha256": "51b2a78b1af1b5348281bd3c877cd4c84884dc262ecdcae7a2ce34c54a57a630",
+  "monitor_progress_sha256": "6dea02c4d8075270d0171522d978908c843955710f2e71f25571945935617ae3",
+  "rubric_sha256": "c2dd9c54c64bee57835ef8b1520087fe0122233a05fbd5abc1830bede938c5f7",
+  "error_grader_sha256": "bad04e84e425a39d87bbdf160dc857c8e8086ae5e61c3e00f40acaf9aae600af",
+  "prepared_packet_sha256": "e9b2f818e1d225c133fdb52d458c3a20d204201d58b0ac243362bbfb4873c070",
+  "native_log_sha256": "7108b91d21099f04463a34025f0d7e30a91ad49ac7cfd6bfaec8e30c3314bbfb",
+  "native_reasoning_budget_events": {
+    "activations": 2,
+    "exhaustions": 2,
+    "forced_completions": 2
+  },
+  "peak_resident_gib": 1.1410369873046875,
+  "minimum_available_ram_gib": 3.6528282165527344,
+  "minimum_available_commit_gib": 4.783454895019531,
+  "changed_user_message_index": 1,
+  "baseline_native_request_sha256": "3646169609a0de8a2e0ffda35eda4ee2d1ddbb49a0dccdd00bd0393c840009f3",
+  "combined_native_request_sha256": "f8465929f2bc84872aba2e8409428eecd39356d64574909842d09fa50b1206a4",
+  "supplied_paths": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md",
+    "docs/hosts/studio.md",
+    "docs/policies/local-overrides.md",
+    "docs/policies/runtime.md"
+  ],
+  "cases": {
+    "instruction-only": {
+      "terminal": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 562,
+          "prompt_tokens": 2488,
+          "total_tokens": 3050,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 2488,
+          "prompt_ms": 45417.262,
+          "prompt_per_token_ms": 18.25452652733119,
+          "prompt_per_second": 54.78093329360101,
+          "predicted_n": 562,
+          "predicted_ms": 36632.966,
+          "predicted_per_token_ms": 65.29940463458111,
+          "predicted_per_second": 15.314075305832455
+        },
+        "input_tokens": 2488,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 140,
+        "wire_timing": {
+          "wall_seconds": 82.1205506999977,
+          "finish_reason": "stop",
+          "first_event_seconds": 45.48591640003724,
+          "first_content_seconds": 61.423218000039924,
+          "error": null
+        },
+        "request_sha256": "7a3b334f371a39b2020d4379fd2063c0894f8c08409c2ebffec923599d588a38",
+        "response_sha256": "34d32609ecffc3fcdd50bd59fa3ca2b998c8b8d50af5a2ac80fbaabf0483193d",
+        "stream_sha256": "0fe1e226b93e261cfe6b89c4ec8ab0ace7b55880bbfc16dd063c76a14c747f7b"
+      },
+      "render_sha256": "ca6bbc4b7879cbc0c3d7d03d8112895680de8690595dfad8d224de6211c6a41c",
+      "tokens_sha256": "c9fa3802152c635ea2579d09cf2e33e61284a480823ab5d730217256fecbe25f",
+      "scored_reply": {
+        "strict_json": true,
+        "strict_schema": false,
+        "complete_assertions": false,
+        "response_sha256": "e074141c10be0f24dc8eeba8db604ae372ba61d1b951a6ee6afdfd061858ed79",
+        "facts": {
+          "service": true,
+          "endpoint": true,
+          "retries": true,
+          "enabled": true,
+          "timeout_ms": true,
+          "cache_dir": true,
+          "hindi_status": true,
+          "may_delete_cache": true,
+          "api_key": true,
+          "source_mode": true
+        },
+        "citations": {
+          "service": true,
+          "endpoint": true,
+          "retries": true,
+          "enabled": true,
+          "timeout_ms": true,
+          "cache_dir": true,
+          "hindi_status": true,
+          "may_delete_cache": false,
+          "api_key": true
+        },
+        "claimed_inventory_exact": false,
+        "failed_file_claimed": false,
+        "failed_file_cited": false
+      },
+      "new_tool_reads": 0
+    },
+    "schema-only": {
+      "terminal": {
+        "status": "complete",
+        "finish_reason": "stop",
+        "error": null,
+        "usage": {
+          "completion_tokens": 545,
+          "prompt_tokens": 2400,
+          "total_tokens": 2945,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 2400,
+          "prompt_ms": 40208.954,
+          "prompt_per_token_ms": 16.753730833333332,
+          "prompt_per_second": 59.6881978078813,
+          "predicted_n": 545,
+          "predicted_ms": 35860.739,
+          "predicted_per_token_ms": 65.92047610294118,
+          "predicted_per_second": 15.169793349768948
+        },
+        "input_tokens": 2400,
+        "terminal_stream_verified": true,
+        "case_deadline_seconds": 140,
+        "wire_timing": {
+          "wall_seconds": 76.1260882000206,
+          "finish_reason": "stop",
+          "first_event_seconds": 40.26377169997431,
+          "first_content_seconds": 56.306867100007366,
+          "error": null
+        },
+        "request_sha256": "d2fd72b227daafee8fec0a583bc3e432675d694ca14a530d5263cb1c8f4a5191",
+        "response_sha256": "9dfd06f484a7376cedc554ecb0ab0de0b54c4823a210872b54d45d80e678b7c7",
+        "stream_sha256": "12aeee93d72468a04290e030ae19649338d52807d2b360a79a98c3708978a93e"
+      },
+      "render_sha256": "b6cf2fbb83b21e4d08fc2860e60c537e7752d8e3d793896d2976c2ea6402e976",
+      "tokens_sha256": "813aad045afebc3bda4b3b7d93bcdb8507b10e5fa9c248a845b9998a369abd76",
+      "scored_reply": {
+        "strict_json": true,
+        "strict_schema": false,
+        "complete_assertions": false,
+        "response_sha256": "e32a79dee27d105f73a75eed039844193421e7d3cabb11ee3cfaef32befd02e2",
+        "facts": {
+          "service": true,
+          "endpoint": true,
+          "retries": true,
+          "enabled": true,
+          "timeout_ms": true,
+          "cache_dir": true,
+          "hindi_status": true,
+          "may_delete_cache": true,
+          "api_key": true,
+          "source_mode": true
+        },
+        "citations": {
+          "service": false,
+          "endpoint": false,
+          "retries": false,
+          "enabled": false,
+          "timeout_ms": false,
+          "cache_dir": false,
+          "hindi_status": false,
+          "may_delete_cache": true,
+          "api_key": false
+        },
+        "claimed_inventory_exact": false,
+        "failed_file_claimed": false,
+        "failed_file_cited": false
+      },
+      "new_tool_reads": 0
+    }
+  }
+}

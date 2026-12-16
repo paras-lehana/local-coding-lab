@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Add the independent LFM3 QAD instruction and schema controls.**
+The ledger has **2,548 sealed attempts and 2,002 configurations**.
+The 2,546 earlier seals remain. Each new reply repeated an existing
+answer byte for byte under an isolated experimental change.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-instruction-schema-controls-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-instruction-schema-controls-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-lfm3-qad-instruction-schema-controls-adoption.json)
+? [Comparison](../reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
+
 **16 December. Adopt the matched Qwen3.5 path-vocabulary run.**
 The ledger has **2,546 sealed attempts and 2,000 configurations**.
 All 2,545 earlier seals remain. The added native reply still scored

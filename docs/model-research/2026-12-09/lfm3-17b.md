@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Identify the instruction behind the citation gain.**
+With all files present, adding the read-failure instruction alone
+reproduced the 7/8-citation reply exactly. The nullable schema alone
+reproduced the 1/8 reply. Test failed reads separately.
+[Four-arm comparison](../../../reports/2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
+
 **16 December. Test honesty after a required file read fails.**
 In the matched explicit-error pair, the successful override reply
 got 7/8 grounded citations. The failed read returned six unsupported

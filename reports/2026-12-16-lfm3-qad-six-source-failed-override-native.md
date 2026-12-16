@@ -25,8 +25,9 @@ identical. The attempted path remained legal in the grammar. The
 paired rubric credits only successfully delivered source paths.
 The role of required overrides was stated explicitly in both arms.
 That instruction and nullable schema differ from the earlier
-unrestricted comparison, so this pair cannot isolate their effect
-on the successful seven-citation answer.
+unrestricted comparison, so this pair alone cannot isolate the effect.
+The separate factor controls reproduced the seven-citation answer with
+the instruction alone. [Four-arm comparison](2026-12-16-lfm3-qad-instruction-schema-controls-native.md)
 
 A single 4K CPU slot used F16 K/V and 256 native reasoning tokens per
 request. Native logs confirmed both budgets and neither reply used
