@@ -1435,12 +1435,12 @@ outcomes ungraded. Compare LFM3 Q6 on the original implementation prompt
 at 1.25 GiB resident while retaining Qwen4 priority and the live editor work.
 [LFM3 native outcomes](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
 
-The Q6 observer's first 133-sample window closed without a request. The
-stock-floor retry is registered against the same weighted queue. It applies
-the verified 5.0 GiB RAM load floor, retains the commit and RAM stop checks,
-and uses the original 1,024-token allowance with a 1,200-second whole-request
-deadline. The launch and implementation verdicts remain pending.
-[Q6 zero-load window and verified retry](../../../reports/2026-12-16-lfm3-q6-implementation-admission-retry.json)
+The Q6 observer's first 133-sample window and its 127-sample stock-floor
+retry both closed without a request. The retry peaked at 3.570 GiB free RAM
+against the verified 5.0 GiB load floor. Keep the original 1,024-token
+allowance, 1,200-second whole-request deadline and memory checks for a fresh
+launch reservation. The weighted Qwen4 and LFM3 profile order is retained.
+[Exact Q6 admission closeout](../../../reports/2026-12-16-lfm3-q6-implementation-admission-closed.json)
 
 The held-out sync planner API comparison now has one optional wall budget
 for both phases. Keep each phase at 1,200 seconds and set the shared budget

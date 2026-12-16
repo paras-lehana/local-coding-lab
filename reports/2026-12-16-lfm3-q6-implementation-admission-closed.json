@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "scope": "LFM3 Q6 exact four-source implementation",
+  "first_window_samples": 133,
+  "retry_samples": 127,
+  "retry_peak_ram_gib": 3.570209503173828,
+  "retry_peak_available_commit_gib": 5.061222076416016,
+  "native_load_and_stop_floors": {
+    "load_min_ram_free_gib": 5.0,
+    "load_min_commit_available_gib": 4.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "eligible_samples": 0,
+  "native_requests": 0,
+  "behavior_grade": null,
+  "retry_terminal": {
+    "outcome": "capacity-or-priority-deferred",
+    "native_requests": 0
+  },
+  "retry_trace_sha256": "c8b7d17ed21b842212c962954ee006d14c37ebe7a43a91714376d52adf334c8e",
+  "retry_terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "retry_plan_sha256": "e824c74d1b912c663ea841c8cd4be9c78d74c6817fc66dbf5307aa42eb752184",
+  "initial_and_live_retry_receipt_sha256": "3c2a96ec0fbe2332330b33c454ea2965be5d421dfe366c6c392f1f61ffed0a61"
+}

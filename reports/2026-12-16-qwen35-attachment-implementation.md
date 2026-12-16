@@ -49,9 +49,11 @@ These are direct API implementations. The changed-rule editor conversation,
 its actual file reads and its second saved edit remain separate checks.
 
 LFM3 Q6's first implementation window closed after 133 samples with zero
-requests. Its retry kept the same input and native settings and uses the
-verified 5.0 GiB available-RAM floor to claim the slot. The weighted queue
-keeps priority. [Q6 admission evidence](2026-12-16-lfm3-q6-implementation-admission-retry.json)
+requests. The retry kept the same input and native settings. Across 127
+samples, available RAM peaked at 3.570 GiB against the 5.0 GiB load floor.
+The retry also sent zero requests. Its implementation grade is pending.
+[Q6 admission evidence](2026-12-16-lfm3-q6-implementation-admission-retry.json)
+· [Q6 closeout](2026-12-16-lfm3-q6-implementation-admission-closed.json)
 
 [Q4 exact run and isolated grade](2026-12-16-qwen35-q4-attachment-implementation.json)
 · [Q6 exact run](2026-12-16-qwen35-q6-attachment-implementation.json)

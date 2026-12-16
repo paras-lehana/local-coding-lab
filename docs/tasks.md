@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December 17:04 IST. Close the stock-floor LFM3 Q6 window.**
+It recorded 127 samples and zero eligible starts at the verified 5.0 GiB
+available-RAM floor. RAM peaked at 3.570 GiB. Both Q6 windows sent zero model
+requests. Keep the exact implementation case open for a fresh window.
+[Exact closeout and resource counts](../reports/2026-12-16-lfm3-q6-implementation-admission-closed.json)
+
 **16 December 17:00 IST. Retry LFM3 Q6 at its verified claim floor.**
 The first observer closed after 133 samples and zero requests. It recorded
 two consecutive eligible samples at 5.2 GiB free RAM and four at the verified
