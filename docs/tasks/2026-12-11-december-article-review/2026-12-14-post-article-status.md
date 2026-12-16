@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December. Complete LFM3 QAD's native path-vocabulary test.**
+Every citation field satisfied the allowed values. Grounded
+citations stayed at 1/8 and the answer cited a source for the
+absent API key. The ledger has **2,543 attempts and 1,997 configurations**
+across 58 response-observed checkpoints. The real editor rankings stand.
+[Measured matched result](../../../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)
+
 **16 December. Complete the LFM3 QAD source serialization pair.**
 Literal Unicode restored all nine facts. Citations still scored 1/8,
 and the strict answer contract failed. The current matrix has

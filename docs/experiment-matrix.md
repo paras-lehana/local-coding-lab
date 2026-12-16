@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the native citation vocabulary comparison.**
+The ledger holds **2,543 sealed attempts and 1,997 configurations**.
+All 2,542 previous seals remain. The added arm records 9/9 facts,
+1/8 grounded citations and an incorrect absence citation.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-citation-enum-v1/index.md)
+? [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-citation-enum-v1/manifest.json)
+? [Adoption](../reports/2026-12-16-lfm3-qad-six-source-citation-enum-adoption.json)
+? [Comparison](../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)
+
 **16 December. Adopt the matched LFM3 QAD literal Unicode result.**
 The ledger has **2,542 sealed attempts and 1,996 configurations**.
 All 2,541 prior seals remain. The new reply recovered all nine facts

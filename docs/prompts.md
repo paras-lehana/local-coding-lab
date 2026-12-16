@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Verify fixed citation vocabulary at identical rendered tokens.**
+[Constraint and next error control](#16-december-2026--native-citation-vocabulary-and-failed-override-pair)
+
 **16 December. Recheck LFM3 QAD with decoded-equal literal sources.**
 [Native prompt control and next citation experiment](#16-december-2026--lfm3-qad-literal-unicode-and-citation-paths)
 
@@ -11629,3 +11632,17 @@ checkpoint meets this fixture's citation requirements.
   original grader. Check whether native schema validation accepts this request
   and whether the model then chooses the correct source for each field.
   [Completed baseline pair](../reports/2026-12-16-lfm3-qad-six-source-unicode-native.md)
+
+## 16 December 2026 ? Native citation vocabulary and failed override pair
+
+- Constrain only the citation values to six successfully delivered paths.
+  Leave a JSON null available for the absent key and score the unmodified
+  response using the original rubric.
+- Check exact rendered bytes and token IDs against the unrestricted
+  literal Unicode baseline. Verify the native grammar and report valid
+  path membership separately from choosing the right file.
+- For the next paired control allow null for values made unresolved by a
+  failed required override. Replace only that tool result with a read
+  error. Still permit the attempted path in the grammar to detect false
+  attribution. Use the same schema and amended instructions in both arms.
+  [Measured citation comparison](../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)

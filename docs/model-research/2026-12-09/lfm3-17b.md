@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Test a fixed citation vocabulary.**
+The native grammar eliminated invalid path syntax. It left grounding
+at 1/8 and facts at 9/9, and the model cited the nonexistent API key.
+The reproducible error control is an override read that returns no text.
+[Matched native evidence](../../../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)
+
 **16 December. Recover all nine facts with literal Unicode.**
 In a decoded-equal source replay, QAD improved from 2/9 to 9/9 facts
 in 74.76 s. The exact Hindi and local overrides were correct. Seven

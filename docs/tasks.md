@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**16 December. Measure a closed citation vocabulary in LFM3 QAD.**
+Every citation value was allowed, but the model still earned 1/8
+grounded citations and 9/9 facts. It cited an absent API key. A
+paired successful and failed override read is next.
+[Exact result](../reports/2026-12-16-lfm3-qad-six-source-citation-enum-native.md)
+
 **16 December. Verify LFM3 QAD's literal Unicode source replay.**
 A successful fresh CPU window produced 9/9 facts and 1/8 citations in
 74.76 s. The escaped counterpart scored 2/9 and 1/8. Seven invalid path
