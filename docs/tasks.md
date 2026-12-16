@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**16 December. Run Qwen3.5 Q4 below the original commit requirement.**
+All five inventory replies completed under the 1.25 GiB Job cap.
+Seed 74 passed 6/10 frozen and 8/18 carried-stock checks. Three replies
+needed a separately recorded exact-source diagnostic for type names.
+The Q6 comparison is registered for the same resource tier.
+[Measured settings, grades and recovery](../reports/2026-12-16-qwen35-q4-bounded-inventory-native.md)
+
 **16 December. Run the inventory prompt at three verified seeds.**
 Qwen3 0.6B Q8 reaches 6/10 frozen checks at temperature zero and
 2/10 for each sampled run. All five reach 3/18 with carried balances.

@@ -1,5 +1,8 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Run Qwen3.5 with a tighter process cap.**
+[Qualified native replies and next quantization](#16-december-2026--qwen35-q4-bounded-inventory)
+
 **16 December. Compare verified seeds on the frozen inventory task.**
 [Native outcomes and next priority](#16-december-2026--inventory-seeds-and-carried-balances)
 
@@ -11101,3 +11104,48 @@ Keep source-only delivery separate from behavior within a code fence.
 Qwen3 0.6B Q8 remains a fast control. The repeated seed confirms the
 failed implementation is reproducible. The Qwen4 and Qwen2.5-Coder
 carried-stock leaders retain their 18/18 results.
+
+## 16 December 2026 — Qwen3.5 Q4 bounded inventory
+
+### A. Executive summary
+
+Five native Qwen3.5 0.8B Q4 replies finished with the smaller process
+budget. Seed 74 passed 6/10 frozen and 8/18 carried-stock checks.
+
+### B. Technical summary
+
+The CPU-only b13016 Job used a 1.25 GiB commit cap, a 1 GiB resident
+cap, one 2K slot and q8_0 K/V. A separate exact-source WASI diagnostic
+graded two unique functions when type-name formatting tripped the
+frozen evaluator. Both original screen results were preserved.
+[Native and guest evidence](../reports/2026-12-16-qwen35-q4-bounded-inventory-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Continue to a different model | Qwen3.5 0.8B Q4 completed five native requests. |
+| Try settings with the current RAM | Windows verified the tighter Job cap and the monitored floors. |
+| Document code failures | The grades distinguish code fences, screening, behavior and failure to preserve balances. |
+
+### D. Additional finding
+
+The best seed built an aggregate but omitted one decisive availability
+check. Changing the seed also changed how the other replies wrote stock.
+
+### E. Pending
+
+Q6 is registered for the same fixture. Q8 will follow after reviewing
+the two controls. The weighted Qwen4 and LFM3 queue remains active.
+
+### F. Next decision
+
+Use the same 512-token response cap and verified model prompt across
+quants. Keep the stricter source contract and the carried-stock results
+beside the frozen score.
+
+### G. Manager copy block
+
+The smaller CPU Job let Qwen3.5 Q4 finish with apps open. Its best run
+still failed most carried-stock checks. No expanded model checklist
+closed.

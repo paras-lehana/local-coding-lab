@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**16 December. Adopt the bounded Qwen3.5 Q4 seed comparison.**
+The matrix holds **2,515 sealed attempts and 1,972 configurations**.
+All 2,510 prior seals remain intact. The five requests share four
+settings. Three replies were screened before behavior grading.
+[Tables](../reports/2026-12-16-experiment-tables-qwen35-q4-bounded-inventory-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-qwen35-q4-bounded-inventory-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-qwen35-q4-bounded-inventory-adoption.json)
+· [Results](../reports/2026-12-16-qwen35-q4-bounded-inventory-native.md)
+
 **16 December. Add the inventory seed runs and exact repeat.**
 The matrix holds **2,510 sealed attempts across 1,968 configurations**.
 Four settings produced five requests and preserved all 2,505 earlier

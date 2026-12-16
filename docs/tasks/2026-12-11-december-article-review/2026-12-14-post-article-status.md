@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Measure coding with the tighter CPU Job budget.**
+Qwen3.5 0.8B Q4 finished all five inventory attempts under the new
+cap. One seed reached 8/18 carried-state checks. Qwen4 Q4 and
+Qwen2.5-Coder 14B Q4 retain their 18/18 lead. Coverage is **2,515
+attempts, 1,972 configurations and 58 response-observed checkpoints**.
+Continue with the matched Q6 control alongside weighted admission.
+[Recorded bounds and results](../../../reports/2026-12-16-qwen35-q4-bounded-inventory-native.md)
+
 **16 December. Ground the compact coding comparison in carried state.**
 There are **58 trained checkpoints with native replies**, **2,510 sealed
 attempts across 1,968 configurations**, and zero fully closed expanded

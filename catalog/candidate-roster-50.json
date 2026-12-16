@@ -1743,13 +1743,14 @@
         "useful_precision_and_settings": "All three 2K CPU runs received an identical 352-token rendering and used q8_0 KV with thinking off. Q6 and Q4 emitted unfinished source at the 1,024-token cap in 50.09 and 63.81 seconds. Q8 streamed partial source before the physical RAM stop at 2.972 GiB. No complete source grades. The separate 16K precision, Q6/Q8 Indic, and 4,096-output TypeScript and JavaScript comparisons remain open.",
         "model_specific_usp": "Native compact CPU and supplied history measured. Hindi source/identifier tests and vision remain open.",
         "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
-        "seeds_and_held_out": "partial-or-not-tried",
+        "seeds_and_held_out": "Observed greedy and three sampled seeds, with an exact seed-75 replay, on the frozen Q4 inventory task. Seed 74 scored 6/10 frozen and 8/18 carried-stock. Three replies were screened by the original grader and follow-up exact-source diagnostics are reported separately. More tasks and precision arms remain open.",
         "report_retirement_review": "Historical Q8 retirement is documented. Both Q8_0 and Q6_K are now retained for the same-runtime comparison. Expanded tests remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-qwen35-q4-bounded-inventory-native.json", "evidence_sha256": "cd129df75e657684644331cd32f1b397105432ab90a53311420d153b8fb0f80d"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
           "evidence_sha256": "a471b88512b3a0a91b02b62ff6152f949474fbb172ddb1181385c22c44bfd732"
