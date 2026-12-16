@@ -1,5 +1,11 @@
 # Bonsai 3.5 GiB residency starts after the editor admission window
 
+**04:53 IST.** The 3.5 GiB replay reached **128 tokens in 406.75 s**,
+against **480.41 s** at 2.75 GiB. The full visible prefix still
+matched. A verifier is waiting for the native Job to close. It runs the
+frozen guest checks if the complete answer matches the previously
+reviewed source and the original resource checks pass.
+
 The 3.5 GiB CPU Bonsai run reached 32 tokens in **183.30 seconds**.
 The same 2.75 GiB plain run took **202.89 seconds** and returned the
 same visible bytes. The replay uses the same 164-token prompt,

@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+**17 December.** The lab has native replies for **58 trained
+checkpoints**, with every expanded checklist still open. Qwen4 Q4_K_M
+leads on instruction-heavy coding and a verified Continue edit.
+Original Recursive Flint leads the broad frozen coding suite. Start
+with the task ranks, then follow the links to the standalone reports
+and exact configuration evidence.
+[Current task ranks](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md#rank-by-the-task-you-care-about) ·
+[58 checkpoint checklists](../catalog/candidate-roster-50.json) ·
+[Full experiment matrix](experiment-matrix.md)
+
 **16 December. LiquidAI LFM2.5 24B QAD Q2 candidate.**
 Verified the publisher's 8.88 GiB artifact and replayed its tokenizer
 beside QAD Q4 and Q8. Control automatic BOS before comparing quality.
