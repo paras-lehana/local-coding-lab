@@ -1,5 +1,17 @@
 # Task log — Local Coding Lab
 
+**16 December. Grade QAD's typed six-file answer.**
+LFM3 QAD returned valid JSON with 2/9 correct facts and 1/8 grounded
+citations. The sorted-inventory check failed. The next exact history
+replay tests literal Unicode against the escaped tool result strings.
+[Three-way native comparison](../reports/2026-12-16-lfm3-qad-six-source-typed-final-native.md)
+
+**16 December. Compare the QAD continuation with tool choice disabled.**
+The lookup moved to visible tool-call markup. Native tool calls
+stayed at zero, and the reply failed the JSON requirement. Typed JSON
+is the next independent control on the same source messages.
+[Matched outcomes](../reports/2026-12-16-lfm3-qad-six-source-final-only-native.md)
+
 **16 December. Continue LFM3 QAD from six verified file results.**
 The native model requested an irrelevant lookup and returned no
 answer. No new file read was executed. A matched final-only request

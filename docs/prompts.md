@@ -1,5 +1,11 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Grade QAD's typed six-source replay.**
+[Native output and Unicode follow-up](#16-december-2026--qad-typed-six-source-answer)
+
+**16 December. Test a final-only LFM3 QAD source reply.**
+[Tool detour and typed output follow-up](#16-december-2026--qad-final-only-source-replay)
+
 **16 December. Measure QAD using the archived six-file history.**
 [Observed tool detour and final-only follow-up](#16-december-2026--qad-six-source-continuation)
 
@@ -11462,3 +11468,88 @@ tool choice.
 
 The present round tests the use of historical file results. It
 reports no new QAD read and no grounded correctness score.
+
+## 16 December 2026 — QAD final-only source replay
+
+### A. Executive summary
+
+Disabling structured tools did not produce a JSON answer. QAD
+printed the lookup as a literal tool call.
+
+### B. Technical summary
+
+The original six historical reads and 2,440-token render were
+preserved. Both arms used 274 generated tokens and had identical
+reasoning text.
+[Native paired evidence](../reports/2026-12-16-lfm3-qad-six-source-final-only-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Check what the model did with the files | It asked for an empty region lookup in both settings. |
+| Try a different control | The second request fixed tool choice to none. |
+| Continue and preserve reports | The typed schema arm is registered with the same source history. |
+
+### D. Additional finding
+
+The absence of a structured tool call alone is insufficient evidence
+of successful instruction following.
+
+### E. Pending
+
+Run the typed QAD replay and grade semantic fields. Keep live
+discovery and weighted editor benchmarks open.
+
+### F. Next decision
+
+Constrain only the output shape and keep the source facts and
+citations to be predicted by the model.
+
+### G. Manager copy block
+
+Two matched native requests ended without a valid file answer.
+The next control tests typed output using the same source messages.
+
+## 16 December 2026 — QAD typed six-source answer
+
+### A. Executive summary
+
+A native JSON schema yielded a parseable answer. QAD answered
+two facts and grounded one citation correctly.
+
+### B. Technical summary
+
+The 4K QAD Job used the same 2,440-token input render and 256-token
+reasoning budget as the two earlier continuation arms. The original
+rubric failed the read ordering.
+[Typed comparison](../reports/2026-12-16-lfm3-qad-six-source-typed-final-native.md)
+
+### C. User pointer status
+
+| Request | Evidence |
+|---|---|
+| Test using the exact six source bodies | The replay verified the stored tool-return content. |
+| Score the actual answer | 2/9 facts, 1/8 citations and invalid sorted inventory. |
+| Continue trying settings | A matched literal-Unicode tool serialization follows. |
+
+### D. Additional finding
+
+Shape constraints cannot supply correct source values. QAD emitted
+fragments of escaped Unicode in fields asking for configuration
+values.
+
+### E. Pending
+
+Run the Unicode control and compare a different checkpoint on the
+same typed source setup. Actual file-tool acquisition remains open.
+
+### F. Next decision
+
+Verify decoded source equality across tool-result encodings, then
+measure the model's facts and citations independently.
+
+### G. Manager copy block
+
+The typed arm fixes parseability. It does not establish dependable
+file grounding for LFM3 QAD.

@@ -1,5 +1,23 @@
 # Experiment coverage index
 
+**16 December. Adopt LFM3 QAD's typed source continuation.**
+The ledger has **2,539 attempts and 1,993 configurations**. The
+native schema arm produced 2/9 facts and 1/8 citations under
+the original rubric. All 2,538 earlier attempt seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-typed-final-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-typed-final-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-qad-six-source-typed-final-adoption.json)
+· [Native result](../reports/2026-12-16-lfm3-qad-six-source-typed-final-native.md)
+
+**16 December. Add the one-change QAD final-only replay.**
+The ledger holds **2,538 attempts and 1,992 configurations**.
+One additional native attempt ended with invalid visible markup.
+All 2,537 earlier seals remain intact.
+[Tables](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-final-only-v1/index.md)
+· [Manifest](../reports/2026-12-16-experiment-tables-lfm3-qad-six-source-final-only-v1/manifest.json)
+· [Adoption](../reports/2026-12-16-lfm3-qad-six-source-final-only-adoption.json)
+· [Result and settings](../reports/2026-12-16-lfm3-qad-six-source-final-only-native.md)
+
 **16 December. Add the LFM3 QAD six-source continuation.**
 The matrix has **2,537 attempts across 1,991 configurations**.
 One native request saw six archived file results and emitted one

@@ -1,5 +1,17 @@
 # LiquidAI LFM3-1.7B
 
+**16 December. Grade LFM3 QAD with a typed six-file answer.**
+The schema produced parseable JSON. The original rubric found
+2/9 facts, 1/8 grounded citations and an incorrectly ordered
+read inventory. A matched literal-Unicode comparison is next.
+[Native outcome](../../../reports/2026-12-16-lfm3-qad-six-source-typed-final-native.md)
+
+**16 December. Check whether disabling the tools fixes the QAD final.**
+The 2,440-token history rendered the same reasoning. The lookup
+appeared as visible markup in the final-only arm. It did not pass
+the fixture schema. The next arm adds a native JSON schema.
+[Measured one-setting comparison](../../../reports/2026-12-16-lfm3-qad-six-source-final-only-native.md)
+
 **16 December. Test QAD with the actual six-file history.**
 A single native continuation saw all six verified archived results,
 used 2,440 input tokens, and called a region lookup with an empty

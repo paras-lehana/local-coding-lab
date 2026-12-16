@@ -1,5 +1,19 @@
 # December article review and running comparison
 
+**16 December. Score the QAD typed JSON six-source answer.**
+QAD emitted valid JSON and managed 2/9 facts and 1/8 citations.
+The all-attempts ledger has **2,539 attempts and 1,993 settings**.
+The typed format changed delivery while the source accuracy remained
+below the published leaders.
+[Measured results and next Unicode control](../../../reports/2026-12-16-lfm3-qad-six-source-typed-final-native.md)
+
+**16 December. Isolate the QAD tool parser behavior.**
+Tool choice none changed the lookup's delivery to visible markup.
+The same six historical results and reasoning remained. The
+matrix now has **2,538 attempts and 1,992 settings** across 58
+observed checkpoints. The typed output check is registered.
+[Paired evidence](../../../reports/2026-12-16-lfm3-qad-six-source-final-only-native.md)
+
 **16 December. Check LFM3 QAD with six archived read results.**
 The first continuation resulted in an irrelevant tool call and no
 final. Totals are **2,537 attempts and 1,991 configurations** across
