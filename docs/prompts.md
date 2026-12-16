@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 02:29 IST | Grade the completed extended Bonsai CPU coding trial | [Native and isolated results](../reports/2026-12-17-bonsai-extended-frozen-ttl-lru.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Bonsai completed the extended CPU coding task in 26 minutes 26 seconds and passed all 34 frozen checks.
+- It returned fenced Python, accepted a Boolean capacity and retained entries with a NaN expiry. The longer trial stays separate from the 20-minute ranking.
+- Its owned process closed cleanly. The next slot is checking Qwen4 first and the four-token Strata Inkling probe second.
+```
+
 | 2026-12-17 02:26 IST | Verify the next Inkling SQL comparison while Bonsai runs | [Reasoning-budget preflight](../reports/2026-12-17-strata-inkling-reasoning-budget-preflight.md) |
 
 #### G. Manager Copy Block

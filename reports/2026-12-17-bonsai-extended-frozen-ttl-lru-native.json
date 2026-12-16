@@ -1,0 +1,377 @@
+{
+  "schema": "local-coding-lab/bonsai-extended-frozen-ttl-v1",
+  "task": "ttl_lru",
+  "cohort": "extended-diagnostic",
+  "output_allowance": 1536,
+  "owned_job_sha256": "cd117151868fc5b62c0f701435f56759a213e2058d37ae92fe206b1866405484",
+  "native_result_sha256": "21d1b6b6163c6f7dd68da9761beef2fa4352fff9ed5ec15f9105da4609d1cc29",
+  "request_sha256": "ed676da4670f43270a63508990359a4c580b2ccc65be654e86f797676e7b941a",
+  "case": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "error": null,
+    "input_tokens": 164,
+    "usage": {
+      "completion_tokens": 788,
+      "prompt_tokens": 164,
+      "total_tokens": 952,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 164,
+      "prompt_ms": 123522.778,
+      "prompt_per_token_ms": 753.1876707317074,
+      "prompt_per_second": 1.3276903471196217,
+      "predicted_n": 788,
+      "predicted_ms": 1462342.55,
+      "predicted_per_token_ms": 1858.1226810673445,
+      "predicted_per_second": 0.5381775973078264,
+      "draft_n": 404,
+      "draft_n_accepted": 383
+    },
+    "wire_timing": {
+      "wall_seconds": 1585.9370000000345,
+      "finish_reason": "stop",
+      "first_event_seconds": 123.57799999997951,
+      "first_content_seconds": 123.57799999997951,
+      "error": null
+    },
+    "request_sha256": "ed676da4670f43270a63508990359a4c580b2ccc65be654e86f797676e7b941a",
+    "response_sha256": "5fea145094b0a5667feee34adec314df93b55a6a52590a2bf17ec2fc5b86e0e3"
+  },
+  "wire": {
+    "wall_seconds": 1585.9370000000345,
+    "finish_reason": "stop",
+    "first_event_seconds": 123.57799999997951,
+    "first_content_seconds": 123.57799999997951,
+    "error": null
+  },
+  "runtime": "prism-b12303-ba8becb-bonsai-patched-noprefetch-lab",
+  "runtime_binary_sha256": "97ed5ca12bae37aebe3b9e34760daf51a21b8616fe68566214ea10b77288d604",
+  "command": [
+    "llama-server.exe",
+    "--model",
+    "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-bonsai25-prism-patched-cpu4k-plain",
+    "--parallel",
+    "1",
+    "--ctx-size",
+    "4096",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--threads",
+    "6",
+    "--threads-batch",
+    "6",
+    "--batch-size",
+    "128",
+    "--ubatch-size",
+    "128",
+    "--flash-attn",
+    "on",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--reasoning",
+    "off",
+    "--spec-type",
+    "draft-mtp",
+    "--no-context-shift",
+    "--fit",
+    "off",
+    "--offline",
+    "--no-ui",
+    "--no-mmproj",
+    "--cache-ram",
+    "0",
+    "--verbosity",
+    "4",
+    "--ctx-checkpoints",
+    "0",
+    "--spec-draft-model",
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-external-MTP-lab.gguf",
+    "--spec-draft-device",
+    "none",
+    "--spec-draft-ngl",
+    "0",
+    "--spec-draft-n-max",
+    "1",
+    "--spec-draft-depth-max",
+    "0",
+    "--spec-draft-window",
+    "1024"
+  ],
+  "weight_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+  "draft_sha256": "04b40f5fba2ad038b744b7b17feee9d0376d3f73422164d486a2ab4f17a99174",
+  "prompt_sha256": "3383e1e24fb23965296b15aaa4bc9f1c4a565f6aa16e92aba92ae56d33110c61",
+  "suite_sha256": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+  "working_set_cap_gib": 2.75,
+  "request_seconds_limit": 3600,
+  "job_seconds_limit": 5000,
+  "event_history_unchanged": true,
+  "stop_reason": "param1-cpu-short-worker-finished",
+  "native_log_sha256": "360a740678e26066d4f8523c36898a8e4089fada4818e6a39c4493dfd1970d28",
+  "controller_sha256": "a61152c3283f23ffc1fe7463bf25bbc7ab6a6c179080938b59c1a8077be2e84a",
+  "native_scheduler_compact": true,
+  "bounded_report_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a",
+  "same_rendered_input_as_bounded": true,
+  "resources": {
+    "samples": 1159,
+    "available_ram_min_gib": 4.280830383300781,
+    "available_commit_min_gib": 10.509906768798828,
+    "free_vram_min_mib": 6417.0,
+    "working_set_peak_gib": 2.7500228881835938,
+    "private_memory_peak_gib": 0.861297607421875,
+    "cpu_kv_buffers_mib": [
+      256.0,
+      6.0
+    ]
+  },
+  "last_native_decode_counter": {
+    "tokens": 786,
+    "tokens_per_second": 0.54
+  },
+  "stream": {
+    "sse_records": 790,
+    "sse_verified_prefix_bytes": 516075,
+    "sse_prefix_sha256": "358d9d4b5be5801f4fa9f0b4e6ccb3665e7f6a5f981b0de50763b67358d5f326",
+    "sse_first_seconds": 123.57799999997951,
+    "sse_last_seconds": 1585.9370000000345,
+    "first_visible_seconds": 123.57799999997951,
+    "first_reasoning_seconds": null,
+    "visible_characters": 3207,
+    "reasoning_characters": 0,
+    "visible_sha256": "d75dae3e5496ec0b13995645c06c8e9330f98af03f1e3b45cf8b5722a2cbc69e",
+    "reasoning_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "finish_markers": [
+      "stop"
+    ],
+    "tool_fragments": 0,
+    "usage": {
+      "completion_tokens": 788,
+      "prompt_tokens": 164,
+      "total_tokens": 952,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timing": {
+      "cache_n": 0,
+      "prompt_n": 164,
+      "prompt_ms": 123522.778,
+      "prompt_per_token_ms": 753.1876707317074,
+      "prompt_per_second": 1.3276903471196217,
+      "predicted_n": 788,
+      "predicted_ms": 1462342.55,
+      "predicted_per_token_ms": 1858.1226810673445,
+      "predicted_per_second": 0.5381775973078264,
+      "draft_n": 404,
+      "draft_n_accepted": 383
+    },
+    "chat_events": 790,
+    "finish_reason": "stop",
+    "done_marker_seen": false,
+    "counter_snapshots": 788,
+    "last_snapshot": {
+      "generated": 788,
+      "drafted": 404,
+      "accepted": 383
+    },
+    "terminal_snapshot": {
+      "generated": 788,
+      "drafted": 404,
+      "accepted": 383
+    },
+    "sha256": "358d9d4b5be5801f4fa9f0b4e6ccb3665e7f6a5f981b0de50763b67358d5f326"
+  },
+  "terminal_stream_verified": true,
+  "grading": {
+    "status": "graded",
+    "receipt": {
+      "returncode": 0,
+      "wall_seconds": 4.19526239996776,
+      "working_set_peak_bytes": 310173696,
+      "available_ram_min_bytes": 8581390336,
+      "packet_sha256": "6a1d630c9b187b5ab19521ece3be521d31d8815244dc8f2197c011b12134dc2e",
+      "stdout_sha256": "89c14795e7f0e3f9f51dd94a799bdd6657cd3962966df940a30a6c83730f3a98",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runtime_pins_sha256": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+      "evaluator_sha256": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+      "fuel_limit": 3900000000,
+      "guest_memory_limit_bytes": 134217728
+    },
+    "frozen_score": {
+      "passed": 34,
+      "total": 34,
+      "checks": [
+        {
+          "label": "invalid 0/1",
+          "passed": true
+        },
+        {
+          "label": "invalid -1/1",
+          "passed": true
+        },
+        {
+          "label": "invalid 1/0",
+          "passed": true
+        },
+        {
+          "label": "invalid 1/-1",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 0",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 1",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 2",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 3",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 4",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 5",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 6",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 7",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 8",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 9",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 10",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 11",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 12",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 13",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 14",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 15",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 16",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 17",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 18",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 19",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 20",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 21",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 22",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 23",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 24",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 25",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 26",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 27",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 28",
+          "passed": true
+        },
+        {
+          "label": "180-operation trace 29",
+          "passed": true
+        }
+      ]
+    }
+  },
+  "source_format": {
+    "python_fence_count": 2,
+    "unclosed_fence": false
+  },
+  "source_screen": {
+    "syntax_ok": true,
+    "classes": [
+      "TTLCache"
+    ],
+    "source_sha256": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+    "whole_answer": false
+  }
+}

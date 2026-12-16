@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 02:29 IST. Close and grade the extended Bonsai CPU run.**
+The model stopped naturally after 788 tokens in 26m 26s. The fenced
+implementation scored 34/34 frozen. The supplemental constructor
+test accepted Boolean capacity and retained a NaN-expiry entry.
+The verified closure releases the next admission window.
+[Extended coding result](../reports/2026-12-17-bonsai-extended-frozen-ttl-lru.md)
+
 **17 December 02:26 IST. Pin Inkling's serving-wrapper reasoning comparison.**
 The direct token reader passed its offline transport controls. The
 serving-wrapper source gives a route to 128- and 512-token reasoning

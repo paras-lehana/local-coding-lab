@@ -308,14 +308,20 @@ The archived perfect frozen cache rejects Boolean and float capacities.
 It still accepts NaN and retains the value after a 1,000,000-tick change.
 [Matched constructor tests](../../../reports/2026-12-16-ttl-constructors-across-archive.md)
 
+On December 17 the extended CPU run completed the same TTL/LRU task
+with one draft proposal and 788 output tokens in 26m 26s. The unchanged
+fenced implementation passed 34/34 frozen checks. It accepted Boolean
+capacity and retained the NaN-expiry entry. The bounded CPU runs ended
+before a complete answer. [Extended CPU result](../../../reports/2026-12-17-bonsai-extended-frozen-ttl-lru.md)
+
 | Area | Verified coverage and next missing evidence |
 |---|---|
 | Identity and provenance | **Done for PTQ1_0.** Publisher model and quant revision, file size and SHA256, pinned Prism CUDA release, reviewed template and the measured launch. Continue matching the same release identity across format variants. |
 | Short requests | **Done for 30 and 40 GPU layers.** Disabled, medium and native xhigh each returned `READY`; each request disabled prompt-cache reuse. Low live and a same-mode warm control remain untried. |
 | Instructions and actual files | **Partial.** Read all six exact files with honest inventory and one Unicode value error. Tool failure recovery and actual reread after an edited file remain untried. |
-| Executable coding | **Partial.** TTL/LRU passed 34/34 frozen checks and failed source-only formatting. The separate NaN input revealed a bug. The other eleven frozen questions need collection and review. |
+| Executable coding | **Partial.** GPU30 and extended one-proposal CPU TTL/LRU each passed 34/34 frozen checks and failed source-only formatting. Both retained the NaN-expiry entry. The extended CPU answer also accepted Boolean capacity. The other eleven frozen questions need collection and review. |
 | Context and memory | **Partial.** One 4K slot, 997 actual populated tokens and four passing f16 replay controls. CPU q8_0 at 40 layers was refused at admission. The 30-layer q8 arm was interrupted by the recorded 0x124 reboot. Larger allocated and occupied cases and resident-page measurement are still open. |
-| Precision and tuning | **Partial.** Matched 30/40 layer greeting pair. Forty layers is the fastest tested phase for greetings. Q2, 48/full placement, matched KV controls and MTP remain untried. |
+| Precision and tuning | **Partial.** Matched 30/40 layer greeting pair. Forty layers is the fastest tested phase for greetings. Four short CPU draft arms and the longer one-proposal CPU coding case have results. Q2, 48/full placement, matched KV controls, and the three-proposal full coding case remain open. |
 | Advertised strengths | **Partial.** Six-file workflow and one exact Hindi status. Full Indic and multimodal fixtures are untried. Native image generation is outside the text/image-understanding artifact's capabilities. |
 | Normal VS Code | **Prepared.** The owned synthetic project is staged. Live greeting, file grounding, saved patch and freshness await the measured 8K cache run. |
 | Decision and reproducibility | **Retained for follow-up.** First evidence supports short questions and bounded Python stateful tasks with review. The Unicode and NaN defects are material for exact edits. No promotion or production availability claim. [Comparison](../../model-comparison.md) · [Task index](../README.md) |

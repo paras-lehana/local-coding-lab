@@ -15,7 +15,7 @@ citation grades unchanged. [Admission and storage evidence](../../../reports/202
 | Work | Evidence in hand | Remaining decision or test |
 |---|---|---|
 | Article intake | All eleven supplied entries have a summary, a local assessment and a test decision in the [article index](../../../articles.md#december-article-by-article-review). The two 35B spellings refer to the same open release. | Keep corrections tied to their original claims and identify the actual artifact when a new title appears. |
-| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,736 attempts and 2,173 configurations. The latest evidence includes cold, exact repeat, middle edit and omission in the same 32K slot. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
+| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,737 attempts and 2,174 configurations. The latest evidence includes the extended Bonsai coding grade and the same-slot 32K context ladder. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
 | Visual diagnostics | Bolt E4B decoded the image before a RAM stop. Qwen3.5 Q6 and Q8 copied 10/12 fields inside fenced arrays and omitted the requested top-level object. Their no-image controls invented diagnostics. | With schema and cue, Q6 and Q8 returned identical finals, passed omission and scored 10/12 fields. Q6 with the severity enum reached 12/12. [Exact enum control](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md) Bolt audio deferred at 6.838 GiB peak available against a 7 GiB entry floor. The Q4/Q6/Q8 severity arms all scored 12/12 with the image. Q4 invented one warning without an image, while both higher quants passed exact omission. [Three-quant vision comparison](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) [Audio admission](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json) [Bolt image decode](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md) · [Matched Qwen controls](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) |
 | Qwen4 editor | Real source reads, exact citations and an initial saved edit have local evidence. The held-out Canvas workspace and both revision grades are prepared. | Verify the changed rule in a fresh read, the second saved patch and the current behavior in the browser. Repeat in Copilot and compare Flash-Next with the same fixture and request budget. |
 | Qwen4 scheduler | The installed CPU build, candidate default and candidate compact each returned exact READY with thinking off and high. The compact build logged its active scheduler. Its reply times were 11.00 and 42.52 s, compared with 11.43 and 43.80 s on stock. | Use one exact coding workload with each runtime before deciding whether the compact scheduler helps beyond greetings. [Native runtime comparison](../../../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) |
@@ -134,13 +134,13 @@ plain. The frozen behavior grade remains open. The result adds
 latency evidence to the CPU draft comparison.
 [Matched Bonsai coding prefix](../../../reports/2026-12-17-bonsai-plain-frozen-ttl-lru.md)
 
-The extended Bonsai CPU run had emitted 501 tokens at 1,037.55 s by
-02:17 IST on December 17. Its visible text matched the bounded
-one-proposal arm byte for byte through that token. This is an in-flight
-observation. Final behavior and completion remain pending. The queue
+The longer Bonsai CPU stream matched the bounded one-proposal arm
+byte for byte through the observed 501-token boundary. It then finished
+in 26m 26s with 34/34 frozen checks and a fenced answer. It accepted
+Boolean capacity and retained the NaN-expiry entry. The queue
 tries Qwen4's changed-rule case first when its memory checks pass, with
 the four-token Strata Inkling qualification as the fallback.
-[Extended Bonsai registration](../../../reports/2026-12-17-bonsai-extended-coding-registration.md) ·
+[Extended Bonsai result](../../../reports/2026-12-17-bonsai-extended-frozen-ttl-lru.md) ·
 [Strata Inkling queue](../../../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md)
 
 The follow-on Strata 0.2.33 source check verified the Windows SM86

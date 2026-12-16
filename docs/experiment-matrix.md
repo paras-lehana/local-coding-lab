@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the completed extended Bonsai CPU coding trial.**
+The ledger has **2,737 attempts across 2,174 configurations**. The
+788-token answer passed 34/34 frozen behavior checks in the extended
+cohort. The 1,200-second rows keep their original outcomes. All 2,736
+earlier seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-extended-frozen-ttl-lru-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-bonsai-extended-frozen-ttl-lru-v1/manifest.json) · [Adoption](../reports/2026-12-17-bonsai-extended-frozen-ttl-lru-adoption.json)
+
 **17 December. Seal the matched plain Bonsai coding prefix.**
 The ledger has **2,736 attempts across 2,173 configurations**. The
 1,200-second plain run reached 383 tokens. The visible bytes match
