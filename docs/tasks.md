@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December 13:12 IST. Close the fourth long context setting and advance to LFM3.**
+Sealed the exact Q4/Q8 finals and the twelve-answer path audit. The duplicate
+citation key leaves two fact and citation grades unset. LFM3 Q6's 2,048-token
+replay loaded after the clean Qwen Job closure and matched the original
+2,117-token render across all six archived returns.
+[Measured result](../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
+· [LFM3 native launch](../reports/2026-12-16-lfm3-q6-final-output2048-launch.json)
+
 **16 December 13:00 IST. Complete the mixed-cache case and preserve the serial handoff.**
 All four Q8/Q4 replies verified. A verbatim path audit distinguishes copied
 inline labels from incorrect files. The next cache case deferred before

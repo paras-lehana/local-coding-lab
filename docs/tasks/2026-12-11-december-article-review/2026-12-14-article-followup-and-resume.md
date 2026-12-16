@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December 13:12 IST. Close the last 18,421-token cache arm and admit LFM3.**
+Q4/Q8 returned two strict JSON failures from repeated citation keys. The
+middle edit returned 7/7 facts and 3/6 paths. All four cache settings now
+have verified terminals and matched per-turn payloads. LFM3 Q6 entered
+native generation on its 2,048-token continuation with 5.68 GiB of available
+RAM and the original 2,117-token rendering. Weighted profiles retain priority.
+[Four-setting result and evidence](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
+· [LFM3 live handoff](../../../reports/2026-12-16-lfm3-q6-final-output2048-launch.json)
+
 **16 December 13:00 IST. Publish the Q8/Q4 result and renew Q4/Q8 admission.**
 The four exact Q8/Q4 terminals verify and the edited answer got all six
 paths. Cold and repeat copied the `File:` label onto the six correct

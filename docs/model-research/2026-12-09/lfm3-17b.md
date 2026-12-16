@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · start the matched 2,048-token Q6 file continuation.**
+The native render matches the earlier capped Q6 run at 2,117 input tokens
+and six archived file returns. The model loaded with 5.68 GiB available
+physical memory. The eventual terminal determines whether to grade it.
+[Verified native launch](../../../reports/2026-12-16-lfm3-q6-final-output2048-launch.json)
+
 **16 December. Measure the longer LFM3 Q6 reply and start long Qwen context.**
 LFM3 spent all 1,536 output tokens in 189.65 seconds after receiving
 six archived tool results, with zero visible text. The original six

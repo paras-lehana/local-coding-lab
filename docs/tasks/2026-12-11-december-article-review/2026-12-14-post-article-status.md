@@ -1,5 +1,12 @@
 # December article review and running comparison
 
+**16 December 13:12 IST. Complete the long four-setting cache comparison.**
+Two Q4/Q8 finals had duplicate citation keys. The edited reply got 7/7 facts
+and 3/6 exact paths. Q4/Q4 used 108 MiB and kept the same measured grades as
+Q8/Q8 at 204 MiB. Ledger coverage is 2,615 attempts and 2,069 configurations.
+LFM3 Q6 has registered its 2,048-token final-turn replay.
+[Four-setting results](../../../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
+
 **16 December 13:00 IST. Mixed CPU cache scores and verified next admission.**
 Q8/Q4 finished all four long-context turns. All three sourced answers got
 7/7 facts. Strict citations scored 0/6, 0/6 and 6/6. The first two cited the

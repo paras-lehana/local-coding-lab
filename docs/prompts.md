@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 13:12 IST | Complete the remaining 18,421-token cache setting and advance to the next model | [Four-setting result and next admission](../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md) |
+
 | 2026-12-16 13:00 IST | Continue the full benchmark plan and safely check RAM before admitting the next model | [Mixed-cache result and next tests](../reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600.md) |
 
 | 2026-12-16 12:29 IST | Review all eleven December articles, update the plan, continue benchmarking, and rank by metric | [Decision and ranking](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
@@ -12004,3 +12006,18 @@ owner handoff.
 ```text
 The mixed-cache test finished and correctly handled the changed source. The last cache setting is retrying after a small memory shortfall. The next LFM3 test is queued, and the larger models retain priority when memory permits.
 ```
+
+## 16 December 2026 — Close all four long-history cache settings and start LFM3
+
+The objective remains to work through the complete model checklists and use
+the next safe admission window autonomously. The final two cold and repeat
+Q4/Q8 replies failed strict JSON because they repeated a citation key. The
+edited answer recovered all seven facts and three bare paths. A separate
+twelve-answer audit preserves exact format failure and ungraded facts for
+the invalid objects. Coverage has 2,615 attempts and 2,069 configurations.
+
+The next LFM3 Q6 replay loaded using the same 2,117 rendered input tokens and
+six archived source returns as the earlier capped runs. It requests 2,048
+output tokens. Verify its terminal stream and score complete visible output.
+[Four cache results](../reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
+· [LFM3 exact launch](../reports/2026-12-16-lfm3-q6-final-output2048-launch.json)

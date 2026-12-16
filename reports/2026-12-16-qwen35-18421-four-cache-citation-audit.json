@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-16",
+  "scope": "Supplementary exact comparison of emitted synthetic paths",
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "official_scores_preserved": true,
+  "cases": [
+    {
+      "precision": "q8_0/q8_0",
+      "case": "cold",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+      "native_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b",
+      "visible_sha256": "5d74e3eb3c65945d0778a1c47d9f1765d8dd52e5df102ae7836ee41ba53add42",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q8_0/q8_0",
+      "case": "repeat",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+      "native_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b",
+      "visible_sha256": "5d74e3eb3c65945d0778a1c47d9f1765d8dd52e5df102ae7836ee41ba53add42",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q8_0/q8_0",
+      "case": "middle-edit",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+      "native_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b",
+      "visible_sha256": "b1b86089bcfe52a1719ec92c7d842d9aa64f425322f78dbc056f4bbd8865f760",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q4_0/q4_0",
+      "case": "cold",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600-native.json",
+      "native_sha256": "b17838a276e6c789eb41c1e78f839ef3d5f186b56841519bf3965097465d0502",
+      "visible_sha256": "5d74e3eb3c65945d0778a1c47d9f1765d8dd52e5df102ae7836ee41ba53add42",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q4_0/q4_0",
+      "case": "repeat",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600-native.json",
+      "native_sha256": "b17838a276e6c789eb41c1e78f839ef3d5f186b56841519bf3965097465d0502",
+      "visible_sha256": "5d74e3eb3c65945d0778a1c47d9f1765d8dd52e5df102ae7836ee41ba53add42",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q4_0/q4_0",
+      "case": "middle-edit",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-q4-kv-extended-600-native.json",
+      "native_sha256": "b17838a276e6c789eb41c1e78f839ef3d5f186b56841519bf3965097465d0502",
+      "visible_sha256": "b1b86089bcfe52a1719ec92c7d842d9aa64f425322f78dbc056f4bbd8865f760",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    },
+    {
+      "precision": "q8_0/q4_0",
+      "case": "cold",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600-native.json",
+      "native_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab",
+      "visible_sha256": "c9a9260a43b3a9735f881284b5a2387c40e711def9eea083dd0272612fea13e4",
+      "strict_schema": true,
+      "counts": {
+        "exact": 0,
+        "correct-path-with-inline-label": 6,
+        "incorrect-source-path": 0,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "File: docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "healthPath": {
+          "emitted": "File: docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "region": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "retryLimit": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "enabled": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "archiveTag": {
+          "emitted": "File: docs/policy/end.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "correct-path-with-inline-label"
+        }
+      }
+    },
+    {
+      "precision": "q8_0/q4_0",
+      "case": "repeat",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600-native.json",
+      "native_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab",
+      "visible_sha256": "c9a9260a43b3a9735f881284b5a2387c40e711def9eea083dd0272612fea13e4",
+      "strict_schema": true,
+      "counts": {
+        "exact": 0,
+        "correct-path-with-inline-label": 6,
+        "incorrect-source-path": 0,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "File: docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "healthPath": {
+          "emitted": "File: docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "region": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "retryLimit": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "enabled": {
+          "emitted": "File: docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "correct-path-with-inline-label"
+        },
+        "archiveTag": {
+          "emitted": "File: docs/policy/end.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "correct-path-with-inline-label"
+        }
+      }
+    },
+    {
+      "precision": "q8_0/q4_0",
+      "case": "middle-edit",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600-native.json",
+      "native_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab",
+      "visible_sha256": "5ce996929c0681d7da7eab66c4bd8cc79d0db159abb25cf27dcff64a37858930",
+      "strict_schema": true,
+      "counts": {
+        "exact": 6,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 0,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "exact"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/start.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "exact"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/end.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "exact"
+        }
+      }
+    },
+    {
+      "precision": "q4_0/q8_0",
+      "case": "cold",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600-native.json",
+      "native_sha256": "cec0eecab3c9b8875ef7ca570b501c6ed342d8a01b2963a7b44eca7a9fd6e31f",
+      "visible_sha256": "0f378e88f136b2ff804421db3ac0a24beb274f075edb138c7aa841e6618c9011",
+      "strict_schema": false,
+      "duplicate_keys": [
+        "service"
+      ],
+      "counts": null,
+      "fields": null
+    },
+    {
+      "precision": "q4_0/q8_0",
+      "case": "repeat",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600-native.json",
+      "native_sha256": "cec0eecab3c9b8875ef7ca570b501c6ed342d8a01b2963a7b44eca7a9fd6e31f",
+      "visible_sha256": "0f378e88f136b2ff804421db3ac0a24beb274f075edb138c7aa841e6618c9011",
+      "strict_schema": false,
+      "duplicate_keys": [
+        "service"
+      ],
+      "counts": null,
+      "fields": null
+    },
+    {
+      "precision": "q4_0/q8_0",
+      "case": "middle-edit",
+      "native": "2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600-native.json",
+      "native_sha256": "cec0eecab3c9b8875ef7ca570b501c6ed342d8a01b2963a7b44eca7a9fd6e31f",
+      "visible_sha256": "b1b86089bcfe52a1719ec92c7d842d9aa64f425322f78dbc056f4bbd8865f760",
+      "strict_schema": true,
+      "counts": {
+        "exact": 3,
+        "correct-path-with-inline-label": 0,
+        "incorrect-source-path": 3,
+        "copied-fact-value": 0,
+        "other-non-string-value": 0
+      },
+      "fields": {
+        "service": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "healthPath": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/start.md",
+          "outcome": "incorrect-source-path"
+        },
+        "region": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "retryLimit": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "enabled": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/region.md",
+          "outcome": "exact"
+        },
+        "archiveTag": {
+          "emitted": "docs/policy/region.md",
+          "expected": "docs/policy/end.md",
+          "outcome": "incorrect-source-path"
+        }
+      }
+    }
+  ],
+  "normalized_command_sha256": "56eb7bd52337205d6e2f8bc21d657fd40cb26d13dae812330248777992109d01",
+  "matched_payload_sha256_by_turn": {
+    "cold": "084d098458cb38add78451f0dbf8aa6f358d46f7332d193454cbbf0508d29292",
+    "repeat": "a3f9fea515bba33c159ae5d0548b4023f31453563993e9d640dbf2a5691a576b",
+    "middle-edit": "6cb9b90b5b72f4d21ef4791f67fecd404074336ad3fc1220f59d02aa6a1d75b1",
+    "omitted-history": "ee43f93b60f98d763aaaa6ccd4a31fdfe38e246ca09a0bc606890286c99feb3e"
+  },
+  "deadline_seconds_by_setting_and_turn": {
+    "q8_0/q8_0": {
+      "cold": 360,
+      "repeat": 360,
+      "middle-edit": 360,
+      "omitted-history": 360
+    },
+    "q4_0/q4_0": {
+      "cold": 600,
+      "repeat": 600,
+      "middle-edit": 600,
+      "omitted-history": 600
+    },
+    "q8_0/q4_0": {
+      "cold": 600,
+      "repeat": 600,
+      "middle-edit": 600,
+      "omitted-history": 600
+    },
+    "q4_0/q8_0": {
+      "cold": 600,
+      "repeat": 600,
+      "middle-edit": 600,
+      "omitted-history": 600
+    }
+  }
+}

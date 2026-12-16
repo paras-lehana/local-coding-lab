@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Complete all four cache settings at 18,421 occupied tokens.**
+Q4/Q4 preserved the Q8/Q8 scores and saved 96 MiB of CPU KV. Q4/Q8 repeated
+a citation key twice, then returned seven facts and three exact paths on
+the edited turn. The ledger has 2,615 attempts and 2,069 configurations.
+[Four-setting comparison](reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600.md)
+
 **16 December. Compare strict citations after a source edit.** The 18,421-token
 Q8/Q4 CPU cache test used 156 MiB and recovered all six exact paths after the
 edit. Cold and repeat selected the right files with an extra `File:` label.

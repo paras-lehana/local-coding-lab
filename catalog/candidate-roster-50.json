@@ -1760,11 +1760,21 @@
         "context_long_q4_cpu_extended": "Under a 600-second per-request deadline, each of the three 18,421-token Q4/Q4 source-backed turns scored 7/7 facts and 3/6 citations. The omission returned exact UNKNOWN. Repeat reused 18,417 tokens and edit reused 9,097. All four stream terminals and the empty Job verified.",
         "context_long_mixed_cpu_extended": "Q8 keys and Q4 values used 156 MiB of CPU KV and recovered 7/7 facts on each 18,421-token turn. Strict paths scored 0/6, 0/6 and 6/6 on cold, repeat and edit. The first two copied the inline File label onto all six otherwise correct paths. The omitted history returned exact UNKNOWN.",
         "context_long_citation_prefix_audit": "The supplemental path audit matched nine original replies and preserved all strict grades. The reference Q8/Q8 and Q4/Q4 misattributed three citations per source-backed turn. Mixed Q8/Q4 selected the correct files in every turn but emitted the inline File label on cold and repeat.",
+        "context_long_reverse_cpu_extended": "The final Q4-key/Q8-value case used 156 MiB CPU KV. Both cold and repeat contained a duplicate service citation key and failed strict JSON, with facts and citations left unset. The edited turn scored 7/7 facts and 3/6 exact paths. All four terminals and the matched payloads verified.",
+        "context_long_four_cache_audit": "All four settings used matching request payloads and identical native arguments outside the two KV controls. Q4/Q4 used 96 MiB less KV than Q8/Q8 with the same facts and exact paths. The supplemental audit preserves all strict grades and records the two duplicate-key responses without assigning fact or citation grades.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "context_long_reverse_cpu_extended": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-reverse-kv-extended-600-native.json",
+          "evidence_sha256": "cec0eecab3c9b8875ef7ca570b501c6ed342d8a01b2963a7b44eca7a9fd6e31f"
+        },
+        "context_long_four_cache_audit": {
+          "evidence_reference": "reports/2026-12-16-qwen35-18421-four-cache-citation-audit.json",
+          "evidence_sha256": "71b94b81713478114c24decfcea01db7b8fc010e1d80040b8e824d8413c87d7b"
+        },
         "context_long_mixed_cpu_extended": {
           "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-mixed-kv-extended-600-native.json",
           "evidence_sha256": "c4e45c8110bd4a3656ab96220b315840a17ec430a280778ff7189b39947c55ab"
