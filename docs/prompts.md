@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 03:06 IST | Measure Inkling's six-file prompt and advance to a matched 3K slot | [Admission evidence](../reports/2026-12-17-inkling-linked-sources-admission.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- The Inkling launcher verified all six frozen instruction files. The 3K run received the same 1,796-token prompt and 384-token reply budget that exceeded the 2K slot. It is processing the prompt.
+- The patched Strata probe stayed unloaded when RAM dipped just below 8 GiB during final admission. The next observer is queued behind the 3K result and checks the launch window after verifying the model.
+```
+
 | 2026-12-17 02:49 IST | Grade Compact32 Inkling and isolate a Strata startup allocation | [Coding result](../reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128.md) · [Strata patch](../experiments/strata/inkling-gguf-section1-borrow.md) |
 
 #### G. Manager Copy Block

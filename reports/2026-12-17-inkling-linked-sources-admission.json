@@ -1,0 +1,46 @@
+{
+  "schema": "local-coding-lab/inkling-linked-files-admission-pair-v1",
+  "gpu_borrow": {
+    "outcome": "prelaunch-ram-admission",
+    "native_jobs_started": 0,
+    "native_prompt_requests": 0,
+    "sample_count": 104,
+    "qualifying_samples": 9,
+    "last_qualifying_ram_gib": 8.020156860351562,
+    "final_sample_delay_seconds": 9.038666009902954,
+    "final_ram_gib": 7.986209869384766,
+    "final_commit_gib": 11.501594543457031,
+    "final_vram_mib": 6260.0,
+    "entry_ram_floor_gib": 8,
+    "terminal_sha256": "ca665b924f407fbee5622ad11b3351bd499557d932b7b11e994ba495001fe526",
+    "samples_sha256": "8338a3cf9541d3fe947d69f15809602098dd481715471f6e05d114660cebba36",
+    "admission_sha256": "4dd23dc031d64e645a2a35c89eafb63e7f0343ff7105befb75c30491bafaa909"
+  },
+  "cpu_2k": {
+    "input_tokens": 1796,
+    "output_allowance": 384,
+    "render_sha256": "5ea24086a181d2b2258c51f1427496f8d9c9b93f427bf8eafed99ac5a16c2289",
+    "token_vector_sha256": "016d69e8671337669b13196d74a650660dcdd69c1cbfae904c520ef52f937201",
+    "exact_supplied_sources": [
+      ".claude/CLAUDE.md",
+      ".github/copilot-instructions.md",
+      "AGENTS.md",
+      "docs/hosts/studio.md",
+      "docs/policies/local-overrides.md",
+      "docs/policies/runtime.md"
+    ],
+    "slot": 2048,
+    "outcome": "context-preflight-refused",
+    "native_jobs_started": 1,
+    "native_prompt_requests": 0,
+    "minimum_total_tokens": 2180,
+    "shortfall_tokens": 132,
+    "owned_job_sha256": "d0090ecafbd628da45c27e495b93b3a1ad6a52f7bd4085d8f891ecafaa16c7f9",
+    "result_sha256": "e0ef1ad8775ad0c6ac25a82e76eb99c903a46092d7b3dff4f961e0a143dcc9df",
+    "input_sha256": "7fe483e857ddc57229d8d8e3677500902f2099f032334763176cb029faa794b5",
+    "events_unchanged": true,
+    "working_set_limit_gib": 1.5
+  },
+  "cpu_followup_registration_sha256": "4ce96fc3281272ea00abfe3ddc79e54cd58a77a8831053c005bf3762dfc194f7",
+  "coded_or_grounded_score": null
+}

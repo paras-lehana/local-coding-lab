@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 03:06 IST. Calibrate the linked-file prompt and use a 3K slot.**
+The 2K client verified all six supplied file returns and measured
+1,796 input tokens. The 384-token response could not fit. A 3K arm
+keeps the exact input and response budget and reached native prefill.
+The Strata borrower stayed unloaded when the final RAM reading missed
+its 8 GiB floor. A revised observer waits for the 3K grading receipt.
+[Both admission receipts and the 3K follow-up](../reports/2026-12-17-inkling-linked-sources-admission.md)
+
 **17 December 02:49 IST. Grade Compact32 CPU TTL/LRU and build the Strata allocation change.**
 Compact32 passed 34/34 in 364.17 seconds on the same rendered cache
 prompt as the portable arm. The fenced source failed raw formatting.
