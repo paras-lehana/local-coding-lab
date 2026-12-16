@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December 21:40 IST. Renew Bonsai's frozen coding admission.**
+The one-proposal TTL/LRU run claimed the compact slot but its internal
+admission window peaked at **9.257 GiB** available commit against the
+**9.5 GiB** entry requirement. It sent zero requests. The renewed
+observer carries the identical prompt, settings and deadline. The
+weighted owner resumed and the 16K Qwen4 source-edit plan stayed queued.
+[Exact admission and retry pins](../../../reports/2026-12-16-bonsai-frozen-ttl-first-admission.json)
+
 **16 December 21:37 IST. Close the QAD Q8-cache seeds and register the full Bonsai cache task.**
 Seed 73 lost four carried-stock checks with Q8 K/V. Seed 75 reached the
 output cap, though its unchanged inner code still passed 9/18 in a
