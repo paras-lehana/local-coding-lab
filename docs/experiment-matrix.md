@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**16 December. Seal the Qwen3 Q8 2K opening.** The stock catalog produced
+five stream fragments with the same 393-token render as the 16K reference.
+Available RAM crossed the stop floor before a complete call, and the
+read-only condition sent zero requests. The ledger now has **2,662 attempts
+across 2,116 configurations**, preserving the previous 2,661 attempt seals.
+[Canonical adoption](../reports/2026-12-16-qwen3-q8-sync-opening-2k-adoption.json)
+· [Configuration tables](../reports/2026-12-16-experiment-tables-qwen3-q8-sync-opening-2k-v1/index.md)
+
 **16 December. Seal the stock Qwen3 Q8 sync-planner opening.** The
 393-token native request produced two tool calls and the collector
 executed neither. No source or behavior grade was assigned. The ledger

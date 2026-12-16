@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "fixture": "sync-planner-v1",
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "status": "observer-sampled; native collection awaiting verified weighted startup and 16K load headroom",
+  "serial_admission_plan_sha256": "4d0a2304df18f3e329f53ea1d0dc6562c1fece58b958ab297817ac7723a0f924",
+  "observer_source_sha256": "e5bb92d6850284967a91c40a04eeb50ecbd348fc7d07e313a14340a79a453088",
+  "native_plan_sha256": "866418c668236afd3da173085fc546534c90efcfadf8abd8417a2af8b0b3b986",
+  "entry_ram_gib": 10,
+  "entry_available_commit_gib": 12,
+  "slot_tokens": 16384,
+  "output_tokens": 2048,
+  "effort": "high",
+  "reasoning_budget_tokens": 512,
+  "serial_decision_checks_passed": 6,
+  "native_requests_dispatched_at_checkpoint": 0,
+  "transition_order": [
+    "current weighted owner and any jobs close",
+    "weighted Qwen4 startup is recorded",
+    "16K entry memory qualifies on three successive samples",
+    "registered runner validates startup Job receipt and owns the native collection"
+  ]
+}

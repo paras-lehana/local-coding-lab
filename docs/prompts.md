@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-16 18:04 IST | Continue the full model checklist, look for safely reclaimable RAM and progress while the weighted queue waits | [Short opening and RAM stop](../reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json) · [Weighted Qwen4 handoff](../reports/2026-12-16-qwen4-native-sync-serial-admission.json) |
+
 | 2026-12-16 17:50 IST | Continue the checklist, inspect safely reclaimable RAM and advance without waiting for an approval | [Qwen3 Q8 tool opening](../reports/2026-12-16-qwen3-q8-native-sync-16k-stock.json) · [Read-only retry and RAM evidence](../reports/2026-12-16-qwen3-q8-sync-read-opening-admission.json) · [Article takeaways](../articles.md#december-article-by-article-review) |
 
 | 2026-12-16 17:32 IST | Continue the full checklist across available residency settings and advance to the next eligible model | [Matched LFM3 Q6 implementation](../reports/2026-12-16-qwen35-attachment-implementation.md) · [Current comparison and remaining cases](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |

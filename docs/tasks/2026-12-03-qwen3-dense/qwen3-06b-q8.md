@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**16 December. Measure the same opening on the smaller CPU slot.** The
+2K stock arm matched the 16K render and token vector at 393 tokens.
+Five fragments arrived. The server then stopped at 2.404 GiB available
+host RAM with a 0.779 GiB peak sampled model working set. Neither arm
+produced a complete result and the read-only request remains open at 16K.
+[Resource stop and timings](../../../reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json)
+
 **16 December. Run the native sync-planner opener at 16K.** With thinking
 off, Qwen3 produced two calls from the 393-token opening prompt. One read
 `CLAUDE.md` and the other tried to write to it. The collector rejected both

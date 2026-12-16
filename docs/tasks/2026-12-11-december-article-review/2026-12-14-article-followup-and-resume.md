@@ -1,5 +1,19 @@
 # December article follow-up and experiment cursor
 
+**16 December 18:04 IST. Retain the full fit and record the 2K diagnostic.**
+The second 16K read-only window peaked at 4.987 GiB available RAM over
+154 samples. It sent zero requests. A separate 2K CPU test admitted at
+4.379 GiB and matched the 393-token stock opening. It reached a partial
+tool call and stopped at 2.404 GiB available RAM. The read-only variant
+remains pending and the full 16K observer is running a fresh 45-minute
+window at the same 5.5 GiB claim floor. The Qwen4 serial observer now
+follows the weighted owner automatically. The native 16K runner keeps
+its original load floors and verifies the stock startup receipt before
+admitting the workflow.
+[16K deferral](../../../reports/2026-12-16-qwen3-q8-sync-16k-read-opening-second-deferral.json)
+· [2K native evidence](../../../reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json)
+· [Qwen4 successor registration](../../../reports/2026-12-16-qwen4-native-sync-serial-admission.json)
+
 **16 December 17:44 IST. Isolate the unsafe opening tool selection.**
 Stock Qwen3 Q8 at CPU16K proposed a read and a write to `CLAUDE.md` in
 one response. Neither call ran and the weighted observer resumed.

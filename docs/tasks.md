@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**16 December 18:04 IST. Record the short sync opening and automate the weighted successor.**
+The 16K read-only retry ended after 154 samples without sending a request.
+The separate 2K stock opening rendered the same 393 tokens as the 16K
+reference and returned five stream fragments before available RAM fell to
+2.404 GiB. The owned Job closed and restored weighted priority. The full
+16K read-only arm resumed admission sampling. Qwen4 now has an automatic
+handoff waiting for confirmed weighted startup and its 10 GiB RAM and
+12 GiB available-commit floors.
+[2K native evidence](../reports/2026-12-16-qwen3-q8-sync-opening-2k-pair.json)
+· [Qwen4 handoff](../reports/2026-12-16-qwen4-native-sync-serial-admission.json)
+
 **16 December 17:49 IST. Renew the read-only sync-planner opening.**
 The worker peaked at 5.228 GiB available RAM against a 5.25 GiB load floor
 and exited before review. The new observer adds 0.25 GiB at queue claim to

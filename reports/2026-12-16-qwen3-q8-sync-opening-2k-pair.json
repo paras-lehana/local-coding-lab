@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3 0.6B Q8_0",
+  "runtime": "b11838-noprefetch-cpu-v1",
+  "fixture": "sync-planner-v1 opening only",
+  "slot_tokens": 2048,
+  "output_tokens": 128,
+  "model_profile_sha256": "262e9524248b61547c04278a7a369eca214d8fe8604c721087dee4e51a34eadc",
+  "plan_sha256": "815e283d024ae817f9aa5abef5db6a8444c3196df547cdbacc60fbc78babf30f",
+  "terminal_sha256": "d52f55279cbb3b39264f8ee274f23275b7c48353cb1e3731e3526f203e111566",
+  "status": "native-scope-closed",
+  "counts": {
+    "samples": 16,
+    "maximum_ram_gib": 4.528339385986328,
+    "maximum_commit_gib": 5.035064697265625,
+    "maximum_eligible_streak": 3
+  },
+  "behavior_grade": null,
+  "admission_ram_gib": 4.378761291503906,
+  "admission_commit_gib": 4.475257873535156,
+  "job_receipt_sha256": "55399ca3aabf8027f4fa709b5c723c1f36fbcd3cf077b72e3eceee6a9124f3e1",
+  "weighted_observer_restored": true,
+  "minimum_available_ram_gib": 2.404430389404297,
+  "maximum_sampled_model_resident_gib": 0.7794647216796875,
+  "native_stop_reason": "ram_free_gib below 2.5 or unavailable",
+  "native_error": "ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host",
+  "closed_cases": {},
+  "attempted_conditions": [
+    "full"
+  ],
+  "commands_executed": 0,
+  "partial_cases": {
+    "full": {
+      "request_sha256": "a33b1141050022fd0ebcf975d43be64d0569a030bebc995a7455b52de13168de",
+      "stream_sha256": "3fb545bbc5cdd44ceaf458c876224764ed59c6e0a091bf409c773157ba999cf4",
+      "render": {
+        "input_tokens": 393,
+        "render_sha256": "fadd5ff96eb576280fc9341655e69b6a2eba7f62c8c95c933187d1913c061dfb",
+        "token_vector_sha256": "4345a59d651819018474b1a054b7f1cf9e77c95158f72447dfcae09d0e41a22a"
+      },
+      "terminal": null,
+      "first_event_seconds": 12.125,
+      "last_event_seconds": 13.202999999979511,
+      "events_received": 5,
+      "matched_16k_render_and_token_vector": true
+    }
+  }
+}
