@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5-0.8B Q6_K",
+  "case": "event-reconciliation-v1",
+  "status": "serial-successor-waiting",
+  "native_requests_dispatched": 0,
+  "source": {
+    "native_report": "reports/2026-12-15-qwen35-2k-matched-event-native.json",
+    "report_sha256": "f3013f5f5511857815fd913f9ec0dc42f870b1f806b1f873d404dfdd6d744e39",
+    "request_sha256": "e2a09613ae6815ab816885046b49af85dd6a4e0834be43216571344a3f085976",
+    "render_sha256": "709ab575f10edb2f4592b788b13100dd544b4965163fa6db3f1ad33bc3abcf81",
+    "job_sha256": "8947d4521d25eaeceefffc8b109fb2a048e53437155dfd1a9cce82453fc7594f",
+    "finish_reason": "length"
+  },
+  "extended_arm": {
+    "input_tokens": 352,
+    "slot_tokens": 2048,
+    "remaining_token_allowance_after_128_reserved": 32,
+    "output_tokens_from": 1024,
+    "output_tokens_to": 1536,
+    "request_seconds": 150,
+    "job_seconds": 240,
+    "cache_K": "q8_0",
+    "cache_V": "q8_0",
+    "cache_device": "cpu",
+    "thinking": false,
+    "previous_command_sha256": "eb600dd11242b27e6024c33ccf86aa96fe18a5446d948450fba80de822220426"
+  },
+  "bounded_profile": {
+    "report": "reports/2026-12-16-qwen35-q6-bounded-inventory-native.json",
+    "report_sha256": "9467c28820cb32b61f457f5a982c5302d5f199bd3e44b33221ed83c971750c55",
+    "resource_floors": {
+      "load_min_ram_free_gib": 4.25,
+      "load_min_commit_available_gib": 4.75,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3,
+      "stop_min_commit_available_gib": 3,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    },
+    "working_set_gib": 1.0,
+    "hard_job_bytes": 1342177280,
+    "admission_streak": 3,
+    "disk_reserve_gib": 12.5
+  },
+  "serial": {
+    "process_pid": 129396,
+    "predecessor_pid": 126856,
+    "weighted_observer_pid": 126584,
+    "weighted_order": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ],
+    "watcher_receipt_sha256": "a6354b2ec46db36838dfdbb579be4cc9b64c64c4edeb3dbff04f033367b4f157",
+    "controller_sha256": "f7ab5212100a5cec1480fd9c1745c3d60ecd15643d29b47d5dca794b3b67d100"
+  },
+  "verified": {
+    "case_input_token_parity": true,
+    "payload_change_only_max_tokens": true,
+    "exact_native_argv": true,
+    "admission_selector_boundary_checks": 5,
+    "stream_controls": 3
+  }
+}

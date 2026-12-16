@@ -1,5 +1,13 @@
 # Prompt log — Local Coding Lab
 
+**16 December. Queue the longer Qwen3.5 Q6 coding answer after mixed KV.**
+The exact event prompt previously used all 1,024 output tokens. The
+successor keeps the same 352-token input and native command, gives
+the answer 1,536 tokens, and uses the measured 1 GiB CPU working-set
+profile. It still needs 4.25 GiB available RAM and 4.75 GiB available
+commit. It yields to the six-profile queue and has sent zero requests.
+[Verified staging and launch requirements](../reports/2026-12-16-qwen35-q6-event-1536-bounded-continuation.json)
+
 **16 December. Hold the four prompts and checkpoint settings fixed across KV types.**
 [Request parity and native comparison](../reports/2026-12-16-qwen35-q4-4125-context-cp4-f16.md)
 
