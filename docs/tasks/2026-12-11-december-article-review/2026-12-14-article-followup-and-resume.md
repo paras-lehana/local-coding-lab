@@ -1,5 +1,14 @@
 # December article follow-up and experiment cursor
 
+**16 December. Queue LFM3 after the bounded Qwen coding run.**
+LFM3 Q6 previously used 1,024 output tokens without visible text
+after receiving six archived tool results. Its 1,536-token replay
+retains all request bytes from the prior admission attempt, the
+same CPU command, and its original 5.20 GiB RAM and 5.0 GiB commit
+launch checks. The successor waits for the verified Qwen closure
+and yields to an eligible weighted profile.
+[Exact settings and dry handoff](../../../reports/2026-12-16-lfm3-q6-output1536-after-qwen-staging.json)
+
 **16 December. Advance from long mixed KV to the Q6 coding test.**
 The Q8/Q4 observer closed after 194 samples and zero requests.
 Available RAM peaked at 4.51 GiB and commit at 4.91 GiB. The
