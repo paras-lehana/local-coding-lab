@@ -3652,7 +3652,8 @@
         "matched_short_stream_speculation": "Plain, loaded-and-blocked, one-proposal and three-proposal CPU controls emitted identical 32-token prefixes. One accepted 15/15 with 104.32 s wall time. Three accepted 22/24 with 104.20 s wall time and a later first token. These are telemetry controls.",
         "frozen_ttl_lru_one_proposal_cpu": "The 4K F16 CPU run reached its 512-token cap in 1,179.13 seconds. The stream accepted 250 of 261 proposed tokens and ended inside put with an open Markdown fence. No complete implementation or frozen behavior score. The paired plain case ended at the deadline after 383 tokens. Three-proposal and extended completion cases remain open.",
         "frozen_ttl_lru_plain_cpu": "The plain 4K CPU reply hit the deadline after 383 streamed tokens. Its visible bytes matched the one-proposal prefix. No frozen behavior grade.",
-        "frozen_ttl_lru_extended_one_proposal_cpu": "In the extended 4K CPU cohort, Bonsai completed 788 output tokens in 1,585.94 seconds, passed 34/34 frozen behaviors and accepted 383/404 draft tokens. It delivered fenced Python. The separate full plain-decoding comparison remains open.",
+        "frozen_ttl_lru_extended_one_proposal_cpu": "In the extended 4K CPU cohort, Bonsai completed 788 output tokens in 1,585.94 seconds, passed 34/34 frozen behaviors and accepted 383/404 draft tokens. It delivered fenced Python.",
+        "frozen_ttl_lru_extended_plain_cpu": "Plain decoding completed the same byte-identical 788-token answer in 2,355.48 seconds and passed 34/34 in its own isolated run. The raw-source format failed. The identical implementation retains the NaN-lifetime and Boolean-capacity constructor defects.",
         "frozen_ttl_lru_extended_constructors": "The completed one-proposal implementation accepted Boolean capacity and NaN TTL. A NaN entry remained accessible after the clock advanced to one million. Fractional TTL expired at the exact boundary.",
         "full_checklist_complete": false
       },
@@ -3663,6 +3664,7 @@
         "frozen_ttl_lru_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json", "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"},
         "frozen_ttl_lru_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-frozen-ttl-lru-native.json", "evidence_sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"},
         "frozen_ttl_lru_extended_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-native.json", "evidence_sha256": "2f43d7f75975b28f08721ff937ac7d14d276d930a4da81764b34a1530a9438c9"},
+        "frozen_ttl_lru_extended_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru-native.json", "evidence_sha256": "c67ba658e4e220cc50cbc61b0d103aad87df9dbf9edf8c890bba5bfccefa10ea"},
         "frozen_ttl_lru_extended_constructors": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-constructors.json", "evidence_sha256": "31987a979c39dc9a07dca3cff9dc968c454a379ab132adc779c085ddd1f4e749"},
         "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},

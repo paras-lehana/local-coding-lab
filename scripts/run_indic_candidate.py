@@ -163,10 +163,40 @@ def engine_inventory() -> dict:
     """Detect known native/Python engines without copying all command lines."""
     script = r"""
 $ErrorActionPreference='Stop'
+function Test-PythonInference([string]$CommandLine) {
+  $family='strata(?:_cli|_control|_serve)?|vllm|sglang|text_generation_server'
+  $tokens=@([regex]::Matches($CommandLine, '"[^"]*"|[^\s"]+') |
+    ForEach-Object { $_.Value.Trim('"') })
+  for ($index=1; $index -lt $tokens.Count; $index++) {
+    $token=$tokens[$index]
+    if ($token -eq '-m') {
+      if ($index+1 -ge $tokens.Count) { break }
+      $module=$tokens[$index+1]
+      if ($module -eq 'uvicorn') { return ($CommandLine -match $family) }
+      return ($module -match ('^(?:'+$family+'|serve\.server)(?:\.|$)'))
+    }
+    if ($token -eq '-c') { return ($CommandLine -match $family) }
+    if ($token -eq '-W' -or $token -eq '-X') { $index++; continue }
+    if ($token -eq '--') {
+      $index++
+      if ($index -ge $tokens.Count) { break }
+      $token=$tokens[$index]
+    } elseif ($token.StartsWith('-')) {
+      continue
+    }
+    # Match engine entrypoints, without treating their parent directories or
+    # data arguments as evidence of an inference process.
+    if ($token -match '(?:^|[\\/])(?:terminal[\\/])?serve[\\/]server\.py$') { return $true }
+    if ($token -match ('(?:^|[\\/])(?:'+$family+')(?:[._-]server)?\.py$')) { return $true }
+    if ($token -match '(?:^|[\\/])(?:vllm|sglang|text_generation_server)[\\/].+\.py$') { return $true }
+    return $false
+  }
+  return ($CommandLine -match $family)
+}
 $rows=@(Get-CimInstance Win32_Process)
 $engines=@($rows | Where-Object {
   $_.Name -match '^(llama-(server|cli|bench)|strata.*|ollama_llama_server|vllm|text-generation-server)\.exe$' -or
-  ($_.Name -match '^python(w|[0-9.]*)?\.exe$' -and $_.CommandLine -match '(strata|vllm|sglang|text_generation_server)') -or
+  ($_.Name -match '^python(w|[0-9.]*)?\.exe$' -and (Test-PythonInference $_.CommandLine)) -or
   ($_.Name -eq 'ollama.exe' -and $_.CommandLine -match '\brunner\b')
 } | ForEach-Object { [pscustomobject]@{
   pid=[int]$_.ProcessId; name=$_.Name

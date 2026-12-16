@@ -146,6 +146,37 @@ class IndicControllerTests(unittest.TestCase):
             request.assert_not_called()
             launch.assert_not_called()
 
+    @unittest.skipUnless(controller.sys.platform == "win32", "Windows PowerShell inventory")
+    def test_inventory_distinguishes_engine_entrypoints_from_waiting_runs(self) -> None:
+        """A benchmark directory name cannot make a Python observer an engine."""
+        commands = {
+            1: r'"C:\Program Files\Python\python.exe" -B E:\llm\runs\strata-telemetry\build_when_idle.py run',
+            2: r'python -B E:\llm\runs\after-strata\advance_editor.py observe',
+            3: r'python -B "E:\llm\Strata Engine\terminal\serve\server.py" --port 8080',
+            4: r'python -m vllm.entrypoints.openai.api_server --port 8000',
+            5: r'python -m sglang.launch_server --port 30000',
+            6: r'python E:\llm\Strata\terminal\strata.py serve',
+            7: r'python E:\scripts\evaluate.py --report E:\llm\strata-results.json',
+            8: r'python -X utf8 -m text_generation_server.cli',
+        }
+        rows = [{"ProcessId": pid, "Name": "python.exe", "CommandLine": command}
+                for pid, command in commands.items()]
+        rows += [{"ProcessId": 9, "Name": "llama-server.exe", "CommandLine": "llama-server.exe"},
+                 {"ProcessId": 10, "Name": "ollama.exe", "CommandLine": "ollama.exe serve"},
+                 {"ProcessId": 11, "Name": "ollama.exe", "CommandLine": "ollama.exe runner"}]
+        real_query = controller.powershell_json
+
+        def fixture_query(script):
+            fixture = json.dumps(rows).replace("'", "''")
+            data = f"$rows=@(ConvertFrom-Json -InputObject '{fixture}' | ForEach-Object {{ " \
+                   "$_ | Add-Member -NotePropertyName CreationDate -NotePropertyValue ([datetime]'2026-12-17'); $_ })"
+            return real_query(script.replace("$rows=@(Get-CimInstance Win32_Process)", data))
+
+        with patch.object(controller, "powershell_json", side_effect=fixture_query):
+            result = controller.engine_inventory()
+        self.assertEqual({row["pid"] for row in result["engines"]}, {3, 4, 5, 6, 8, 9, 11})
+        self.assertEqual(result["ollama_process_count"], 2)
+
     def test_clean_admission_queries_wmi_once(self) -> None:
         """Keep the process, Ollama and port checks on the normal entry path."""
         inventory = {"engines": [], "ollama_process_count": 1}

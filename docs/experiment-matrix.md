@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the completed extended Bonsai plain comparison.**
+The ledger has **2,743 attempts across 2,180 configurations**. Plain
+decoding finished with the same 788-token answer as one-proposal MTP.
+The separate isolated rerun passed all 34 frozen cache checks. All
+2,742 earlier attempt seals remain intact.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-plain-extended-frozen-ttl-lru-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-bonsai-plain-extended-frozen-ttl-lru-v1/manifest.json) · [Adoption](../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru-adoption.json)
+
 **17 December. Seal the Inkling reasoning and reply-budget controls.**
 The ledger has **2,742 attempts across 2,179 configurations**. The
 32-token per-block control completed and scored 7/9 facts and 6/8

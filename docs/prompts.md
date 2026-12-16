@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 04:29 IST | Finish the Bonsai comparison, grade its exact output and release the next admission checks | [Final comparison and handoff](../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Both Bonsai runs finished with identical 788-token answers and passed 34/34 frozen checks. Drafting finished 12 minutes 50 seconds sooner. Both replies were fenced and the identical implementation still accepts NaN TTL and Boolean capacity.
+- I corrected an engine-inventory false positive that had held up grading. The exact retry passed, and Strata is now checking fresh build headroom.
+- The Qwen4 editor reread and Bonsai residency control remain in the queue. Your apps stayed open.
+```
+
 | 2026-12-17 04:14 IST | Verify Bonsai paging behavior and prepare the exact-answer closeout | [Counters and follow-up](../reports/2026-12-17-bonsai-plain-residency-and-page-faults.md) |
 
 #### G. Manager Copy Block

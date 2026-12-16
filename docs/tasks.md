@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 04:29 IST. Close and grade the extended plain Bonsai run.**
+Plain and one-proposal MTP completed the same 788-token answer. Both
+isolated frozen evaluations passed 34/34. Plain took 39m 15s and MTP
+26m 26s. The first grading preflight flagged passive Python observers
+as engines. The inventory regression is fixed, the exact source was
+graded, and the restarted Strata observer is checking build headroom.
+[Matched final and admission repair](../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md)
+
 **17 December 04:14 IST. Measure plain Bonsai page faults and register a residency control.**
 Ten passive samples recorded a median of 453,962 process page faults
 per second with zero system disk-backed page reads in eight samples.

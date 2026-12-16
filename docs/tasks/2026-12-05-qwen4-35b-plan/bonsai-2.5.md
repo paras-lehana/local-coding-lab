@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Close the full plain and one-proposal comparison.**
+Both extended replies completed at 788 tokens and matched byte for
+byte. The independently repeated frozen grade was 34/34. Plain took
+39m 15s, and one proposal took 26m 26s. Both fenced replies failed
+raw formatting. The identical implementation accepts NaN TTL and
+Boolean capacity in the supplemental source tests.
+[Completed pair and isolated grade](../../../reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru.md)
+
 **17 December. Measure memory behavior during the extended plain run.**
 The owned process stayed at 2.75 GiB resident with a median 453,962
 page faults/s. Eight of ten system samples showed zero disk-backed
