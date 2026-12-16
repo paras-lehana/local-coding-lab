@@ -1859,6 +1859,15 @@ Keep this as model-open evidence. Plan inference separately with
 the measured host peak and the existing GPU event checks.
 [Native Strata loader controls](../../../reports/2026-12-17-strata-233-inkling-compact32-metadata.md)
 
+**17 December 02:00 IST.** Extended Bonsai is in the owned native
+slot. Its exact 164 rendered input tokens and full server command
+match the earlier one-proposal arm. The live request differs in
+its 1,536-token output allowance and 3,600-second deadline. The
+admission window had 8.093 GiB available RAM and 12.129 GiB
+available commit. Retain Qwen4's 16K priority on the next
+handoff and qualify the staged Strata Inkling engine separately.
+[Exact extended registration](../../../reports/2026-12-17-bonsai-extended-coding-registration.md)
+
 The renewed Bonsai one-proposal coding window closed before dispatch. Keep Qwen4 and
 LFM3 first if either weighted profile qualifies during the transfer.
 [Storage, exact resource thresholds and next cases](../../../reports/2026-12-16-inkling32-storage-and-bonsai-admission.md)

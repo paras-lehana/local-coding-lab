@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**17 December 02:00 IST. Start the extended Bonsai CPU coding request.**
+The 1,536-token, 3,600-second request reached the native server with
+the same 164 rendered input tokens and command as the bounded
+one-proposal case. Qwen4's 10 GiB physical RAM admission remains open.
+[Extended registration](../reports/2026-12-17-bonsai-extended-coding-registration.md)
+
 **17 December 01:58 IST. Open the exact Compact32 GGUF in Strata.**
 The staged 0.1.83 release passed its manifest checks. With CUDA
 masked, the native metadata path completed at a 4 GiB process cap

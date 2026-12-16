@@ -8,7 +8,7 @@
 Local coding lab update
 
 - Bonsai produced identical text through 383 tokens. One draft proposal reached that point in 15 minutes 24 seconds, compared with 19 minutes 59 seconds with drafting off. Both coding answers remained incomplete.
-- The longer Bonsai test preserves the same task with room for a complete reply. Qwen4 keeps first priority when it fits.
+- The longer Bonsai test is running with the same prompt and room for a complete reply. Qwen4 keeps first priority when it fits.
 - The signed Strata engine opened the installed Compact32 Inkling file after the CPU metadata budget was raised to 4 GiB. The inference comparison is still open.
 - The current ledger covers 58 tested checkpoints, 2,736 attempts and 2,173 configurations. The expanded checklists remain open.
 ```
