@@ -1,5 +1,14 @@
 # December article review and running comparison
 
+**16 December. Advance from long mixed KV to the Q6 coding test.**
+The Q8/Q4 observer closed after 194 samples and zero requests.
+Available RAM peaked at 4.51 GiB and commit at 4.91 GiB. The
+18,421-token cache comparison remains pending. The verified
+handoff started the 1,536-output Q6 observer. Its result checker
+requires a complete, byte-matched reply before preparing isolated
+behavior grading.
+[Admission closeout and verified successor](../../../reports/2026-12-16-qwen35-18421-mixed-kv-admission-closeout.json)
+
 **16 December. Advance the 18,421-token cache comparison.**
 The Q4/Q4 observer closed after 197 samples. Three attained its
 4.90 GiB available-RAM floor, and the longest joint streak was one

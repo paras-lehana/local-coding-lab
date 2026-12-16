@@ -1,7 +1,16 @@
 # December article follow-up and experiment cursor
 
+**16 December. Advance from long mixed KV to the Q6 coding test.**
+The Q8/Q4 observer closed after 194 samples and zero requests.
+Available RAM peaked at 4.51 GiB and commit at 4.91 GiB. The
+18,421-token cache comparison remains pending. The verified
+handoff started the 1,536-output Q6 observer. Its result checker
+requires a complete, byte-matched reply before preparing isolated
+behavior grading.
+[Admission closeout and verified successor](../../../reports/2026-12-16-qwen35-18421-mixed-kv-admission-closeout.json)
+
 **16 December. Measure memory as a separate video encoder exits.**
-The non-lab encoder finished on its own. Across two samples six
+The non-lab encoder exited without lab intervention. Across two samples six
 seconds apart, Windows reported 1.70 GiB more available RAM and
 1.82 GiB more available commit. The readings remained below both
 the mixed-cache and bounded Q6 startup requirements.

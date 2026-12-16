@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "model": "Qwen3.5 0.8B Q4_K_M",
+  "cache_keys": "q8_0",
+  "cache_values": "q4_0",
+  "context_tokens": 32768,
+  "actual_input_tokens_if_launched": [
+    18421,
+    18421,
+    18421,
+    57
+  ],
+  "outcome": "capacity-or-priority-deferred",
+  "native_requests": 0,
+  "quality_score": null,
+  "plan_sha256": "27b8888247d4a241a2ed834e2e9015ccdd74a67ac738f13e3eb113efadb50ad4",
+  "terminal_sha256": "1e1b2adace0bf332179515c8aebf9dcac1d1c150b8648f04de818b4673fa3107",
+  "samples_sha256": "0fcbc54d855c1f09e13ebc33eb7b78d04f590c70fcb5d27fa5042deea07b0655",
+  "sample_count": 194,
+  "observed_seconds": 1195.1372096538544,
+  "peak_available_ram_gib": 4.505302429199219,
+  "peak_available_commit_gib": 4.907737731933594,
+  "mixed_floors": {
+    "load_min_ram_free_gib": 4.9,
+    "load_min_commit_available_gib": 5.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3.25,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "mixed_native_streak_floor": 5,
+  "mixed_eligibility": {
+    "samples_meeting_three_floors": 0,
+    "longest_streak_at_mixed_sampling_interval": 0
+  },
+  "bounded_q6_floors": {
+    "load_min_ram_free_gib": 4.25,
+    "load_min_commit_available_gib": 4.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 3,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "bounded_q6_eligibility_on_mixed_samples": {
+    "samples_meeting_three_floors": 6,
+    "longest_streak_at_mixed_sampling_interval": 2
+  },
+  "eligibility_note": "Q6 eligibility counted on mixed-cache observer samples. The Q6 observer has its own sampling interval and fresh launch rechecks.",
+  "q6_release_sha256": "72321e731d5b464dcf16c399cd9788a756fba1836e0b2ac685fcb7fb0fa80454",
+  "q6_plan_sha256": "894dba1c8182df417dbec60a499b2bacb948a2e3f3506d89839c110da4141328",
+  "q6_waiter_pid": 106672,
+  "q6_exporter_sha256": "20aa820ad2749738c34b3553cc3386685ac7c1535ff23d37c88dd275bcb3c223",
+  "weighted_order": [
+    "qwen4",
+    "lfm3",
+    "q8-control",
+    "q6-extended",
+    "q4-extended",
+    "q8-extended"
+  ]
+}
