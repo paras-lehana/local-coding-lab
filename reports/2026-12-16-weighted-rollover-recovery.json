@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-16",
+  "closed_weighted_observer": {
+    "outcome": "observed",
+    "attempted": [],
+    "pending": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ],
+    "results": {}
+  },
+  "closed_weighted_observations": 859,
+  "closed_weighted_observations_sha256": "eaf4a39ded520afa5982dbcd6538eee3460dfc8ef7400b4a9bc0b6c2574b6c9a",
+  "failed_first_transfer": {
+    "reason": "Missing handoff engine inventory directory",
+    "receipt_sha256": "74ec6877ed37d8c7ef4ba8c4fc7a38e46cc420cd386bfb062e1bd7b405e1caf3",
+    "operator_log_sha256": "ac0e01fa2ee4fceaf5dff8a0c5b8f0d892b79878e27f4c38e62c43207f45e696",
+    "model_requests": 0
+  },
+  "recovered_transfer": {
+    "predecessor_process_closed": true,
+    "predecessor_dispatches": 0,
+    "predecessor_terminal_sha256": "177beed896d3cb7235bab5a04b1e167bd37fd13f2acf5d91473f99a13acb45d3",
+    "failed_standby_sha256": "74ec6877ed37d8c7ef4ba8c4fc7a38e46cc420cd386bfb062e1bd7b405e1caf3",
+    "failed_standby_log_sha256": "ac0e01fa2ee4fceaf5dff8a0c5b8f0d892b79878e27f4c38e62c43207f45e696",
+    "created_inventory_directory": true,
+    "engine_inventory_sha256": "5b661c7f5d285e948b3734ba08d14e75c6955e9f1f734f43b9c8b2cadcc1039d",
+    "ollama_inventory_sha256": "c8cdda2058dfad73596cb9baef30bb2a825485859ad54c8d9cf5a10a457b0c8c",
+    "carry_forward": [
+      "qwen4",
+      "lfm3",
+      "q8-control",
+      "q6-extended",
+      "q4-extended",
+      "q8-extended"
+    ]
+  },
+  "recovered_weighted_plan_sha256": "a79f28a8cbdc79d16e6fb55f23bce2e156b303c5ccba50534f85753ae2b99dd6",
+  "weighted_liveness_at_capture": {
+    "pid_verified": true,
+    "sample": {
+      "unix": 1797396744.598472,
+      "ram_bytes": 5322321920,
+      "commit_bytes": 5864341504,
+      "disk_bytes": 13683511296,
+      "eligible_profile": null,
+      "streak": 0
+    }
+  },
+  "prior_compact_retry": {
+    "reported_recovery": {
+      "outcome": "weighted-owner-exited-after-compact-cutoff",
+      "process_exited": true,
+      "model_requests": 0,
+      "native_scope_created": false,
+      "worker_lease_created": false,
+      "retired_weighted_terminal_sha256": "177beed896d3cb7235bab5a04b1e167bd37fd13f2acf5d91473f99a13acb45d3",
+      "observer_log_sha256": "597f47bf0b73a66626afdcdf5890d580b9ad6bba17440feef9f6a3e5bdfd288f",
+      "admission_stream_sha256": "4b9b77b2b46cf2f35a2bd7058fa2e21ce5dea175c2930bfc5b0d9514158f12f2",
+      "sample_count": 136
+    },
+    "native_requests": 0
+  },
+  "compact_liveness_at_capture": {
+    "pid_verified": true,
+    "sample": {
+      "unix": 1797396745.0104566,
+      "ram_bytes": 5327945728,
+      "commit_bytes": 5840392192,
+      "disk_bytes": 13683511296,
+      "available_ram_bytes": 5327945728,
+      "available_commit_bytes": 5840392192,
+      "streak": 0
+    },
+    "profile_sha256": "6c02410e5bcc3e69b40d2e7a6dcc90ec6d3777f0cba3be25cfb7d7a3eee8be7f",
+    "unchanged_args_and_memory_floors": true
+  },
+  "captured_utc": "2026-12-16T04:52:25.579614+00:00"
+}

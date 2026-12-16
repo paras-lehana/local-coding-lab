@@ -11801,3 +11801,11 @@ checkpoint meets this fixture's citation requirements.
   every successful path as a candidate. Verify rendered tokens and grade
   file attribution and delays separately.
   [Matched results](../reports/2026-12-16-qwen3-q8-lantern-grounded-enum.md)
+
+## 16 December 2026 — Recover the serial admission handoff
+
+- Preserve the failed transfer and exact empty weighted terminal.
+  Create the evidence directory before collecting the engine inventory.
+  Bind the compact retry to the live renewed observer and verify the
+  original weighted order and unchanged compact settings.
+  [Recovered launch admission](../reports/2026-12-16-weighted-rollover-recovery.json)

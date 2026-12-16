@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**16 December. Restore the weighted and compact observers.**
+The prior weighted queue closed after 859 observations with all six
+settings still pending. The first transfer stopped at a missing inventory
+directory. The fresh scope created it and verified the engine inventories
+before preserving the original order. The compact Q4/Q4 observer
+registered against the new owner with unchanged launch and stop floors.
+[Verified closure and fresh observers](../../../reports/2026-12-16-weighted-rollover-recovery.json)
+
 **16 December. Preserve the model order at the admission rollover.**
 The weighted successor is monitoring the exact prior process and will
 carry the same pending order only after an empty terminal. The compact

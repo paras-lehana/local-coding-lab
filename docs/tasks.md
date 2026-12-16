@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Restore the weighted and compact observers.**
+The prior weighted queue closed after 859 observations with all six
+settings still pending. The first transfer stopped at a missing inventory
+directory. The fresh scope created it and verified the engine inventories
+before preserving the original order. The compact Q4/Q4 observer
+registered against the new owner with unchanged launch and stop floors.
+[Verified closure and fresh observers](../reports/2026-12-16-weighted-rollover-recovery.json)
+
 **16 December. Test the citation vocabulary on the Lantern retry rule.**
 Both Qwen3 Q8 Lantern replies matched the cue-only replies byte for byte
 after constraining citations to paths from successful supplied reads.
