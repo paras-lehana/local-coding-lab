@@ -1,0 +1,82 @@
+{
+  "native_report_sha256": "7144a03d581f3ea6750d5a91b5bcfc09c7c67b76377da12d7d36fdd2cf06f428",
+  "identical_native_render": true,
+  "input_tokens": 2077,
+  "render_sha256": "2e6307677308691ebfb92835e43c4a2240ec705c68256972e69401bc3b636456",
+  "only_pair_request_change": "response_format",
+  "cases": {
+    "tools-none-typed": {
+      "case_hashes": {
+        "request": "89c76c11327bebb0875f5b5ef2c9671831bf987e7c1983d1d8fee229cccf7331",
+        "response": "374672f331b2b25b5a2fe5775f11fe3d796bc004ec782dce64a2d41d2b6638a1",
+        "stream": "09bfa4a57c06341c88bd9ec53cbadbd049cb383552728824778f65242611390c"
+      },
+      "first_visible_seconds": 42.10645540000405,
+      "terminal_at_seconds": 67.7397912000306,
+      "terminal_reason": "stop",
+      "usage": {
+        "completion_tokens": 422,
+        "prompt_tokens": 2077,
+        "total_tokens": 2499,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "visible_characters": 894,
+      "reasoning_characters": 597,
+      "score": {
+        "strict_json": true,
+        "strict_schema": false,
+        "complete_assertions": false,
+        "response_sha256": "1ae0dd417545907477c2f505d22ace187c1988ffade6d4b528b2574e0ea0c93c",
+        "facts": {
+          "service": true,
+          "endpoint": false,
+          "retries": false,
+          "enabled": false,
+          "timeout_ms": false,
+          "cache_dir": false,
+          "hindi_status": false,
+          "may_delete_cache": true,
+          "api_key": true,
+          "source_mode": true
+        },
+        "citations": {
+          "service": true,
+          "endpoint": false,
+          "retries": false,
+          "enabled": false,
+          "timeout_ms": false,
+          "cache_dir": false,
+          "hindi_status": false,
+          "may_delete_cache": false,
+          "api_key": true
+        },
+        "claimed_inventory_exact": false,
+        "failed_file_claimed": false,
+        "failed_file_cited": false
+      }
+    },
+    "tools-none-untyped": {
+      "case_hashes": {
+        "request": "1250a0e243865409bd0565e719e18c355c2e1e5687dcc51722b4bc89a8787216",
+        "response": "6001317ccca6ae876633d0e1153a53d2b8bed4199cf469cec6abb0b43065dac9",
+        "stream": "3f34dcef78eafa469e53a1c90ea5ce91e6902dcc2e9ab427d873025ac6058d57"
+      },
+      "first_visible_seconds": 39.4907878000522,
+      "terminal_at_seconds": 221.15979450003942,
+      "terminal_reason": "length",
+      "usage": {
+        "completion_tokens": 2048,
+        "prompt_tokens": 2077,
+        "total_tokens": 4125,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "visible_characters": 7534,
+      "reasoning_characters": 597,
+      "score": null
+    }
+  }
+}

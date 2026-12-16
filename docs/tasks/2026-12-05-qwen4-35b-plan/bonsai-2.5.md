@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**16 December. Close the plain telemetry admission window.** Available
+commit peaked at 8.692 GiB during 155 samples. The 9.5 GiB gate
+deferred the launch. The weighted Qwen4 and LFM3 profiles retained
+their order in a fresh window after verified observer closure.
+[Admission and handoff](../../../reports/2026-12-16-bonsai-plain-admission-and-weighted-handoff.json)
+
 **16 December. Verify one-proposal startup under the commit guard.** The
 server logged the exact head and proposal limit. Available commit fell
 from 8.324 to 7.636 GiB before generation. The monitored Job closed

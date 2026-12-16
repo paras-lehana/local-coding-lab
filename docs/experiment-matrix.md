@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**16 December. Seal the typed and untyped final-only Q6 comparison.**
+The typed arm completed valid JSON and failed source grounding.
+The untyped arm reached the output limit. There are **2,623 attempts
+across 2,077 configurations**.
+[Native comparison](../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+· [All configurations](../reports/2026-12-16-experiment-tables-lfm3-q6-literal-typed-no-tools-pair-v1/index.md)
+
 **16 December. Seal LFM3's literal-Unicode control.** The Q6 replay
 received six decoded-equal source returns and exhausted its output
 budget before completing JSON. The ledger has **2,621 attempts across

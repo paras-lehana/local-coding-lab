@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**16 December. Compare typed and untyped LFM3 Q6 finals.** The typed
+reply finished in 67.74 seconds and scored 3/9 facts and 1/8 exact
+citations. The untyped reply reached its token limit. The ledger has
+2,623 attempts, 2,077 configurations and 58 native-reply checkpoints.
+[Matched final-only test](reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+
 **16 December. Compare escaped and literal Unicode in LFM3 Q6.** The
 literal arm saved 40 prompt tokens. Both replies exhausted 2,048 tokens
 without completing the JSON. The ledger has 2,621 attempts, 2,075

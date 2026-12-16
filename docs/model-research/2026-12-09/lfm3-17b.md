@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**16 December · score the typed and untyped literal-source finals.**
+The typed arm finished in 67.74 s with 3/9 facts and 1/8 citations.
+It returned the defaults for several fields that had explicit
+overrides and did not sort the six-source inventory. Without the
+schema the same 2,077-token render reached the output limit.
+[Paired evidence and grade](../../../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+
 **16 December · compare literal Unicode on Q6.** With identical decoded
 source data, the prompt shrank from 2,117 to 2,077 tokens. The reply used
 the full 2,048 allowance and ended before returning the requested JSON.

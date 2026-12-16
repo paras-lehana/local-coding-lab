@@ -1,5 +1,18 @@
 # Task log — Local Coding Lab
 
+**16 December 14:12 IST. Grade the typed file answer and queue the next model.**
+An exact LFM3 Q6 final scored 3/9 facts and 1/8 citations. The
+unconstrained same-render control reached the cap. The next Qwen3.5
+scope changes only the citation-path instruction.
+[Matched comparison and stream checks](../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+
+**16 December 14:03 IST. Advance from Bonsai admission to typed LFM3 Q6.**
+The plain telemetry control deferred with no native launch. The
+serial handoff kept the weighted Qwen4 and LFM3 admission order.
+The next Q6 diagnostic uses the same literal source packet and
+adds the original field-and-type constraint.
+[Admission and handoff record](../reports/2026-12-16-bonsai-plain-admission-and-weighted-handoff.json)
+
 **16 December 13:54 IST. Verify the Unicode variant and its final limit.**
 The Q6 replay preserved all six decoded source bodies, reduced the
 prompt to 2,077 tokens and used the full reply allowance without

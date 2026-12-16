@@ -1,5 +1,11 @@
 # December article review and running comparison
 
+**16 December 14:12 IST. Grade the completed LFM3 typed reply.**
+The schema delivered JSON, and the reply scored 3/9 facts and
+1/8 grounded citations. The typed and untyped rows bring the
+ledger to 2,623 attempts across 2,077 configurations.
+[Exact comparison and recommendation](../../../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+
 **16 December 13:54 IST. Verify literal Unicode on Q6.** The
 decoded-equal source replay saved 40 input tokens and returned
 no complete JSON. The ledger now has 2,621 attempts and 2,075

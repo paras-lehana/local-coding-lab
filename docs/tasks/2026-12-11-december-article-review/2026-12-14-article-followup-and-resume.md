@@ -1,5 +1,22 @@
 # December article follow-up and experiment cursor
 
+**16 December 14:12 IST. Close LFM3's typed output pair and advance to Qwen.**
+The typed Q6 reply stopped naturally with 3/9 facts and 1/8 grounded
+citations. The matched untyped reply exhausted its output allowance.
+The next Qwen3.5 Q8-key/Q4-value scope is registered. Its otherwise
+unchanged cold, repeat and edited requests explicitly ask for a bare
+path and each renders to 18,445 tokens. The larger Qwen4 and LFM3
+profiles retain their priority.
+[Completed final-only comparison](../../../reports/2026-12-16-lfm3-q6-literal-typed-no-tools-pair.md)
+
+**16 December 14:03 IST. Keep the weighted queue and advance to typed Q6.**
+The plain Bonsai control deferred after 155 samples with at most
+8.692 GiB available commit. The replacement observer retained Qwen4
+followed by weighted LFM3. The bounded Q6 diagnostic adds only the
+response schema to the literal-Unicode packet and verifies that
+the same six tool responses reach the native template.
+[Verified Bonsai admission and weighted handoff](../../../reports/2026-12-16-bonsai-plain-admission-and-weighted-handoff.json)
+
 **16 December 13:54 IST. Close the literal-Unicode Q6 scope.** The tool
 content matched after decoding. The change saved 40 input tokens and
 the Q6 reply still ended at the output cap. The original grade stays

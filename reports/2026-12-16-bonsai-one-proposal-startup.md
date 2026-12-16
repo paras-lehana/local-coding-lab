@@ -32,3 +32,13 @@ control and then the three-proposal profile. Compare correct source
 answers and saved code in the separate coding cases.
 [Timing capture and review](2026-12-16-bonsai-stream-draft-telemetry.md)
 [Previous four-arm disposition](2026-12-15-bonsai-short-draft-counter-closeout.md)
+
+## Plain control admission follow-up
+
+Across **155 samples** the machine reached **8.692 GiB** available
+commit, below the **9.5 GiB** entry threshold. The plain control
+deferred before creating a native Job or sending a request. After it
+closed, the replacement admission watcher verified sixteen records
+from the closed scopes and retained the original order of Qwen4
+followed by the weighted six-file LFM3 run.
+[Exact admission and handoff](2026-12-16-bonsai-plain-admission-and-weighted-handoff.json)
