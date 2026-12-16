@@ -43,3 +43,13 @@ four-token request is startup evidence. A separate, complete SQL test is
 needed to compare coding behavior.
 [Prompt and guard registration](../../reports/2026-12-17-strata-233-inkling-exact-prefix-registration.md) ·
 [Reasoning-budget comparison design](../../reports/2026-12-17-strata-inkling-reasoning-budget-preflight.md)
+
+The follow-up [allocation telemetry patch](inkling-gguf-expert-allocation-telemetry.patch)
+prints the requested primary GPU expert-pool bytes and planned pageable
+host bytes immediately before the allocation that failed. It also
+records expert counts, the planned peer pool and whether the caller asked
+for SSD experts. The patch preserves the existing placement and memory
+limits. Apply it after the borrowing patch. The first follow-up uses the
+same single GPU, artifact and caps as the failed run. Use its logged
+`host_bytes` together with the OS samples before selecting a smaller
+GPU pool. This diagnostic patch still needs a native build and run.

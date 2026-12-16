@@ -1,0 +1,16 @@
+diff --git a/engine/src/inkling2/cuda/ink_runner.cuh b/engine/src/inkling2/cuda/ink_runner.cuh
+--- a/engine/src/inkling2/cuda/ink_runner.cuh
++++ b/engine/src/inkling2/cuda/ink_runner.cuh
+@@ -2278,6 +2278,12 @@
+             }
+         }
+         sec4_bytes = u0;
++        std::fprintf(stderr,
++                     "[InkCUDA] expert allocation: primary_gpu=%d gpu0_bytes=%zu gpu1_bytes=%zu "
++                     "host_bytes=%zu gpu_experts=%zu host_experts=%zu ssd_requested=%d\n",
++                     primary_gpu, std::max<size_t>(256, sec4_bytes), u1, uh,
++                     n_vram_experts, n_host_experts, static_cast<int>(ssd_experts));
++        std::fflush(stderr);
+         INK_CK(cudaMalloc(&d_sec4, std::max<size_t>(256, sec4_bytes)));
+         stage_d_sec4[0] = d_sec4;
+         stage_sec4_bytes[0] = sec4_bytes;
