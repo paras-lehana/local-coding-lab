@@ -1,5 +1,13 @@
 # December article review and running comparison
 
+**16 December. Advance to the Q4-key, Q8-value cache comparison.**
+LFM3's longer source replay closed its 196-sample admission window
+without loading. Available RAM peaked at 2.92 GiB and available
+commit at 4.21 GiB against launch requirements of 5.20 and 5.00 GiB.
+The longer LFM3 reply remains ungraded. The verified handoff started
+the fourth Qwen3.5 cache assignment on the same 4,129-token fixture.
+[LFM3 closeout and verified cache handoff](../../../reports/2026-12-16-lfm3-q6-output1536-after-qwen-outcome.json)
+
 **16 December. Advance from long mixed KV to the Q6 coding test.**
 The Q8/Q4 observer closed after 194 samples and zero requests.
 Available RAM peaked at 4.51 GiB and commit at 4.91 GiB. The

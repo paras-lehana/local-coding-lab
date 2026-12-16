@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**16 December. Advance to the Q4-key, Q8-value cache comparison.**
+LFM3's longer source replay closed its 196-sample admission window
+without loading. Available RAM peaked at 2.92 GiB and available
+commit at 4.21 GiB against launch requirements of 5.20 and 5.00 GiB.
+The longer LFM3 reply remains ungraded. The verified handoff started
+the fourth Qwen3.5 cache assignment on the same 4,129-token fixture.
+[LFM3 closeout and verified cache handoff](../reports/2026-12-16-lfm3-q6-output1536-after-qwen-outcome.json)
+
 **16 December. Queue Q4 keys with Q8 values after LFM3.**
 The fourth assignment uses the same four questions, Q4 weights,
 CPU runtime and 32K slot as the three measured cache assignments.
