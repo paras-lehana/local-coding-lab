@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:49 IST | Release memory from idle lab processes while keeping the native queue intact | [Bolt screenshot waiting process](model-research/2026-12-09/nemotron-bolt-e4b.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- The two idle Bolt helpers used 62.12 MiB of private memory. A verified single waiter and launcher use 8.53 MiB.
+- The registered packets, memory gates and launch order stayed intact. The current Bonsai model and your apps were untouched.
+```
+
 | 2026-12-17 05:44 IST | Compare the drafted residency settings and prepare the pending Bolt screenshot | [Matched Bonsai counters](../reports/2026-12-17-bonsai-mtp-residency-prefix.json) |
 
 #### G. Manager Copy Block

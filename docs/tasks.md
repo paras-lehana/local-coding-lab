@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 05:49 IST. Trim the lab's own idle observer memory.**
+Replaced two waiting Bolt screenshot helpers with one serialized
+waiter after verifying their exact identities and empty native scopes.
+Measured private memory for the old observer processes was 62.12 MiB.
+The replacement and its launcher used 8.53 MiB. No apps or running
+inference were stopped. Existing request pins and launch gates hold.
+[Bolt screenshot queue](model-research/2026-12-09/nemotron-bolt-e4b.md)
+
 **17 December 05:44 IST. Measure the four Bonsai settings through token 256.**
 Both single-proposal runs accepted 109 of 114 proposals from tokens 32
 to 256 and stayed within three seconds at that span. The 3.5 GiB

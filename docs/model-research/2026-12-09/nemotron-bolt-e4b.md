@@ -12,6 +12,12 @@ The screenshot retry plan SHA-256 is
 `246a05c94f5952a0c5b263aec828eddbdff6990354ec8ed173cbe4bca7beeeb2`.
 [Earlier image result](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
 
+The queue now uses one lightweight waiting process. Two original
+observers used 62.12 MiB of private memory combined. Their verified
+replacement used 8.53 MiB, including its launcher. Both old owners
+exited before any native scope opened. The waiter starts the same
+pinned worker and exporter once Qwen4 has a usable disposition.
+
 **17 December. Complete all three audio controls.** Both recordings
 produced exact labels and retry counts. The omitted-audio run returned
 both required nulls. The verified CPU projector decoded 154 and 156
