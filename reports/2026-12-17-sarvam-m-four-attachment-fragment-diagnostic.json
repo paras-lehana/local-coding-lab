@@ -1,0 +1,57 @@
+{
+  "scope": "WASI diagnostic of exact bytes after the single malformed filename fence header",
+  "fragment_sha256": "f9849a184c614e6a5d2654dae0c586a8000ad0e7ecea89d27bdba5f386344364",
+  "native_report_sha256": "f04a98ff73ffe1a0cee0f54cddf1161ad04d80f17892b6dea4000fbe7de6bea6",
+  "raw_delivery_grade": null,
+  "frozen_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98",
+  "guest_receipt": {
+    "returncode": 0,
+    "elapsed_seconds": 4.239657500060275,
+    "max_working_set_bytes": 309821440,
+    "min_available_ram_bytes": 8299073536,
+    "guest_assets": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "packet_sha256": "f3115e5fc5eb32b096a2f62b14afd0f67b9b38d77b8c76d15717a0746856f34c",
+    "output_sha256": "ccc8bff75669d17874e58f81e57b9b1aa0f57c6e9990032f724eaf09319d0a74",
+    "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guest_fuel_limit": 3900000000,
+    "guest_memory_bytes": 134217728
+  },
+  "grades": {
+    "authored": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": true,
+        "dictionary_scalar_conflicts": true,
+        "false_and_empty_values": true,
+        "invalid_roots": true,
+        "nested_defaults_and_unknown_keys": true,
+        "repeated_calls": true
+      }
+    },
+    "original_buggy": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": false,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      }
+    },
+    "exact_candidate": {
+      "status": "graded",
+      "groups": {
+        "deep_mutable_isolation": false,
+        "dictionary_scalar_conflicts": false,
+        "false_and_empty_values": true,
+        "invalid_roots": false,
+        "nested_defaults_and_unknown_keys": false,
+        "repeated_calls": false
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "terminal": {
+    "outcome": "native-closed",
+    "native_job_sha256": "90315c48e34c5e59cb02ade0ab988173f6dc5be803d768442c1c6e215ba563fc",
+    "native_result_sha256": "218de6da6c1abf43c9800cb61a1f4a09890a3738d890803981a638cc5217e173",
+    "native_requests": 1
+  },
+  "native_scope_verified": true,
+  "case": {
+    "input_tokens": 478,
+    "render_sha256": "c91a3e3f982ecb6d1a2bbbafd7bb50eb104941986a10443d4ac5264af91aee07",
+    "token_vector_sha256": "4785a7cf5dc9c507e2d17c01d44b95df5664b22d8952cddafcf178497b610719",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 4096,
+    "output_tokens": 2048,
+    "status": "complete",
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 86,
+      "prompt_tokens": 478,
+      "total_tokens": 564,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 478,
+      "prompt_ms": 93316.857,
+      "prompt_per_token_ms": 195.22355020920503,
+      "prompt_per_second": 5.122332827819093,
+      "predicted_n": 86,
+      "predicted_ms": 254582.451,
+      "predicted_per_token_ms": 2995.0876588235296,
+      "predicted_per_second": 0.33388004422975726
+    },
+    "wire_timing": {
+      "wall_seconds": 347.9741104999557,
+      "finish_reason": "stop",
+      "first_event_seconds": 93.3981983999256,
+      "first_content_seconds": 93.39839739992749,
+      "error": null
+    },
+    "request_sha256": "f2ad91bea33faab410972b52c16921e2597bb97ae0d5552d657af935ca8eb6af",
+    "response_sha256": "7e66e751e878d0ad12fcf55f44dae29275cde857a86bb05579dcd6d271db8d13",
+    "stream_sha256": "6a237d9149f9638da86d87b6a22253bf6b5ed1bb0e9930ab8fac46f2bff34202",
+    "error": null
+  },
+  "plan_sha256": "ff6d1ccedf77d2af1addf76f9190ed16b0533e16faa1c990d0abb0c8546df1a0",
+  "source_screen": {
+    "parsed_candidate": false,
+    "raw_source": null,
+    "syntax_error_line": 1
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "visible_characters": 416,
+  "reasoning_characters": 0,
+  "visible_sha256": "f8ea6ea1f7ae777b04c98d65fb8435a3c08f915c107f1d284c9a719a724a0e7b",
+  "ctx": 4096,
+  "working_set_gib": 3.5,
+  "matched_source_bodies": 4,
+  "server_stop": "param1-cpu-short-worker-finished",
+  "operator_cleanup": null,
+  "as_launched_controller_sha256": "a8d142c9d65633e622d07b86a531f2089206d8deb27b433d628c7f5145c1af46",
+  "resource": {
+    "admission": {
+      "time": 1797473899.227419,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 8.26638412475586,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 11.384544372558594,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6305.0,
+      "gpu_c": 32.03,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "min_available_ram_gib": 4.224292755126953,
+    "min_available_commit_gib": 10.0860595703125
+  },
+  "artifact": {
+    "filename": "sarvamai_sarvam-m-IQ2_XS.gguf",
+    "bytes": 7207034944,
+    "sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+    "url": "https://huggingface.co/bartowski/sarvamai_sarvam-m-GGUF/resolve/8e6121e9d6d6161a5587a5233f995ac6c89a5ed9/sarvamai_sarvam-m-IQ2_XS.gguf",
+    "revision": "8e6121e9d6d6161a5587a5233f995ac6c89a5ed9"
+  },
+  "verified_same_four_messages": true,
+  "reference_report_sha256": "627129a25b56d1e336cfeddb046585c4e3bc48e1486c23e12fd40a0c1f002c40",
+  "kv": {
+    "type": "f16",
+    "placement": "cpu"
+  },
+  "ram_and_commit_admission": {
+    "time": 1797473899.227419,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 8.26638412475586,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 11.384544372558594,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6305.0,
+    "gpu_c": 32.03,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "direct_thinking": "off",
+  "original_source_comparison": {
+    "opening_filename_fence": true,
+    "closing_fence_present": false,
+    "matches_original_except_trailing_whitespace": false,
+    "original_file_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+  },
+  "grade": null,
+  "grade_sha256": null
+}

@@ -12820,7 +12820,9 @@ retry completed with a correct raw source file in just over five minutes.
 Verified matching argv and rendered source data, unchanged Windows event
 history, normal Job closure and all six unchanged isolated behavior groups.
 Preserved 2,756 earlier seals and added the retry under the existing
-configuration. The ledger now has 2,757 attempts and 2,193 configurations.
+configuration. In the next serial test Sarvam's raw reply failed syntax and
+the exact inner fragment passed 1/6. The ledger now has 2,758 attempts and
+2,194 configurations.
 The article notes distinguish the original 731-item Flash-Next adapter
 evaluation from the later merged checkpoint. The plan carries exact Qwen4
 and Sarvam-M admission rules, cache and precision controls, and Tandem and
@@ -12833,7 +12835,7 @@ Strata build and storage thresholds.
 | Reread the approach | DONE | Read the evaluation method, expanded campaign and current execution cursor. |
 | Summarize each blog | DONE | Eleven source summaries, local evidence and explicit test decisions recorded. |
 | Current plan and rankings | DONE | Ranked editor use, broad coding, history, SQL, compact code and vision separately. |
-| Continue model tests | PARTIALLY DONE | Sealed the exact Inkling replay and registered the next distinct model lane. |
+| Continue model tests | PARTIALLY DONE | Sealed the exact Inkling replay and the next four-source run on Sarvam-M. |
 
 ### D. Additional Findings
 
@@ -12863,6 +12865,7 @@ Local model evaluation, 17 December
 What's done
 - Reviewed eleven articles and tied each proposal to the results from this PC.
 - The smaller Inkling model passed all six code checks on a four-file task. Qwen4 still has the strongest evidence for coding with linked project instructions.
+- Sarvam-M missed most of the requirements on the same four-file task.
 
 What's next
 - Compare the top models on a saved edit after changing a project instruction.

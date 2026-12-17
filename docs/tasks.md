@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 07:58 IST. Finish the next model's frozen four-file request.**
+Sarvam-M IQ2_XS completed in 347.97 seconds with all four supplied files
+verified. The raw answer failed the syntax screen. Its exact fragment
+passed 1/6 behavior groups in WASI. The unmodified-output behavior
+grade stays unset. The ledger has 2,758 attempts and 2,194 configurations.
+Qwen4's next editor scope is registered against the sealed closeout.
+[Native and fragment reports](../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
+
 **17 December 07:45 IST. Recheck the eleven December articles and seal the Inkling retry.**
 Matched the original 731-item Flash-Next study to Alex A's adapter and
 preserved the separate merged adapter as a distinct candidate. The

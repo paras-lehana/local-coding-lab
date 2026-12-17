@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the Sarvam-M four-file implementation.** The matrix
+now has **2,758 attempts across 2,194 configurations** and retains all
+2,757 earlier seals. The completed native reply failed the raw Python
+syntax check. A separate isolated fragment diagnostic passed 1/6.
+[Current tables](../reports/2026-12-17-experiment-tables-sarvam-m-iq2-four-attachment-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-sarvam-m-iq2-four-attachment-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-sarvam-m-iq2-four-attachment-adoption.json)
+
 **17 December. Seal the identical Compact32 retry.** The matrix
 now has **2,757 attempts across 2,193 configurations** and retains all
 2,756 earlier seals. The completed exact repeat passed 6/6 and provides

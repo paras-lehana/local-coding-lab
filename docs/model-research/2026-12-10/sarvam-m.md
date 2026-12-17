@@ -1,5 +1,13 @@
 # Sarvam-M 24B · local multilingual control
 
+**17 December · complete the four-source coding request.** Thinking off
+on IQ2_XS CPU 4K F16 finished the four-source merge in 347.97 seconds.
+The reply failed the raw Python syntax check. Its exact inner text
+passed 1/6 isolated checks and still performed a shallow copy and dropped
+unknown keys. The separate native Hindi literal remains a pass. Q4 and
+thinking-on coding, linked rules and saved editor changes remain open.
+[Full code and fragment results](../../../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
+
 **14 December · verified final-start latency.** The unchanged thinking-on
 Hindi reply emitted text at **11.94 s**, its correct literal suffix
 started at **403.17 s**, and it finished at **417.30 s**. Thinking off
