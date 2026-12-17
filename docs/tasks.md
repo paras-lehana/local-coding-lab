@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 06:10 IST. Advance from Qwen4 memory admission to Bolt.**
+Qwen4's 18 eligibility readings peaked at 11.636 GiB commit against
+12 GiB required. It closed before opening a workbench or sending a
+request. The serialized Bolt observer then obtained three qualifying
+readings. The 4K CPU screenshot retry is dispatching its original
+omission request at a 2 GiB resident ceiling.
+[Exact screenshot retry](model-research/2026-12-09/nemotron-bolt-e4b.md)
+
 **17 December 06:02 IST. Close the four Bonsai settings on one task.**
 The higher-residency MTP run returned the same 788 tokens and passed
 34/34 in isolation. It accepted 383/404 proposals and took 26m 34.02s,

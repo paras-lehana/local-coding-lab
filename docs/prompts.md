@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 06:10 IST | Start the next model when Qwen4's verified window closes below capacity | [Active Bolt screenshot retry](model-research/2026-12-09/nemotron-bolt-e4b.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4 stayed below the 12 GiB commit requirement in all 18 readings. The observer closed with zero editor or model requests.
+- The Bolt screenshot retry is now running under its original native limits and the previously registered 7 GiB startup RAM floor. The complete result and independent grades remain pending.
+```
+
 | 2026-12-17 06:02 IST | Close the fourth Bonsai condition and continue to the next verified model | [Final comparison](../reports/2026-12-17-bonsai-ws35-one-proposal.md) |
 
 #### G. Manager Copy Block
