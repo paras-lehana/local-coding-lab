@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 10:26 IST. Verify fallback-index use in both missing-policy worktrees.**
+The identical cued Qwen3.5 Q6 opening reached the primary-file error and
+read the fallback index in each case. Recovered guessed the wrong path
+to the replacement, and omitted repeated the index read without exact
+abstention. No saved edits. Both owned scopes closed. The serial selector
+advanced to Bonsai xhigh at the matched 32-token cap after confirming
+its native admission. [Live Qwen3.5 results](../reports/2026-12-17-qwen35-q6-lantern-cued-recovery-omission.md)
+
 **17 December 10:16 IST. Finish the Qwen3.5 live path and context controls.**
 In the original 4K run, Qwen3.5 Q6 read the Claude router and the script.
 A link-resolution cue added the exact current-policy body. The unchanged

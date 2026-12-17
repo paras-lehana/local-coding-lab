@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Complete the cued Qwen3.5 missing-policy worktree runs.**
+The matrix contains **2,774 attempts across 2,210 configurations** with
+all 2,772 earlier evidence seals preserved. Both new runs read the exact
+fallback index and reached neither a successful recovery nor abstention.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-cued-recovery-omission-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-cued-recovery-omission-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen35-q6-lantern-cued-recovery-omission-adoption.json)
+
 **17 December. Match the Qwen3.5 link cue at 8K.** The matrix has
 **2,772 attempts across 2,208 configurations**, preserving all 2,771 prior
 seals. The larger context allowed 36 model turns before losing the user
