@@ -1,0 +1,76 @@
+{
+  "status": "isolated Apply diagnostic",
+  "apply_request": 10,
+  "native_job_sha256": "3cd4f840d9617caef9f99e5ab9ca621ce3eaed56311c64460f44e9e4b78d3774",
+  "apply_response_sha256": "5ba664ff0e133c81e46ffbff41f9ca0b9f7e2574d589981e3beb9f5bc4252e2f",
+  "first_saved_sha256": "c3dab15b881009a2709a4e0ad48003fdadb3476e82401e699730a081808bb1ba",
+  "terminal_saved_sha256": "be0a74a0e6d940b4b0df92802cfca326b9ea1cc8eb5cef95087eee4397bd99a3",
+  "frozen_checks_sha256": "39ab8182339c15d501f6ac90d63bdc2ccd233d936f7bceeb34327d218029f8b9",
+  "syntax": {
+    "visible_apply_code": {
+      "valid": true
+    },
+    "first_saved_bytes": {
+      "valid": false,
+      "line": 1,
+      "message": "invalid syntax"
+    },
+    "second_saved_bytes": {
+      "valid": false,
+      "line": 2,
+      "message": "unexpected character after line continuation character"
+    },
+    "terminal_saved_bytes": {
+      "valid": false,
+      "line": 2,
+      "message": "unexpected character after line continuation character"
+    }
+  },
+  "grades": {
+    "first_saved_bytes": {
+      "groups": null,
+      "line": 1,
+      "status": "syntax_error"
+    },
+    "second_saved_bytes": {
+      "groups": null,
+      "line": 2,
+      "status": "syntax_error"
+    },
+    "terminal_saved_bytes": {
+      "groups": null,
+      "line": 2,
+      "status": "syntax_error"
+    },
+    "visible_apply_code": {
+      "groups": {
+        "test_cap_and_large_attempts": true,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    }
+  },
+  "first_saved_is_reasoning_prefix": true,
+  "first_saved_is_visible_content_prefix": false,
+  "second_saved_sha256": "be0a74a0e6d940b4b0df92802cfca326b9ea1cc8eb5cef95087eee4397bd99a3",
+  "second_proposal_response_sha256": "2e10fceda3d28d21f3c6f6b7f186182e3386c75902ead4d3f442db7e54ba327a",
+  "second_saved_matches_edit_argument_after_trailing_whitespace": true,
+  "guest_receipt": {
+    "returncode": 0,
+    "elapsed_seconds": 3.4839999999385327,
+    "max_working_set_bytes": 310259712,
+    "min_available_ram_bytes": 7257800704,
+    "guest_assets": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "packet_sha256": "a32ba09e6d07aec893191a960569554125a7a7f8a5db442f88aad272b6e4e125",
+    "output_sha256": "08a38945e6887dd9aa36e294aad0dec22256b6f5648b0d8fcfeaaea5f3a9e0e1",
+    "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guest_fuel_limit": 3900000000,
+    "guest_memory_bytes": 134217728
+  }
+}

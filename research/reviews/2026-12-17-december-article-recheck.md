@@ -25,3 +25,12 @@ The two checkpoints share a filename. The original `ckpt_final.safetensors` is *
 Optimize for a correct response after a real file edit. First compare supported effort at a fixed answer allowance. Qwen4's five local exact greetings over four rendered levels all passed. Off took 3.50 seconds and two completion tokens. The repeated default-high arm took 8.06 seconds and 27 tokens. One xhigh arm took 8.47 seconds and 24 tokens. These short samples establish that the switch reaches the prompt. The saved-edit comparison can establish a quality tradeoff. [Exact local effort requests](../../reports/2026-12-06-qwen4-35b-q4-experts4-effort-greetings.json)
 
 Record whether each failure comes from routing, missing source, slow prefill, an output limit, or executable code. The recurrence experiment then has a concrete cohort where it can plausibly help. Profile cold, repeated and edited prompts independently. A larger configured slot can reserve more KV memory at startup and still send very few real input tokens. Sparse architectures also carry lookup, recurrent and index state with different placement and allocation behavior. [Measured 30K context ladder](../../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md) · [Qwen4 cache allocations](../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)
+
+The small-model guide's LFM3 option now has a controlled editor save result.
+QAD found the replacement rule and produced an Apply response whose visible
+Python passed all five isolated checks. Continue saved a prefix of the
+separate reasoning stream. A later Agent edit saved literal backslashes from
+the tool argument. Both files failed syntax. Test a separate Apply model
+entry with thinking disabled while keeping the Agent's settings fixed.
+[LFM3 exact editor evidence](../../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md) ·
+[Continue role configuration](https://docs.continue.dev/customize/model-roles/apply)

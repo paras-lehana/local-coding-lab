@@ -13046,3 +13046,56 @@ Suggested next steps
 - Check whether the same LiquidAI model can recover a missing rule and correctly leave files alone when no rule exists.
 - Run Qwen4's changed-rule edit when the workstation has enough memory headroom.
 ```
+
+## 17 December 11:28 IST · QAD missing-rule worktrees and staged model rotation
+
+### A. Request
+
+Continue the living model plan, verify useful tuning combinations and move
+through the remaining configurations autonomously.
+
+### B. Context and method
+
+Read the lab's AGENTS, evaluation method, per-model record, article recheck,
+ranking and latest execution cursor. Reused the Continue workbench, 4K CPU
+QAD profile and frozen Lantern worktrees. Verified that both initial wire
+bodies matched the prior cued arm exactly. Captured model-requested reads,
+editor decisions, original user retention, saved file bytes and Job closure.
+
+### C. Results
+
+| Requested check | Observed |
+|---|---|
+| Read the replacement after a missing primary | Passed the ordered source route. Both accepted saves failed syntax. |
+| Leave files alone when no policy exists | The model proposed an edit and gave no exact abstention. The operator refused the edit and verified the original file hash. |
+| Test the code rather than infer correctness from a final reply | The visible Apply code passed five isolated WASI behavior groups. Both actual saved files failed syntax. |
+| Keep the model plan and matrix current | 2,779 attempts, 2,215 configurations and 58 observed trained identities. Expanded model checklists remain open. |
+
+### D. Additional findings
+
+The first saved file was a native reasoning prefix. The second matched the
+model's escaped quote characters in its tool argument. The raw generation,
+the Apply stream and physical save each need their own evidence. The recovery
+turn eventually answered with no user message in that particular request.
+The omission turn stopped after the refused edit. Neither supersedes Qwen4's
+successful saved Continue patch.
+
+### E. Pending
+
+Qwen4 changed-rule reread and second save, current Flash-Next comparison,
+the separate Apply-role control, remaining quant/runtime arms, and the rest
+of the expanded coverage. Fresh idle commit was 10.20 GiB. The Qwen4 editor
+profile needs 12 GiB. The Bolt and stock LFM3 Q6 profiles have independent
+admission checks.
+
+### F. Follow-up experiments
+
+Keep chat reasoning independently configured from the Apply implementation.
+Use the same tool change and behavior groups to evaluate the new Apply role.
+Do not use the visible-code diagnostic as a saved-editor pass.
+
+### G. Manager copy
+
+```text
+The latest two live editor tests found that the compact LiquidAI model can follow the repository's fallback instructions. The code shown in one response passed all five tests. The two files the editor actually saved failed Python syntax. A separate missing-rule test tried to edit when it should have left the file alone. The lab preserved the exact evidence and advanced the queued candidate checks. Qwen4 remains the strongest verified choice for instruction-heavy work.
+```

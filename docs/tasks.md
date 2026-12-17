@@ -1,5 +1,23 @@
 # Task log — Local Coding Lab
 
+**17 December 11:26 IST. Close the QAD policy-omission worktree.** The
+same cued prompt verified both linked rules, the primary error and the
+withdrawal in the fallback index. Its seventh reply proposed editing the
+script. The operator rejected it, the script stayed byte-exact and the editor
+ended without the required literal. The matrix has **2,779 attempts across
+2,215 configurations**. Qwen4 still needed more commit headroom, so the
+compact profiles keep the next trial eligible to continue.
+[QAD worktrees and exact grades](../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md)
+
+**17 December 11:19 IST. Verify a complete QAD fallback read and two broken saves.**
+Normal Continue delivered the original prompt through request 7 and the
+exact replacement in order. Both accepted changes corrupted the disposable
+script. The first saved reasoning from the Apply child, the second saved the
+model's escaped quotes. The separate visible Apply code passed 5/5. The final
+Agent reply reached the UI after 912.50 seconds with no original user turn in
+its request. The recovered Job closed before the missing-all-policy run.
+[Exact saves and grading](../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md)
+
 **17 December 10:54 IST. Close the paired LFM3 QAD workbenches.** QAD's
 original prompt proposed a rooted Claude path. The stock relative-path cue
 made QAD read both linked instructions and the current policy in order.

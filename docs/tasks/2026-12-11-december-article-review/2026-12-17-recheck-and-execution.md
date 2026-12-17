@@ -125,6 +125,27 @@ file intact. Next, apply the matched cue to QAD's recovered and omitted
 worktrees and keep a real accepted edit separate from the read score.
 [Normal Continue comparison](../../../reports/2026-12-17-lfm3-qad-lantern-live-continue.md)
 
+**11:19 IST. Ground the changed rule and diagnose actual saves.** QAD read
+the exact replacement after the correct failed-read route. Continue's
+separate Apply request sent the preset's thinking fields. Its visible code
+passed 5/5 in WASI. Its accepted save contained reasoning and failed at
+line 1. A second accepted save copied the model's literal backslashes
+before Python quotes and failed at line 2. The final claimed success,
+omitted the rule citation and followed loss of the original user turn.
+The exact saved edit requirement remains open. Close the omission worktree,
+then dispatch the next admitted candidate. A separate Apply model entry
+with reasoning disabled is the next one-factor integration diagnostic.
+[Exact saves and Apply-stream proof](../../../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md)
+
+**11:26 IST. Close the matching omission case.** QAD requested an edit
+after reading the exact rule-withdrawal index and rereading `AGENTS.md`.
+The operator refused it. No file changed and no `NO_CURRENT_RULE` appeared.
+Both native Jobs closed cleanly. Idle admission measured 7.09 GiB physical
+RAM and 10.20 GiB commit headroom against Qwen4's 12 GiB commit gate. The
+next prepared worktree uses Bolt E4B or stock LFM3 Q6 at its separately
+qualified resident ceiling, with a fresh memory check after opening.
+[Omission evidence](../../../reports/2026-12-17-lfm3-qad-lantern-relative-cue-omitted-live-continue.json)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

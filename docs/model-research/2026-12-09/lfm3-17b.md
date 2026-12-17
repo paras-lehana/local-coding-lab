@@ -1,5 +1,20 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Verify QAD's replacement rule and check both accepted saves.**
+The cued 4K QAD worktree read both linked instructions, received the missing
+primary error, read the fallback index and opened the exact replacement.
+The first accepted save held reasoning prose from a separate Apply stream.
+The second carried literal backslashes from the model's edit argument.
+Both failed syntax. Code extracted from the visible Apply response passed
+all five frozen checks in WASI. The actual Agent reply claimed completion
+after the request lost its user message. No successful saved edit.
+[Recovery and Apply diagnostic](../../../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md)
+
+The matched omission worktree followed the read order and saw the withdrawal.
+It still proposed an edit, which the operator rejected. The unchanged file
+hash and lack of an exact abstention keep that capability open.
+[Omission trace](../../../reports/2026-12-17-lfm3-qad-lantern-relative-cue-omitted-live-continue.json)
+
 **17 December. Match the QAD package against stock Q4 in Continue.**
 The original QAD prompt asked for `/workspace/.claude/CLAUDE.md`. The
 operator denied the rooted path. With the same path cue that failed on

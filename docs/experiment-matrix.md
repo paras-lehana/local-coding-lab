@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add QAD's recovery and omission worktrees.** The matrix has
+**2,779 attempts across 2,215 configurations**, with all 2,777 earlier seals
+preserved. Both worktrees passed the ordered read route. Recovery saved two
+syntactically invalid files. The omission edit was refused and the model gave
+no final. [Current tables](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-cued-recovery-omission-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-cued-recovery-omission-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-qad-lantern-cued-recovery-omission-adoption.json)
+
 **17 December. Add two matched LFM3 QAD live editor conditions.** The
 matrix has **2,777 attempts across 2,213 configurations**, retaining all
 2,775 earlier seals. The cued arm passed the instruction route and then
