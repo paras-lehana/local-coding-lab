@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December. Stock LFM3 Q6 survives the earlier RAM stop and reaches
+the output cap.** At 1.50 GiB resident, with the same request and 4K f16
+K/V, its entire old visible prefix returned 49.31 s sooner. The 1,024-token
+reply ended unfinished. Its ledger row records output exhaustion and the
+new 2,048-token request holds all other inference settings fixed.
+[Native replay and next control](../reports/2026-12-17-lfm3-q6-implementation-with-headroom.md)
+
 **17 December 06:19 IST. Finish both Bolt screenshot requests.**
 The image scored 11/12 fields and the omission invented two diagnostic
 rows. The sealed matrix added two attempts, reaching 2,750 attempts and

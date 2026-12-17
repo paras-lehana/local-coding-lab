@@ -53,7 +53,7 @@ requests. The retry kept the same input and native settings. Across 127
 samples, available RAM peaked at 3.570 GiB against the 5.0 GiB load floor.
 The retry also sent zero requests. Two later windows admitted the same
 native request at different working-set limits. Both used the same
-499-token serialized input, 4K CPU q8 KV, 128 reasoning tokens and
+499-token serialized input, 4K CPU f16 K/V, 128 reasoning tokens and
 1,024-token output cap.
 
 | Resident cap | Free RAM at load | First visible text | Last fragment | Visible characters | Free RAM at stop |

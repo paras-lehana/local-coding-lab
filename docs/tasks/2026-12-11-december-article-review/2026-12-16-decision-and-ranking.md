@@ -4,7 +4,7 @@
 
 All eleven article summaries and decisions are linked in the
 [article index](../../../articles.md#december-article-by-article-review).
-The canonical matrix now has **2,750 attempts across 2,187 configurations**
+The canonical matrix now has **2,751 attempts across 2,188 configurations**
 for **58 response-observed trained checkpoints**. All expanded checklists
 remain open. Bonsai's four matched residency and draft cells independently
 passed 34/34. Bolt's screenshot replay finished with 11/12 fields and a
@@ -16,12 +16,19 @@ failed omission. Qwen3.5 Q6/Q8 still lead the typed screenshot pair with
 Qwen4's fresh 8K editor window peaked at **11.636 GiB available commit**
 against a **12 GiB** entry floor and sent zero requests. Preserve the
 changed-rule editor check and the separate 16K two-save workflow. The
-next compact inference is the unchanged stock LFM3 Q6 four-attachment
-implementation. Hold the 1.50 GiB resident ceiling, 4K CPU q8 K/V, 128
-reasoning tokens, 1,024 output tokens and 1,200 s limit fixed. Require
-7.75 GiB available RAM both before and after artifact review to measure
-whether a larger initial reserve helps the earlier RAM-stopped profile.
-Grade the original complete source, where delivered. [Prior implementation evidence](../../../reports/2026-12-16-qwen35-attachment-implementation.md)
+stock LFM3 Q6 four-attachment implementation entered at **7.970 GiB**
+available RAM and reached its 1,024-token cap in **84.80 s**. The
+unchanged **1.50 GiB resident**, **4K CPU f16 K/V** profile reproduced the
+3,542-character prefix of the interrupted reference. The next exact
+control doubles the reply limit to 2,048, holding the 128-token reasoning
+limit and 1,200 s case allowance. [Measured replay](../../../reports/2026-12-17-lfm3-q6-implementation-with-headroom.md)
+
+The Tandem maintainer documents that automatic CPU/GPU expert placement
+can change greedy output across repeats as cache timing and arithmetic
+change. Add one fixed CPU-share arm and repeats per arm before treating a
+single changed code answer as a quality difference. The maintainer's
+published comparison uses an MTP head. Start with drafting disabled and
+measure the drafter separately on identical inputs. [Tandem maintainer notes](https://github.com/ewhacc/tandem.cpp#limitations)
 
 ## December 17 experiment order
 

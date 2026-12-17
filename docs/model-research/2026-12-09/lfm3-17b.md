@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Stock Q6 reaches the reply limit after meeting a higher
+memory admission.** The exact four-file implementation reached 1,024
+tokens in 84.80 s with 6.109 GiB minimum sampled available RAM. It
+reproduced the entire 3,542-character prefix of the previous RAM-stopped
+run and left the code unfinished. The 2,048-token control changes only
+the reply limit. [Measured memory and output](../../../reports/2026-12-17-lfm3-q6-implementation-with-headroom.md)
+
 **16 December · replay the full six-file tool workflow on stock Q6.**
 The 8K F16 CPU run at a 1 GiB working-set cap delivered all six files.
 The model reused 1,926 of the final 2,117 input tokens, then exhausted its

@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the stock LFM3 Q6 implementation replay.**
+The matrix contains **2,751 attempts across 2,188 configurations**
+and retains all 2,750 earlier seals. Stock LFM3 Q6 reached the
+1,024-token reply cap after receiving all four frozen attachments.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-q6-implementation-with-headroom-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-q6-implementation-with-headroom-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-q6-implementation-with-headroom-adoption.json)
+
 **17 December. Seal the two Bolt screenshot replays.** The ledger has
 **2,750 attempts across 2,187 configurations** and retains all 2,748
 earlier attempt seals. The attached screenshot scored 11/12 diagnostic
