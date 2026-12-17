@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:37 IST | Start the missing Bonsai draft and residency cell and restore the editor queue | [Current Bonsai comparison](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- The missing 3.5 GiB Bonsai one-proposal test has started on the same TTL/LRU prompt. Its first visible text matches the 2.75 GiB one-proposal run.
+- The controller confirmed the actual MTP draft path. The target and draft CPU attention buffers are 256 MiB and 6 MiB.
+- Qwen4 is back in the queue with the same editor launch limits. It follows the verified result of the current native run.
+```
+
 | 2026-12-17 05:31 IST | Use the eligible native slot for the pending Bolt audio capability | [Closed Bolt controls](../reports/2026-12-17-bolt-e4b-4k-audio.md) |
 
 #### G. Manager Copy Block

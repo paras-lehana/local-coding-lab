@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 05:37 IST. Start the fourth Bonsai cell and restore Qwen4.**
+After Bolt's verified closeout, the new native scope checked the
+original memory and event gates and selected 3.5 GiB resident with
+one proposal. The server reports the pinned draft implementation and
+is generating matching text. A separate grader waits for clean Job
+closure. Qwen4's four unchanged editor profiles are registered in a
+fresh scope behind that grade.
+[Bonsai evidence and comparison grid](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **17 December 05:31 IST. Close the three Bolt E4B audio controls.**
 The handoff ended only Qwen4's idle memory observer. Bolt qualified on
 the same apps-open machine and completed the original, replacement
