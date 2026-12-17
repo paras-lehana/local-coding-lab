@@ -4,6 +4,22 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Large-file and denied-read checks complete.**
+[15 client sessions](../../../reports/2026-12-18-continue-read-boundaries.md) add to the
+four display checks below. With a 131,072-token client setting,
+some closed-file reads ended at 100,000 bytes without warning.
+The open-tab controls restored both complete sources. The separate
+token check rejected three inputs. Empty, permission-denied and
+one-space files all produced the same one-byte result. Check actual
+delivery or explicit errors before scoring any model. New
+[metadata checker](../../../scripts/check_continue_read_risk.py).
+
+| Status | Work |
+|---|---|
+| Done | Two groups of client checks, 19 sessions in total. Distinct from the earlier 19 live model sessions. No new model loads or grade changes. |
+| Next client work | Evaluate explicit bounded reads, open buffers with unsaved changes and the remote client separately. Verify the beginning and end of every required source. |
+| Native pending | Preserve all hardware stops. After independent memory review and a changed-condition qualification, continue the Qwen4 changed-rule save, Flash-Next and Tandem comparisons and outstanding per-model checklists. |
+
 **18 December · The client display check is complete.** Four
 [isolated Continue sessions](../../../reports/2026-12-18-continue-provisional-file-answer.md) with
 two recorded Q8 replies confirmed that stale text stayed on screen

@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · A separate limit before model inference.**
+The large-context advice in the December articles assumes the
+client sends the entire source. [15 Continue tests](reports/2026-12-18-continue-read-boundaries.md)
+found silent prefixes, explicit token errors and single-space
+responses. An open document restored two truncated sources when
+explicitly read again. Check which file bytes reached the next turn
+before comparing model reasoning or buying additional memory.
+
 **18 December · Continue displayed the obsolete file value.**
 In [four real editor sessions](reports/2026-12-18-continue-provisional-file-answer.md) using recorded
 Q8 responses, forwarding text beside a read left the old value

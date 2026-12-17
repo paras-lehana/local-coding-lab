@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · Source delivery is a separate metric.**
+[15 Continue controls](../reports/2026-12-18-continue-read-boundaries.md) found different
+results for the same file when open and closed. The four earlier
+display controls plus these 15 are client sessions with zero new
+inference attempts. Do not combine them with live model ranks.
+
 **18 December · Continue displayed the obsolete file value.**
 In [four real editor sessions](../reports/2026-12-18-continue-provisional-file-answer.md) using recorded
 Q8 responses, forwarding text beside a read left the old value

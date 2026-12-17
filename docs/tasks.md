@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Closed and open sources in Continue.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Test large instructions and literal Hindi paths | Measured | [15 isolated sessions](../reports/2026-12-18-continue-read-boundaries.md). Silent 100,000-byte cutoff, split Hindi character and separate token errors. Opening the saved document restored two exact reads. |
+| Compare unavailable and empty sources | Measured | A blocked read, an empty file and one real space all delivered one space. Verified restoration of test permissions. |
+| Make the test useful to others | Published in lab | [Size check](../scripts/check_continue_read_risk.py) and [evidence verification](../scripts/verify_continue_file_boundaries.py). Next check other clients and actual saved edits. |
+
 **18 December · Client test completed without inference.**
 
 | Request | Status | Evidence and next decision |

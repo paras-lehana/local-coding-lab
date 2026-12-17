@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · Client-only experiments.** [Four provisional-answer
+replays](../reports/2026-12-18-continue-provisional-file-answer.md) and
+[15 file transport controls](../reports/2026-12-18-continue-read-boundaries.md) used
+isolated Continue sessions. They add no native attempts,
+configurations or benchmark scores to the table below.
+
 **18 December. CPU-only Inkling hardware stop.** The separate retry
 controller adds one interrupted record without a quality score. All
 2,986 earlier seals matched. **2,987 attempts across 2,419 configurations**.

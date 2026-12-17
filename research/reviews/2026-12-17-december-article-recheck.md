@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**A condition on the hosting recommendations.** In
+[15 file-tool checks](../../reports/2026-12-18-continue-read-boundaries.md) with the
+installed Windows client, large closed files could return just
+100,000 bytes or one space. Opening the same saved file first
+restored both matched reads, including a split Hindi character.
+The large-file client setting was 131,072 tokens. Verify source
+delivery before attributing an instruction miss to the quant,
+engine, KV placement or context length.
+
 **18 December · Continue displayed the obsolete file value.**
 In [four real editor sessions](../../reports/2026-12-18-continue-provisional-file-answer.md) using recorded
 Q8 responses, forwarding text beside a read left the old value

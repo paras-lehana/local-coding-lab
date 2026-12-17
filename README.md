@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**A 131K context can still miss the last instruction.** In
+[15 VS Code checks](reports/2026-12-18-continue-read-boundaries.md), Continue 2.0.0
+delivered only the first 100,000 bytes of some closed files. Opening
+the saved document and explicitly reading again restored both tested
+tails. [Check file sizes locally](scripts/check_continue_read_risk.py)
+with `python -m scripts.check_continue_read_risk AGENTS.md articles.md`.
+
 **18 December · Continue displayed the obsolete file value.**
 In [four real editor sessions](reports/2026-12-18-continue-provisional-file-answer.md) using recorded
 Q8 responses, forwarding text beside a read left the old value
