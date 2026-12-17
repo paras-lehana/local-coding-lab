@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+**18 December · Verify line numbers separately from the model.**
+In [12 isolated Continue sessions](../reports/2026-12-18-continue-line-ranges.md)
+a requested line beyond the end of the file reproduced the last
+line. All four valid multi-line spans matched. Add source bounds
+and byte verification to live citation grading. Four client-only
+experiments now comprise 37 sessions. Zero model scores changed.
+
 **18 December · Unsaved source versions in the client.**
 In [six more editor controls](../reports/2026-12-18-continue-unsaved-sources.md)
 both nonempty unsaved changes reached the tool intact. No marker

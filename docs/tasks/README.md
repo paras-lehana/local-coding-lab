@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-18 | Whole-file and line range delivery | Twelve editor sessions. Four exact multi-line calls, four extra leading line feeds and one false result past EOF. | [Comparison and citation checker](../../reports/2026-12-18-continue-line-ranges.md) |
 | 2026-12-18 | Open and unsaved instructions in Continue | Six editor sessions, both unsaved nonempty values arrived in full. An erased draft became one space. | [Sources and verification](../../reports/2026-12-18-continue-unsaved-sources.md) |
 | 2026-12-18 | Clock precision in generated cache code | 20 earlier replies, 15 distinct implementations, two repeatable Qwen4 failures. | [All settings and checks](../../reports/2026-12-18-ttl-translated-clock.md) |
 | 2026-12-18 | File delivery, history and the Inkling restart | 48 native cases, four display replays and 15 file controls. No score for the interrupted CPU trial. | [Progress and open work](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position) |

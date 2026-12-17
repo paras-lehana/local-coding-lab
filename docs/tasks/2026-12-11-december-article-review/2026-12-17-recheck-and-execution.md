@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Experimental range tool checked.**
+[12 more client sessions](../../../reports/2026-12-18-continue-line-ranges.md)
+complete the first bounded read comparison. All four in-bounds
+multi-line reads were exact. Four valid single-line calls gained
+one LF. Asking for a nonexistent line repeated the last real one.
+Test scope has reached 37 client-only sessions in four distinct
+experiments. None contributes native performance points.
+
+| Progress | Next action |
+|---|---|
+| Measured | Compare closed and open documents, an unsaved change, exact late extracts, a nonexistent line and whole-file controls at two sizes. |
+| Implemented | [Local span checker](../../../scripts/check_continue_span.py) verifies bounds and raw content against the intended revision. Keep absent, blank, stale and formatting defects separate. |
+| Next client checks | Evaluate search results against repeated names and changed files in disposable fixtures. Keep production tools unchanged. Compare the Remote SSH and Copilot paths independently when available. |
+| Native queue | No fresh hardware recovery evidence. Keep the interrupted Inkling workload closed. After independent review, qualify the changed condition before Qwen4's saved changed-rule edit, effort and context controls, Flash-Next and Tandem. |
+
 **18 December · Open unsaved instructions tested.**
 [Six real Continue sessions](../../../reports/2026-12-18-continue-unsaved-sources.md)
 with a fixed local endpoint covered the original source, a dirty

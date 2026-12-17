@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · A practical check for long sources.**
+[12 Windows sessions](../../reports/2026-12-18-continue-line-ranges.md)
+show the tradeoff in requesting line ranges. The four valid
+multi-line responses were exact even when whole-file delivery
+failed. Single-line replies gained a newline, and a missing line
+could be mistaken for the final line. Confirm the range independently.
+
 **18 December · Check which version the editor sends.**
 [Six additional Continue sessions](../../reports/2026-12-18-continue-unsaved-sources.md)
 showed that an unsaved edit can reach the model before it reaches disk.

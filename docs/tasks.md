@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Bounded reads and citation verification.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Test large sources | Measured | [12 disposable profiles](../reports/2026-12-18-continue-line-ranges.md). Explicit errors, prefixes and blank responses paired with successful late reads. |
+| Verify references | Implemented | [Span checker](../scripts/check_continue_span.py) rejected a missing line, an extra LF and an outdated source version in captured responses. |
+| Follow the plan | Open | Search and remote transport checks remain. The CPU hardware review still gates fresh model workloads. |
+
 **18 December · Unsaved instruction delivery.**
 
 | Request | Status | Evidence and next decision |

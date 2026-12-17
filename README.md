@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**Check a citation before trusting it.** In [12 Continue sessions](reports/2026-12-18-continue-line-ranges.md)
+a request for line 4 of a three-line file returned line 3 again.
+Multi-line reads recovered late rules that whole-file reads lost.
+Use the [local span checker](scripts/check_continue_span.py) with
+the source version you intend to use.
+
 **Which file will the assistant see?** In [six Continue trials](reports/2026-12-18-continue-unsaved-sources.md)
 the opening request contained none of our markers. The read tool
 delivered unsaved edits in both nonempty cases, including a

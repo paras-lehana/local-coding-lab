@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Local hosting and line-based retrieval.**
+A [12-session follow-up](reports/2026-12-18-continue-line-ranges.md) found that
+two equally large closed files could fail by silent truncation or
+an explicit token error. The experimental range reader delivered
+all four valid multi-line spans exactly. A request beyond the end
+repeated the final real line. Check citations before attributing a
+failure to model precision or context length.
+
 **18 December · Two qualifications for the December articles.**
 The [Qwen4, Inkling and Bonsai comparison](reports/2026-12-18-ttl-translated-clock.md)
 found two large-clock failures in a Qwen4 answer that previously passed every
