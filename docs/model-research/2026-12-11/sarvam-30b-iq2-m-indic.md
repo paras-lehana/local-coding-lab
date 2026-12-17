@@ -27,6 +27,25 @@ exact Unicode, and actually delivered policy files as separate measures.
 [Roster and exact shard pins](../../../catalog/candidate-roster-50.json) ·
 [Prior matched tokenizer control](../../../reports/2026-12-11-sarvam30-official-vocab-and-q2-runtime.json)
 
+**Published runtime details.** The 30B model has 19 layers, four grouped
+KV heads and six routed experts per token. The publisher reports 70.0 on
+Live Code Bench v6 and 34.0 on SWE Bench Verified. Those benchmarks motivate
+both a direct coding task and a separate saved-edit task. Sarvam retired
+its hosted 30B chat endpoint in August 2026. The pinned open weights remain
+available for this local comparison. [Architecture and benchmark card](https://huggingface.co/sarvamai/sarvam-30b#architecture) ·
+[Hosted API change](https://docs.sarvam.ai/changelog/2026/8/18#sarvam-30b-deprecated)
+
+**KV follow-up.** The original Mac M4 graph failure with quantized V was
+fixed upstream and the reporter verified both q8_0 and q4_0 V afterward.
+At 4K that Mac measured 38 MiB for F16 K and 20.19 MiB for Q8 V. This
+workstation's earlier F16 pair used 76 MiB at 4K. Start with the matched
+F16 pair, qualify Flash Attention with F16 first, then compare q8 K with
+F16 V and q8 K/V at the same 4K size. Continue to 8K and 32K only with
+actual input occupancy, exact rendered bytes, protected paths and stable
+memory. Record cold, exact repeat and middle-rule edit independently.
+[Original report and same-machine retest](https://github.com/ggml-org/llama.cpp/issues/22627) ·
+[Upstream V-cache graph fix](https://github.com/ggml-org/llama.cpp/pull/22630)
+
 Check every shard's remote range before rotating an inactive file. The
 official pack totals about 18.23 GiB. With the 12.5 GiB lab reserve, the
 transfer needs about 30.73 GiB. The documented Bolt 74B text file is a

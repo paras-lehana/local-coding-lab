@@ -323,8 +323,8 @@ pages, and **9.54–9.69 GiB** available commit. VS Code and Edge together
 accounted for about 36.6 GiB of summed private allocations. About 3.71 GiB
 of VRAM was occupied with zero sampled GPU utilization. The official Sarvam
 download was in progress. Keep the existing desktop sessions open and
-recheck after transfer. Purging standby pages would discard cache that
-Windows already includes in available RAM and would not add commit headroom.
+recheck after transfer. Windows already counts those standby pages as
+available physical RAM. Commit headroom measures separate backing capacity.
 
 ### Indic candidates and availability
 
