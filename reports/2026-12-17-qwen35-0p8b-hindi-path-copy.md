@@ -23,5 +23,6 @@ with a 1 GiB working-set limit. The first admission attempt had zero
 requests and a maximum of 3.96 GiB available physical RAM. The second
 attempt launched after three qualifying samples and closed with unchanged
 monitored events. Initial Q4_K_M and Q6_K admission attempts peaked at
-4.13 and 4.06 GiB and sent zero requests. The same-model controls have a
-fresh admission watch.
+4.13 and 4.06 GiB. Separate 40-sample watches peaked at 3.21 and 2.26 GiB,
+below the shared 4.25 GiB entry floor. Both lower-precision files still owe
+their native comparisons. [Closed admission watches](2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json)

@@ -314,10 +314,19 @@ inventory found no remaining lab-owned engine or workbench to release.
 protected Hindi path on both message variants, in 0.89 and 1.61 s.
 Official Sarvam Q4 translated the same original path under both thinking
 settings. The first Qwen Q4_K_M and Q6_K attempts deferred before dispatch
-with peaks of 4.13 and 4.06 GiB available physical RAM. They have a fresh
-admission watch with the same profile, messages and sampler. The Sarvam
+with peaks of 4.13 and 4.06 GiB available physical RAM. The later admission
+watches also deferred with the same profile, messages and sampler. The Sarvam
 protected-cue Q4 arm stays open.
 [Exact compact baseline](../../../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md)
+
+**16:44 IST.** The fresh Q4 and Q6 watches both exited without any model
+requests. Forty samples per pack peaked at 3.21 and 2.26 GiB of available
+RAM, below the shared 4.25 GiB entry floor. After the watches, Windows had
+1.40 GiB available physical RAM, including 1.40 GiB of standby pages, and
+10.10 GiB available commit. Ollama had no loaded models and no lab-owned
+engine or workbench remained to close. The 1.25 GiB Sarvam retry is
+registered at its existing 6.25 GiB RAM and 8 GiB commit entry floors.
+[Quant watch, remaining work and resource evidence](../../../reports/2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json)
 
 | Lane | Done | Open and decision |
 |---|---|---|
