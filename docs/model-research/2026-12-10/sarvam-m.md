@@ -1,5 +1,11 @@
 # Sarvam-M 24B · local multilingual control
 
+**17 December. Finish the matched thinking-on coding attempt.** The mode
+toggle kept the same files, sampling, output cap and 4K CPU profile. At the
+1,200-second deadline, Sarvam-M had emitted 1,779 visible thought characters
+with no closing marker or complete code. The off arm's inner fragment still
+scores 1/6. Both retain their distinct native results. [Matched thinking test](../../../reports/2026-12-17-sarvam-m-four-attachment-thinking-on.md)
+
 **17 December · complete the four-source coding request.** Thinking off
 on IQ2_XS CPU 4K F16 finished the four-source merge in 347.97 seconds.
 The reply failed the raw Python syntax check. Its exact inner text

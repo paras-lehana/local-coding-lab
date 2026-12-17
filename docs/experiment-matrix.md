@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Record the matched Sarvam thinking-on deadline.** The lab
+preserved all earlier seals and recorded **2,783 attempts across 2,219
+configurations**. The model wrote visible thought and returned no complete
+source by the deadline. [Current tables](../reports/2026-12-17-experiment-tables-sarvam-m-four-attachment-thinking-on-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-sarvam-m-four-attachment-thinking-on-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-sarvam-m-four-attachment-thinking-on-adoption.json)
+
 **17 December. Add Bolt E4B with a 128-token reasoning budget.** The lab
 preserves all earlier seals with **2,782 attempts across 2,218 configurations**.
 Both reasoning conditions scored 6/6 on the same four-file merge. The bounded

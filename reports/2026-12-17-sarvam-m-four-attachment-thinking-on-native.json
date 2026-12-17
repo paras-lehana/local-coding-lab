@@ -1,0 +1,101 @@
+{
+  "terminal": {
+    "outcome": "native-closed",
+    "native_job_sha256": "3f30beea187b6d89dee3a5a3bd89d103257a631ec09f7911528a6cc67cb17117",
+    "native_result_sha256": "e92daf9db9896c925e0b61de0a73f911baaba29b358e8a5fcf5f42284e7caf08",
+    "native_requests": 1
+  },
+  "native_scope_verified": true,
+  "case": {
+    "input_tokens": 502,
+    "render_sha256": "32bcb9df1801e80d33b1b7bbfba384c9ae3ef9aada3f2518f7f57f6346d86018",
+    "token_vector_sha256": "ded4995e0080ca0d4dfea611f2736e61a08a01a7498e3c1e51c2ebffc2303e6e",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 4096,
+    "output_tokens": 2048,
+    "status": "incomplete",
+    "finish_reason": null,
+    "usage": null,
+    "timings": null,
+    "wire_timing": null,
+    "request_sha256": "642c9aac9e4077e9dabac8fe24a4d199ffdda4f89b824539e7eeadd646cd9e2e",
+    "response_sha256": null,
+    "stream_sha256": "bcacd56ffcd8c49ceef6babaf523c64f04bd7d6f18e5dc59e77b108d01f07c4b",
+    "error": "whole_prompt_deadline"
+  },
+  "plan_sha256": "333d0030d892cd1ad119367f7ab3780e92ab7ac1f61fb8ad10a9166c31092b97",
+  "source_screen": {
+    "parsed_candidate": false,
+    "raw_source": null
+  },
+  "finish_reasons": [],
+  "visible_characters": 1779,
+  "reasoning_characters": 0,
+  "visible_sha256": "a6658f654213f2779cb86cfb929c6b73b1eaeb9731cddb1a97c216d2d8ea087d",
+  "ctx": 4096,
+  "working_set_gib": 3.5,
+  "matched_source_bodies": 4,
+  "server_stop": "param1-cpu-short-worker-finished",
+  "operator_cleanup": null,
+  "as_launched_controller_sha256": "2a8460c9a518aa39677c72529dca660395f31aa4c09501ef8946f7049b69d3c1",
+  "resource": {
+    "admission": {
+      "time": 1797490738.6919754,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.5406036376953125,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 10.396408081054688,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6285.0,
+      "gpu_c": 38.06,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "min_available_ram_gib": 3.5038528442382812,
+    "min_available_commit_gib": 9.08367919921875
+  },
+  "artifact": {
+    "filename": "sarvamai_sarvam-m-IQ2_XS.gguf",
+    "bytes": 7207034944,
+    "sha256": "7ea97a1b2fa07e679be5a8526cac90219f7c9923294e502b361e6c9dcfd088c4",
+    "url": "https://huggingface.co/bartowski/sarvamai_sarvam-m-GGUF/resolve/8e6121e9d6d6161a5587a5233f995ac6c89a5ed9/sarvamai_sarvam-m-IQ2_XS.gguf",
+    "revision": "8e6121e9d6d6161a5587a5233f995ac6c89a5ed9"
+  },
+  "verified_same_four_messages": true,
+  "reference_report_sha256": "627129a25b56d1e336cfeddb046585c4e3bc48e1486c23e12fd40a0c1f002c40",
+  "kv": {
+    "type": "f16",
+    "placement": "cpu"
+  },
+  "ram_and_commit_admission": {
+    "time": 1797490738.6919754,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 7.5406036376953125,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 10.396408081054688,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6285.0,
+    "gpu_c": 38.06,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "direct_thinking": "on",
+  "original_source_comparison": null,
+  "matched_thinking_off_except_enable_thinking": true,
+  "thinking_off_report_sha256": "f04a98ff73ffe1a0cee0f54cddf1161ad04d80f17892b6dea4000fbe7de6bea6",
+  "publisher_split_screen": {
+    "publisher_split_candidates": 0,
+    "separate_fragment_test": false
+  },
+  "closing_marker_wire_seconds": null,
+  "grade": null,
+  "publisher_fragment_grade": null,
+  "publisher_fragment_grade_sha256": null
+}

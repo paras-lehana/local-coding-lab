@@ -1,0 +1,39 @@
+{
+  "scope": "post-review JSON depth diagnostic",
+  "depths": [
+    16,
+    48,
+    96
+  ],
+  "exact_candidate_python_call_counts": {
+    "thinking128": {
+      "16": 478,
+      "48": 3726,
+      "96": 14358
+    },
+    "thinking_off": {
+      "16": 478,
+      "48": 3726,
+      "96": 14358
+    }
+  },
+  "guest_receipt": {
+    "returncode": 0,
+    "elapsed_seconds": 4.39000000001397,
+    "max_working_set_bytes": 310161408,
+    "min_available_ram_bytes": 7730335744,
+    "guest_assets": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "packet_sha256": "2237f5ba2bb5870b42506dc1a932b3b69060d71ad013c0af13856d760a325efa",
+    "output_sha256": "5ce64d249b4192477bf708c340ad97170f6b01af7f88e8a2ac33142754e19bb9",
+    "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guest_fuel_limit": 3900000000,
+    "guest_memory_bytes": 134217728
+  },
+  "all_value_and_isolation_checkpoints_passed": true,
+  "thinking_off_source_sha256": "6936e79eb254c1b03a41e2b243e6a0001e66032095e07a576087dddc6652edc3",
+  "thinking128_source_sha256": "0d6d46a2b3d53272537bd22793523f89a0a278cc2177a3aaba8004ce2f425ced",
+  "reported_native_attempts": 0
+}

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 12:50 IST. Close the matched Sarvam thinking-on case.** At
+the fixed deadline it had sent 1,779 visible thought characters without a
+complete file. The owned Job emptied under unchanged Windows events. The
+same two Bolt sources separately passed deeper JSON-value and isolation
+checks with identical growth in Python call counts. The 8K QAD editor
+replay is next below Qwen4's current commit requirement.
+[Sarvam mode comparison](../reports/2026-12-17-sarvam-m-four-attachment-thinking-on.md) ·
+[Bolt depth diagnostic](../reports/2026-12-17-bolt-e4b-four-attachment-nested-copy-diagnostic.json)
+
 **17 December 12:21 IST. Compare Bolt thinking off and a 128-token budget.**
 The same four source bodies yielded 6/6 raw Python with both settings.
 Bounded thinking delayed visible code to 180.42 seconds and took 513.77

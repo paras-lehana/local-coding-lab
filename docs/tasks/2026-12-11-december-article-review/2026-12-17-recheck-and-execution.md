@@ -183,6 +183,27 @@ Sarvam-M thinking-on control is registered under its existing 7.5 GiB RAM
 and 10 GiB commit entry. Qwen4 still has the first qualifying editor slot.
 [Exact Bolt comparison](../../../reports/2026-12-17-bolt-e4b-four-attachment-thinking128.md)
 
+**12:29 IST. Start the matching Sarvam-M thinking-on case.** It admitted
+at 7.54 GiB available RAM and 10.40 GiB commit after the bounded Bolt Job
+closed. The exact off/on comparison changes only `enable_thinking` and
+keeps 2,048 output tokens and the 1,200-second deadline. At 12:40 the
+native stream still contained thought text, with no closing marker or code
+header. Retain the raw endpoint outcome and independently inspect any
+complete publisher-split code. The prepared QAD 8K replay is the next
+candidate when Qwen4 still lacks commit. It retains the verified separate
+Apply role and measures user-message retention at the larger client and
+native context sizes.
+
+**12:50 IST. Preserve the Sarvam deadline and advance the 8K editor arm.**
+The same sources and a changed thinking field produced 1,779 characters
+of visible reasoning and no complete code within 1,200 seconds. The Job
+closed cleanly. Both Bolt implementations passed the extra depth check,
+with identical call-count growth in the reviewed case. Qwen4's commit
+entry remained unmet. The next QAD workbench changes the native slot and
+both client context budgets from 4K to 8K while retaining the Apply role.
+[Sarvam mode comparison](../../../reports/2026-12-17-sarvam-m-four-attachment-thinking-on.md) ·
+[Bolt depth diagnostic](../../../reports/2026-12-17-bolt-e4b-four-attachment-nested-copy-diagnostic.json)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

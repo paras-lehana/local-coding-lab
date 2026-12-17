@@ -13229,3 +13229,46 @@ cases where correctness has room to improve and compare time to correct code.
 ```text
 Bolt's higher-reasoning setting passed the same six tests as its faster setting. It took about two minutes longer and gave no accuracy gain on this particular task. The exact source, settings and tests are published. The lab moved on to the next eligible model control.
 ```
+## 17 December 12:51 IST · Sarvam deadline and continued context testing
+
+### A. Request
+
+Continue testing distinct models and change one reasoning or context factor
+at a time after comparing exact code and source evidence.
+
+### B. Method
+
+The matched Sarvam IQ2_XS run kept the earlier input files, seed, sampling,
+CPU preset and output budget. Its request changed only `enable_thinking`.
+A separate post-review WASI diagnostic exercised the original two Bolt
+implementations at three nested depths. Both outputs stayed byte-exact.
+
+### C. Results
+
+| Check | Result |
+|---|---|
+| Sarvam thinking on | 1,779 visible thought characters at the 1,200-second deadline, no closing marker or completed file. |
+| Sarvam thinking off | 347.97 seconds and an independently graded 1/6 inner fragment. |
+| Bolt deeper overlap | Both outputs preserved values and isolation at all three depths. Identical call counts consistent with quadratic copying on that shape. |
+| Coverage | 2,783 attempts across 2,219 configurations. The deadline is not a syntax grade. |
+
+### D. Additional findings
+
+The native Sarvam render used 502 tokens with thinking on and 478 with it
+off. The owned scope emptied with unchanged event snapshots.
+
+### E. Pending
+
+QAD 8K normal Continue replay with the verified Apply role, Qwen4's held-out
+changed-rule edit and all open candidate checklist rows.
+
+### F. Follow-up
+
+Measure actual original-user retention and code-save evidence alongside
+native cache allocation in the 8K arm.
+
+### G. Manager copy
+
+```text
+Sarvam's thinking-on coding turn did not reach a file before the 20-minute benchmark cutoff. Bolt's two already-passing versions also passed a deeper JSON isolation check and used the same repeated-copy algorithm. The next editor trial keeps the repaired Apply step and doubles context to see whether the original coding instructions survive longer.
+```
