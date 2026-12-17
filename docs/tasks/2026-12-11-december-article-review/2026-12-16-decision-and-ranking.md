@@ -3,7 +3,7 @@
 ## Latest coverage and decision
 
 The checked matrix has **58 distinct trained checkpoints with a native
-response**, **2,795 attempts** and **2,231 configurations**. The expanded
+response**, **2,796 attempts** and **2,232 configurations**. The expanded
 checklist remains open for every checkpoint. Qwen4-35B-A3B Q4 high/512
 still leads the instruction-heavy editor category. LFM3 QAD is a compact
 fallback with one verified 5/5 Apply save. Its 8K Agent retained the
@@ -18,11 +18,12 @@ Python. Stock Q2_0 started earlier. The tested PTQ1_0 configuration with
 one draft proposal completed sooner. The 8K test then demonstrated
 153 of 157 tokens reused with two checkpoints. All three Bonsai packs
 qualified on Prism with identical settings. PQ2_0 led the simple greeting
-and gets the next compact coding case. Qwen4's changed-policy editor
+and reached the main coding deadline before a terminal reply. Qwen4's changed-policy editor
 test keeps the first qualifying slot.
 [Closed four-file packing comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md) ·
 [Exact prefix reuse](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md) ·
 [Matched Prism packing results](../../../reports/2026-12-17-bonsai-prism-three-packing.md) ·
+[Frozen PQ2 coding attempt](../../../reports/2026-12-17-bonsai-pq2-four-source.md) ·
 [Stock Q2_0 and PQ2_0 plan](2026-12-17-bonsai-packing-rotation.md)
 
 ## Settings for this workstation

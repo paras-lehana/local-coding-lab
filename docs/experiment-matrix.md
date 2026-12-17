@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Record PQ2_0's four-source deadline.** The matrix has
+**2,796 attempts across 2,232 configurations**, retaining every earlier
+seal. PQ2_0 emitted the first 952 characters of the verified earlier
+reply and stopped at the frozen deadline. Its behavior grade is open.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-pq2-four-source-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-pq2-four-source-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-pq2-four-source-adoption.json)
+
 **17 December. Match all three Bonsai packings on the same Prism build.**
 The matrix has **2,795 attempts across 2,231 configurations**. All three
 returned the exact greeting at identical CPU settings. PQ2_0 was fastest

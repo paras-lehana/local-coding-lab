@@ -1,0 +1,50 @@
+{
+  "outcome": "native-closed",
+  "profile": "stock-q2-2.5gib",
+  "native_job_sha256": "8bbbbe1f9ce41da21bec67d21bb3703a87be14f723a42586c25fca9fe5798ade",
+  "native_result_sha256": "08d07ca1c945c74aa33ba16e0fbe20bd984767e357ffaf05f81baf2eaef7c82c",
+  "native_requests": 1,
+  "case": {
+    "input_tokens": 501,
+    "render_sha256": "941bb15f683fb80bc954ad42d15b58e143f231b530a92ae35d11773e8998bcca",
+    "token_vector_sha256": "9904debc84b20ed54fdfb31a25dcae78210d3deb727f1a0ce6de2b9d90e87a2a",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 4096,
+    "output_tokens": 2048,
+    "status": "incomplete",
+    "finish_reason": null,
+    "usage": null,
+    "timings": null,
+    "wire_timing": null,
+    "request_sha256": "8abe265a6cc60ae5db97814cef40f00110c76bb9b8b0e4e9d586c89644ed1e1d",
+    "response_sha256": null,
+    "stream_sha256": "811a5b46d0870aa90193e72683d5febacf696089841228bc3b2ff3bb510d9358",
+    "error": "whole_prompt_deadline"
+  },
+  "schema": "local-coding-lab/bonsai-pq2-prism-four-source-v1",
+  "complete": false,
+  "source_screen": null,
+  "grading": {
+    "status": "no-complete-source"
+  },
+  "visible_characters": 952,
+  "visible_sha256": "72ed8ac9767fbc3cdd53680db88ca87b4d5b54d358407ab0098cb8fda2967bb7",
+  "stream_finish_reasons": [],
+  "artifact_sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+  "native_plan_sha256": "01bb0b9fc595cc0803faec146a36a37e2ed189a965c4fb68f5ccae6f75cb15d6",
+  "matched_request_except_alias": true,
+  "draft_proposals": 0,
+  "attention_kv_mib": 256,
+  "native_log_sha256": "8331d3d03ca0fcb4cd3ba42bcc330c0156780115af81b10b4e8f6de19fb6dc01",
+  "event_history_unchanged": true,
+  "min_ram_free_gib": 3.7509384155273438,
+  "min_commit_available_gib": 7.67266845703125,
+  "peak_process_working_set_gib": 2.5000534057617188,
+  "max_sampled_process_private_gib": 1.08026123046875,
+  "packing": "PQ2_0"
+}

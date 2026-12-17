@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 14:40 IST. Close PQ2_0's coding deadline and test Indic Shift.**
+PQ2_0 emitted the same first 952 characters as the two earlier completed
+Bonsai runs and hit the frozen 1,200-second limit. The separate Chariot
+tokenizer run preserved all 15 inputs on both variants, including
+streaming, with fewer tokens on the four Indic instructions tested.
+[PQ2_0 coding closeout](../reports/2026-12-17-bonsai-pq2-four-source.md) ·
+[Indic Shift comparison](../reports/2026-12-17-chariot-indic-shift-tokenizers.md)
+
 **17 December 14:16 IST. Qualify all three Bonsai packings on Prism.**
 The full PQ2_0 file matched its pinned SHA-256. At the same 4K CPU
 settings and 2.5 GiB resident cap, PQ2_0 returned `READY` in 16.20 s,

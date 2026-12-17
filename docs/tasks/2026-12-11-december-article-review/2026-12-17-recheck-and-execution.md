@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,795 attempts across 2,231 configurations**.
+The canonical matrix contains **2,796 attempts across 2,232 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -259,6 +259,13 @@ CPU greeting. PQ2_0 took 16.20 s, PTQ1_0 took 19.02 s and Q2_0 took
 38.02 s with the same binary, prompt and memory cap. The four-source
 PQ2_0 replay is registered after their closed Jobs.
 [Matched three-packing result](../../../reports/2026-12-17-bonsai-prism-three-packing.md)
+
+**14:40 IST.** The PQ2_0 four-source request hit the deadline after 952
+characters of the earlier matching 965-character answer. It remains
+ungraded. The Chariot tokenizer test verified both published versions
+preserving all 15 inputs, including mixed-script paths and streaming.
+[Bonsai coding result](../../../reports/2026-12-17-bonsai-pq2-four-source.md) ·
+[Indic Shift result](../../../reports/2026-12-17-chariot-indic-shift-tokenizers.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

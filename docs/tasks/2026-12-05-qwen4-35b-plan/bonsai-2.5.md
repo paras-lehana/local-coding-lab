@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. PQ2_0 reaches the four-file deadline.** Its first visible
+code arrived at 436.17 seconds. The 952-character prefix matched the
+earlier 965-character Python from stock Q2_0 and PTQ1_0. The engine had
+no terminal reply at 1,200 seconds and the attempt remains ungraded.
+[Exact coding comparison](../../../reports/2026-12-17-bonsai-pq2-four-source.md)
+
 **17 December. All three packs return an exact greeting on Prism.** On
 the same guarded 4K CPU setup, PQ2_0 took 16.20 seconds, PTQ1_0 took 19.02
 and Q2_0 took 38.02. Each run loaded the expected Hadamard weights and

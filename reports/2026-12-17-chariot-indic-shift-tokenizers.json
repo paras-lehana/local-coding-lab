@@ -1,0 +1,295 @@
+{
+  "schema": "local-coding-lab/indic-shift-tokenizer-v1",
+  "scope": "tokenizer-only, synthetic test strings",
+  "package_pins_sha256": "a0355ba5ad56f28b23b0c8f127d34012793b7f8365e36b534231e324078d2660",
+  "indic_shift_version": "1.0.0",
+  "tokenizers_version": "0.22.2",
+  "qwen_reference_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "cases": {
+    "hindi-instructions": {
+      "text": "नियम बदलने से पहले मूल निर्देश पढ़ें और फ़ाइल का नाम ज्यों का त्यों रखें।",
+      "utf8_bytes": 191,
+      "sha256": "cc245bf029d24d5103e59d910bf339b390d0cca20a39a920e550666646449d61",
+      "131k": {
+        "tokens": 19,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 30,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 17,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "bengali-instructions": {
+      "text": "নিয়ম বদলানোর আগে মূল নির্দেশ পড়ুন এবং ফাইলের নাম ঠিক রেখে দিন।",
+      "utf8_bytes": 170,
+      "sha256": "550face5deb1fb7d43060590d72afd9063800d55a6a6ffa026199ef09b7dda66",
+      "131k": {
+        "tokens": 15,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 28,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 15,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "tamil-instructions": {
+      "text": "விதியை மாற்றுவதற்கு முன் முதன்மை வழிமுறையைப் படித்து கோப்பின் பெயரை மாற்றாமல் வைக்கவும்.",
+      "utf8_bytes": 244,
+      "sha256": "37941ffa245ea36d77ec235f68594e8202e75b59b6517b8f66af078d974a93cd",
+      "131k": {
+        "tokens": 18,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 37,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 17,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "marathi-path": {
+      "text": "नवीन नियम वाचून `logs/आज.txt` ही फाईल तशीच ठेवा.",
+      "utf8_bytes": 106,
+      "sha256": "af904447c26f3037f693af7a50929c8e08a4937ae93a015d8f8154d50bdde780",
+      "131k": {
+        "tokens": 15,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 27,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 14,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "mixed-script-paths": {
+      "text": "Read `.github/copilot-instructions.md`, keep `logs/आज.txt`, `data/বাংলা.json`, and `src/விதி.py`.",
+      "utf8_bytes": 119,
+      "sha256": "7fc7e2f07de39036d8819019a5a6c8020d3030853469608e209e084dd7a55440",
+      "131k": {
+        "tokens": 35,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 33,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 34,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "code": {
+      "text": "def merge_config(defaults, overrides):\n    return {**defaults, **overrides}\n",
+      "utf8_bytes": 76,
+      "sha256": "030a154f1d200f1ea0a9187d426ed3c9924d75105828a2fa15b6b415e69ff977",
+      "131k": {
+        "tokens": 21,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 19,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 18,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "crlf-and-tabs": {
+      "text": "\t# नियम\r\nconfig[\"नाम\"] = \"आज\"\r\n",
+      "utf8_bytes": 49,
+      "sha256": "a8390c08adb120c44836dd08d4efd556a42c382bd9452cf8abd8a5f682ea1bb1",
+      "131k": {
+        "tokens": 13,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 16,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 13,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "digits-and-currency": {
+      "text": "₹१,२५०.५० = ₹1,250.50 | ১২৩ | ૧૨૩ | ௧௨௩ | ١٢٣",
+      "utf8_bytes": 82,
+      "sha256": "2a58891e336d8ebfcd594d7934c8453545462bf90ad97392f0b44367e5b024e6",
+      "131k": {
+        "tokens": 26,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 58,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 26,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "nfc": {
+      "text": "Café, क़िला, கை",
+      "utf8_bytes": 30,
+      "sha256": "3c87cd91a0c3cd7951b820e35c5ed6ebcf6ac463c30ab70409a4a943e143c2da",
+      "131k": {
+        "tokens": 6,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 10,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 6,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "nfd": {
+      "text": "Café, क़िला, கை",
+      "utf8_bytes": 31,
+      "sha256": "a58aafdf0b398ff615d3aa70c404fd7a686d51dc55651a19ce04f2c17a317cc5",
+      "131k": {
+        "tokens": 7,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 10,
+        "roundtrip_exact": false
+      },
+      "262k": {
+        "tokens": 7,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "joiners-pua-emoji": {
+      "text": "क्‍ष क्‌ष  👩‍💻",
+      "utf8_bytes": 41,
+      "sha256": "f49acc3cd72505493ba196def0ddab89d4e43c84fc6565f6024f3fa7285e91b8",
+      "131k": {
+        "tokens": 16,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 18,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 15,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "leading-space": {
+      "text": "    आज\tনিয়ম\nשלום",
+      "utf8_bytes": 35,
+      "sha256": "a67f64c05be2545e612ebe6e84ba5aff9a2c8e7770070fadb3b99ff12c5e9d26",
+      "131k": {
+        "tokens": 9,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 9,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 9,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "leading-symbol": {
+      "text": "[`आज.txt`] and العربية",
+      "utf8_bytes": 33,
+      "sha256": "ce595ce1b5660c6760ac188c6eaeae20817dbb7bacb275bc667253441f73d90b",
+      "131k": {
+        "tokens": 9,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 7,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 7,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "cross-script": {
+      "text": "आज नियम नया है। বাংলা নিয়ম। தமிழ் விதி। عربى. 中文。",
+      "utf8_bytes": 123,
+      "sha256": "66727c79598034dfb181ee130e7edf38b2319344ee6b16972eef1ec90670815e",
+      "131k": {
+        "tokens": 15,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 24,
+        "roundtrip_exact": false
+      },
+      "262k": {
+        "tokens": 14,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    },
+    "empty": {
+      "text": "",
+      "utf8_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "131k": {
+        "tokens": 0,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      },
+      "qwen3.5-0.8b": {
+        "tokens": 0,
+        "roundtrip_exact": true
+      },
+      "262k": {
+        "tokens": 0,
+        "roundtrip_exact": true,
+        "stream_exact": true
+      }
+    }
+  }
+}

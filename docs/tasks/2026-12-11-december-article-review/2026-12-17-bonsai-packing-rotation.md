@@ -140,3 +140,9 @@ unchanged source before selecting the next arm.
    frozen 1,200-second attempt. Compare real changed-policy editor saves
    when the workstation admits the dedicated client and native server.
 [Existing external draft evidence](../../../reports/2026-12-15-bonsai-external-mtp-artifact.md)
+
+The batch-16 run exhausted the 1,200-second limit after **952 matching
+characters**. Its isolated behavior result stays ungraded. Use a fresh
+batch-64 control to see whether faster prefill is sufficient to deliver
+the complete answer within the same budget.
+[Frozen batch-16 outcome](../../../reports/2026-12-17-bonsai-pq2-four-source.md)

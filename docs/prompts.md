@@ -13526,3 +13526,47 @@ limit. Keep any longer prompt diagnostics in their own cohort.
 ```text
 All three Bonsai file formats work on the Prism CPU engine. PQ2 was the quickest there for a short greeting. The next test sends the same four project files that the other two packs already answered correctly.
 ```
+
+## 17 December 14:40 IST · PQ2 coding limit and Chariot literacy controls
+
+### A. Request
+
+Try the third Bonsai packing on the same coding task and check the newly
+available Indic candidate releases.
+
+### B. Method
+
+Sent the same frozen 501-token four-source coding request. Separately
+benchmarked the two published Chariot tokenizers on 15 synthetic strings
+with exact decode and streaming comparisons.
+
+### C. Results
+
+PQ2_0 sent 952 characters matching the earlier complete 965-character
+answer. It reached the original deadline and remains ungraded. Both
+Indic Shift variants preserved all 15 strings. The 262K variant used 17
+Hindi-instruction tokens versus 30 for the pinned Qwen3.5 tokenizer.
+
+### D. Additional findings
+
+The tested Qwen tokenizer's two byte changes matched its NFC normalizer.
+The smaller Indic count does not transfer to a coding accuracy score.
+Publisher sources confirm Chariot tokenizer weights, BharatGen's Patram
+access conditions and the Sarvam official Q4 shard sets.
+
+### E. Pending
+
+The batch-64 PQ2_0 coding control, Qwen4’s next editor save, and broader
+model checklists. Chariot-1 language-model weights remain unverified.
+
+### F. Follow-up
+
+Keep the incomplete attempt in the frozen matrix. Measure the same
+prompt and memory setup with batch and microbatch 64. Check exact code,
+completion time and behavior if the replay finishes.
+
+### G. Manager copy
+
+```text
+The third Bonsai packing was quickest on the simple Prism greeting but ran out of time on the coding task just short of the known answer. We also verified that Chariot’s released tokenizers preserve mixed-language project text and can use fewer tokens for Indic instructions. The Chariot language models still need downloadable weights before we can score their answers.
+```
