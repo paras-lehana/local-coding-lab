@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**17 December.** Fourteen coding checklist entries now state their
+verified historical results or their untried status. This preserves
+the different task suites and limits. The number of response-observed
+checkpoints and completed checklists stays unchanged.
+[Reconciled coding evidence](../reports/2026-12-17-archived-coding-checklist-reconciliation.md)
+
 **17 December.** The lab has native replies for **58 trained
 checkpoints**, with every expanded checklist still open. Qwen4 Q4_K_M
 leads on instruction-heavy coding and a verified Continue edit.

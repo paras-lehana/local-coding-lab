@@ -1,5 +1,16 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:57 IST | Make historical coding coverage explicit while the native comparison runs | [Archived checklist evidence](../reports/2026-12-17-archived-coding-checklist-reconciliation.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- I replaced fourteen vague coding statuses with the exact archived results and remaining tests. The update keeps the earlier scores, interruptions and untried cases distinct.
+- The roster still has 58 checkpoints with native replies. No full checklist was marked complete and no new model responses were counted from the archive.
+```
+
 | 2026-12-17 05:49 IST | Release memory from idle lab processes while keeping the native queue intact | [Bolt screenshot waiting process](model-research/2026-12-09/nemotron-bolt-e4b.md) |
 
 #### G. Manager Copy Block

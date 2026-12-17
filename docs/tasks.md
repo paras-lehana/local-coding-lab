@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 05:57 IST. Reconcile fourteen ambiguous coding entries.**
+The roster now distinguishes archived scored cases, interrupted runs
+and untried common suites for fourteen checkpoints. Their underlying
+source reports and original grades remain linked. No native reply,
+experiment matrix attempt or full-checklist flag changed. Bonsai
+continues under its current owner.
+[Archived coding evidence](../reports/2026-12-17-archived-coding-checklist-reconciliation.md)
+
 **17 December 05:49 IST. Trim the lab's own idle observer memory.**
 Replaced two waiting Bolt screenshot helpers with one serialized
 waiter after verifying their exact identities and empty native scopes.
