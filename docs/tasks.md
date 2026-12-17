@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 14:16 IST. Qualify all three Bonsai packings on Prism.**
+The full PQ2_0 file matched its pinned SHA-256. At the same 4K CPU
+settings and 2.5 GiB resident cap, PQ2_0 returned `READY` in 16.20 s,
+PTQ1_0 in 19.02 s and Q2_0 in 38.02 s. Sealed all three rows and added
+the PQ2_0 four-source replay next at the existing deadline.
+[Matched three-packing results](../reports/2026-12-17-bonsai-prism-three-packing.md)
+
 **17 December 13:59 IST. Verify the same Q2 file on Prism and begin PQ2_0.**
 At identical 4K CPU settings the Prism variant returned `READY` in
 38.02 seconds. The upstream variant returned it in 9.67 seconds. Both

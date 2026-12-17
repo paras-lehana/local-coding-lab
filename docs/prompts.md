@@ -13486,3 +13486,43 @@ cold prefill, true long prompt reuse, source-only delivery and executable code.
 ```text
 Both CPU engines ran the same Bonsai Q2 file correctly. The first short response was quicker on upstream llama.cpp. The lab is now downloading the third packing and will compare them on one engine before concluding what the packaging changes.
 ```
+
+## 17 December 14:16 IST · Qualify all three Bonsai packs on Prism
+
+### A. Request
+
+Try the alternate Bonsai packs and compare them before selecting an engine.
+
+### B. Method
+
+Verified full weights and changed only the Bonsai file in the same Prism
+CPU setup. The 15-token prompt used 4K F16 CPU KV, 2.5 GiB resident memory,
+thinking off and no draft head.
+
+### C. Results
+
+All three returned READY. PQ2_0 completed in 16.20 seconds, PTQ1_0 in
+19.02 and stock Q2_0 in 38.02. The matrix has 2,795 attempts across
+2,231 configurations. All earlier attempt seals remain intact.
+
+### D. Additional findings
+
+The same Q2_0 greeting under the upstream CPU binary took 9.67 seconds.
+The shortest warm-up is therefore an engine-and-packing result for this
+case. The greeting verifies serving and exact literal delivery.
+
+### E. Pending
+
+PQ2_0 receives the frozen four-source prompt next. Wider instruction
+recovery, edited-repeat behavior, and live editor tests remain open.
+
+### F. Follow-up
+
+Record the exact source result and isolated grade at the same 1,200-second
+limit. Keep any longer prompt diagnostics in their own cohort.
+
+### G. Manager copy
+
+```text
+All three Bonsai file formats work on the Prism CPU engine. PQ2 was the quickest there for a short greeting. The next test sends the same four project files that the other two packs already answered correctly.
+```

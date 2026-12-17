@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Match all three Bonsai packings on the same Prism build.**
+The matrix has **2,795 attempts across 2,231 configurations**. All three
+returned the exact greeting at identical CPU settings. PQ2_0 was fastest
+in that measured pair of runtime and packing.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-prism-three-packing-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-prism-three-packing-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-prism-three-packing-adoption.json)
+
 **17 December. Measure Bonsai 8K prefix reuse.** The matrix has **2,792
 attempts across 2,228 configurations**, preserving all 2,786 earlier
 seals. Two checkpoints restored 153 of 157 prompt tokens and cut the

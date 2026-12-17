@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,792 attempts across 2,228 configurations**.
+The canonical matrix contains **2,795 attempts across 2,231 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -253,6 +253,12 @@ from 67.20 to 21.13 seconds. Attention KV reserved 512 MiB in both arms.
 The next short control keeps the Q2 file and launch settings fixed on
 Prism's CPU variant before allocating disk to PQ2_0.
 [Exact 8K memory and prefix-reuse evidence](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)
+
+**14:16 IST.** PQ2_0 joined PTQ1_0 and Q2_0 with a verified exact Prism
+CPU greeting. PQ2_0 took 16.20 s, PTQ1_0 took 19.02 s and Q2_0 took
+38.02 s with the same binary, prompt and memory cap. The four-source
+PQ2_0 replay is registered after their closed Jobs.
+[Matched three-packing result](../../../reports/2026-12-17-bonsai-prism-three-packing.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

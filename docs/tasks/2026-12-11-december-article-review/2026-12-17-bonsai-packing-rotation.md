@@ -112,3 +112,10 @@ the recorded Q2_0 greeting. Preserve the matched source test and a cold
 and exact-repeat benchmark for the qualified candidate.
 [Exact prior Q2 runtime pair](../../../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json) ·
 [Sarvam 30B retirement with restore proof](../../../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)
+
+**14:16 IST.** The full PQ2_0 hash matched. All three no-draft packs
+returned the exact greeting on the same Prism CPU binary and 2.5 GiB
+profile. PQ2_0 took **16.20 seconds**, PTQ1_0 **19.02**, and stock Q2_0
+**38.02**. PQ2_0's four-source coding case is registered against the
+existing PTQ1_0 and upstream Q2_0 evidence.
+[Matched packing results and exact receipts](../../../reports/2026-12-17-bonsai-prism-three-packing.md)

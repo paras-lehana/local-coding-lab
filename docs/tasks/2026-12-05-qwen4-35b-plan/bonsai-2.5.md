@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. All three packs return an exact greeting on Prism.** On
+the same guarded 4K CPU setup, PQ2_0 took 16.20 seconds, PTQ1_0 took 19.02
+and Q2_0 took 38.02. Each run loaded the expected Hadamard weights and
+closed cleanly. The frozen four-source PQ2_0 grade is pending.
+[Matched three-packing result](../../../reports/2026-12-17-bonsai-prism-three-packing.md)
+
 **17 December. Stock Q2_0 qualifies on both CPU binaries.** The same
 15-token request returned `READY` in 9.67 seconds with the b13016 build
 and 38.02 with the verified Prism CPU build. Both loaded 402 Hadamard
