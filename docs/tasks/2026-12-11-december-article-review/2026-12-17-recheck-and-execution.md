@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,786 attempts across 2,222 configurations**.
+The canonical matrix contains **2,792 attempts across 2,228 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -247,6 +247,13 @@ priority if admitted. The next compact test measures longer CPU KV and
 prefix reuse on the stock packing.
 [Completed four-source comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md)
 
+**13:53 IST.** At 8K, the exact Bonsai repeat reused zero tokens with
+checkpoints off and 153 of 157 with two checkpoints. Repeat time fell
+from 67.20 to 21.13 seconds. Attention KV reserved 512 MiB in both arms.
+The next short control keeps the Q2 file and launch settings fixed on
+Prism's CPU variant before allocating disk to PQ2_0.
+[Exact 8K memory and prefix-reuse evidence](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
@@ -260,7 +267,7 @@ prefix reuse on the stock packing.
 ## Serial order for the next operator
 
 1. Recheck the exact preceding Job receipt and reviewed Windows event history. Sample available physical RAM, commit and disk with the existing apps open. The Bonsai greeting entered at **7.26 GiB** available physical RAM, **10.02 GiB** available commit and **14.36 GiB** free on E:. Keep the registered thresholds for each condition.
-2. Give Qwen4 the first qualifying editor window at **12 GiB** commit. Run the 8K CPU Q8 KV changed-rule case in the dedicated Continue fixture and verify the successful reread, accepted diff and saved behavior. Use the same task with Flash-Next after its exact artifact and runtime qualify. Below the Qwen4 gate, seal Bonsai stock Q2_0's four-source replay before testing 8K KV reservation and repeated-prefix reuse. Keep the larger packing and Sarvam-M restore cases in the queue at their exact pins.
+2. Give Qwen4 the first qualifying editor window at **12 GiB** commit. Run the 8K CPU Q8 KV changed-rule case in the dedicated Continue fixture and verify the successful reread, accepted diff and saved behavior. Use the same task with Flash-Next after its exact artifact and runtime qualify. Below the Qwen4 gate, continue Bonsai through the identical Q2 runtime control, then the PTQ1_0 draft-free and PQ2_0 arms. Keep the Sarvam-M restore cases in the queue at their exact pins.
 3. Seal the native attempt and its exact isolated grade separately. Record pass groups, source bytes, first visible and final latency, finish reason and missing cases. Continue to the next eligible checkpoint or unresolved capability. If admission defers, record the measured shortage and execute the next admitted action. Keep each dimension's prior attempts, including interruptions and output limits.
 4. Benchmark Qwen4 effort and context before swapping weights. Compare `off`, `low`, `high` and `xhigh` on the same task and same total cap. Sweep a server reasoning cap as its own factor. Compare an exact repeat, a middle edit, an omitted source and a restarted session. Increase actual input occupancy only with verified recall and room for the answer. This tests whether the compact index, file-backed lookup and KV savings help an actual coding conversation.
 5. Compare runtime changes on the same frozen files. Upstream cache off/on, then Tandem with matched effective cache bytes, one slot, no drafting, and a fixed CPU-share control after repeated automatic runs. Record cold prefill and final correctness. Then test Strata flat versus calibrated expert order with drafting off, followed by MTP and DFlash2 with checkpoint identity and backend activation verified. Track weight-pack provenance and report mismatches explicitly. Keep model inference, grading, builds and weight transfers serial on this host.

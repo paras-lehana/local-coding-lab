@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Measure Bonsai 8K prefix reuse.** The matrix has **2,792
+attempts across 2,228 configurations**, preserving all 2,786 earlier
+seals. Two checkpoints restored 153 of 157 prompt tokens and cut the
+exact repeat from 67.20 to 21.13 seconds.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-stockq2-context-checkpoints-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-stockq2-context-checkpoints-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-stockq2-context-checkpoints-adoption.json)
+
 **17 December. Add the Bonsai stock Q2_0 packing results.** The lab has
 **2,786 attempts across 2,222 configurations** and retains all 2,784
 earlier seals. Stock Q2_0 passed the exact greeting and delivered the

@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 13:53 IST. Verify Bonsai's 8K recurrent checkpoint reuse.**
+With the same 8K slot and 2.5 GiB cap, two in-memory checkpoints reused
+153 of 157 tokens and reduced the exact repeat from 67.20 to 21.13 s.
+Attention KV stayed at 512 MiB. Peak process private memory rose by
+about 299 MiB. All six replies and both Job closures verified. Compare
+the same Q2 file on the existing Prism CPU binary next.
+[Exact RAM and reuse comparison](../reports/2026-12-17-bonsai-stockq2-context-reuse.md)
+
 **17 December 13:43 IST. Close the Bonsai four-source packing comparison.**
 Stock Q2_0 gave 6/6, emitting the identical Python answer as PTQ1_0 in
 944.42 seconds. The stock profile began writing 159.64 seconds earlier.

@@ -13401,3 +13401,46 @@ uses. Verify the next edited or repeated prompt and its actual reuse.
 ```text
 Both Bonsai packings returned identical correct code for the four-source job. The stock version used less resident memory and started writing sooner. The tested Prism profile finished sooner with drafting. We are measuring larger context and repeat reuse separately before choosing a packing.
 ```
+
+## 17 December 13:53 IST · Measure CPU KV and actual repeat reuse
+
+### A. Request
+
+Check that the configured context uses RAM as expected, and measure when
+an exact follow-up really benefits from retained state.
+
+### B. Method
+
+Kept the 8K stock Q2_0 runtime, weights, 2.5 GiB resident cap and the exact
+three prompts fixed. Changed the server context checkpoint count from
+zero to two. Verified native processes, responses and event closure.
+
+### C. Results
+
+The 8K slot reserved 512 MiB F16 CPU KV in both arms. The exact repeat
+fell from 67.20 to 21.13 seconds and reused 153 of 157 tokens instead
+of zero. Two checkpoints added about 299 MiB to peak private memory.
+The matrix now has 2,792 attempts and 2,228 configurations.
+
+### D. Additional findings
+
+A matched prefix still needed full prefill with checkpoints off. The
+hybrid recurrent state could only be restored in the checkpoint arm.
+The Ryzen 7 5800X can use the AVX2 PQ2 kernel path in the Prism source
+even though the original Intel timings used an additional instruction set.
+
+### E. Pending
+
+Test an edited turn, actual long editor conversation and restart reuse.
+Run the same Q2 file on the Prism CPU runtime before acquiring PQ2_0.
+
+### F. Follow-up
+
+Use actual token reuse and cold plus repeat timings to choose checkpoint
+settings. Keep memory limits, artifact hashes and acceptance checks visible.
+
+### G. Manager copy
+
+```text
+Bonsai's larger context reserved more RAM. Two checkpoints let an exact repeat skip 153 of its 157 prompt tokens and finish 46 seconds sooner. This kept the model and prompt unchanged. We still need to measure a changed prompt and the real editor workflow.
+```

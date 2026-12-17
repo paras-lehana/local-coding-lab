@@ -67,3 +67,21 @@ the same 965-character raw Python answer as PTQ1_0. Its Job ended empty.
 The retained PTQ1_0 profile with drafting completed at **789.98 seconds**.
 PQ2_0 and the matched draft-free runtime control remain open.
 [Completed four-source comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md)
+
+**CPU compatibility before the next transfer.** The installed Ryzen 7
+5800X runtime reports AVX2. Prism's exact `prism-b12303-ba8becb` source
+contains a PQ2_0 AVX2 path with a fallback that does not require VNNI.
+Intel AVX-VNNI timings in the merge discussion are a different hardware
+profile. The report there about fourth-code values refers to older
+Bonsai 2 files. Verify any packing-level differences on the exact 2.5
+artifacts before drawing that conclusion here. Use the already installed
+Q2_0 file on both engines before spending disk space on PQ2_0.
+[Prism CPU implementation](https://raw.githubusercontent.com/PrismML-Eng/llama.cpp/prism-b12303-ba8becb/ggml/src/ggml-cpu/arch/x86/quants.c) ·
+[Original PQ2 kernel comparison](https://github.com/PrismML-Eng/llama.cpp/pull/206)
+
+**8K reuse is verified within one running server.** The cold slot
+reserved 512 MiB F16 KV and 149.62 MiB recurrent state. With the same
+2.5 GiB cap and prompt, moving from zero to two context checkpoints
+restored 153 of 157 prompt tokens and saved 46.08 seconds on the repeat.
+The checkpoint comparison still owes edited and long editor prompts.
+[Measured allocation and exact repeat](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)

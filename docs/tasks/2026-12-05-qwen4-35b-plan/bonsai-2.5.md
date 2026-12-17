@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Recurrent checkpoints make an exact repeat reusable.**
+At 8K on stock Q2_0, attention KV reserved 512 MiB. Two checkpoints
+raised maximum process private memory by about 299 MiB and let the
+server reuse 153 of 157 prompt tokens. The repeat took 21.13 seconds
+versus 67.20 seconds with checkpoints disabled.
+[Matched cache and recurrent-state measurements](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)
+
 **17 December. Stock Q2_0 matches the previous four-file answer.** The
 native 2.5 GiB CPU profile emitted the identical raw Python and passed
 6/6 checks. It started writing at 209.27 seconds and completed in
