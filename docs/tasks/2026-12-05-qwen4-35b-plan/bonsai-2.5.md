@@ -1,5 +1,14 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Queue the same four-attachment implementation.**
+The installed PTQ1_0 CPU profile uses the verified 3.5 GiB working-set
+ceiling and one MTP proposal. It receives the same four file contents
+and 2,048-token reply limit as the two stock LFM3 Q6 controls. The
+Bonsai template uses thinking off and renders its own tokens. Both
+profiles get a 1,200 s request deadline. A fresh Qwen4 editor opportunity
+takes priority if its reviewed memory admission clears.
+[Previous matched task and handoff](../../../reports/2026-12-17-lfm3-q6-implementation-output2048.md)
+
 **17 December 06:02 IST. Close the four-condition comparison.**
 All four arms returned identical code with individual 34/34 frozen
 grades. The 3.5 GiB one-proposal arm accepted the same 383/404 draft

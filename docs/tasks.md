@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December. Close LFM3 Q6's matched reply-budget comparison.**
+The longer reply reached 2,048 tokens and still left its code unfinished.
+The complete shorter prefix matched. The next serial model is Bonsai
+PTQ1_0 with the same four source files and one MTP proposal. It yields to
+a newly eligible Qwen4 editor profile. [Output comparison](../reports/2026-12-17-lfm3-q6-implementation-output2048.md) ·
+[Bonsai handoff](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **17 December. Stock LFM3 Q6 survives the earlier RAM stop and reaches
 the output cap.** At 1.50 GiB resident, with the same request and 4K f16
 K/V, its entire old visible prefix returned 49.31 s sooner. The 1,024-token

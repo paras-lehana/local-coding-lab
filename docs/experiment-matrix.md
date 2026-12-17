@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the matched 2,048-token LFM3 Q6 reply.** The matrix
+contains **2,752 attempts across 2,189 configurations**, preserving all
+2,751 earlier seals. Doubling the reply limit delivered the same initial
+text and a longer unfinished implementation. [Current tables](../reports/2026-12-17-experiment-tables-lfm3-q6-implementation-output2048-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-q6-implementation-output2048-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-q6-implementation-output2048-adoption.json)
+
 **17 December. Seal the stock LFM3 Q6 implementation replay.**
 The matrix contains **2,751 attempts across 2,188 configurations**
 and retains all 2,750 earlier seals. Stock LFM3 Q6 reached the

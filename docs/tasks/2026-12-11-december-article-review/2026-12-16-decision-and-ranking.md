@@ -4,7 +4,7 @@
 
 All eleven article summaries and decisions are linked in the
 [article index](../../../articles.md#december-article-by-article-review).
-The canonical matrix now has **2,751 attempts across 2,188 configurations**
+The canonical matrix now has **2,752 attempts across 2,189 configurations**
 for **58 response-observed trained checkpoints**. All expanded checklists
 remain open. Bonsai's four matched residency and draft cells independently
 passed 34/34. Bolt's screenshot replay finished with 11/12 fields and a
@@ -19,9 +19,10 @@ changed-rule editor check and the separate 16K two-save workflow. The
 stock LFM3 Q6 four-attachment implementation entered at **7.970 GiB**
 available RAM and reached its 1,024-token cap in **84.80 s**. The
 unchanged **1.50 GiB resident**, **4K CPU f16 K/V** profile reproduced the
-3,542-character prefix of the interrupted reference. The next exact
-control doubles the reply limit to 2,048, holding the 128-token reasoning
-limit and 1,200 s case allowance. [Measured replay](../../../reports/2026-12-17-lfm3-q6-implementation-with-headroom.md)
+3,542-character prefix of the interrupted reference. Doubling only the
+reply limit took 168.03 s and yielded 8,932 characters without a usable
+source file. Bonsai PTQ1_0 gets the identical source and 2,048-token cap
+with its one-proposal CPU profile. [Paired output comparison](../../../reports/2026-12-17-lfm3-q6-implementation-output2048.md)
 
 The Tandem maintainer documents that automatic CPU/GPU expert placement
 can change greedy output across repeats as cache timing and arithmetic

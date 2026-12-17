@@ -1,0 +1,95 @@
+{
+  "schema": "local-coding-lab/lfm3-q6-implementation-output2048-v1",
+  "native_scope_verified": true,
+  "event_history_unchanged": true,
+  "matched_render_and_tokens": true,
+  "changed_request_fields": [
+    "max_tokens"
+  ],
+  "plan_sha256": "4364681513087e11c25d2ee2416a138241fb7a8eb5aef5457aa9401400043cde",
+  "prior_report_sha256": "7db2792478309339d107c51405851b9f24a18710f01e6043937a341787a86a82",
+  "terminal": {
+    "outcome": "native-scope-closed",
+    "requests": 1,
+    "native_job_sha256": "4ed5f3535d904b7665f8dac9536d7ebe73bbf4edc653192244c136296802be88",
+    "native_result_sha256": "0659510add3fb4b167f742ca704fa0aa804e82d602f0cda57470057dd5030e2e"
+  },
+  "request": {
+    "status": "incomplete",
+    "finish_reason": "length",
+    "error": "output_limit_or_empty_or_nonfinal_answer",
+    "usage": {
+      "completion_tokens": 2048,
+      "prompt_tokens": 499,
+      "total_tokens": 2547,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 5245.002,
+      "prompt_per_token_ms": 10.51102605210421,
+      "prompt_per_second": 95.13819060507507,
+      "predicted_n": 2048,
+      "predicted_ms": 162727.675,
+      "predicted_per_token_ms": 79.49568881289692,
+      "predicted_per_second": 12.579298512069322
+    },
+    "input_tokens": 499,
+    "terminal_stream_verified": false,
+    "case_deadline_seconds": 1200,
+    "wire_timing": {
+      "wall_seconds": 168.03099999995902,
+      "finish_reason": "length",
+      "first_event_seconds": 5.297000000020489,
+      "first_content_seconds": 14.905999999959022,
+      "error": null
+    },
+    "request_sha256": "b2b37e57a12dbc7960e377622cc7ff4f1ec86a1d395033ea4a89870cf9f99a1c",
+    "response_sha256": "ca625933a8779e2fbb1ff7759134bc3c791ec80bfe23a1ad37beb61897376c14",
+    "stream_sha256": "fa323fb600d530c179dfa45f6b70e24b7ca60733b0a6a3cdfc7d178069d77c25"
+  },
+  "stop_reason": "param1-cpu-short-worker-finished",
+  "admission": {
+    "time": 1797469182.7382529,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 8.273059844970703,
+    "commit_limit_gib": 99.76869583129883,
+    "commit_available_gib": 11.608795166015625,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6377.0,
+    "gpu_c": 35.91,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "output_cap": 2048,
+  "reasoning_cap": 128,
+  "working_set_limit_gib": 1.5,
+  "context": 4096,
+  "kv": {
+    "k": "f16",
+    "v": "f16"
+  },
+  "min_ram_gib": 6.383613586425781,
+  "min_commit_available_gib": 10.963550567626953,
+  "max_resident_gib": 1.48779296875,
+  "visible_chars": 8932,
+  "first_visible_seconds": 14.905999999959022,
+  "stream_finish_reasons": [
+    "length"
+  ],
+  "source_review": {
+    "closed_python_fences": 0,
+    "raw_source": null,
+    "parsed_candidate": false
+  },
+  "same_prefix": {
+    "chars": 3980,
+    "previous_chars": 3980,
+    "previous_seconds": 84.79700000002049,
+    "new_seconds": 84.90599999995902
+  }
+}

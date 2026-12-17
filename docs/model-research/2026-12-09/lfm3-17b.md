@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Double stock Q6's reply cap on the same four files.**
+The 2,048-token output reproduced the complete short reply prefix and
+reached its cap in 168.03 s. The final still lacked closed and executable
+source. Available host RAM stayed above 6.38 GiB at sampled points.
+[Matched 1,024 and 2,048 comparison](../../../reports/2026-12-17-lfm3-q6-implementation-output2048.md)
+
 **17 December. Stock Q6 reaches the reply limit after meeting a higher
 memory admission.** The exact four-file implementation reached 1,024
 tokens in 84.80 s with 6.109 GiB minimum sampled available RAM. It

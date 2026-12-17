@@ -10,11 +10,11 @@ Local model evaluation, 17 December
 What's done
 - All eleven new articles have individual summaries and decisions.
 - Bolt E4B completed the screenshot experiment. It recovered eleven of twelve fields, then invented two rows in the independent no-image case.
-- The ledger preserves 2,751 attempts across 2,188 configurations and covers 58 trained checkpoints.
-- Stock LFM3 Q6 reached its reply limit with the exact four attached files and enough available RAM. The reply left the code unfinished.
+- The ledger preserves 2,752 attempts across 2,189 configurations and covers 58 trained checkpoints.
+- Stock LFM3 Q6 reached both reply limits with the exact four attached files and enough available RAM. Both replies left the code unfinished.
 
 What's next
-- Repeat the compact LFM3 coding request with only a larger reply budget.
+- Run the same four-file implementation on Bonsai with one draft proposal.
 - Verify Qwen4's changed instruction and second saved edit when it has enough available memory. All expanded model checklists remain open.
 ```
 
