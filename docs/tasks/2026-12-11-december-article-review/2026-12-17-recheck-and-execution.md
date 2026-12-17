@@ -296,6 +296,20 @@ official Sarvam 4K, 2 GiB resident comparison and retained the Qwen4
 changed-rule and second-save cases as pending.
 [Actual workbench and memory evidence](../../../reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.md)
 
+**16:12 IST.** The official Sarvam 4K TTL/LRU request completed prefill
+and activated the 32-token reasoning guard. Physical RAM fell to 2.72
+GiB and the owning Job stopped with zero code. Replay the same request
+at a smaller resident limit when admitted. Continue with the verified
+Qwen3.5 0.8B Q8 deployment at the existing small-profile memory floors
+for the unchanged Hindi and verbatim-cue messages.
+[Sarvam stop and preserved stream](../../../reports/2026-12-17-sarvam30-official-q4-coding-ram-stop.json)
+
+**16:17 IST.** Eight Qwen3.5 0.8B samples ranged from 1.40 to 3.96 GiB
+available physical RAM against its existing 4.25 GiB entry requirement.
+It sent zero requests. The compact two-prompt comparison has one fresh
+admission watch before trying a smaller resident profile. A process
+inventory found no remaining lab-owned engine or workbench to release.
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

@@ -13708,3 +13708,48 @@ retaining the Qwen4 queue and its reviewed memory thresholds.
 ```text
 We reached the real Continue window with Qwen4 selected. Opening the dedicated window used enough workstation headroom to fail the final model-load check. No prompt was sent. The window closed cleanly, and the Sarvam coding comparison proceeded.
 ```
+
+## 17 December 16:12–16:18 IST · 4K Sarvam coding stop and smaller comparison
+
+### A. Request
+
+Advance the frozen coding and protected Hindi tests once official Q4
+qualifies, then test the next eligible model without closing user apps.
+
+### B. Method
+
+Used the exact 166-token frozen TTL/LRU prompt in the 4K F16 CPU slot
+with a 2 GiB resident cap and native reasoning allowance of 32 tokens.
+Preserved the native Job receipt and full stream. Registered a 1 GiB
+Qwen3.5 0.8B Q8 comparison on the same two Hindi messages.
+
+### C. Results
+
+Sarvam finished prefill and emitted 52 reasoning characters. The RAM
+guard stopped it at 2.72 GiB available with zero visible code. Both
+Hindi follow-ups remained undispatched. Qwen's initial eight admission
+samples peaked at 3.96 GiB available, below its 4.25 GiB entry floor.
+
+### D. Additional findings
+
+The stopped Sarvam Job was empty with no cleanup errors and unchanged
+monitored events. A fresh process inventory found no lab-owned engine
+or editor to close. VS Code and Edge remained the largest private-memory
+process groups on that snapshot.
+
+### E. Pending
+
+Another admitted Sarvam coding run and both exact Hindi cases. The small
+Qwen compares the same messages once its existing floor qualifies.
+
+### F. Follow-up
+
+Test a smaller Sarvam working-set cap with the same fixed request and
+original RAM stop threshold after physical memory recovers. Preserve the
+capacity-stopped stream independently of any retry.
+
+### G. Manager copy
+
+```text
+Sarvam reached reasoning on the cache task and the Windows RAM guard stopped its process before code appeared. We kept the partial stream. The smaller Qwen is queued for the same Hindi path check when RAM recovers.
+```

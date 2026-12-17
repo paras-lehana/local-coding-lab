@@ -1,0 +1,60 @@
+{
+  "outcome": "ram-guard-stop-before-visible-code",
+  "behavior_grade": null,
+  "terminal_sha256": "8f0f2430102239a5e04c9e7cba1998ac21356fb901dd1357e2dae0edf66424f3",
+  "native_job_sha256": "4e2d4253c555a2b5169b05ee662d153cdfcb7ce2e78afc21f8517751faf96524",
+  "stopped_reason": "ram_free_gib below 3 or unavailable",
+  "owned_job_empty": true,
+  "unchanged_monitored_events": true,
+  "native_requests": 1,
+  "profile": {
+    "name": "compact-2gib",
+    "working_set_gib": 2.0,
+    "ram": 6.25,
+    "commit": 8.0
+  },
+  "context_tokens": 4096,
+  "actual_rendered_input_tokens": 166,
+  "allocated_cpu_f16_kv_mib": 76,
+  "lowest_ram_free_gib": 2.7157745361328125,
+  "lowest_commit_available_gib": 9.461372375488281,
+  "visible_chars": 0,
+  "reasoning_chars": 52,
+  "stream_timing": {
+    "sse_records": 15,
+    "sse_verified_prefix_bytes": 4888,
+    "sse_prefix_sha256": "afcc63ed15e7bd708d01e74b4e3c3ebdce0e04c5da5b3ac83cd8ba7c7fcbf761",
+    "sse_first_seconds": 34.53099999995902,
+    "sse_last_seconds": 52.81299999996554,
+    "first_visible_seconds": null,
+    "first_reasoning_seconds": 35.64099999994505,
+    "visible_characters": 0,
+    "reasoning_characters": 52,
+    "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reasoning_sha256": "39026a5a2d7e9d2bd24fdee9f1aa8583d5e44f95187a6c2ed62294c3e10a6b22",
+    "finish_markers": [],
+    "tool_fragments": 0,
+    "usage": null,
+    "timing": null
+  },
+  "work_items": {
+    "frozen_ttl_lru": "guard-stopped",
+    "hindi_both": "not-dispatched"
+  },
+  "request_sha256": "21cf4ea44d90645ae13e00613f3ff9423f6532fa4c1e76b99defd41000264947",
+  "stream_sha256": "afcc63ed15e7bd708d01e74b4e3c3ebdce0e04c5da5b3ac83cd8ba7c7fcbf761",
+  "native_io_case": {
+    "status": "infrastructure_error",
+    "finish": null,
+    "usage": null,
+    "first_visible_and_wall": null,
+    "native_timing": null,
+    "worker_error": "worker_exit_1",
+    "request_sha256": "21cf4ea44d90645ae13e00613f3ff9423f6532fa4c1e76b99defd41000264947",
+    "render_sha256": "95307e18da1d2f93392cef64ce8d2e457de0563a03396ea5c9d1f8571645cb05",
+    "response_sha256": null,
+    "native_budget_activation_count": 1,
+    "exact_hindi": null,
+    "behavior_grade": null
+  }
+}

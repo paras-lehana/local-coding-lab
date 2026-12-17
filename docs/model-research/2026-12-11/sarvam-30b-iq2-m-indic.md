@@ -9,6 +9,15 @@ editor workflow remain open at their recorded pins.
 
 ### Official Q4_K_M next precision check
 
+**17 December · 4K coding guard stop.** With a 2 GiB resident cap and
+76 MiB CPU F16 KV, the native Job processed all 166 input tokens of the
+frozen TTL/LRU request. Available RAM fell to 2.72 GiB, below the 3 GiB
+stop floor. The stream contained 52 reasoning characters and zero visible
+code characters. The owned Job was empty after closure and the monitored
+Windows events stayed the same. The TTL/LRU grade and both verbatim-path
+controls remain open. Try a smaller resident cap when fresh RAM admits
+it. [Exact stopped native scope](../../../reports/2026-12-17-sarvam30-official-q4-coding-ram-stop.json)
+
 **17 December · first official Q4 comparisons complete.** All six full
 hashes matched. Q4 answered both exact English cases within 48 seconds and
 translated the protected Hindi path under all three controls. The longer
