@@ -506,6 +506,15 @@ coding measurement with a different compact artifact from the
 5.4 GB pack mentioned in the article.
 [Matched local grading](reports/2026-12-17-inkling32-compact-frozen-sql.md)
 
+The same Windows four-source Python task passed **6/6** on all three
+Bonsai packings, with byte-identical completed answers. The draft-free
+PQ2_0 batch-16 request ran out of time. Raising only batch and microbatch
+to 64 completed the request in **1,149.83 s** and advanced first code by
+39.27 s. Use the small files for fit testing and measure time to correct
+code before choosing a daily profile. The 5.4 GB Inkling cited in the
+article and our tested Compact32 remain separate deployment conditions.
+[Windows packing and coding results](reports/2026-12-17-bonsai-pq2-batch64-four-source.md)
+
 On the six-file task, Compact32 Inkling completed at 32 reasoning
 tokens with 7/9 facts and 6/8 citations. Doubling the reply allowance
 while keeping the 128-token reasoning setting still left a partial

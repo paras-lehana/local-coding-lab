@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. PQ2_0 passes at batch 64.** The matched draft-free CPU run
+changed batch and microbatch only. It returned byte-identical Python to
+the completed PTQ1_0 and Q2_0 runs and passed 6/6 in 1,149.83 seconds.
+It started visible code 39.27 seconds sooner than the batch-16 attempt.
+Batch 128, a qualified drafting replay and the changed-rule editor save
+remain queued. [Matched behavior, timing and memory](../../../reports/2026-12-17-bonsai-pq2-batch64-four-source.md)
+
 **17 December. PQ2_0 reaches the four-file deadline.** Its first visible
 code arrived at 436.17 seconds. The 952-character prefix matched the
 earlier 965-character Python from stock Q2_0 and PTQ1_0. The engine had

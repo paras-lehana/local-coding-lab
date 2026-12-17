@@ -48,10 +48,13 @@ The compact-model article now has a Windows packing control. Bonsai
 took longer to finish in the measured configuration. The binary, batching,
 resident cap and drafting differed between the completed cases. The
 exact 15-token greeting has now qualified the same Q2_0 file under both
-CPU binaries. The no-draft three-packing comparison continues on one
-Prism build.
+CPU binaries. All three packs also qualified the same draft-free greeting
+on Prism. On the four-source task the PQ2_0 batch-16 run reached the cutoff.
+Batch 64 completed in 1,149.83 seconds and produced the same 6/6 Python,
+so a smaller file and a quick greeting still leave prefill and actual
+coding delivery to measure.
 [Local coding comparison](../../reports/2026-12-17-bonsai-stockq2-four-source.md) ·
-[Matched CPU runtime greeting](../../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json)
+[Matched PQ2 coding replay](../../reports/2026-12-17-bonsai-pq2-batch64-four-source.md)
 
 The local repeat result adds a useful control for the Mac-app and Strata
 articles. With the same 8K slot and exact input, llama.cpp refused to

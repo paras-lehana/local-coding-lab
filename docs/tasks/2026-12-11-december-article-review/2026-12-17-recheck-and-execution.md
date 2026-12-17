@@ -4,13 +4,14 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,796 attempts across 2,232 configurations**.
+The canonical matrix contains **2,797 attempts across 2,233 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
-gate. Bonsai stock Q2_0 passed its CPU greeting and matched the PTQ1_0
-four-source code, with both grading 6/6. Sarvam-M's exact file was
-retired after its pinned restore and report checks.
+gate. Bonsai's three packings now produced the same four-source Python
+and each passed 6/6 under its completed profile. The official six-shard
+Sarvam 30B Q4 transfer follows an exact Bolt 74B rotation. The earlier
+Sarvam-M and Sarvam 30B Indic IQ2 files also have pinned restore records.
 [Matrix](../../experiment-matrix.md) · [Current Bonsai packing work](2026-12-17-bonsai-packing-rotation.md)
 
 The Compact32 cap32 retry finished in 311.70 seconds with 6/6 behavior
@@ -314,6 +315,16 @@ what to measure next, with the original Qwen4 gate intact.
    editor gate still defers, run the next eligible compact workflow.
 [Native memory sample](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-4096-closed.json) ·
 [Measured workbench release](../../../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+
+**15:12–15:13 IST idle model inventory.** No llama.cpp or Strata Job was
+loaded and Ollama's inventory was empty. Windows sampled **6.89–6.97 GiB**
+available physical RAM, including **4.61–4.87 GiB** of reclaimable standby
+pages, and **9.54–9.69 GiB** available commit. VS Code and Edge together
+accounted for about 36.6 GiB of summed private allocations. About 3.71 GiB
+of VRAM was occupied with zero sampled GPU utilization. The official Sarvam
+download was in progress. Keep the existing desktop sessions open and
+recheck after transfer. Purging standby pages would discard cache that
+Windows already includes in available RAM and would not add commit headroom.
 
 ### Indic candidates and availability
 
