@@ -119,3 +119,24 @@ profile. PQ2_0 took **16.20 seconds**, PTQ1_0 **19.02**, and stock Q2_0
 **38.02**. PQ2_0's four-source coding case is registered against the
 existing PTQ1_0 and upstream Q2_0 evidence.
 [Matched packing results and exact receipts](../../../reports/2026-12-17-bonsai-prism-three-packing.md)
+
+### PQ2_0 coding and tuning sequence
+
+The draft-free coding replay rendered the same 501-token input as the
+two earlier coding passes. Its first visible code arrived at **436.17 s**
+with batch and microbatch 16. Save the terminal outcome and evaluate the
+unchanged source before selecting the next arm.
+
+1. Measure batch and microbatch together at 64 and then 128 on the same
+   Prism CPU build, artifact, four-thread pools and request. Preserve the
+   original prompt hash and report whether native output changes. Record
+   compute buffer bytes and both prefill and full request time.
+2. Hold the best verified batching condition and compare `draft-mtp`
+   with one proposal against plain generation. Qualify the existing
+   external MTP head with the exact PQ2_0 tokenizer and runtime first.
+   Follow with three proposals only after an accepted-target trace and
+   verified output. Keep the pinned head and record proposal acceptance.
+3. Give any longer coding diagnostic its own deadline and preserve the
+   frozen 1,200-second attempt. Compare real changed-policy editor saves
+   when the workstation admits the dedicated client and native server.
+[Existing external draft evidence](../../../reports/2026-12-15-bonsai-external-mtp-artifact.md)

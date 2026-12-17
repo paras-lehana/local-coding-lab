@@ -279,12 +279,40 @@ PQ2_0 replay is registered after their closed Jobs.
 5. Compare runtime changes on the same frozen files. Upstream cache off/on, then Tandem with matched effective cache bytes, one slot, no drafting, and a fixed CPU-share control after repeated automatic runs. Record cold prefill and final correctness. Then test Strata flat versus calibrated expert order with drafting off, followed by MTP and DFlash2 with checkpoint identity and backend activation verified. Track weight-pack provenance and report mismatches explicitly. Keep model inference, grading, builds and weight transfers serial on this host.
 6. Pay storage cost when the decision depends on it. A new pack needs exact file sizes, lookup dependence and restore pins. Report and verify an inactive artifact before rotating it. When resident Qwen4 is the current reference, run its pending saved-edit test before rotating it for a larger variant. Leave future restore and unfinished cases in the model record.
 
+### Workbench capacity check after PQ2_0 coding
+
+Recent idle samples have around 7.3 GiB physical RAM available and 10.0 GiB
+available commit. Qwen4's existing 1 GiB resident profile clears part of
+that range on RAM and remains about 2 GiB short of its 12 GiB commit gate.
+The earlier 8K native Qwen4 packet showed about 0.96 GiB sampled private
+memory. The denied Bonsai workbench recovered roughly 1.6 GiB commit when
+its isolated window closed. Those are different runs. Use them to choose
+what to measure next, with the original Qwen4 gate intact.
+
+1. After the owned coding Job exits, verify its process and event seals.
+2. Measure a dedicated, idle workbench before and after opening the exact
+   Qwen4 fixture, with zero native requests. Close only lab-owned processes.
+3. Compare the desktop cost with the known compact Qwen4 native profile.
+   Record the working set and private commit separately. If the original
+   editor gate still defers, run the next eligible compact workflow.
+[Native memory sample](../../../reports/2026-12-09-qwen4-q4-cpu8k-occupied-4096-closed.json) ·
+[Measured workbench release](../../../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+
+### Indic candidates and availability
+
+| Candidate | Verified availability | Next useful test |
+|---|---|---|
+| Chariot-1 language models | The launch describes 10.7B, 1.7B and 745M sizes. The official public releases found for the text stack are Indic Shift tokenizers. Chariot also advertises hosted TTS and ASR. No downloadable checkpoint for these three LLMs was verified. | Keep all three LLM rows unrun. Test the two published tokenizers on exact round-trips, Indic and English token counts, and mixed-script filenames and code. Treat that as tokenizer evidence. [Launch](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&lang=1&reg=48) · [Tokenizer release](https://chariot.in/news/indic-shift/) |
+| Sarvam 30B official Q4_K_M | Six publisher shards total about 19.6 GB. The previously tested third-party Indic IQ2_M has a separate restore pin. | Compare exact Hindi paths, code-switched requirements and raw Python under the same deliverable and deadline. Verify artifact lineage before attributing any difference to weight precision. The official file set alone exceeds the current available E: space after the routine reserve. [Official shards](https://huggingface.co/sarvamai/sarvam-30b-gguf/tree/main) · [Observed IQ2_M results](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) |
+| Sarvam 105B official Q4_K_M and Sarvam Edge | The official 105B GGUF is about 64.2 GB across nine shards. Sarvam Edge offers a separate speech and translation stack through a commercial integration. | Keep 105B deferred for storage and a separately qualified tiered runtime. Consider speech and translation under their own task rubrics. [105B files](https://huggingface.co/sarvamai/sarvam-105b-gguf/tree/main) · [Sarvam Edge](https://www.sarvam.ai/products/edge) |
+| BharatGen Patram 1.5 | The official 7.8B vision document model advertises 32,768 tokens and asks users to share account details to access its BF16 files. | Keep the model unrun pending weight access. Test code-mixed document extraction, layout and exact abstention when accessible. Compare against the same synthetic screenshots and scans used for the existing vision models. [Patram model card and access conditions](https://huggingface.co/bharatgenai/Patram1.5-7B) |
+
 ## Ranking for this workstation
 
 | Priority or benchmark | Best current result | What still matters |
 |---|---|---|
 | Instruction-heavy editor workflow | **1. Qwen4-35B-A3B Q4_K_M high/512** with 9/9 facts, 8/8 citations and an independently graded 6/6 saved patch. **2. Qwen3.5-9B Q4** with 9/9 and 7/8. **3. Bonsai 2.5 27B PTQ1_0** with 8/9 and 7/8 on the grounding cohort. | Qwen4 still owes a successful reread of the changed rule and another saved patch. Bonsai's compact advantages come with demonstrated constructor and literal-path failures. Flash-Next remains the large challenger for the matched editor workflow. |
-| Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS**, 11/12 tasks and 374 passing checks. | Flint 1.1 and Flint Max have their own results. An extended score stays outside this cohort. |
+| Broad frozen coding | **Original Recursive Flint UD-IQ3_XXS**, 11/12 tasks and 374 passing checks. | Flint 1.1 has separate results. Flint Max remains unverified and unrun after the December 17 publisher inventory check. Extended scores retain their own cohort. [Recursive's model inventory](https://huggingface.co/RecursiveSI/models) |
 | Long supplied history | **Qwen3.6-35B Q4**, passed at 52,030 input tokens in 365.38 s. **Gemma 4 26B A4B QAT** also passed at 52,231 in 631.56 s. | A measured supplied-history turn and a live editor workflow test cover different skills. |
 | Compact four-source implementation | **Bonsai 2.5 27B, Bolt E4B and Inkling Compact32** each reached 6/6 under their documented settings. The exact Inkling 32-token replay delivered raw Python in 311.70 s. Bolt started showing text in 10.74 s and took 379.70 s total. | Preserve each model's template and delivery evidence. A good supplied-source answer establishes no real file discovery or saved change. |
 | SQLite | **GPT-OSS 20B MXFP4 medium** produced raw SQL and scored 20/20 frozen plus 5/5 held-out on intervals. **Qwen4 and Qwen2.5-Coder 14B** tied at 18/18 carried-stock inventory stages. | Interval reporting and transactional inventory use different contracts. |
