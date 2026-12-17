@@ -1,5 +1,22 @@
 # Task log — Local Coding Lab
 
+**17 December 09:18 IST. Complete the compact live instruction-routing control.**
+Three normal Qwen3 0.6B Q8 Continue Agent workspaces ran the unchanged,
+recovered and omitted Lantern cases. Each delivered the exact root attachment
+and both advertised tools. All three replies were identical and finished in
+19.05–21.63 seconds. No reads, recovery, correct omission response or saved
+change occurred. Verified all three backend closures and preserved the separate
+Bonsai capacity evidence. Advance the next eligible model with the same
+frozen workflow. [Three-case editor report](../reports/2026-12-17-qwen3-lantern-live-continue.md)
+
+**17 December 09:05 IST. Close the capacity-deferred Bonsai workbench.**
+The isolated Continue window dropped available commit below its 9.5 GiB
+entry requirement. The model never started. Closed that one workbench
+and confirmed all 12 owned processes exited and fixture bytes stayed
+unchanged. Available commit rose to 10.44–10.51 GiB. Start the same
+unchanged-rule workflow on the lower-memory Qwen3 Q8 profile.
+[Exact resource observations](../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+
 **17 December 09:00 IST. Close medium and bind the Bonsai Lantern controls.**
 `Medium` produced first code at 794.53 seconds and timed out. At the
 386-token boundary it was 177.36 seconds ahead of `xhigh`. Both used the

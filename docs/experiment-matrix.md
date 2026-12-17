@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add three Qwen3 Continue retrieval cases.** The matrix
+now has **2,764 attempts across 2,200 configurations** with all 2,761
+previous seals retained. The live replies completed with zero verified
+linked file reads and zero passed instruction routes.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen3-lantern-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen3-lantern-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen3-lantern-live-continue-adoption.json)
+
 **17 December. Seal Bonsai's medium four-file deadline.** The matrix
 now has **2,761 attempts across 2,197 configurations** and retains all
 2,760 earlier seals. The matching 256-token medium arm first showed code

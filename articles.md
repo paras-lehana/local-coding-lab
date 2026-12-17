@@ -199,6 +199,13 @@ and grounded tool results remain to be measured on this PC.
 
 ## 9 December 2026 · eleven articles on local coding
 
+**17 December · check what a very fast reply can do in a real workspace.**
+The Qwen3 0.6B control completed all three Continue requests within 22
+seconds. Each request had the same verified root attachment and two tools.
+The model echoed the task and failed all three policy routes. These controls
+give the Bonsai and Inkling agent claims a practical comparison target.
+[Live Continue retrieval evidence](reports/2026-12-17-qwen3-lantern-live-continue.md)
+
 **17 December · test two claims from the Inkling and Strata articles.**
 Inkling Compact32 passed the 34 frozen cache checks, but spent its
 entire 384-token reply allowance on reasoning in both six-file runs.

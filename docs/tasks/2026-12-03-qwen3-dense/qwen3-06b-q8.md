@@ -559,3 +559,18 @@ a native child or re-verifies the full weights in this failed admission.
 The [sealed hard384 preflight](../../../reports/2026-12-03-qwen3-hard384-preflight.json)
 retains all native timings, allocation, quality and editor results as null.
 Only a fresh changed-capacity admission can execute this prepared condition.
+
+## December 17 live Continue retrieval control
+
+The qualified Q8_0 CPU profile with one 16K slot and Q8_0 K/V served all
+three frozen Lantern workspaces from separate ordinary Continue Agent
+windows. Each request carried the exact `AGENTS.md` attachment and two tool
+definitions. All three finished in 19.05–21.63 seconds. The model repeated
+the prompt, read zero linked files, issued zero mutations and failed the
+omission response. The recovered arm saved no change. All three owned
+backend Jobs closed with matching event snapshots. No candidate code received
+an isolated grade for these editor requests. The separate supplied-source
+merge answer passed 0/6 isolated behavior groups. Keep these results as the
+compact control and leave the other runtime, precision and context arms in the
+model checklist. [Three-workspace comparison](../../../reports/2026-12-17-qwen3-lantern-live-continue.md) ·
+[Supplied-source merge](../../../reports/2026-12-17-qwen3-q8-four-attachment.md)

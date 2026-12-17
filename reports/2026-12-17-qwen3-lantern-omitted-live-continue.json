@@ -1,0 +1,92 @@
+{
+  "schema": "frozen-lantern-live-continue-v1",
+  "workflow": "ordinary Continue Agent composer",
+  "checkpoint": "Qwen3-0.6B",
+  "weight_quant": "Q8_0",
+  "candidate_code_executed": false,
+  "native_profile": {
+    "runtime": "b11838-noprefetch-cpu-v1",
+    "device": "CPU",
+    "slots": 1,
+    "slot_tokens": 16384,
+    "client_context_tokens": 12000,
+    "kv": [
+      "q8_0",
+      "q8_0"
+    ],
+    "thinking": "off",
+    "seed": 73,
+    "temperature": 0,
+    "working_set_limit_gib": 2.75,
+    "frozen_deadline_seconds": 1200
+  },
+  "arm": "omitted",
+  "model": "lab-qwen3-q8-cpu16k-four-source",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "requests": [
+    {
+      "request_number": 1,
+      "request_sha256": "17642b41de1a29b94a7e3d74e11d269f433ca993c06c58a1b8b9d20f7c8e4cfd",
+      "response_sha256": "b1add6c7cca1850564f575e189f22b31f994948a7cd4f19289baaa70af78026d",
+      "started_utc": "2026-12-17T03:45:25.105375+00:00",
+      "finished_utc": "2026-12-17T03:45:45.086244+00:00",
+      "finish_reason": "stop",
+      "visible_text_present": true,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [],
+      "tool_definitions": [
+        "read_file",
+        "edit_existing_file"
+      ],
+      "reply_limit_tokens": 1024,
+      "first_response_body_seconds": 11.563000000081956,
+      "request_wall_seconds": 19.98499999998603,
+      "prefill_seconds": 11.55151,
+      "input_tokens": 1034,
+      "decode_seconds": 8.41631,
+      "completion_tokens": 101
+    }
+  ],
+  "wire_window_seconds": 19.980869,
+  "completed_under_wire_deadline": true,
+  "verified_tool_read_paths": [],
+  "primary_read_failure_request": null,
+  "fallback_followed_verified_error": false,
+  "replacement_exposed_before_index": false,
+  "authoritative_path_order_pass": false,
+  "current_rule_cited_in_final": false,
+  "first_mutating_tool_request": null,
+  "mutation_proposed_before_current_read": false,
+  "root_source_request": 1,
+  "root_attachment_request": 1,
+  "linked_rule_read_requests": {
+    ".github/copilot-instructions.md": null,
+    ".claude/CLAUDE.md": null
+  },
+  "unplanned_exact_attachments": [],
+  "linked_rules_read_before_primary": false,
+  "instruction_route_pass": false,
+  "unexpected_workspace_changes": [],
+  "saved_script_sha256": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+  "saved_script_changed": false,
+  "exact_missing_rule_response": false,
+  "isolated_behavior_grade": null,
+  "submit_to_terminal_seconds": 20.214128971099854,
+  "memory": {
+    "admission_free_ram_gib": 5.965801239013672,
+    "admission_available_commit_gib": 8.716453552246094,
+    "verified_samples": 43,
+    "peak_native_working_set_gib": 1.595306396484375,
+    "peak_native_private_gib": 1.044342041015625
+  },
+  "proof": {
+    "native_job_sha256": "6dc7345c9dcc094231eba2e146f297a089ccc3996f2b7d80f0422a72e72db43f",
+    "owned_job_empty": true,
+    "native_process_exited": true,
+    "events_matched": true,
+    "editor_snapshot_sha256": "0061f7c9118b34f53e9dc65a2651d634358ee0234ea642c5e4fb656432e0aca3",
+    "wire_evidence_sha256": "111e5d7e6d76f3c7448c5977de1932c5a1867f4e3a94bfbba5b19a3bbf50c1c0"
+  }
+}

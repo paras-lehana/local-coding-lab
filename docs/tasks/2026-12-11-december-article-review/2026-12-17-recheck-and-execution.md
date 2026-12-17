@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,761 attempts across 2,197 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+The canonical matrix contains **2,764 attempts across 2,200 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
 
 **07:58 IST. Sarvam-M's four-file result is closed and sealed.** Three samples admitted the existing 3.5 GiB resident profile. Qwen4's editor did not meet 12 GiB available commit. Sarvam rendered all four source bodies and 478 input tokens, then finished in 347.97 seconds. The raw reply failed syntax. The unchanged Python fragment passed 1/6 behavior groups as a diagnostic. Qwen4's unchanged dedicated editor profiles are registered and retain priority. [Sarvam-M results](../../../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
 
@@ -43,6 +43,26 @@ prepared. Preserve the current Qwen4 editor priority at its reviewed
 admission threshold.
 [Matched timing](../../../reports/2026-12-17-bonsai-four-file-effort-telemetry.json) ·
 [Live editor preflight](../../../reports/2026-12-17-bonsai-lantern-editor-preflight.json)
+
+**09:05 IST. Measure and release the unused Bonsai workbench.** The
+dedicated Lantern editor started successfully. Its open window left
+8.85–8.86 GiB available commit, below the 9.5 GiB workbench preflight.
+The backend sent zero requests. Closing only that unused workbench
+released all 12 verified owned processes. The next samples showed
+10.44–10.51 GiB available commit and 7.29–7.35 GiB physical RAM. Continue
+the unchanged-rule workflow using the lower-memory Qwen3 0.6B Q8 CPU
+profile, with its own dedicated window and verified 16K slot. Keep the
+three Bonsai Lantern cases open.
+[Editor capacity and exact release](../../../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+
+**09:18 IST. Finish all three live compact Qwen3 Lantern controls.** Each
+normal Continue Agent request delivered `AGENTS.md`, `read_file` and
+`edit_existing_file`. The three isolated worktrees returned identical text
+with zero model-requested reads. The unchanged file was preserved. The
+recovered case never entered the fallback. The omitted case missed the exact
+abstention. Keep the compact checkpoint as a negative control. The next
+larger qualifying candidate needs separate editor admission and should run the
+same workspace sequence with actual tools. [Exact trials](../../../reports/2026-12-17-qwen3-lantern-live-continue.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

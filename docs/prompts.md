@@ -12894,8 +12894,17 @@ for the frozen unchanged, recovered and omitted Lantern workspaces.
 [Verified handoff](../reports/2026-12-17-qwen4-editor-bonsai-effort-serial-handoff.json)
 [Sealed xhigh result](../reports/2026-12-17-bonsai-four-file-xhigh.md)
 
+The isolated Bonsai workbench fell below its 9.5 GiB commit requirement.
+The backend sent zero requests. Closing the unused workbench left all 12
+owned processes gone and restored about 1.6 GiB of available commit in
+the observed samples. Three dedicated Qwen3 Q8 windows then submitted the
+frozen workflow. All finished in under 22 seconds with both tools exposed.
+The responses were identical, read no linked files and saved no changes.
+[Verified editor capacity measurement](../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+[Live retrieval results](../reports/2026-12-17-qwen3-lantern-live-continue.md)
+
 #### Manager copy
 
 ```text
-On the same coding task, the model finished and passed all six checks with thinking off. Medium began writing sooner than the highest setting, but both reasoning settings ran out of time. The next test checks whether the model can recover when a project instruction file is missing.
+On the same coding task, Bonsai finished and passed all six checks with thinking off. Medium began writing sooner than the highest setting, and both reasoning settings ran out of time. Closing the unused Bonsai editor recovered memory headroom. The smaller Qwen3 finished every live editor request within 22 seconds and followed none of the three instruction routes.
 ```

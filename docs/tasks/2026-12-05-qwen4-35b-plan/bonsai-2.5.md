@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. The live editor opened and deferred before the model.**
+Available commit fell below the reviewed 9.5 GiB workbench requirement.
+The isolated window closed and all 12 owned processes were verified
+gone. Available commit rose from 8.85–8.86 GiB to 10.44–10.51 GiB.
+The prepared fixture stayed pristine and the trial sent zero requests.
+[Workbench capacity measurement](../../../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
+
 **17 December. Close the matched reasoning pair.** `Medium` began code
 at 794.53 seconds versus 925.78 seconds for `xhigh`. Both spent the full
 256-token reasoning budget and timed out. Thinking off completed with
