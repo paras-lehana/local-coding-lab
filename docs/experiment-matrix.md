@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the fast compact Qwen3 four-file control.** The
+matrix has **2,759 attempts across 2,195 configurations** with all 2,758
+earlier seals retained. The exact block arrived in 6.85 seconds and
+scored 0/6. The setup-only Job-helper refusal sent zero requests.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen3-q8-four-attachment-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen3-q8-four-attachment-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen3-q8-four-attachment-adoption.json)
+
 **17 December. Seal the Sarvam-M four-file implementation.** The matrix
 now has **2,758 attempts across 2,194 configurations** and retains all
 2,757 earlier seals. The completed native reply failed the raw Python

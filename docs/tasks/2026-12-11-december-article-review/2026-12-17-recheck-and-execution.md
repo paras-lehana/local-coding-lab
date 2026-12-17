@@ -4,9 +4,15 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,758 attempts across 2,194 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+The canonical matrix contains **2,759 attempts across 2,195 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
 
 **07:58 IST. Sarvam-M's four-file result is closed and sealed.** Three samples admitted the existing 3.5 GiB resident profile. Qwen4's editor did not meet 12 GiB available commit. Sarvam rendered all four source bodies and 478 input tokens, then finished in 347.97 seconds. The raw reply failed syntax. The unchanged Python fragment passed 1/6 behavior groups as a diagnostic. Qwen4's unchanged dedicated editor profiles are registered and retain priority. [Sarvam-M results](../../../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
+
+**08:05 IST. The next compact control finished.** Qwen3-0.6B Q8 received
+the same four supplied files and finished in 6.85 seconds. It copied the
+starter function body and scored 0/6 in isolation. The verified native
+closure is the latest checkpoint while the Qwen4 editor admission is
+rechecked. [Compact Qwen3 result](../../../reports/2026-12-17-qwen3-q8-four-attachment.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

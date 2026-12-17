@@ -1,0 +1,7 @@
+# Qwen3 0.6B Q8 on the four-file merge
+
+Qwen3 0.6B Q8_0 returned a complete fenced Python block in **6.85 seconds**. The unchanged block passed **0/6** isolated behavior groups. It copied the starter function body, retaining the shallow copy, missing new keys, conditional handling of false values, and unguarded merge of dictionaries with scalar values. It started visible output after 3.98 seconds. The 486-token input prefilled at 124.16 tok/s and the 64-token completion decoded at 21.99 tok/s. All four source bodies were present in the verified render. [Native capture and isolated grades](2026-12-17-qwen3-q8-four-attachment-native.json)
+
+The CPU-only profile used one 16K slot, Q8_0 CPU K/V, a 2.75 GiB resident limit, native thinking off, seed 73, temperature 0 and the same 2,048-token answer cap and 1,200-second case limit. The first operator used a Job helper that rejects lifetimes over 600 seconds. It stopped before opening an engine and sent zero requests. The retry used the independently pinned 1,800-second helper so the full request deadline fits. The native arguments and resource floors stayed fixed. The real request completed, the owned Job closed and the event snapshots matched.
+
+The exact case separates latency from correctness. On the same source and question, Inkling Compact32, Bonsai PTQ1_0 and Bolt E4B each passed 6/6 under their documented configurations. The 0.6B checkpoint remains a low-memory latency control for this workflow. [Sarvam and comparative results](2026-12-17-sarvam-m-iq2-four-attachment.md)

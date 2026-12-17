@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 08:05 IST. Complete the fast Qwen3 control.** The matched
+Qwen3 0.6B Q8 response finished in 6.85 seconds, returned the starter
+function body and scored 0/6. The first Job helper rejected its duration
+before any request. The corrected bounded helper admitted the exact
+request and both Windows event snapshots matched. Continue at the
+[December cursor](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md).
+[Exact native and WASI result](../reports/2026-12-17-qwen3-q8-four-attachment.md)
+
 **17 December 07:58 IST. Finish the next model's frozen four-file request.**
 Sarvam-M IQ2_XS completed in 347.97 seconds with all four supplied files
 verified. The raw answer failed the syntax screen. Its exact fragment

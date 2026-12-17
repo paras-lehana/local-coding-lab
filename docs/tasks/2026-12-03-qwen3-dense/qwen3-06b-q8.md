@@ -1,5 +1,12 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**17 December · four-source frozen merge.** The 16K Q8 CPU control
+verified all four supplied source bytes, then returned the unchanged
+starter function body in a Python fence. It began in 3.98 seconds and
+finished in 6.85 seconds. The exact inner block parsed and failed all
+six isolated behavior groups. Live source traversal and saved edits
+remain open. [Native and isolated comparison](../../../reports/2026-12-17-qwen3-q8-four-attachment.md)
+
 **16 December · compare the six-file prompt with two CPU cache formats.**
 Both the F16 and Q8 cache pairs reported 3/9 facts, with 0/8 free-form and
 1/8 schema-constrained citations. The 2K arena used 224 versus 119 MiB.
