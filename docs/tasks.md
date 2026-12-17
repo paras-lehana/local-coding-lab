@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**18 December · [Both Remote SSH editors tested](../reports/2026-12-18-copilot-remote-editor.md).**
+Both routed the selected custom model through the Local harness.
+The editor closed with the correct saved file in each fixture.
+[Repeated catalog accounting](../reports/2026-12-18-copilot-catalog-cost.md)
+explains 23,236 estimated tokens in one request. [Next actions](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · [Copilot and file delivery](../reports/2026-12-18-copilot-local-delivery.md).**
 Seven budget profiles produced 35 fresh chats. Three other successful
 profiles tested the [instruction revisions and actual saved diff](../reports/2026-12-18-copilot-project-edit.md).

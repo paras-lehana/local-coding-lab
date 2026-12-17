@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+[Remote SSH setup and saved edits](reports/2026-12-18-copilot-remote-editor.md) ·
+[Check repeated skill lists](reports/2026-12-18-copilot-catalog-cost.md)
+
+For these remote workspaces, select **Local** in the session picker,
+**Agent** in the mode picker and the custom model. The provider
+connected from the remote host. On one system two repeated updates
+accounted for 23,236 estimated tokens in a single request.
+
 [Why a greeting can fail in Copilot](reports/2026-12-18-copilot-local-delivery.md) ·
 [Changed instructions and a saved patch](reports/2026-12-18-copilot-project-edit.md) ·
 [Testing both SSH paths](reports/2026-12-18-copilot-ssh-backend.md)

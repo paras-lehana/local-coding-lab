@@ -1,0 +1,2142 @@
+{
+  "schema": 1,
+  "experiment": "Remote SSH editor with a programmed local endpoint",
+  "calibration": [
+    {
+      "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "context": 8192,
+      "input_tokens": 1399,
+      "output_budget": 1024,
+      "remaining": 5769,
+      "render_sha256": "63752c1a15acf47423736e8b3d41e1e34b9b12c46d4541f7213ecb8fe23dc4b2",
+      "token_vector_sha256": "026d86a0e910b77d9205c001b469b85ee4e42120e9c6f5fc3cc1e739cf4ebede"
+    },
+    {
+      "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "context": 8192,
+      "input_tokens": 1601,
+      "output_budget": 1024,
+      "remaining": 5567,
+      "render_sha256": "c13171fae8faedffc47b49eb6ea146377dc9cdc36418d58c1737a540f8dfc8f1",
+      "token_vector_sha256": "fb3e26f00d6fc2c20134c48074db750a079c1bfc355b3d7f751c709abc0267ae"
+    },
+    {
+      "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "context": 8192,
+      "input_tokens": 1746,
+      "output_budget": 1024,
+      "remaining": 5422,
+      "render_sha256": "25f5b70fbc120ee5bf29510a157b9469a2c4322dac77b78b66f40faca55587f5",
+      "token_vector_sha256": "ca9a6921f377075313d6c64303af06c3494cb255f85ff5f44c7cda83f54b0ed9"
+    }
+  ],
+  "summary": {
+    "hosts": 2,
+    "chats": 4,
+    "initialization_exclusions": 1,
+    "accepted": 44,
+    "user_requests": 24,
+    "displayed": 24,
+    "tool_returns": 20,
+    "saved_patches": 2,
+    "long_streams": 2,
+    "native_attempts": 0,
+    "model_credits": 0
+  },
+  "exclusion": {
+    "reason": "startup timeout before chat",
+    "accepted": 0,
+    "closed": true,
+    "unchanged": true,
+    "trace_sha256": "f9f4c90e4337f2a69aecfdca0391492e37a4780b990fff785ca697265931ba5f"
+  },
+  "sessions": [
+    {
+      "host": "A",
+      "version": {
+        "server": "1.151.0",
+        "provider": "0.79.0",
+        "sha256": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2"
+      },
+      "permission": "default",
+      "trace_sha256": "d8477ad1523b6780c38578f066c0729b35b37a02e104f0fa9e05e6e68678e151",
+      "controller": "0ac4626d9d1bd64a5e6a8f709f232fc246d0e99a37b54b655325586ffbe5f2a5",
+      "closed": true,
+      "temporary_removed": true,
+      "original": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "saved": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "8456e5e491b5083093d39a8831778a0ae0060fdcbdcc60fc93f0d8f2ede41049",
+        "docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+      },
+      "kept": true,
+      "remote_provider_warning": true,
+      "local_harness": true,
+      "comments": 15,
+      "stream_seconds": 76.016,
+      "requests": [
+        {
+          "n": 1,
+          "origin": "remote",
+          "raw_sha256": "08085041b0c251e4bcc9231963ac981645e0dfe12925d8e312c2fc4dbf52d97b",
+          "size": 152675,
+          "messages": 3,
+          "context": 131072,
+          "input_tokens": 36846,
+          "output_budget": 16384,
+          "remaining": 77842,
+          "render_sha256": "7e631524d9121670d9408b924e66114710aba7617afd512de50d019fc76d5c69",
+          "token_vector_sha256": "e89c8f50941ce1427170126da86df70854e314b54f9cf4d5f68b9488ad93d67f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61458,
+          "tools": 52,
+          "without_tools": 20412,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 36846,
+          "difference": 0,
+          "user_request": true,
+          "initial_files": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "displayed": true,
+          "view_sha256": "14e8ca972d3b1a1e88dbc259e61e6cd887041718e20e968e4d179ce74b24aa15"
+        },
+        {
+          "n": 2,
+          "origin": "remote",
+          "raw_sha256": "254ae6b8653dce546e47b70185ff4d3e5db41e76f2be7d9faa1f14a8777bc458",
+          "size": 153531,
+          "messages": 5,
+          "context": 131072,
+          "input_tokens": 37041,
+          "output_budget": 16384,
+          "remaining": 77647,
+          "render_sha256": "bbd2300d71b091b41d0cf916ea2332e82c28c3b1e1b827250ba56f968acb96d9",
+          "token_vector_sha256": "f9f993225222e1e38b9ec8915fb0cee878830a50006e6f5c0504d6dfcb504a0e",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61263,
+          "tools": 52,
+          "without_tools": 20607,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37041,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 3,
+          "origin": "remote",
+          "raw_sha256": "72c321eb270c274be9e29d1a46f8e037f06c8552d9dd8c2986d0d44bac106888",
+          "size": 153968,
+          "messages": 7,
+          "context": 131072,
+          "input_tokens": 37159,
+          "output_budget": 16384,
+          "remaining": 77529,
+          "render_sha256": "b54472d05cac67d7b26825b7ea4fbe18f5283b778d6a2dda1c46c86a1ebe9682",
+          "token_vector_sha256": "e6446c45a62c806c3d6b94444e93a30bf6c1b9947f0e1b2e360e452703d5f66b",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61145,
+          "tools": 52,
+          "without_tools": 20725,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37159,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 153,
+            "sha256": "1c0a08d610b14a846111b606f1399a5edc4a7980128e6ad62423fc7c51d99898"
+          }
+        },
+        {
+          "n": 4,
+          "origin": "remote",
+          "raw_sha256": "bfbccb6eabe8e783c8c7dffa07d95af2ebd7301029dd8ba0df70a053d14faf76",
+          "size": 154666,
+          "messages": 9,
+          "context": 131072,
+          "input_tokens": 37351,
+          "output_budget": 16384,
+          "remaining": 77337,
+          "render_sha256": "d7ec41665f5f7725fc9ef250c7b24008956fa749f689320760321499e005fa68",
+          "token_vector_sha256": "f4123f6308f16f162eb889d515633ea2a030fa87d408b6e232eaa4d23051f38c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60953,
+          "tools": 52,
+          "without_tools": 20917,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37351,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          },
+          "displayed": true,
+          "view_sha256": "b7caa759954a738a53e24563274d266be9197de2174098319d34ce008b9a575e"
+        },
+        {
+          "n": 5,
+          "origin": "remote",
+          "raw_sha256": "551624e5e0592764feef3f7ba2bf97658d5164d147cf8a78d221e09b5371fe28",
+          "size": 202968,
+          "messages": 11,
+          "context": 131072,
+          "input_tokens": 49177,
+          "output_budget": 16384,
+          "remaining": 65511,
+          "render_sha256": "65ead1c45a201747405343f5eaf23eac09321ea714d60a5ea8c7f1931de7166d",
+          "token_vector_sha256": "976220e67bf115312bd7243e216e53dea9e83876960e6bf89e6282d8fc1421ab",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 49127,
+          "tools": 52,
+          "without_tools": 32743,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            }
+          ],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 49177,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 6,
+          "origin": "remote",
+          "raw_sha256": "969e58d7695d6dc0dc6c1573ce1b83e311b0d9e1a751ace87483a64fcacbb24c",
+          "size": 203454,
+          "messages": 13,
+          "context": 131072,
+          "input_tokens": 49306,
+          "output_budget": 16384,
+          "remaining": 65382,
+          "render_sha256": "ba2a85e68a3caeafada4143b76999f7a311edde5bd8ca51b8dbf27c2b3c36b42",
+          "token_vector_sha256": "a741caa86cf4bced44c90c747997befc053b48fdd306917bb3a52993581e8cbe",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 48998,
+          "tools": 52,
+          "without_tools": 32872,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            }
+          ],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 49306,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 7,
+          "origin": "remote",
+          "raw_sha256": "d641b06996545056ff79108c5f1f70e92dcee48b5af136631cbf4a2b5c2d39c2",
+          "size": 204152,
+          "messages": 15,
+          "context": 131072,
+          "input_tokens": 49498,
+          "output_budget": 16384,
+          "remaining": 65190,
+          "render_sha256": "3b1b356dfc1f419f2b231b0576c27cf14cec25a7edd38563db58218f85625d4c",
+          "token_vector_sha256": "86c75c9718530f394e5d432ad4b77548f1fc3cabe8b8938eb86d7e7f1ade9f8e",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 48806,
+          "tools": 52,
+          "without_tools": 33064,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            }
+          ],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 49498,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          },
+          "displayed": true,
+          "view_sha256": "7b00169ec4d3758778eb5c94831253e4352d4981bf6b3dc87a73637a64f8c5a7"
+        },
+        {
+          "n": 8,
+          "origin": "remote",
+          "raw_sha256": "aa30b40ba0fd29852c6e076845513b237e6de3b617843de723128c18baa8c5bd",
+          "size": 252446,
+          "messages": 17,
+          "context": 131072,
+          "input_tokens": 61324,
+          "output_budget": 16384,
+          "remaining": 53364,
+          "render_sha256": "bb464496adf8e624f9b86f92ec71d8b0486d85b3efe4770c1d9472b6e6ee9abb",
+          "token_vector_sha256": "672353aae43819c2d8c6c0b202b2ed84cd60988f6b02cdbf106a49597ae4957c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 36980,
+          "tools": 52,
+          "without_tools": 44890,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            },
+            {
+              "message": 16,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": true
+            }
+          ],
+          "repeats": 1,
+          "repeated_bytes": 46831,
+          "hypothetical_tokens": 49706,
+          "difference": 11618,
+          "user_request": true
+        },
+        {
+          "n": 9,
+          "origin": "remote",
+          "raw_sha256": "ddeff9a15b74be00306071ad4fcd5fd597b60f7e7f085d603bdb2f9fdd84c1cc",
+          "size": 253761,
+          "messages": 19,
+          "context": 131072,
+          "input_tokens": 61652,
+          "output_budget": 16384,
+          "remaining": 53036,
+          "render_sha256": "100623be50b4d835ae956119ee9239c9ceb8115592d81aad80a372abf7fc0937",
+          "token_vector_sha256": "71ceb67fd7a23e73d68f4fde2a6f267fd377bc50bbc4400b272433003219cebd",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 36652,
+          "tools": 52,
+          "without_tools": 45218,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            },
+            {
+              "message": 16,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": true
+            }
+          ],
+          "repeats": 1,
+          "repeated_bytes": 46831,
+          "hypothetical_tokens": 50034,
+          "difference": 11618,
+          "received": {
+            "tool": "replace_string_in_file",
+            "path": "src/retry.py",
+            "bytes": 87,
+            "sha256": "91e1b3c16c9af342fddfc163438628a740f9f0e1ebab308a7e5d840625ea6a83"
+          }
+        },
+        {
+          "n": 10,
+          "origin": "remote",
+          "raw_sha256": "c8d0120c6a611344969f91c47482677a0a5e39f5249949e0274e2a38eadb8821",
+          "size": 254456,
+          "messages": 21,
+          "context": 131072,
+          "input_tokens": 61841,
+          "output_budget": 16384,
+          "remaining": 52847,
+          "render_sha256": "e8cdde9ef8eb0ed1bbdb986b2709ff4b914ab63ba2e5aa02cc98b46d1e8b8747",
+          "token_vector_sha256": "16283fee25e9c84dd672b415faf89462583a5f3cceb1b27f26f8c320ef47457b",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 36463,
+          "tools": 52,
+          "without_tools": 45407,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            },
+            {
+              "message": 16,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": true
+            }
+          ],
+          "repeats": 1,
+          "repeated_bytes": 46831,
+          "hypothetical_tokens": 50223,
+          "difference": 11618,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "e8c5abbbe726cedad821fbab26983fb25df3365f39dc16d75849f335c671f5a8"
+        },
+        {
+          "n": 11,
+          "origin": "remote",
+          "raw_sha256": "06db77ae94e8926057eff36e06f3b006abc260422c4d2e3383e5790674590c31",
+          "size": 302743,
+          "messages": 23,
+          "context": 131072,
+          "input_tokens": 73663,
+          "output_budget": 16384,
+          "remaining": 41025,
+          "render_sha256": "57a8f831db786c263d5f0cbba9a02b7c7dfd3734b97e4fa546575881fe2c5631",
+          "token_vector_sha256": "de1fac2c62f874a365321c0f244596a6dc8e7ed6e46504127cdf541107a50603",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 24641,
+          "tools": 52,
+          "without_tools": 57229,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "f7f3ff22ac96f2ea93046be2c282cb1aeff168f63b072670bb1883d6a297800b",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [
+            {
+              "message": 10,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": false
+            },
+            {
+              "message": 16,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": true
+            },
+            {
+              "message": 22,
+              "sha256": "585b6d502a55ffff7c6093988323a30888ea84e74591ee55e2257bd0884594c0",
+              "bytes": 46831,
+              "catalog": {
+                "skill": {
+                  "count": 57,
+                  "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+                  "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+                },
+                "agent": {
+                  "count": 23,
+                  "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+                  "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+                }
+              },
+              "duplicate": true
+            }
+          ],
+          "repeats": 2,
+          "repeated_bytes": 93662,
+          "hypothetical_tokens": 50427,
+          "difference": 23236,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "caa2272d52485c69ca98d5be444651d56acfc8fa16348d400f42cdaa19a11d2c"
+        },
+        {
+          "n": 12,
+          "origin": "remote",
+          "raw_sha256": "898c66f0a15292f1ca7d8cf5114b83d85631a382a58e780a2961a18bff8d3d58",
+          "size": 152723,
+          "messages": 3,
+          "context": 131072,
+          "input_tokens": 36863,
+          "output_budget": 16384,
+          "remaining": 77825,
+          "render_sha256": "1330fba0ffc4b40fe4fce3ae93cf0a4c84f3d2e6dc7131a26361324ebb94f11c",
+          "token_vector_sha256": "23e4f4fe11d72735d508522893830379ff6f82257a1f4d073a8e6e5d0e211bd1",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61441,
+          "tools": 52,
+          "without_tools": 20429,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 36863,
+          "difference": 0,
+          "user_request": true,
+          "initial_files": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "displayed": true,
+          "view_sha256": "6d8309973d084372411c7d9ffc9197aa2138abcf1353184546620e1519db1210"
+        },
+        {
+          "n": 13,
+          "origin": "remote",
+          "raw_sha256": "67f2f648870c7ced202c5c4450acf7a44bce5ef2051895a45750846116f526ca",
+          "size": 153562,
+          "messages": 5,
+          "context": 131072,
+          "input_tokens": 37061,
+          "output_budget": 16384,
+          "remaining": 77627,
+          "render_sha256": "e2532c7598832c4e0b000e60ef90fb7860d8b81fccf33166dbf407a82dfb8b36",
+          "token_vector_sha256": "64ac03aac9db76bda5a4a30480e89f867f6f31931b921512ba1eb809d9b82b2f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61243,
+          "tools": 52,
+          "without_tools": 20627,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37061,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "7894cd43d957dde93f6adb5998a059a3bae2679c89c8d14ad1bb98febbaa6753"
+        },
+        {
+          "n": 14,
+          "origin": "remote",
+          "raw_sha256": "a537aa33819d6b2b513db12bc263c8ac71c6b3bf2db2bbf5f9507640fa99838c",
+          "size": 154401,
+          "messages": 7,
+          "context": 131072,
+          "input_tokens": 37259,
+          "output_budget": 16384,
+          "remaining": 77429,
+          "render_sha256": "82794189fef4cb2821175e84cb9a8d6cf9dab58232c965ce4e6fe4511ab9b4d7",
+          "token_vector_sha256": "07fe905154445f4688990f1424c6c4c29d42209afb7a2b0169b9136cacc31a9b",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 61045,
+          "tools": 52,
+          "without_tools": 20825,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37259,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "51868cbe384ad2de2662aeb915b89aada7570f13ccfbe35888dbc1522963efb1"
+        },
+        {
+          "n": 15,
+          "origin": "remote",
+          "raw_sha256": "9c883dac317336b5aa08e5fefa49b9cf0ec0aee16813183809ed9b1befa91b76",
+          "size": 155240,
+          "messages": 9,
+          "context": 131072,
+          "input_tokens": 37457,
+          "output_budget": 16384,
+          "remaining": 77231,
+          "render_sha256": "f1880cb3a1efcb5eb443b8593bc8e32fa58ca3b78b91ffce170529c795d1a397",
+          "token_vector_sha256": "fff8e42152b7c6f2a46f7dfe0930c56306076a289920ce3ee98a62c7aaf4dff9",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60847,
+          "tools": 52,
+          "without_tools": 21023,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37457,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "6b46259c6d8737585f5c83dbbd33491d4cfd702fb54ebf8b9667f43e2e5044b4"
+        },
+        {
+          "n": 16,
+          "origin": "remote",
+          "raw_sha256": "d9ec45235422c453b2b1296fd37b3ab5c57f41564091629495db3fdc89a09d7d",
+          "size": 156079,
+          "messages": 11,
+          "context": 131072,
+          "input_tokens": 37655,
+          "output_budget": 16384,
+          "remaining": 77033,
+          "render_sha256": "47fbbeb6eb68ccb4642f5ab735cb841c1a02aaa23a7ba8775b0b3d3cbe29c3fa",
+          "token_vector_sha256": "ec57320d1a4a1d14f5edb8080a1d038b228c5e55f66456429834dbd95829310d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60649,
+          "tools": 52,
+          "without_tools": 21221,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37655,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "71c50b0f628b6397694311f97c88439c2a2f1985aae436461907b6b86a21fd18"
+        },
+        {
+          "n": 17,
+          "origin": "remote",
+          "raw_sha256": "42aa0aa11099e757ae3956bd42fc36a33937bf00fd33705e47ab0f28b881beaf",
+          "size": 156949,
+          "messages": 13,
+          "context": 131072,
+          "input_tokens": 37854,
+          "output_budget": 16384,
+          "remaining": 76834,
+          "render_sha256": "6971268708d6437780faeaeebba56a697fb5afb449b3ce9ead18bae4b961e61d",
+          "token_vector_sha256": "0c67f4e518a157f98636302cd38325959def8e964633eddbe2e78aa237af0ad7",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60450,
+          "tools": 52,
+          "without_tools": 21420,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37854,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 18,
+          "origin": "remote",
+          "raw_sha256": "4282261b025cd0ec9ec3b7b5835b13ae2a96cd1f84472b30313088a9030fc908",
+          "size": 157437,
+          "messages": 15,
+          "context": 131072,
+          "input_tokens": 37983,
+          "output_budget": 16384,
+          "remaining": 76705,
+          "render_sha256": "b6186da3f107685d33e869cb45b22271d3025d9e6f0d73b167262857599cd818",
+          "token_vector_sha256": "499bb644e896447c8db0d0518c32f442750b22f46ce24e514f5e31ffe1823839",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60321,
+          "tools": 52,
+          "without_tools": 21549,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 37983,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 19,
+          "origin": "remote",
+          "raw_sha256": "7a6562527f4fa527cecd2c0380aa2dc240e40b915848eb6dffcd4622bdf14545",
+          "size": 158134,
+          "messages": 17,
+          "context": 131072,
+          "input_tokens": 38172,
+          "output_budget": 16384,
+          "remaining": 76516,
+          "render_sha256": "e495a377b9734fb1c0c22ca79c165a49ee3347c7e3dc5acb69b1e851407da1b1",
+          "token_vector_sha256": "f20dbbd87271cdd275bf07d954703fa0ee56f4bc62f1dd8137ccec2a35d5d040",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 60132,
+          "tools": 52,
+          "without_tools": 21738,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 38172,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "0dc65f76138f6cbe106b18c6fede33a40c5c619d6c3cbdd3c8f574afe83acd7b"
+        },
+        {
+          "n": 20,
+          "origin": "remote",
+          "raw_sha256": "3d221ca1baa39808b69de8d71cd3f6438f6b218ebd745ddbe3018ab9baf00cf0",
+          "size": 159011,
+          "messages": 19,
+          "context": 131072,
+          "input_tokens": 38373,
+          "output_budget": 16384,
+          "remaining": 76315,
+          "render_sha256": "a57228dae07993a3779ad24bab43038b31fd1998756acd3848237aca80cc1ab9",
+          "token_vector_sha256": "75ca6dfba85c0af55cbb8f62a868babe4607c72fefbe896e6ce28226e0b8faff",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 59931,
+          "tools": 52,
+          "without_tools": 21939,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 38373,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 21,
+          "origin": "remote",
+          "raw_sha256": "a249018941fe7d4a7bb84baaf4a666b04f2fae8fd1883ed59eff2657e2d37659",
+          "size": 159499,
+          "messages": 21,
+          "context": 131072,
+          "input_tokens": 38502,
+          "output_budget": 16384,
+          "remaining": 76186,
+          "render_sha256": "1b2bb34ef6940b7ac564481a6ed970bb6f7879a76abaa83d20b5a30905288fef",
+          "token_vector_sha256": "b2fea4ad060055d965856acf27ac4c4e03185f9a47486abbfcdafb11ace5b3fd",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 59802,
+          "tools": 52,
+          "without_tools": 22068,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 38502,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 22,
+          "origin": "remote",
+          "raw_sha256": "7cacdea49c134c80a40b4115960a72bcbf65e6c288a0b7255f03bd8fadfd8b88",
+          "size": 160196,
+          "messages": 23,
+          "context": 131072,
+          "input_tokens": 38691,
+          "output_budget": 16384,
+          "remaining": 75997,
+          "render_sha256": "0c806abcec442be072d7f3dedbb4ae3b0579a417624b111287ce73960879ac40",
+          "token_vector_sha256": "62c82c9cead0a4d053e69c6a5e9a9b75ad48f20cc1ea5b0729f23028f133012f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 59613,
+          "tools": 52,
+          "without_tools": 22257,
+          "schema_delta": 16434,
+          "baseline": {
+            "skill": {
+              "count": 57,
+              "ordered": "37c59457d8897beecec4609a00e879bf333c5574075ca3ebcadc2440d88c12ea",
+              "members": "5f8c43aae238882d63776bd68c3a6c066529f0c36498302c5a30b869a2971e22"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 38691,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "15b1c63e5f878e2d869351349e93a5dd9ba730a43282ec88180914e2dc28c7ed"
+        }
+      ]
+    },
+    {
+      "host": "B",
+      "version": {
+        "server": "1.151.0",
+        "provider": "0.79.0",
+        "sha256": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2"
+      },
+      "permission": "autopilot",
+      "trace_sha256": "0d60897bef23c97f56eec728ce6f44329c3a1f12ce35dd1b8f570d5969dc785b",
+      "controller": "0ac4626d9d1bd64a5e6a8f709f232fc246d0e99a37b54b655325586ffbe5f2a5",
+      "closed": true,
+      "temporary_removed": true,
+      "original": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "saved": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "8456e5e491b5083093d39a8831778a0ae0060fdcbdcc60fc93f0d8f2ede41049",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+      },
+      "kept": true,
+      "remote_provider_warning": true,
+      "local_harness": true,
+      "comments": 15,
+      "stream_seconds": 76.015,
+      "requests": [
+        {
+          "n": 1,
+          "origin": "remote",
+          "raw_sha256": "98d1db24a74f94d9aec50e2ba8a01e01508db092e1da1b6601b7aceaaf822f98",
+          "size": 120208,
+          "messages": 3,
+          "context": 131072,
+          "input_tokens": 29002,
+          "output_budget": 16384,
+          "remaining": 85686,
+          "render_sha256": "6100fde62f779d1c0f9961df01fad5ec3c858de7a32115129f309d2cbfab5f3a",
+          "token_vector_sha256": "37fb64b5e7612e1f8dd978e52b74eefdf389058dbbc0582a88e1ca69c1e95b39",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69302,
+          "tools": 49,
+          "without_tools": 13705,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29002,
+          "difference": 0,
+          "user_request": true,
+          "initial_files": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "displayed": true,
+          "view_sha256": "5cb6a5b0642d01de0f903f4fcffd643795513ad4b4aa918514782a79d0e9922c"
+        },
+        {
+          "n": 2,
+          "origin": "remote",
+          "raw_sha256": "25808cd7a86d80f21b24579ac37079f5cb3c9e4896f35e836444851324d0fe12",
+          "size": 121064,
+          "messages": 5,
+          "context": 131072,
+          "input_tokens": 29197,
+          "output_budget": 16384,
+          "remaining": 85491,
+          "render_sha256": "1f5838a7cf0402e58e6550cf25c489a33fe62ef72137d5b93a5eb69cb9f81863",
+          "token_vector_sha256": "80739c7d5320412787e904416f718052617d6449338ae11c9a29f3238eacbbd6",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69107,
+          "tools": 49,
+          "without_tools": 13900,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29197,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 3,
+          "origin": "remote",
+          "raw_sha256": "eb6c37cd6cc54bfdf27440dc280f8c93f1d6af1d9334e7a46043cf40b3a5a02a",
+          "size": 121501,
+          "messages": 7,
+          "context": 131072,
+          "input_tokens": 29313,
+          "output_budget": 16384,
+          "remaining": 85375,
+          "render_sha256": "3d8477145c8a0909df7ef88621074e4217f4a13fa11194f5f1708d153b924f28",
+          "token_vector_sha256": "cd807316342ea5e38f28159204c2486a7726768838cb5956ecc48edbd2f47b28",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68991,
+          "tools": 49,
+          "without_tools": 14016,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29313,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 153,
+            "sha256": "1c0a08d610b14a846111b606f1399a5edc4a7980128e6ad62423fc7c51d99898"
+          }
+        },
+        {
+          "n": 4,
+          "origin": "remote",
+          "raw_sha256": "c3b96598a1122c51addb7b3b633c3958a6af4604148fd0fb97bb0e3d0cf0d59b",
+          "size": 122199,
+          "messages": 9,
+          "context": 131072,
+          "input_tokens": 29503,
+          "output_budget": 16384,
+          "remaining": 85185,
+          "render_sha256": "a5e16f7738a81ca81136954a64192596a4c399783dbf314f86548cbdb0be18c6",
+          "token_vector_sha256": "4fa614214ae6a0b0c4be8796141e8f9e779c120ebd2815f8a01020e8d7ef51be",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68801,
+          "tools": 49,
+          "without_tools": 14206,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29503,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          },
+          "displayed": true,
+          "view_sha256": "6c31ec01ed4c3e376ecf4715826fb8458c4d95eb5964ff6bd7c150eee8f4cd66"
+        },
+        {
+          "n": 5,
+          "origin": "remote",
+          "raw_sha256": "fde5947756aeacb522856cad454498a8e78c711e005bfce23aea4b05eb5c0cd1",
+          "size": 123086,
+          "messages": 11,
+          "context": 131072,
+          "input_tokens": 29707,
+          "output_budget": 16384,
+          "remaining": 84981,
+          "render_sha256": "e0583c7347a8a79a30b5765fc3254ce650f645d6cb15305cb85e8789634ba066",
+          "token_vector_sha256": "444a047aec58c754dd0c695d1c35e1ffb7c69b57c80bc915fad940f86ea80a3d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68597,
+          "tools": 49,
+          "without_tools": 14410,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29707,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 6,
+          "origin": "remote",
+          "raw_sha256": "3d188a007d53849c5c9534cb03734d298028876d048978c9e38726e9cb676119",
+          "size": 123572,
+          "messages": 13,
+          "context": 131072,
+          "input_tokens": 29834,
+          "output_budget": 16384,
+          "remaining": 84854,
+          "render_sha256": "f20096a0380e58aaba9cd5d0024f2a4b72a3311f64e7e21b4f20efc7bd691110",
+          "token_vector_sha256": "3f1c6fdaf1f53c9d40dd8f2e29986d6390ae40c4072412436df1668e1a1c5daa",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68470,
+          "tools": 49,
+          "without_tools": 14537,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29834,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 7,
+          "origin": "remote",
+          "raw_sha256": "0e48dfa36f30401178f0e5ea1fb0541c37c870c1144d51609abbc06ebdabd01c",
+          "size": 124270,
+          "messages": 15,
+          "context": 131072,
+          "input_tokens": 30024,
+          "output_budget": 16384,
+          "remaining": 84664,
+          "render_sha256": "3c40d9442efc98d1fb641397816f660cc3412785387bda536c357356a981703d",
+          "token_vector_sha256": "f20e3d6dde82ea31a70854daa3638bfb672f4980c7bb28730c62e9bc57f63548",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68280,
+          "tools": 49,
+          "without_tools": 14727,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30024,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          },
+          "displayed": true,
+          "view_sha256": "8387487086b0575d2425cf76b6e74bd92e1f755042cc4a1539b756113c87c930"
+        },
+        {
+          "n": 8,
+          "origin": "remote",
+          "raw_sha256": "7266583261d26ea791dc1550878c2fa350d9f849cde2f4d9145519bcdc081174",
+          "size": 125149,
+          "messages": 17,
+          "context": 131072,
+          "input_tokens": 30228,
+          "output_budget": 16384,
+          "remaining": 84460,
+          "render_sha256": "454d7ed778ae77e49fa173fa07a07ba8346f0d15ea24432ac2c6d9af0dd73dc7",
+          "token_vector_sha256": "59ce71ad242a0b89c432a593387b04e4d2b0dd2dfe18ec146440e79b4fb298b9",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68076,
+          "tools": 49,
+          "without_tools": 14931,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30228,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 9,
+          "origin": "remote",
+          "raw_sha256": "07216244d6be5e99e0b6987179db093e692d24309b2650dee977f2254bab88ee",
+          "size": 126464,
+          "messages": 19,
+          "context": 131072,
+          "input_tokens": 30552,
+          "output_budget": 16384,
+          "remaining": 84136,
+          "render_sha256": "3a28714cc6555bb4b4be62110d377170662f968013a82a43315b4b3930163245",
+          "token_vector_sha256": "c4f9677f36ddce1732cd4715dda5a08faeb0e307ea04050fbb6c0b9fae4efb9d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67752,
+          "tools": 49,
+          "without_tools": 15255,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30552,
+          "difference": 0,
+          "received": {
+            "tool": "replace_string_in_file",
+            "path": "src/retry.py",
+            "bytes": 87,
+            "sha256": "8d4b2169b6e8878d1dd07b7a365851dae0e1bc228a68acc5cad11a015895a12c"
+          }
+        },
+        {
+          "n": 10,
+          "origin": "remote",
+          "raw_sha256": "a7a8a0965cb5bfb59b672fc33c94fa36036acf285738106b655fa17ed1d92715",
+          "size": 127159,
+          "messages": 21,
+          "context": 131072,
+          "input_tokens": 30739,
+          "output_budget": 16384,
+          "remaining": 83949,
+          "render_sha256": "dd14bf32c9a34001d7fb771f8e19332e00432f273f33c075ead0318a6a6f122e",
+          "token_vector_sha256": "ff0df653faec0e95053f657d9f33eb8cb16c7a2ec79ea9b8e20a95278b7ab474",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67565,
+          "tools": 49,
+          "without_tools": 15442,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30739,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "5326663e49eea34efe5cfb915167e45f6ea6b61326b129a9af439d248add45a6"
+        },
+        {
+          "n": 11,
+          "origin": "remote",
+          "raw_sha256": "9badb992096720107ab9fcec01a9982aad6ece2e0e30c47b9b34f60adc611edd",
+          "size": 128031,
+          "messages": 23,
+          "context": 131072,
+          "input_tokens": 30939,
+          "output_budget": 16384,
+          "remaining": 83749,
+          "render_sha256": "061cb4240bf34a6e4f6ec82b693d7cb646158a5d2558cf73bcb99e5138fc0c65",
+          "token_vector_sha256": "718f6e1ecde111b7ba63371f274135b6acf8a08d3c43f7578ff17b072c34d024",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67365,
+          "tools": 49,
+          "without_tools": 15642,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30939,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "941b5e96403c520853b009939602a67d68481045a5f24b2100f5566c25249e75"
+        },
+        {
+          "n": 12,
+          "origin": "remote",
+          "raw_sha256": "a3ee11b7200032ffa69f0845cce70f57c609bf18a97ae5b2c72c23aa87d92dfe",
+          "size": 120240,
+          "messages": 3,
+          "context": 131072,
+          "input_tokens": 29012,
+          "output_budget": 16384,
+          "remaining": 85676,
+          "render_sha256": "d3bae704058dc656d71b9cebfaccaa8779282f0e920aeadaf344c39e39770283",
+          "token_vector_sha256": "178b9dad03b9c2fde652d253a713e8b3d5fa23c1b553e255618cace6aa22e73b",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69292,
+          "tools": 49,
+          "without_tools": 13715,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29012,
+          "difference": 0,
+          "user_request": true,
+          "initial_files": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "displayed": true,
+          "view_sha256": "991ed80830cb92bd6ae0831fc1ea607140b800524eb371df265a0fecf196a687"
+        },
+        {
+          "n": 13,
+          "origin": "remote",
+          "raw_sha256": "8b7627f8cd21c7a857941e09b8eeb2094dbe90066fbe5c446d919ba2bdbf032a",
+          "size": 121063,
+          "messages": 5,
+          "context": 131072,
+          "input_tokens": 29206,
+          "output_budget": 16384,
+          "remaining": 85482,
+          "render_sha256": "bcb087ebfb6849de38d49caa901176b73c21592bac07832e49a8b5bb258573c0",
+          "token_vector_sha256": "5fb942b7f2c4462a770bce1c6edbe3c58c33ad62daecf459d7b52bc8f4e853e7",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69098,
+          "tools": 49,
+          "without_tools": 13909,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29206,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "737172fed5e5d41d3e0d5c2cad4db600223a2b7f5d5f9542e360474ce63671de"
+        },
+        {
+          "n": 14,
+          "origin": "remote",
+          "raw_sha256": "04d4b5c40221f40dcaf0e10d8acc73261f4a1970aae2b975110820cd16a8a255",
+          "size": 121886,
+          "messages": 7,
+          "context": 131072,
+          "input_tokens": 29400,
+          "output_budget": 16384,
+          "remaining": 85288,
+          "render_sha256": "871fc5153bab209ec896da4867eea05b50519d3651c2cb8cb9977e3e05053ac7",
+          "token_vector_sha256": "13a7631bbcb006f2666a4e28477fb689c2eae7c78f3eee92b79c09c404ec513c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68904,
+          "tools": 49,
+          "without_tools": 14103,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29400,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "e0818d52fff7fc9fd0c956f0d7c8df9370f113cfa4a22ed83ca6ab525dbda99b"
+        },
+        {
+          "n": 15,
+          "origin": "remote",
+          "raw_sha256": "536dceea87589929817d0a610c79e9d3c4877d587e8732f76eeec30ab88b9623",
+          "size": 122709,
+          "messages": 9,
+          "context": 131072,
+          "input_tokens": 29594,
+          "output_budget": 16384,
+          "remaining": 85094,
+          "render_sha256": "5768104154f0658a4a602a701c1fbc79b3c27d4c633eeaf112dc5da541c367d0",
+          "token_vector_sha256": "099e835762f032ed29c53e2085171e40d39a7473f3d4c83dbd4484cfd863c73e",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68710,
+          "tools": 49,
+          "without_tools": 14297,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29594,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "bdf9f6275a802aa5732ab4f866246ca38d390053b1c91d7ea9754d4569e82651"
+        },
+        {
+          "n": 16,
+          "origin": "remote",
+          "raw_sha256": "e6917048ec0a7cd156fba48ce4d3acd97c26b6c92b2b11d45aa4e683324b5cdd",
+          "size": 123532,
+          "messages": 11,
+          "context": 131072,
+          "input_tokens": 29788,
+          "output_budget": 16384,
+          "remaining": 84900,
+          "render_sha256": "1d51d8c1e00cc8803e23b9d81794a7d9a088c538e64448c591c138acc0e1bb4f",
+          "token_vector_sha256": "404b5d24d228600146f31386c181a1a7683ed88390a35060c7273add07ab0067",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68516,
+          "tools": 49,
+          "without_tools": 14491,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29788,
+          "difference": 0,
+          "user_request": true,
+          "displayed": true,
+          "view_sha256": "e67ae95849b908d78b54c1301861450dfbec95c0f15d477abe20f7bd18a6bee3"
+        },
+        {
+          "n": 17,
+          "origin": "remote",
+          "raw_sha256": "b7cedca7fc96bfc30ce83c47a8d09090df55901d1a3f85a52493ee562317378f",
+          "size": 124386,
+          "messages": 13,
+          "context": 131072,
+          "input_tokens": 29983,
+          "output_budget": 16384,
+          "remaining": 84705,
+          "render_sha256": "4f626dad67b88943416ea0026ae46304021514de444573dab198d7d035ac967f",
+          "token_vector_sha256": "b8a81cc9e94da29d3019e3f3144add4c802d7c21cfe0b3ab05b4c0af093c611c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68321,
+          "tools": 49,
+          "without_tools": 14686,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 29983,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 18,
+          "origin": "remote",
+          "raw_sha256": "7ed6ca8f469ada105ac6e5a6a7d783c67f64e467cb20d9d5d4e25247d32e074e",
+          "size": 124874,
+          "messages": 15,
+          "context": 131072,
+          "input_tokens": 30110,
+          "output_budget": 16384,
+          "remaining": 84578,
+          "render_sha256": "b5561ab19444243186fc637c82c1afa9a456931c602e6b3a205e87f0ff9256a4",
+          "token_vector_sha256": "dab7dd74da4c8c238fa5eb9dd4b6050d242577518398cdcb08a4b9e96b5c6120",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68194,
+          "tools": 49,
+          "without_tools": 14813,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30110,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 19,
+          "origin": "remote",
+          "raw_sha256": "8d6f53c0e10770d41268f4093a50c3a1854cdc5a9ef7f1cdb9ba285179b22416",
+          "size": 125571,
+          "messages": 17,
+          "context": 131072,
+          "input_tokens": 30297,
+          "output_budget": 16384,
+          "remaining": 84391,
+          "render_sha256": "b78ebfc7171edd57292d9eeeff83998e05a9acebf3f185a884db5eef7adab0d7",
+          "token_vector_sha256": "06ea633a1c6ad6dbaf9ee1efe40953f5a4c3c7cda537d6fc54408292fc9f16b2",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68007,
+          "tools": 49,
+          "without_tools": 15000,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30297,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "f9e7638bcadbbee2f909001839930b2a92003d3371e92f8f07e20af1e31ca39b"
+        },
+        {
+          "n": 20,
+          "origin": "remote",
+          "raw_sha256": "220c0c244fd8ef5d84f8a08c3049067ce2b9171aa8411f2c2ea46d7037a95972",
+          "size": 126432,
+          "messages": 19,
+          "context": 131072,
+          "input_tokens": 30494,
+          "output_budget": 16384,
+          "remaining": 84194,
+          "render_sha256": "20ea51b1eec3789b7a7417b6e0f62e22e2f2160a582376ccccbb23d3a1621432",
+          "token_vector_sha256": "7951f0e3ea43f9f4b3c83e2db2fc56ffb2e713fad038896c34f98b509ca516ac",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67810,
+          "tools": 49,
+          "without_tools": 15197,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30494,
+          "difference": 0,
+          "user_request": true
+        },
+        {
+          "n": 21,
+          "origin": "remote",
+          "raw_sha256": "c587b6b85a6c329c54c934363a087d95cb7d600bd362a62c848c7314dcaa0688",
+          "size": 126920,
+          "messages": 21,
+          "context": 131072,
+          "input_tokens": 30621,
+          "output_budget": 16384,
+          "remaining": 84067,
+          "render_sha256": "d975695629ea2ee530648218355376554ac62c4f4bdf767e8521d27ec3eef3ba",
+          "token_vector_sha256": "e7d4fcfd86f0f69b61df4321c5bbaa7f64ec0f1430ddeb4af560c23d235a5749",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67683,
+          "tools": 49,
+          "without_tools": 15324,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30621,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 22,
+          "origin": "remote",
+          "raw_sha256": "8ce015e93ba5c9ed548127bead39e896d1471a173e6f414a2b9b79358d574be6",
+          "size": 127617,
+          "messages": 23,
+          "context": 131072,
+          "input_tokens": 30808,
+          "output_budget": 16384,
+          "remaining": 83880,
+          "render_sha256": "ea1a11739acd2676a2efded0f6c90abac1c329b844425c47fdb1ede4b8d9b01b",
+          "token_vector_sha256": "93cc0a4c6505ebd5c29365951f584611c2cfe10347e26fa969e783ccd4dcfeca",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67496,
+          "tools": 49,
+          "without_tools": 15511,
+          "schema_delta": 15297,
+          "baseline": {
+            "skill": {
+              "count": 21,
+              "ordered": "23fbb7241dbc40060249ffd193a50e71c21d28d2252f2d62deaf770c803b0fcd",
+              "members": "51ffa262f4963140cf6a1ef3990ad85077a43de5898c51189882d1d8fa03c473"
+            },
+            "agent": {
+              "count": 23,
+              "ordered": "e287d7c6528bd37beda268d3d4ad16cff94d1ce5c7ab3330e9b638de99d059bc",
+              "members": "d9d141e9f61d9722bd5ae36553ccfed97a2f01f80f2dd60d655ef2bd3ae58bfe"
+            }
+          },
+          "updates": [],
+          "repeats": 0,
+          "repeated_bytes": 0,
+          "hypothetical_tokens": 30808,
+          "difference": 0,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          },
+          "displayed": true,
+          "view_sha256": "27ea8360039ead1ba3f5932705f142d771d9ada625e63aa08439c02421a63b41"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Remote coding follow-up**
+
+| Articles | Measured locally | Consequence |
+|---|---|---|
+| Qwen4 deployment, the sizing guide and context advice | Two [identical repeated updates](reports/2026-12-18-copilot-catalog-cost.md) accounted for 23,236 estimated tokens in a single request. | Check catalog growth and actual input limits before attributing latency to weights or cache. |
+| Strata, Tandem and alternative hosting | [Two remote editor sessions](reports/2026-12-18-copilot-remote-editor.md) used a Windows recorder through SSH and completed the delayed reply. | Verify the actual connection origin and visible final for each runtime. Keep transport controls separate from model timing. |
+
 **18 December · What the new hosting checks change**
 
 | Articles | Local evidence | Consequence |

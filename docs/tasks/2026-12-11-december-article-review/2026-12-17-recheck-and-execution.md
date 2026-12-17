@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Both remote editor workflows verified](../../../reports/2026-12-18-copilot-remote-editor.md).**
+Two real Remote SSH windows used Local plus Agent, the remote provider
+and an isolated recording endpoint on Windows. Across four chats, 24
+user turns and 20 tool returns, both saved patches matched the expected
+bytes after closure. Both 76-second streams delivered the final text.
+One startup timeout produced no chat and was excluded. This completes
+the previously pending remote client control. No native score changed.
+
+| State | Work |
+|---|---|
+| Done | [Catalog audit](../../../reports/2026-12-18-copilot-catalog-cost.md) and read-only diagnostic. Two byte-identical updates cost 23,236 estimated tokens in one request. A fresh chat on the same host had one current catalog and no repeated updates during seven turns. |
+| Next independent comparison | Check which previously measured model slots could actually host the recorded editor workload with reply room. Use each available compatible template and tokenizer. Keep architecture-specific estimates separate and identify missing artifacts. Retain file identity, update costs and model grades separately. |
+| After hardware review | Keep the exact interrupted Inkling run closed. Follow the [incident procedure](../../../reports/2026-12-18-inkling32-whea124-stop.md), qualify a changed condition, then test the actual Qwen4 high/512 changed-rule save. Compare original versus fresh source delivery, prompt processing, first answer, saved behavior and cache. Continue Flash-Next, runtime and remaining model work. |
+| Open | All 58 model checklists. [Latest native tables](../../../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md) contain 2,419 configurations and 3,014 records. The supplied patch proves the client path only. |
+
 **18 December · Windows Copilot and both remote transports.**
 [35 greeting controls](../../../reports/2026-12-18-copilot-local-delivery.md)
 yielded 23 visible replies, 17 delivered questions and 16 complete

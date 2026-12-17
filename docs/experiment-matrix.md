@@ -1,5 +1,10 @@
 # Experiment coverage index
 
+**18 December · [Remote editor controls](../reports/2026-12-18-copilot-remote-editor.md).**
+Two remote projects, four chats, 44 accepted requests, 20 tool returns,
+two verified patches and two delayed replies. The [catalog comparison](../reports/2026-12-18-copilot-catalog-cost.md)
+uses the same captures. Model grades and the 3,014-entry ledger are unchanged.
+
 **18 December · [Copilot budget sweep](../reports/2026-12-18-copilot-local-delivery.md).**
 Eleven isolated profiles, 62 accepted requests and 26 tool returns
 are separate from the 111 Continue sessions. [Five test streams](../reports/2026-12-18-copilot-ssh-backend.md)

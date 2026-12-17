@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · Remote hosting follow-up.** The [Remote SSH tests](../../reports/2026-12-18-copilot-remote-editor.md)
+showed that selecting Local could still send requests from a remote
+extension host. A shifted skill order preceded [two exact repetitions](../../reports/2026-12-18-copilot-catalog-cost.md)
+that added 23,236 estimated tokens. Check the real prompt before
+comparing RAM, KV or decode speed.
+
 **18 December · Client delivery and backend availability.**
 [The Copilot controls](../../reports/2026-12-18-copilot-local-delivery.md)
 showed a dropped user message at small budgets, including six visible

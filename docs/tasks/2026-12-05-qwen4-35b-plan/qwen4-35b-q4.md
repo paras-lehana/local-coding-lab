@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · Remote inputs.** The [first two remote greetings](../../../reports/2026-12-18-copilot-remote-editor.md)
+measured 36,846 and 29,002 estimated Qwen4 tokens. One workload grew
+to 73,663. The [offline repeat check](../../../reports/2026-12-18-copilot-catalog-cost.md)
+retained the first update and measured 50,427 tokens without two
+exact repeats. Keep the original available for a matched comparison.
+Neither input has a new model grade.
+
 **18 December · [Copilot delivery and cost](../../../reports/2026-12-18-copilot-local-delivery.md).**
 The 64K and 128K budget profiles both delivered all three instructions
 in every greeting. Qwen4 input estimates were about 32.6K in Copilot

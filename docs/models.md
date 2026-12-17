@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Remote request budgets](../reports/2026-12-18-copilot-catalog-cost.md).**
+With the Qwen4 counter, one real remote conversation grew from 36,846
+to 73,663 input tokens. Verify budget and delivery on the selected
+backend before scoring. The [saved edits](../reports/2026-12-18-copilot-remote-editor.md)
+used supplied replacements and add no model score.
+
 **18 December · [Copilot controls](../reports/2026-12-18-copilot-project-edit.md).**
 The instrumented caller saved a known three-line correction and reread
 it. A model must independently select the files, derive the change and
