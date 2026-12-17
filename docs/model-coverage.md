@@ -1,5 +1,9 @@
 # Model coverage and evidence
 
+[Compare 19 live Continue runs](../reports/2026-12-17-lantern-live-comparison.md)
+on the same three policy states. This review reconciles existing results
+for M27, M52 and M56. It adds no new attempts or checkpoints.
+
 **17 December 2026.** All 58 tracked trained checkpoints have an observed
 native response. Every expanded checklist still has work open. The native
 link establishes that a model replied under the recorded configuration.
@@ -23,7 +27,7 @@ missing from the current roster. None of these counts is a pass rate.
 |---|---:|---:|---:|
 | Coding | 46 | 0 | 12 |
 | Files and citations | 36 | 2 | 20 |
-| Live VS Code | 13 | 40 | 5 |
+| Live VS Code | 14 | 39 | 5 |
 | Long context | 25 | 0 | 33 |
 | Weight precision and settings | 19 | 0 | 39 |
 | Model-specific strengths | 13 | 0 | 45 |
@@ -70,7 +74,7 @@ not yet been recorded. The CLI verifies hashes before printing results.
 | M23 | [Sarvam-1 base IQ4_XS](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Native report](../reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) |
 | M24 | [SarvamM24B](../docs/model-research/2026-12-10/sarvam-m.md) | [Native report](../reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json) | [Coding evidence](../reports/2026-12-17-sarvam-m-iq2-four-attachment-native.json) | [Model notes](../docs/model-research/2026-12-10/sarvam-m.md) | Open |
 | M25 | [Param2-17B-A2.4B-Thinking](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | [Native report](../reports/2026-12-10-param2-q2-cpu4k-literal-first.json) | [Model notes](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | [Model notes](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | Open |
-| M26 | [Inkling2Mini26.4B-A3.4B](../docs/model-research/2026-12-02/inkling.md) | [Native report](../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json) | [Coding evidence](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-native.json) | [File evidence](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json) | Open |
+| M26 | [Inkling2Mini26.4B-A3.4B](../docs/model-research/2026-12-02/inkling.md) | [Native report](../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json) | [Coding evidence](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-native.json) | [File evidence](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json) | [Inkling 3K and 4K](../reports/2026-12-17-inkling32-lantern-live-cache.md) |
 | M27 | [Qwen3.5-0.8B](../docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md) | [Native report](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json) | [Coding evidence](../reports/2026-12-14-worker-pool-windows-checklist-evidence.json) | [Tool choice](../reports/2026-12-17-qwen35-0p8b-competing-tools.md), [controlled rereads](../reports/2026-12-17-qwen35-0p8b-tool-freshness.md) and [earlier file evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json) | [Editor evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json) |
 | M28 | [Qwen3.5-2B](../docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md) | [Native report](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json) | [Coding evidence](../reports/2026-12-14-dependency-scale-archive.json) | [File evidence](../reports/2026-12-04-qwen35-2b-q6-file.json) | [Editor evidence](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json) |
 | M29 | [Qwen3.5-4B](../docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md) | [Native report](../reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json) | [Coding evidence](../reports/2026-12-14-ttl-clock-boundaries.json) | Open | Open |

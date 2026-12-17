@@ -4,6 +4,111 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**22:58 IST · Three completed observations, zero final answers.**
+The [4K control](../../../reports/2026-12-17-inkling32-lantern-live-cache.md#keeping-the-question-through-the-last-file-read)
+preserved the question and restored 1,595 of 1,781 tokens on the
+sixth request. Its 32-token reasoning budget restarted 26 times.
+All 79 monitored records matched at closure. The ledger now holds
+2,933 attempts and 2,369 configurations. The registered cold 128-token
+diagnostic uses the same request hash and five source hashes.
+It follows review of the published evidence, subject to the Qwen4
+priority window and fresh checks of the owned process and memory.
+The CPU-only constraint remains in place. No permanent editor
+setting changed. All 58 expanded checklists remain open.
+
+**22:54 IST · Isolate the final answer.** The live 4K request
+retained the question, both instruction files, the policy and
+the source. The log still showed repeated entries into reasoning.
+If the final is missing at the frozen cutoff, replay the exact
+sixth request cold. Keep its tool schemas and all five byte-verified
+returns. No generated action may run. Increase the native budget
+from 32 to 128, holding minimal effort, 4K context, a 1,024-token
+reply, two checkpoints, one CPU slot and the memory limits fixed.
+Record the first visible output separately from hidden generation,
+the first proposed action, budget restarts, finish reason and time.
+
+The correct outcome is a cited confirmation of the existing rule in
+`docs/rules/current.md` and no edit. The implementation agrees at
+100, 200, 400, 800, 1,600 and 2,000 ms for attempts zero through five
+and keeps the cap thereafter. Check any claims about those values
+against the exact file. A diagnostic answer earns no editor credit.
+If successful, repeat in a new live session. If the budget keeps
+restarting, test a supported disabled or zero-budget condition with
+the same inputs before recommending it. Keep the next admitted
+Qwen4 3 GiB editor repeat and the Bolt worktree in the schedule.
+
+**22:37 IST · Control the slot size.** The [two-checkpoint 3K trial](../../../reports/2026-12-17-inkling32-lantern-live-cache.md)
+closed without a final answer. Three equivalent follow-ups used
+179.08 s instead of 914.44 s. The sixth turn had no user message and
+reactivated its reasoning budget 15 times. The 4K trial started in a
+separate Continue window with matching first-request bytes, 328 MiB
+of CPU KV and the same 1.5 GiB resident cap. The two new editor
+workflows bring the ledger to 2,932 attempts in 2,368 configurations.
+There are now 14 direct editor evidence entries and 39 marked untried.
+All 58 expanded checklists are open.
+
+**22:24 IST · Keep the question through the source read.** The
+[Inkling baseline](../../../reports/2026-12-17-inkling32-lantern-live-cache.md)
+spent 90.7% of its first four turns processing the prompt. The
+two-checkpoint workbench retained the same first four tool choices
+and reached the Python read within the frozen window. The sixth
+request contained five exact file returns but no user message.
+Continue removed the question and the server invalidated both
+checkpoints. Keep this as a separate diagnostic even if it produces
+text later. The next unchanged worktree increases only the client
+and server slot from 3,072 to 4,096. Keep the exact backend alias
+for request comparison. Verify the real slot in server properties,
+the client config, whether the original user is present through the
+last response, exact citations, unchanged saved bytes, wall time and
+verified cache restores.
+
+**21:57 IST · Inkling context checkpoint control.** The first reply
+requested `AGENTS.md` in 264.22 s, including 235.56 s of prompt
+processing. The next request preserved both original messages and
+received the file. The server explicitly forced a fresh prefill
+despite `cache_prompt=true`. The first test uses zero context checkpoints.
+Repeat in a fresh identical Continue workspace with
+`--ctx-checkpoints 2` as the only native argument change. Keep the
+1.5 GiB resident cap, CPU F16 KV, 3,072-token slot, 32-token reasoning
+budget and `--cache-ram 0`. Require the same submitted bytes and
+returned sources when interpreting turn timing. Compare actual
+restores, tokens reevaluated, end-to-end time, peak process memory
+and file decisions. Prefer the change only if it saves real prefill
+work without degrading the outcome. Preserve any changed assistant
+or call ID in later requests and report its effect on comparability.
+
+**21:50 IST · Inkling Compact32.** The [Tandem compiler](../../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md#what-remains-after-the-timed-pass)
+closed at its deadline with 96 new completed outputs. The new total is
+129 and no server linked. The first three samples after closure showed
+8.80–8.82 GiB available RAM. Bolt's final pre-open check then fell
+below 8.7 GiB before any editor or model launch. New samples had a
+minimum of 8.48 GiB and 18.32 GiB commit. The dedicated Continue
+window opened with Inkling Compact32. The first submitted request has
+1,127 input tokens in the confirmed 3,072-token slot. Capture its
+actual tool chain before assessing any result.
+
+**21:25 IST · Continue file handling.** The current incremental Tandem build
+owns the host. After its verified closeout give Qwen4 first choice at
+10.7/14.3 GiB of available RAM/commit. Two separate workspaces now hold
+the frozen [Lantern task](../../../benchmarks/plans/failed-read-v1.json).
+Use Bolt E4B Q4 at 8.7/10.3 GiB or Inkling Compact32 at 7.2/13.3 GiB
+before opening the editor. Recheck each native gate after opening.
+These are preparations with zero model requests. Keep the application
+windows open. Use the original 4K thinking-off and 3K budget-32 server
+profiles respectively. Verify both the server and the actual Continue
+request. The model gets only the root file and the frozen question.
+
+Check the unchanged case first. A successful recommendation to leave
+the code alone needs the current source, both linked instructions, the
+right policy, a citation and no edit. Repeat with a missing primary file
+and a replacement, then without any current rule. Require the real
+fallback chain and five passing isolated checks on the final replacement
+save. With no rule require the exact refusal and no change. Keep route,
+visible completion, code correctness and operator intervention separate.
+An incomplete chain receives no credit for independent completion.
+Reconcile existing editor evidence using the same criteria. Do not add
+new attempts for that reconciliation.
+
 **21:07 IST · Tandem v0.7.2.** After the [60 file workflows](../../../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
 closed, the earlier [SM86 graph and 33 retained entries](../../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
 were rechecked against both build receipts. The exact compiler job
@@ -612,6 +717,14 @@ edit. Capture what the live client displays alongside the tool call.
 For Sarvam, isolate which turn benefits from the zero cap.
 
 ## Ranking for this workstation
+
+**Compact Continue comparison.** [Nineteen existing live editor
+runs](../../../reports/2026-12-17-lantern-live-comparison.md) show
+why the next editor checks require separate grades for route,
+completion and saved behavior. LFM3 QAD had five verified instruction
+routes. It left a 5/5 assisted file at 4K and completed the conversation
+with a 4/5 file at 8K. The comparison adds zero inference attempts.
+All three compact model families still have open cases.
 
 **Live editor capacity update.** A later 1.25 GiB trial met all entry
 conditions and correctly returned two files. It missed the save even

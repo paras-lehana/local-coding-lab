@@ -1750,7 +1750,9 @@
         "compact32_four_attachment_cap32": "The identical 3K replay exhausted its 32-token reasoning budget and first wrote visible text in 101.23 seconds. Host RAM fell below 3 GiB before a complete reply, so the 1,406-character partial stream remains ungraded. The completed 128-token result is preserved independently.",
         "compact32_four_attachment_cap32_retry": "The unchanged 32-token profile reproduced all 1,406 visible characters from its RAM-stopped attempt, returned raw Python in 311.70 seconds and passed all six isolated behavior groups.",
         "strata_cuda_expert_allocation": "The patched SM86 run borrowed 2.03 GiB of trunk data. CUDA rejected its resident expert-pool allocation before four-token generation. Native SSD routing and the exact CUDA/CPU comparison remain open.",
-        "live_vscode_latest": "not-tried",
+        "live_vscode_latest": "At 4K with two checkpoints, the sixth request included the original question and all five exact file returns. Restored 1,595 of 1,781 input tokens. The 32-token budget restarted 26 times on that request. Five completed file calls, no final answer by 1,200 s. No edit.",
+        "compact32_editor_two_checkpoints_3k": "Two native checkpoints paired with the same Continue setup cut three matched follow-ups from 914.44 to 179.08 s. The model followed both instruction files and requested the correct implementation. Continue omitted the original user message from request six. The reply missed 1,200 s. No coding or final-answer credit.",
+        "compact32_editor_no_checkpoints": "Inkling Compact32 in Continue, 3K F16 and budget 32, followed both instruction files in order. The correct policy returned on the fifth request, still unfinished at 1,200 seconds. No final answer or saved change. Cache reuse was zero on all four completed turns.",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Verified the closed IQ2_XXS removal receipt and current absent file. Restore pin and both isolated coding grades are preserved. Higher precision, full editor work and context remain open.",
         "protected_path_replay": "4 exact, 0 other completed, 0 ungraded. Compact32 and the larger IQ2 pack both copied the filename. Minimal effort took 63.80 and 112.56 s respectively.",
@@ -1770,6 +1772,18 @@
         ]
       },
       "checklist_evidence": {
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-17-inkling32-lantern-checkpoint2-4k-live-continue.json",
+          "evidence_sha256": "f05e633b6030be8f8f208606095c5afefa83809b6b60c15cc1422308831a1d10"
+        },
+        "compact32_editor_two_checkpoints_3k": {
+          "evidence_reference": "reports/2026-12-17-inkling32-lantern-checkpoint2-live-continue.json",
+          "evidence_sha256": "c9f891b62e3f2322cd2e5c3a5e990a44577ce4b0140a1c5226a5f14beb700f7f"
+        },
+        "compact32_editor_no_checkpoints": {
+          "evidence_reference": "reports/2026-12-17-inkling32-lantern-unchanged-live-continue.json",
+          "evidence_sha256": "ed60a891c8aa6d8bf7d41f2287ea0a8ce7010d09b56594c7901e39b1dcfe0d4d"
+        },
         "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-16-inkling32-transfer-completed.json",

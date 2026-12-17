@@ -1,5 +1,29 @@
 # Task log — Local Coding Lab
 
+**17 December 22:58 IST. Keep the file question in view.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Check the article's Inkling comparison in the editor | Measured | [Three real Continue sessions](../reports/2026-12-17-inkling32-lantern-live-cache.md) reached the policy. The 4K session retained the question and all five files on the sixth request. No final answer in 1,200 s. |
+| Record settings, parameters and failures | Updated | [2,933 attempts, 2,369 configurations](experiment-matrix.md). All three are one model. The earlier 19-session comparison stays fixed. |
+| Continue through eligible controls | Prepared | [Replay plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position) records a cold, action-free test of the same last request at budget 128. Check the larger editor profile first when memory permits. |
+
+**17 December 22:37 IST. Isolate repeated prompt processing.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Test the article's runtime idea locally | Partial | [Tandem](../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md) preserved 96 more outputs. It hit its time limit and no server linked. |
+| Test file-heavy coding in the actual editor | Partial | [Inkling Compact32](../reports/2026-12-17-inkling32-lantern-live-cache.md) completed three matched follow-ups in 179.08 s compared with 914.44 s. The 3K client still lost its question. Both owned Jobs closed cleanly. |
+| Try the next applicable control | In progress | Changed only the client and native slot to 4K. The first serialized request still matched. [Active experiment plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position). |
+
+**17 December 21:32 IST. Compare live editor evidence across settings.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Compare real coding and instruction use | Updated | [Nineteen live Continue sessions](../reports/2026-12-17-lantern-live-comparison.md) across three compact model families. Five followed both links and the authority chain. No run satisfied every recorded condition. |
+| Keep model and configuration evidence separate | Updated | [Manifest](../benchmarks/plans/lantern-live-comparison-v1.json) binds published sources and two terminal grades. Seven focused tests pass. No new model requests in this review. |
+| Continue on the next eligible host window | In progress | After the current compiler Job closes, verify the preserved output log and compare the measured memory with the [three registered profiles](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position). Both compact workspaces are prepared. |
+
 **17 December 21:07 IST. Resume the Tandem compiler.** Checked the
 closing Qwen CPU receipt and all monitored Windows records. The
 previous compiler Jobs, source and Ninja graph matched the pinned

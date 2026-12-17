@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 21:34 IST | Compare the same live Continue file task and prepare the next eligible checkpoints | [Record](#compact-continue-results-across-three-policy-states) |
+
 | 2026-12-17 21:05 IST | Compare automatic and required file calls with competing tools | [Record](#december-tool-ordering-and-prior-answer-format) |
 
 | 2026-12-17 20:36 IST | Compare Qwen4 live editor memory and Sarvam tool budgets | [Record](#qwen4-editor-residency-and-sarvam-file-control) |
@@ -14394,4 +14396,167 @@ The latest small-model comparison showed why file handling matters. With two too
 Suggested next steps
 
 Keep Qwen4 as the reference. Verify that a changed instruction reaches the next saved edit. Compare Flash on that same task and measure how long each setup takes to finish a correct change.
+```
+
+## Compact Continue results across three policy states
+
+17 December 2026, 21:34 IST.
+
+### Original prompt
+
+“new blogs coming in, add to research, plan etc, then we continue our plan.”
+The continuing goal asks to use available memory safely, keep moving between
+eligible experiments and follow each checklist. The owner's priorities
+are reliable code, project instructions and long history.
+
+### Pre-flight context
+
+Reread the project guide, method, active plan, task and prompt logs,
+the shared guide and the recorded procedures for the owned editor and
+compiler. Read the original Lantern sources and terminal grade receipts.
+Keep a single native workload. No owner's applications were closed.
+
+### A. Business Summary
+
+The [live Continue comparison](../reports/2026-12-17-lantern-live-comparison.md)
+covers 19 existing runs. LFM3 QAD followed both links and the policy route
+in five runs. It still needed human supervision. Keep Qwen4 as the
+reference on its separate saved-edit task.
+
+### B. Technical Summary
+
+The [manifest](../benchmarks/plans/lantern-live-comparison-v1.json)
+pins the public evidence. The [reader](../scripts/compare_lantern_live.py)
+separates verified reads, retained user requests, actual saved behavior,
+and the independent terminal reply. The table rebuilt exactly and
+seven focused tests passed. All 53 response-report and 242 checklist
+references verified.
+
+### C. User Pointer Status Table
+
+| Request | Status | Evidence |
+|---|---|---|
+| Incorporate new research | Updated | [All eleven items](../research/reviews/2026-12-17-december-article-recheck.md) include the local context and routing observations. |
+| Compare real edits and file references | Partial | The [19-run table](../reports/2026-12-17-lantern-live-comparison.md) uses existing results without adding duplicate attempts. |
+| Continue the plan on this host | In progress | Prepared isolated Bolt and Inkling workspaces and registered the priority Qwen4 profile. The [active plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position) includes the checks before and after opening the workbench. |
+
+### D. Additional Findings
+
+Qwen3 0.6B returned visible text in three worktrees without reading a
+linked file. Qwen3.5 0.8B Q6 missed the Copilot file at both context
+sizes. A 4K LFM3 QAD run left a passing file after operator intervention.
+An 8K run completed its reply and saved an incorrect cap.
+
+### E. Pending and Deferred Items
+
+| Item | Status | Next check |
+|---|---|---|
+| Tandem v0.7.2 | Building | At 21:33 the verified Ninja log had 83 new outputs plus the previous 33. Check closure and retained output before another native run. |
+| Editor tests | Prepared | Recheck the current memory against each registered threshold. Require actual wire evidence for a score. |
+| Expanded campaign | Open | 58 models have at least one native response. Each still has unfinished checks. |
+
+### F. Recommendations
+
+Compare finished edits against the same sources and isolated checks.
+Increase context when the original request actually leaves the conversation.
+When the same instruction goes unread at both sizes, test the client's
+read policy and validate returned bytes before allowing an edit.
+
+### G. Manager Copy Block
+
+```text
+What's done
+
+We compared 19 existing VS Code sessions on three versions of the same project. Five sessions followed both linked instruction files and found the authoritative policy. Four reached a final answer while retaining the original question. None met all the requirements together.
+
+The most useful comparison involved a small LFM3 model. A human prevented a second edit from breaking a correct file in one session. Another session kept the question in view for twelve turns and cited the right rule, yet saved code with a faulty limit. These are different failure modes and now appear separately in our results.
+
+Suggested next steps
+
+Keep Qwen4 as the reference for project work. Test Bolt and Inkling from the same starting document and check which files actually reach the model. Require a successful test of the saved code before recommending an editor setup.
+```
+
+## Inkling in Continue with and without reusable state
+
+17 December 2026, 22:59 IST.
+
+### Original prompt
+
+“new blogs coming in, add to research, plan etc, then we continue our plan.”
+The owner requested continued testing with real project instructions,
+accurate coding, model-level evidence and ranked recommendations.
+
+### Pre-flight context
+
+Read the project guide, the December 17 plan, the methodology and
+existing prompt and task logs. Rechecked the shared Windows adapter,
+experiment guidance, logging requirements, editor procedure and
+Lantern sources. Kept the single CPU workload separate from the
+Tandem build. Scoped all actions to an isolated VS Code window.
+No user process was closed or machine setting changed.
+
+### A. Business Summary
+
+Inkling can use the instruction route and still fail to answer. The
+[three session comparison](../reports/2026-12-17-inkling32-lantern-live-cache.md) explains two separate
+causes of delay. Qwen4 remains the saved-edit reference.
+
+### B. Technical Summary
+
+Compared zero and two native context checkpoints at 3K. At 4K kept
+both checkpoints and raised both client and server context. Verified
+the orders, source bytes, actual question, native memory, original
+time limit, closed Job and debugger on each run. The [experiment
+ledger](experiment-matrix.md) preserves prior attempt seals. The
+source branch is `experiment/flint-precision-20261024` in
+`paras-lehana/local-coding-lab`.
+
+The first run caught the new manifest before the navigation link
+was in place. With the index updated, all 688 tests passed. Six
+PowerShell files parsed. The public audit covered 14,274 files
+with zero findings. The staged check verified 25 exact data blobs
+and 675 local links. All 53 native and 245 checklist report pins
+verified.
+
+### C. User Pointer Status Table
+
+| Request | Status | Evidence |
+|---|---|---|
+| Review the new articles against measurements | Updated | [Eleven articles](../research/reviews/2026-12-17-december-article-recheck.md) with the new context result. |
+| Test instruction-heavy coding in VS Code | Partial | All three Inkling sessions reached the primary rule. No terminal reply within the limit. |
+| Keep every configuration and continue autonomously | In progress | [Plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position) and [M26 card](model-research/2026-12-02/inkling.md). |
+
+### D. Additional Findings
+
+The 4K client retained the question and restored 1,595 of 1,781
+tokens. Its final request reactivated a 32-token reasoning allowance
+26 times. The [Tandem build](../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
+kept another 96 outputs. There is still no linked server to time.
+
+### E. Pending and Deferred Items
+
+| Item | Status | Next check |
+|---|---|---|
+| Inkling | Prepared | Replay the exact last request at 128. Keep the cold diagnostic separate from a live editor measurement. |
+| Qwen4 and Bolt | Memory-dependent | Check eligible profiles first. A declined start earns no model score. |
+| Campaign | Open | All 58 tracked checkpoints have open items, including 39 marked untried for direct editor work. |
+
+### F. Recommendations
+
+Measure what the client sent and which tokens the runtime reused.
+Only recommend an agent after it cites the current policy, safely
+declines an unnecessary edit and correctly handles a changed one.
+
+### G. Manager Copy Block
+
+```text
+What's done
+
+We tested Inkling in three real VS Code sessions with the same project. The assistant had to follow two instruction files, check a retry rule and decide whether the saved code needed a change. Reusing earlier processing reduced the time for three matching follow-ups from about 15 minutes to three. Giving the assistant more context also kept the original question alongside the source file.
+
+None of those sessions delivered a final answer within 20 minutes. The last session repeatedly started reasoning again, even after it had received the exact question and all five files. We are keeping Qwen4 as the current reference for this type of coding.
+
+Suggested next steps
+
+Test the same last question with a larger reasoning allowance, then verify any improvement in a fresh editor session. Compare it with Bolt and repeat Qwen4 on a changed rule. Require the assistant to cite the current rule and leave correct code alone.
 ```

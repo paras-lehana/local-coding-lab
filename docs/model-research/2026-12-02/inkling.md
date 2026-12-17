@@ -1,5 +1,29 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December · 4K retains the question.** The same five requests
+completed in 483.84 s. The sixth carried all five file returns
+and the original question. The server restored 1,595 of 1,781 input
+tokens. Its 32-token reasoning limit restarted 26 times. No final
+answer by the 20-minute cutoff. Keep the passing supplied-code result
+separate from all three unfinished editor workflows.
+[Matched 3K and 4K results](../../../reports/2026-12-17-inkling32-lantern-live-cache.md#keeping-the-question-through-the-last-file-read)
+
+**17 December · two context checkpoints.** At the same 3K slot,
+the three matched follow-up calls took 179.08 s instead of 914.44 s.
+The fifth reply requested the Python file. All five files reached
+request six. Continue dropped the original user message and the
+runtime invalidated both checkpoints. No final answer by 1,200 s.
+[Matched controls and verified input bytes](../../../reports/2026-12-17-inkling32-lantern-live-cache.md#two-checkpoints-reduced-work-on-the-same-file-calls)
+
+**17 December · live Continue baseline.** The Compact32 minimal/32
+profile found both linked instructions and requested the correct
+policy. Its fifth turn received the policy and was still processing
+at the 1,200 s deadline. It never read the implementation or returned
+a final answer. Prompt processing accounted for 90.7% of the first
+four turns. Reuse was zero despite an unchanged prior message prefix
+and a client request for caching.
+[Live editor and checkpoint comparison](../../../reports/2026-12-17-inkling32-lantern-live-cache.md)
+
 **17 December · protected Hindi filename.** 4 exact, 0 other completed, 0 ungraded. Compact32 and the larger IQ2 pack both copied the filename. Minimal effort took 63.80 and 112.56 s respectively.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

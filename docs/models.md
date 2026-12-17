@@ -1,5 +1,19 @@
 # Models: results, configurations and individual records
 
+**17 December. Inkling-2-Mini Compact32.** The three new Continue
+workflows each followed linked instructions but produced no final
+answer in 20 minutes. Two checkpoints cut three matched follow-ups
+from 914.44 s to 179.08 s. A 4K slot kept the question where 3K lost
+it. Its last request still restarted the reasoning budget 26 times.
+[Per-turn timings, RAM and decision](../reports/2026-12-17-inkling32-lantern-live-cache.md)
+
+**17 December. The same project in Continue.**
+Five of 19 runs found both linked instructions in order and followed
+the policy route. LFM3 QAD produced the best assisted save. Qwen3
+0.6B replied quickly without a verified tool return. Qwen3.5 0.8B Q6
+missed the Copilot file at both context sizes.
+[Live worktree comparison](../reports/2026-12-17-lantern-live-comparison.md)
+
 The [58-model evidence index](model-coverage.md) links the verified native
 response and recorded coding, file-grounding and editor evidence for each
 tracked checkpoint. Follow a model's card for configurations and open tests.

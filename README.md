@@ -1,5 +1,18 @@
 # Local Coding Lab
 
+**17 December. Why a local agent spent 19 minutes on four file calls.**
+Inkling's 3K Continue run reprocessed the prompt every turn.
+Two context checkpoints reduced the same four calls from 1,179 to
+440 seconds. At 4K the question survived the sixth request, but
+the model restarted its reasoning 26 times and missed the cutoff.
+See [per-turn cache reuse, timings and remaining failures](reports/2026-12-17-inkling32-lantern-live-cache.md).
+
+**17 December. Can a coding assistant follow both instruction files?**
+Across 19 live Continue runs, five followed the complete route through
+the project rules. A 4K session left correct code after a human blocked
+a regression. An 8K session cited the right rule but saved a faulty cap.
+[Read the comparison and reproduce the table](reports/2026-12-17-lantern-live-comparison.md)
+
 **17 December. When an instruction changes, does the assistant reread it?**
 On Qwen3.5 0.8B, two file tools and automatic choice gave 10/24 correct
 answers. Requiring a call raised that to 21/24. The earlier single

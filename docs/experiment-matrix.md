@@ -1,5 +1,32 @@
 # Experiment coverage index
 
+**17 December. Inkling 4K in Continue.** All 2,932 earlier seals
+matched. The sixth request retained the original question and the
+exact source. The run adds one workflow, bringing the ledger to
+**2,933 attempts across 2,369 configurations**.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-lantern-checkpoint2-4k-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-lantern-checkpoint2-4k-live-continue-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-17-inkling32-lantern-checkpoint2-4k-live-continue-adoption.json) ·
+[Matched contexts](../reports/2026-12-17-inkling32-lantern-live-cache.md#keeping-the-question-through-the-last-file-read)
+
+**17 December. Two Inkling checkpoints in Continue.** The ledger contains
+**2,932 attempts across 2,368 configurations**. All 2,931 earlier seals
+matched. Six wire requests belong to one workflow. Only the first five
+retained the original user turn.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-lantern-checkpoint2-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-lantern-checkpoint2-live-continue-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-17-inkling32-lantern-checkpoint2-live-continue-adoption.json) ·
+[Matched timing](../reports/2026-12-17-inkling32-lantern-live-cache.md)
+
+**17 December. Inkling Compact32 in Continue.** The ledger now contains
+**2,931 attempts across 2,367 configurations**. All 2,930 earlier
+attempt seals matched. Five requests make up one editor workflow.
+The policy arrived in the unfinished last request.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-lantern-unchanged-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-lantern-unchanged-live-continue-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-17-inkling32-lantern-unchanged-live-continue-adoption.json) ·
+[Live workflow](../reports/2026-12-17-inkling32-lantern-live-cache.md)
+
 **17 December. Compare competing file tools and the previous answer.**
 The latest snapshot covers **2,930 attempts and 2,366 configurations**.
 All 2,870 earlier attempt hashes match. The 60 new workflows contain

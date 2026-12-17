@@ -1,5 +1,11 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**17 December · live instruction checks.** The Q8 model finished all
+three Lantern replies in about 19–22 seconds. No read tool returned
+a file. Leaving the code untouched without checking the policy does
+not verify the repository state.
+[Compare final answers and actual file reads](../../../reports/2026-12-17-lantern-live-comparison.md)
+
 **17 December · protected Hindi filename.** 0 exact, 1 other completed, 0 ungraded. The Q4 run stopped after 2.05 s without the correct path. Keep it separate from the Q8 translation suite.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

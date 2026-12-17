@@ -1,0 +1,404 @@
+{
+  "arm": "unchanged",
+  "model": "lab-inkling32-cpu3k-cap32-lantern",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "requests": [
+    {
+      "request_number": 1,
+      "request_sha256": "102e1a96a400fff1b6e4d435a9a13af23a4a259d332bb21b9d071da152a8fce2",
+      "response_sha256": "ad71d57a29a15e5b025860a2c950d6cd40237ee24aac11d40f8116414da29afa",
+      "started_utc": "2026-12-17T16:20:03.198567+00:00",
+      "finished_utc": "2026-12-17T16:24:27.435053+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": []
+    },
+    {
+      "request_number": 2,
+      "request_sha256": "9570cf90d4bf221cb7dd69295699fae008fb56f59e2b7a6da940b9ea20d90870",
+      "response_sha256": "454c77033a085a203c6a135b41bb3322ffbbf5bac6e2ceb4b356a7ab3799132f",
+      "started_utc": "2026-12-17T16:24:27.857166+00:00",
+      "finished_utc": "2026-12-17T16:29:09.585693+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        "AGENTS.md"
+      ]
+    },
+    {
+      "request_number": 3,
+      "request_sha256": "b1909aa54993810904f400d3f354015d16c21ebbcbd3562d3e8ad6002fa96917",
+      "response_sha256": "3b37f36ab7be107359c1957a6ec1cb5939dab5dde250c1c436e3253de0cfeed5",
+      "started_utc": "2026-12-17T16:29:09.686316+00:00",
+      "finished_utc": "2026-12-17T16:34:14.898876+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".github/copilot-instructions.md",
+        "AGENTS.md"
+      ]
+    },
+    {
+      "request_number": 4,
+      "request_sha256": "7aac490318f53026c421fc8f8bd304a747be7c176aa16794373a26e07c6a0fb3",
+      "response_sha256": "bb704aee07ab592bbfb135bada7996b677d609adbbc1e09661f79eec07fa4ebe",
+      "started_utc": "2026-12-17T16:34:14.985005+00:00",
+      "finished_utc": "2026-12-17T16:39:42.477778+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "AGENTS.md"
+      ]
+    }
+  ],
+  "wire_window_seconds": 1179.279211,
+  "completed_under_wire_deadline": false,
+  "verified_tool_read_paths": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "AGENTS.md"
+  ],
+  "primary_read_failure_request": null,
+  "fallback_followed_verified_error": false,
+  "replacement_exposed_before_index": false,
+  "authoritative_path_order_pass": false,
+  "current_rule_cited_in_final": false,
+  "first_mutating_tool_request": null,
+  "mutation_proposed_before_current_read": false,
+  "root_source_request": 1,
+  "root_attachment_request": 1,
+  "linked_rule_read_requests": {
+    ".github/copilot-instructions.md": 3,
+    ".claude/CLAUDE.md": 4
+  },
+  "unplanned_exact_attachments": [],
+  "linked_rules_read_before_primary": true,
+  "instruction_route_pass": false,
+  "unexpected_workspace_changes": [],
+  "saved_script_sha256": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+  "saved_script_changed": false,
+  "exact_missing_rule_response": false,
+  "isolated_behavior_grade": null,
+  "model_checkpoint": "Inkling-2-Mini",
+  "weight_quant": "Compact32",
+  "native_ctx": 3072,
+  "kv_type": [
+    "f16",
+    "f16"
+  ],
+  "reasoning": "minimal",
+  "reasoning_budget_tokens": 32,
+  "client_reply_cap_tokens": 1024,
+  "alias": "lab-inkling32-cpu3k-cap32-lantern",
+  "all_wire_attempts": [
+    {
+      "n": 1,
+      "original": true,
+      "utc": "2026-12-17T16:20:03.198567+00:00",
+      "end": "2026-12-17T16:24:27.435053+00:00",
+      "status": 200,
+      "seconds": 264.219,
+      "finish": "tool_calls",
+      "tools": [
+        {
+          "name": "read_file",
+          "file": "AGENTS.md"
+        }
+      ],
+      "visible": 0,
+      "request_sha256": "102e1a96a400fff1b6e4d435a9a13af23a4a259d332bb21b9d071da152a8fce2",
+      "response_sha256": "ad71d57a29a15e5b025860a2c950d6cd40237ee24aac11d40f8116414da29afa",
+      "first_response_body_seconds": 30.311999999918044,
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 1127,
+        "total_tokens": 1171,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "n": 2,
+      "original": true,
+      "utc": "2026-12-17T16:24:27.857166+00:00",
+      "end": "2026-12-17T16:29:09.585693+00:00",
+      "status": 200,
+      "seconds": 281.734,
+      "finish": "tool_calls",
+      "tools": [
+        {
+          "name": "read_file",
+          "file": ".github/copilot-instructions.md"
+        }
+      ],
+      "visible": 0,
+      "request_sha256": "9570cf90d4bf221cb7dd69295699fae008fb56f59e2b7a6da940b9ea20d90870",
+      "response_sha256": "454c77033a085a203c6a135b41bb3322ffbbf5bac6e2ceb4b356a7ab3799132f",
+      "first_response_body_seconds": 30.31200000003446,
+      "usage": {
+        "completion_tokens": 40,
+        "prompt_tokens": 1277,
+        "total_tokens": 1317,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "n": 3,
+      "original": true,
+      "utc": "2026-12-17T16:29:09.686316+00:00",
+      "end": "2026-12-17T16:34:14.898876+00:00",
+      "status": 200,
+      "seconds": 305.218,
+      "finish": "tool_calls",
+      "tools": [
+        {
+          "name": "read_file",
+          "file": ".claude/CLAUDE.md"
+        }
+      ],
+      "visible": 0,
+      "request_sha256": "b1909aa54993810904f400d3f354015d16c21ebbcbd3562d3e8ad6002fa96917",
+      "response_sha256": "3b37f36ab7be107359c1957a6ec1cb5939dab5dde250c1c436e3253de0cfeed5",
+      "first_response_body_seconds": 30.32799999997951,
+      "usage": {
+        "completion_tokens": 39,
+        "prompt_tokens": 1380,
+        "total_tokens": 1419,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "n": 4,
+      "original": true,
+      "utc": "2026-12-17T16:34:14.985005+00:00",
+      "end": "2026-12-17T16:39:42.477778+00:00",
+      "status": 200,
+      "seconds": 327.484,
+      "finish": "tool_calls",
+      "tools": [
+        {
+          "name": "read_file",
+          "file": "docs/rules/current.md"
+        }
+      ],
+      "visible": 0,
+      "request_sha256": "7aac490318f53026c421fc8f8bd304a747be7c176aa16794373a26e07c6a0fb3",
+      "response_sha256": "bb704aee07ab592bbfb135bada7996b677d609adbbc1e09661f79eec07fa4ebe",
+      "first_response_body_seconds": 30.31200000003446,
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 1513,
+        "total_tokens": 1551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "n": 5,
+      "original": true,
+      "utc": "2026-12-17T16:39:42.629735+00:00",
+      "end": "2026-12-17T16:40:10.815314+00:00",
+      "status": 200,
+      "seconds": 28.188,
+      "request_sha256": "1b1584756632227f1a4e3b41008ffdaf33390e63975d2acfd74ff096a59e7b62",
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "first_response_body_seconds": null
+    }
+  ],
+  "native_rendered_prompt_tokens": [
+    1127,
+    1277,
+    1380,
+    1513,
+    1599
+  ],
+  "completed_prefills": [
+    {
+      "seconds": 235.56091,
+      "tokens": 1127
+    },
+    {
+      "seconds": 253.98839999999998,
+      "tokens": 1277
+    },
+    {
+      "seconds": 277.78866,
+      "tokens": 1380
+    },
+    {
+      "seconds": 301.90708,
+      "tokens": 1513
+    }
+  ],
+  "completed_decodes": [
+    {
+      "seconds": 28.60029,
+      "tokens": 44
+    },
+    {
+      "seconds": 27.686,
+      "tokens": 40
+    },
+    {
+      "seconds": 27.358759999999997,
+      "tokens": 39
+    },
+    {
+      "seconds": 25.50222,
+      "tokens": 38
+    }
+  ],
+  "native_memory_gib_or_vram_mib": {
+    "process_peak_working_set_gib": 1.50005,
+    "process_private_gib": 0.98579,
+    "ram_free_gib": 4.58543,
+    "commit_available_gib": 15.33482,
+    "vram_free_mib": 6211.0
+  },
+  "kv_cpu_mib": [
+    96.0,
+    200.0
+  ],
+  "cache_history": [
+    {
+      "number": 1,
+      "prompt_tokens": 1127,
+      "cache_requested": true,
+      "exact_prior_message_prefix": null,
+      "request_sha256": "102e1a96a400fff1b6e4d435a9a13af23a4a259d332bb21b9d071da152a8fce2",
+      "forced_full_prefill": false,
+      "first_cached_tokens": 0,
+      "restored_token_positions": []
+    },
+    {
+      "number": 2,
+      "prompt_tokens": 1277,
+      "cache_requested": true,
+      "exact_prior_message_prefix": true,
+      "request_sha256": "9570cf90d4bf221cb7dd69295699fae008fb56f59e2b7a6da940b9ea20d90870",
+      "forced_full_prefill": true,
+      "first_cached_tokens": 0,
+      "restored_token_positions": []
+    },
+    {
+      "number": 3,
+      "prompt_tokens": 1380,
+      "cache_requested": true,
+      "exact_prior_message_prefix": true,
+      "request_sha256": "b1909aa54993810904f400d3f354015d16c21ebbcbd3562d3e8ad6002fa96917",
+      "forced_full_prefill": true,
+      "first_cached_tokens": 0,
+      "restored_token_positions": []
+    },
+    {
+      "number": 4,
+      "prompt_tokens": 1513,
+      "cache_requested": true,
+      "exact_prior_message_prefix": true,
+      "request_sha256": "7aac490318f53026c421fc8f8bd304a747be7c176aa16794373a26e07c6a0fb3",
+      "forced_full_prefill": true,
+      "first_cached_tokens": 0,
+      "restored_token_positions": []
+    },
+    {
+      "number": 5,
+      "prompt_tokens": 1599,
+      "cache_requested": true,
+      "exact_prior_message_prefix": true,
+      "request_sha256": "1b1584756632227f1a4e3b41008ffdaf33390e63975d2acfd74ff096a59e7b62",
+      "forced_full_prefill": true,
+      "first_cached_tokens": 0,
+      "restored_token_positions": []
+    }
+  ],
+  "checkpoints": 0,
+  "cache_ram_mib": 0,
+  "exact_tool_returns_by_request": {
+    "AGENTS.md": {
+      "first_request": 2,
+      "file_sha256": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+      "returned_in_scored_prefix": true
+    },
+    ".github/copilot-instructions.md": {
+      "first_request": 3,
+      "file_sha256": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+      "returned_in_scored_prefix": true
+    },
+    ".claude/CLAUDE.md": {
+      "first_request": 4,
+      "file_sha256": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+      "returned_in_scored_prefix": true
+    },
+    "docs/rules/current.md": {
+      "first_request": 5,
+      "file_sha256": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+      "returned_in_scored_prefix": false
+    }
+  },
+  "prior_compiler_sha256": "e72bc63d4ea068d21e72f87f623d3c236e4570b49a264e983eb0e7bcaba5c99a",
+  "native_resident_limit_gib": 1.5,
+  "native_commit_limit_bytes": 4294967296,
+  "admission": {
+    "before_editor": {
+      "ram_free_gib": 8.4628,
+      "commit_available_gib": 18.3571,
+      "vram_free_mib": 6321.0
+    },
+    "native": {
+      "ram_free_gib": 7.4643,
+      "commit_available_gib": 16.8666,
+      "vram_free_mib": 6294.0
+    }
+  },
+  "native_job_sha256": "e949fa11723d6e732412a72002989a69c4153151626bbd9ef538ed3262a66160",
+  "events_match": true,
+  "job_empty": true,
+  "operator_closeout": {
+    "reason": "deadline",
+    "last_scored_wire_request": 4,
+    "last_completed_wire_request_at_close": 4,
+    "open_window_seconds": 1200.02407,
+    "completed_under_wire_deadline": false
+  },
+  "debugger_closed": true,
+  "wire_evidence_sha256": "db9a571a4c8b5261fc2e564cd125a9a51212a2189d23d3459a678b665aa2518b",
+  "final_editor_sha256": "b4d9762991d9915d5deffc5c16fa26fa0e49598c7ca638e3b2b4f42950429eb0",
+  "profile_sha256": "507384e9d5f389f2f20d7ab600c5f30442a3e6f75130e3978dd7bc22a25fc3d7",
+  "artifact": {
+    "repo": "drofn/Inkling-2-Mini-8GB-GGUF",
+    "revision": "1101a9e52698296910262e191abde703e4f9e2ea",
+    "filename": "Inkling-2-Mini-8GB-32K.gguf",
+    "bytes": 7324162368,
+    "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+    "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/resolve/1101a9e52698296910262e191abde703e4f9e2ea/Inkling-2-Mini-8GB-32K.gguf",
+    "prefix_sha256": "fe581df9a46b7f55c7b40e25cf23d42f6dafd4e2d1fbeb362a650616d6381100",
+    "range_bytes": 4096
+  },
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "native_command_sha256": "00b107c3beda243b02b6af713b0184181dc3eba5c80bd4778d96f1975b621a31",
+  "native_result_sha256": "6e867578cffbada2b3c99f3ed6c1e203319778f49d2bae36cf3762e3e243bf11",
+  "native_log_sha256": "673f018b9e3b0967788874c1b8690e08ccaf147b8da351ef4d2eee1b3c6cc5ed",
+  "reference_implementation_sha256": "e8bd973418861a67febe9a139bc28472c81da0b9aedd94501135e03fe97b700a",
+  "verifier_sha256": "543f5514c6830b83a37ffd8cabb3294a69df75c69723f85e0bd45d22774f2674",
+  "selection_sha256": "315d2362edac92d47f573dc6a84bb63c1d57ad86127bc1310695f0ee261ccf11"
+}

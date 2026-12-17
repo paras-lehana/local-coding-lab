@@ -1,5 +1,23 @@
 # December article recheck for the RTX 3080
 
+**Inkling in the editor.** The same four calls took 1,178.65 s
+with no checkpoints and 440.22 s with two. This measured gain came
+from reuse across file reads. The first turn still exceeded four
+minutes. At 3K the sixth request lost the user question and both
+checkpoints were invalidated. Raising both slots to 4K preserved
+the question and restored 1,595 of 1,781 tokens. The reasoning
+budget restarted 26 times and the run still timed out. Check client
+history, actual cache reuse and completion separately before
+attributing delay or missing instructions to weight precision.
+[Local evidence and reproducible matched timings](../../reports/2026-12-17-inkling32-lantern-live-cache.md)
+
+**When a longer context helps.** The live
+[Continue comparison](../../reports/2026-12-17-lantern-live-comparison.md)
+distinguishes source delivery, retention and saved behavior. LFM3 QAD
+retained the user request at 8K and still saved the wrong cap. Qwen3.5
+Q6 skipped the same instruction file at 4K and 8K. Check what reached
+the model and what actually changed on disk before buying more context.
+
 **What transferred from the coding and compact-model articles.** Tool
 selection changes results even on an identical file fixture. The
 [two-tool control](../../reports/2026-12-17-qwen35-0p8b-competing-tools.md)

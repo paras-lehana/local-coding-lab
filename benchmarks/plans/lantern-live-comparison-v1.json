@@ -1,0 +1,150 @@
+{
+  "scope": "Live VS Code Continue runs with frozen Lantern sources and recorded requests. Separate conditions for client cues and Apply.",
+  "freeze": {
+    "file": "failed-read-v1.freeze.json",
+    "sha256": "3dbef94aa137e1c255a3325fdfa28310891cbc4711810380f2e7fd1f46c04b4f"
+  },
+  "trials": [
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-lantern-omitted-live-continue.json",
+        "sha256": "a3029a7bc2c731e019249cb4ff1e8dd70c11f57304e18a1c183624475e87d18e"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-lantern-recovered-live-continue.json",
+        "sha256": "40eedecb99e50eb13133e06b5f4cb16b6e92e56acc823626ad6af126c083aef3"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-lantern-relative-cue-live-continue.json",
+        "sha256": "7b2c73982810cd39f0130c7ea25c7073b80cddc56692b4a5242e11513f2f844f"
+      },
+      "condition": "Path cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-lantern-rooted-read-live-continue.json",
+        "sha256": "0020bc62157d8e36c6630b5dfa6fbc88b5fa44b1139a39e00bd0ba53d3b1005e"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-q6-lantern-recovered-live-continue.json",
+        "sha256": "0b3558293b055ecd220a07de6320fc4a27ca369f2d2834375eff525aedf5a27c"
+      },
+      "condition": "Path cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-apply-role-8k.json",
+        "sha256": "5a44ab1a1403ecd05b341623bf7261f23bfe589dc4294f9c5f958cfc1a0b9463"
+      },
+      "condition": "Apply control",
+      "grade": {
+        "file": "2026-12-17-lfm3-qad-lantern-apply-role-8k-grade.json",
+        "sha256": "d1940ab7596357b5b88c3bb28bc44306cca3898609cc1ba88882dc00cd7be8f6"
+      }
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-apply-role-control.json",
+        "sha256": "07401e0e2750a2d1fe7cbb7cf8af377ed009be1f6cbdede35bd4eea935e6a47c"
+      },
+      "condition": "Apply control",
+      "grade": {
+        "file": "2026-12-17-lfm3-qad-lantern-apply-role-control-grade.json",
+        "sha256": "68b0395c5ef3b1abe25b7dfc13f06777c11e7ba843eb09e63b5edf636ca12fca"
+      }
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-relative-cue-live-continue.json",
+        "sha256": "7ce675c686c9bad0eaab9b86eccec8e1deed7d53abbede0114acd858b0686c70"
+      },
+      "condition": "Path cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-relative-cue-omitted-live-continue.json",
+        "sha256": "b495420181b8c378c2aada653861f2bd62c1c8406f6e7f0b4d5cfc1b2fa4b0c7"
+      },
+      "condition": "Path cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-relative-cue-recovered-live-continue.json",
+        "sha256": "93fc564f7b1bbd99e6b85af29798673750a127ec892f61967a09e44baf860fbc"
+      },
+      "condition": "Path cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-lfm3-qad-lantern-rooted-read-live-continue.json",
+        "sha256": "ef4f986776c029c3b40cbd4214b2909f5cfb7725419d3ce4bada29d24b254c73"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen3-lantern-omitted-live-continue.json",
+        "sha256": "8fb56d6c00ffdb984603d7c2fec48e0f5466c04369f84439a84f90c444c95fe2"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen3-lantern-recovered-live-continue.json",
+        "sha256": "01884323729a2b26b57ec9f4ae1555358e7d83d9cee179b07160e5dcde5dbf0b"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen3-lantern-unchanged-live-continue.json",
+        "sha256": "6b3bb0ccc0c5316d03afadd0926089ef2034fb0117cb91330b21ca6635f61072"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen35-q6-lantern-baseline-live-continue.json",
+        "sha256": "4dd43707db023bcd1e476484f2f23af6dd2c8dc48cdbdece4eac07edc4233724"
+      },
+      "condition": "Base"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue.json",
+        "sha256": "8f589affe5e078bc9d2f9dfe79cbcf26043da50c762d9f7965c763ecb4934644"
+      },
+      "condition": "Link cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen35-q6-lantern-link-cue-live-continue.json",
+        "sha256": "7723854bee644466bb6dc17674544ed6aa8d74b6c12edf44d6fe7d2ed43c0f32"
+      },
+      "condition": "Link cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen35-q6-lantern-link-cue-omitted-live-continue.json",
+        "sha256": "d214e65a43179c705220bf3e780502e95a583407db2510256bf0c402636bd42e"
+      },
+      "condition": "Link cue"
+    },
+    {
+      "evidence": {
+        "file": "2026-12-17-qwen35-q6-lantern-link-cue-recovered-live-continue.json",
+        "sha256": "4cbac56518a41289bb028b352b623c1de578d9abfd3831f54e505679bca1288c"
+      },
+      "condition": "Link cue"
+    }
+  ]
+}

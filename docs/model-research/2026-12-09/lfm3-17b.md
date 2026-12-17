@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**17 December · live file discovery.** QAD accounts for all five
+verified instruction routes in the compact comparison. Its 4K Apply
+control left a 5/5 patch after a repeat edit was refused. At 8K it
+retained the question and cited the rule, but the saved file failed
+the cap check. Include final behavior and operator actions in any
+recommendation. [Compare all 19 runs](../../../reports/2026-12-17-lantern-live-comparison.md)
+
 **17 December · protected Hindi filename.** 0 exact, 0 other completed, 1 ungraded. The Q4 reply reached the 512-token limit. The later typed and grouped fixtures use different requests.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 
