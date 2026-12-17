@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add official Sarvam 30B Q4 literal controls.** The matrix
+has **2,802 attempts across 2,238 configurations**, preserving all 2,797
+earlier seals. Two English cases passed exactly. Three Hindi cases
+translated a protected path, including the longer output allowance.
+[Current tables](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-literals-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-literals-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-sarvam30-official-q4-literals-adoption.json)
+
 **17 December. Complete the matched PQ2_0 coding replay at batch 64.**
 The matrix has **2,797 attempts across 2,233 configurations**, keeping all
 2,796 earlier seals. The unchanged prompt produced raw Python in 1,149.83

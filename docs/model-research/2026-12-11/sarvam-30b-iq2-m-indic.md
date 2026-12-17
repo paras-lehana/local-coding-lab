@@ -9,6 +9,15 @@ editor workflow remain open at their recorded pins.
 
 ### Official Q4_K_M next precision check
 
+**17 December · first official Q4 comparisons complete.** All six full
+hashes matched. Q4 answered both exact English cases within 48 seconds and
+translated the protected Hindi path under all three controls. The longer
+allowance took 424.61 seconds for the same wrong path. CPU F16 KV held at
+38 MiB in the 2K slot. The compact 2 GiB resident profile admitted the
+run with desktop applications open. Frozen code, changed-source reads,
+larger occupied contexts and a real editor save remain open.
+[Official Q4 and community IQ2 comparison](../../../reports/2026-12-17-sarvam30-official-q4-literals.md)
+
 **17 December · official shards qualified for transfer.** All six files
 returned their exact advertised size and a 4,096-byte GGUF prefix at the
 pinned revision. The one inactive Bolt 74B text weight matched its full

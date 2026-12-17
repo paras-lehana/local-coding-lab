@@ -4,14 +4,15 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,797 attempts across 2,233 configurations**.
+The canonical matrix contains **2,802 attempts across 2,238 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
 gate. Bonsai's three packings now produced the same four-source Python
-and each passed 6/6 under its completed profile. The official six-shard
-Sarvam 30B Q4 transfer follows an exact Bolt 74B rotation. The earlier
-Sarvam-M and Sarvam 30B Indic IQ2 files also have pinned restore records.
+and each passed 6/6 under its completed profile. Official Sarvam 30B Q4
+has completed its five literal controls after exact Bolt 74B rotation.
+It passed both English prompts and failed all three protected Hindi paths.
+The earlier Sarvam-M and Sarvam 30B Indic IQ2 files have pinned restores.
 [Matrix](../../experiment-matrix.md) · [Current Bonsai packing work](2026-12-17-bonsai-packing-rotation.md)
 
 The Compact32 cap32 retry finished in 311.70 seconds with 6/6 behavior
@@ -277,6 +278,15 @@ was retired after restore and full local hash checks. E: went from about
 17.82 to 38.33 GiB and now accommodates the official Q4 transfer.
 [Matched Bonsai coding result](../../../reports/2026-12-17-bonsai-pq2-batch64-four-source.md) ·
 [Sarvam precision plan](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md#official-q4_k_m-next-precision-check)
+
+**16:02 IST.** Official Sarvam Q4 completed all five literal requests,
+with two exact English replies and three identical Hindi-path failures.
+The uncapped reasoning arm used 395 tokens and took 424.61 s. It returned
+the same translated path as the 32-token controls. The next fresh
+Qwen4 admission attempt uses the unchanged 12 GiB commit gate and
+dedicated Continue fixture. The three Sarvam coding and Hindi follow-ups
+are registered with the previous readiness and validation controls.
+[Sarvam results by arm](../../../reports/2026-12-17-sarvam30-official-q4-literals.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

@@ -13618,3 +13618,50 @@ its open long-context, editor and vision cases.
 ```text
 Bonsai PQ2 passed all six Python checks when the batch rose from 16 to 64. It still took just over 19 minutes for this four-file prompt. We freed one verified, restorable Bolt weight to make room for the official Sarvam 30B Q4 pack and will use it to revisit the exact Hindi paths the smaller quant translated.
 ```
+
+## 17 December 16:02 IST · Official Sarvam Q4 native literal comparison
+
+### A. Request
+
+Move to the official Sarvam 30B Q4 release and keep the local model
+and precision comparisons tied to exact prompts and real code behavior.
+
+### B. Method
+
+Verified all six publisher SHA-256 hashes and completed the same five
+English and Hindi requests as the archived community IQ2 run. Kept the
+2K F16 CPU slot and matched render and payload aside from the alias.
+Used the compact 2 GiB resident profile supported by fresh samples.
+
+### C. Results
+
+Both English controls were exact. All three Hindi arms translated the
+protected path. The capped arms took 44.19 to 53.80 seconds. The Hindi
+512-output control took 424.61 seconds and returned the same wrong path.
+The Windows event history stayed unchanged through native closure.
+
+### D. Additional findings
+
+Both packs allocated 38 MiB CPU F16 KV at 2K. The official Q4 run used
+at most 2.00 GiB sampled working set and 0.20 GiB sampled private memory.
+Verification includes actual sampler activation for all four 32-token
+controls. The official pack and working-set profile differ from the
+community IQ2 deployment.
+
+### E. Pending
+
+Sarvam's frozen code, publisher Q4 verbatim cue, file use and editor
+checks. Qwen4's held-out reread starts if fresh admission still qualifies.
+
+### F. Follow-up
+
+Run the unchanged TTL/LRU and protected Hindi follow-ups after the
+eligible Qwen4 editor window. Grade raw source and any eligible inner
+diagnostic independently. Measure 4K KV precision before raising occupied
+context.
+
+### G. Manager copy
+
+```text
+Official Sarvam 30B Q4 answered both English greetings but repeated the cheaper version's Hindi filename translation error. Extra thinking made that answer take over seven minutes. The Q4 pack is installed and verified, and the frozen code and exact-path follow-ups are registered.
+```
