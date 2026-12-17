@@ -1424,7 +1424,8 @@
         "iq2_heldout_constructor_diagnostic": "The isolated IQ2_M draft accepted Boolean capacity and NaN TTL. The NaN entry survived a clock advance.",
         "official_q4_transfer_preflight": "Six pinned remote GGUF prefixes and total byte counts checked before acquisition. The verified inactive Bolt 74B text GGUF was rotated to supply disk capacity.",
         "official_q4_literal_comparison": "The compact 2 GiB CPU profile with a 2K F16 slot completed both exact English greetings. All three Hindi cases translated the protected filename. The arm with the 512-token output allowance took 424.61 seconds. Matched prompts and KV, with separate package and residency conditions. Frozen code and editor work remain open.",
-        "official_q4_coding_ram_stop": "The 4K F16 CPU scope at 2 GiB resident processed the frozen 166-token TTL/LRU prompt. Windows available RAM fell to 2.72 GiB and the guard closed the native Job before visible code. Both protected-path follow-ups remain open.",
+        "official_q4_coding_ram_stop": "The 4K F16 CPU scope at 2 GiB resident processed the frozen 166-token TTL/LRU prompt. Windows available RAM fell to 2.72 GiB and the guard closed the native Job before visible code.",
+        "official_q4_lower_residency_code_hindi": "At 1.25 GiB resident, the same 4K code prompt reached the 1,200 s limit with 2,956 visible characters and an open code fence. No graded source. Both Hindi cases translated the path and the cued reply echoed the instruction. Exact copies 0/2.",
         "protected_path_replay": "0 exact, 7 other completed, 2 ungraded. All seven complete answers translated the protected filename, across the Indic IQ2 and official Q4 packs. Two more IQ2 requests hit their output caps.",
         "full_checklist_complete": false
       },
@@ -1471,6 +1472,10 @@
         "official_q4_literal_comparison": {
           "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-literals-native.json",
           "evidence_sha256": "8a727735ff38988429b613f784ece9860488a887d4938be9f4521a7b8b88c8e8"
+        },
+        "official_q4_lower_residency_code_hindi": {
+          "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-code-ws125-native.json",
+          "evidence_sha256": "ca7622d2e362513111e074f44b614e7249816220c0a6b44c609d43e041732eec"
         },
         "official_q4_coding_ram_stop": {
           "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-coding-ram-stop.json",
@@ -1849,8 +1854,10 @@
         "context_message_boundary_12260": "The 12,260-token split restored 6,016 tokens after a source edit and 12,256 on exact repeat.",
         "context_slot32k_fixed_input": "Increasing the CPU slot from 16K to 32K raised Q8 K/V allocation from 102 to 204 MiB at identical input and preserved all four visible answers.",
         "context_slot32k_occupied_18421": "All three 18,421-token source-backed turns retained 7/7 facts and 3/6 exact citations. Exact repeat reused 18,417 input tokens and the source edit reused 9,097.",
-        "exact_hindi_path_q8_cpu2k": "The 1 GiB Q8 CPU profile copied the protected Hindi path exactly with both original and cued prompts in 0.89 and 1.61 seconds. Q4 and Q6 remain open controls.",
-        "hindi_path_q4_q6_capacity_retries": "The fresh Q4 and Q6 watches each recorded 40 samples and peaked at 3.21 and 2.26 GiB physical RAM, below the 4.25 GiB entry floor. No native replies for either quant. The matched precision comparison stays open.",
+        "exact_hindi_path_q8_cpu2k": "The 1 GiB Q8 CPU profile copied the protected Hindi path exactly with both original and cued prompts in 0.89 and 1.61 seconds.",
+        "exact_hindi_path_q4_q6_cpu2k": "The same two rendered prompts passed at Q4_K_M in 0.53 and 0.92 seconds and Q6_K in 0.64 and 1.14 seconds. Six exact copies across three weight formats. File access is a separate test.",
+        "file_freshness_tool_controls": "Q4_K_M, Q6_K and Q8_0 each passed 4/4 with a required current read and a tool-free final JSON schema. Automatic routing opened 2/12 correct paths and produced zero strict passes. Only automatic Q4 had genuine earlier file history. The other automatic follow-ups are cold controls.",
+        "hindi_path_q4_q6_capacity_retries": "Two earlier watches of 40 samples peaked at 3.21 and 2.26 GiB physical RAM, below the 4.25 GiB entry floor. Both packs later cleared the unchanged gate and completed the matched copies.",
         "cache_value_precision_at_32k": "Q8 keys and Q4 values allocated 156 MiB versus 204 MiB for Q8/Q8. Cold and repeat fell from 7/7 to 6/7 facts. The source edit retained 7/7 facts and 1,951 cached tokens.",
         "workbench_source_preparation": "All three Q4 Lantern workspaces matched the frozen source bytes. Nine files changed since the earlier Q8 source review. Live requests and saved edits remain open.",
         "cache_key_precision_at_32k": "Q4 keys and values reduced cache allocation to 108 MiB. Cold and repeat scored 7/7 facts and 2/6 citations. The edit retrieved the changed rule with zero exact citations. Repeat and edit reused 4,125 and 1,951 tokens across all three precisions. Larger occupied input and live file retrieval remain open.",
@@ -1943,6 +1950,8 @@
         "context_slot32k_fixed_input": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-context-native.json", "evidence_sha256": "247abe29e0cda41bd104077845da0145aa52a4cbde64c6bbcc11ed67e7f434b8"},
         "context_slot32k_occupied_18421": {"evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json", "evidence_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b"},
         "exact_hindi_path_q8_cpu2k": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-q8-hindi-path-copy-native.json", "evidence_sha256": "d1e17ce43563865f9de0b7731bcbd9b7967ecb0a052ccaabde274f0e0c3897ac"},
+        "exact_hindi_path_q4_q6_cpu2k": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-q4-q6-native.json", "evidence_sha256": "e351d89f66af63e01ca783e97a4d6464f819d4ba8840cf710453a5b21e6582e3"},
+        "file_freshness_tool_controls": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-tool-freshness-native.json", "evidence_sha256": "4c1c78d093dcb97f0c2eb148b744770466dedf608d5c601fc27ec746cef4725d"},
         "hindi_path_q4_q6_capacity_retries": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json", "evidence_sha256": "85fc0fb4392fb6bdd69ec825e2af8993a3250985a7c2cba095dea08a29eb9ede"},
         "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-qwen35-q8-bounded-inventory-native.json", "evidence_sha256": "a20ac5a1e29dee348d4d51e4afdd91c3bd616430ef1b39ace394fa5662d53a76"},
         "artifact_identity": {

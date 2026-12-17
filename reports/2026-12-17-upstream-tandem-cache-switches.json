@@ -1,0 +1,178 @@
+{
+  "schema": "local-coding-lab/moe-cache-source-parity-v1",
+  "source_review_only": true,
+  "new_binaries": 0,
+  "new_model_requests": 0,
+  "upstream_committed_utc": "2026-12-17T13:19:43Z",
+  "source_evidence": {
+    "staged_upstream": {
+      "commit": "0a069810e605f3d5486bfea489164dba46647614",
+      "files": {
+        "src/llama-moe-cache.cpp": {
+          "sha256": "374684593d574c3c69672e26cc161388f918cd81e03b53879201e5ead5694570",
+          "bytes": 49469,
+          "lines_by_term": {}
+        },
+        "src/llama-context.cpp": {
+          "sha256": "c6bf7690ff9e991743388c6812b14b8f3f889fec82c39c91e60855313af08c56",
+          "bytes": 190603,
+          "lines_by_term": {
+            "moe_cache_cpu_share": [
+              357,
+              597,
+              4484
+            ]
+          }
+        },
+        "docs/moe-cache.md": {
+          "sha256": "a3e8a88499d9055595894855a0754429196db2abe41e199656791a98790a28b8",
+          "bytes": 2342,
+          "lines_by_term": {
+            "--moe-cache-cpu-share": [
+              8,
+              10
+            ]
+          }
+        },
+        "scripts/moe-cache-tune.py": {
+          "sha256": "53f8ddb7b70e4d023e3f456e50d6f65c76eac0fd44934e793419b72b56a0386b",
+          "bytes": 25857,
+          "lines_by_term": {
+            "--moe-cache-cpu-share": [
+              2,
+              504,
+              615,
+              619
+            ]
+          }
+        }
+      }
+    },
+    "current_upstream": {
+      "commit": "77aef257b30c24962b5b4254c164f5b32b221389",
+      "files": {
+        "src/llama-moe-cache.cpp": {
+          "sha256": "e3923ee54208555d849c59c5a76b48f2c04105f92bda4ed5014b8a12470c274f",
+          "bytes": 147978,
+          "lines_by_term": {
+            "LLAMA_MOE_CACHE_DIRECT_IO": [
+              1614,
+              1631,
+              1646
+            ],
+            "LLAMA_MOE_CACHE_IN_GRAPH": [
+              1385,
+              1386
+            ]
+          }
+        },
+        "src/llama-context.cpp": {
+          "sha256": "a7d8ccf890ac180996e3f5cbbf488daa5a572abd005ef2385859c68d72e0572b",
+          "bytes": 205677,
+          "lines_by_term": {
+            "moe_cache_cpu_share": [
+              404,
+              646,
+              4810
+            ]
+          }
+        },
+        "docs/moe-cache.md": {
+          "sha256": "23a5462c87e7c2342c4218868b1d3d9b5ad31c8591e5bbd3be34bcc8ad3f9969",
+          "bytes": 5377,
+          "lines_by_term": {
+            "LLAMA_MOE_CACHE_DIRECT_IO": [
+              32,
+              33
+            ],
+            "LLAMA_MOE_CACHE_IN_GRAPH": [
+              12
+            ],
+            "--moe-cache-cpu-share": [
+              10,
+              14
+            ]
+          }
+        },
+        "scripts/moe-cache-tune.py": {
+          "sha256": "1d98184cde9ab6f58ecb1b67b4ed89dd22c1d5f3d9a18bc86fc1db1ade4088d2",
+          "bytes": 26842,
+          "lines_by_term": {
+            "--moe-cache-cpu-share": [
+              2,
+              528,
+              641,
+              645
+            ]
+          }
+        }
+      }
+    },
+    "staged_tandem": {
+      "commit": "8a4d3518991f087e087a18d7a988af05f3be41bc",
+      "files": {
+        "src/llama-moe-cache.cpp": {
+          "sha256": "d71810ccd791eec1b0fd98b3164024c01b6fbb5fcabb9f95fa67d1244a49a5f5",
+          "bytes": 467984,
+          "lines_by_term": {
+            "LLAMA_MOE_TUNE_FILE": [
+              2189,
+              7593
+            ],
+            "LLAMA_MOE_GATE_FIRST": [
+              3110,
+              3112
+            ],
+            "LLAMA_MOE_GATE_START": [
+              3103,
+              3108
+            ],
+            "LLAMA_MOE_SHARE_TUNE": [
+              2171,
+              2176,
+              3092
+            ],
+            "LLAMA_MOE_PREFILL_CPU": [
+              2595,
+              3146
+            ],
+            "LLAMA_MOE_CPU": [
+              3099
+            ],
+            "LLAMA_MOE_PIN_EXPS": [
+              2840,
+              5822,
+              5855,
+              5901,
+              6510
+            ]
+          }
+        },
+        "src/llama-context.cpp": {
+          "sha256": "d488c4a12b2321547e9b647a10bb722286c6179a39334cc6aa773b6981e9be9c",
+          "bytes": 276348,
+          "lines_by_term": {
+            "LLAMA_MOE_PIN_EXPS": [
+              4400
+            ],
+            "moe_cache_cpu_share": [
+              479,
+              480,
+              482,
+              483,
+              6028
+            ]
+          }
+        }
+      }
+    }
+  },
+  "controls": {
+    "auto_direct_io_mapping_to_available_ratio_exclusive": 1.2,
+    "trace_disables_in_graph_lookup": true,
+    "max_in_graph_ubatch_tokens": 8,
+    "upstream_parameter": "fraction of full-cache misses computed on CPU",
+    "tandem_fixed_parameter": "fraction of misses uploaded to GPU",
+    "tuner_generates_traces": true
+  }
+}

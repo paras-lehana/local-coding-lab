@@ -1,5 +1,23 @@
 # Article ledger: claims, evidence and experiments
 
+**17 December · file freshness and repeat requests.**
+The [eleven December article summaries](research/reviews/2026-12-17-december-article-recheck.md)
+cover Qwen4, Inkling, Flash recurrence, Strata, Tandem and compact models.
+The local repeat tests found two distinct effects. Reusing 153 prompt
+tokens let Bonsai complete a repeated request in 21.13 s instead of
+67.20 s. With a different model and prompt caching disabled, Qwen3.5
+0.8B Q4 still repeated a stale value from the visible conversation
+when the source changed or disappeared. Requiring a fresh read and then
+constraining the tool-free final answer passed all four file states
+on Q4, Q6 and Q8. Automatic routing across those packs opened 2/12
+requested paths. The latest upstream expert-cache tuner also changes
+the lookup path while tracing. Retest the selected settings untraced.
+Keep measuring cache reuse and source freshness separately.
+[Bonsai measurements](reports/2026-12-17-bonsai-stockq2-context-reuse.md) ·
+[File access results](reports/2026-12-17-qwen35-0p8b-tool-freshness.md) ·
+[Two-turn experiment](scripts/protected_path_protocol.py) ·
+[Upstream and Tandem controls](reports/2026-12-17-upstream-tandem-cache-switches.md)
+
 **16 December · measure long-prompt prefill and checkpoint memory.**
 The 30,724-token cold run reached 28,880 processed tokens at 900 seconds.
 Its 108 MiB KV allocation stayed fixed while a recurrent checkpoint added

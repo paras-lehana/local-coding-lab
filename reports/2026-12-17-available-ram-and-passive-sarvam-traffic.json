@@ -1,0 +1,123 @@
+{
+  "schema": "local-coding-lab/workbench-release-and-traffic-v1",
+  "working_set_release": {
+    "conditions": {
+      "source": "5736ceb3de88e04fda1f41fe454b6b15457e6feb873f8370273a7a2b283a6a18",
+      "prior": "880bf0da2e95e2d2fa8c2779d3c4c64cbe032d3781e7519a2544a61de30d9083",
+      "limit_bytes": 4294967296,
+      "wait_seconds": 15,
+      "cpu_delta_max": 0.032,
+      "max_new_faults": 4,
+      "io_bytes_max": 16384,
+      "max_growth_bytes": 1048576,
+      "minimum_age_seconds": 3600,
+      "require_no_children": true,
+      "minimum_rss_mib": 384
+    },
+    "receipt_sha256": "0739575762f27535d0a3f3c0c09f448cfc0d71bf42edcb808e13eee07ff07a5d",
+    "processes_checked": 6,
+    "affected": 5,
+    "surviving": 5,
+    "terminated": 0,
+    "rss_before_bytes_sum": 3833135104,
+    "samples": {
+      "before": {
+        "ram_free_gib": 4.260692596435547,
+        "commit_available_gib": 12.038246154785156
+      },
+      "immediate": {
+        "ram_free_gib": 4.371517181396484,
+        "commit_available_gib": 12.026893615722656
+      },
+      "settled": {
+        "ram_free_gib": 4.865001678466797,
+        "commit_available_gib": 12.100597381591797
+      }
+    }
+  },
+  "editor_evidence_sha256": "968366d6a59b849cbb89fc655b69c835e70f68edd221da0e491d087ebbdbceb0",
+  "passive_sample": {
+    "plan": {
+      "script": "2f437f3e08a5c87393d23a663a5ef46d9d15c5276eedc4aa5cf714fb7dcde4d9",
+      "listener": "8bd3674303f4e7a2bfce253b89637370437333a0b5aa3fd8914e31fa61d2be74",
+      "command": "2350376d913486c8e494b48047e41032b5670334df3e6aaccab95629326662cf",
+      "physical_disk": 1,
+      "interval": 5,
+      "max_samples": 25
+    },
+    "source_sha256": "bcc1a73243547ac93b4f47df8cdca0de6c925bd68301e4a4f6616262738c0ef5",
+    "drive_mapping": "E on physical disk 1, host-wide disk counters",
+    "arm": "Sarvam 30B official Q4_K_M frozen TTL/LRU, 4096, working set 1.25 GiB",
+    "lowest_ram_available_gib": 6.675769805908203,
+    "deltas": [
+      {
+        "first": 0,
+        "last": 24,
+        "elapsed_seconds": 120.75542140007019,
+        "delta": {
+          "cpu_seconds": 310.296875,
+          "process_read_bytes": 0,
+          "faults": 35563676,
+          "disk1_read_bytes": 40291206656,
+          "disk1_write_bytes": 19068538880,
+          "last_logged_n_gen": 66
+        },
+        "estimated_logged_tps": 0.5465593116630177,
+        "disk1_machine_total_read_mib_per_s": 318.20259926500836,
+        "disk1_machine_total_write_mib_per_s": 150.59510844653
+      },
+      {
+        "first": 0,
+        "last": 8,
+        "elapsed_seconds": 40.237645387649536,
+        "delta": {
+          "cpu_seconds": 127.890625,
+          "process_read_bytes": 0,
+          "faults": 15269152,
+          "disk1_read_bytes": 6996037632,
+          "disk1_write_bytes": 7212290048,
+          "last_logged_n_gen": 30
+        },
+        "estimated_logged_tps": 0.7455704654429939,
+        "disk1_machine_total_read_mib_per_s": 165.8134153222065,
+        "disk1_machine_total_write_mib_per_s": 170.93882395417634
+      },
+      {
+        "first": 8,
+        "last": 16,
+        "elapsed_seconds": 40.217389822006226,
+        "delta": {
+          "cpu_seconds": 66.71875,
+          "process_read_bytes": 0,
+          "faults": 7269911,
+          "disk1_read_bytes": 5844125696,
+          "disk1_write_bytes": 11000774656,
+          "last_logged_n_gen": 13
+        },
+        "estimated_logged_tps": 0.3232432551574154,
+        "disk1_machine_total_read_mib_per_s": 138.58165840179268,
+        "disk1_machine_total_write_mib_per_s": 260.86119204731256
+      },
+      {
+        "first": 16,
+        "last": 24,
+        "elapsed_seconds": 40.30038619041443,
+        "delta": {
+          "cpu_seconds": 115.6875,
+          "process_read_bytes": 0,
+          "faults": 13024613,
+          "disk1_read_bytes": 27451043328,
+          "disk1_write_bytes": 855474176,
+          "last_logged_n_gen": 23
+        },
+        "estimated_logged_tps": 0.5707141338876455,
+        "disk1_machine_total_read_mib_per_s": 649.6055610180626,
+        "disk1_machine_total_write_mib_per_s": 20.244067789952123
+      }
+    ],
+    "snapshot_rss_bytes_range": [
+      1341775872,
+      1342193664
+    ]
+  }
+}

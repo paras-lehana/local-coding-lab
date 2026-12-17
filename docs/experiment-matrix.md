@@ -1,5 +1,28 @@
 # Experiment coverage index
 
+**17 December. Record current file reads across three Qwen weight formats.**
+There are **2,861 attempts across 2,297 configurations**. The latest 49
+workflows include 48 scored cases and one unsupported API combination.
+All 2,812 previous attempt seals match.
+[Tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-tool-freshness-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-0p8b-tool-freshness-v1/manifest.json) ·
+[Seals](../reports/2026-12-17-qwen35-0p8b-tool-freshness-adoption.json) ·
+[Interpretation](../reports/2026-12-17-qwen35-0p8b-tool-freshness.md)
+
+**17 December. Register the 1.25 GiB Sarvam coding and Hindi retry.**
+The matrix has **2,812 attempts across 2,248 configurations**. The
+unfinished answer has no grade, and both Hindi literals were incorrect.
+[Tables](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-code-ws125-v1/index.md) ·
+[Seals](../reports/2026-12-17-sarvam30-official-q4-code-ws125-adoption.json) ·
+[Evidence and next control](../reports/2026-12-17-sarvam30-official-q4-code-ws125.md)
+
+**17 December. Compare Q4 and Q6 to the compact Qwen Q8 reference.**
+The four new trials brought the ledger to **2,809 attempts across
+2,245 configurations**. Each matched the reference input and literal.
+[Tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-hindi-q4-q6-v1/index.md) ·
+[Seals](../reports/2026-12-17-qwen35-0p8b-hindi-q4-q6-adoption.json) ·
+[Measurement](../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md)
+
 **17 December. Match protected paths across prior experiments.** The
 supplementary [per-attempt report](../reports/2026-12-17-exact-hindi-path-across-models.json)
 records paths by digest, configuration, deadline, usage and Job. Its

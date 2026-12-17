@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-17 | December articles, local model rankings and new controls | Eleven reviews, 58 observed checkpoints. Qwen4 leads instruction-heavy editor work. Compact Qwen passed four fresh-file cases with a required read and a separate structured answer. Extended checklists remain open. | [Current results and plan](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md) · [All articles](../../research/reviews/2026-12-17-december-article-recheck.md) |
 | 2026-12-16 | December article decisions and model ranks | Eleven article reviews, 58 reply-observed checkpoints, 2,650 attempts and 2,104 settings. Qwen4 leads linked files and a verified edit. | [Current leaders and pending checks](2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
 | 2026-12-14 | Active benchmark and model rankings | All 58 checkpoints have native replies. The matrix records 2,401 sealed attempts across 1,901 configurations. Every expanded checklist still has open tests. | [Current articles and resume cursor](2026-12-11-december-article-review/2026-12-14-article-followup-and-resume.md) · [Matrix](../experiment-matrix.md) |
 | 2026-12-14 | Weighted HotRod lookup modes | Direct, mapped prefetch and mapped demand passed parser and startup rehearsal. Live observer follows LFM3. | [Registered comparison](../../reports/2026-12-14-hotrod-lookup-matrix-native-registration.md) |

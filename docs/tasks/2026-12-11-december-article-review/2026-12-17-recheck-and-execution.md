@@ -4,7 +4,25 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,805 attempts across 2,241 configurations**.
+**Decision for the instruction-heavy workspace.** Keep Qwen4 Q4_K_M
+high/512 as the quality reference and Qwen3.5 9B Q4 as the lighter
+file-grounding challenger. Use the 52K history results below for long
+supplied conversations. A successful 52K turn cannot prove that the
+editor included every file or refreshed a changed rule. Require one
+verified reread of the selected policy before accepting the next saved
+patch. Keep `xhigh` as a head-to-head coding trial with the same output
+limit. The greeting trials measure the switch, and the coding task will
+measure any benefit.
+
+| Decision | Evidence already available | Evidence still needed |
+|---|---|---|
+| Promote Qwen4 over Flash-Next | Qwen4 has file citations and a real accepted save. Flash-Next has results from other workloads. | Run the same changed-rule workspace on both. Compare saved behavior, source freshness, failures and total elapsed time with retries. |
+| Change how the client handles files | Across three compact Qwen weights the tool test recovered all 12 correct values after requiring a read. The separate schema produced 12 strict answers. | Repeat with multiple plausible tools and an actual editor save. Never grant an automatic-tool score for a required-tool result. |
+| Buy more memory or change model precision | Measured extra RAM after releasing idle pages. The workbench still reduced commit below the Qwen4 floor. All three compact Qwen weights copied the filename. | Confirm actual post-open commit headroom and system-wide pressure. Compare any precision change on a behavior test that still has errors. |
+| Use the 268 MiB recurrence overlay | The original Flash-Next evaluation used fewer tokens but improved total wall time only 2.1% and lost some direct coding cases. | Compare the stock model, adapter at one pass and adapter at two passes. Measure completion and retry rates in addition to time. |
+| Try a smaller pack or fine-tune | Bonsai packing, batch size and Inkling effort have already changed successful delivery. | Establish a repeatable residual error across client settings and held-out examples before training. Keep test fixtures out of the training set. |
+
+The canonical matrix contains **2,861 attempts across 2,297 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -12,6 +30,9 @@ gate. Bonsai's three packings now produced the same four-source Python
 and each passed 6/6 under its completed profile. Official Sarvam 30B Q4
 has completed its five literal controls after exact Bolt 74B rotation.
 It passed both English prompts and failed all three protected Hindi paths.
+Its follow-up at 1.25 GiB resident reached the 1,200-second coding
+deadline and translated both Hindi filenames. The next useful Sarvam
+check is a required file read. [Follow-up results](../../../reports/2026-12-17-sarvam30-official-q4-code-ws125.md)
 The earlier Sarvam-M and Sarvam 30B Indic IQ2 files have pinned restores.
 [Matrix](../../experiment-matrix.md) · [Current Bonsai packing work](2026-12-17-bonsai-packing-rotation.md)
 
@@ -474,11 +495,69 @@ available physical RAM. Commit headroom measures separate backing capacity.
 | Candidate | Verified availability | Next useful test |
 |---|---|---|
 | Chariot-1 language models | The launch describes 10.7B, 1.7B and 745M sizes. The official public releases found for the text stack are Indic Shift tokenizers. Chariot also advertises hosted TTS and ASR. No downloadable checkpoint for these three LLMs was verified. | Keep all three LLM rows unrun. Test the two published tokenizers on exact round-trips, Indic and English token counts, and mixed-script filenames and code. Treat that as tokenizer evidence. [Launch](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&lang=1&reg=48) · [Tokenizer release](https://chariot.in/news/indic-shift/) |
-| Sarvam 30B official Q4_K_M | Six publisher shards total about 19.6 GB. The previously tested third-party Indic IQ2_M has a separate restore pin. | Compare exact Hindi paths, code-switched requirements and raw Python under the same deliverable and deadline. Verify artifact lineage before attributing any difference to weight precision. The official file set alone exceeds the current available E: space after the routine reserve. [Official shards](https://huggingface.co/sarvamai/sarvam-30b-gguf/tree/main) · [Observed IQ2_M results](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) |
+| Sarvam 30B official Q4_K_M | Six publisher shards total about 19.6 GB. All six were downloaded and verified after rotating Bolt 74B. The 1.25 GiB resident run reached the coding deadline and translated both Hindi paths. | Test required tool routing and code-switched requirements. The community IQ2_M has a separate restore pin and lineage. [Official shards](https://huggingface.co/sarvamai/sarvam-30b-gguf/tree/main) · [Official Q4 results](../../../reports/2026-12-17-sarvam30-official-q4-code-ws125.md) · [Observed IQ2_M results](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) |
 | Sarvam 105B official Q4_K_M and Sarvam Edge | The official 105B GGUF is about 64.2 GB across nine shards. Sarvam Edge offers a separate speech and translation stack through a commercial integration. | Keep 105B deferred for storage and a separately qualified tiered runtime. Consider speech and translation under their own task rubrics. [105B files](https://huggingface.co/sarvamai/sarvam-105b-gguf/tree/main) · [Sarvam Edge](https://www.sarvam.ai/products/edge) |
 | BharatGen Patram 1.5 | The official 7.8B vision document model advertises 32,768 tokens and asks users to share account details to access its BF16 files. | Keep the model unrun pending weight access. Test code-mixed document extraction, layout and exact abstention when accessible. Compare against the same synthetic screenshots and scans used for the existing vision models. [Patram model card and access conditions](https://huggingface.co/bharatgenai/Patram1.5-7B) |
 
+### Updated upstream and Tandem controls
+
+1. Keep the linked upstream revision `0a06981` for reproducibility.
+   Add the [17 December source comparison](../../../reports/2026-12-17-upstream-tandem-cache-switches.md)
+   before calling the current Tandem build faster. The new upstream
+   revision `77aef25` implements direct I/O for qualifying mapped experts
+   and a separate in-graph path. Reproduce cache off, upload-only and
+   hybrid controls on equal artifacts. Validate effective settings.
+2. Split trace collection from final timing. The tuner enables a trace
+   that forces host lookup. Recheck with tracing absent and the same
+   placement. Use a separately labelled automatic-tuning file for Tandem.
+3. Record the 3080's actual cache capacity, miss routing, disk traffic,
+   throughput and correctness. The near-memory limit is important here.
+   A page fault may be serviced from RAM. Track physical reads separately.
+
+### Fresh-file and output controls
+
+**Completed.** The 12 combinations of weight format and client policy
+produced 48 scored workflows. One additional attempt exposed an API
+limitation. With automatic tool choice, Q4_K_M opened the originals but
+repeated the stale value twice. Q6_K and Q8_0 skipped all automatic
+reads. With a required read and a separate structured response each
+weight passed 4/4. No strict pass occurred without that combination.
+[All results and timings](../../../reports/2026-12-17-qwen35-0p8b-tool-freshness.md)
+
+On 17 December all six compact Qwen copies passed. Compare Q4_K_M,
+Q6_K and Q8_0 on the same four file states. Send two independent first
+turns for the Hindi and English paths. Replay the actual original Hindi
+exchange separately against changed and absent files. Preserve the
+fallback as a cold case if the original read never occurred. Grade an
+exact path, an ID-bound fresh tool return and a strict answer containing
+the correct marker. No earlier marker can pass the absent case.
+
+1. Offer one read tool with automatic routing.
+2. Require a tool on the first turn, leaving the final answer unconstrained.
+3. Compare a second-turn JSON schema under identical retrieval conditions.
+   Verify the actual server response and preserve any incompatible request.
+4. Keep these API diagnostics separate from the Qwen4 live editor reread.
+
+**Next decision.** Check the Qwen4 workbench budget at each closed Job
+boundary. If it is short, test whether Sarvam can preserve the Hindi
+path in a required tool call. Preflight the native tool template first.
+Then introduce multiple plausible tools on the small Qwen and verify
+which one was chosen before accepting any saved edit. Preserve the four
+single-tool states for a direct comparison.
+
 ## Ranking for this workstation
+
+**Live editor capacity update.** Continue selected the expected Qwen4
+model in a dedicated window. The 1.25 GiB profile started with 7.86 GiB
+available RAM and 12.39 GiB commit headroom. When the workbench was
+ready, these fell to 6.59 and 10.52 GiB against the 7.25 and 12 GiB
+native gates. The isolated window closed, all ten original files matched
+and zero model requests were sent. Plan around the latest measured
+workbench cost of about 1.27 GiB RAM and 1.87 GiB commit. Prefer a
+starting window of at least **8.6 GiB RAM and 14 GiB commit** for this
+profile. That is a scheduling estimate. Verify the native gates again
+after the editor opens.
+[Admission and closure](../../../reports/2026-12-17-qwen4-after-path-routing-workbench-capacity.json)
 
 | Priority or benchmark | Best current result | What still matters |
 |---|---|---|
@@ -488,6 +567,6 @@ available physical RAM. Commit headroom measures separate backing capacity.
 | Compact four-source implementation | **Bonsai 2.5 27B, Bolt E4B and Inkling Compact32** each reached 6/6 under their documented settings. The exact Inkling 32-token replay delivered raw Python in 311.70 s. Bolt started showing text in 10.74 s and took 379.70 s total. | Preserve each model's template and delivery evidence. A good supplied-source answer establishes no real file discovery or saved change. |
 | SQLite | **GPT-OSS 20B MXFP4 medium** produced raw SQL and scored 20/20 frozen plus 5/5 held-out on intervals. **Qwen4 and Qwen2.5-Coder 14B** tied at 18/18 carried-stock inventory stages. | Interval reporting and transactional inventory use different contracts. |
 | Small-model file scan and vision | **Bolt E4B Q4** scored 7/9 facts and 6/8 citations in 98.66 s. **Qwen3.5 0.8B Q6/Q8** led the typed screenshot pair with 12/12 fields and exact omission. | Match the response schema before assigning differences to the weights. |
-| Compact exact Hindi path | **Qwen3.5 0.8B Q8** copied the original path with and without the verbatim cue in 0.89 and 1.61 s. Bolt E4B took 1.61 s for the original. All four Inkling runs were exact. | A short exact reply and correct code are different outcomes. The official Sarvam Q4 cue and the Qwen precision controls are open. [25-checkpoint comparison and legacy control](../../../reports/2026-12-17-exact-hindi-path-across-models.md) |
+| Compact exact Hindi path | **Qwen3.5 0.8B Q4, Q6 and Q8** each passed 2/2. Q4 finished the pair in 0.53 and 0.92 s. Bolt E4B took 1.61 s for the original. All four Inkling runs were exact. | Copying and fresh file access are separate skills. Official Sarvam Q4 translated both matched paths. [Matched Qwen controls](../../../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md) · [25-checkpoint comparison and legacy control](../../../reports/2026-12-17-exact-hindi-path-across-models.md) |
 
 [References for each metric](2026-12-16-decision-and-ranking.md#rank-by-the-task-you-care-about)

@@ -1,0 +1,125 @@
+{
+  "status": "capacity-deferred-after-owned-workbench",
+  "native_requests": 0,
+  "native_started": false,
+  "existing_model_profile": {
+    "controller": "130635aec379c177044fb24cedd03d3f631a4cb55427fecb38772ffdb7247e51",
+    "updated_verifier": "0dc2b38d3ec83123882576452f9cd219f857984080d58ba1011b01d0cc177d9a",
+    "wire_recorder": "b0b08fc00f22dc23a8b36c3d19f7a868329a858505aeee3f5c92245453a1df85",
+    "verified_editor_controller": "7fae947c8a30174503536629dc74620370a45c2493293564db9d77116a7d9e28",
+    "editor_profiles": "adaf0d0b77d0ebc4d09219ee178f609d0239ae91a3d80add080a9cce04191859",
+    "earlier_capacity_decision": "76459aa9517cc393abb077d3d8198bc660736c10d8fbd0f10829d8d7e82d74d0",
+    "compact_handoff_plan": "c2290413d6a285bbe0abe09d9d21ec73c51d711a29a50d958efce5232487cf7b",
+    "compact_waiting": "6f5e4ccaeb9342ac76733909e458135d0aad461dbd78e3014aa9a4f8af8fe8e2",
+    "profile_order": [
+      {
+        "working_set_gib": 3.0,
+        "available_ram_gib": 9.0
+      },
+      {
+        "working_set_gib": 2.0,
+        "available_ram_gib": 8.0
+      },
+      {
+        "working_set_gib": 1.25,
+        "available_ram_gib": 7.25
+      },
+      {
+        "working_set_gib": 1.0,
+        "available_ram_gib": 7.0
+      }
+    ],
+    "floors": {
+      "load_min_ram_free_gib": 9.0,
+      "load_min_commit_available_gib": 12.0,
+      "load_min_vram_free_mib": 1024,
+      "stop_min_ram_free_gib": 3.0,
+      "stop_min_commit_available_gib": 1.0,
+      "stop_min_vram_free_mib": 400,
+      "stop_gpu_c": 84
+    }
+  },
+  "renderer_probe": {
+    "visible_unique_composer": true,
+    "exact_selected_model": true
+  },
+  "workbench_closed": true,
+  "verified_unchanged_files": 10,
+  "starting_samples": [
+    {
+      "time": 1797513515.9463167,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.664802551269531,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 12.06124496459961,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6277.0,
+      "gpu_c": 37.91,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    {
+      "time": 1797513528.0059237,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.859104156494141,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 12.388168334960938,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6295.0,
+      "gpu_c": 37.84,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    }
+  ],
+  "after_workbench_open": {
+    "time": 1797513674.3217657,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 6.589351654052734,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 10.520023345947266,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6308.0,
+    "gpu_c": 38.28,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "after_workbench_close": [
+    {
+      "time": 1797513718.2350109,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.682125091552734,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 12.151542663574219,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6344.0,
+      "gpu_c": 38.12,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    {
+      "time": 1797513721.3108835,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.671741485595703,
+      "commit_limit_gib": 93.73804473876953,
+      "commit_available_gib": 12.190711975097656,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6337.0,
+      "gpu_c": 38.16,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    }
+  ],
+  "verified_receipts": {
+    "result.json": "79213e241e7c814e7d4d53c2ecf0c7ca14df6ed98c47798d62248b3b3a6c7a49",
+    "editor-launched.json": "6e4fc2b9eee7dce10e047b800169e4bae057f9bda4c02cb1a24bcf7f87d46c4c",
+    "admission.json": "336c37b2f14f34dffa4e9544ed3ecf9185b658350d0aa4881a669d5161afadd9",
+    "operator-run.log": "dd5c3ad7e9c788857de59539bd2a5e58c64c77370a425129da2db7b272117327",
+    "operator-ui-close.log": "6874b618fc9b531511a106c0348a46cfeb96310f051238a2e18bdafa229a4985",
+    "packet.json": "54d985f47f767b5b152b93ed3e625d7249d8836bbb66e2f7a232016bcc302cdf"
+  }
+}

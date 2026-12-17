@@ -1,5 +1,24 @@
 # Task log — Local Coding Lab
 
+**17 December 19:28 IST. Verify all three compact Qwen file controls.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Read and summarize the new blogs | Reviewed | [All eleven articles](../research/reviews/2026-12-17-december-article-recheck.md) and [current upstream source changes](../reports/2026-12-17-upstream-tandem-cache-switches.md). |
+| Rank by the work this PC must do | Updated | [Current winners and limitations](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation). All 58 checkpoints still have open tests. |
+| Try more quantizations and measure usable memory | Partial | Six exact Qwen copies. Checked [resident pages and disk counters](../reports/2026-12-17-available-ram-and-passive-sarvam-traffic.md). The [Qwen4 window](../reports/2026-12-17-qwen4-after-path-routing-workbench-capacity.json) selected the expected model but could not load the server. |
+| Continue to the next eligible model | Partial | Official [Sarvam Q4](../reports/2026-12-17-sarvam30-official-q4-code-ws125.md) ran to the coding deadline and mistranslated both paths. [Qwen Q4, Q6 and Q8](../reports/2026-12-17-qwen35-0p8b-tool-freshness.md) opened 2/12 requested paths automatically and passed 12/12 with a required read and a separate schema. The matrix contains 2,861 attempts across 2,297 configurations. |
+
+**17 December 18:38 IST. Test paths with a real read tool.** The
+compact Q4, Q6 and Q8 passed all six literal requests. The first four
+automatic tool cases on Q4 opened the two original files and twice
+repeated an old marker without a fresh call. Requiring a read fixed
+both stale values. The server rejected a final JSON schema combined
+with tools. Compare a tool-free final response with and without the
+schema. Keep that failed API combination separate.
+[Matched weights](../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md) ·
+[Plan and rankings](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md)
+
 **17 December 18:16 IST. Close the post-audit admission window.**
 All 60 samples fell below 4.25 GiB available physical RAM. The next
 worker can use the [verified handoff](../reports/2026-12-17-after-path-audit-serial-handoff.json).
@@ -9982,6 +10001,13 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 ## Agent Deferred
 
+### 17 December file retrieval and runtime checks
+
+| Item | Date | Status | Remaining evidence |
+|---|---|---|---|
+| Verified current-source saves | 2026-12-17 | Partial | Finish the Qwen4 changed-rule editor turn and saved patch. Keep the small-model tool and schema trials separate. |
+| Sarvam, Tandem and Flash | 2026-12-17 | Partial | The Sarvam 1.25 GiB retry closed. Check its native tool template, finish the Tandem build, compare matched upstream cache controls and qualify Flash recurrence and Strata backends. |
+
 ### 16 December current register
 
 | Item | Date | Status | Remaining evidence |
@@ -10042,6 +10068,12 @@ their dated availability, queue and completion statements are not live state.
 | Chrome DevTools browser_url substitution | 2026-10-17 | Separate editor tooling issue | Deferred outside current campaign |
 
 ## Agent Suggestions
+
+### 17 December source verification
+
+| Suggestion | Raised on | Priority | Status |
+|---|---|---|---|
+| Require a fresh read for mutable project rules and verify the current tool result before accepting an edit. Separate constrained formatting from retrieval when the server cannot combine both. | 2026-12-17 | High | Verified on three compact Qwen profiles. Test next with competing tools and a saved edit. |
 
 ### 2 December current decisions
 

@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**17 December · second live capacity check.** The isolated Continue
+window selected Qwen4 with one visible composer. Available RAM went
+from 7.86 to 6.59 GiB and available commit from 12.39 to 10.52 GiB.
+The 1.25 GiB profile required 7.25 and 12 GiB after opening. The
+guard stopped before inference. All ten fixture files matched after
+the owned window closed. The changed-rule save remains open.
+[Measured admission](../../../reports/2026-12-17-qwen4-after-path-routing-workbench-capacity.json) ·
+[Updated upstream and Tandem comparison](../../../reports/2026-12-17-upstream-tandem-cache-switches.md)
+
 **17 December · measure the dedicated workbench's memory cost.** The 1 GiB
 candidate qualified on two pre-open samples. The Continue composer showed
 the correct local model. A fresh backend check found 6.26 GiB RAM and

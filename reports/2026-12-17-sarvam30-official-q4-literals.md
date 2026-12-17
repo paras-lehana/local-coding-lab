@@ -37,8 +37,9 @@ measurements. The owned Job closed with unchanged monitored Windows events.
 [Exact artifact rotation](2026-12-17-sarvam30-official-q4-bolt74-rotation.json) ·
 [Five paired matrix rows](2026-12-17-experiment-tables-sarvam30-official-q4-literals-v1/index.md)
 
-The next coding scope uses the frozen TTL/LRU task and the earlier Hindi
-pair with and without a verbatim cue, then measures actual file retrieval.
+The [lower-residency coding and Hindi run](2026-12-17-sarvam30-official-q4-code-ws125.md)
+reached the coding deadline and translated both protected paths. Test
+an actual file read next with the English alternative present.
 Test F16 and quantized KV on the same artifact and prompt before extending
 the context. These literal controls establish no saved-editor result.
 [Model checklist and planned controls](../docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md)

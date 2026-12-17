@@ -22,6 +22,23 @@ The two checkpoints share a filename. The original `ckpt_final.safetensors` is *
 
 ## What to measure first
 
+**Update from the 17 December source review.** The local Tandem v0.7.2
+build has 33 preserved output entries. The linked upstream baseline predates
+two current controls for direct I/O and in-graph lookup. The upstream
+tuning script also collects a trace that disables the in-graph path.
+Use traces for tuning and repeat without them for the comparison. This
+matters to the Tandem and Mac articles because software can change which
+memory path the hardware uses.
+[Source evidence and comparison order](../../reports/2026-12-17-upstream-tandem-cache-switches.md) ·
+[Windows build checkpoint](../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
+
+**Update from actual file reads.** The repeat and snapshot suggestions
+in the Strata and Inkling articles should include a changed-file test.
+In the compact Qwen Q4 trial, both stale answers came from the previous
+conversation with zero cached prompt tokens. Requiring a current read,
+then constraining the final response, passed all four file states.
+[Controlled API tests](../../reports/2026-12-17-qwen35-0p8b-tool-freshness.md)
+
 Optimize for a correct response after a real file edit. First compare supported effort at a fixed answer allowance. Qwen4's five local exact greetings over four rendered levels all passed. Off took 3.50 seconds and two completion tokens. The repeated default-high arm took 8.06 seconds and 27 tokens. One xhigh arm took 8.47 seconds and 24 tokens. These short samples establish that the switch reaches the prompt. The saved-edit comparison can establish a quality tradeoff. [Exact local effort requests](../../reports/2026-12-06-qwen4-35b-q4-experts4-effort-greetings.json)
 
 Record whether each failure comes from routing, missing source, slow prefill, an output limit, or executable code. The recurrence experiment then has a concrete cohort where it can plausibly help. Profile cold, repeated and edited prompts independently. A larger configured slot can reserve more KV memory at startup and still send very few real input tokens. Sparse architectures also carry lookup, recurrent and index state with different placement and allocation behavior. [Measured 30K context ladder](../../reports/2026-12-17-qwen35-q4-30724-b16-context-ladder.md) · [Qwen4 cache allocations](../../reports/2026-12-15-qwen4-cpu-cache-precision-matrix.md)

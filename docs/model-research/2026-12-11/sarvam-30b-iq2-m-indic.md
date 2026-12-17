@@ -1,5 +1,17 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**17 December · official Q4 with 1.25 GiB resident.** This replay of
+the 166-token coding input reached the 1,200-second deadline. The
+server logged 772 generated tokens at cancellation. The 2 GiB launch
+had stopped early on available RAM. A smaller working set allowed a
+longer run. The change in desktop pressure prevents attributing the
+outcome to that setting alone.
+It translated the Hindi path on both follow-ups and echoed the extra
+instruction on the second. The incomplete reply contained no closed
+source block. No isolated coding score was assigned.
+[Three-case results](../../../reports/2026-12-17-sarvam30-official-q4-code-ws125.md) ·
+[Passive disk, process and RAM samples](../../../reports/2026-12-17-available-ram-and-passive-sarvam-traffic.md)
+
 **17 December · token and filename check.** Both packs returned the
 original 25-token instruction and 50-token cue verbatim through their
 native CPU tokenizers. The two five-token paths differ at one position.
