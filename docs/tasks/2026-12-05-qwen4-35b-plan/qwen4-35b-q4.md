@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The Q4 experts4 high/512 answer passed all six ordinary and fractional traces. It lost a live value on both large-integer prefixes, giving 6/12 overall and 3/5 on the earlier clock checks. It alone rejected both a NaN lifetime and a Boolean capacity. Retest an explicit integer-preserving implementation before using this code. The original 34/34 score stays separate. This was a replay of returned code.
+
 **17 December · Continue read both files but missed the save.**
 At a 1.25 GiB working-set ceiling the same first request took 619.20 s,
 against 594.00 s at 2 GiB and 362.28 s at 3 GiB. Continue supplied both

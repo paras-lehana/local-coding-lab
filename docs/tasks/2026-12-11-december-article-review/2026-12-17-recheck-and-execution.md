@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Cache code checked across all 20 previous 34/34 replies.**
+[Ten-model analysis](../../../reports/2026-12-18-ttl-translated-clock.md) ·
+[3,007 records across 2,419 settings](../../../reports/2026-12-18-experiment-tables-ttl-translated-clock-v1/index.md).
+All 15 distinct pieces of code were run. Fourteen passed all 12 timing
+traces. Qwen4 failed two integer boundary examples, yet it alone
+rejected both invalid inputs. No new model requests. Keep these probes
+separate from the original grade and the editor ranking.
+
+| Progress | Next decision |
+|---|---|
+| Checked | All prior full cache passes, including four extended CPU Bonsai variants and the completed Inkling 2K case. Rechecked event history. |
+| Next independent check | Compare an open unsaved instruction with the saved version, a changed copy and an unavailable source. Verify what the client actually sends. |
+| After independent hardware review | Require a new bounded qualification under changed conditions. Keep the original restart scope closed. Recheck the changed Qwen4 rule and save, then compare Flash-Next, Tandem and eligible compact configurations in the order below. |
+| Next cache replies | Test integer-preserving expiry, invalid lifetimes and Boolean capacity with the same fixture. Keep source hashes, native format and original timing cohort. Include non-perfect answers separately to estimate failure rates. |
+
 **18 December · Large-file and denied-read checks complete.**
 [15 client sessions](../../../reports/2026-12-18-continue-read-boundaries.md) add to the
 four display checks below. With a 131,072-token client setting,

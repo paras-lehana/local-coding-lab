@@ -1,0 +1,2467 @@
+{
+  "original_cohort_rows": 18,
+  "post_run_source_identity_links": 2,
+  "schema": "ttl-clock-translation-v1",
+  "native_requests": 0,
+  "original_grades_changed": false,
+  "deployment_count": 20,
+  "distinct_sources": 15,
+  "trained_checkpoints": 10,
+  "input_seeds": [
+    73,
+    74,
+    75
+  ],
+  "seeds_change_model_sampling": false,
+  "actual_operations_per_complete_trace": 192,
+  "registry": {
+    "benchmarks/checks/coding-v1/ttl_translated_clock.py": "40e8312dfb018ad70115ae1b5203202671c8a217952cb2e27be0144c89db76f0",
+    "benchmarks/checks/coding-v1/ttl_clock_boundaries.py": "4e0059f91a9b3621079fd68da092f8391542977b3b04823fa82357cd98246af0",
+    "reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-native.json": "a4ff83b6323208e959ae9ffe2d72a421079ade839fda9318f11eb1eff08ffabf",
+    "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-native.json": "2f43d7f75975b28f08721ff937ac7d14d276d930a4da81764b34a1530a9438c9",
+    "reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru-native.json": "c67ba658e4e220cc50cbc61b0d103aad87df9dbf9edf8c890bba5bfccefa10ea",
+    "reports/2026-12-16-ttl-constructors-across-archive.json": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81",
+    "reports/2026-12-13-archived-ttl-cache.json": "228ceb59a64385f0359892a45f65d6102e6a8e70da11d94253cff12556b9d0f6",
+    "benchmarks/checks/coding-v1/evaluate.py": "bf64b9d20732ba3dba8caf4a48012fad0d77719d5b44058790077b1738dd217c",
+    "benchmarks/checks/coding-v1/suite.py": "d69a90527dc9939d32c7a7751bb080064fcc24acfeeef97ab8c1fada84bceea5",
+    "reports/2026-12-17-bonsai-plain-ws35-native.json": "a0b894251e0e662d0ef834a14ea2238e1dce8d7bde35da7837a6384059ff7f45",
+    "reports/2026-12-17-bonsai-ws35-one-proposal-native.json": "a9834c439a282559954990158d682cdc8a5d76b7d587d978e4eccdd2a1593c58",
+    "reports/2026-12-14-ttl-clock-boundaries.json": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+  },
+  "constructor_fixture_sha256": "17311638cb54947dbd9afc380b12a6ef3cc5366651782f275dc327ea3973b2f8",
+  "runtime": {
+    "pins.json": "0d5309b156162db355a9d7aee3b7e654f52028847fb1f2dc578d6bc08ddfe1b6",
+    "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+    "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+  },
+  "guest_options": [
+    "run",
+    "-C",
+    "compiler=winch",
+    "-C",
+    "cache=n",
+    "-C",
+    "parallel-compilation=n",
+    "-W",
+    "max-memory-size=134217728",
+    "-W",
+    "fuel=3900000000",
+    "-W",
+    "timeout=8s",
+    "-S",
+    "inherit-env=n",
+    "-S",
+    "inherit-network=n",
+    "-S",
+    "tcp=n",
+    "-S",
+    "udp=n",
+    "-S",
+    "threads=n",
+    "-I",
+    "-B",
+    "-"
+  ],
+  "guard": {
+    "preserved_history_sha256": "1573b9408140e62a43a8a4759fafb22d98ccd76ec7e5d4b42b4eb0afacc22fd1",
+    "monitored_records": 86,
+    "stopping_records": 28,
+    "new_events": 0,
+    "reviewed_plan_sha256": "99a3fcc6055b95cf9fe0616113e937527d6231a64a06f7f2d01b01e00d4e00cf",
+    "runner_sha256": "31933d805f38aef792e1c88997e2fed2613fd163090fcbd2b9be250dd62e977b"
+  },
+  "deployments": [
+    {
+      "profile": "qwen35-4b-q6-gpu33-cpukv4k-lab",
+      "request": "8e3fafb884061a0dcec94fe404b3f2965157103100e49dcda1ae2e2884f01103",
+      "reply": "80584b7fc3927188a04cfa51a17d0c7dcd7037eaa68dbde6b16e68916e2f0246",
+      "source": "88556fef0da1c49cb804be203f6910e910e08d9e6374a230a3c645681375f09a",
+      "raw": false,
+      "roster_id": "M29",
+      "condition": "Q6 GPU33 full coding",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen35-4b-q6-gpu33-cpukv4k-lab",
+      "request": "7f7ebc2c16d5d07509b35d1e05d7801b88b8af50076f8a98da97f9d2055c6696",
+      "reply": "2dc35cfc08de36dd570a7f0421af9d42bd09bf11d01c947156e2e737ca3c8fa6",
+      "source": "88556fef0da1c49cb804be203f6910e910e08d9e6374a230a3c645681375f09a",
+      "raw": false,
+      "roster_id": "M29",
+      "condition": "Q6 GPU33 qualification",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen35-9b-lab",
+      "request": "bbb44888742b3bdd670cfbab65b0d45158ddd2be68d0da93f1a24ac17b1631cd",
+      "reply": "f30de8ee1a153c9d2b150b142ff04e21e8cb1dec473a4c38b4958ef6ba7ea144",
+      "source": "b4bb1a5bef354b069811adbf346f244f6ca4ca457c74458ef48d06e608aeb576",
+      "raw": false,
+      "roster_id": "M17",
+      "condition": "Q4 common coding",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen35-9b-lab",
+      "request": "6457fc4e20020c4c61256d1a36bab0b58ce14085d33cad1c3285a2fe1baa03b6",
+      "reply": "adb8b4b0c113c2938e2f16a03b1468a0948c5fcd4e5bbc48967ead93285b8cc4",
+      "source": "ef0b4887fc0c9ad0a4a874c10d4d801342b47767cc49c7f20ee43b85563284e2",
+      "raw": false,
+      "roster_id": "M17",
+      "condition": "Q4 CPU16K cap 1024",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen35-9b-lab",
+      "request": "675f93b5f094a63959995f9e259bf14bf393d1ff3468f1cc432f94eace87ed92",
+      "reply": "90f0bea741c0e4618f3aab231fa0d6677b369672c58c1f42484d246982f3b728",
+      "source": "30338fb8eaef4666477fbc239d94492098be0a523624cebf4a47141d58f201e8",
+      "raw": false,
+      "roster_id": "M17",
+      "condition": "Q4 CPU16K cap 512",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen3-8b-q4km-cpu16k-hard2g-off-lab",
+      "request": "b837b712091684daadf830dd72c32a819f5a22901e16fa5c3b5c03c265e90ec4",
+      "reply": "75999996d30ded3ded9b063e9dfb53c22058b83906bea89417b48669c70988c7",
+      "source": "efbca5caaf962360896f0b94b401298445bea61c3682c16d72bbadfc8d1b18f8",
+      "raw": false,
+      "roster_id": "M32",
+      "condition": "Q4 CPU16K thinking off",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen3-8b-q4km-gpu37-gpukv12k-hard7g-on-ttl-lab",
+      "request": "f34ea28d969b630771e90cf28c3a3cc32b349df218ec1787354d5737e85529b5",
+      "reply": "b47d699102cc59e00fcdf60b6d46a05af3e5bb737bc186a53eb42299bad36a8e",
+      "source": "d63ce5efab224bf01498e89f99ade36a67911bf20d2a088c9e801540adcf1cd8",
+      "raw": false,
+      "roster_id": "M32",
+      "condition": "Q4 GPU37 native thinking",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "qwen3-8b-q6-ngl28-layerkv12k-hard7g-on-extended-lab",
+      "request": "44c9f15676ba449daa4dbf1896ad8178177ddeae6bef1707fc6f37e2ceabb125",
+      "reply": "8907e5fe71c8869dfef2aebd59e0c0b090b898f7cb4f696f91bec2d292273878",
+      "source": "483d7354a096bd85615135444f97bb90b6a7ba0887571fdef0929d4a7324d754",
+      "raw": false,
+      "roster_id": "M32",
+      "condition": "Q6 GPU28 native thinking",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-qwen4-35b-ggml-q4km-4k-experts4",
+      "request": "6148a684e32d3e95018bda6217e824dc58be025c571975a4a3614cf1cbe0e59d",
+      "reply": "0b46e36a1e54a5a626f561ca4e69c4b7fcdf1f302bc656a06203cabda39d3b06",
+      "source": "345117ddb7addc60c4ff6787cbbf6559b1c734fff8b251d92fe32777305f886b",
+      "raw": false,
+      "roster_id": "M53",
+      "condition": "Q4 experts4 high/512",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 6,
+      "clock_checks": 3
+    },
+    {
+      "profile": "lab-bonsai-2p5-ptq1-4k-gpu30",
+      "request": "a05627ec17cd7c72d5d49b4352efad753f6700f2cefadac718249cb147528aa8",
+      "reply": "3e464ab6102ecbf13189069138c552797b3fc379c164daf6e8b21262705fe51a",
+      "source": "6a56bfc5da195438f15ec4dabdde22dff6837e039c3999281b06844abcd2f64c",
+      "raw": false,
+      "roster_id": "M54",
+      "condition": "PTQ1_0 GPU30",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-dory-4b-q5-k-m-cpu",
+      "request": "3edf3a747913019a91aad0867f2ca3c2d80f69a36e027c5c55d7947de5fb9d03",
+      "reply": "d0d3be8b1d943d8541af82dca0ed3fe5f3fc87dbc34979d5a8a327340e04012e",
+      "source": "f3d9519a1683d0ce38225adab0d887dcb6e178edccaf44eb0f4268b01f64da38",
+      "raw": true,
+      "roster_id": "M19",
+      "condition": "Q5 CPU cap 256",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-k2-mova-iq2-cpu4k-files",
+      "request": "e9c393d38c3cc0aa15fd9309684ffe80ea898a662060d7f5b72785c6e3603bd1",
+      "reply": "d09ef61f02b0eebca183220cae18ccb488eabf3917c92c55feab09eba987c7ac",
+      "source": "24f044eedcc7148d1c5ffb2be3c2f72cfffa4fc9a2c53c5380e9de77b48e24ec",
+      "raw": false,
+      "roster_id": "M20",
+      "condition": "IQ2 CPU high/512",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-bolt74-official-text-cpu4k",
+      "request": "a2824a29373126f0a51958b5a1a67dff2e5ef3f8295a8ba0ebf90874e0d7fc48",
+      "reply": "03cbdcc4a30efb524aa3c82b0ac7c7c154bb1c088f456abc241262fb4ad37b06",
+      "source": "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174",
+      "raw": false,
+      "roster_id": "M21",
+      "condition": "Official CPU QAD thinking off",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-flint11-intact-iq2-cpu2k",
+      "request": "28cde013d2b8115ad7f7871dc3a99d75948fb8606fa8925eca893827ec4173dc",
+      "reply": "f5409a952f72547b2d13b6daaa8c8434832461444d64cd75d70e0c7d43f4dec3",
+      "source": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+      "raw": false,
+      "roster_id": "M18",
+      "condition": "Intact IQ2 CPU 2.5 GiB resident",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "lab-flint11-intact-iq2-cpu2k",
+      "request": "885fa5ce747aad2bfaf146c353201502237ffd2f116899e5d0c02ac5946d9f85",
+      "reply": "3f697f0ff4ac2419c95f407dd5dd9856005039782daff768be895b2993f96caa",
+      "source": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+      "raw": false,
+      "roster_id": "M18",
+      "condition": "Intact IQ2 CPU 3.5 GiB resident",
+      "native_archive": "2026-12-13-archived-ttl-cache.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "Inkling Compact32 CPU2K cap128",
+      "request": "e55784af56eb4076620458c9bbcd51ba87d29cfbeccbea900500188767029943",
+      "reply": "59e81a43bb435595f40653a843f7499032e91a3af3c2ec7e56bfc991a2115487",
+      "source": "e4b35146f44120b7a8a9f10d8833b8a3e81585bc7c9e68d0ae16f296b55fe86a",
+      "raw": false,
+      "roster_id": "M26",
+      "condition": "Compact32 CPU2K cap128",
+      "native_archive": "2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-native.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "Bonsai PTQ1 extended MTP",
+      "request": "ed676da4670f43270a63508990359a4c580b2ccc65be654e86f797676e7b941a",
+      "reply": "5fea145094b0a5667feee34adec314df93b55a6a52590a2bf17ec2fc5b86e0e3",
+      "source": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+      "raw": false,
+      "roster_id": "M54",
+      "condition": "PTQ1 extended MTP",
+      "native_archive": "2026-12-17-bonsai-extended-frozen-ttl-lru-native.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "Bonsai PTQ1 extended plain",
+      "request": "f546e2ebf291fd939320be5bb6d250e40594315c83f9b476a69d7e5afaacbfee",
+      "reply": "3dabd8230066e894b1ada7422bf16ae011617b17c9cfcfec8c16d11c27770af8",
+      "source": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+      "raw": false,
+      "roster_id": "M54",
+      "condition": "PTQ1 extended plain",
+      "native_archive": "2026-12-17-bonsai-plain-extended-frozen-ttl-lru-native.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "Bonsai PTQ1 plain 3.5 GiB",
+      "request": "98cc8df69a970516a5c85d240c25279c98cd1669bbcb3c14988aaa57c4abdb5b",
+      "reply": "c84ca1d612033b5e3d25c430c76173b0797ff8b8e7bc76319c4b57ba90ab277c",
+      "source": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+      "raw": false,
+      "roster_id": "M54",
+      "condition": "PTQ1 plain 3.5 GiB",
+      "native_archive": "2026-12-17-bonsai-plain-ws35-native.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    },
+    {
+      "profile": "Bonsai PTQ1 MTP 3.5 GiB",
+      "request": "21282cdc833f55de5ff0eac8c217a997c916a1038d4fe81b146a294816567a04",
+      "reply": "6c49b8ff92792720f5cdc6fc4b185a88a64ca9479bf1783d56fa9d2f8a1266c2",
+      "source": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+      "raw": false,
+      "roster_id": "M54",
+      "condition": "PTQ1 MTP 3.5 GiB",
+      "native_archive": "2026-12-17-bonsai-ws35-one-proposal-native.json",
+      "frozen_checks": 34,
+      "trace_passes": 12,
+      "clock_checks": 5
+    }
+  ],
+  "source_results": {
+    "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 310562816,
+        "free_ram_min_bytes": 13942710272,
+        "packet_sha256": "c6756e364b4827992a9f5cc3f55c6e46ebd561ea4f70dcd725804d5ded929118",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "2c2b16eb1831eb4e8e9ef35de23b0ba039afe25191f9881a5c17fdde39a1f659",
+        "completed_utc": "2026-12-17T19:58:33.259283+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "e4b35146f44120b7a8a9f10d8833b8a3e81585bc7c9e68d0ae16f296b55fe86a": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 310042624,
+        "free_ram_min_bytes": 13764816896,
+        "packet_sha256": "b0331e13251da3637ec4dc35595028d41bcc4b9f368c8b6039e26f06861708f2",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "e4b35146f44120b7a8a9f10d8833b8a3e81585bc7c9e68d0ae16f296b55fe86a",
+        "completed_utc": "2026-12-17T19:58:38.498943+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "24f044eedcc7148d1c5ffb2be3c2f72cfffa4fc9a2c53c5380e9de77b48e24ec": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 310460416,
+        "free_ram_min_bytes": 13745115136,
+        "packet_sha256": "2581cfb6d496f63d4f3c891d78738da7ec71933d5be07ac6effa830df8fd6e4a",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "24f044eedcc7148d1c5ffb2be3c2f72cfffa4fc9a2c53c5380e9de77b48e24ec",
+        "completed_utc": "2026-12-17T19:58:43.901483+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "30338fb8eaef4666477fbc239d94492098be0a523624cebf4a47141d58f201e8": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.516,
+        "peak_host_bytes": 310259712,
+        "free_ram_min_bytes": 13731270656,
+        "packet_sha256": "ba925a81a5997f1ddb0da1deeb5e533dc8f0e72acb4eee2033f95e9b4ed521ee",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "30338fb8eaef4666477fbc239d94492098be0a523624cebf4a47141d58f201e8",
+        "completed_utc": "2026-12-17T19:58:49.398067+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "345117ddb7addc60c4ff6787cbbf6559b1c734fff8b251d92fe32777305f886b": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.375,
+        "peak_host_bytes": 309997568,
+        "free_ram_min_bytes": 13702606848,
+        "packet_sha256": "f9c325adeabe7e109f4d9cfec2a9796d72980d1e2ef144c4afd5350e834b3fd4",
+        "stdout_sha256": "9b95b16bdc6ab2587d19e6c81fe7bec3cd5a85bd1d8908a9afc554ebd9669fc1",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "345117ddb7addc60c4ff6787cbbf6559b1c734fff8b251d92fe32777305f886b",
+        "completed_utc": "2026-12-17T19:58:54.722744+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "value-error",
+        "nan_retains_value": null,
+        "boolean_capacity": "value-error",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": false,
+          "exception_type": "AssertionError",
+          "message": "one integer tick remains at a large clock reading"
+        },
+        "large_integer_ttl": {
+          "passed": false,
+          "exception_type": "AssertionError",
+          "message": "exact integer TTL leaves one tick at zero"
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 0,
+        "large_lifetime": 0
+      }
+    },
+    "483d7354a096bd85615135444f97bb90b6a7ba0887571fdef0929d4a7324d754": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.375,
+        "peak_host_bytes": 310116352,
+        "free_ram_min_bytes": 13670506496,
+        "packet_sha256": "0a51c6282143087c3816f5b7ede6e66a64a11745f1be0b10d9b680327f06f119",
+        "stdout_sha256": "1aa33ffce1e9841b12f6b385d3cae28de3801f898c243bb80bca79b314fa30a2",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "483d7354a096bd85615135444f97bb90b6a7ba0887571fdef0929d4a7324d754",
+        "completed_utc": "2026-12-17T19:59:00.069411+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": false,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "6a56bfc5da195438f15ec4dabdde22dff6837e039c3999281b06844abcd2f64c": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 310128640,
+        "free_ram_min_bytes": 13511823360,
+        "packet_sha256": "7c553b813bddcf456808af629bec72553e0cd33849c3b42f919392b0ccabc260",
+        "stdout_sha256": "880f7094aea71d8832b0f5a34c88a419789feaa0fcdb6f265f9360d38487fdd6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "6a56bfc5da195438f15ec4dabdde22dff6837e039c3999281b06844abcd2f64c",
+        "completed_utc": "2026-12-17T19:59:05.300844+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "value-error",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "88556fef0da1c49cb804be203f6910e910e08d9e6374a230a3c645681375f09a": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 309583872,
+        "free_ram_min_bytes": 13583220736,
+        "packet_sha256": "9f4cff70f81896d3286b9d6e16ef023c07ed9b5157e2d3ae34238eaaf2f8b50c",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "88556fef0da1c49cb804be203f6910e910e08d9e6374a230a3c645681375f09a",
+        "completed_utc": "2026-12-17T19:59:10.869578+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.531,
+        "peak_host_bytes": 310104064,
+        "free_ram_min_bytes": 13553205248,
+        "packet_sha256": "540916ba753bc2f7470a6a15404543a2682988fdca209cd0e04c356eac9e5c4a",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "89dcb9b8a5dd5b178a95943e9ce80ff6e0bf16e0dd050f391ce337e9ffde74b7",
+        "completed_utc": "2026-12-17T19:59:16.282604+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.313,
+        "peak_host_bytes": 310206464,
+        "free_ram_min_bytes": 13620207616,
+        "packet_sha256": "cf4292e4d3e09862bbbd3fa76f25f3d3f0f5a033f02199adf2f0e99da3188533",
+        "stdout_sha256": "880f7094aea71d8832b0f5a34c88a419789feaa0fcdb6f265f9360d38487fdd6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "ab275aabe7f12e5f30d4d3432c5e4f39c392a7fac74c5e172d554af637849174",
+        "completed_utc": "2026-12-17T19:59:21.415880+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "value-error",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "b4bb1a5bef354b069811adbf346f244f6ca4ca457c74458ef48d06e608aeb576": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.531,
+        "peak_host_bytes": 310292480,
+        "free_ram_min_bytes": 13556158464,
+        "packet_sha256": "04388fcb12a1d545f5f24ab20767057b787c1775a0ada1f767229f7b1abe04b0",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "b4bb1a5bef354b069811adbf346f244f6ca4ca457c74458ef48d06e608aeb576",
+        "completed_utc": "2026-12-17T19:59:26.741983+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "d63ce5efab224bf01498e89f99ade36a67911bf20d2a088c9e801540adcf1cd8": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.375,
+        "peak_host_bytes": 310108160,
+        "free_ram_min_bytes": 13564809216,
+        "packet_sha256": "8235553f70abc1c3a5ceb05f447470bdb8c64ca2fffdb34ab5b6714fc74dfb94",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "d63ce5efab224bf01498e89f99ade36a67911bf20d2a088c9e801540adcf1cd8",
+        "completed_utc": "2026-12-17T19:59:32.128454+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "ef0b4887fc0c9ad0a4a874c10d4d801342b47767cc49c7f20ee43b85563284e2": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 310124544,
+        "free_ram_min_bytes": 13386723328,
+        "packet_sha256": "58d29a278ac2d6f0369494241b7b28d84810f332e1649bab18a7c01c1dea880b",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "ef0b4887fc0c9ad0a4a874c10d4d801342b47767cc49c7f20ee43b85563284e2",
+        "completed_utc": "2026-12-17T19:59:37.495319+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "efbca5caaf962360896f0b94b401298445bea61c3682c16d72bbadfc8d1b18f8": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 309362688,
+        "free_ram_min_bytes": 13409673216,
+        "packet_sha256": "38964ea6f6872b85e9f78edd16675a8ee9bc13a96403b245482ce09753a51fdd",
+        "stdout_sha256": "7972f602fd77475ab2f9dea0e41680bc96016ee04080d464ac02071ac697eb90",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "efbca5caaf962360896f0b94b401298445bea61c3682c16d72bbadfc8d1b18f8",
+        "completed_utc": "2026-12-17T19:59:42.739471+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "f3d9519a1683d0ce38225adab0d887dcb6e178edccaf44eb0f4268b01f64da38": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.531,
+        "peak_host_bytes": 309747712,
+        "free_ram_min_bytes": 13351362560,
+        "packet_sha256": "372d03cbb8660b299a9db0560ac784b1929f05375dbf105afaa3b489ec61820a",
+        "stdout_sha256": "880f7094aea71d8832b0f5a34c88a419789feaa0fcdb6f265f9360d38487fdd6",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "f3d9519a1683d0ce38225adab0d887dcb6e178edccaf44eb0f4268b01f64da38",
+        "completed_utc": "2026-12-17T19:59:48.025825+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "value-error",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    }
+  },
+  "controls": {
+    "reference": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.969,
+        "peak_host_bytes": 325693440,
+        "free_ram_min_bytes": 13693542400,
+        "packet_sha256": "852bef109ad43d6eeea8bed0db41ba0224d63451f71c3b671dab6c87b3c28562",
+        "stdout_sha256": "7109a153dc5db53e16c2448d0c98ab7eec9299859948df065b9fc8efdba3f7f9",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "c8a9cee82adc905b5d247f2e49795ae1a31b665f737cb2ce1e2df27475ca5389",
+        "completed_utc": "2026-12-17T19:58:17.306829+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "value-error",
+        "nan_retains_value": null,
+        "boolean_capacity": "value-error",
+        "float_capacity": "value-error",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 3,
+        "large_lifetime": 3
+      }
+    },
+    "float-clock": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.297,
+        "peak_host_bytes": 310173696,
+        "free_ram_min_bytes": 13855813632,
+        "packet_sha256": "f006ad448254f1da5e6eb61e4342fc38580d32602912b8899e6f5ff75669ef06",
+        "stdout_sha256": "1cb8e37b923409a89fc6b87ebf863d7a7b11e28e9b82bad1d079f89b8f2f52ee",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "88b6b87a9e91cbd2a60b80493ad48d1bc11c899da5c34fcc3fb6345ae3df7824",
+        "completed_utc": "2026-12-17T19:58:22.646714+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "accepted",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": false,
+          "exception_type": "AssertionError",
+          "message": "one integer tick remains at a large clock reading"
+        },
+        "large_integer_ttl": {
+          "passed": false,
+          "exception_type": "AssertionError",
+          "message": "exact integer TTL leaves one tick at zero"
+        },
+        "expired_most_recent": {
+          "passed": true
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 97
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          },
+          {
+            "passed": true,
+            "steps": 192,
+            "observations": 94
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 1,
+            "tick": 0,
+            "observations": 1,
+            "reason": "absent"
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": false,
+            "step": 11,
+            "tick": 6,
+            "observations": 7,
+            "reason": "unexpected-value"
+          },
+          {
+            "passed": false,
+            "step": 11,
+            "tick": 6,
+            "observations": 7,
+            "reason": "unexpected-value"
+          },
+          {
+            "passed": false,
+            "step": 11,
+            "tick": 6,
+            "observations": 7,
+            "reason": "unexpected-value"
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 3,
+        "exact_fraction": 3,
+        "large_integer": 0,
+        "large_lifetime": 0
+      }
+    },
+    "purge-oldest-only": {
+      "exit": {
+        "returncode": 0,
+        "host_stop": false,
+        "elapsed_seconds": 2.453,
+        "peak_host_bytes": 309809152,
+        "free_ram_min_bytes": 13886160896,
+        "packet_sha256": "3a02fc5a8fda5563ca65f94cc25a4ee2fd24194c4dc59ec316842eac0ea0a505",
+        "stdout_sha256": "4a11d298f3f2c8b3ad2f9a6040c6275bc782795a086916bb909c13661cb82c8b",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "source_sha256": "14e716b707a29e2ea9901e2fd873f4ab3bb878b723b7f31afd3061898c2f9f2e",
+        "completed_utc": "2026-12-17T19:58:27.930067+00:00"
+      },
+      "constructor": {
+        "nan_ttl": "accepted",
+        "nan_retains_value": true,
+        "boolean_capacity": "accepted",
+        "float_capacity": "accepted",
+        "positive_fractional_ttl": "accepted",
+        "fractional_exact_expiry": true
+      },
+      "clock": {
+        "fractional_clock": {
+          "passed": true
+        },
+        "large_integer_clock": {
+          "passed": true
+        },
+        "large_integer_ttl": {
+          "passed": true
+        },
+        "expired_most_recent": {
+          "passed": false,
+          "exception_type": "AssertionError",
+          "message": "the least recent live entry is retained"
+        },
+        "replacement_at_capacity": {
+          "passed": true
+        }
+      },
+      "trace": {
+        "zero": [
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          }
+        ],
+        "exact_fraction": [
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          }
+        ],
+        "large_integer": [
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          }
+        ],
+        "large_lifetime": [
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          },
+          {
+            "passed": false,
+            "step": 6,
+            "tick": 3,
+            "observations": 3,
+            "reason": "absent"
+          }
+        ]
+      },
+      "passed_by_scale": {
+        "zero": 0,
+        "exact_fraction": 0,
+        "large_integer": 0,
+        "large_lifetime": 0
+      }
+    }
+  }
+}

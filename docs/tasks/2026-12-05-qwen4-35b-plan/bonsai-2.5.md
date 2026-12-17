@@ -1,5 +1,7 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The GPU30 answer and all four extended CPU replies passed 12/12 traces and 5/5 clock checks. CPU plain and one-proposal MTP at 2.75 and 3.5 GiB produced one identical implementation. Only the separate GPU30 reply rejected Boolean capacity. Both implementations retained a value with a NaN lifetime. The CPU runs still exceed 20 minutes. The original 34/34 score stays separate. This was a replay of returned code.
+
 **17 December. PQ2_0 passes at batch 64.** The matched draft-free CPU run
 changed batch and microbatch only. It returned byte-identical Python to
 the completed PTQ1_0 and Q2_0 runs and passed 6/6 in 1,149.83 seconds.

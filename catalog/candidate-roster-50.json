@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-candidate-roster-v1",
-  "review_date": "2026-12-17",
+  "review_date": "2026-12-18",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
   "counting_note": "58 distinct response-observed identities across 58 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
@@ -1005,12 +1005,16 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Physical E duplicate retired. The exact named C staging copy remains through the existing junction. The immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
         "cache_constructor_behavior": "All three archived perfect scores accepted Boolean capacity and NaN TTL. The NaN values remained readable.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "All three Q4 answers, including the CPU16K 512 and 1024 caps, passed 12/12 traces and 5/5 clock checks. All three accepted Boolean capacity and retained a value with a NaN lifetime."
       },
       "model_report": "docs/tasks/2026-12-03-qwen9/2026-12-03-qwen35-9b-v0.13.1.md",
       "evidence_reference": "reports/2026-12-03-qwen35-9b-q4-greetings.json",
       "checklist_evidence": {
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json",
           "evidence_sha256": "0a55a126ff895f73c8b08b068f49cd5484277ca42b24f05d8d566dadba90abe9"
@@ -1022,6 +1026,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -1070,7 +1078,8 @@
         "report_retirement_review": "pending-for-current-campaign",
         "cache_constructor_behavior": "Both exact cache replies share one source. It rejected Boolean capacity and accepted NaN TTL, retaining the value afterward.",
         "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The intact Flint 1.1 file took 28.23 s. Keep its result separate from the first Flint release.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "Intact IQ2 on CPU at 2.5 and 3.5 GiB produced identical code. It passed 12/12 traces and 5/5 clock checks, accepted Boolean capacity and retained a value with a NaN lifetime. This result says nothing about pruned weights."
       },
       "model_report": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
       "evidence_reference": "reports/2026-12-10-flint-cpu2k-low-post-watchdog-native.json",
@@ -1086,8 +1095,14 @@
         ]
       },
       "checklist_evidence": {
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json",
           "evidence_sha256": "d5ed8e6146904630f4dbb27717b880d95b41e7533eb8e8df4f41c75c6aed760b"
@@ -1099,6 +1114,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
           "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -1147,14 +1166,21 @@
         "report_retirement_review": "Exact inactive Q5_K_M was retired after matching its complete test evidence and restore range. Unfinished workflow cells remain open with restoration pins.",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean capacity and retained the value after accepting a NaN TTL.",
         "protected_path_replay": "0 exact, 0 other completed, 6 ungraded. All six loop controls hit their output cap. Compare time to first usable text before extending the allowance.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The Q5 CPU cap256 answer passed 12/12 traces and 5/5 clock checks. It rejected Boolean capacity and retained a value with a NaN lifetime. It was the only unfenced implementation among the 20 selected replies."
       },
       "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
       "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json",
       "retirement_reference": "reports/2026-12-10-dory4b-retirement-for-sarvam-m.json",
       "checklist_evidence": {
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
           "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
@@ -1166,6 +1192,10 @@
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
           "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -1214,11 +1244,18 @@
         "report_retirement_review": "The verified IQ2_XXS file was rotated for Sarvam with an immutable restore pin. Remaining trials require exact artifact restore and fresh admission.",
         "cache_constructor_behavior": "The exact archived cache accepted Boolean capacity and NaN TTL. The NaN value remained readable.",
         "protected_path_replay": "2 exact, 0 other completed, 6 ungraded. The two exact replies came from IQ2. The Q1 cases included four token limits and an empty stop.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The IQ2 CPU high/512 answer passed 12/12 traces and 5/5 clock checks. It accepted Boolean capacity and retained a value with a NaN lifetime."
       },
       "checklist_evidence": {
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
           "evidence_sha256": "57db44294c9633db9652ce498c1ce933370cae9589b9272758e335c476cc31ca"
@@ -1254,6 +1291,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json",
           "evidence_sha256": "6ec2d5132b71cf3aecb899c4053323e0b30f3889175c0b95bae94f28f3ed934f"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       },
       "model_report": "docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md",
@@ -1315,13 +1356,20 @@
         "report_retirement_review": "The 20.51 GiB official text GGUF was retired after its full local hash and pinned restore-prefix checks. Keep the projector and reopen TypeScript, long-workspace, live editor and full screenshot cases after restoration.",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean capacity and retained the value after accepting a NaN TTL.",
         "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The official 74B text pack took 39.47 s. This test used no projector.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The official CPU QAD answer with thinking disabled passed 12/12 traces and 5/5 clock checks. It rejected Boolean capacity and retained a value with a NaN lifetime."
       },
       "model_report": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
       "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
       "checklist_evidence": {
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
           "evidence_sha256": "4d694f7405add580d3d291db2e0d7914979c6e436ea656a403e3e68c9f9cb427"
@@ -1349,6 +1397,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-bolt74-rotation.json",
           "evidence_sha256": "8267f2fa6cfb63a102f7f3a3609b78b3aa846d4abb1f0310bb7e86e8690a25db"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -1756,7 +1808,10 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Verified the closed IQ2_XXS removal receipt and current absent file. Restore pin and both isolated coding grades are preserved. Higher precision, full editor work and context remain open.",
         "protected_path_replay": "4 exact, 0 other completed, 0 ungraded. Compact32 and the larger IQ2 pack both copied the filename. Minimal effort took 63.80 and 112.56 s respectively.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The completed Compact32 CPU 2K cap128 answer passed 12/12 traces and 5/5 clock checks. It accepted Boolean capacity and retained a value with a NaN lifetime. The separate 4K file replay ended without an answer. Keep the portable IQ2 result of 4/34 outside this selected group.",
+        "compact32_final_replay_ram_stop": "The first cold 4K replay at cap128 stopped during prefill at the RAM guard. No graded answer.",
+        "compact32_final_replay_hardware_stop": "The second CPU-only 4K replay at cap128 was interrupted by a 0x124 reboot with a WHEA memory event. No answer or closure receipt. Preserve this exact scope."
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
       "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
@@ -1784,17 +1839,38 @@
           "evidence_reference": "reports/2026-12-17-inkling32-lantern-unchanged-live-continue.json",
           "evidence_sha256": "ed60a891c8aa6d8bf7d41f2287ea0a8ce7010d09b56594c7901e39b1dcfe0d4d"
         },
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-16-inkling32-transfer-completed.json",
           "evidence_sha256": "fe4e9e8b7d23cdbc6eca966576c232548e61d1849822efa502671ce10f7da052"
         },
-        "compact32_supplied_file_reasoning": {"evidence_reference": "reports/2026-12-17-inkling32-linked-budget-output-controls-native.json", "evidence_sha256": "dbd799470899cfa60e5e410b83bc4967d4214293a00eadb824d3179ff686a954"},
-        "compact32_frozen_ttl_lru": {"evidence_reference": "reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-native.json", "evidence_sha256": "a4ff83b6323208e959ae9ffe2d72a421079ade839fda9318f11eb1eff08ffabf"},
-        "compact32_four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-inkling32-four-attachment-implementation-native.json", "evidence_sha256": "1652b30cbcf9fd91f53b2d72fce30259ee0d9096aa073fac9f4b9c2e0469fb3c"},
-        "compact32_four_attachment_cap32": {"evidence_reference": "reports/2026-12-17-inkling32-four-attachment-cap32-native.json", "evidence_sha256": "e8bd973418861a67febe9a139bc28472c81da0b9aedd94501135e03fe97b700a"},
-        "compact32_four_attachment_cap32_retry": {"evidence_reference": "reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.json", "evidence_sha256": "627129a25b56d1e336cfeddb046585c4e3bc48e1486c23e12fd40a0c1f002c40"},
-        "strata_cuda_expert_allocation": {"evidence_reference": "reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.json", "evidence_sha256": "76baadfa175b1a5a552e9f091a8c5363ee855316ceee34ec93f67fa0a1a66f73"},
+        "compact32_supplied_file_reasoning": {
+          "evidence_reference": "reports/2026-12-17-inkling32-linked-budget-output-controls-native.json",
+          "evidence_sha256": "dbd799470899cfa60e5e410b83bc4967d4214293a00eadb824d3179ff686a954"
+        },
+        "compact32_frozen_ttl_lru": {
+          "evidence_reference": "reports/2026-12-17-inkling32-cpu2k-frozen-ttl-cap128-native.json",
+          "evidence_sha256": "a4ff83b6323208e959ae9ffe2d72a421079ade839fda9318f11eb1eff08ffabf"
+        },
+        "compact32_four_attachment_implementation": {
+          "evidence_reference": "reports/2026-12-17-inkling32-four-attachment-implementation-native.json",
+          "evidence_sha256": "1652b30cbcf9fd91f53b2d72fce30259ee0d9096aa073fac9f4b9c2e0469fb3c"
+        },
+        "compact32_four_attachment_cap32": {
+          "evidence_reference": "reports/2026-12-17-inkling32-four-attachment-cap32-native.json",
+          "evidence_sha256": "e8bd973418861a67febe9a139bc28472c81da0b9aedd94501135e03fe97b700a"
+        },
+        "compact32_four_attachment_cap32_retry": {
+          "evidence_reference": "reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.json",
+          "evidence_sha256": "627129a25b56d1e336cfeddb046585c4e3bc48e1486c23e12fd40a0c1f002c40"
+        },
+        "strata_cuda_expert_allocation": {
+          "evidence_reference": "reports/2026-12-17-strata-inkling-borrow-expert-allocation-stop.json",
+          "evidence_sha256": "76baadfa175b1a5a552e9f091a8c5363ee855316ceee34ec93f67fa0a1a66f73"
+        },
         "common_coding": {
           "evidence_reference": "reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-native.json",
           "evidence_sha256": "a1d5a53a79915074fdeb37eebae9b5e580a1b8f3cec1d13b41077652c5e7252c"
@@ -1814,6 +1890,18 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-13-inkling-iq2-retirement-receipt-review.json",
           "evidence_sha256": "9a05005532ae7f3e71868ab2618767abfcc31b57211b07055db0c6270fb7c483"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
+        },
+        "compact32_final_replay_ram_stop": {
+          "evidence_reference": "reports/2026-12-17-inkling32-lantern-final-request-cap128-memory-stop.json",
+          "evidence_sha256": "34a4327a5101895c2e9fe965619418714dfe8bf30b88a6037c749e3e6de54ffa"
+        },
+        "compact32_final_replay_hardware_stop": {
+          "evidence_reference": "reports/2026-12-18-inkling32-lantern-final-request-cap128-whea124.json",
+          "evidence_sha256": "f083e9e45ac9e8a02e643bf6850a4e5e04d7f105ac00ec27cdce6276cb44b408"
         }
       }
     },
@@ -1859,7 +1947,7 @@
         "long_context": "Q4 and Q8 have native 1,029-token controls. The 4,125-token joined layout restored 4,121 tokens on repeat and zero after a middle edit. Split profiles at 4,129, 8,212 and 12,260 tokens restored 1,951, 3,992 and 6,016 after edits, with 102 MiB K/V in a 16K CPU slot. A 32K slot with the same 4,129-token input doubled K/V to 204 MiB and matched every answer. At 18,421 occupied tokens in the 32K slot, repeat restored 18,417 tokens and the middle edit restored 9,097. The three source-backed turns scored 7/7 facts and 3/6 exact citations. Larger occupied inputs and live editor retrieval remain open. At 30,724 verified prompt tokens in one 32K slot, the Q4 CPU control reached 28,880 prefilled tokens by its 900-second deadline. The KV arena held 108 MiB and one recurrent checkpoint used 19.27 MiB. Batch 32 subsequently reproduced the entire matched 18,421-token answer about 42 seconds sooner.",
         "useful_precision_and_settings": "All three 2K CPU runs received an identical 352-token rendering and used q8_0 KV with thinking off. Q6 and Q4 emitted unfinished source at the 1,024-token cap in 50.09 and 63.81 seconds. Q8 streamed partial source before the physical RAM stop at 2.972 GiB. No complete source grades. The separate 16K precision, Q6/Q8 Indic, and 4,096-output TypeScript and JavaScript comparisons remain open.",
         "model_specific_usp": "Native compact CPU, supplied history and the paired screenshot fixture are measured. Hindi source and identifier tests and an additional unseen screenshot remain open.",
-        "live_vscode_latest": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
+        "live_vscode_latest": "The exact unchanged cued opening received a verified missing-primary error and then read the real omission index. Repeated calls produced no exact abstention or saved edit.",
         "seeds_and_held_out": "Observed greedy and three sampled seeds, with an exact seed-75 replay, on the frozen Q4 inventory task. Seed 74 scored 6/10 frozen and 8/18 carried-stock. Three replies were screened by the original grader and follow-up exact-source diagnostics are reported separately. The matched Q6 reached 4/10 frozen and 3/18 carried-stock, with three screened replies. The native Q8 run reached 4/10 frozen and 1/18 carried-stock, with 2/18 in a separate reviewed diagnostic. Other tasks and modes stay open.",
         "report_retirement_review": "Historical Q8 retirement is documented. Both Q8_0 and Q6_K are now retained for the same-runtime comparison. Expanded tests remain open.",
         "supplied_source_replay": "The Q4 citation-enum continuation supplied six archived source bodies and finished with 3/9 facts and 1/8 exact citations. It executed no new file reads.",
@@ -1900,27 +1988,77 @@
         "live_q6_lantern_link_cue_omitted": "The exact unchanged cued opening received a verified missing-primary error and then read the real omission index. Repeated calls produced no exact abstention or saved edit.",
         "verified_omission_interventions": "With the same Q4 4K profile, the host absence sentence and the empty-array schema each returned exact abstention with zero decoded image tokens.",
         "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The 2K Q8 run finished in 0.89 s. It also passed the separate verbatim-cue test in 1.61 s.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "file_previous_answer_format": "Q4, Q6 and Q8 together produced 4/24 exact answers with optional reading and 24/24 with a required read. Twenty responses carried an obsolete value alongside the read call.",
+        "live_vscode_dec04_q8_deferral": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured."
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
-        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
-        "live_q6_lantern_baseline": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-baseline-live-continue.json", "evidence_sha256": "4dd43707db023bcd1e476484f2f23af6dd2c8dc48cdbdece4eac07edc4233724"},
-        "live_q6_lantern_link_cue": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-live-continue.json", "evidence_sha256": "7723854bee644466bb6dc17674544ed6aa8d74b6c12edf44d6fe7d2ed43c0f32"},
-        "live_q6_lantern_link_cue_8k": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue.json", "evidence_sha256": "8f589affe5e078bc9d2f9dfe79cbcf26043da50c762d9f7965c763ecb4934644"},
-        "live_q6_lantern_link_cue_recovered": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-recovered-live-continue.json", "evidence_sha256": "4cbac56518a41289bb028b352b623c1de578d9abfd3831f54e505679bca1288c"},
-        "live_q6_lantern_link_cue_omitted": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-omitted-live-continue.json", "evidence_sha256": "d214e65a43179c705220bf3e780502e95a583407db2510256bf0c402636bd42e"},
-        "occupied_30724_batch16_ladder": {"evidence_reference": "reports/2026-12-17-qwen35-q4-30724-b16-context-ladder-native.json", "evidence_sha256": "f644dcd020117bbe8fae744ff11ac763a2a2c1123462815512aaf5e3d17b9b56"},
-        "occupied_30724_batch32_cold": {"evidence_reference": "reports/2026-12-16-qwen35-q4-30724-batch32-cold-native.json", "evidence_sha256": "6c125806959b6c8893b52c29cf9dcc83e04dab54bab52a529b0a21522aabee01"},
-        "verified_omission_interventions": {"evidence_reference": "reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json", "evidence_sha256": "361ff8b1c71e24fa2bdaf4570451f0179e48ec3302a6b6ef53df784a7700411b"},
-        "matched_source_implementation": {"evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json", "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"},
-        "implementation_prompt_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json", "evidence_sha256": "ed540b90c3326bba576d50e3770774c9158f843544eefe6e79f6181a36f10bae"},
-        "matched_editor_attachment_q8": {"evidence_reference": "reports/2026-12-16-qwen35-q8-continue-read-only-audit.json", "evidence_sha256": "6119da9f9854d38cac45c26400283700ee5ff2c7c6d158c70b6b9fd17e428832"},
-        "matched_editor_attachment_q4": {"evidence_reference": "reports/2026-12-16-qwen35-q4-continue-read-only-audit.json", "evidence_sha256": "a590c697024d2c5e3a62d8fb653459d9b39671d7415b1d34835584eaec1904ba"},
-        "native_screenshot_output_contract": {"evidence_reference": "reports/2026-12-16-qwen35-q6-4k-typed-severity-audit.json", "evidence_sha256": "8889d44d385453a28e80067b10248dbb1146ea14b5b548650c015665a5db471a"},
-        "native_screenshot_precision_comparison": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4k-typed-severity-audit.json", "evidence_sha256": "b38a5153f84b1be82233bcc77366c12671a8afddd080c2998b4d9bdf39c3cde4"},
-        "matched_editor_attachment_api_replay": {"evidence_reference": "reports/2026-12-16-qwen35-q6-continue-read-only-audit.json", "evidence_sha256": "2f6947282142694e1a506cdfe4580fca626334afaf0b2e576e9016efe912c9f2"},
+        "protected_path_replay": {
+          "evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json",
+          "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"
+        },
+        "live_q6_lantern_baseline": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-baseline-live-continue.json",
+          "evidence_sha256": "4dd43707db023bcd1e476484f2f23af6dd2c8dc48cdbdece4eac07edc4233724"
+        },
+        "live_q6_lantern_link_cue": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-live-continue.json",
+          "evidence_sha256": "7723854bee644466bb6dc17674544ed6aa8d74b6c12edf44d6fe7d2ed43c0f32"
+        },
+        "live_q6_lantern_link_cue_8k": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue.json",
+          "evidence_sha256": "8f589affe5e078bc9d2f9dfe79cbcf26043da50c762d9f7965c763ecb4934644"
+        },
+        "live_q6_lantern_link_cue_recovered": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-recovered-live-continue.json",
+          "evidence_sha256": "4cbac56518a41289bb028b352b623c1de578d9abfd3831f54e505679bca1288c"
+        },
+        "live_q6_lantern_link_cue_omitted": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-omitted-live-continue.json",
+          "evidence_sha256": "d214e65a43179c705220bf3e780502e95a583407db2510256bf0c402636bd42e"
+        },
+        "occupied_30724_batch16_ladder": {
+          "evidence_reference": "reports/2026-12-17-qwen35-q4-30724-b16-context-ladder-native.json",
+          "evidence_sha256": "f644dcd020117bbe8fae744ff11ac763a2a2c1123462815512aaf5e3d17b9b56"
+        },
+        "occupied_30724_batch32_cold": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-30724-batch32-cold-native.json",
+          "evidence_sha256": "6c125806959b6c8893b52c29cf9dcc83e04dab54bab52a529b0a21522aabee01"
+        },
+        "verified_omission_interventions": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json",
+          "evidence_sha256": "361ff8b1c71e24fa2bdaf4570451f0179e48ec3302a6b6ef53df784a7700411b"
+        },
+        "matched_source_implementation": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-attachment-implementation.json",
+          "evidence_sha256": "916c415412af67749161358cfeba490412a6605e064f55a795fd33d16fc539aa"
+        },
+        "implementation_prompt_controls": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-source-order-and-cue-implementation.json",
+          "evidence_sha256": "ed540b90c3326bba576d50e3770774c9158f843544eefe6e79f6181a36f10bae"
+        },
+        "matched_editor_attachment_q8": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q8-continue-read-only-audit.json",
+          "evidence_sha256": "6119da9f9854d38cac45c26400283700ee5ff2c7c6d158c70b6b9fd17e428832"
+        },
+        "matched_editor_attachment_q4": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-continue-read-only-audit.json",
+          "evidence_sha256": "a590c697024d2c5e3a62d8fb653459d9b39671d7415b1d34835584eaec1904ba"
+        },
+        "native_screenshot_output_contract": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q6-4k-typed-severity-audit.json",
+          "evidence_sha256": "8889d44d385453a28e80067b10248dbb1146ea14b5b548650c015665a5db471a"
+        },
+        "native_screenshot_precision_comparison": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4k-typed-severity-audit.json",
+          "evidence_sha256": "b38a5153f84b1be82233bcc77366c12671a8afddd080c2998b4d9bdf39c3cde4"
+        },
+        "matched_editor_attachment_api_replay": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q6-continue-read-only-audit.json",
+          "evidence_sha256": "2f6947282142694e1a506cdfe4580fca626334afaf0b2e576e9016efe912c9f2"
+        },
         "event_reconciliation_extended_three_quants": {
           "evidence_reference": "reports/2026-12-16-qwen35-q6-event-1536-isolated-grade.json",
           "evidence_sha256": "1c5353bdde953019f45cdeb94138f31561f43a6d4d34bd35cde50cf366a7a3a1"
@@ -1957,22 +2095,70 @@
           "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-q4k-q8v-native.json",
           "evidence_sha256": "73b4e58e9ebe8b19deec9fcc7d8d77b07fae4484b1f81a179fe3ac0fdc789811"
         },
-        "cache_key_precision_at_32k": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv-native.json", "evidence_sha256": "091a776a6610a453bed9a5b4d9a5b51c8a46cf6ce6296a645bf007330612b573"},
-        "cache_value_precision_at_32k": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv-native.json", "evidence_sha256": "29e72c660b59e09910bdd4061871f9db5406ebe2469fb2f1c4eaab52274dbc8e"},
-        "workbench_source_preparation": {"evidence_reference": "reports/2026-12-16-qwen35-editor-source-refresh.json", "evidence_sha256": "26e34bd547b823ed610f769e5f5fc67f6ed5856a3ca1759a1aafda4e90e56982"},
-        "supplied_source_replay": {"evidence_reference": "reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.json", "evidence_sha256": "9dfd05f3596fe6990afaa3ee9ce84faea9e47c68b8ae29e00d9d06ec44f0d330"},
-        "context_kv_precision_controls": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4125-context-cp4-f16-native.json", "evidence_sha256": "7258ca4c04278b94a19c1fd334eba45732db41906822577fad47da9b3ec752d0"},
-        "context_message_boundary_control": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-context-split-q8-native.json", "evidence_sha256": "1a7830ecab4d64b694fe1c1c9ae8e90f4b02cd2885e4ed4d761feff6c92b96a5"},
-        "context_message_boundary_8212": {"evidence_reference": "reports/2026-12-16-qwen35-q4-8212-context-split-q8-native.json", "evidence_sha256": "73b116b25f6f2e4cbbbcd00c43a1974db534f329f089b05b359ae8dc6acf44bd"},
-        "context_message_boundary_12260": {"evidence_reference": "reports/2026-12-16-qwen35-q4-12260-context-split-q8-native.json", "evidence_sha256": "736f933199d9921352f0f17ebc3a8b7d0f756251775b86d35f13caf766b31190"},
-        "context_slot32k_fixed_input": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-context-native.json", "evidence_sha256": "247abe29e0cda41bd104077845da0145aa52a4cbde64c6bbcc11ed67e7f434b8"},
-        "context_slot32k_occupied_18421": {"evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json", "evidence_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b"},
-        "exact_hindi_path_q8_cpu2k": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-q8-hindi-path-copy-native.json", "evidence_sha256": "d1e17ce43563865f9de0b7731bcbd9b7967ecb0a052ccaabde274f0e0c3897ac"},
-        "exact_hindi_path_q4_q6_cpu2k": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-q4-q6-native.json", "evidence_sha256": "e351d89f66af63e01ca783e97a4d6464f819d4ba8840cf710453a5b21e6582e3"},
-        "file_competing_tool_controls": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-competing-tools-native.json", "evidence_sha256": "a8810232976ffd9c68f60ab78e8a08204433f110d3e3c26f9b4df261f81a6720"},
-        "file_freshness_tool_controls": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-tool-freshness-native.json", "evidence_sha256": "4c1c78d093dcb97f0c2eb148b744770466dedf608d5c601fc27ec746cef4725d"},
-        "hindi_path_q4_q6_capacity_retries": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json", "evidence_sha256": "85fc0fb4392fb6bdd69ec825e2af8993a3250985a7c2cba095dea08a29eb9ede"},
-        "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-qwen35-q8-bounded-inventory-native.json", "evidence_sha256": "a20ac5a1e29dee348d4d51e4afdd91c3bd616430ef1b39ace394fa5662d53a76"},
+        "cache_key_precision_at_32k": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-q4-kv-native.json",
+          "evidence_sha256": "091a776a6610a453bed9a5b4d9a5b51c8a46cf6ce6296a645bf007330612b573"
+        },
+        "cache_value_precision_at_32k": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-mixed-kv-native.json",
+          "evidence_sha256": "29e72c660b59e09910bdd4061871f9db5406ebe2469fb2f1c4eaab52274dbc8e"
+        },
+        "workbench_source_preparation": {
+          "evidence_reference": "reports/2026-12-16-qwen35-editor-source-refresh.json",
+          "evidence_sha256": "26e34bd547b823ed610f769e5f5fc67f6ed5856a3ca1759a1aafda4e90e56982"
+        },
+        "supplied_source_replay": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-six-source-citation-enum-native.json",
+          "evidence_sha256": "9dfd05f3596fe6990afaa3ee9ce84faea9e47c68b8ae29e00d9d06ec44f0d330"
+        },
+        "context_kv_precision_controls": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4125-context-cp4-f16-native.json",
+          "evidence_sha256": "7258ca4c04278b94a19c1fd334eba45732db41906822577fad47da9b3ec752d0"
+        },
+        "context_message_boundary_control": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-context-split-q8-native.json",
+          "evidence_sha256": "1a7830ecab4d64b694fe1c1c9ae8e90f4b02cd2885e4ed4d761feff6c92b96a5"
+        },
+        "context_message_boundary_8212": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-8212-context-split-q8-native.json",
+          "evidence_sha256": "73b116b25f6f2e4cbbbcd00c43a1974db534f329f089b05b359ae8dc6acf44bd"
+        },
+        "context_message_boundary_12260": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-12260-context-split-q8-native.json",
+          "evidence_sha256": "736f933199d9921352f0f17ebc3a8b7d0f756251775b86d35f13caf766b31190"
+        },
+        "context_slot32k_fixed_input": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-context-native.json",
+          "evidence_sha256": "247abe29e0cda41bd104077845da0145aa52a4cbde64c6bbcc11ed67e7f434b8"
+        },
+        "context_slot32k_occupied_18421": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json",
+          "evidence_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b"
+        },
+        "exact_hindi_path_q8_cpu2k": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-q8-hindi-path-copy-native.json",
+          "evidence_sha256": "d1e17ce43563865f9de0b7731bcbd9b7967ecb0a052ccaabde274f0e0c3897ac"
+        },
+        "exact_hindi_path_q4_q6_cpu2k": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-q4-q6-native.json",
+          "evidence_sha256": "e351d89f66af63e01ca783e97a4d6464f819d4ba8840cf710453a5b21e6582e3"
+        },
+        "file_competing_tool_controls": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-competing-tools-native.json",
+          "evidence_sha256": "a8810232976ffd9c68f60ab78e8a08204433f110d3e3c26f9b4df261f81a6720"
+        },
+        "file_freshness_tool_controls": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-tool-freshness-native.json",
+          "evidence_sha256": "4c1c78d093dcb97f0c2eb148b744770466dedf608d5c601fc27ec746cef4725d"
+        },
+        "hindi_path_q4_q6_capacity_retries": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json",
+          "evidence_sha256": "85fc0fb4392fb6bdd69ec825e2af8993a3250985a7c2cba095dea08a29eb9ede"
+        },
+        "seeds_and_held_out": {
+          "evidence_reference": "reports/2026-12-16-qwen35-q8-bounded-inventory-native.json",
+          "evidence_sha256": "a20ac5a1e29dee348d4d51e4afdd91c3bd616430ef1b39ace394fa5662d53a76"
+        },
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
           "evidence_sha256": "a471b88512b3a0a91b02b62ff6152f949474fbb172ddb1181385c22c44bfd732"
@@ -1998,12 +2184,20 @@
           "evidence_sha256": "f3013f5f5511857815fd913f9ec0dc42f870b1f806b1f873d404dfdd6d744e39"
         },
         "live_vscode_latest": {
-          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
-          "evidence_sha256": "27d0a240177575b0ce0f047e8af588464b126d58bedccd4caa8d6e7524ebd6e5"
+          "evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-omitted-live-continue.json",
+          "evidence_sha256": "d214e65a43179c705220bf3e780502e95a583407db2510256bf0c402636bd42e"
         },
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
           "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+        },
+        "file_previous_answer_format": {
+          "evidence_reference": "reports/2026-12-17-qwen35-0p8b-prior-answer-format-native.json",
+          "evidence_sha256": "1e1b7c14dd949e120d1a26a80f21c45d9eaa1e4a5f040ecf3e802e68adf4db11"
+        },
+        "live_vscode_dec04_q8_deferral": {
+          "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
+          "evidence_sha256": "27d0a240177575b0ce0f047e8af588464b126d58bedccd4caa8d6e7524ebd6e5"
         }
       }
     },
@@ -2137,12 +2331,16 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact weight retired. The historical immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
         "cache_constructor_behavior": "Both exact cache replies share one source. It accepted Boolean capacity and NaN TTL, retaining the value afterward.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The two Q6 GPU33 answers produced identical code. It passed 12/12 traces and 5/5 clock checks, accepted Boolean capacity and retained a value with a NaN lifetime."
       },
       "model_report": "docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md",
       "evidence_reference": "reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json",
       "checklist_evidence": {
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
           "evidence_sha256": "690e076350d4771c860c348517cfc5d59ed0111f28acc827bb97e18524e7153c"
@@ -2150,6 +2348,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -2311,10 +2513,14 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Both exact Q4 and Q6 weight files were retired after the finite phase. Review and archived evidence remain reproducible. Expanded checklist remains open.",
         "cache_constructor_behavior": "All three archived cache replies accepted Boolean capacity and NaN TTL. The Q4 replies retained the NaN value. The Q6 reply had no value when checked.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "Q4 CPU16K thinking off, Q4 GPU37 thinking on and Q6 GPU28 thinking on each passed 12/12 traces and 5/5 clock checks. All three accepted Boolean capacity and a NaN lifetime. Both Q4 implementations retained that entry at the late read. The Q6 one returned a miss. Settings and weights changed together."
       },
       "checklist_evidence": {
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-05-qwen3-8b-final-disposition.json",
           "evidence_sha256": "8f55ff7755a8346b2100a820efc70cdae0b67a6cf9ce244b8a29fdca9731d3b5"
@@ -2350,6 +2556,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-05-qwen3-8b-retirement.json",
           "evidence_sha256": "d9e2b18d242b3ba72a9a7bc471da492776ccfb4cf4e8802ccaed8f288a90c85d"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       },
       "model_report": "docs/tasks/2026-12-05-qwen3-8b/2026-12-05-qwen3-8b-q4-v0.13.9.md",
@@ -3760,16 +3970,29 @@
         "native_two_save_token_budget": "The full authored two-save history reaches 9,620 actual Qwen4 tokens at high and 9,621 at xhigh. The last xhigh request requires 11,797 tokens with the fixed 2,048 reply allowance and 128-token margin. The guarded 16K native test still awaits admission. The separate 8K Continue reread retains its existing scoped fixture and admission requirements.",
         "live_vscode_residency_and_first_tool": "At a 1.25 GiB resident limit Continue read both exact sources in 619.20 and 114.84 seconds. The third input reused 1649 of 1746 tokens. No edit saved by 1200 or 1800 seconds. No behavior grade. The earlier 3 GiB result retains its separate score.",
         "live_vscode_workbench_post_open_capacity": "The correct Continue composer and model were visible. Native entry checked 6.26 GiB RAM and 10.95 GiB commit against the existing 7 and 12 GiB floors. The owned window closed with zero requests and ten verified fixture hashes. The held-out reread and second save remain open.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "ttl_translated_clock": "The Q4 experts4 high/512 answer passed all six ordinary and fractional traces. It lost a live value on both large-integer prefixes, giving 6/12 overall and 3/5 on the earlier clock checks. It alone rejected both a NaN lifetime and a Boolean capacity. Retest an explicit integer-preserving implementation before using this code."
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
       "evidence_reference": "reports/2026-12-06-qwen4-35b-q4-first-qualification.json",
       "evidence_sha256": "0e75eecaef74d14105120b75abdf4dfd5e5a6820936598ff3c722612c2704929",
       "checklist_evidence": {
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
-        "native_two_save_token_budget": {"evidence_reference": "reports/2026-12-14-sync-planner-native-token-budget.json", "evidence_sha256": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815"},
-        "live_vscode_residency_and_first_tool": {"evidence_reference": "reports/2026-12-17-qwen4-editor-residency-and-first-tool.json", "evidence_sha256": "9119d857298f2f26c72d016628d8b30c613ab101168615923a9a8a2278b707f2"},
-        "live_vscode_workbench_post_open_capacity": {"evidence_reference": "reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.json", "evidence_sha256": "29f1040dd38cc430eb5f93156eb73f30426ea8b2fbc8da07347222308e4d2428"},
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
+        "native_two_save_token_budget": {
+          "evidence_reference": "reports/2026-12-14-sync-planner-native-token-budget.json",
+          "evidence_sha256": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815"
+        },
+        "live_vscode_residency_and_first_tool": {
+          "evidence_reference": "reports/2026-12-17-qwen4-editor-residency-and-first-tool.json",
+          "evidence_sha256": "9119d857298f2f26c72d016628d8b30c613ab101168615923a9a8a2278b707f2"
+        },
+        "live_vscode_workbench_post_open_capacity": {
+          "evidence_reference": "reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.json",
+          "evidence_sha256": "29f1040dd38cc430eb5f93156eb73f30426ea8b2fbc8da07347222308e4d2428"
+        },
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"
@@ -3793,6 +4016,10 @@
         "seeds_and_held_out": {
           "evidence_reference": "reports/2026-12-16-matched-seed-audit-and-finalist-packets.json",
           "evidence_sha256": "13c3f69790e7afe15f68d48135b6a951d3b76d5c4af88dd88b1027cee98235a3"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },
@@ -3859,26 +4086,69 @@
         "pq2_four_sources_batch16": "Prism PQ2_0 with batch and microbatch 16 returned 952 characters matching the earlier completed reply and hit the 1,200-second cutoff. The attempt remains ungraded.",
         "pq2_four_sources_batch64": "Batch and microbatch 64 returned all 965 identical Python characters and passed 6/6 in 1,149.83 seconds on the same runtime and request. First code improved from 436.17 to 396.91 seconds. CPU compute reserve grew from 9.06 to 36.25 MiB.",
         "three_plain_packings_on_prism": "Same Prism CPU build, prompt and resident cap: PQ2_0 16.20 s, PTQ1_0 19.02 s and Q2_0 38.02 s. All returned exact READY. The same Q2_0 file on upstream CPU returned it in 9.67 s. These are first-request literal checks.",
-        "stock_q2_prefix_reuse": "At 8K, 512 MiB of CPU attention KV was reserved. Two checkpoints restored 153/157 tokens and reduced the exact repeat from 67.20 s to 21.13 s."
+        "stock_q2_prefix_reuse": "At 8K, 512 MiB of CPU attention KV was reserved. Two checkpoints restored 153/157 tokens and reduced the exact repeat from 67.20 s to 21.13 s.",
+        "ttl_translated_clock": "The GPU30 answer and all four extended CPU replies passed 12/12 traces and 5/5 clock checks. CPU plain and one-proposal MTP at 2.75 and 3.5 GiB produced one identical implementation. Only the separate GPU30 reply rejected Boolean capacity. Both implementations retained a value with a NaN lifetime. The CPU runs still exceed 20 minutes."
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
       "evidence_reference": "reports/2026-12-07-bonsai-2p5-ptq1-gpu30-qualification.json",
       "checklist_evidence": {
-        "frozen_ttl_lru_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json", "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"},
-        "frozen_ttl_lru_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-frozen-ttl-lru-native.json", "evidence_sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"},
-        "frozen_ttl_lru_extended_one_proposal_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-native.json", "evidence_sha256": "2f43d7f75975b28f08721ff937ac7d14d276d930a4da81764b34a1530a9438c9"},
-        "frozen_ttl_lru_extended_plain_cpu": {"evidence_reference": "reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru-native.json", "evidence_sha256": "c67ba658e4e220cc50cbc61b0d103aad87df9dbf9edf8c890bba5bfccefa10ea"},
-        "frozen_ttl_lru_extended_plain_cpu_ws35": {"evidence_reference": "reports/2026-12-17-bonsai-plain-ws35-native.json", "evidence_sha256": "a0b894251e0e662d0ef834a14ea2238e1dce8d7bde35da7837a6384059ff7f45"},
-        "frozen_ttl_lru_extended_one_proposal_cpu_ws35": {"evidence_reference": "reports/2026-12-17-bonsai-ws35-one-proposal-native.json", "evidence_sha256": "a9834c439a282559954990158d682cdc8a5d76b7d587d978e4eccdd2a1593c58"},
-        "frozen_ttl_lru_extended_constructors": {"evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-constructors.json", "evidence_sha256": "31987a979c39dc9a07dca3cff9dc968c454a379ab132adc779c085ddd1f4e749"},
-        "four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-bonsai-four-attachment-implementation-native.json", "evidence_sha256": "b6f8f257e0b4e28e37773b8e1743e24f30f3df18a09e988cd21a4f43deb3cbeb"},
-        "four_attachment_xhigh": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-native.json", "evidence_sha256": "3425125b3e9f670da1bd587880b98b0c4e697975778464698b184808212698a1"},
-        "four_attachment_medium": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-native.json", "evidence_sha256": "a5ef4b3549e3245b7a28fc1cdbfa9c58ff979187fecadefefd6e2eab30c255c7"},
-        "four_attachment_medium_cap32": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-cap32-native.json", "evidence_sha256": "b7da5f211c7a75dd985394cc8f15bcc8981b37fa157716d085b60094337a5178"},
-        "four_attachment_xhigh_cap32": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-cap32-native.json", "evidence_sha256": "44b6781cc3804fab7fe74d53a862744a1c03582097b64012a0d81255dd566613"},
-        "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
-        "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
+        "frozen_ttl_lru_one_proposal_cpu": {
+          "evidence_reference": "reports/2026-12-17-bonsai-one-proposal-frozen-ttl-lru-native.json",
+          "evidence_sha256": "984089a248fc9e482bd250e514f5f69fb4a86e9a7d132dc406371c0124ba463a"
+        },
+        "frozen_ttl_lru_plain_cpu": {
+          "evidence_reference": "reports/2026-12-17-bonsai-plain-frozen-ttl-lru-native.json",
+          "evidence_sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"
+        },
+        "frozen_ttl_lru_extended_one_proposal_cpu": {
+          "evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-native.json",
+          "evidence_sha256": "2f43d7f75975b28f08721ff937ac7d14d276d930a4da81764b34a1530a9438c9"
+        },
+        "frozen_ttl_lru_extended_plain_cpu": {
+          "evidence_reference": "reports/2026-12-17-bonsai-plain-extended-frozen-ttl-lru-native.json",
+          "evidence_sha256": "c67ba658e4e220cc50cbc61b0d103aad87df9dbf9edf8c890bba5bfccefa10ea"
+        },
+        "frozen_ttl_lru_extended_plain_cpu_ws35": {
+          "evidence_reference": "reports/2026-12-17-bonsai-plain-ws35-native.json",
+          "evidence_sha256": "a0b894251e0e662d0ef834a14ea2238e1dce8d7bde35da7837a6384059ff7f45"
+        },
+        "frozen_ttl_lru_extended_one_proposal_cpu_ws35": {
+          "evidence_reference": "reports/2026-12-17-bonsai-ws35-one-proposal-native.json",
+          "evidence_sha256": "a9834c439a282559954990158d682cdc8a5d76b7d587d978e4eccdd2a1593c58"
+        },
+        "frozen_ttl_lru_extended_constructors": {
+          "evidence_reference": "reports/2026-12-17-bonsai-extended-frozen-ttl-lru-constructors.json",
+          "evidence_sha256": "31987a979c39dc9a07dca3cff9dc968c454a379ab132adc779c085ddd1f4e749"
+        },
+        "four_attachment_implementation": {
+          "evidence_reference": "reports/2026-12-17-bonsai-four-attachment-implementation-native.json",
+          "evidence_sha256": "b6f8f257e0b4e28e37773b8e1743e24f30f3df18a09e988cd21a4f43deb3cbeb"
+        },
+        "four_attachment_xhigh": {
+          "evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-native.json",
+          "evidence_sha256": "3425125b3e9f670da1bd587880b98b0c4e697975778464698b184808212698a1"
+        },
+        "four_attachment_medium": {
+          "evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-native.json",
+          "evidence_sha256": "a5ef4b3549e3245b7a28fc1cdbfa9c58ff979187fecadefefd6e2eab30c255c7"
+        },
+        "four_attachment_medium_cap32": {
+          "evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-cap32-native.json",
+          "evidence_sha256": "b7da5f211c7a75dd985394cc8f15bcc8981b37fa157716d085b60094337a5178"
+        },
+        "four_attachment_xhigh_cap32": {
+          "evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-cap32-native.json",
+          "evidence_sha256": "44b6781cc3804fab7fe74d53a862744a1c03582097b64012a0d81255dd566613"
+        },
+        "matched_short_stream_speculation": {
+          "evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json",
+          "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"
+        },
+        "cache_constructor_behavior": {
+          "evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json",
+          "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"
+        },
         "native_response": {
           "evidence_reference": "reports/2026-12-15-bonsai-prism-weighted-loader-controls.json",
           "evidence_sha256": "f05af60ec1be7802d75e0c49b84ad3600e84618ce633715d38b8dbf111c0c109"
@@ -3926,6 +4196,10 @@
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-17-bonsai-lantern-workbench-capacity.json",
           "evidence_sha256": "782098140cf1e3140da306770d0dd9caeb70441842adcbc833b146c445355ef2"
+        },
+        "ttl_translated_clock": {
+          "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
+          "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
         }
       }
     },

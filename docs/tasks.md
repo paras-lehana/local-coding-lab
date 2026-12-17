@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Archived cache answers under different clocks.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Compare every earlier 34/34 answer | Measured | [Twenty archived requests](../reports/2026-12-18-ttl-translated-clock.md), 15 separate implementations and three controls. Qwen4 Q4 missed live entries at two integer boundaries. |
+| Record model configurations | Updated | [Twenty diagnostics](../reports/2026-12-18-ttl-translated-clock-adoption.json) without a new native request. Ten model cards and the roster include the evidence. Original grades unchanged. |
+| Continue the plan | In progress | Test source delivery with unsaved edits in a disposable editor. [Hardware review](../reports/2026-12-18-inkling32-whea124-stop.md) remains necessary for native inference. |
+
 **18 December · Closed and open sources in Continue.**
 
 | Request | Status | Evidence and next decision |

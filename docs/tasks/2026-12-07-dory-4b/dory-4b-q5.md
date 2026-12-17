@@ -1,5 +1,7 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The Q5 CPU cap256 answer passed 12/12 traces and 5/5 clock checks. It rejected Boolean capacity and retained a value with a NaN lifetime. It was the only unfenced implementation among the 20 selected replies. The original 34/34 score stays separate. This was a replay of returned code.
+
 **17 December · protected Hindi filename.** 0 exact, 0 other completed, 6 ungraded. All six loop controls hit their output cap. Compare time to first usable text before extending the allowance.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

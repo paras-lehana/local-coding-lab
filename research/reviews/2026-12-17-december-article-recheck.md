@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**18 December · A limit on coding claims.**
+We examined [20 correct cache answers](../../reports/2026-12-18-ttl-translated-clock.md)
+from ten checkpoints. Qwen4 passed the base task and failed two
+large-integer clock examples. Its implementation rejected two invalid
+inputs that no other answer rejected together. Inkling Compact32
+and four extended Bonsai CPU answers passed the new timing probes
+but accepted both invalid inputs. Keep this selected task distinct
+from live file grounding and throughput claims.
+
 **A condition on the hosting recommendations.** In
 [15 file-tool checks](../../reports/2026-12-18-continue-read-boundaries.md) with the
 installed Windows client, large closed files could return just

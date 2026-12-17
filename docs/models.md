@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+**18 December · Behavior after a perfect initial grade.**
+[20 cache answers from ten models](../reports/2026-12-18-ttl-translated-clock.md) contained
+15 implementations. Fourteen passed every translated clock trace.
+Qwen4 Q4 failed both large-integer examples and alone rejected both
+invalid inputs. Dory, Bolt and GPU30 Bonsai passed all traces and
+rejected Boolean capacity. Each accepted a NaN lifetime.
+Inkling Compact32 and all four extended Bonsai CPU answers passed
+the traces. Qwen4 still leads the separate editor comparison.
+No other coding task or inference speed was regraded.
+
 **18 December · Source delivery is a separate metric.**
 [15 Continue controls](../reports/2026-12-18-continue-read-boundaries.md) found different
 results for the same file when open and closed. The four earlier

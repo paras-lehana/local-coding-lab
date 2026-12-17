@@ -1,5 +1,7 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** Intact IQ2 on CPU at 2.5 and 3.5 GiB produced identical code. It passed 12/12 traces and 5/5 clock checks, accepted Boolean capacity and retained a value with a NaN lifetime. This result says nothing about pruned weights. The original 34/34 score stays separate. This was a replay of returned code.
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The intact Flint 1.1 file took 28.23 s. Keep its result separate from the first Flint release.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

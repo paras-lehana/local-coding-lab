@@ -1,5 +1,10 @@
 # Local Coding Lab
 
+**What did 34/34 miss?** We replayed [20 successful cache answers](reports/2026-12-18-ttl-translated-clock.md)
+from ten models at four clock scales. Qwen4 lost live entries at two
+integer boundaries. It also had the most defensive input validation.
+Read the [model comparison](docs/models.md) by task before picking a model.
+
 **A 131K context can still miss the last instruction.** In
 [15 VS Code checks](reports/2026-12-18-continue-read-boundaries.md), Continue 2.0.0
 delivered only the first 100,000 bytes of some closed files. Opening

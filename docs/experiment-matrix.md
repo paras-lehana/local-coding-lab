@@ -1,5 +1,15 @@
 # Experiment coverage index
 
+**18 December · Clock arithmetic in generated cache code.**
+We added 20 supplemental diagnostic records across 20 existing
+configurations, preserving all 2,987 prior seals. Five new metrics
+cover four clock scales and the combined count. **3,007 records,
+2,419 configurations and 674 columns.** No new model requests.
+[Current tables](../reports/2026-12-18-experiment-tables-ttl-translated-clock-v1/index.md) ·
+[Manifest](../reports/2026-12-18-experiment-tables-ttl-translated-clock-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-18-ttl-translated-clock-adoption.json) ·
+[Findings](../reports/2026-12-18-ttl-translated-clock.md)
+
 **18 December · Client-only experiments.** [Four provisional-answer
 replays](../reports/2026-12-18-continue-provisional-file-answer.md) and
 [15 file transport controls](../reports/2026-12-18-continue-read-boundaries.md) used

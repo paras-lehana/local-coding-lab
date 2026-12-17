@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The official CPU QAD answer with thinking disabled passed 12/12 traces and 5/5 clock checks. It rejected Boolean capacity and retained a value with a NaN lifetime. The original 34/34 score stays separate. This was a replay of returned code.
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The official 74B text pack took 39.47 s. This test used no projector.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 
