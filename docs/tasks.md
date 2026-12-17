@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 13:10 IST. Rotate one reported weight for Bonsai stock Q2_0.**
+Checked the full Sarvam-M IQ2_XS hash and both pinned publisher binary
+prefixes. Retired only the enumerated Sarvam file after verifying native
+closure and idle Ollama. E: free space rose to 21.50 GiB. The 7.15 GiB
+Bonsai transfer is under the published revision and keeps the existing
+reserve. Match the pack and runtime before attempting native coding.
+[Exact restore receipt](../reports/2026-12-17-sarvam-m-retirement-for-bonsai-stockq2.json) ·
+[Packing benchmark plan](tasks/2026-12-11-december-article-review/2026-12-17-bonsai-packing-rotation.md)
+
 **17 December 13:04 IST. Close QAD's matched 8K editor workflow.** The
 original user instruction stayed through all 12 requests. The final cited
 the active rule after 615.71 seconds. The first accepted file saved Markdown

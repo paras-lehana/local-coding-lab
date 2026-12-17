@@ -13315,3 +13315,43 @@ as independent fields when comparing larger contexts and heavier quants.
 ```text
 The larger editor context kept the original instruction available for the whole test and the model cited the right file. Its actual saved code still kept an old rule and failed one test. The lab verified that the larger slot used 48 MiB more CPU attention cache. That makes the context benefit measurable without conflating it with coding accuracy.
 ```
+## 17 December 13:18 IST · Bonsai packing rotation
+
+### A. Request
+
+Continue the higher-quant and runtime comparisons. Preserve completed
+results and the restore path when the disk cannot hold both candidates.
+
+### B. Context and method
+
+Prism identifies PTQ1_0, PQ2_0 and upstream Q2_0 as packings of the same
+ternary checkpoint. The first comparison therefore uses a pinned stock
+Q2_0 without a draft head. Checked Sarvam-M's on-disk hash, pinned restore
+range and report hash before retiring that exact inactive file.
+
+### C. Results
+
+Retirement freed 6.71 GiB and preserved the source and restoration record.
+The Bonsai acquisition is in progress. The retirement did not close any
+unfinished Sarvam-M model tests.
+
+### D. Additional findings
+
+Stock Q2_0 is 7.15 GiB on disk. Compare delivery, placement and runtime
+behavior at the same decoding setup before interpreting packing differences.
+
+### E. Pending
+
+Verify the full stock artifact. Run the guarded greeting and matched
+coding prompts. PQ2_0, draft mode and held-out editor results remain open.
+
+### F. Follow-up
+
+Track output equality, actual saved-file checks, cold and warm timing, and
+resident and committed memory for each packing.
+
+### G. Manager copy
+
+```text
+The published Bonsai packs use the same underlying ternary weights. The lab freed space by retiring one restorable Sarvam file and is testing whether the upstream Bonsai packing keeps the same answers with a better practical runtime. This is an engine and deployment comparison first.
+```

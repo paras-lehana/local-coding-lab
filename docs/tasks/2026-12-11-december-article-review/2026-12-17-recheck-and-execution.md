@@ -212,6 +212,14 @@ KV reservation was 101 MiB, up from 53 MiB at 4K. Both accepted files and the
 inner draft were graded unchanged. Idle commit after closure was 9.93 GiB,
 still below Qwen4's 12 GiB editor floor. [The matched 4K and 8K workflow](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md)
 
+**13:10 IST. Start the registered stock Bonsai packing transfer.** Prism's
+three files store the same ternary model. Compare deployment behavior,
+timing and code under matched settings. After verifying the restore range
+and the full hash, rotate the inactive tested Sarvam-M IQ2_XS. The stock
+7.15 GiB artifact is transferring into the designated E: directory. Weight
+verification, native greeting and matched benchmark remain separate.
+[Storage and packing plan](2026-12-17-bonsai-packing-rotation.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

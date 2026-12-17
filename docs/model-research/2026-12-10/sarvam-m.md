@@ -1,5 +1,11 @@
 # Sarvam-M 24B · local multilingual control
 
+**17 December. Rotate the exact IQ2_XS file for the stock Bonsai packing.**
+The file's full SHA-256, published revision and restore range were verified
+after the paired native coding cases were reported. Removing that one file
+freed 6.71 GiB. Higher quant, live editor and held-out tests stay open.
+[Exact-file retirement and restore](../../../reports/2026-12-17-sarvam-m-retirement-for-bonsai-stockq2.json)
+
 **17 December. Finish the matched thinking-on coding attempt.** The mode
 toggle kept the same files, sampling, output cap and 4K CPU profile. At the
 1,200-second deadline, Sarvam-M had emitted 1,779 visible thought characters
