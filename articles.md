@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Reading the compact coding and hosting claims.**
+
+| Articles | Additional evidence | Implication |
+|---|---|---|
+| Qwen4 versus Inkling, compact Bonsai and the December guide | [Five different programs](reports/2026-12-18-merge-copy-work.md) passed the same 12 JSON cases. Only Inkling skipped an obsolete subtree in both answers. | Count work in generated code as well as time to produce it. Keep actual file use separate. |
+| Qwen4 deployment and Strata reuse | [Seven editor sessions](reports/2026-12-18-continue-saved-rules.md) showed that an in-editor root save could bring in both fresh rules without dropping the previous exchange. | Verify the current prompt before assessing cache reuse or new-chat speed. |
+
 **18 December · [One decision per article](reports/2026-12-18-rtx3080-decision.md#the-eleven-articles-in-one-minute).**
 Compare cold and repeated conversations after checking the actual
 instruction revision. [Window refresh controls](reports/2026-12-18-continue-instruction-refresh.md) show

@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+[How to refresh Continue rules and keep the conversation](reports/2026-12-18-continue-saved-rules.md) ·
+[Seven correct programs compared](reports/2026-12-18-merge-copy-work.md) ·
+[Current tables](reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md)
+
+A saved instruction change in VS Code brought both new rules into
+the next request. Opening the file alone left the old rules in
+place. On the coding side, both Inkling answers avoided repeatedly
+copying nested data in the same four-source task.
+
 [RTX 3080 model rankings and eleven article takeaways](reports/2026-12-18-rtx3080-decision.md) ·
 [When to refresh Continue instructions](reports/2026-12-18-continue-instruction-refresh.md)
 

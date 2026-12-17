@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Instructions and generated code.**
+
+| Work | Result | Next |
+|---|---|---|
+| [Refresh without losing conversation](../reports/2026-12-18-continue-saved-rules.md) | Both active rules refreshed with the earlier exchange in four of seven conditions. | Test separate providers and unknown excerpts. |
+| [Nested JSON merge](../reports/2026-12-18-merge-copy-work.md) | Seven historical answers passed all 12 cases. The five unique programs had very different call counts. | Repeat this check on other qualifying implementations. Preserve original scores. |
+| New inference | Pending after the memory machine check. | Follow the [current position](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position). |
+
 **18 December · [Instruction refresh](../reports/2026-12-18-continue-instruction-refresh.md) and [current decision](../reports/2026-12-18-rtx3080-decision.md).**
 Verified all ten requests. Reloading the isolated window updated
 both automatic rules. The previous exchange was absent. Keep the

@@ -4,6 +4,22 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Automatic refresh and compact generated code.**
+[Seven new editor sessions](../../../reports/2026-12-18-continue-saved-rules.md)
+preserved the previous exchange. In-editor saves to the root
+instructions or Continue rule refreshed both automatic rules.
+Opening a changed root alone did not. The scripted total is 98.
+[Seven prior implementations](../../../reports/2026-12-18-merge-copy-work.md)
+now have 12 extra behavior checks and three size-96 work counts.
+[Current table](../../../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md)
+covers 2,419 configurations, with 3,014 ledger entries.
+
+| State | Work |
+|---|---|
+| Verified | Direct and external saves, a targeted configuration timestamp refresh with unchanged bytes, seven archived coding answers in five separate guests. |
+| Next independent work | In a disposable workspace, find a changed rule without prior line numbers. Check provider and workspace boundaries for multi-root, Copilot and Remote SSH independently. Verify returned path, revision and excerpt before crediting the read. |
+| Next model work | Keep the interrupted Inkling profile closed. After a reviewed changed condition, qualify a new run and test Qwen4's changed-rule save. Compare effort and cache, then Flash-Next and the other backends. Extend the new metrics when further four-file replies qualify. |
+
 **18 December · [Current rankings and article decisions](../../../reports/2026-12-18-rtx3080-decision.md).**
 [Five more Windows sessions](../../../reports/2026-12-18-continue-instruction-refresh.md) bring the scripted
 client total to 91. New chat alone kept both automatic rules stale,

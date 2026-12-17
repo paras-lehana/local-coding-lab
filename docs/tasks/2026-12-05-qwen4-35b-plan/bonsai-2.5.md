@@ -1,5 +1,7 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**18 December. [Repeated merge work](../../../reports/2026-12-18-merge-copy-work.md).** PTQ1_0, Q2_0 and PQ2_0 returned identical code on four supplied sources. It passed 12/12 additional cases. At depth 96 it made 14,262 Python calls by recopying nested defaults. Count these as one implementation. Measured from existing replies in an isolated guest.
+
 **18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The GPU30 answer and all four extended CPU replies passed 12/12 traces and 5/5 clock checks. CPU plain and one-proposal MTP at 2.75 and 3.5 GiB produced one identical implementation. Only the separate GPU30 reply rejected Boolean capacity. Both implementations retained a value with a NaN lifetime. The CPU runs still exceed 20 minutes. The original 34/34 score stays separate. This was a replay of returned code.
 
 **17 December. PQ2_0 passes at batch 64.** The matched draft-free CPU run

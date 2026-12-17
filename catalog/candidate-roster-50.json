@@ -1817,7 +1817,8 @@
         "ttl_translated_clock": "The completed Compact32 CPU 2K cap128 answer passed 12/12 traces and 5/5 clock checks. It accepted Boolean capacity and retained a value with a NaN lifetime. The separate 4K file replay ended without an answer. Keep the portable IQ2 result of 4/34 outside this selected group.",
         "compact32_final_replay_ram_stop": "The first cold 4K replay at cap128 stopped during prefill at the RAM guard. No graded answer.",
         "compact32_final_replay_hardware_stop": "The second CPU-only 4K replay at cap128 was interrupted by a 0x124 reboot with a WHEA memory event. No answer or closure receipt. Preserve this exact scope.",
-        "lantern_live_read_cohort_v2": "Three Compact32 sessions read both links. Two followed the authoritative route. None finished within 1,200 seconds. These are earlier trials, separate from the later interrupted replay."
+        "lantern_live_read_cohort_v2": "Three Compact32 sessions read both links. Two followed the authoritative route. None finished within 1,200 seconds. These are earlier trials, separate from the later interrupted replay.",
+        "merge_copy_work": "Both Compact32 answers passed 12/12 additional merge cases. At depth 96 the cap32 code used 292 Python calls and cap128 used 293. Both skipped discarded subtrees. This supports the generated implementation on this task. Live file discovery remains open."
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
       "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
@@ -1912,6 +1913,10 @@
         "lantern_live_read_cohort_v2": {
           "evidence_reference": "reports/2026-12-18-lantern-read-repetition-cohort.json",
           "evidence_sha256": "4bb4ba746669d27b5586696b4bd215e7907fa16c564089e5716c62e6509fef60"
+        },
+        "merge_copy_work": {
+          "evidence_reference": "reports/2026-12-18-merge-copy-work.json",
+          "evidence_sha256": "e031911841405d89e3bde5d43f300719bdeffdad930bdee37fc899f4be23aaae"
         }
       }
     },
@@ -4107,7 +4112,8 @@
         "pq2_four_sources_batch64": "Batch and microbatch 64 returned all 965 identical Python characters and passed 6/6 in 1,149.83 seconds on the same runtime and request. First code improved from 436.17 to 396.91 seconds. CPU compute reserve grew from 9.06 to 36.25 MiB.",
         "three_plain_packings_on_prism": "Same Prism CPU build, prompt and resident cap: PQ2_0 16.20 s, PTQ1_0 19.02 s and Q2_0 38.02 s. All returned exact READY. The same Q2_0 file on upstream CPU returned it in 9.67 s. These are first-request literal checks.",
         "stock_q2_prefix_reuse": "At 8K, 512 MiB of CPU attention KV was reserved. Two checkpoints restored 153/157 tokens and reduced the exact repeat from 67.20 s to 21.13 s.",
-        "ttl_translated_clock": "The GPU30 answer and all four extended CPU replies passed 12/12 traces and 5/5 clock checks. CPU plain and one-proposal MTP at 2.75 and 3.5 GiB produced one identical implementation. Only the separate GPU30 reply rejected Boolean capacity. Both implementations retained a value with a NaN lifetime. The CPU runs still exceed 20 minutes."
+        "ttl_translated_clock": "The GPU30 answer and all four extended CPU replies passed 12/12 traces and 5/5 clock checks. CPU plain and one-proposal MTP at 2.75 and 3.5 GiB produced one identical implementation. Only the separate GPU30 reply rejected Boolean capacity. Both implementations retained a value with a NaN lifetime. The CPU runs still exceed 20 minutes.",
+        "merge_copy_work": "PTQ1_0, Q2_0 and PQ2_0 returned identical code on four supplied sources. It passed 12/12 additional cases. At depth 96 it made 14,262 Python calls by recopying nested defaults. Count these as one implementation."
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
@@ -4220,6 +4226,10 @@
         "ttl_translated_clock": {
           "evidence_reference": "reports/2026-12-18-ttl-translated-clock.json",
           "evidence_sha256": "a980fa39ff48509b089777fdd3e350d541e6757f11ff8ffeb7b955e82e4a68f9"
+        },
+        "merge_copy_work": {
+          "evidence_reference": "reports/2026-12-18-merge-copy-work.json",
+          "evidence_sha256": "e031911841405d89e3bde5d43f300719bdeffdad930bdee37fc899f4be23aaae"
         }
       }
     },
@@ -4483,7 +4493,8 @@
         "four_attachment_deep_copy_diagnostic": "Both raw Bolt outputs passed the post-review value and isolation check at depths 16, 48 and 96 with the same 478, 3,726 and 14,358 Python calls. The frozen 6/6 grades are unchanged.",
         "four_attachment_thinking128": "The exact four-file merge passed all six isolated checks with thinking off and with a verified native 128-token reasoning budget. Thinking on delayed the first visible code from 10.73 to 180.42 seconds and the whole reply from 379.70 to 513.77 seconds.",
         "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The 2K CPU profile finished in 1.61 s with thinking off.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "merge_copy_work": "The thinking-off and cap128 answers both passed 12/12 additional merge cases and made 14,358 Python calls at depth 96. Repeated copying was present in both. The earlier three depth measurements reproduced exactly."
       },
       "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
       "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json",
@@ -4516,6 +4527,10 @@
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
           "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
+        },
+        "merge_copy_work": {
+          "evidence_reference": "reports/2026-12-18-merge-copy-work.json",
+          "evidence_sha256": "e031911841405d89e3bde5d43f300719bdeffdad930bdee37fc899f4be23aaae"
         }
       }
     },

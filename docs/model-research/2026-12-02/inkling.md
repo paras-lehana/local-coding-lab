@@ -1,5 +1,7 @@
 # Inkling 2: requested Small and separate Mini
 
+**18 December. [Repeated merge work](../../../reports/2026-12-18-merge-copy-work.md).** Both Compact32 answers passed 12/12 additional merge cases. At depth 96 the cap32 code used 292 Python calls and cap128 used 293. Both skipped discarded subtrees. This supports the generated implementation on this task. Live file discovery remains open. Measured from existing replies in an isolated guest.
+
 **18 December · [22 recorded Continue conversations](../../../reports/2026-12-18-lantern-read-repetition.md).**
 Three Compact32 sessions read both links. Two followed the authoritative route. None finished within 1,200 seconds. These are earlier trials, separate from the later interrupted replay. No new model requests or grade changes.
 

@@ -1,5 +1,7 @@
 # Task reports
 
+[Nested merge comparison](../../reports/2026-12-18-merge-copy-work.md) · [Continue saves and rule refresh](../../reports/2026-12-18-continue-saved-rules.md)
+
 [RTX 3080 decision](../../reports/2026-12-18-rtx3080-decision.md) · [Continue refresh test](../../reports/2026-12-18-continue-instruction-refresh.md)
 
 Each task folder retains the owner's relevant request text and one forwardable

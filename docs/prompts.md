@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Saved rules and nested merge work | [Record](prompts-2026-12-18.md#saved-rules-and-nested-merge-work) |
+
 | 2026-12-18 IST | Refreshing the rules after an edit | [Record](prompts-2026-12-18.md#refreshing-the-rules-after-an-edit) |
 
 | 2026-12-18 IST | Linked instructions and greeting controls | [Record](prompts-2026-12-18.md#linked-instructions-and-greeting-controls) |

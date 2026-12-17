@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**18 December · [Current tables](../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md) and [manifest](../reports/2026-12-18-experiment-tables-merge-copy-work-v1/manifest.json).**
+The ledger contains 3,014 records covering 2,419 configurations
+and 560 metrics. The 678-column export adds [merge correctness
+and call counts](../reports/2026-12-18-merge-copy-work.md) to seven
+prior answers. All other rows show these four cells as untried.
+[Seven Windows editor sessions](../reports/2026-12-18-continue-saved-rules.md)
+bring the separate scripted client series to 98 completed sessions.
+Neither experiment adds a model invocation.
+
 **18 December · [Window and chat refresh](../reports/2026-12-18-continue-instruction-refresh.md).**
 Five sessions, ten scripted requests, zero tools and zero new
 inference scores. Covers two reloads, a retained chat and two

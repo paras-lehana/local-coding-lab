@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Efficiency of returned merge code](../reports/2026-12-18-merge-copy-work.md).**
+Seven complete raw answers shared five distinct implementations.
+All passed 12/12 additional cases. At depth 96, both Inkling programs
+used fewer than 300 candidate calls, while Bonsai and Bolt used over
+14,000. Their original grades remain intact. [Current export](../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md).
+
 [RTX 3080 shortlist by task](../reports/2026-12-18-rtx3080-decision.md) · [Automatic rule freshness](../reports/2026-12-18-continue-instruction-refresh.md).
 Keep these client checks separate from the saved-code rankings.
 

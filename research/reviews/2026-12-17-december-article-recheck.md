@@ -1,5 +1,16 @@
 # December article recheck for the RTX 3080
 
+**18 December · Two practical tests for the hosting and compact-model articles.**
+[Saving a changed rule](../../reports/2026-12-18-continue-saved-rules.md)
+inside VS Code refreshed both automatic rules and retained the
+conversation. Opening the edited file had no such effect.
+[Seven earlier correct merges](../../reports/2026-12-18-merge-copy-work.md)
+also show why to review code after it passes the first tests.
+At depth 96 the two Inkling programs made 292 and 293 calls.
+Bonsai and Bolt made over 14,000 by repeatedly copying defaults.
+These are generated program calls, a separate measure from tokens
+per second.
+
 **18 December · [Shortlist and article decisions](../../reports/2026-12-18-rtx3080-decision.md).**
 The [new-chat control](../../reports/2026-12-18-continue-instruction-refresh.md) preserved an old project rule
 even without the earlier conversation. Use exact source markers when

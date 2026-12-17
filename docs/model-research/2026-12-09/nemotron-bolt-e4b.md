@@ -1,5 +1,7 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**18 December. [Repeated merge work](../../../reports/2026-12-18-merge-copy-work.md).** The thinking-off and cap128 answers both passed 12/12 additional merge cases and made 14,358 Python calls at depth 96. Repeated copying was present in both. The earlier three depth measurements reproduced exactly. Measured from existing replies in an isolated guest.
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The 2K CPU profile finished in 1.61 s with thinking off.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 
