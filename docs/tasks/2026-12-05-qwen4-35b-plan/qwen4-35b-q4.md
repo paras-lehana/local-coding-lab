@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Budget for locating a rule](../../../reports/2026-12-18-continue-locate-policy.md).**
+Two paired scripted profiles sent identical Qwen4 input vectors in
+4,096 and 131,072 slots. Their last requests used 2,191 and 2,263
+tokens. For the next real save, verify [the target project](../../../reports/2026-12-18-continue-multi-root.md)
+as well as the revised rule. The script controlled the tool calls
+here. No fresh answer has been scored.
+
 **18 December · [Refresh after editing](../../../reports/2026-12-18-continue-instruction-refresh.md).**
 The two fresh-chat controls without reloading sent old rules, even
 with only a single user message. Require an explicit reread on the

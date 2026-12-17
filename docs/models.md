@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+**18 December · Check file identity before ranking a model.**
+The [workspace tests](../reports/2026-12-18-continue-multi-root.md)
+found mixed-project results even when each request returned a file.
+The [late-section tests](../reports/2026-12-18-continue-locate-policy.md)
+showed identical Qwen4 input vectors across paired 4K and 128K slots.
+Neither scripted result earns a model grade.
+
 **18 December · [Efficiency of returned merge code](../reports/2026-12-18-merge-copy-work.md).**
 Seven complete raw answers shared five distinct implementations.
 All passed 12/12 additional cases. At depth 96, both Inkling programs

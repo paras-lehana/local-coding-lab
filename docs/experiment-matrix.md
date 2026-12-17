@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · 111 completed scripted Windows client sessions.**
+The new [eight section checks](../reports/2026-12-18-continue-locate-policy.md)
+and [five workspace checks](../reports/2026-12-18-continue-multi-root.md)
+account for 106 requests and 93 tool returns. These are client controls.
+The model ledger remains at 3,014 records and 2,419 configurations.
+
 **18 December · [Current tables](../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md) and [manifest](../reports/2026-12-18-experiment-tables-merge-copy-work-v1/manifest.json).**
 The ledger contains 3,014 records covering 2,419 configurations
 and 560 metrics. The 678-column export adds [merge correctness

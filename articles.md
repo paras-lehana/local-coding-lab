@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Additional controls for the Qwen4 deployment articles.**
+
+| Question | Result on this PC | Next comparison |
+|---|---|---|
+| Would a bigger context fix the missing rule? | The [same sections](reports/2026-12-18-continue-locate-policy.md) fit both slots after a local lookup. Search alone never supplied the numeric limit. | Check actual text delivery before comparing KV settings. |
+| Does a file read prove project awareness? | [Fourteen of 20 relative reads](reports/2026-12-18-continue-multi-root.md) silently returned the wrong project. | Pin the authorized project, verify every source and repeat separately on remote clients. |
+
 **18 December · Reading the compact coding and hosting claims.**
 
 | Articles | Additional evidence | Implication |

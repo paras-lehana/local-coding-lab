@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**18 December · The hosting articles need two extra controls.**
+[File identity](../../reports/2026-12-18-continue-multi-root.md)
+failed silently in 14 of 20 relative reads across two folders.
+[Five exact section reads](../../reports/2026-12-18-continue-locate-policy.md)
+retrieved the numeric rule after stock search omitted it. The two
+paired 4K and 128K tests delivered identical input vectors. Establish
+which project and section reached the caller before crediting a
+runtime, a cache setting or a model.
+
 **18 December · Two practical tests for the hosting and compact-model articles.**
 [Saving a changed rule](../../reports/2026-12-18-continue-saved-rules.md)
 inside VS Code refreshed both automatic rules and retained the

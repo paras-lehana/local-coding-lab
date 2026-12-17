@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+[Choosing the right project](reports/2026-12-18-continue-multi-root.md) ·
+[Finding the current rule in a long file](reports/2026-12-18-continue-locate-policy.md)
+
+In the tested two-folder Continue workspace, 14 of 20 relative reads
+silently returned the other project's file. All 20 verified absolute
+reads reached the target. Use a dedicated project window when rules
+conflict. For a long policy, verify the section and its revision
+before deciding which code to edit.
+
 [How to refresh Continue rules and keep the conversation](reports/2026-12-18-continue-saved-rules.md) ·
 [Seven correct programs compared](reports/2026-12-18-merge-copy-work.md) ·
 [Current tables](reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md)

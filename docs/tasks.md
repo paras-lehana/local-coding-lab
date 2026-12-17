@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · [Section discovery](../reports/2026-12-18-continue-locate-policy.md) and [project selection](../reports/2026-12-18-continue-multi-root.md).**
+Five late sections arrived exactly and three unsafe lookups stopped.
+The two-folder tests found cross-project reads. Thirteen completed
+sessions bring the scripted total to 111. [Next work](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · Instructions and generated code.**
 
 | Work | Result | Next |

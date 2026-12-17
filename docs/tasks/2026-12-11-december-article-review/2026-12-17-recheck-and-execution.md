@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Choosing the project and current section.**
+[Five two-folder sessions](../../../reports/2026-12-18-continue-multi-root.md)
+found 6/20 target reads with relative paths and 20/20 with trusted
+absolute paths. [Eight late-section sessions](../../../reports/2026-12-18-continue-locate-policy.md)
+delivered the exact five current excerpts and stopped three unsafe
+lookups. The scripted total is 111. The model rankings and ledger
+are unchanged.
+
+| State | Work |
+|---|---|
+| Verified locally | Windows Continue 2.0.0. Folder order, active editor, missing files, conflicting rules, fenced examples and a same-length policy change. No autonomous model inference. |
+| Next client work | Check a single-root workspace and conflicting automatic markers separately in Copilot and Remote SSH. Identify the extension host and file provider, confirm prompt and tool delivery to a controlled loopback, then verify the project, current rule, implementation and actual saved diff independently. Separate unavailable access from a failed read. |
+| Next model work | Preserve the interrupted Inkling condition. Follow the [hardware review](../../../reports/2026-12-18-inkling32-whea124-stop.md) before fresh native work. Qualify a new run, then Qwen4 Q4_K_M high/512 on a changed rule and saved patch. Compare thinking and KV under the same source set, then Flash-Next and the remaining roster. |
+| Still open | All 58 full model checklists. The [current export](../../../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md) is unchanged. Continue extended diagnostics separately from the frozen cohort. |
+
 **18 December · Automatic refresh and compact generated code.**
 [Seven new editor sessions](../../../reports/2026-12-18-continue-saved-rules.md)
 preserved the previous exchange. In-editor saves to the root
