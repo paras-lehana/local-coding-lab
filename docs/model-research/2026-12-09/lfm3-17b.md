@@ -1,5 +1,8 @@
 # LiquidAI LFM3-1.7B
 
+**17 December · protected Hindi filename.** 0 exact, 0 other completed, 1 ungraded. The Q4 reply reached the 512-token limit. The later typed and grouped fixtures use different requests.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December. Preserve the user instruction at 8K.** The matched real
 Continue run kept its original user turn through all 12 requests and cited
 the exact active rule. CPU attention KV rose from 53 to 101 MiB. The first

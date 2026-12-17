@@ -1,5 +1,12 @@
 # Evidence records for every model
 
+**17 December. Compare protected filename responses in 26 model records.**
+The new `protected_path_replay` entries record exact, other completed and
+ungraded responses. Five Param-1 responses have separate legacy status.
+The common experiment table keeps its original attempts and scores.
+[Per-model checklist data](../catalog/candidate-roster-50.json) ·
+[Native evidence comparison and synthetic file replay](../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December. Record the Bonsai plain deadline and matched prefix.**
 Both streams used the same 164-token input and 512-token output
 allowance. The 383-token shared prefix gives a tracked speed comparison

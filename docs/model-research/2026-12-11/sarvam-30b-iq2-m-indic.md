@@ -1,10 +1,21 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**17 December · token and filename check.** Both packs returned the
+original 25-token instruction and 50-token cue verbatim through their
+native CPU tokenizers. The two five-token paths differ at one position.
+The translated name led to an actual decoy file in the Windows replay.
+Use the new two-filename read, changed-marker and absent-file controls
+after the exact Q4 cue and shorter-resident coding run.
+[Token and path evidence](../../../reports/2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md)
+
+**17 December · protected Hindi filename.** 0 exact, 7 other completed, 2 ungraded. All seven complete answers translated the protected filename, across the Indic IQ2 and official Q4 packs. Two more IQ2 requests hit their output caps.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December · retire the exact tested IQ2_M file for Bonsai PQ2_0.**
 The 10.28 GiB weight matched its pinned SHA-256 and the first 4,096 bytes
 from the immutable restore URL. The archived coding and Hindi evidence
-remains available. Official Q4, further literal-path tests and a live
-editor workflow remain open at their recorded pins.
+remains available. Official Q4 has since completed the original five
+literal tests. The new path controls and the live editor workflow remain open.
 [Exact retirement and restore receipt](../../../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)
 
 ### Official Q4_K_M next precision check

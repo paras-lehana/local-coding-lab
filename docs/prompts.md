@@ -13993,3 +13993,59 @@ rendered requests from the serving runtime independently.
 ```text
 Tandem now has a verified Windows build graph and preserved compiled outputs. The link still needs more headroom. Qwen's three compact quants and Bonsai's three packings each use identical stored tokenizers and chat templates, so the next within-family comparisons can hold those inputs fixed.
 ```
+
+## 17 December 18:00 IST · Protected Hindi filename and wrong-file reads
+
+### A. Request
+
+Continue the campaign under the real workstation load, preserve settings
+and report the implications for instruction-heavy coding.
+
+### B. Method
+
+Reviewed the project and shared experiment guidance, December queue,
+model reports, original request and response bytes, native Job receipts
+and before/after event records. Matched decoded message lists, separated
+legacy evidence and cue changes, and replayed only allowlisted paths in
+an isolated Windows fixture. Used the pinned CPU tokenizer without
+weights on the original and translated filenames and raw messages.
+
+### C. Results
+
+The 64 original request pins cover 25 checkpoints. Five Param-1 answers
+have separate legacy status. Fifteen checkpoints produced an exact path
+at least once in the main comparison. Added 26 checklist entries, model
+notes and the four-case read fixture. All 657 offline tests passed.
+Six PowerShell files parsed. The native vocabulary test shows both paths
+use five tokens and differ only at the middle token.
+[Path comparison](../reports/2026-12-17-exact-hindi-path-across-models.md) ·
+[Native token comparison](../reports/2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md)
+
+### D. Additional findings
+
+The two mock answers lack native Jobs. The four identical Param-1 Q4
+request digests come from distinct Jobs with distinct replies. Nine
+completed answers opened a different existing synthetic file. The
+workstation had no leftover lab engine or loaded Ollama model to release.
+
+### E. Pending
+
+Run genuine Hindi and English read calls followed by the changed and
+missing cases. Resume the Qwen Q4/Q6 copy controls, Sarvam retry, Qwen4
+editor and Tandem build only within their recorded capacity limits.
+The replay adds no native model attempts or full checklist completions.
+The tokenizer follow-up finished all 38 invocations, including two
+empty-file controls. Both vocabularies reproduced all 18 nonempty
+inputs byte for byte.
+
+### F. Follow-up
+
+Record the exact read argument and bytes even on a successful read,
+including when two paths differ only in the language of one component.
+Preserve the original filename as structured data across edit steps.
+
+### G. Manager copy
+
+```text
+We compared how 25 models handled the same Hindi filename. Nine answers led to the wrong file in a controlled folder. The next editor check will verify which file was opened and whether the model used its latest contents.
+```

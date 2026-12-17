@@ -1,5 +1,8 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The 2K CPU profile finished in 1.61 s with thinking off.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December. Match the four-file merge with a 128-token reasoning budget.**
 Both settings returned raw Python and scored 6/6. Bounded thinking took
 513.77 seconds versus 379.70 seconds with thinking off. The actual prompt

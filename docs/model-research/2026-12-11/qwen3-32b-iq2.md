@@ -1,5 +1,8 @@
 # Qwen3-32B IQ2_XXS on the Windows RTX 3080
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The IQ2 answer took 47.83 s. A fresh changed-path check remains useful.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **11 December · exact inactive IQ2 file retired.** The one file passed a fresh full local hash, complete publisher listing, immutable restore-range match and six deployment-reference checks. The rotation reclaimed **8.40 GiB** of physical allocation for R1. This leaves the deferred 5 GiB code and 5.5 GiB source tests, higher precision, long context and editor work open for a future exact restore. [Removal and restore evidence](../../../reports/2026-12-11-r1-distill32-exact-download-and-capacity-deferral.json)
 
 **11 December · review this exact file as the conditional R1 donor.** The 4K baseline read all six files, then timed out before a finished answer. SQLite scored **0/20**, Python timed out, and the higher-residency pairs deferred before load. The current report retains all pending work and the immutable restore route. The acquisition may release only this pinned inactive IQ2_XXS file if fresh deployment, identity, full checksum and storage checks pass. [Nine-item review](../../../reports/2026-12-11-qwen3-32b-m34-conditional-retirement-review.json)

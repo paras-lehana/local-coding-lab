@@ -1,5 +1,8 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December · protected Hindi filename.** 4 exact, 0 other completed, 0 ungraded. Compact32 and the larger IQ2 pack both copied the filename. Minimal effort took 63.80 and 112.56 s respectively.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December exact 32-token retry.** Compact32 used the same 3K CPU
 F16 configuration and four-source payload as the interrupted arm. It
 reproduced all 1,406 visible characters, finished at 311.70 seconds,

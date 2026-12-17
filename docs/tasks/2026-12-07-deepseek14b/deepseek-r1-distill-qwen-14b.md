@@ -1,5 +1,8 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
+**17 December · protected Hindi filename.** 0 exact, 0 other completed, 2 ungraded. The 192- and 640-token settings both exhausted their output allowance.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **13 December · unpack the 256-cap TypeScript grade.** The CPU answer
 with an 8.5 GiB resident cap passed strict compilation and all four valid
 input checks. All 19 invalid-input checks failed, giving 6/26. The

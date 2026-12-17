@@ -1,5 +1,8 @@
 # BharatGen Param2-17B-A2.4B-Thinking
 
+**17 December · protected Hindi filename.** 0 exact, 0 other completed, 2 ungraded. Both user-only requests reached the token cap. The separate system-message control has a different input.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **14 December · verify all twelve archived literal responses.** Only
 the publisher-sampled Hindi-on request produced an exact raw final.
 It started that final at **20.20 s**, used a separate reasoning field

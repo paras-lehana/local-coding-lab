@@ -1,5 +1,10 @@
 # Official Sarvam 30B Q4 on the Windows RTX 3080
 
+**Follow-up.** Both pinned CPU vocabularies preserved the Hindi path
+as five tokens. The English version has the same length. In the Windows
+file replay, the translated path opened an existing decoy.
+[Tokenizer evidence and the four next tool cases](2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md)
+
 The official Q4_K_M pack completed all five requests. It returned exact
 `READY` with either requested thinking mode. Every Hindi request still
 translated `logs/आज.txt` to `logs/today.txt`, including the run with a

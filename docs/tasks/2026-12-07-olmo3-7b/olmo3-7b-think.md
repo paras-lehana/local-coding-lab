@@ -1,5 +1,8 @@
 # Olmo 3 7B Think · first CPU results
 
+**17 December · protected Hindi filename.** 0 exact, 0 other completed, 3 ungraded. Two attempts used all output tokens. The remaining request reached its deadline.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December. Match the next read-only editor request.** The 192-token
 response identified the active rule and nested mutation. A shared 1,024-token
 allowance tests whether the model can complete the full answer.

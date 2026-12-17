@@ -1,5 +1,8 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The MXFP4 run finished in 50.48 s. This case covers only the requested filename.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December · rotate the recovered MXFP4 weight for Inkling.** The full
 local hash, single NTFS link and exact immutable restore range passed.
 The bare-SQL result stays at 20/20 frozen and 5/5 held-out. Restore this

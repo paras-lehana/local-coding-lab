@@ -1,5 +1,8 @@
 # Mistral Small 3.2 24B Instruct 2506 · UD-IQ2_XXS
 
+**17 December · protected Hindi filename.** 2 exact, 0 other completed, 0 ungraded. Both runs finished inside 138 s. Supplied text and live retrieval have separate grades.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **12 December · grade the original SQLite reply.** The entire unchanged query reached all 20 frozen isolated checks and passed **0/20**. The query-only format passed separately. The Python and TypeScript deadline cases still lack terminal answers to grade. [Exact source and isolated receipt](../../../reports/2026-12-12-mistral-frozen-sql-isolated-0-of-20.json)
 
 **12 December · close the compact coding scope.** SQLite returned a complete query for isolated grading. Python and TypeScript both reached **1,200 s** without a terminal answer. TypeScript first showed text after **41.890 s** and accumulated **1,530 characters**. Available RAM rose from **4.12 to 7.80 GiB** in **1.61 s** as the owned Job released its working set. The exact IQ2 file then rotated for GPT‑OSS with a full local hash and immutable restore source. The higher-residency, vision, context and editor checks remain open. [Native closeout](../../../reports/2026-12-12-mistral-frozen-code-closeout-and-passive-ram.json) · [Rotation and restore pin](../../../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)

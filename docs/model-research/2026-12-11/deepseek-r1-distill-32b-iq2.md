@@ -1,5 +1,8 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**17 December · protected Hindi filename.** 0 exact, 3 other completed, 2 ungraded. One completed reply added two newlines. The other two changed or omitted the expected text. Two requests lack a completed response.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **12 December · close the matched DeepSeek TTL/LRU memory replay.** At 3.0 and 4.5 GiB, the same 155-token request first showed text at **135.17 s** and **157.88 s**. The streams contained **1,193** and **1,131** visible characters. The 4.5 GiB outcome was **incomplete** with `whole_prompt_deadline`. The owned Job closed with unchanged monitored history. The originals retain their separate behavior dispositions. [Closed replay](../../../reports/2026-12-12-r1-ttl-lru-matched-ws3-ws45-closeout.json)
 
 **12 December · measure the active 4.5 GiB DeepSeek replay.** The exact 155-token Python request first showed text at **157.88 s**. During three live samples Windows reported **4098–4199 MiB** available and **99.4%** median standby share. The process held about **4.5 GiB** resident and reported **515,569** median page faults per second, compared with **741** Windows page reads per second across the host. The direct weight-page probe deferred when availability dipped under its 4 GiB observation floor. [Evidence](../../../reports/2026-12-12-r1-ws45-active-paging-and-memory-window.json)

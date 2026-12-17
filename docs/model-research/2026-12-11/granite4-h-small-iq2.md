@@ -1,5 +1,8 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**17 December · protected Hindi filename.** 0 exact, 1 other completed, 0 ungraded. The model transliterated the directory and extension. A literal filesystem lookup would change.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **11 December · exact storage handoff.** The inactive GGUF passed its full hash and restore checks, then was retired to make room for the K2 IQ2_XXS run. The single-file restore pin and incomplete tests remain in the record. [Rotation receipt and restore pin](../../../reports/2026-12-11-k2-iq2-transfer-start-and-native-queue.json)
 
 **11 December · isolated grades closed.** The two unchanged replies scored **0/20** on SQLite interval union and **4/34** on Python TTL/LRU. The grader reached all expected checks. The Python result passed the four invalid-constructor checks and failed all 30 operation traces. Both original replies also failed the source-only requirement. The small 2K/4K cache allocation still makes this checkpoint useful as a hybrid-memory comparison. [Exact reviewed scores](../../../reports/2026-12-11-granite-h-small-iq2-cpu4k-frozen-code-reviewed.json)

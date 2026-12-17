@@ -1,5 +1,8 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**17 December · protected Hindi filename.** 0 exact, 1 other completed, 0 ungraded. The Q4 run stopped after 2.05 s without the correct path. Keep it separate from the Q8 translation suite.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December · four-source frozen merge.** The 16K Q8 CPU control
 verified all four supplied source bytes, then returned the unchanged
 starter function body in a Python fence. It began in 3.98 seconds and

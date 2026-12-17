@@ -1,5 +1,8 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 1 ungraded. Thinking off finished in 24.61 s. The separate thinking-on request hit the RAM guard.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **14 December ? held-out invoice check.** The original IQ3_XXS
 reply supplied the exact subtotal to the money helper in all five
 cases. The helper used half-even rounding and returned the wrong

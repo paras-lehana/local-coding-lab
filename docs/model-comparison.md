@@ -1,5 +1,13 @@
 # Current model comparison
 
+**17 December. Exact filenames in 25 checkpoints with pinned requests.**
+Fifteen returned `logs/आज.txt` exactly at least once. Qwen3.5 0.8B Q8
+and Bolt E4B took 0.89 and 1.61 s. Inkling copied it in all four
+settings. The same small Qwen Q8 scored 1/6 on the four-file code task
+below. Preserve the separate coding, retrieval and saved-edit rankings.
+[Model table and evidence](../reports/2026-12-17-exact-hindi-path-across-models.md) ·
+[Current workflow leaders](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation)
+
 **16 December. Compare single-setting Qwen3.5 precision on project sources.**
 With the same exact request Q4 reached 0/6, Q6 got 2/6 and Q8 got
 1/6. All finished in under 18 seconds. LFM3 Q6 remains the better

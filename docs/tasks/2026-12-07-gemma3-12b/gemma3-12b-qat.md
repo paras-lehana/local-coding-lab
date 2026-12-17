@@ -1,5 +1,8 @@
 # Gemma 3 12B QAT-derived Q4_0 on Windows
 
+**17 December · protected Hindi filename.** 3 exact, 0 other completed, 0 ungraded. All three CPU memory profiles returned the exact filename, in 8.99 to 34.52 s.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December. Match the next read-only editor request.** The original stream
 interrupted with three correct items. It reversed the falsy-value rule. The
 new comparison uses the same four file bodies and 1,024 output tokens.

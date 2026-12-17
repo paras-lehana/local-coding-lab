@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Match protected paths across prior experiments.** The
+supplementary [per-attempt report](../reports/2026-12-17-exact-hindi-path-across-models.json)
+records paths by digest, configuration, deadline, usage and Job. Its
+[comparison](../reports/2026-12-17-exact-hindi-path-across-models.md)
+and file replay reuse archived responses, so the matrix counts below
+remain unchanged.
+
 **17 December. Register Qwen3.5 0.8B Q8 exact Hindi path copies.** The
 matrix has **2,805 attempts across 2,241 configurations**, preserving
 all 2,803 earlier attempt seals. The compact model returned the protected

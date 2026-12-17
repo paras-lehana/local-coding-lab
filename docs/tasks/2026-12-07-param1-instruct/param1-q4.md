@@ -1,5 +1,8 @@
 # Param-1 2.9B Instruct · Q4 and Q6 on CPU
 
+**17 December · protected Hindi filename.** The five saved replies match across Q4 and Q6, but the original results omit request digests and per-request deadlines. These are legacy controls outside the main counts.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December. Match the next read-only editor request.** Q4's 192-token reply
 named the wrong active rule before reaching its cap. The matched replay gives
 1,024 output tokens with the same four source bodies and no earlier chat.

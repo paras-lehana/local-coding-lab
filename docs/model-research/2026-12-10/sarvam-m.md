@@ -1,5 +1,8 @@
 # Sarvam-M 24B · local multilingual control
 
+**17 December · protected Hindi filename.** 1 exact, 1 other completed, 0 ungraded. Thinking off copied the path in 24.09 s. The raw thinking-on reply contained additional text.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December. Rotate the exact IQ2_XS file for the stock Bonsai packing.**
 The file's full SHA-256, published revision and restore range were verified
 after the paired native coding cases were reported. Removing that one file

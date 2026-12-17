@@ -389,6 +389,27 @@ at the RAM and commit floors respectively. Keep the hash-pinned graph and
 33 logged output paths for incremental resumption. The linked server and
 weighted comparison remain pending. [Configure and build checkpoint](../../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
 
+**17:52 IST. Check exact filename handling across the archive.** The
+same Hindi message has 64 original request pins across 25 checkpoints
+and five additional Param-1 records with weaker request evidence. The
+64 include 24 exact responses, 14 other completed answers and 26
+ungraded attempts. Both Sarvam packs decoded the filename correctly in
+the native tokenizer. Their seven completed unmodified-message replies
+all translated it. Compare a directional pair using `logs/आज.txt` and
+`logs/today.txt`, with identical token lengths, then require a tool read
+of the requested path when both files exist. The priority for fresh
+Qwen4 editor capacity stays unchanged. [Model results and gates](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
+**18:05 IST. Complete the CPU tokenizer and file routing controls.**
+Both Sarvam packs preserved all 18 nonempty strings and returned zero
+tokens for an empty file. Of 38 archived completed answers across the
+main group, 24 opened the target and nine opened existing decoys in a
+real synthetic Windows tree. Five matched no allowed name. Subsequent
+tool-enabled runs should use the exact Hindi, English, changed and missing
+cases with separate read and output grades.
+[Native tokenizer results](../../../reports/2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md) ·
+[File results](../../../reports/2026-12-17-protected-path-routing-replay.json)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
@@ -456,6 +477,6 @@ available physical RAM. Commit headroom measures separate backing capacity.
 | Compact four-source implementation | **Bonsai 2.5 27B, Bolt E4B and Inkling Compact32** each reached 6/6 under their documented settings. The exact Inkling 32-token replay delivered raw Python in 311.70 s. Bolt started showing text in 10.74 s and took 379.70 s total. | Preserve each model's template and delivery evidence. A good supplied-source answer establishes no real file discovery or saved change. |
 | SQLite | **GPT-OSS 20B MXFP4 medium** produced raw SQL and scored 20/20 frozen plus 5/5 held-out on intervals. **Qwen4 and Qwen2.5-Coder 14B** tied at 18/18 carried-stock inventory stages. | Interval reporting and transactional inventory use different contracts. |
 | Small-model file scan and vision | **Bolt E4B Q4** scored 7/9 facts and 6/8 citations in 98.66 s. **Qwen3.5 0.8B Q6/Q8** led the typed screenshot pair with 12/12 fields and exact omission. | Match the response schema before assigning differences to the weights. |
-| Compact exact Hindi path | **Qwen3.5 0.8B Q8** copied the original path with and without the verbatim cue in 0.89 and 1.61 s. | This checks exact supplied text. The official Sarvam Q4 cue case and the same-model Qwen precision controls are separate. [Matched messages](../../../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md) |
+| Compact exact Hindi path | **Qwen3.5 0.8B Q8** copied the original path with and without the verbatim cue in 0.89 and 1.61 s. Bolt E4B took 1.61 s for the original. All four Inkling runs were exact. | A short exact reply and correct code are different outcomes. The official Sarvam Q4 cue and the Qwen precision controls are open. [25-checkpoint comparison and legacy control](../../../reports/2026-12-17-exact-hindi-path-across-models.md) |
 
 [References for each metric](2026-12-16-decision-and-ranking.md#rank-by-the-task-you-care-about)

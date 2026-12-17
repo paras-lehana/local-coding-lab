@@ -1,5 +1,8 @@
 # Qwen2.5-Coder-32B-Instruct IQ2_XXS on the Windows RTX 3080
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The IQ2 answer took 108.36 s. File discovery needs a separate read.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **12 December · record exact-file rotation.** After the two coding deadlines and the linked-file deadline, the reviewed IQ2_XXS file passed its full identity and immutable restore checks and was rotated to admit Sarvam. The **2.5 GiB** matched replay, completed code and source grounding, and editor evidence remain open. [Artifact hash and restore pin](../../../reports/2026-12-12-k2-q8-archived-final-and-sarvam-transfer.json)
 
 **11 December · scope the first editor comparison.** The exact captured four-source Chat request rendered to 970 input tokens. In the post-read Agent request, reducing ten tools to read and edit cut the count from 3,072 to 1,948 with the returned source preserved. That leaves 1,124 tokens of headroom in a 4K slot after reserving the original 1,024 answer tokens. Use this as a separate arm on the same saved-edit task once the existing native qualification is complete. [Captured-client replay](../../../reports/2026-12-11-dense32-continue-wire-context-budget.json)

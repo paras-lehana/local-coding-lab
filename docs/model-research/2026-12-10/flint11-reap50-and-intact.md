@@ -1,5 +1,8 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The intact Flint 1.1 file took 28.23 s. Keep its result separate from the first Flint release.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December.** Two archived intact cache replies used identical Python.
 It rejected Boolean and float capacity and passed fractional expiry.
 A NaN TTL made the entry stay readable after the clock advanced.

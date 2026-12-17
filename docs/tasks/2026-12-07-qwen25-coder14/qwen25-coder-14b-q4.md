@@ -1,5 +1,8 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**17 December · protected Hindi filename.** 2 exact, 0 other completed, 0 ungraded. Both F16 and Q8 CPU KV produced exact paths in about 18 s at 4K.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December. Match the next read-only editor request.** The four exact files
 arrived with one attachment-label whitespace variant. The stream interrupted
 within a 512-token allowance. The new comparison uses an identical prompt and

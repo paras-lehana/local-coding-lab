@@ -1069,6 +1069,7 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
         "cache_constructor_behavior": "Both exact cache replies share one source. It rejected Boolean capacity and accepted NaN TTL, retaining the value afterward.",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The intact Flint 1.1 file took 28.23 s. Keep its result separate from the first Flint release.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/flint11-reap50-and-intact.md",
@@ -1085,6 +1086,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-10-flint-iq2-cpu4k-real-linked-files.json",
@@ -1144,12 +1146,14 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact inactive Q5_K_M was retired after matching its complete test evidence and restore range. Unfinished workflow cells remain open with restoration pins.",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean capacity and retained the value after accepting a NaN TTL.",
+        "protected_path_replay": "0 exact, 0 other completed, 6 ungraded. All six loop controls hit their output cap. Compare time to first usable text before extending the allowance.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md",
       "evidence_reference": "reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json",
       "retirement_reference": "reports/2026-12-10-dory4b-retirement-for-sarvam-m.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-ttl-clock-boundaries.json",
@@ -1209,9 +1213,11 @@
         "seeds_and_held_out": "K2 IQ2_XXS copied both READY literals under publisher seeds 73 and 74. The Hindi path reached the output cap at 73 and passed at 74. Q1_0 passed zero of four matched cases. Seed 75 requests are prepared for both quants. The earlier high/512 Python candidate failed both held-out input types.",
         "report_retirement_review": "The verified IQ2_XXS file was rotated for Sarvam with an immutable restore pin. Remaining trials require exact artifact restore and fresh admission.",
         "cache_constructor_behavior": "The exact archived cache accepted Boolean capacity and NaN TTL. The NaN value remained readable.",
+        "protected_path_replay": "2 exact, 0 other completed, 6 ungraded. The two exact replies came from IQ2. The Q1 cases included four token limits and an empty stop.",
         "full_checklist_complete": false
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-11-k2-iq2-matched-sampling-closed.json",
@@ -1308,11 +1314,13 @@
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "The 20.51 GiB official text GGUF was retired after its full local hash and pinned restore-prefix checks. Keep the projector and reopen TypeScript, long-workspace, live editor and full screenshot cases after restoration.",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean capacity and retained the value after accepting a NaN TTL.",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The official 74B text pack took 39.47 s. This test used no projector.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
       "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-12-bolt74-official-text-first-native-literals.json",
@@ -1417,11 +1425,13 @@
         "official_q4_transfer_preflight": "Six pinned remote GGUF prefixes and total byte counts checked before acquisition. The verified inactive Bolt 74B text GGUF was rotated to supply disk capacity.",
         "official_q4_literal_comparison": "The compact 2 GiB CPU profile with a 2K F16 slot completed both exact English greetings. All three Hindi cases translated the protected filename. The arm with the 512-token output allowance took 424.61 seconds. Matched prompts and KV, with separate package and residency conditions. Frozen code and editor work remain open.",
         "official_q4_coding_ram_stop": "The 4K F16 CPU scope at 2 GiB resident processed the frozen 166-token TTL/LRU prompt. Windows available RAM fell to 2.72 GiB and the guard closed the native Job before visible code. Both protected-path follow-ups remain open.",
+        "protected_path_replay": "0 exact, 7 other completed, 2 ungraded. All seven complete answers translated the protected filename, across the Indic IQ2 and official Q4 packs. Two more IQ2 requests hit their output caps.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
       "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-sarvam30-budget32-hindi512-closed.json",
           "evidence_sha256": "261ae3f34da73bcdf5c7c2cbb598b503f2a86f7610d9bacd77bde530325e5a6b"
@@ -1574,6 +1584,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "1 exact, 1 other completed, 0 ungraded. Thinking off copied the path in 24.09 s. The raw thinking-on reply contained additional text.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/sarvam-m.md",
@@ -1590,6 +1601,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "native_response": {
           "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
           "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
@@ -1652,6 +1664,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "0 exact, 0 other completed, 2 ungraded. Both user-only requests reached the token cap. The separate system-message control has a different input.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/param2-17b-low-bit.md",
@@ -1668,6 +1681,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "native_response": {
           "evidence_reference": "reports/2026-12-14-sarvam-m-param2-literal-stream-replay.json",
           "evidence_sha256": "42cc0033676f5ce2eef09a8c6a3679a005ea83b89e38c8c5c8a1f400ad6d5262"
@@ -1731,6 +1745,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Verified the closed IQ2_XXS removal receipt and current absent file. Restore pin and both isolated coding grades are preserved. Higher precision, full editor work and context remain open.",
+        "protected_path_replay": "4 exact, 0 other completed, 0 ungraded. Compact32 and the larger IQ2 pack both copied the filename. Minimal effort took 63.80 and 112.56 s respectively.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
@@ -1747,6 +1762,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-16-inkling32-transfer-completed.json",
           "evidence_sha256": "fe4e9e8b7d23cdbc6eca966576c232548e61d1849822efa502671ce10f7da052"
@@ -1858,11 +1874,13 @@
         "live_q6_lantern_link_cue_recovered": "The exact unchanged cued opening received a verified missing-primary error and then read the real fallback index. The model requested the wrong replacement path and did not save the script or deliver a final answer.",
         "live_q6_lantern_link_cue_omitted": "The exact unchanged cued opening received a verified missing-primary error and then read the real omission index. Repeated calls produced no exact abstention or saved edit.",
         "verified_omission_interventions": "With the same Q4 4K profile, the host absence sentence and the empty-array schema each returned exact abstention with zero decoded image tokens.",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The 2K Q8 run finished in 0.89 s. It also passed the separate verbatim-cue test in 1.61 s.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "live_q6_lantern_baseline": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-baseline-live-continue.json", "evidence_sha256": "4dd43707db023bcd1e476484f2f23af6dd2c8dc48cdbdece4eac07edc4233724"},
         "live_q6_lantern_link_cue": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-live-continue.json", "evidence_sha256": "7723854bee644466bb6dc17674544ed6aa8d74b6c12edf44d6fe7d2ed43c0f32"},
         "live_q6_lantern_link_cue_8k": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue.json", "evidence_sha256": "8f589affe5e078bc9d2f9dfe79cbcf26043da50c762d9f7965c763ecb4934644"},
@@ -2353,6 +2371,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "1 exact, 0 other completed, 1 ungraded. Thinking off finished in 24.61 s. The separate thinking-on request hit the RAM guard.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/qwen3-14b-iq3-xxs.md",
@@ -2369,6 +2388,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-six-file-archived-fact-and-citation-errors.json",
           "evidence_sha256": "3c4497f68c90c290ac503da2b24a777bd32c3b173643c36c9ad146d457f307a7"
@@ -2418,8 +2438,10 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact IQ2_XXS retirement and immutable restore verified; higher-residency, precision, context and editor tests remain open.",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The IQ2 answer took 47.83 s. A fresh changed-path check remains useful.",
         "full_checklist_complete": false
       },
+      "checklist_evidence": {"protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"}},
       "model_report": "docs/model-research/2026-12-11/qwen3-32b-iq2.md",
       "evidence_reference": "reports/2026-12-11-qwen3-32b-iq2-cpu2k-qualification.json",
       "tested_artifact": {
@@ -2566,11 +2588,13 @@
         "live_vscode_latest": "Continue sent four exact attachments. The interrupted text reversed the falsy-override rule. Saved edit and Copilot remain open.",
         "seeds_and_held_out": "Archived inventory transaction results 18/18 sequential and 18/18 independently reset. Native sampling across three seeds remains open.",
         "report_retirement_review": "Exact weight retired. The historical immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
+        "protected_path_replay": "2 exact, 0 other completed, 0 ungraded. Both F16 and Q8 CPU KV produced exact paths in about 18 s at 4K.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-qwen25-coder14/qwen25-coder-14b-q4.md",
       "evidence_reference": "reports/2026-12-07-qwen25-coder-14b-q4-k-m-cpu-4k-first-qualification.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-worker-pool-settlement-real-node-checklist-evidence.json",
           "evidence_sha256": "2a8e46966f729bf38340ee55ccfa8727b0e453b9e203b692fe15060b152da90d"
@@ -2632,8 +2656,10 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The IQ2 answer took 108.36 s. File discovery needs a separate read.",
         "full_checklist_complete": false
       },
+      "checklist_evidence": {"protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"}},
       "model_report": "docs/model-research/2026-12-11/qwen25-coder-32b-iq2.md",
       "evidence_reference": "reports/2026-12-11-coder32-iq2-cpu2k-ws2-literals.json",
       "tested_artifact": {
@@ -2691,9 +2717,11 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Pending after completion of the new native source and code tests",
+        "protected_path_replay": "2 exact, 0 other completed, 0 ungraded. Each CPU run needed over four minutes for the filename. Check cold input separately from decoding.",
         "full_checklist_complete": false
       },
-      "checklist_evidence": {"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
+      "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
       "model_report": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
       "evidence_reference": "reports/2026-12-10-devstral-small2507-iq2-cpu-short.json",
       "tested_artifact": {
@@ -2754,6 +2782,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "2 exact, 0 other completed, 0 ungraded. Both runs finished inside 138 s. Supplied text and live retrieval have separate grades.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/mistral-small32-iq2.md",
@@ -2770,6 +2799,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-11-mistral-small32-iq2-cpu4k-linked-files.json",
           "evidence_sha256": "aaa184471fd8282537d5da7d0ba59c9c439e61f43a252ce0a75ef5f8a025cb4f"
@@ -2823,6 +2853,7 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "0 exact, 1 other completed, 1 ungraded. One answer translated the filename to English. The second request lacks a completed response.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/magistral-small12-iq2.md",
@@ -2839,6 +2870,7 @@
         ]
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-11-magistral-iq2-1p5-concise-thinking.json",
           "evidence_sha256": "782fdb77193dd99929ce949bdd4d0ddc2dce71dc0f6115edc8e464659a91d64c"
@@ -2892,11 +2924,13 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact weight retired. The historical immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
+        "protected_path_replay": "0 exact, 0 other completed, 2 ungraded. The 192- and 640-token settings both exhausted their output allowance.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-deepseek14b/deepseek-r1-distill-qwen-14b.md",
       "evidence_reference": "reports/2026-12-10-deepseek-14b-ws8p5-visible-greeting.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "common_coding": {"evidence_reference": "reports/2026-12-17-archived-coding-checklist-reconciliation.md", "evidence_sha256": "1ba96c5d8f971a1a4622723c2db6ed0442d91d599173007ede5aaff5ad3666ee"},
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
@@ -2947,12 +2981,14 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact weight retired. The historical immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
+        "protected_path_replay": "0 exact, 3 other completed, 2 ungraded. One completed reply added two newlines. The other two changed or omitted the expected text. Two requests lack a completed response.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/deepseek-r1-distill-32b-iq2.md",
       "evidence_reference": "reports/2026-12-11-r1-distill32-iq2-cap0-first-terminal-literals.json",
       "evidence_sha256": "12919e2f724fd17ddb6f6011e8289dc31fc5f8587beb1c8dc91acecb2844f7e5",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-11-r1-distill32-inline-ws2-ws3-matched.json",
           "evidence_sha256": "ba14f5c8517045fe93fde8d87f0f6073e72d9e8fd4e7c6cd3aca89de664c31a1"
@@ -3018,11 +3054,13 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "Archived SQLite result-schema and data holdout sql_islands 5/5. Three-seed inference and the remaining held-out checks are open.",
         "report_retirement_review": "pending-for-current-campaign",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The MXFP4 run finished in 50.48 s. This case covers only the requested filename.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-10/gpt-oss-20b-mxfp4.md",
       "evidence_reference": "reports/2026-12-12-gpt-oss20b-mxfp4-first-literals.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-gpt-oss20b-harmony-high512-native-closeout.json",
           "evidence_sha256": "39584ac802c343064d60ca3b508c9107d381760efaa9d89a3fdf1e7239345a30"
@@ -3141,9 +3179,11 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Verified weight retained while the frozen code screen and longer-context checks remain open.",
+        "protected_path_replay": "0 exact, 1 other completed, 0 ungraded. The model transliterated the directory and extension. A literal filesystem lookup would change.",
         "full_checklist_complete": false
       },
-      "checklist_evidence": {"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
+      "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
       "model_report": "docs/model-research/2026-12-11/granite4-h-small-iq2.md",
       "evidence_reference": "reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json",
       "tested_artifact": {
@@ -3316,11 +3356,13 @@
         "live_vscode_latest": "Owned Continue delivered READY and four exact attachments. The analysis reached its 192-token limit after identifying the active rule and nested mutation. Falsy behavior was wrong and unknown override keys were omitted. Save and freshness remain open.",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "published report and 40 ledger rows; exact inactive weight retired for Dory while expanded scope remains open",
+        "protected_path_replay": "0 exact, 0 other completed, 3 ungraded. Two attempts used all output tokens. The remaining request reached its deadline.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-olmo3-7b/olmo3-7b-think.md",
       "evidence_reference": "reports/2026-12-07-olmo3-7b-think-iq4xs-cpu-2k-first-pair.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
           "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
@@ -3370,11 +3412,13 @@
         "live_vscode_latest": "Normal Continue sent four exact attachments. The interrupted analysis reversed the falsy-override rule. Saved edit remains open.",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "Exact weight retired. The historical immutable restore range and publisher SHA-256 match the prior receipt. Remaining benchmark cases are open.",
+        "protected_path_replay": "3 exact, 0 other completed, 0 ungraded. All three CPU memory profiles returned the exact filename, in 8.99 to 34.52 s.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md",
       "evidence_reference": "reports/2026-12-07-gemma3-12b-qat-cpu-2k-short.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
@@ -3586,9 +3630,11 @@
         "sync_planner_opening_2k_resource_stop": "The 2K stock opening matched the earlier 16K render and produced five incomplete tool-call fragments. Available RAM crossed the 2.5 GiB running floor. The read-only condition and the full saved-edit workflow remain open.",
         "matched_cpu_kv_precision": "Five F16-cache replies matched the Q8-cache requests. Native allocation rose from 119 to 224 MiB and the frozen median from 2/10 to 6/10; all held-out carried-stock results stayed at 3/18.",
         "matched_four_attachment_implementation": "The supplied four-source 16K Q8 CPU replay finished in 6.85 seconds. The fenced starter function failed all six isolated behavior groups. The first preparation refused a Job-helper deadline before sending a request.",
+        "protected_path_replay": "0 exact, 1 other completed, 0 ungraded. The Q4 run stopped after 2.05 s without the correct path. Keep it separate from the Q8 translation suite.",
         "full_checklist_complete": false
       },
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "matched_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.json", "evidence_sha256": "26b72d04afcac1d92ec9180e683551542cebfdfb17def42404d9edc0754ea0a3"},
         "matched_four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-qwen3-q8-four-attachment-native.json", "evidence_sha256": "9ee22cbcd63e4e0de77a8ce1a840ac7d6a205084b3837fa5ec35d61e3c427cc5"},
         "live_lantern_unchanged": {"evidence_reference": "reports/2026-12-17-qwen3-lantern-unchanged-live-continue.json", "evidence_sha256": "6b3bb0ccc0c5316d03afadd0926089ef2034fb0117cb91330b21ca6635f61072"},
@@ -3895,12 +3941,14 @@
         "live_vscode_latest": "Normal owned Continue delivered READY and four exact attachments. The analysis misidentified the active rule and reached its 192-token cap. A correct completed answer and saved edit remain open.",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "standalone model, native and normal Continue reports; exact storage review next",
+        "protected_path_replay": "The five saved replies match across Q4 and Q6, but the original results omit request digests and per-request deadlines. These are legacy controls outside the main counts.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-07-param1-instruct/param1-q4.md",
       "lineage_review": "The independently trained Param-1 instruction checkpoint has distinct provenance from Param2. Its GGUF quants add no further identities.",
       "evidence_reference": "reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
           "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
@@ -3983,11 +4031,13 @@
         "matched_stock_precision_resident_caps": "Stock Q4 got 3/6 in 54.57 seconds and stock Q6 got 5/6 in 456.64 seconds at 1.25 GiB resident. The matched 1.50 GiB Q6 prefix stopped on 3.25 GiB available system RAM.",
         "matched_stock_q4_attachment_grade": "The stock Q4 finished the exact four attachments with 3/6 review items. Its source list omitted the Claude router and named the unattached prior Python rule as a source used.",
         "qad_cpu_kv_precision": "The exact QAD seed-74 inventory replay preserved 9/10 frozen and 13/18 carried checks with Q8 and F16 cache. The allocated attention KV fell from 29.00 to 15.41 MiB with Q8.",
+        "protected_path_replay": "0 exact, 0 other completed, 1 ungraded. The Q4 reply reached the 512-token limit. The later typed and grouped fixtures use different requests.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "qad_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.json", "evidence_sha256": "5ec149614d9481a507dd7da0b0cf23e68a3d7501f1bec21e0bfe5fe205b2f247"},
         "stock_q6_eager_8k_ws1_grounding": {"evidence_reference": "reports/2026-12-16-lfm3-q6-eager-grounding-review.json", "evidence_sha256": "9afcfa90e9e598456d54e98fe325130899c6b1d35c56b0f96faecf5446cdae32"},
         "stock_q4_source_implementation": {"evidence_reference": "reports/2026-12-16-lfm3-q4-attachment-implementation.json", "evidence_sha256": "003200d2201058d595140a1b0cc4671542330c01b1e60d16a8ccfe39255e0c4c"},
@@ -4101,11 +4151,13 @@
         "four_attachment_implementation": "The 4K F16 2 GiB CPU profile returned raw Python on four exact supplied files in 379.70 seconds and passed all six isolated behavior groups. The stream had a normal reply stop. The owned idle server required operator closure because the launcher omitted the callback stop signal. The original final and the empty Job were independently verified.",
         "four_attachment_deep_copy_diagnostic": "Both raw Bolt outputs passed the post-review value and isolation check at depths 16, 48 and 96 with the same 478, 3,726 and 14,358 Python calls. The frozen 6/6 grades are unchanged.",
         "four_attachment_thinking128": "The exact four-file merge passed all six isolated checks with thinking off and with a verified native 128-token reasoning budget. Thinking on delayed the first visible code from 10.73 to 180.42 seconds and the whole reply from 379.70 to 513.77 seconds.",
+        "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The 2K CPU profile finished in 1.61 s with thinking off.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
       "evidence_reference": "reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json",
       "checklist_evidence": {
+        "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "spoken_audio_second_admission": {"evidence_reference": "reports/2026-12-16-bolt-e4b-audio-second-admission.json", "evidence_sha256": "d53d22b5e19098e498a2cb3a9d13b529843628e53ea1fe315608614a349a9219"},
         "spoken_audio_native": {"evidence_reference": "reports/2026-12-17-bolt-e4b-4k-audio-native.json", "evidence_sha256": "4912e5d728118ce9060f17e89ced2c3a0901274f52dce13422b053a74bb050a6"},
         "four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-bolt-e4b-four-attachment-implementation-native.json", "evidence_sha256": "2c8266bcb4a2435888a4e827972ab7f62d2524d7778512fa272a4b84ca0bfeb6"},

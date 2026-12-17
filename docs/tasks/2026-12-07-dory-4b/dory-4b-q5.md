@@ -1,5 +1,8 @@
 # NVIDIA Dory 4B Q5_K_M · Windows CPU comparison
 
+**17 December · protected Hindi filename.** 0 exact, 0 other completed, 6 ungraded. All six loop controls hit their output cap. Compare time to first usable text before extending the allowance.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **16 December.** The exact source-only cache rejects Boolean and float
 capacity and honors fractional expiry. It accepts a NaN lifetime and
 still returns the stored value after the clock advances.

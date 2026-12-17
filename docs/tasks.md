@@ -1,5 +1,22 @@
 # Task log — Local Coding Lab
 
+**17 December 17:57 IST. Test exact Hindi paths against real decoy files.**
+The archive replay checked 64 requests across 25 checkpoints, plus
+five legacy Param-1 controls. Of the 38 usable replies, 24 selected the
+right file in an isolated Windows directory, nine selected a different
+file, and five matched no allowed name. A new four-arm tool fixture checks
+the exact path, returned bytes, changed marker and absent target. Lab
+weights remain unloaded. Resume the compact Hindi precision pair and
+the higher-priority Qwen4 editor test as capacity permits.
+[All models and settings](../reports/2026-12-17-exact-hindi-path-across-models.md) ·
+[Sarvam token checks](../reports/2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md)
+
+**17 December. Tandem incremental checkpoint.** The pinned Windows CUDA
+configuration completed after the earlier interruption. The serial build
+preserved 33 output entries and stopped on physical memory, then on
+commit headroom. The server link and same-artifact trial remain open.
+[Build evidence](../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
+
 **17 December 17:04 IST. Tandem reaches configure.** The exact SM86 recipe
 started after eight qualifying samples. An owned Job stop at 3.324 GiB
 of available RAM preserved partial output. The higher-headroom retry

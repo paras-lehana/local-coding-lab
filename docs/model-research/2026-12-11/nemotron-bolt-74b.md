@@ -1,5 +1,8 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The official 74B text pack took 39.47 s. This test used no projector.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **17 December · archive exact text weights.** The inactive 20.51 GiB
 GGUF matched its full SHA-256 and its pinned publisher restore prefix.
 Rotating that single file made room for official Sarvam 30B Q4. The

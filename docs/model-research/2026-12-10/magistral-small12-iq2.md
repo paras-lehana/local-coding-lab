@@ -1,5 +1,8 @@
 # Magistral Small 1.2 24B 2509 · UD-IQ2_XXS
 
+**17 December · protected Hindi filename.** 0 exact, 1 other completed, 1 ungraded. One answer translated the filename to English. The second request lacks a completed response.
+[Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
+
 **12 December · rotate the exact compact file.** After the GPT‑OSS pre-transfer RAM check, the serial controller verified Magistral's full local checksum, deployment references and pinned restore endpoint before retiring the one IQ2 file. Its remaining native grounding, coding, effort and editor tests require a verified restore. [Exact rotation and restore pin](../../../reports/2026-12-12-gpt-oss20b-exact-rotation-and-transfer-start.json)
 
 **11 December · isolate both earlier SQLite answers.** The unchanged DeepSeek zero-cue and Magistral concise submissions each ran all 20 frozen checks and passed **0/20**. Each failed the original query-only format. After these grades the verified preview cleanup removed **1,122 exact duplicate pages**, with **345.6 MiB** more physical space on E:. No model weights were removed. [Evidence](../../../reports/2026-12-11-deepseek-r1-magistral-frozen-sql-isolated-0-of-20.json)
