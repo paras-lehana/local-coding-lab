@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 12:21 IST. Compare Bolt thinking off and a 128-token budget.**
+The same four source bodies yielded 6/6 raw Python with both settings.
+Bounded thinking delayed visible code to 180.42 seconds and took 513.77
+seconds overall. The original off request took 379.70 seconds. Both exact
+grades and the new Job closure are in the matrix. The next registered
+comparison checks Sarvam-M's binary thinking on the same packet when it
+qualifies. [Bolt paired implementation report](../reports/2026-12-17-bolt-e4b-four-attachment-thinking128.md)
+
 **17 December 12:05 IST. Verify the exact saved script with a dedicated Apply role.**
 The original QAD Agent request matched byte for byte. The separate Apply
 request changed only thinking, saved valid Python and took 15.23 seconds

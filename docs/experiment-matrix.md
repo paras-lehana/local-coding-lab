@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Add Bolt E4B with a 128-token reasoning budget.** The lab
+preserves all earlier seals with **2,782 attempts across 2,218 configurations**.
+Both reasoning conditions scored 6/6 on the same four-file merge. The bounded
+thinking arm took 513.77 seconds. [Current tables](../reports/2026-12-17-experiment-tables-bolt-e4b-four-attachment-thinking128-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bolt-e4b-four-attachment-thinking128-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bolt-e4b-four-attachment-thinking128-adoption.json)
+
 **17 December. Verify Continue's dedicated Apply role.** The matrix has
 **2,781 attempts across 2,217 configurations** with all earlier seals
 preserved. The actual saved script passed 5/5 with thinking off during Apply.

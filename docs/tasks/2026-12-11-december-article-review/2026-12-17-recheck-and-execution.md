@@ -174,6 +174,15 @@ both snapshots and the empty Job receipt for the next exact admission.
 Qwen4 remains the priority when commit permits. Keep the full paired editor
 tasks on the other models open. [Exact Apply role control](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
 
+**12:21 IST. Finish Bolt's exact thinking comparison.** A clean CPU load
+entered with 7.40 GiB available RAM. The native 128-token reasoning budget
+activated and the exact raw Python passed 6/6 in 513.77 seconds. Thinking
+off previously passed in 379.70 seconds. Retain both measurements and use
+a harder held-out task for the next effort-quality comparison. The exact
+Sarvam-M thinking-on control is registered under its existing 7.5 GiB RAM
+and 10 GiB commit entry. Qwen4 still has the first qualifying editor slot.
+[Exact Bolt comparison](../../../reports/2026-12-17-bolt-e4b-four-attachment-thinking128.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

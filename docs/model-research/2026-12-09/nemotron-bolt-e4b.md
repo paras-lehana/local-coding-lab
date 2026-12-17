@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Match the four-file merge with a 128-token reasoning budget.**
+Both settings returned raw Python and scored 6/6. Bounded thinking took
+513.77 seconds versus 379.70 seconds with thinking off. The actual prompt
+grew by two tokens and the wall clock to first visible code grew from
+10.73 to 180.42 seconds. Keep the harder held-out and normal editor
+checks open. [Exact thinking comparison](../../../reports/2026-12-17-bolt-e4b-four-attachment-thinking128.md)
+
 **17 December. Pass the four-file implementation.** Bolt returned raw
 Python in 379.70 seconds and passed all six independent checks. First
 visible text arrived at 10.73 seconds on the proven 2 GiB CPU profile.

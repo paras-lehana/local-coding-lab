@@ -1,0 +1,157 @@
+{
+  "terminal": {
+    "outcome": "native-closed",
+    "native_job_sha256": "3b6b40158091aa6d41ba9015b2471ddb5cd8b83c611274693598e20c2b002e22",
+    "native_result_sha256": "62b381ab80c276d07e69d8b1ef952a64e945c2edd8d74a77dc882f2e27cd7545",
+    "native_requests": 1
+  },
+  "native_scope_verified": true,
+  "case": {
+    "input_tokens": 541,
+    "render_sha256": "7288d1b9d4f95226bb98a879f9000c7ae9b03679065f84ac3d023bcb646df0b0",
+    "token_vector_sha256": "595ad6a9591001e4e4e0bfa2b7341e06f8696aedf07bb9a1cb2cc21222f2ccbb",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 4096,
+    "output_tokens": 2048,
+    "status": "complete",
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 390,
+      "prompt_tokens": 541,
+      "total_tokens": 931,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 541,
+      "prompt_ms": 11345.826,
+      "prompt_per_token_ms": 20.971951940850275,
+      "prompt_per_second": 47.68273372075335,
+      "predicted_n": 390,
+      "predicted_ms": 502352.113,
+      "predicted_per_token_ms": 1291.3936066838046,
+      "predicted_per_second": 0.7743572484983257
+    },
+    "wire_timing": {
+      "wall_seconds": 513.765000000014,
+      "finish_reason": "stop",
+      "first_event_seconds": 11.406000000075437,
+      "first_content_seconds": 180.4220000000205,
+      "error": null
+    },
+    "request_sha256": "252eff871eedc910bb65ca3b2cc69e91309eff9f97c1cbdff8e3842da2a85112",
+    "response_sha256": "c450e9c3a4a480678edcc2347f34d8ebefded2c400e1b50eaad3edf7fec2ecf6",
+    "stream_sha256": "d3350fa7a3fd92c9813f4b85165e296979a0d0914b4ae07eb3e6d8038c6403ff",
+    "error": null
+  },
+  "plan_sha256": "e9923f4d7bcb46b8b948107805e8a25a487246b0b05b43400dfa535e2c5a6ccc",
+  "source_screen": {
+    "parsed_candidate": true,
+    "raw_source": true,
+    "source_sha256": "0d6d46a2b3d53272537bd22793523f89a0a278cc2177a3aaba8004ce2f425ced"
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "visible_characters": 1019,
+  "reasoning_characters": 432,
+  "visible_sha256": "0d6d46a2b3d53272537bd22793523f89a0a278cc2177a3aaba8004ce2f425ced",
+  "ctx": 4096,
+  "working_set_gib": 2.0,
+  "matched_source_bodies": 4,
+  "server_stop": "param1-cpu-short-worker-finished",
+  "operator_cleanup": null,
+  "as_launched_controller_sha256": "81b2f060affdbcc920a2642310840bcfc8c8ba081c58b3ce708396e8f7cecd1b",
+  "resource": {
+    "admission": {
+      "time": 1797489678.3622873,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.4017181396484375,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 10.358818054199219,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6362.0,
+      "gpu_c": 38.97,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "min_available_ram_gib": 4.175407409667969,
+    "min_available_commit_gib": 8.444091796875
+  },
+  "reasoning_budget_tokens": 128,
+  "native_reasoning_budget_activated": true,
+  "matched_thinking_off_wire_except_reasoning_fields": true,
+  "thinking_off_report_sha256": "2c8266bcb4a2435888a4e827972ab7f62d2524d7778512fa272a4b84ca0bfeb6",
+  "input_token_delta": 2,
+  "grade": {
+    "syntax_screen": {
+      "answer_sha256": "0d6d46a2b3d53272537bd22793523f89a0a278cc2177a3aaba8004ce2f425ced",
+      "fenced_blocks": 0,
+      "raw_source_only": true,
+      "status": "parsed",
+      "signature_matches": true,
+      "source_sha256": "0d6d46a2b3d53272537bd22793523f89a0a278cc2177a3aaba8004ce2f425ced"
+    },
+    "grades": {
+      "authored": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      },
+      "original_buggy": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": false,
+          "dictionary_scalar_conflicts": false,
+          "false_and_empty_values": false,
+          "invalid_roots": false,
+          "nested_defaults_and_unknown_keys": false,
+          "repeated_calls": false
+        }
+      },
+      "exact_candidate": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      }
+    },
+    "guest_receipt": {
+      "returncode": 0,
+      "elapsed_seconds": 4.359000000054948,
+      "max_working_set_bytes": 310054912,
+      "min_available_ram_bytes": 7412965376,
+      "guest_assets": {
+        "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+        "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+      },
+      "packet_sha256": "8ee69f7acd2bd12996da0cd71ea99e2cc256d389e94f2ad25f7a180886a7a8f1",
+      "output_sha256": "9e06b0aeddd1e0753da0e27aa914835f693af894d497c9c5de6d89da22f30000",
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728
+    },
+    "fresh_unchanged_candidate": true,
+    "frozen_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98"
+  },
+  "grade_sha256": "42de56c3ebbc4dcce805f152d1c204c99944e69aa34bfc5dc24750f0919d0f48"
+}

@@ -13188,3 +13188,44 @@ reasoning and Apply settings independent in the isolated comparisons.
 ```text
 The same local model now saved correct code in the live editor after we turned off thinking only for the Apply step. The saved file passed all five tests. The Agent later suggested a regression that the operator rejected, so this improves the editing configuration but does not establish unattended coding. The lab preserved the raw request evidence and the reviewed Windows uptime record.
 ```
+## 17 December 12:22 IST · Bolt matched reasoning and serial handoff
+
+### A. Request
+
+Keep comparing eligible local models and reasoning settings on the same tasks.
+
+### B. Method
+
+Reused the previous passing four-source Bolt case, its exact weights and native
+profile. Verified thinking activation and the 128-token budget from the native
+log. Preserved the source bytes and ran the unchanged six checks in WASI.
+
+### C. Results
+
+| Condition | Behavior | Time |
+|---|---|---|
+| Bolt thinking off | 6/6 raw Python | 379.70 s |
+| Bolt thinking with a 128-token budget | 6/6 raw Python | 513.77 s |
+
+### D. Additional findings
+
+The higher-effort condition delayed first visible code by 169.69 seconds and
+yielded the same frozen behavior score. The three-sample RAM admission, native
+closure and exact output grade are recorded. No production preset changed.
+
+### E. Pending
+
+The live Bolt save and harder held-out effort comparison. The Sarvam-M
+thinking-on condition is independently registered behind the closed Bolt Job.
+Qwen4 takes the first editor window that meets its 12 GiB commit requirement.
+
+### F. Follow-up
+
+Use the measured thinking-off result for this merge case. Test reasoning on
+cases where correctness has room to improve and compare time to correct code.
+
+### G. Manager copy
+
+```text
+Bolt's higher-reasoning setting passed the same six tests as its faster setting. It took about two minutes longer and gave no accuracy gain on this particular task. The exact source, settings and tests are published. The lab moved on to the next eligible model control.
+```
