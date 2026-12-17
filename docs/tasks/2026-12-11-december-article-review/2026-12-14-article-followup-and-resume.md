@@ -1,5 +1,13 @@
 # December article follow-up and experiment cursor
 
+**17 December. Resume from the exact Inkling retry.** The latest
+[execution plan and rankings](2026-12-17-recheck-and-execution.md)
+hold the current position. The Qwen4 changed-rule editor test retains
+priority at admission. The installed Sarvam-M CPU envelope qualifies
+for the next distinct model's frozen four-attachment comparison when
+the Qwen4 editor has insufficient commit. The updated article notes
+include the original Flash-Next loop study and the later merged adapter.
+
 **16 December 21:40 IST. Renew Bonsai's frozen coding admission.**
 The one-proposal TTL/LRU run claimed the compact slot but its internal
 admission window peaked at **9.257 GiB** available commit against the

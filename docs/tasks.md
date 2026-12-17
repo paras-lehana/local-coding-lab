@@ -1,5 +1,16 @@
 # Task log — Local Coding Lab
 
+**17 December 07:45 IST. Recheck the eleven December articles and seal the Inkling retry.**
+Matched the original 731-item Flash-Next study to Alex A's adapter and
+preserved the separate merged adapter as a distinct candidate. The
+exact Compact32 32-token replay reproduced the stopped prefix and
+passed 6/6. The ledger now has 2,757 attempts, 2,193 configurations,
+58 observed models and 58 open expanded model checklists. Resume at
+the next admitted Qwen4 editor or Sarvam-M four-source task.
+[Articles](../research/reviews/2026-12-17-december-article-recheck.md) ·
+[Plan and rankings](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md) ·
+[Exact retry](../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+
 **17 December. Grade and seal the Bolt E4B four-file response.** Bolt's
 valid raw Python passed 6/6 after 379.70 seconds. The reply began at
 10.73 seconds. The launcher omitted its worker stop signal, so the

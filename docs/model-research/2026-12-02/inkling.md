@@ -1,5 +1,14 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December exact 32-token retry.** Compact32 used the same 3K CPU
+F16 configuration and four-source payload as the interrupted arm. It
+reproduced all 1,406 visible characters, finished at 311.70 seconds,
+and scored 6/6 with raw Python. First visible text arrived in 100.67
+seconds. The prefilled sources and isolated code score do not cover
+file discovery or saved changed-rule behavior. The ledger preserves
+both attempts under one configuration.
+[Native evidence and independent grade](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+
 **17 December matched reasoning control.** At 32 reasoning tokens the
 same four-file request first wrote visible text at 101.23 seconds, 41.08
 seconds before the completed 128-token reference. Windows available RAM

@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the identical Compact32 retry.** The matrix
+now has **2,757 attempts across 2,193 configurations** and retains all
+2,756 earlier seals. The completed exact repeat passed 6/6 and provides
+the selected final metrics for the existing cap32 configuration.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-cap32-retry-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-cap32-retry-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-inkling32-four-attachment-cap32-retry-adoption.json)
+
 **17 December. Seal the Bolt E4B four-file implementation.** The
 matrix reaches **2,756 attempts across 2,193 configurations** and retains
 all 2,755 earlier seals. Bolt's exact terminal reply passed 6/6 after

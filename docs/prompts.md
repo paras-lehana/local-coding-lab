@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 07:45 IST | Reread the approach, review eleven December articles and continue the test plan | [Task log](tasks.md) |
+
 | 2026-12-17 07:04 IST | Continue the checklist, measure safe memory release and move to the next model | [Task log](tasks.md) |
 
 #### G. Manager Copy Block
@@ -12797,4 +12799,72 @@ What's done
 What's next
 - Compare the lower-precision screenshot model on the same image.
 - Keep the strongest coding model in the queue for a real changed-rule edit and save. The overall model checklist is still open.
+```
+
+## 17 December · eleven articles and the current model ranking
+
+The owner asked for a summary of each December article, updates to the research
+and plan, a current model ranking by task, and continued local benchmarking.
+The supplied items cover Qwen4 on Mac and ROCm, comparative coding, Inkling,
+Qwen4's component counts, the 435B headline, recurrent-depth reasoning,
+Strata, the December model guide, Tandem and compact Bonsai/Inkling.
+
+### A. Business Summary
+
+Reviewed all eleven articles and matched the useful ideas to local evidence.
+Qwen4 remains the instruction-heavy coding choice. Inkling's exact 32-token
+retry completed with a correct raw source file in just over five minutes.
+
+### B. Technical Summary
+
+Verified matching argv and rendered source data, unchanged Windows event
+history, normal Job closure and all six unchanged isolated behavior groups.
+Preserved 2,756 earlier seals and added the retry under the existing
+configuration. The ledger now has 2,757 attempts and 2,193 configurations.
+The article notes distinguish the original 731-item Flash-Next adapter
+evaluation from the later merged checkpoint. The plan carries exact Qwen4
+and Sarvam-M admission rules, cache and precision controls, and Tandem and
+Strata build and storage thresholds.
+
+### C. User Pointer Status Table
+
+| Pointer | Status | Evidence |
+|---|---|---|
+| Reread the approach | DONE | Read the evaluation method, expanded campaign and current execution cursor. |
+| Summarize each blog | DONE | Eleven source summaries, local evidence and explicit test decisions recorded. |
+| Current plan and rankings | DONE | Ranked editor use, broad coding, history, SQL, compact code and vision separately. |
+| Continue model tests | PARTIALLY DONE | Sealed the exact Inkling replay and registered the next distinct model lane. |
+
+### D. Additional Findings
+
+The 32-token Inkling retry reached visible text 41.64 seconds sooner than
+cap128, with a 3.39-second improvement in total elapsed time. The exact
+retry reproduced the complete 1,406-character partial output before finishing.
+
+### E. Pending & Deferred Items
+
+| Item | Status | Reason |
+|---|---|---|
+| Qwen4 changed-rule editor save | Pending | Fresh 12 GiB available-commit admission. |
+| Tandem and Strata comparison | Pending | Windows configure, exact runtime and model pack admission. |
+| Campaign coverage | Partial | Native replies from 58 models, with remaining work in every expanded checklist. |
+
+### F. Agent Suggestions
+
+Use Qwen4 for the main editor comparison and select presets by held-out
+correctness. Run compact models and supported effort levels on the same
+source packet, then use a verified saved edit to decide on promotion.
+
+### G. Manager Copy Block
+
+```text
+Local model evaluation, 17 December
+
+What's done
+- Reviewed eleven articles and tied each proposal to the results from this PC.
+- The smaller Inkling model passed all six code checks on a four-file task. Qwen4 still has the strongest evidence for coding with linked project instructions.
+
+What's next
+- Compare the top models on a saved edit after changing a project instruction.
+- Measure whether faster runtimes and less reasoning preserve correct answers on the same task.
 ```
