@@ -83,6 +83,28 @@ def summarize(data: dict, reference: dict) -> dict:
                     and a["hashes"]["render"] == b["hashes"]["render"],
                     "Current file state leaked into the initial prompt")
     require(sum(x["requests"] for x in grouped.values()) == data["model_replies"], "Reply count mismatch")
+    require(len(data["policy_pairs"]) == len(expected) * len(CASES) // 2, "Missing policy pair")
+    empty = sha256(b"").hexdigest()
+    for marker in PRIOR:
+        for pack in PACKS:
+            for case in CASES:
+                left, right = (data["profiles"][f"{marker}-{policy}-{pack}"]["cases"][case]
+                               for policy in POLICIES)
+                pair = data["policy_pairs"][f"{marker}-{pack}-{case}"]
+                a, b = (row["calls"][0]["hashes"] for row in (left, right))
+                require(pair["same_except_tool_choice"] and a["render"] == pair["render_sha256"] == b["render"]
+                        and a["response"] == pair["original_reply_sha256"]
+                        and b["response"] == pair["required_reply_sha256"], "Different policy inputs or replies")
+                for row, key in ((left, "auto_text_sha256"), (right, "required_text_sha256")):
+                    require((row["pre_read_text_characters"] == 0) == (pair[key] == empty),
+                            "Text digest and length disagree")
+                    if len(row["calls"]) == 1:
+                        require(pair[key] == row["visible_sha256"], "Unbound direct reply")
+                same = pair["auto_text_sha256"] != empty and pair["auto_text_sha256"] == pair["required_text_sha256"]
+                require(pair["identical_nonempty_text"] == same, "Early text comparison mismatch")
+                if same and left["prior_marker_in_first_response"] and not left["read_path"] and right["read_path"]:
+                    require(right["prior_marker_in_first_response"], "Lost marker in identical text")
+                    grouped["required", pack, right["format"]]["same_stale_text"] += 1
     return grouped
 
 

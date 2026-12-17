@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**When better precision does not solve a file error.** In the
+[48-case follow-up](../../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md), Q6 and Q8 both
+copied the old file value on every voluntary turn. Q4 did so on
+four of eight. All three passed every required read with the same
+final schema. A client can improve this narrowly defined task by
+requiring the specific read and deferring its answer until the
+result arrives. Test that behavior in the actual client before
+assuming it also solves multi-file edits.
+
 **Inkling in the editor.** The same four calls took 1,178.65 s
 with no checkpoints and 440.22 s with two. This measured gain came
 from reuse across file reads. The first turn still exceeded four

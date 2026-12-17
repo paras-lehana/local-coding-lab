@@ -1,5 +1,20 @@
 # Task log — Local Coding Lab
 
+**18 December · The Inkling retry was interrupted by a restart.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Record what was running and keep earlier results | Verified | [Cold CPU-only request](../reports/2026-12-18-inkling32-whea124-stop.md). Windows recorded 0x124 and WHEA 46 during prefill. Four empty comments, no model data, no score. The last 112 samples never crossed the RAM guard. |
+| Update progress and continue independent testing | In progress | [2,987 attempts and 2,419 configurations](experiment-matrix.md). Keep the affected run quarantined. Check what Continue displays from a recorded answer with a read call in a separate disposable profile. |
+
+**18 December 00:02 IST. Complete the matched prior-answer comparison.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Compare all three quantizations on stale file history | Measured | [48 matched cases](../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md). Optional reads 4/24, required reads 24/24. No stale final after a required read, but 20 responses carried the previous marker alongside that read. |
+| Keep the reference and repeats distinct | Updated | [Ledger](experiment-matrix.md) preserved all 2,942 prior seals. Four fresh Q6 attempts share the earlier configurations. The complete comparison carries four original Q4 cases forward. |
+| Continue with the outstanding reasoning test | Running at this checkpoint | [Inkling replay](../reports/2026-12-17-inkling32-lantern-final-request-cap128.md) restarted in a new CPU Job with the same request digest and 128-token budget. Earlier memory stops remain recorded. |
+
 **17 December 23:32 IST. Verify fresh reads after a prior answer.**
 
 | Owner request | Status | Evidence and next decision |

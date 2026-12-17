@@ -1,5 +1,17 @@
 # Models: results, configurations and individual records
 
+**18 December. Inkling-2-Mini Compact32.** The second frozen
+128-token trial stopped during a system restart. The first had
+stopped at a RAM guard. Both have zero scored answers. Preserve
+the earlier live tests separately. [Timeline](../reports/2026-12-18-inkling32-whea124-stop.md)
+
+**17 December. Qwen3.5-0.8B on changed or missing files.**
+Across Q4, Q6 and Q8, requiring a read before a structured final
+improved 4/24 to 24/24. The old answer appeared alongside a tool
+call in 20 cases. This is a single-file diagnostic with constructed
+history. The live instruction-heavy reference remains Qwen4.
+[Three quants, two prior values and exact matches](../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md)
+
 **17 December. A previous answer can mislead the next file check.**
 With identical prior JSON, a code fence changed both Q4 file
 decisions. Q6 copied the stale marker with and without a fence.

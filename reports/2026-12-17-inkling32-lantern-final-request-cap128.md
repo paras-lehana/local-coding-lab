@@ -1,5 +1,10 @@
 # Inkling Compact32 and the last Continue request
 
+The [December 18 retry](2026-12-18-inkling32-whea124-stop.md) used
+the same command and serialized input. Windows restarted during
+prefill. The two attempts have distinct stop reasons and neither
+produced a model answer.
+
 **The 128-token diagnostic stopped during prompt processing.** It gives
 no answer-quality evidence about reasoning at 128. The last progress
 message recorded 224 of 1,781 input tokens, before any generated answer.

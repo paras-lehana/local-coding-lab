@@ -1,5 +1,23 @@
 # Experiment coverage index
 
+**18 December. CPU-only Inkling hardware stop.** The separate retry
+controller adds one interrupted record without a quality score. All
+2,986 earlier seals matched. **2,987 attempts across 2,419 configurations**.
+[Current tables](../reports/2026-12-18-experiment-tables-inkling32-lantern-final-request-cap128-whea124-v1/index.md) ·
+[Manifest](../reports/2026-12-18-experiment-tables-inkling32-lantern-final-request-cap128-whea124-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-18-inkling32-lantern-final-request-cap128-whea124-adoption.json) ·
+[Reboot evidence](../reports/2026-12-18-inkling32-whea124-stop.md)
+
+**17 December. Completed Qwen file-history comparison.**
+The 48 matched cases use the first four Q4 results and 44 additional
+attempts. The four Q6 repeats retain their earlier attempts in the
+same configurations. All 2,942 old seals matched. The ledger now has
+**2,986 attempts across 2,418 configurations**.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-prior-answer-format-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-0p8b-prior-answer-format-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-17-qwen35-0p8b-prior-answer-format-adoption.json) ·
+[Read the comparison](../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md)
+
 **17 December. Qwen previous-answer format, initial pair.**
 Seven delivered answers and one memory stop bring the ledger to
 **2,942 attempts across 2,378 configurations**. All 2,934 prior

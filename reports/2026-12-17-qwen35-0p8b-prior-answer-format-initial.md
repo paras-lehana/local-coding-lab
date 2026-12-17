@@ -1,5 +1,9 @@
 # Does the previous answer change whether Qwen checks a file again?
 
+The [completed 48-case comparison](2026-12-17-qwen35-0p8b-prior-answer-format.md)
+includes the fresh Q6 repeat, Q8 and both required-read series.
+This page preserves the original partial observation.
+
 **Qwen3.5-0.8B Q4 read the current file twice with plain JSON in
 the prior exchange and zero times with the same JSON inside a Markdown
 code block.** In the second condition it answered both questions using

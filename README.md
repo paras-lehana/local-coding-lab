@@ -1,5 +1,16 @@
 # Local Coding Lab
 
+**18 December. A restart interrupted one CPU-only Inkling test.**
+Windows reported a fatal memory error during prompt processing.
+Four connection keepalives arrived with no model output. This trial
+has no accuracy score. [Evidence and remaining uncertainty](reports/2026-12-18-inkling32-whea124-stop.md)
+
+**What happens if a file changes after the assistant answers?**
+On a small Qwen model, optional reads produced 4/24 correct answers.
+Requiring a read gave 24/24, but 20 replies carried the old answer
+alongside the tool call. The final answer was correct after the read.
+[See the matched cases, timings and implications for editors](reports/2026-12-17-qwen35-0p8b-prior-answer-format.md)
+
 **17 December. Why a local agent spent 19 minutes on four file calls.**
 Inkling's 3K Continue run reprocessed the prompt every turn.
 Two context checkpoints reduced the same four calls from 1,179 to

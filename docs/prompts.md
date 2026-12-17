@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Matched file reads and CPU-only restart | [Record](prompts-2026-12-18.md) |
+
 | 2026-12-17 23:33 IST | Cold replay and previous-answer formatting | [Record](prompts-2026-12-17-late.md#cold-replay-and-previous-answer-formatting) |
 
 | 2026-12-17 22:59 IST | Verify Inkling file retrieval, checkpoint reuse and question retention | [Record](#inkling-in-continue-with-and-without-reusable-state) |

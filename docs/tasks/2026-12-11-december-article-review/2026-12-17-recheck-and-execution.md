@@ -4,6 +4,39 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Restart during CPU-only prompt processing.** Windows
+recorded 0x124 and a fatal memory error during the new Inkling
+128-token trial. It reached 672/1,781 input tokens in the recorded
+log. Only empty SSE comments arrived. The job has no exit receipt.
+This supersedes the running status below. [Incident and evidence](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+
+| Work | Current decision |
+|---|---|
+| Model comparison | Preserve all 48 matched Qwen results. Keep the two distinct Inkling interruptions outside the quality denominator. [Coverage now spans 2,987 attempts across 2,419 settings](../../experiment-matrix.md). |
+| Next client test | Replay recorded provisional text, a read and the final in an isolated editor. Observe the draft, actual returned bytes, tool status and final separately. Award no model credit for a replay. |
+| Native work | Preserve the interrupted queue. Keep the failed condition quarantined and review the memory incident before a fresh workload. The broader Qwen4, Bolt and per-model checklists remain open. |
+
+**18 December 00:02 IST · Matched history complete.** The
+[Qwen3.5-0.8B comparison](../../../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md)
+finished all 48 cases across the two prior markers. Required reads
+passed 24/24, optional reads 4/24. In the 20 changed outcomes, the
+optional stale answer reappeared byte for byte alongside the required
+call. Compare the client-visible provisional response and its final
+answer in a new isolated editor before changing any default. The
+ledger now has 2,986 attempts across 2,418 configurations. The first
+Q6 interruption stays outside this matched denominator.
+
+The first fresh Q6 watch declined at 150 samples. Its successor
+completed all 11 outstanding profiles and verified all 12 closed Jobs.
+The next CPU-only Inkling retry then passed the original RAM and
+history checks on a fresh launch. The command and serialized sixth
+request match the resource-stopped 128-token trial. Keep the 20-minute
+ceiling and no-action policy. If it finishes, review the policy
+citation and the no-edit decision. If 32 and 128 loop, compare the
+server's supported zero-budget behavior with the same request before
+a fresh live trial. Recheck higher-priority Qwen4 and Bolt memory
+requirements at each boundary. All 58 full model checklists remain open.
+
 **23:32 IST · Q4 full first set and three Q6 answers.**
 With exactly matching rendered prompts between packs, Q4 passed
 both plain cases and copied the obsolete value in both fenced

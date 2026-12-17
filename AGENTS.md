@@ -1,5 +1,15 @@
 # Local Coding Lab
 
+18 December 2026. The 00:03 IST reboot occurred during the Inkling
+Compact32 CPU-only 4K final-request replay with a reasoning budget of
+128. Windows recorded 0x124 and WHEA 46 (Memory). No clean closure
+receipt exists. Preserve all 86 observed records including 28 stopping
+records, the old queue and exact interrupted scope. Keep this profile
+quarantined. Follow the hardware review procedure before a new native
+workload. Continue independent offline and client checks. Never count
+SSE keepalives as a response. [Incident](reports/2026-12-18-inkling32-whea124-stop.md)
+[Active plan](docs/tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+
 10 December 2026. The 14:12 local reboot was recorded as watchdog `0x133`.
 The dump names `tap0901.sys`. The latest identified owned CPU Job had exited by
 12:44, before three NVIDIA events and the reboot. Preserve all 25 reviewed

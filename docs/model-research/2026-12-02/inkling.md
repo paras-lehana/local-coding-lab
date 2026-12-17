@@ -1,5 +1,13 @@
 # Inkling 2: requested Small and separate Mini
 
+**18 December · CPU-only retry interrupted by a system reboot.**
+With the same command and request the retry reached 672 of 1,781
+input tokens. The last sample still had 5.95 GiB available RAM.
+Windows recorded bugcheck 0x124 and WHEA 46. Four connection
+keepalives contained no model data. Neither 128-token trial has
+an answer grade. Keep this exact condition quarantined.
+[Evidence and timeline](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+
 **17 December · 128-token last-request replay.** The cold replay
 used the exact sixth request. Windows available RAM fell below 3 GiB
 during input processing. The last counter was 224 of 1,781 tokens.
