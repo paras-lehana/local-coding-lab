@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**17 December 09:44 IST. Seal the next model's first live editor turn.**
+LFM3 Q4 returned a structured read of `/AGENTS.md` after 19.45 seconds.
+The verified Continue workbench displayed the request for approval. The
+operator rejected the rooted path before execution. No second request,
+verified linked read, saved change or final answer followed. The owned
+backend and editor closed. Compare an explicit relative-path cue in a
+separate frozen arm. [LFM3 editor evidence](../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue.json)
+
+**17 December 09:40 IST. Grade Bonsai's shorter medium cap and advance.**
+Medium/32 completed in 907.27 seconds with 6/6 behaviors on the exact same
+render as medium/256. Code started 367.86 seconds earlier. The thinking-off
+run finished in 789.98 seconds with the same grade. Qwen4's live profile
+still needed more commit. The 1.25 GiB LFM3 CPU profile passed its live
+editor preflight and took the next serial turn.
+[Bonsai report](../reports/2026-12-17-bonsai-four-file-medium-cap32.md)
+
 **17 December 09:18 IST. Complete the compact live instruction-routing control.**
 Three normal Qwen3 0.6B Q8 Continue Agent workspaces ran the unchanged,
 recovered and omitted Lantern cases. Each delivered the exact root attachment

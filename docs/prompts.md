@@ -12903,8 +12903,17 @@ The responses were identical, read no linked files and saved no changes.
 [Verified editor capacity measurement](../reports/2026-12-17-bonsai-lantern-workbench-capacity.json)
 [Live retrieval results](../reports/2026-12-17-qwen3-lantern-live-continue.md)
 
+Bonsai's medium arm then passed all six checks at a 32-token reasoning
+cap. It took 907.27 seconds with the same rendered 499-token input as
+medium/256. The first LFM3 live editor turn asked to read `/AGENTS.md` in
+19.45 seconds. The operator refused the rooted path before execution and
+closed the owned scope. The canonical ledger has 2,766 attempts across
+2,202 configurations. The next relative-path cue is a separate condition.
+[Bonsai cap test](../reports/2026-12-17-bonsai-four-file-medium-cap32.md) ·
+[LFM3 editor trace](../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue.json)
+
 #### Manager copy
 
 ```text
-On the same coding task, Bonsai finished and passed all six checks with thinking off. Medium began writing sooner than the highest setting, and both reasoning settings ran out of time. Closing the unused Bonsai editor recovered memory headroom. The smaller Qwen3 finished every live editor request within 22 seconds and followed none of the three instruction routes.
+Bonsai passed six of six coding checks both with thinking off and at medium effort capped at 32 tokens. The 256-token runs timed out. Closing the unused Bonsai editor recovered memory headroom. The smaller Qwen3 answered three live requests quickly and followed none of the instruction routes. LFM3 requested a rooted file path, which was refused before execution. Qwen4 still leads the instruction-heavy coding comparison.
 ```

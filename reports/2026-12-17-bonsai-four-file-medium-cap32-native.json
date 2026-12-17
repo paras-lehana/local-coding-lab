@@ -1,0 +1,170 @@
+{
+  "terminal": {
+    "outcome": "native-scope-closed",
+    "native_requests": 1,
+    "job_sha256": "61e84486991f4730b4b20b64f34e2df6110d62de77d064ed72864295c45187e0",
+    "native_sha256": "7b8c254f16bb4920f50e16ec4f06af99e518e194c9844a830b990516ed70eadc",
+    "request_sha256": "a3faaea994c975d79fae98b80fa00a65edf31490806882698fa55171a4bfbd55",
+    "render_sha256": "37a0b677822cf2f54b718ca9be3178c36dec903c384d82d140b895df1657d2c9",
+    "paired_template_sha256": "591cb7c7b1da1e67eab6b50555c452f83704e966c01bac3da86becf45173ba98"
+  },
+  "native_scope_verified": true,
+  "effort": "medium",
+  "case": {
+    "status": "complete",
+    "finish_reason": "stop",
+    "input_tokens": 499,
+    "usage": {
+      "completion_tokens": 279,
+      "prompt_tokens": 499,
+      "total_tokens": 778,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 499,
+      "prompt_ms": 359385.738,
+      "prompt_per_token_ms": 720.2118997995992,
+      "prompt_per_second": 1.38848025182346,
+      "predicted_n": 279,
+      "predicted_ms": 547819.191,
+      "predicted_per_token_ms": 1970.572629496403,
+      "predicted_per_second": 0.5074667053787095,
+      "draft_n": 144,
+      "draft_n_accepted": 135
+    },
+    "wire_timing": {
+      "wall_seconds": 907.265000000014,
+      "finish_reason": "stop",
+      "first_event_seconds": 359.43700000003446,
+      "first_content_seconds": 426.670999999973,
+      "error": null
+    },
+    "request_sha256": "a3faaea994c975d79fae98b80fa00a65edf31490806882698fa55171a4bfbd55",
+    "response_sha256": "8c20a8476a9161f40366447acf2477ba8039fda67da56907fe399e8bd8e2415d",
+    "error": null,
+    "stream_sha256": "e6600ad8306e54c25a0ad307f425420318404ee390e874b62754720e7129d69b"
+  },
+  "source_screen": {
+    "parsed_candidate": true,
+    "raw_source": true,
+    "source_sha256": "028a4e6be80d8ef301bdc6cd45da846ae0486c5d74d2c4716ea79137e12e0ba0"
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "matched_baseline_messages": true,
+  "baseline_report_sha256": "b6f8f257e0b4e28e37773b8e1743e24f30f3df18a09e988cd21a4f43deb3cbeb",
+  "paired_template": {
+    "exact_source_text_preserved": true,
+    "generation_requests": 0,
+    "renders": {
+      "medium": {
+        "sha256": "794eeb794327956261ab779fabd73cabdad79b90da0f84569ebb0b29a4609b49",
+        "characters": 2324
+      },
+      "xhigh": {
+        "sha256": "64cd677fffd5123364b1232fff73918af0bc2a0d6b8a65939afef6d4ccb36991",
+        "characters": 2533
+      }
+    }
+  },
+  "visible_characters": 1000,
+  "reasoning_characters": 138,
+  "first_reasoning_seconds": 359.43700000003446,
+  "first_visible_seconds": 426.670999999973,
+  "reasoning_budget": 32,
+  "native_budget_activated": true,
+  "native_budget_messages": [
+    "activated, budget=32 tokens",
+    "budget exhausted, forcing end sequence"
+  ],
+  "context_tokens": 4096,
+  "max_tokens": 2048,
+  "request_deadline_seconds": 1200,
+  "resources": {
+    "admission": {
+      "time": 1797479610.7831268,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.533008575439453,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 10.32464599609375,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6272.0,
+      "gpu_c": 30.62,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "lowest_available_ram_gib": 3.245624542236328,
+    "lowest_available_commit_gib": 9.088558197021484
+  },
+  "matched_medium_cap256_render_and_tokens": true,
+  "medium_cap256_report_sha256": "a5ef4b3549e3245b7a28fc1cdbfa9c58ff979187fecadefefd6e2eab30c255c7",
+  "changed_parameter": "reasoning budget, 256 to 32",
+  "grade": {
+    "syntax_screen": {
+      "answer_sha256": "028a4e6be80d8ef301bdc6cd45da846ae0486c5d74d2c4716ea79137e12e0ba0",
+      "fenced_blocks": 0,
+      "raw_source_only": true,
+      "status": "parsed",
+      "signature_matches": true,
+      "source_sha256": "028a4e6be80d8ef301bdc6cd45da846ae0486c5d74d2c4716ea79137e12e0ba0"
+    },
+    "grades": {
+      "authored": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      },
+      "original_buggy": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": false,
+          "dictionary_scalar_conflicts": false,
+          "false_and_empty_values": false,
+          "invalid_roots": false,
+          "nested_defaults_and_unknown_keys": false,
+          "repeated_calls": false
+        }
+      },
+      "exact_candidate": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      }
+    },
+    "guest_receipt": {
+      "returncode": 0,
+      "elapsed_seconds": 4.23499999998603,
+      "max_working_set_bytes": 310026240,
+      "min_available_ram_bytes": 7703920640,
+      "guest_assets": {
+        "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+        "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+      },
+      "packet_sha256": "5a7aa967f743a2bc65cafc43d0952085e455fe83463cd0f56e19b63fe2efff3a",
+      "output_sha256": "9e06b0aeddd1e0753da0e27aa914835f693af894d497c9c5de6d89da22f30000",
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728
+    },
+    "fresh_unchanged_candidate": true,
+    "frozen_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98"
+  },
+  "grade_sha256": "9b4f18a73049ed6f6df8da2439027cc12150d17b9276f730f761793f4ec3b574"
+}

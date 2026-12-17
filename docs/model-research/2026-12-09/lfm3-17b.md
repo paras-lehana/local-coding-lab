@@ -1,5 +1,16 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Run the first standard Continue Agent Lantern turn with stock Q4.**
+The request supplied the exact root attachment and both advertised tools.
+The model selected a structured `read_file` for `/AGENTS.md` in 19.45 s.
+The operator rejected the rooted path in the dedicated workbench. No linked
+file read, visible final or saved edit followed. The 4K CPU profile stayed
+below 1.19 GiB resident. The Windows Job emptied with matching event records.
+Keep the original request as the baseline for an explicit workspace-relative
+path cue and for the other two frozen worktrees.
+[Exact editor and wire evidence](../../../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue.json) ·
+[Canonical adoption](../../../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue-adoption.json)
+
 **17 December. Double stock Q6's reply cap on the same four files.**
 The 2,048-token output reproduced the complete short reply prefix and
 reached its cap in 168.03 s. The final still lacked closed and executable

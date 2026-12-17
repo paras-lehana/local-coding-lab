@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. The shorter medium reasoning arm passes.** Changing only
+the cap from 256 to 32 retains the exact native 499-token render. The
+32-token run produced code at 426.67 seconds and the final at 907.27.
+It passed 6/6 in isolation. Thinking off finished 117.28 seconds sooner
+with the same score. The live recovery and alternate packings remain open.
+[Matched reasoning-cap experiment](../../../reports/2026-12-17-bonsai-four-file-medium-cap32.md)
+
 **17 December. The live editor opened and deferred before the model.**
 Available commit fell below the reviewed 9.5 GiB workbench requirement.
 The isolated window closed and all 12 owned processes were verified

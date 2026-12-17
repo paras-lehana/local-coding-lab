@@ -1,5 +1,21 @@
 # Experiment coverage index
 
+**17 December. Record LFM3's first live Continue tool decision.** The
+matrix has **2,766 attempts across 2,202 configurations** and preserves
+all 2,765 earlier seals. The rooted read was rejected before execution.
+There was no final answer or saved edit.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-lantern-rooted-read-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-lantern-rooted-read-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue-adoption.json)
+
+**17 December. Seal Bonsai's medium effort with a 32-token reasoning cap.**
+The matrix has **2,765 attempts across 2,201 configurations**, preserving
+all 2,764 earlier seals. The matched medium cap32 arm finished in 907.27
+seconds and passed 6/6 behaviors.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-four-file-medium-cap32-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-four-file-medium-cap32-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-four-file-medium-cap32-adoption.json)
+
 **17 December. Add three Qwen3 Continue retrieval cases.** The matrix
 now has **2,764 attempts across 2,200 configurations** with all 2,761
 previous seals retained. The live replies completed with zero verified
