@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December 06:02 IST. Close the four-condition comparison.**
+All four arms returned identical code with individual 34/34 frozen
+grades. The 3.5 GiB one-proposal arm accepted the same 383/404 draft
+tokens as the 2.75 GiB MTP run and finished in 26m 34.02s, eight
+seconds later. Keep 2.75 GiB and one proposal as the reference for
+this workload. The complete editor, context and tool tests stay open.
+[Four complete results](../../../reports/2026-12-17-bonsai-ws35-one-proposal.md)
+
 **17 December 05:44 IST. Compare both settings on the same 224-token
 decode span.** All four runs produced identical visible text through
 token 256. The larger plain working set saved 114.70 seconds from
@@ -26,7 +34,7 @@ native admission and 9.5 GiB commit at entry.
 | CPU working-set ceiling | Plain | One MTP proposal |
 |---|---|---|
 | 2.75 GiB | Completed and graded 34/34 | Completed and graded 34/34 with identical output |
-| 3.5 GiB | Completed and graded 34/34 with identical output in 33m 00.48s | Active with matching first visible text |
+| 3.5 GiB | Completed and graded 34/34 in 33m 00.48s | Completed and graded 34/34 in 26m 34.02s |
 
 At 512 matching tokens the higher-residency plain arm reached the
 boundary in 1,324.14 s versus 1,570.78 s. The CPU attention arena stays

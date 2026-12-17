@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 06:02 IST. Close the four Bonsai settings on one task.**
+The higher-residency MTP run returned the same 788 tokens and passed
+34/34 in isolation. It accepted 383/404 proposals and took 26m 34.02s,
+8.08 seconds longer than the 2.75 GiB MTP arm. The matrix has 2,748
+attempts across 2,185 configurations. Qwen4 verified the closeout
+and began its next memory window.
+[Final four-arm result](../reports/2026-12-17-bonsai-ws35-one-proposal.md) ·
+[Experiment matrix](experiment-matrix.md)
+
 **17 December 05:57 IST. Reconcile fourteen ambiguous coding entries.**
 The roster now distinguishes archived scored cases, interrupted runs
 and untried common suites for fourteen checkpoints. Their underlying

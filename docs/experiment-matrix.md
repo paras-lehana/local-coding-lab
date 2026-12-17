@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**17 December. Seal the fourth Bonsai residency and drafting arm.**
+The ledger contains **2,748 attempts across 2,185 configurations**
+and preserves all 2,747 earlier seals. At 3.5 GiB, one proposal
+accepted 383 of 404 tokens, finished with the same code and
+independently passed 34/34 accuracy checks.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-ws35-one-proposal-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-ws35-one-proposal-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-ws35-one-proposal-adoption.json)
+
 **17 December. Seal three Bolt spoken-configuration controls.** The
 ledger has **2,747 attempts across 2,184 configurations** and preserves
 all 2,744 earlier attempt seals. Both audio inputs scored 2/2 fields,

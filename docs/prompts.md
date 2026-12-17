@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 06:02 IST | Close the fourth Bonsai condition and continue to the next verified model | [Final comparison](../reports/2026-12-17-bonsai-ws35-one-proposal.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- All four Bonsai settings returned the same code and independently passed 34/34 checks. At 3.5 GiB, one draft proposal finished in 26m 34s, about eight seconds behind the 2.75 GiB run.
+- Keep 2.75 GiB and one proposal as the Bonsai reference for this task. The fence and both constructor defects persist.
+- Qwen4 verified the new grade and began its next memory window. The exact Bolt screenshot pair follows its disposition.
+```
+
 | 2026-12-17 05:57 IST | Make historical coding coverage explicit while the native comparison runs | [Archived checklist evidence](../reports/2026-12-17-archived-coding-checklist-reconciliation.md) |
 
 #### G. Manager Copy Block
