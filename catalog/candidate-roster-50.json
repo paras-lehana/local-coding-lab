@@ -1811,12 +1811,18 @@
         "matched_editor_attachment_api_replay": "The Q6 native API received all four fixed Continue attachments and finished in 16.44 seconds, with 2/6 review items. Live editor and accepted save stay separate.",
         "matched_editor_attachment_q4": "The Q4_K_M native API replay received the same 513-token render, finished in 15.92 seconds, and got 0/6 exact items.",
         "matched_editor_attachment_q8": "The Q8_0 native API replay received the same 513-token render, finished in 17.66 seconds, and got 1/6 exact items. Q6 remains 2/6. None establishes a real editor save.",
+        "live_q6_lantern_baseline": "The normal 4K Continue workbench delivered the Claude router and source bytes. The model copied ../ policy paths and then repeated the source read. Nine model turns completed and three later requests with no user message hit the template error. No final or edit.",
+        "live_q6_lantern_link_cue": "Adding one link-resolution sentence let the normal Continue workbench deliver the exact current policy as its third verified file. The model repeatedly asked for the absent fallback index and later no-user-message requests failed. No final or edit.",
+        "live_q6_lantern_link_cue_8k": "The byte-identical cued opening used an 8K slot and Continue budget. Verified CPU KV rose to 51 MiB from 25.50 MiB. User text survived through request 36 instead of request 12. The same three files were read. The repetitive fallback chain ended with three template errors and no final or edit.",
         "verified_omission_interventions": "With the same Q4 4K profile, the host absence sentence and the empty-array schema each returned exact abstention with zero decoded image tokens.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
       "checklist_evidence": {
+        "live_q6_lantern_baseline": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-baseline-live-continue.json", "evidence_sha256": "4dd43707db023bcd1e476484f2f23af6dd2c8dc48cdbdece4eac07edc4233724"},
+        "live_q6_lantern_link_cue": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-live-continue.json", "evidence_sha256": "7723854bee644466bb6dc17674544ed6aa8d74b6c12edf44d6fe7d2ed43c0f32"},
+        "live_q6_lantern_link_cue_8k": {"evidence_reference": "reports/2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue.json", "evidence_sha256": "8f589affe5e078bc9d2f9dfe79cbcf26043da50c762d9f7965c763ecb4934644"},
         "occupied_30724_batch16_ladder": {"evidence_reference": "reports/2026-12-17-qwen35-q4-30724-b16-context-ladder-native.json", "evidence_sha256": "f644dcd020117bbe8fae744ff11ac763a2a2c1123462815512aaf5e3d17b9b56"},
         "occupied_30724_batch32_cold": {"evidence_reference": "reports/2026-12-16-qwen35-q4-30724-batch32-cold-native.json", "evidence_sha256": "6c125806959b6c8893b52c29cf9dcc83e04dab54bab52a529b0a21522aabee01"},
         "verified_omission_interventions": {"evidence_reference": "reports/2026-12-16-qwen35-q4-omission-prompt-and-schema-native.json", "evidence_sha256": "361ff8b1c71e24fa2bdaf4570451f0179e48ec3302a6b6ef53df784a7700411b"},

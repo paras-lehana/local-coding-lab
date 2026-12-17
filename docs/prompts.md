@@ -12919,3 +12919,67 @@ ledger has 2,767 attempts across 2,203 configurations.
 ```text
 Bonsai passed six of six coding checks both with thinking off and at medium effort capped at 32 tokens. The 256-token runs timed out. Closing the unused Bonsai editor recovered memory headroom. The smaller Qwen3 answered three live requests quickly and followed none of the instruction routes. LFM3 requested a rooted file path, which was refused before execution. Qwen4 still leads the instruction-heavy coding comparison.
 ```
+
+## 17 December 10:16 IST · Live policy paths and context retention
+
+The owner asked to continue the expanded model plan autonomously, complete
+the outstanding combinations and release memory only when safe. The resumed
+snapshot had 6.61 GiB available RAM and 9.56 GiB available commit, below
+the 12 GiB Qwen4 editor requirement. The closed final snapshot had 7.22 GiB
+available RAM and 10.38 GiB available commit. The dedicated workbenches and
+model Jobs produced exact launch, wire and closure evidence.
+
+#### A. Business summary
+
+LFM3 stopped before reading the policy in both remaining live worktrees.
+A link-resolution instruction helped Qwen3.5 find the correct rule. More
+context prolonged its repeated calls without completing the task.
+
+#### B. Technical summary
+
+Qwen3.5 Q6 at 4K delivered two exact file bodies on the original prompt
+and three with the cue. The byte-identical 8K opening retained the user
+message for 36 accepted turns compared with 12 at 4K. The 4K and 8K allocations
+were 25.50 and 51.00 MiB of CPU KV. All three cases ended after requests
+that lacked a user message. The matrix now holds 2,772 attempts and 2,208
+configurations. [Native and editor evidence](../reports/2026-12-17-qwen35-q6-lantern-live-continue.md)
+
+#### C. User pointers
+
+| Item | Status |
+|---|---|
+| LFM3 original worktrees | All three attempted. The model proposed a rooted first read in each. [Exact worktree evidence](../reports/2026-12-17-lfm3-lantern-recovery-omission-live-continue.md) |
+| Qwen3.5 link resolution and context | Three live conditions recorded. Verified current-policy read in the cued arms. |
+| Resource ownership | All completed test workbenches and native Jobs closed. |
+
+#### D. Additional findings
+
+The HTTP failure occurred after the client's transmitted request lost its
+user turn. The previous successful native renders remained inside the
+configured context capacity in each trial.
+
+#### E. Pending items
+
+Qwen4's held-out live edit awaits admission. Qwen3.5 still owes recovery,
+omission and an accepted save. Every model's expanded checklist remains open.
+
+#### F. Suggestions
+
+For instruction-heavy work, measure whether the model reaches the correct
+policy and finishes the task under the actual editor. The larger context
+helped retain history and left the repeated-read problem unresolved.
+
+#### G. Manager Copy Block
+
+```text
+Local model evaluation, 17 December
+
+What's done
+- Completed all three original editor setups for the small LiquidAI model. It stopped at the same invalid first file request in each.
+- A targeted hint helped a small Qwen model find the correct project rule. Doubling its context budget kept the original question available longer, but it repeatedly requested an unnecessary file and gave no final answer.
+- Published the evidence and updated the comparison to 2,772 attempts across 58 models. The broader evaluation remains active.
+
+Suggested next steps
+- Check the stronger Qwen4 model on a real edit after changing a project rule when the workstation can admit it.
+- Use successful file reads and verified saved edits to decide which local model is ready for repository work.
+```

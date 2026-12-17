@@ -1,5 +1,22 @@
 # Experiment coverage index
 
+**17 December. Match the Qwen3.5 link cue at 8K.** The matrix has
+**2,772 attempts across 2,208 configurations**, preserving all 2,771 prior
+seals. The larger context allowed 36 model turns before losing the user
+message. The file set and lack of a final stayed the same.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-link-cue-8k-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-link-cue-8k-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen35-q6-lantern-link-cue-8k-live-continue-adoption.json)
+
+**17 December. Add two Qwen3.5 Q6 tool-retrieval runs from Continue.**
+The matrix has **2,771 attempts across 2,207 configurations** with all 2,769
+earlier attempt seals preserved. The link-resolution cue added one exact
+policy read. Both 4K requests stopped without a final after a repeated tool
+call and subsequent missing-user-message template errors.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-q6-lantern-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen35-q6-lantern-live-continue-adoption.json)
+
 **17 December. Finish the two remaining original LFM3 worktree openings.**
 The matrix has **2,769 attempts across 2,205 configurations**, preserving
 all 2,767 earlier seals. Recovered and omitted both stopped at the same

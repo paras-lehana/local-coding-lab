@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 10:16 IST. Finish the Qwen3.5 live path and context controls.**
+In the original 4K run, Qwen3.5 Q6 read the Claude router and the script.
+A link-resolution cue added the exact current-policy body. The unchanged
+worktree still repeated the absent fallback call and never produced a final.
+With the byte-identical cued opening at 8K, Continue retained the user
+message through 36 turns instead of 12, and CPU KV rose from 25.50 to
+51.00 MiB. Each run ultimately sent requests with no user message and the
+native template refused them. The editor worktrees remained intact.
+[Matched live results](../reports/2026-12-17-qwen35-q6-lantern-live-continue.md)
+
 **17 December 10:01 IST. Close LFM3's remaining original worktree openings.**
 Recovered and omitted received the original unchanged request byte for byte.
 LFM3 requested `/AGENTS.md` in both worktrees. The operator rejected the
