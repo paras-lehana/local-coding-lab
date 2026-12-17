@@ -1,0 +1,77 @@
+{
+  "matched_windows": [
+    {
+      "start_token": 32,
+      "end_token": 128,
+      "one_proposal_2p75_gib": {
+        "seconds": 172.48400000005495,
+        "seconds_per_token": 1.7967083333339058,
+        "faults_per_token_estimate": 768127.9552483574,
+        "faults_per_token_anchor_sensitivity": [
+          767957.4946168269,
+          768511.5141901504
+        ],
+        "sample_count": 125,
+        "median_working_set_gib": 2.7499656677246094,
+        "median_available_ram_gib": 4.978984832763672,
+        "median_available_commit_gib": 10.988105773925781,
+        "draft_proposed": 49,
+        "draft_accepted": 47
+      },
+      "one_proposal_3p5_gib": {
+        "seconds": 176.125,
+        "seconds_per_token": 1.8346354166666667,
+        "faults_per_token_estimate": 752457.6238685404,
+        "faults_per_token_anchor_sensitivity": [
+          752154.0974365076,
+          752766.8794067971
+        ],
+        "sample_count": 145,
+        "median_working_set_gib": 3.4998817443847656,
+        "median_available_ram_gib": 4.6578216552734375,
+        "median_available_commit_gib": 10.73056411743164,
+        "draft_proposed": 49,
+        "draft_accepted": 47
+      }
+    },
+    {
+      "start_token": 128,
+      "end_token": 256,
+      "one_proposal_2p75_gib": {
+        "seconds": 233.26599999994505,
+        "seconds_per_token": 1.8223906249995707,
+        "faults_per_token_estimate": 764573.4325403284,
+        "faults_per_token_anchor_sensitivity": [
+          764334.0560430397,
+          764710.0217131302
+        ],
+        "sample_count": 169,
+        "median_working_set_gib": 2.7499160766601562,
+        "median_available_ram_gib": 5.229724884033203,
+        "median_available_commit_gib": 11.157642364501953,
+        "draft_proposed": 65,
+        "draft_accepted": 62
+      },
+      "one_proposal_3p5_gib": {
+        "seconds": 232.28099999995902,
+        "seconds_per_token": 1.8146953124996799,
+        "faults_per_token_estimate": 749040.7481772478,
+        "faults_per_token_anchor_sensitivity": [
+          748831.3378637236,
+          749366.5432379908
+        ],
+        "sample_count": 190,
+        "median_working_set_gib": 3.499927520751953,
+        "median_available_ram_gib": 4.498109817504883,
+        "median_available_commit_gib": 10.627025604248047,
+        "draft_proposed": 65,
+        "draft_accepted": 62
+      }
+    }
+  ],
+  "scope": "One MTP proposal, identical visible prefix and fixed token windows",
+  "schema": "local-coding-lab/bonsai-mtp-residency-window-v1",
+  "native_request_closed": false,
+  "source_sha256": "b0775f7bf885cf763b7dac6041c92c3afa616af160052935c226026c10389763",
+  "registered_arm_sha256": "f2142e2d0c24563edd42c9f89d8c83af65c266d8ee243f2d642567303924afbc"
+}

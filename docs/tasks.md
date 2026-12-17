@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 05:44 IST. Measure the four Bonsai settings through token 256.**
+Both single-proposal runs accepted 109 of 114 proposals from tokens 32
+to 256 and stayed within three seconds at that span. The 3.5 GiB
+single-proposal Job is still generating. The Bolt screenshot retry
+now waits behind Qwen4 with a 7 GiB entry RAM floor and the same
+3.25 GiB stop. Its exporter verified the archived image and omission.
+[Bonsai matched counters](../reports/2026-12-17-bonsai-mtp-residency-prefix.json) ·
+[Bolt image retry plan](model-research/2026-12-09/nemotron-bolt-e4b.md)
+
 **17 December 05:37 IST. Start the fourth Bonsai cell and restore Qwen4.**
 After Bolt's verified closeout, the new native scope checked the
 original memory and event gates and selected 3.5 GiB resident with

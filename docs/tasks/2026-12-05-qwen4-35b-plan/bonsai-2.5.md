@@ -1,5 +1,22 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December 05:44 IST. Compare both settings on the same 224-token
+decode span.** All four runs produced identical visible text through
+token 256. The larger plain working set saved 114.70 seconds from
+tokens 32 to 256. The two one-proposal runs took within three seconds
+of each other over that span.
+
+| CPU working set | Plain | One MTP proposal |
+|---|---:|---:|
+| 2.75 GiB | 641.33 s | 405.75 s |
+| 3.5 GiB | 526.63 s | 408.41 s |
+
+Both MTP runs accepted 109 of 114 proposals in that window. The
+3.5 GiB MTP run had about 2% fewer estimated faults per token. The
+full reply and separate fourth grade are still pending.
+[Matched MTP counters](../../../reports/2026-12-17-bonsai-mtp-residency-prefix.json) ·
+[Matched plain counters](../../../reports/2026-12-17-bonsai-matched-decode-residency-telemetry.json)
+
 **17 December. Both variables on the same cache task.** The registered
 3.5 GiB one-proposal arm uses the original draft head, rendered request,
 F16 K/V, token allowance and deadline. Its launch will recheck the full

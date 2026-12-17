@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:44 IST | Compare the drafted residency settings and prepare the pending Bolt screenshot | [Matched Bonsai counters](../reports/2026-12-17-bonsai-mtp-residency-prefix.json) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Both drafted Bonsai settings accepted 109 of 114 proposals over the same 224-token span and finished that span within three seconds of each other. The fourth run still needs its full reply and grade.
+- The Bolt screenshot retry keeps the same two packets and runtime. It uses the 7 GiB entry RAM floor that qualified audio and preserves the original 3.25 GiB runtime stop.
+- The screenshot grader reproduced the archived outcomes. The new pair waits behind Qwen4 and the current Bonsai closeout.
+```
+
 | 2026-12-17 05:37 IST | Start the missing Bonsai draft and residency cell and restore the editor queue | [Current Bonsai comparison](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) |
 
 #### G. Manager Copy Block

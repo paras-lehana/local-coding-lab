@@ -1,5 +1,17 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Queue the matched attached-image and omission retry.**
+The CPU command, 4K context, two original screenshot packets, media
+projector and 2 GiB resident ceiling match the prior run. Raise
+available-RAM admission from 6.25 to **7 GiB** after the earlier
+3.25 GiB RAM stop. The stop floor and 8 GiB entry commit stay fixed.
+The exporter reproduced the archived 253-token image decode, its RAM
+stop and the omission miss. The newly registered worker waits behind
+Qwen4 and a verified Bonsai closeout. No new image request has run.
+The screenshot retry plan SHA-256 is
+`246a05c94f5952a0c5b263aec828eddbdff6990354ec8ed173cbe4bca7beeeb2`.
+[Earlier image result](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md)
+
 **17 December. Complete all three audio controls.** Both recordings
 produced exact labels and retry counts. The omitted-audio run returned
 both required nulls. The verified CPU projector decoded 154 and 156
