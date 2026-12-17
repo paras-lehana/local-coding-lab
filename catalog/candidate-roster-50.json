@@ -3705,6 +3705,7 @@
         "four_attachment_xhigh": "With the same weight, draft and four source bodies, the xhigh CPU arm exhausted the 256-token native thinking cap. First code arrived at 925.78 seconds. The reply remained incomplete at the 1,200-second deadline and received no behavior grade.",
         "four_attachment_medium": "With the matching 256-token cap, medium first showed code at 794.53 seconds. It reached the 1,200-second deadline before completing. The native template rendered a different prompt and supplied the same four sources.",
         "four_attachment_medium_cap32": "Changing only the native reasoning budget to 32 retained the identical 499-token medium render. Code started at 426.67 seconds and completed at 907.27 seconds. All six independent merge behavior groups passed.",
+        "four_attachment_xhigh_cap32": "The identical prior 537-token xhigh render with a 32-token cap returned raw Python in 811.36 seconds and passed all six isolated merge groups. The 256-token xhigh run timed out. Thinking off remained faster for the same grade.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
@@ -3722,6 +3723,7 @@
         "four_attachment_xhigh": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-native.json", "evidence_sha256": "3425125b3e9f670da1bd587880b98b0c4e697975778464698b184808212698a1"},
         "four_attachment_medium": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-native.json", "evidence_sha256": "a5ef4b3549e3245b7a28fc1cdbfa9c58ff979187fecadefefd6e2eab30c255c7"},
         "four_attachment_medium_cap32": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-medium-cap32-native.json", "evidence_sha256": "b7da5f211c7a75dd985394cc8f15bcc8981b37fa157716d085b60094337a5178"},
+        "four_attachment_xhigh_cap32": {"evidence_reference": "reports/2026-12-17-bonsai-four-file-xhigh-cap32-native.json", "evidence_sha256": "44b6781cc3804fab7fe74d53a862744a1c03582097b64012a0d81255dd566613"},
         "matched_short_stream_speculation": {"evidence_reference": "reports/2026-12-16-bonsai-four-short-streams.json", "evidence_sha256": "51736ebf5c41a605d03b0a08d4ed432e4f6a03d79c51f6feb082357d58bac945"},
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_response": {

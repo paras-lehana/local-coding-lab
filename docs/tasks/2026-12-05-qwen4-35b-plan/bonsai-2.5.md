@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. The matched xhigh cap32 arm passes 6/6.** The identical
+537-token xhigh prompt returned raw Python at 811.36 seconds. The first
+code arrived at 465.61 seconds and the runtime forced the end of reasoning
+at the requested cap. The 256-token xhigh run timed out. Xhigh/32 finished
+95.91 seconds ahead of medium/32 and 21.38 seconds behind thinking off.
+[Four-arm comparison and exact grade](../../../reports/2026-12-17-bonsai-four-file-xhigh-cap32.md)
+
 **17 December. The shorter medium reasoning arm passes.** Changing only
 the cap from 256 to 32 retains the exact native 499-token render. The
 32-token run produced code at 426.67 seconds and the final at 907.27.

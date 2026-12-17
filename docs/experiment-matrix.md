@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Complete the Bonsai effort and cap comparison.** The
+matrix has **2,775 attempts across 2,211 configurations** with all 2,774
+earlier seals retained. Xhigh with 32 reasoning tokens passed 6/6 in
+811.36 seconds. Its 256-token counterpart had reached the deadline.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-four-file-xhigh-cap32-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-four-file-xhigh-cap32-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-four-file-xhigh-cap32-adoption.json)
+
 **17 December. Complete the cued Qwen3.5 missing-policy worktree runs.**
 The matrix contains **2,774 attempts across 2,210 configurations** with
 all 2,772 earlier evidence seals preserved. Both new runs read the exact

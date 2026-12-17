@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 10:43 IST. Grade Bonsai's final effort and cap condition.**
+Xhigh/32 returned raw Python in 811.36 seconds and passed all six isolated
+checks. At the same cap it finished before medium/32. Thinking off still
+finished first with the same score. The xhigh/256 comparison matched the
+rendered input and stopped incomplete. Closed the owned Job and advanced
+to the matched LFM3 QAD editor profile.
+[Four-condition Bonsai report](../reports/2026-12-17-bonsai-four-file-xhigh-cap32.md)
+
 **17 December 10:26 IST. Verify fallback-index use in both missing-policy worktrees.**
 The identical cued Qwen3.5 Q6 opening reached the primary-file error and
 read the fallback index in each case. Recovered guessed the wrong path
