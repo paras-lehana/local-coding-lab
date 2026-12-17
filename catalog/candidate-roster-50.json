@@ -1293,7 +1293,7 @@
       "test_question": "Does trained low-bit model help quality per resident GiB versus post-training GGUFs?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact official text variant fully checksum verified and loaded. Projector remains header-only.",
+        "artifact_identity": "The exact official text variant was fully checksum verified and loaded. The projector has separate verified weights and isolated MLP and native image-preprocessing measurements.",
         "native_response": "Exact English READY and Hindi path completed with thinking off in 20.27 and 39.47 seconds.",
         "actual_file_grounding": "The original 8K tool workflows forwarded 5/6, 4/6 and 3/6 exact sources for off, efficient and on. No scored finals. Parallel cue later stopped on RAM after processing 416 of 654 prompt tokens, before any reads. Supplied and parallel-flag variants remain open.",
         "common_coding": "Thinking-off TTL/LRU passed 34/34 frozen behavior checks inside its Python fence. The raw source-only format failed. SQLite scored 0/20. Thinking-on TTL/LRU stopped on RAM and the efficient and TypeScript cases remain open. Supplemental clock and eviction cases: Official CPU QAD thinking off 5/5.",
@@ -1302,7 +1302,7 @@
         "model_specific_usp": "Official QAD text weights generated exact literals. Vision and LiLiCorr draft quality remain open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "The 20.51 GiB official text GGUF was retired after its full local hash and pinned restore-prefix checks. Keep the projector and reopen TypeScript, long-workspace, live editor and full screenshot cases after restoration.",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean capacity and retained the value after accepting a NaN TTL.",
         "full_checklist_complete": false
       },
@@ -1333,6 +1333,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-12-bolt74-native-file-tool-prefix-reuse.json",
           "evidence_sha256": "f5e9d00c0e70b33c59e6b8e3239bf052f4d2b855e533d14a891c3574405a42e1"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-bolt74-rotation.json",
+          "evidence_sha256": "8267f2fa6cfb63a102f7f3a3609b78b3aa846d4abb1f0310bb7e86e8690a25db"
         }
       }
     },
@@ -1394,7 +1398,7 @@
       "test_question": "Hindi/Hinglish identifiers and exact protected paths alongside same code and file tasks",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Exact compact IQ2_M downloaded and fully hashed. Official Q4 remains source-pinned.",
+        "artifact_identity": "The retired Indic IQ2_M was fully hashed before generation. Six official Q4_K_M shard names, exact sizes and digests are pinned. All six binary prefixes passed, with full transfer verification and generation still pending.",
         "native_response": "Exact English READY with thinking on. Both Hindi settings and English thinking off capped with reasoning and no final.",
         "actual_file_grounding": "see-model-report-or-not-tried",
         "common_coding": "The IQ2_M raw TTL/LRU reply exceeded its output cap and violated the source-only contract. Its one complete, unchanged Python block passed 34/34 in a separate WASI diagnostic. It accepted NaN TTL and Boolean capacity. Other frozen tasks and official Q4 remain open.",
@@ -1406,6 +1410,7 @@
         "report_retirement_review": "The exact tested 10.28 GiB IQ2_M file was retired after full on-disk verification and an exact prefix from the pinned restore revision. Its official Q4 precision, remaining Hindi and editor comparisons remain open.",
         "iq2_frozen_partial_diagnostic": "The unchanged completed Python block passed 34/34 in WASI despite the whole response reaching its output cap.",
         "iq2_heldout_constructor_diagnostic": "The isolated IQ2_M draft accepted Boolean capacity and NaN TTL. The NaN entry survived a clock advance.",
+        "official_q4_transfer_preflight": "Six pinned remote GGUF prefixes and total byte counts checked. The verified inactive Bolt 74B text GGUF was rotated to supply disk capacity. No official Q4 answer is recorded here.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
@@ -1442,6 +1447,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json",
           "evidence_sha256": "eecc93811d80f4c54980939477bf294c561e6928cfa817228d02ed0cda286763"
+        },
+        "official_q4_transfer_preflight": {
+          "evidence_reference": "reports/2026-12-17-sarvam30-official-q4-bolt74-rotation.json",
+          "evidence_sha256": "8267f2fa6cfb63a102f7f3a3609b78b3aa846d4abb1f0310bb7e86e8690a25db"
         }
       }
     },
@@ -3725,6 +3734,7 @@
         "full_checklist_complete": false,
         "stock_q2_four_sources": "Stock Q2_0 and the earlier PTQ1_0 case returned the same 965-character raw Python and each passed 6/6. Their binary, batching, residency and drafting settings differ.",
         "pq2_four_sources_batch16": "Prism PQ2_0 with batch and microbatch 16 returned 952 characters matching the earlier completed reply and hit the 1,200-second cutoff. The attempt remains ungraded.",
+        "pq2_four_sources_batch64": "Batch and microbatch 64 returned all 965 identical Python characters and passed 6/6 in 1,149.83 seconds on the same runtime and request. First code improved from 436.17 to 396.91 seconds. CPU compute reserve grew from 9.06 to 36.25 MiB.",
         "three_plain_packings_on_prism": "Same Prism CPU build, prompt and resident cap: PQ2_0 16.20 s, PTQ1_0 19.02 s and Q2_0 38.02 s. All returned exact READY. The same Q2_0 file on upstream CPU returned it in 9.67 s. These are first-request literal checks.",
         "stock_q2_prefix_reuse": "At 8K, 512 MiB of CPU attention KV was reserved. Two checkpoints restored 153/157 tokens and reduced the exact repeat from 67.20 s to 21.13 s."
       },
@@ -3777,6 +3787,10 @@
         "pq2_four_sources_batch16": {
           "evidence_reference": "reports/2026-12-17-bonsai-pq2-four-source-native.json",
           "evidence_sha256": "cdbed0570bf369390fe7e2ff61fd00ab2e11185b8ab850ba515e232d1c4bba97"
+        },
+        "pq2_four_sources_batch64": {
+          "evidence_reference": "reports/2026-12-17-bonsai-pq2-batch64-four-source-native.json",
+          "evidence_sha256": "ccec60329d43104c90f51c48ae1c9ee22334123605025258b06ef804ef5d61cd"
         },
         "three_plain_packings_on_prism": {
           "evidence_reference": "reports/2026-12-17-bonsai-prism-three-packing.md",
