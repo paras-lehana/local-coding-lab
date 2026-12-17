@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Match stock Q6 against QAD on the live fallback.** Both
+profiles held one 4K CPU slot and the same 1.25 GiB resident ceiling. Q6
+read the root and Claude router, received the primary error and read the
+index. It skipped Copilot instructions, repeatedly used the wrong path
+for the replacement and reached the 1,200-second deadline with no final
+or edit. Keep the 1.50 GiB live comparison and accepted-save checks open.
+[Stock Q6 and matched QAD result](../../../reports/2026-12-17-lfm3-q6-lantern-recovered-live-continue.md)
+
 **17 December. Verify QAD's replacement rule and check both accepted saves.**
 The cued 4K QAD worktree read both linked instructions, received the missing
 primary error, read the fallback index and opened the exact replacement.

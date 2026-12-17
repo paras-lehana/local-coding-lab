@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Add the stock Q6 worktree.** The lab preserved all 2,779
+earlier seals and now has **2,780 attempts across 2,216 configurations**.
+Q6 verified the missing primary and fallback index but used the wrong
+replacement path. Its deadline stop saved no change. [Current tables](../reports/2026-12-17-experiment-tables-lfm3-q6-lantern-recovered-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-q6-lantern-recovered-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-q6-lantern-recovered-live-continue-adoption.json)
+
 **17 December. Add QAD's recovery and omission worktrees.** The matrix has
 **2,779 attempts across 2,215 configurations**, with all 2,777 earlier seals
 preserved. Both worktrees passed the ordered read route. Recovery saved two

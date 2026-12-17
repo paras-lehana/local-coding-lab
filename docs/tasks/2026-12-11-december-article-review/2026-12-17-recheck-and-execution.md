@@ -146,6 +146,24 @@ next prepared worktree uses Bolt E4B or stock LFM3 Q6 at its separately
 qualified resident ceiling, with a fresh memory check after opening.
 [Omission evidence](../../../reports/2026-12-17-lfm3-qad-lantern-relative-cue-omitted-live-continue.json)
 
+**11:32 IST. Dispatch stock Q6 on the same missing-primary task.** Bolt's
+isolated workbench left 5.97 GiB available against its 7 GiB entry floor. The
+worker started zero model requests and the dedicated window closed. The
+stock LFM3 Q6 1.25 GiB profile then measured 5.71 GiB available and 8.41 GiB
+commit. Its opening request matches QAD except for the alias. It requested
+the relative root at 117.66 seconds. The fallback, save and terminal checks
+remain open until the owned turn closes. Keep this matched stock-quant
+case separate from the 1.50 GiB API implementation test.
+
+**11:50 IST. Finish stock Q6 at the frozen 20-minute deadline.** Q6 found
+the fallback index and tried three incorrect replacement calls. The UI sent
+the first seven replies with the original user message and later retained
+the tool history alone. The last request was interrupted by the deadline.
+No final and no save. Preserve both route and tail evidence. QAD's prepared
+Apply-role replay retains the Agent prompt and profile and changes only
+Apply's thinking field. Qwen4 can take its next live slot when 12 GiB of
+commit headroom is available. [Stock Q6 comparison](../../../reports/2026-12-17-lfm3-q6-lantern-recovered-live-continue.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

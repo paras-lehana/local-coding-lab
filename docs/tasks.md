@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 11:50 IST. Close the stock Q6 live fallback at the deadline.**
+The identical cued worktree opened the root, Claude router and fallback
+index. It skipped the Copilot rules and used the wrong replacement path
+through the deadline. The owned Job emptied and no file changed. At 1.25 GiB
+resident, the five sampled seconds had a median of about 448,000 process
+faults/s. Qwen4 still needs more available commit. The next small control
+separates Continue's Apply setting from the Agent's reasoning setting.
+[Matched stock Q6 report](../reports/2026-12-17-lfm3-q6-lantern-recovered-live-continue.md)
+
 **17 December 11:26 IST. Close the QAD policy-omission worktree.** The
 same cued prompt verified both linked rules, the primary error and the
 withdrawal in the fallback index. Its seventh reply proposed editing the

@@ -13099,3 +13099,46 @@ Do not use the visible-code diagnostic as a saved-editor pass.
 ```text
 The latest two live editor tests found that the compact LiquidAI model can follow the repository's fallback instructions. The code shown in one response passed all five tests. The two files the editor actually saved failed Python syntax. A separate missing-rule test tried to edit when it should have left the file alone. The lab preserved the exact evidence and advanced the queued candidate checks. Qwen4 remains the strongest verified choice for instruction-heavy work.
 ```
+## 17 December 11:51 IST · Matched stock Q6 and resource evidence
+
+### A. Request
+
+Advance the next eligible model on the exact live path and save benchmark.
+
+### B. Context and method
+
+Reused the verified QAD recovery worktree and the stock Q6 profile at
+1.25 GiB resident. Matched the initial request apart from the alias and
+native arguments apart from the model path and alias. Captured native wire,
+strict source trace, scoped process counters and deadline closure.
+
+### C. Results
+
+Stock Q6 reached the primary error and fallback index after reading the
+root and Claude router. It skipped Copilot instructions, tried three
+incorrect replacement reads and reached the 20-minute deadline. Ten
+complete tool replies, no final and no saved change. The working-set
+comparison remains separate from quant-only claims. The ledger now has
+2,780 attempts across 2,216 configurations and 58 observed checkpoints.
+
+### D. Additional findings
+
+Five scoped process samples record about 448,000 faults per second at the
+median, with no reported model read bytes in those samples. Bolt's dedicated
+editor fell below 7 GiB available and stopped with zero inference requests.
+
+### E. Pending
+
+Stock Q6 at the separately admitted 1.50 GiB ceiling, the independent QAD
+Apply-role control, Qwen4's changed-rule save, and the remaining checklists.
+
+### F. Follow-up
+
+On QAD, verify that the separate Apply profile sends thinking off while the
+normal Agent request stays byte-identical. Measure the actual saved file.
+
+### G. Manager copy
+
+```text
+We ran the higher-precision stock LiquidAI model on the same live repository exercise. It found the fallback index but continually used the wrong replacement path, then stopped at the benchmark deadline without a saved edit. The separate coding and editor rankings stay the same. The next small experiment will test whether we can keep deep reasoning in chat while disabling it for the step that writes code into the file.
+```

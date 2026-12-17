@@ -169,6 +169,17 @@ checkpoints at 1,024 spacing. These runs supply source messages directly.
 Benchmark client-side retrieval and the actual saved file separately.
 [Verified replies and native checkpoint logs](../reports/2026-12-13-checkpoint-common-prefix-recovery-review.json)
 
+**Separate Agent, Apply and saved-file evidence.** Continue can issue its
+own Apply request after an Agent tool call. Preserve the original file, the
+proposed tool argument, the Apply request and its visible and reasoning
+streams, the operator's decision and the actual saved bytes. Record each
+accepted save before later edits overwrite it. A child request's `stop`
+completes that request alone. Use the original user turn to score the strict
+file workflow. A later reply sent after the editor removed that turn is
+still evidence of what the user saw. Grade a reviewed visible draft separately
+from the unchanged saved artifact, and use the save for the editor pass.
+[Exact multi-request and isolated checks](../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md)
+
 **Tool policy and cache comparisons.** Compare the actual rendered
 tokens and tool-result bytes before matching two runtimes. On the
 tested HotRod Qwen4 build, `tool_choice: none` removed the catalog.
