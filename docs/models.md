@@ -1,5 +1,15 @@
 # Models: results, configurations and individual records
 
+**18 December · Real model behavior and client delivery.**
+The [four-model table](../reports/2026-12-18-lantern-read-repetition.md#expanded-comparison)
+covers 22 recorded conversations. LFM3 QAD made the best assisted
+save, Inkling followed two routes without finishing, Qwen3-0.6B
+answered without reading and Qwen3.5-0.8B Q6 made 66 identical-path reads
+across five sequences. No full pass. A separate [22-session client
+comparison](../reports/2026-12-18-continue-search-and-read.md) found false
+negative search results in Windows Continue. It makes no change
+to the native rankings.
+
 **18 December · Verify line numbers separately from the model.**
 In [12 isolated Continue sessions](../reports/2026-12-18-continue-line-ranges.md)
 a requested line beyond the end of the file reproduced the last

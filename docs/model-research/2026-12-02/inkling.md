@@ -1,5 +1,8 @@
 # Inkling 2: requested Small and separate Mini
 
+**18 December · [22 recorded Continue conversations](../../../reports/2026-12-18-lantern-read-repetition.md).**
+Three Compact32 sessions read both links. Two followed the authoritative route. None finished within 1,200 seconds. These are earlier trials, separate from the later interrupted replay. No new model requests or grade changes.
+
 **18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The completed Compact32 CPU 2K cap128 answer passed 12/12 traces and 5/5 clock checks. It accepted Boolean capacity and retained a value with a NaN lifetime. The separate 4K file replay ended without an answer. Keep the portable IQ2 result of 4/34 outside this selected group. The original 34/34 score stays separate. This was a replay of returned code.
 
 **18 December · CPU-only retry interrupted by a system reboot.**

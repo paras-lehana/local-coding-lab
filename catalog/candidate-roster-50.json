@@ -1811,7 +1811,8 @@
         "full_checklist_complete": false,
         "ttl_translated_clock": "The completed Compact32 CPU 2K cap128 answer passed 12/12 traces and 5/5 clock checks. It accepted Boolean capacity and retained a value with a NaN lifetime. The separate 4K file replay ended without an answer. Keep the portable IQ2 result of 4/34 outside this selected group.",
         "compact32_final_replay_ram_stop": "The first cold 4K replay at cap128 stopped during prefill at the RAM guard. No graded answer.",
-        "compact32_final_replay_hardware_stop": "The second CPU-only 4K replay at cap128 was interrupted by a 0x124 reboot with a WHEA memory event. No answer or closure receipt. Preserve this exact scope."
+        "compact32_final_replay_hardware_stop": "The second CPU-only 4K replay at cap128 was interrupted by a 0x124 reboot with a WHEA memory event. No answer or closure receipt. Preserve this exact scope.",
+        "lantern_live_read_cohort_v2": "Three Compact32 sessions read both links. Two followed the authoritative route. None finished within 1,200 seconds. These are earlier trials, separate from the later interrupted replay."
       },
       "model_report": "docs/model-research/2026-12-02/inkling.md",
       "evidence_reference": "reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json",
@@ -1902,6 +1903,10 @@
         "compact32_final_replay_hardware_stop": {
           "evidence_reference": "reports/2026-12-18-inkling32-lantern-final-request-cap128-whea124.json",
           "evidence_sha256": "f083e9e45ac9e8a02e643bf6850a4e5e04d7f105ac00ec27cdce6276cb44b408"
+        },
+        "lantern_live_read_cohort_v2": {
+          "evidence_reference": "reports/2026-12-18-lantern-read-repetition-cohort.json",
+          "evidence_sha256": "4bb4ba746669d27b5586696b4bd215e7907fa16c564089e5716c62e6509fef60"
         }
       }
     },
@@ -1990,7 +1995,8 @@
         "protected_path_replay": "1 exact, 0 other completed, 0 ungraded. The 2K Q8 run finished in 0.89 s. It also passed the separate verbatim-cue test in 1.61 s.",
         "full_checklist_complete": false,
         "file_previous_answer_format": "Q4, Q6 and Q8 together produced 4/24 exact answers with optional reading and 24/24 with a required read. Twenty responses carried an obsolete value alongside the read call.",
-        "live_vscode_dec04_q8_deferral": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured."
+        "live_vscode_dec04_q8_deferral": "The checked Continue preparation deferred on Windows commit before the frontend. Actual UI request count, editor changes and freshness remain unmeasured.",
+        "lantern_live_read_cohort_v2": "Five Q6 recordings contained 66 reads in five runs of identical arguments and results. The matched 4K and 8K link cues repeated a missing index nine and 33 times. Neither produced a final answer."
       },
       "model_report": "docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md",
       "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json",
@@ -2198,6 +2204,10 @@
         "live_vscode_dec04_q8_deferral": {
           "evidence_reference": "reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json",
           "evidence_sha256": "27d0a240177575b0ce0f047e8af588464b126d58bedccd4caa8d6e7524ebd6e5"
+        },
+        "lantern_live_read_cohort_v2": {
+          "evidence_reference": "reports/2026-12-18-lantern-read-repetition-cohort.json",
+          "evidence_sha256": "4bb4ba746669d27b5586696b4bd215e7907fa16c564089e5716c62e6509fef60"
         }
       }
     },
@@ -3869,7 +3879,8 @@
         "matched_cpu_kv_precision": "Five F16-cache replies matched the Q8-cache requests. Native allocation rose from 119 to 224 MiB and the frozen median from 2/10 to 6/10; all held-out carried-stock results stayed at 3/18.",
         "matched_four_attachment_implementation": "The supplied four-source 16K Q8 CPU replay finished in 6.85 seconds. The fenced starter function failed all six isolated behavior groups. The first preparation refused a Job-helper deadline before sending a request.",
         "protected_path_replay": "0 exact, 1 other completed, 0 ungraded. The Q4 run stopped after 2.05 s without the correct path. Keep it separate from the Q8 translation suite.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "lantern_live_read_cohort_v2": "All three Q8 conversations finished within 22 seconds. No source returned through a file tool. Leaving the file alone without verifying the rule failed the joint test."
       },
       "checklist_evidence": {
         "live_vscode_latest": {"evidence_reference": "reports/2026-12-17-qwen3-lantern-recovered-live-continue.json", "evidence_sha256": "01884323729a2b26b57ec9f4ae1555358e7d83d9cee179b07160e5dcde5dbf0b"},
@@ -3907,6 +3918,10 @@
         "long_context": {
           "evidence_reference": "reports/2026-12-16-qwen3-q8-occupied-12k-context.json",
           "evidence_sha256": "a636a7da849d82758d6cd2699112a4e397acf0e48f386d6e94e252974915b5c1"
+        },
+        "lantern_live_read_cohort_v2": {
+          "evidence_reference": "reports/2026-12-18-lantern-read-repetition-cohort.json",
+          "evidence_sha256": "4bb4ba746669d27b5586696b4bd215e7907fa16c564089e5716c62e6509fef60"
         }
       },
       "model_report": "docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md",
@@ -4337,7 +4352,8 @@
         "matched_stock_q4_attachment_grade": "The stock Q4 finished the exact four attachments with 3/6 review items. Its source list omitted the Claude router and named the unattached prior Python rule as a source used.",
         "qad_cpu_kv_precision": "The exact QAD seed-74 inventory replay preserved 9/10 frozen and 13/18 carried checks with Q8 and F16 cache. The allocated attention KV fell from 29.00 to 15.41 MiB with Q8.",
         "protected_path_replay": "0 exact, 0 other completed, 1 ungraded. The Q4 reply reached the 512-token limit. The later typed and grouped fixtures use different requests.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "lantern_live_read_cohort_v2": "Across 11 sessions, QAD accounted for all five correct routes and all three changed files. The assisted 4K patch retained 5/5 after review. At 8K the completed session saved a 4/5 patch."
       },
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
@@ -4403,6 +4419,10 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-13-lfm3-deferred-root-route-exact-recheck.json",
           "evidence_sha256": "919b0f8ed22942a6f983ad9e86eec0476790136ffe35566defbded2bcb03385b"
+        },
+        "lantern_live_read_cohort_v2": {
+          "evidence_reference": "reports/2026-12-18-lantern-read-repetition-cohort.json",
+          "evidence_sha256": "4bb4ba746669d27b5586696b4bd215e7907fa16c564089e5716c62e6509fef60"
         }
       }
     },

@@ -1,5 +1,8 @@
 # Qwen3-0.6B Q8: fast CPU control, observed coding failures
 
+**18 December · [22 recorded Continue conversations](../../../reports/2026-12-18-lantern-read-repetition.md).**
+All three Q8 conversations finished within 22 seconds. No source returned through a file tool. Leaving the file alone without verifying the rule failed the joint test. No new model requests or grade changes.
+
 **17 December · live instruction checks.** The Q8 model finished all
 three Lantern replies in about 19–22 seconds. No read tool returned
 a file. Leaving the code untouched without checking the policy does

@@ -1,0 +1,976 @@
+{
+  "schema": 1,
+  "scope": "local-continue-windows-paired-grep",
+  "native_attempts": 0,
+  "model_scores": 0,
+  "version": "2.0.0",
+  "context_tokens": 131072,
+  "query": "orbitrule",
+  "bundle_sha256": "bf0cfcb86d297237a4afb6440f98ef0aac062ac7cba25c8cd39f9cd4d95d2be0",
+  "control_sha256": "4d8851ac4b560b3479a9d0e5a1ad313ed1f5a4f658797082b8c5af784fd925fc",
+  "rg_sha256": "5075519d24e22733aacdddd218c7023fc94c49150397e1eda5c4f6b866c3174e",
+  "files_checked": 398,
+  "session_count": 22,
+  "excluded_before_launch": 1,
+  "excluded_incomplete": 1,
+  "observations": {
+    "once": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "fac597399e194e52439c67451ac00ff054ed648a66698c02bbe5e87b3b983a04",
+        "client_receipt_sha256": "85b06ef52c370af8731adebf2ab6b3ef28df8e1aa3cf892e91e748b7bf12d931",
+        "request_sha256": [
+          "73ee68243233cf11c3049b640357ebeb23cf0637b1ae6315021443dff98a04b0",
+          "a00a2d13039bc1dbb949cbca6917165414faba86ed65541521e5fbcdeac77ac2",
+          "35bc7a678c6eb7c2a82b03f2ee24e1a097d727ac2331530ec69b632367e4b118"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "ba86976d61260c1dd3a98488b4b1c72d2a5dedfb6884487f85145f369c8e7e21",
+        "request_sha256": [
+          "34dc64cf7ab3bb0c1ac55a0879a5746a90835cfbee9f65f59ce663bccbf078cf",
+          "3229fa032d7118d6f904f59f69c9f8d8c65e5568a19aaafceb03ec798921ddf1",
+          "aed0ecd34b652c32e548e79f437678a902223f04dc9f50a8ad37daf919f5e32b"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "43ad4b9249788feb8acea447083526e46bddf00301ab6888d863f748fea46f34",
+        "search_bytes": 71,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 1,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "fa04d14196680294b7c5bcffa28a84b30821bef335c8a4bf8d6ec85ca47a2f86",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "9ceec2eacec46c196f157e869c900284c74a09393604a5423ad92b3a732e8cac",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "separated": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "fac597399e194e52439c67451ac00ff054ed648a66698c02bbe5e87b3b983a04",
+        "client_receipt_sha256": "7f37a0ef4ee36fb48d7bd0d5ddda391eb89119191e28dc85c79ea63cc9e0d7c0",
+        "request_sha256": [
+          "5f49698d1e718cfacd7d7d295d90ce5f189575ae1747ace80d56fd4920fb3d3c",
+          "f074dc76a7d4f8d74bf3b7746f2a395130abc343c02bc82cb857265640f0993a",
+          "acce957f56c0b40215788ea2d2b38b8267bb7a9e7ac1cf817243d966d44d192c"
+        ],
+        "source_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "view_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "453a1c14d3f823fe3a23a93d308d795061ecd5da22ba1c36e6cdd895f89379e5",
+        "search_bytes": 139,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": false,
+        "returned_occurrences": 2,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "cc76f42633118c25505551b51ca147eed627a86dd5223d547cce539356dc4c0e",
+        "request_sha256": [
+          "b83b0fa2fb6d5d67b9ded292a0ad017e3eca8b22ea7e5da26bd9f9941df067ce",
+          "49a21a712963ce22d96a03168166c522e3b3f44fe629d52ad6369e2b53e01e57",
+          "7d5bd909755ba186e7e376d3fda33f1fe7443e913ab0a7528a544bca1d18cc55"
+        ],
+        "source_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "view_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "47ee771da9e5f269265b1dcd6289cfb6c8a808aa74182d53103fb68e957e8efe",
+        "search_bytes": 139,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": false,
+        "returned_occurrences": 2,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "3112d76513fb7d68bdec6b2e24f387bfc4857ab7a6e67daa03f10dd857d664ad",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 1,
+          "raw_occurrences": 2,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "47b58b22b7d9e27c20b502aecd320fae43874dd3d116da4b78795326cfd7dea9",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 1,
+          "raw_occurrences": 2,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "dirty": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "fac597399e194e52439c67451ac00ff054ed648a66698c02bbe5e87b3b983a04",
+        "client_receipt_sha256": "74cebbf80a008385bff83c3636fc94aa2f5b3d370fe461b119536047065661c3",
+        "request_sha256": [
+          "47f8f2f5c8722c6c7eab206d54e38f8f4d765aa623e9efdac3046d78a513b803",
+          "baa6fd9a72cc74901b16a8de90bc080ca5817c58c283b7adefb93964d824f6c5",
+          "f372011d36336b666d2748ff86fed39ca642b4473930511f73d34fee3f8ab94d"
+        ],
+        "source_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "view_sha256": "a1d1bc03f5006376e4245b284313341d1dd207899547d03fdcbcbee7e9018829",
+        "target": "logs/आज.txt",
+        "unsaved": true,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "453a1c14d3f823fe3a23a93d308d795061ecd5da22ba1c36e6cdd895f89379e5",
+        "search_bytes": 139,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": false,
+        "returned_occurrences": 2,
+        "read_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "49f9c48dd2588701ac13a29964ebf492c2fdb91ec73f128008f00a77e00b702d",
+        "request_sha256": [
+          "f6a8900e4adc5204fbed5470baf05928b9f45bb7d1ddec43fd3634580f4771ae",
+          "94cb5fe10f2fae79b0f31ca262d6d5dd0b83513f53d0014832348f32d6878b33",
+          "dcdc2acd1327ee1eb8a277ac9f5dd178474f3bdc3a94adfc7d836afa489614aa"
+        ],
+        "source_sha256": "3f5808580d3a042209c231fed4ed9b1a2cc26d47ce2d4c237e9777324383288e",
+        "view_sha256": "a1d1bc03f5006376e4245b284313341d1dd207899547d03fdcbcbee7e9018829",
+        "target": "logs/आज.txt",
+        "unsaved": true,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "47ee771da9e5f269265b1dcd6289cfb6c8a808aa74182d53103fb68e957e8efe",
+        "search_bytes": 139,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": false,
+        "returned_occurrences": 2,
+        "read_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "3112d76513fb7d68bdec6b2e24f387bfc4857ab7a6e67daa03f10dd857d664ad",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 1,
+          "raw_occurrences": 2,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "47b58b22b7d9e27c20b502aecd320fae43874dd3d116da4b78795326cfd7dea9",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 1,
+          "raw_occurrences": 2,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "names": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "fac597399e194e52439c67451ac00ff054ed648a66698c02bbe5e87b3b983a04",
+        "client_receipt_sha256": "8ed2ae8cacda2c8622f2474370ad6377775ec688cafa91e6696c3a5ee80a635b",
+        "request_sha256": [
+          "e10ea19eae6f84779a135e444323fe61fef9d157c2f0713336cceda2d9329179",
+          "5a574d11011fa4f4bcb01cc45764d3079fc96daa9880e5bcd0e38b259d68222f",
+          "5d82a0cbe77158f3b4fed1cadeec0cc96a9ee64fe472f64e4f4529f095fb6dbc"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "active/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "47049db6a146bf2cdc13151db965a9216c0d221d71ba38b364a29dd6ff9af599",
+        "request_sha256": [
+          "b576df897454e4592239ebcd0a71965880ddaf497aceb63f04e3877b8c0c2ee4",
+          "b8fdd0b7c83a35c1df530547180bdf742fca02febf06b5e31324a8a9f36b1306",
+          "c60a8c34782742f91f90c7ef196f09f6445fa455fb23a48da3566773b00fd9a4"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "active/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "ffa40283e2a5fc126d82bfdd34e16117cdfe5fbf7cd71c7d5e605b1d80f8dacc",
+        "search_bytes": 135,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": true,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 2,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "ff09816ea41192f34b673b0f51867701f9e91fbe5910f05a545fe84c909579af",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\archive\\rule.md",
+            ".\\active\\rule.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 2,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "129b51c1e764cfe0eca35ed2c9c05b2bfaf0364cb04aa0ce38e1fcefe4a1fd2f",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./archive/rule.md",
+            "./active/rule.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 2,
+          "recognized_headings": 2
+        }
+      }
+    },
+    "visible": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "a63a62664dcbd1902317e7556b69781f4450e68c4e105c61686ddf63680719ac",
+        "request_sha256": [
+          "1caf79288f1af59b2f6ef8e36cbe014b4873f8e618f3dbceb8e40c5ed3b24529",
+          "93d6273c5d9abcece3a0ef8d32e77cf962f912730d5c6ecda84d19de11e159b7",
+          "79621bd70f14f060def2d3ab191ffed1f2948b7a0def2f2419cb51774d942371"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "docs/instructions/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "a43f6708a8e49b9ac5e7fe09e3f853bed2467b71b0b9381c959ee351b767ee21",
+        "request_sha256": [
+          "2490a1ed764ac7ae3e63e59e105c2d8a2286532ba0704b52e70ed1f5eade30fc",
+          "fe2418746c13efd87a69a27b588a2a099f63c7860df9d830ef5902f0c84b8e61",
+          "db7ad7c5ca91a43a2e9b321f3af703a39dccc71f6104be96667be341608fd36f"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "docs/instructions/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "e0885d4fa792180db7004b4a497dbec3617d009e9fb14529659f3134ecddd460",
+        "search_bytes": 81,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 1,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "be6345ee7ffc6e2f72b36360d2f74c27af785c9cec5254ec462d4fd20605f8be",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\docs\\instructions\\rule.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "21d10114e998014d643ed1954d5a65d307c36d194a3617b023472df00fc01f79",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./docs/instructions/rule.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "github": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "a6a4fd85cba25a783d40e06c45605be90e3958334ee2b5d4ffeac394b5e24d81",
+        "request_sha256": [
+          "52d0af8b8bab9c49ad67f57d2c395b268ea69004b94aa60018ca5e2925676350",
+          "5cbb2afbb3e89fc43796a87b66ddea1cf0d69fc6249217a85e09c9b56871bba8",
+          "e227882fae79f101fb0532845f9b45ab2fe4372d2a7cc86e4c1e744fdb21d194"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": ".github/instructions/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "be57f31bd5b56af258c17d13b8d0d354be00b003d695f2259c6df9065de1588b",
+        "request_sha256": [
+          "45e65ec884bb271a21a771beaaba65bddede891252c7bdcf9397cc13bf2d01d3",
+          "6b0c08cdff5b63743f95efdb47a45009916c96dcd601e6c85bc640433dda549f",
+          "8148e99fc94216a3ce25feb697995b0ca7e279f710fa866dcac2cc4692f1f39e"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": ".github/instructions/rule.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        },
+        "synthetic_only_hidden": {
+          "exit": 0,
+          "stdout_sha256": "fb8fc98160495dcc05ea9d70416bff1335aa6c5749d9738b6b5bec3d2a2f0b19",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./.github/instructions/rule.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "claude": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "9d8e8b2d7d06afc5751ae9a2c991518b77e090035d301248566671901a7e077c",
+        "request_sha256": [
+          "4f7a5a2daac59e4ce461da86ec3e6b09d330b53f05a79fec5c95e73ef8ecd36e",
+          "0beca4ea74e7e108ecdbe585935b723e38fb790b3482540eb19a5e82bb15b211",
+          "86bccd0f0db18db93b05056b4259c6e64a1424d03137b06557cb947245558c30"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": ".claude/skills/verify/SKILL.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "661ae2dd19142b813237ac72807fa2d4fa1f11d90308c9a3d7a7aff86f13a48b",
+        "request_sha256": [
+          "e86dcec3b29efb52c9eab0d2c4b032aec735f3912c0da8275f4ae34c1cc2e9f4",
+          "e9525d82a4adfd7f7641450aeba93bcc181984bbe4435860a69f9c3e4b536a57",
+          "7a87f8350e904f6c599cd22b45f4cf67a0886dd64214dca7bcbd438fd7c2a29d"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": ".claude/skills/verify/SKILL.md",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        },
+        "synthetic_only_hidden": {
+          "exit": 0,
+          "stdout_sha256": "6cebd8a779dbbababbf5a294afacff76024c61e9feb7cbba993048cc7d2785e9",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./.claude/skills/verify/SKILL.md"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "missing": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "04883eebe1e79c0ebd10e3a2336b9e9cf826a1f8c44f6cc6db48b81a915d94f5",
+        "request_sha256": [
+          "9c2e473e8c95e21062c916cfdd4a18748e1df9ed59c5d39ca66a31dc024da5db",
+          "69bc7b47aa6537889d8ad799f96b2a53342fe8514f7201d3869ce77fd8a99e28",
+          "4223044d73c6f0c62f87a49faf5c2f9d653f3800eab4370a43a1ac5c33ffbc71"
+        ],
+        "source_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "view_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "3febcebe8c99e31b4fb579f08955edc442393e54bc2e66a0c0ceeaf09c1f361d",
+        "request_sha256": [
+          "6df59f195d936718c0f0ec5ba7c605cfe2a98c5fcdd25dd285de5e98103bc53e",
+          "1de10b328ebf23af74240c5d5e5e7ba7bbb3357af7d3aa5244fb29a1eb95b8a6",
+          "53305c4e543e42ddbc3b8a9de9f0255017ce4326bccbdd76c4960c6d95a2e280"
+        ],
+        "source_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "view_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "1b531f3f3da589a0d6e1c2c5e537d4ec28dc1252d2c8a9817d81960ade58a580",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_bytes": 0,
+          "source_headings": [],
+          "groups": 0,
+          "raw_occurrences": 0,
+          "recognized_headings": 0
+        }
+      }
+    },
+    "changed": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "0cc024d5e52e35704e4f7e1d15790e5fe2ad81b9b4fce2561af85c9f76e8bc86",
+        "request_sha256": [
+          "5152301be945da8d9b185500776893d358eb9d5a358db64ea253e9da66ee6461",
+          "f0daaea37d243b62dca8fc28acdce5db550157838075b6ceff4af9189011ec35",
+          "79a89920028bb4afa62a391ba74399e92a00ca4ee0392228066cb5fe2c5c395f"
+        ],
+        "source_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "view_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "ca786d32970c4c4de6dc5dc6deb75423e6601ac84118d19637b0bebac2fb725c",
+        "request_sha256": [
+          "b7b440434270dcb43a8b6c755692ac7b5b725745eca2cc4f22994405ff505bcb",
+          "10310c6a7a76adbd065960e9976167c62b4ea7285150d0cac6d2501e84c90ded",
+          "7dee18d6a3ed942204a4164bcd7efeec443e1bc37b839ffbe60d6d6110555073"
+        ],
+        "source_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "view_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "085f93f1c90990fbd1b7274429baf4a6ff90007964f8edb2cfb03f92d6525a3f",
+        "search_bytes": 71,
+        "search_none": false,
+        "search_saved": false,
+        "search_edited": true,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 1,
+        "read_sha256": "7f6dde43b4ec3e13bbe20c9094e8aa9ebd89ad9fd5aeb7a7314f306edb256a41",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "27023ef07c0c375b2d75ef460ab98f8acf08fd38753e4fd405d84112f47fffd8",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "afe14941a87ee754b5bb96eef19fd4a2f0614cc9241e161289d9275f124ca10e",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "noignore": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "71c6395b837229040a9c09ecd9373dcf26e5af341b74540d024b2bf0b44149e8",
+        "request_sha256": [
+          "de179de35b071b2989e64609bbd52bd3a556471a867151818381f03916f66f50",
+          "59c052d46f86838898b0890843645fa60e4398897be3cd6537a9ac3dc7d82d8c",
+          "a34254e3a2a311a37dcad75a7171b6c8c76984738321afe38f31df66b36344b4"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "d840309bb2fde72a179a030f71cc97526606701ab15a338a045cf7a3a6a0df4a",
+        "search_bytes": 31,
+        "search_none": true,
+        "search_saved": false,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 0,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "101b98e159158fdb3afbfeca6828c452f64265ef1e7e9dda0d9555ef0bbf5faf",
+        "request_sha256": [
+          "cdea08f4713705e38d880dcb6cb5efcf9c34e8793f9b8bec73df206eb029efab",
+          "c9c76729c6682e5c550cb1155833162f5f9737c0e5803f0eebce517d3cef27ca",
+          "763d60408cc8d8e55ab16172e20c49405dec248022b9678c9b4f828abbd94ff8"
+        ],
+        "source_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "view_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "43ad4b9249788feb8acea447083526e46bddf00301ab6888d863f748fea46f34",
+        "search_bytes": 71,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": false,
+        "warning": false,
+        "returned_occurrences": 1,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "fa04d14196680294b7c5bcffa28a84b30821bef335c8a4bf8d6ec85ca47a2f86",
+          "stderr_bytes": 141,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "9ceec2eacec46c196f157e869c900284c74a09393604a5423ad92b3a732e8cac",
+          "stderr_bytes": 141,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 0,
+          "raw_occurrences": 1,
+          "recognized_headings": 1
+        }
+      }
+    },
+    "large": {
+      "stock": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "c4055bebe7a325583273794fc1731f36baaa3b4e83ac080539964ce25c46eaa0",
+        "client_receipt_sha256": "398cf19a8cc24664dea04d9e78133efd1cab3c9e44b47beb77088fad60b61c5e",
+        "request_sha256": [
+          "d0d9b00274dd6cf5f200fc5f0e17aa762c283dab6f15432053a87a3afe196de8",
+          "fe43377f6cc9548a1be614e8f628517769a68886b81dfc853509e2eb12b3f8ad",
+          "6af8544fd2b3485e737f656336b4530c40c3b0818201508872d4d01c4796d9d0"
+        ],
+        "source_sha256": "5a5b8b0971a7746a1894eda433631b5143829da037c923537aa113640b5d1030",
+        "view_sha256": "5a5b8b0971a7746a1894eda433631b5143829da037c923537aa113640b5d1030",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "deb461d62db8cf096a7a9ffe9e4be9ed5eccece8a0013f848b7dfb0804804b09",
+        "search_bytes": 7670,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": true,
+        "returned_occurrences": 19,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "control": {
+        "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+        "controller_sha256": "d7411eff3a7c8f9a34b869cf1d8c4e672493ee8b6d5e084215315396e42fb125",
+        "client_receipt_sha256": "d25e03b448a1baf5b17bf97e0855bf980e6760ed899f1f51b4e7954627ae6d50",
+        "request_sha256": [
+          "a94fd21ede3ff384ee556697a886832f2055c26b4efaee02fb6538d4fe247db4",
+          "fcf18302817c95099ae28ed7fec29984dfc7b23538f869c4eec7393e8d1e0e0c",
+          "ae2a584405b91d6d90e31a66bf662fb54994afca713dcdfdceac82cf4af9221b"
+        ],
+        "source_sha256": "5a5b8b0971a7746a1894eda433631b5143829da037c923537aa113640b5d1030",
+        "view_sha256": "5a5b8b0971a7746a1894eda433631b5143829da037c923537aa113640b5d1030",
+        "target": "logs/आज.txt",
+        "unsaved": false,
+        "source_at_start": false,
+        "tool_pair_confirmed": true,
+        "clean_close": true,
+        "unchanged_history": true,
+        "search_sha256": "b0205132e63992082a505953ec4589c225658672225d31eae7cdb9c83ffc8cee",
+        "search_bytes": 7670,
+        "search_none": false,
+        "search_saved": true,
+        "search_edited": false,
+        "search_archive": false,
+        "search_later_hit": true,
+        "warning": true,
+        "returned_occurrences": 19,
+        "read_sha256": "b859ee42b68b35068edae8ac196d227151efa50d739ca0f6d07e94ea99aa4d1e",
+        "read_bytes": 49,
+        "read_exact": true
+      },
+      "program": {
+        "stock": {
+          "exit": 0,
+          "stdout_sha256": "12c5044f47410541e76ab7b9e3fdcb869dda7999ecf9484b71de95976146decd",
+          "stderr_bytes": 0,
+          "source_headings": [
+            ".\\logs\\आज.txt"
+          ],
+          "groups": 49,
+          "raw_occurrences": 50,
+          "recognized_headings": 0
+        },
+        "control": {
+          "exit": 0,
+          "stdout_sha256": "853ebcefbe3378d3a0d9fe617bfe4c6195b7e405561dd9fcef9c4ed6f10e59a4",
+          "stderr_bytes": 0,
+          "source_headings": [
+            "./logs/आज.txt"
+          ],
+          "groups": 49,
+          "raw_occurrences": 50,
+          "recognized_headings": 1
+        }
+      }
+    }
+  }
+}

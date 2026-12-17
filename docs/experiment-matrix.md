@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**18 December · Archived conversations and Windows retrieval.**
+[22 recorded trials by model and setting](../reports/2026-12-18-lantern-read-repetition-cohort.json)
+add linked reads, verified route, final, changed file, complete pass
+and consecutive identical results to the comparison. The repetition
+audit covers the five screened runs. A separate
+[paired client table](../reports/2026-12-18-continue-search-and-read.md)
+measures retrieval with scripted requests. No additional inference.
+The native ledger remains at 3,007 records and 2,419 configurations.
+
 **18 December · Clock arithmetic in generated cache code.**
 We added 20 supplemental diagnostic records across 20 existing
 configurations, preserving all 2,987 prior seals. Five new metrics

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · What the hosting and long-context articles leave open.**
+
+| Claim to test | Local check | Decision |
+|---|---|---|
+| More context should help a repository agent | [22 model conversations](reports/2026-12-18-lantern-read-repetition.md). With the same missing index Qwen3.5-0.8B Q6 made 9 identical calls at 4K and 33 at 8K. | Inspect actual returned text, repeated arguments and progress before allocating more cache. |
+| The right editor and runtime can change what reaches the model | [22 Windows Continue checks](reports/2026-12-18-continue-search-and-read.md). A separator change recovered five visible cases. Neither search found the hidden rules. | Give the main file path and verify the working copy. Test remote discovery separately. |
+
 **18 December · Local hosting and line-based retrieval.**
 A [12-session follow-up](reports/2026-12-18-continue-line-ranges.md) found that
 two equally large closed files could fail by silent truncation or

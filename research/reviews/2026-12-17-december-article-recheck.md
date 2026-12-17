@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**18 December · What a larger context cannot repair.**
+The [compact model review](../../reports/2026-12-18-lantern-read-repetition.md)
+found 33 calls to one missing index with an 8K window versus nine
+with 4K. In [separate editor checks](../../reports/2026-12-18-continue-search-and-read.md)
+the two hidden rule files only reached the endpoint after explicit
+reads. Use the same known paths, revision and working-copy checks
+when comparing Qwen4, Inkling, Flash-Next, Bonsai and new backends.
+A faster repeat may replay the wrong source.
+
 **18 December · A practical check for long sources.**
 [12 Windows sessions](../../reports/2026-12-18-continue-line-ranges.md)
 show the tradeoff in requesting line ranges. The four valid

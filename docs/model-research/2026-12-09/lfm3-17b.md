@@ -1,5 +1,8 @@
 # LiquidAI LFM3-1.7B
 
+**18 December · [22 recorded Continue conversations](../../../reports/2026-12-18-lantern-read-repetition.md).**
+Across 11 sessions, QAD accounted for all five correct routes and all three changed files. The assisted 4K patch retained 5/5 after review. At 8K the completed session saved a 4/5 patch. No new model requests or grade changes.
+
 **17 December · live file discovery.** QAD accounts for all five
 verified instruction routes in the compact comparison. Its 4K Apply
 control left a 5/5 patch after a repeat edit was refused. At 8K it

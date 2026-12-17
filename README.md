@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+**If your coding assistant misses a rule, check the search result first.**
+[22 Windows editor checks](reports/2026-12-18-continue-search-and-read.md)
+found that stock Continue search returned a match in 3 of 10 positive
+projects. Asking for the exact two lines worked 22 times, including
+inside `.github` and `.claude`. Separately, a [review of 22 real model
+sessions](reports/2026-12-18-lantern-read-repetition.md) found a small Qwen
+asking for the same missing file 33 times with an 8K window.
+
 **Check a citation before trusting it.** In [12 Continue sessions](reports/2026-12-18-continue-line-ranges.md)
 a request for line 4 of a three-line file returned line 3 again.
 Multi-line reads recovered late rules that whole-file reads lost.

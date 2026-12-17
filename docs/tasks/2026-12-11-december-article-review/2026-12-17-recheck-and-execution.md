@@ -4,6 +4,22 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Repeated reads and missing instructions.**
+[22 real model conversations](../../../reports/2026-12-18-lantern-read-repetition.md)
+include all 19 previously compared sessions plus three Inkling
+Compact32 cases. Seven followed the source route. No full pass.
+In an independent [22-session client test](../../../reports/2026-12-18-continue-search-and-read.md)
+stock Windows search found 3/10 positive projects, the isolated
+separator change found 8/10 and explicit two-line reads were exact
+22/22. The five scripted client studies now cover 59 completed
+sessions. No new inference records or changes to the model ranking.
+
+| Progress | Next action |
+|---|---|
+| Measured | Visible and hidden instructions, duplicate names, Hindi paths, saved and unsaved changes, absent query, missing ignore files and 50 hits. |
+| Next client work | Test an explicit main file linked to allowed hidden paths. Include conflicting, absent and changed instructions. Verify a repeated-read warning on previously unseen sequences, resetting on changes. Compare Copilot and Remote SSH independently. |
+| Next native work | Windows recorded a memory machine check during CPU inference. Preserve the exact interrupted scope and history. Await independent recovery evidence, then qualify a changed condition before the next Qwen4 saved edit, effort/context controls, Flash-Next and Tandem. |
+
 **18 December · Experimental range tool checked.**
 [12 more client sessions](../../../reports/2026-12-18-continue-line-ranges.md)
 complete the first bounded read comparison. All four in-bounds
@@ -872,6 +888,11 @@ edit. Capture what the live client displays alongside the tool call.
 For Sarvam, isolate which turn benefits from the zero cap.
 
 ## Ranking for this workstation
+
+**Expanded compact comparison.** The [current 22-session table](../../../reports/2026-12-18-lantern-read-repetition.md#expanded-comparison)
+supersedes the 19-session view below for this task. The three
+Inkling Compact32 cases add two correct routes and no finished
+answer. LFM3 QAD retains the strongest assisted save.
 
 **Compact Continue comparison.** [Nineteen existing live editor
 runs](../../../reports/2026-12-17-lantern-live-comparison.md) show

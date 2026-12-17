@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Why a coding assistant misses files.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Compare four model families | Reviewed | [22 native conversations](../reports/2026-12-18-lantern-read-repetition.md), with 98 archived request-response pairs checked in the five flagged cases. Seven correct routes and no full success. |
+| Test file delivery in VS Code | Measured | [22 scripted client sessions and 24 program checks](../reports/2026-12-18-continue-search-and-read.md). Read approved hidden files explicitly. Check path and revision before treating an empty result as absence. |
+| Continue tuning | Open | Verify linked paths and repeat detection offline. Keep the interrupted profile closed until independent hardware review. [Plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position). |
+
 **18 December · Bounded reads and citation verification.**
 
 | Request | Status | Evidence and next decision |
