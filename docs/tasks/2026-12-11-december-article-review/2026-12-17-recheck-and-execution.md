@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Open unsaved instructions tested.**
+[Six real Continue sessions](../../../reports/2026-12-18-continue-unsaved-sources.md)
+with a fixed local endpoint covered the original source, a dirty
+edit, undo, save, a long edit and an unsaved empty document. Both
+nonempty unsaved sources reached the explicit read intact. A cleared
+document became one space even though the disk copy was intact.
+No first request contained the source markers. All six sessions
+closed cleanly and the 86-event history stayed unchanged.
+
+| Status | Work |
+|---|---|
+| Done | 25 client-only sessions across three separate controls. Six new tool reads, no new model scores. Prior 19 live model sessions remain separate. |
+| Next independent work | Check if the actual client exposes a bounded read or search operation capable of obtaining positions on both sides of the measured cutoff. Compare a closed source with an open draft and inspect exact ranges. Keep remote clients separate. |
+| Native queue | Still held after the fatal CPU memory event. Preserve the changed-condition review and the existing order. No controller or queued launch was restarted. |
+
 **18 December · Cache code checked across all 20 previous 34/34 replies.**
 [Ten-model analysis](../../../reports/2026-12-18-ttl-translated-clock.md) ·
 [3,007 records across 2,419 settings](../../../reports/2026-12-18-experiment-tables-ttl-translated-clock-v1/index.md).

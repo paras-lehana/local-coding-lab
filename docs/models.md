@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+**18 December · Unsaved source versions in the client.**
+In [six more editor controls](../reports/2026-12-18-continue-unsaved-sources.md)
+both nonempty unsaved changes reached the tool intact. No marker
+was present in the first request. These controls bring the total to
+25 client-only sessions across three experiments. They add zero
+native requests. The editor rankings still rely on separate live runs.
+
 **18 December · Behavior after a perfect initial grade.**
 [20 cache answers from ten models](../reports/2026-12-18-ttl-translated-clock.md) contained
 15 implementations. Fourteen passed every translated clock trace.

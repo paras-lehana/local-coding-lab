@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · Check which version the editor sends.**
+[Six additional Continue sessions](../../reports/2026-12-18-continue-unsaved-sources.md)
+showed that an unsaved edit can reach the model before it reaches disk.
+The original, undone and saved versions matched their respective
+checks. Erasing a draft produced one space. Never infer a read from
+an open tab or a context length alone.
+
 **18 December · A limit on coding claims.**
 We examined [20 correct cache answers](../../reports/2026-12-18-ttl-translated-clock.md)
 from ten checkpoints. Qwen4 passed the base task and failed two

@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Two qualifications for the December articles.**
+The [Qwen4, Inkling and Bonsai comparison](reports/2026-12-18-ttl-translated-clock.md)
+found two large-clock failures in a Qwen4 answer that previously passed every
+cache check. It also had the strictest input validation. For local hosting,
+[six more Continue sessions](reports/2026-12-18-continue-unsaved-sources.md)
+showed that the explicit read could include unsaved text. None of the
+opening requests contained the markers. Keep editor source delivery
+separate from weight precision, inference speed and context capacity.
+
 **18 December · A separate limit before model inference.**
 The large-context advice in the December articles assumes the
 client sends the entire source. [15 Continue tests](reports/2026-12-18-continue-read-boundaries.md)

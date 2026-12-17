@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Unsaved instruction delivery.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Verify actual editor behavior | Done for Continue 2.0.0 on Windows | [Six source states](../reports/2026-12-18-continue-unsaved-sources.md), including edits, undo, save and an unsaved blank. |
+| Audit delivered bytes | Verified | Two nonempty drafts arrived intact. No marker was in the initial request. A cleared draft produced one space. All six windows closed cleanly. |
+| Continue independent controls | Next | Check range and search behavior for oversized sources. Keep hardware review separate. |
+
 **18 December · Archived cache answers under different clocks.**
 
 | Request | Status | Evidence and next decision |

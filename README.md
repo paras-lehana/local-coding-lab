@@ -1,5 +1,11 @@
 # Local Coding Lab
 
+**Which file will the assistant see?** In [six Continue trials](reports/2026-12-18-continue-unsaved-sources.md)
+the opening request contained none of our markers. The read tool
+delivered unsaved edits in both nonempty cases, including a
+100,042-byte document. Check the version on screen before relying
+on a file citation.
+
 **What did 34/34 miss?** We replayed [20 successful cache answers](reports/2026-12-18-ttl-translated-clock.md)
 from ten models at four clock scales. Qwen4 lost live entries at two
 integer boundaries. It also had the most defensive input validation.

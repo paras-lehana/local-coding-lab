@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Six unsaved-source checks | [Record](prompts-2026-12-18.md#open-and-unsaved-instructions) |
+
 | 2026-12-18 IST | Clock arithmetic in 20 replies | [Record](prompts-2026-12-18.md#clock-arithmetic-in-cache-answers) |
 
 | 2026-12-18 IST | 15 Continue file delivery checks | [Record](prompts-2026-12-18.md#file-delivery-and-closed-document-limits) |

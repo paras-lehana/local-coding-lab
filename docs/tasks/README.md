@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-18 | Open and unsaved instructions in Continue | Six editor sessions, both unsaved nonempty values arrived in full. An erased draft became one space. | [Sources and verification](../../reports/2026-12-18-continue-unsaved-sources.md) |
 | 2026-12-18 | Clock precision in generated cache code | 20 earlier replies, 15 distinct implementations, two repeatable Qwen4 failures. | [All settings and checks](../../reports/2026-12-18-ttl-translated-clock.md) |
 | 2026-12-18 | File delivery, history and the Inkling restart | 48 native cases, four display replays and 15 file controls. No score for the interrupted CPU trial. | [Progress and open work](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position) |
 | 2026-12-17 | December articles, local model rankings and new controls | Eleven reviews, 58 observed checkpoints. Qwen4 leads instruction-heavy editor work. Compact Qwen passed four fresh-file cases with a required read and a separate structured answer. Extended checklists remain open. | [Current results and plan](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md) · [All articles](../../research/reviews/2026-12-17-december-article-recheck.md) |
