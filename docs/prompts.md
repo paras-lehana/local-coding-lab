@@ -14037,6 +14037,11 @@ The replay adds no native model attempts or full checklist completions.
 The tokenizer follow-up finished all 38 invocations, including two
 empty-file controls. Both vocabularies reproduced all 18 nonempty
 inputs byte for byte.
+The subsequent seven-minute check ended after 60 samples. It reached
+3.71 GiB available RAM and sent no model requests. Stored the
+[operator handoff](../reports/2026-12-17-after-path-audit-serial-handoff.json)
+and updated the shared experiment source. The Claude and Codex routers
+already covered it and remain unchanged.
 
 ### F. Follow-up
 

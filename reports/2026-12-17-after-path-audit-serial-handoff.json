@@ -1,0 +1,59 @@
+{
+  "schema": "local-coding-lab/path-routing-handoff-v1",
+  "status": "closed-before-dispatch",
+  "native_requests": 0,
+  "sample_count": 60,
+  "registered_window_seconds": 420,
+  "observed_first_to_last_seconds": 417.445,
+  "measured_ranges": {
+    "ram_free_gib": [
+      3.0711746215820312,
+      3.7054672241210938
+    ],
+    "commit_available_gib": [
+      12.104804992675781,
+      13.25885009765625
+    ],
+    "vram_free_mib": [
+      6064.0,
+      6416.0
+    ],
+    "gpu_c": [
+      38.34,
+      39.38
+    ]
+  },
+  "controller_sha256": "b501f79d299ff533af41e95a248cfcda677bf284918dbc1bd7849093f1729c08",
+  "prior_native_job_sha256": "d473478b53fd3f2831afa6853cf2c512b1aad61d8c20505dd8e9b3c22fd246fe",
+  "private_receipts": {
+    "admission.jsonl": "ac6293fcc109588433d63806dc3e4342bb8d6325220413eda34c24ee34fb0d21",
+    "terminal.json": "b6d051235362b7da32a0690c1b7f1a5f8f9aa79759ea8ce04be1025a9b929dd7",
+    "registration.json": "21a4f78510b0760cdc9ebbd287270a957b892c53e4937ab0018359821b11272b"
+  },
+  "ordered_next_actions": [
+    {
+      "task": "Qwen4 changed rule in dedicated Continue",
+      "ram_gib": 7,
+      "commit_gib": 12
+    },
+    {
+      "task": "Sarvam 30B Q4 CPU coding and protected paths with 1.25 GiB working set",
+      "ram_gib": 6.25,
+      "commit_gib": 8
+    },
+    {
+      "task": "Qwen3.5 0.8B Q4 and Q6 same Hindi messages as Q8",
+      "ram_gib": 4.25,
+      "commit_gib": 4.75
+    },
+    {
+      "task": "Tandem serial incremental build review while below Qwen entry",
+      "ram_gib": 4.12,
+      "commit_gib": 13.1
+    }
+  ],
+  "tandem_prior_report_sha256": "37ce6322f39ba70b3545001eaf95bbd7f794802c946a6c9b39ed5e545daa297b",
+  "tandem_graph_and_two_job_receipts_reverified": true,
+  "resident_models_in_ollama_after_close": 0,
+  "selection_limit": "Sample ranges do not guarantee joint qualification. All original ownership, resource, temperature and event gates still apply. No owner application was closed and no run was scored."
+}

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**17 December 18:16 IST. Close the post-audit admission window.**
+All 60 samples fell below 4.25 GiB available physical RAM. The next
+worker can use the [verified handoff](../reports/2026-12-17-after-path-audit-serial-handoff.json).
+No model request or compiler Job started during this window. The shared
+experiments index now includes the readable-decoy test.
+
 **17 December 17:57 IST. Test exact Hindi paths against real decoy files.**
 The archive replay checked 64 requests across 25 checkpoints, plus
 five legacy Param-1 controls. Of the 38 usable replies, 24 selected the

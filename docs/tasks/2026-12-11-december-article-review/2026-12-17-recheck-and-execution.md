@@ -410,6 +410,17 @@ cases with separate read and output grades.
 [Native tokenizer results](../../../reports/2026-12-17-sarvam30-native-tokenizer-and-literal-routing.md) ·
 [File results](../../../reports/2026-12-17-protected-path-routing-replay.json)
 
+**18:16 IST. Resume at a fresh admission.** The seven-minute selector
+closed after 60 samples with zero requests. Available RAM ranged from
+3.07 to 3.71 GiB and available commit from 12.10 to 13.26 GiB. The
+smallest Qwen control needs 4.25 GiB available RAM. The incremental
+Tandem retry needs a stable window above the previous 4.07 GiB RAM
+and 12.74 GiB commit entry, after separate physical and commit stops.
+Both prior compiler Jobs, the retained graph and its output log were
+reverified. No owned server or loaded Ollama model remained. Preserve
+the 26 model records and the completed tokenizer tests. Use a new scope
+for any new dispatch. [Admission evidence and ordered queue](../../../reports/2026-12-17-after-path-audit-serial-handoff.json)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
