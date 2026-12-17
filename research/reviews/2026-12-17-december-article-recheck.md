@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**Two checks changed the test order.** With a small working set, the
+[live Qwen4 editor](../../reports/2026-12-17-qwen4-continue-residency.md)
+reused 1,649 of 1,746 input tokens on its third call yet missed the
+30-minute save deadline. Check working-set pressure and generation
+before increasing context. The [Tandem author's comparison](../../reports/2026-12-17-upstream-tandem-cache-switches.md#why-available-memory-belongs-in-the-comparison)
+also shows how a faster decoder can take longer to start a long answer.
+Measure both phases and confirm the saved result.
+
 This supplements the [eleven-entry article index](../../articles.md#december-article-by-article-review). The sources are ten owner-supplied articles and the Strata article pasted in full. Reported results apply to the author's workload and hardware. Local results link to their exact configurations and grading evidence.
 
 | Article | What it says | What we can use and what remains open |

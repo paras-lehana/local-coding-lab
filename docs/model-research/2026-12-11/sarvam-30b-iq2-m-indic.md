@@ -1,5 +1,21 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**17 December · official Q4 recovered with a numeric budget.** Adding
+`reasoning_budget_tokens=0` to the required read and tool-free final
+gave 4/4 correct file results, including a changed marker and missing
+file. The sampler confirmed all eight calls. Every result took longer
+than 90 s (104 to 221 s). This changes the file diagnosis. The earlier
+coding deadline and spontaneous filename translations remain open.
+[Both settings](../../../reports/2026-12-17-sarvam30-official-q4-required-read.md)
+
+**17 December · real tool routing with official Q4.** Both original
+file requests and two cold repeats reached the 128-token limit before a
+valid read. Each rendered input contained the native thinking-off marker
+and each reply still had a nonempty reasoning field. Four requests
+produced no successful source access. Neither changed-file use nor
+missing-file honesty could be graded in that condition.
+[Timings and limitations](../../../reports/2026-12-17-sarvam30-official-q4-required-read.md)
+
 **17 December · official Q4 with 1.25 GiB resident.** This replay of
 the 166-token coding input reached the 1,200-second deadline. The
 server logged 772 generated tokens at cancellation. The 2 GiB launch

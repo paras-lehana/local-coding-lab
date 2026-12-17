@@ -10,6 +10,39 @@ and any incomplete attempts. Different entries run different test suites.
 [Every configuration and attempt](experiment-matrix.md) ·
 [Machine-readable checklist and evidence pins](../catalog/candidate-roster-50.json)
 
+## Where evidence is missing
+
+Each row covers the same 58 trained checkpoints. A linked report may
+describe a failed request or admission refusal. “Untried” is the exact
+roster status `not-tried` without a linked report for that category.
+“Other notes” can include partial tests, unsupported workflows or a
+result documented only in a model-specific entry. No category is
+missing from the current roster. None of these counts is a pass rate.
+
+| Checklist item | Linked report | Untried | Other notes |
+|---|---:|---:|---:|
+| Coding | 46 | 0 | 12 |
+| Files and citations | 36 | 2 | 20 |
+| Live VS Code | 13 | 40 | 5 |
+| Long context | 25 | 0 | 33 |
+| Weight precision and settings | 19 | 0 | 39 |
+| Model-specific strengths | 13 | 0 | 45 |
+| Repeated seeds and held-out tasks | 8 | 5 | 45 |
+| Report and retirement review | 26 | 0 | 32 |
+
+For the next editor tests, start with a saved change and a rule that
+changes between turns. Review the four earlier frontend or capacity
+cases M31, M46, M47 and M51 separately. M23 is a base model without
+the required agent workflow. The observed responses for all 58 models
+are evidence of inference only. All 58 expanded checklists are open.
+
+Run `python scripts/model_identity_coverage.py --include-checklists --verify-report-hashes`
+and inspect `campaign_checklists.evidence_by_axis` for the model IDs
+in each group. It also exposes absent fields when a new category has
+not yet been recorded. The CLI verifies hashes before printing results.
+
+## Model records
+
 | Roster | Model record | Native reply evidence | Coding | File grounding | Live editor |
 |---|---|---|---|---|---|
 | M01 | [Qwen3-Next-80B-A3B-Instruct IQ3_M (original historical installation)](../docs/tasks/2026-11-09-qwen3-next80-instruct/2026-11-09-qwen3-next80-instruct-v0.11.0.md) | [Native report](../reports/2026-10-17-historical-inventory.json) | [Coding evidence](../reports/2026-12-17-archived-coding-checklist-reconciliation.md) | Open | Open |
@@ -33,12 +66,12 @@ and any incomplete attempts. Different entries run different test suites.
 | M19 | [Nemotron-Labs Dory1.0 4B](../docs/tasks/2026-12-07-dory-4b/dory-4b-q5.md) | [Native report](../reports/2026-12-07-dory-4b-q5-cpu-2k-loop1-per-loop-f16.json) | [Coding evidence](../reports/2026-12-14-ttl-clock-boundaries.json) | [File evidence](../reports/2026-12-07-dory-4b-q5-cpu-4k-loop2-linked-files.json) | [Editor evidence](../reports/2026-12-16-continue-matched-read-only.json) |
 | M20 | [K2 Horizon MoVA36B-A4B](../docs/tasks/2026-10-24-k2-mova/2026-10-24-k2-mova-v0.9.0.md) | [Native report](../reports/2026-12-11-k2-iq2-matched-sampling-closed.json) | [Coding evidence](../reports/2026-12-14-ttl-clock-boundaries.json) | [File evidence](../reports/2026-12-13-k2-archived-tool-echo-and-final-render.json) | Open |
 | M21 | [Nemotron3.5 Bolt74B-A9B 24GB](../docs/model-research/2026-12-11/nemotron-bolt-74b.md) | [Native report](../reports/2026-12-12-bolt74-official-text-first-native-literals.json) | [Coding evidence](../reports/2026-12-14-ttl-clock-boundaries.json) | [File evidence](../reports/2026-12-12-bolt74-ttl-graded-after-file-ram-stop.json) | Open |
-| M22 | [Sarvam30B](../docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) | [Official Q4 and Indic IQ2](../reports/2026-12-17-sarvam30-official-q4-literals.md) | [IQ2 coding evidence](../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json) | Open | Open |
+| M22 | [Sarvam30B](../docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) | [Official Q4 and Indic IQ2](../reports/2026-12-17-sarvam30-official-q4-literals.md) | [Official Q4 deadline](../reports/2026-12-17-sarvam30-official-q4-code-ws125.md) and [IQ2 coding evidence](../reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json) | [Required reads and output limits](../reports/2026-12-17-sarvam30-official-q4-required-read.md) | Open |
 | M23 | [Sarvam-1 base IQ4_XS](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Native report](../reports/2026-12-07-sarvam1-iq4xs-gpu29-base-completions.json) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) | [Model notes](../docs/tasks/2026-12-07-sarvam1/sarvam1-iq4xs.md) |
 | M24 | [SarvamM24B](../docs/model-research/2026-12-10/sarvam-m.md) | [Native report](../reports/2026-12-10-sarvam-m-iq2-cpu4k-first.json) | [Coding evidence](../reports/2026-12-17-sarvam-m-iq2-four-attachment-native.json) | [Model notes](../docs/model-research/2026-12-10/sarvam-m.md) | Open |
 | M25 | [Param2-17B-A2.4B-Thinking](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | [Native report](../reports/2026-12-10-param2-q2-cpu4k-literal-first.json) | [Model notes](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | [Model notes](../docs/model-research/2026-12-10/param2-17b-low-bit.md) | Open |
 | M26 | [Inkling2Mini26.4B-A3.4B](../docs/model-research/2026-12-02/inkling.md) | [Native report](../reports/2026-12-10-inkling-cpu2k-low-post-watchdog-native.json) | [Coding evidence](../reports/2026-12-17-inkling32-compact-4k-frozen-sql-cap512-native.json) | [File evidence](../reports/2026-12-10-inkling-iq2-cpu4k-real-linked-files.json) | Open |
-| M27 | [Qwen3.5-0.8B](../docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md) | [Native report](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json) | [Coding evidence](../reports/2026-12-14-worker-pool-windows-checklist-evidence.json) | [File evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json) | [Editor evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json) |
+| M27 | [Qwen3.5-0.8B](../docs/tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md) | [Native report](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-context1k.json) | [Coding evidence](../reports/2026-12-14-worker-pool-windows-checklist-evidence.json) | [Controlled rereads](../reports/2026-12-17-qwen35-0p8b-tool-freshness.md) and [earlier file evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-file.json) | [Editor evidence](../reports/2026-12-04-qwen35-0p8b-q8-cpu0-ui-refusal.json) |
 | M28 | [Qwen3.5-2B](../docs/tasks/2026-12-04-qwen35-2b/2026-12-04-qwen35-2b-v0.13.8.md) | [Native report](../reports/2026-12-04-qwen35-2b-q6-gpu25-cpukv16k-qualification.json) | [Coding evidence](../reports/2026-12-14-dependency-scale-archive.json) | [File evidence](../reports/2026-12-04-qwen35-2b-q6-file.json) | [Editor evidence](../reports/2026-12-04-qwen35-2b-q6-gpu25-normal-live-ide.json) |
 | M29 | [Qwen3.5-4B](../docs/tasks/2026-12-03-qwen4/2026-12-03-qwen35-4b-v0.13.2.md) | [Native report](../reports/2026-12-03-qwen35-4b-q6-cpu4k-greetings.json) | [Coding evidence](../reports/2026-12-14-ttl-clock-boundaries.json) | Open | Open |
 | M30 | [Qwen3-4B-Thinking-2507](../docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md) | [Native report](../reports/2026-12-04-qwen3-thinking2507-q6-gpu16k-cap512-ttlmerge.json) | [Model notes](../docs/tasks/2026-12-04-qwen3-thinking2507/2026-12-04-qwen3-thinking2507-v0.13.6.md) | Open | Open |
@@ -63,11 +96,11 @@ and any incomplete attempts. Different entries run different test suites.
 | M49 | [Gemma3-12B-it](../docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md) | [Native report](../reports/2026-12-07-gemma3-12b-qat-cpu-2k-short.json) | [Model notes](../docs/tasks/2026-12-07-gemma3-12b/gemma3-12b-qat.md) | [File audit](../reports/2026-12-17-historical-six-file-wire-review.md) | [Editor evidence](../reports/2026-12-16-continue-matched-read-only.json) |
 | M50 | [Gemma3-4B-it community QAT Q4_0; first CPU qualification only, expanded checklist incomplete](../docs/tasks/2026-12-05-gemma3-4b/2026-12-05-gemma3-4b-qat-v0.13.12.md) | [Native report](../reports/2026-12-05-gemma3-4b-qat-cpu4k-hi-and-context.json) | [Coding evidence](../reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json) | Open | Open |
 | M51 | [Qwen3-1.7B Q6_K GPU29/16K thinking-off; expanded checklist incomplete](../docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md) | [Native report](../reports/2026-12-03-qwen3-17b-q6-gpu16k-qualification.json) | [Coding evidence](../reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json) | [File audit](../reports/2026-12-17-historical-six-file-wire-review.md) | [Model notes](../docs/tasks/2026-12-03-qwen3-dense/qwen3-17b-q6.md) |
-| M52 | [Qwen3-0.6B Q8 CPU-only capacity control; appended after original51 targets](../docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md) | [Native report](../reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json) | [Coding evidence](../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.json) | [File evidence](../reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json) | [Model notes](../docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md) |
-| M53 | [Qwen4-35B-A3B ggml-org Q4_K_M](../docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) | [Native report](../reports/2026-12-06-qwen4-35b-q4-first-qualification.json) | [Coding evidence](../reports/2026-12-15-js-merge-reapplication.json) | [File evidence](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json) | [Editor evidence](../reports/2026-12-16-qwen4-editor-reread-continuity.json) |
+| M52 | [Qwen3-0.6B Q8 CPU-only capacity control; appended after original51 targets](../docs/tasks/2026-12-03-qwen3-dense/qwen3-06b-q8.md) | [Native report](../reports/2026-12-04-qwen3-06b-q8-cpu-subset-hi.json) | [Coding evidence](../reports/2026-12-15-qwen3-event-q4-q8-matched-b13016.json) | [File evidence](../reports/2026-12-13-qwen3-q8-tool-history-dedup-native.json) | [Live recovery](../reports/2026-12-17-qwen3-lantern-recovered-live-continue.json) |
+| M53 | [Qwen4-35B-A3B ggml-org Q4_K_M](../docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) | [Native report](../reports/2026-12-06-qwen4-35b-q4-first-qualification.json) | [Coding evidence](../reports/2026-12-15-js-merge-reapplication.json) | [File evidence](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json) | [Reread](../reports/2026-12-16-qwen4-editor-reread-continuity.json) and [residency comparison](../reports/2026-12-17-qwen4-continue-residency.md) |
 | M54 | [PrismML Ternary Bonsai 2.5 27B](../docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md) | [Three packings](../reports/2026-12-17-bonsai-prism-three-packing.md) | [PQ2_0 matched 6/6](../reports/2026-12-17-bonsai-pq2-batch64-four-source.md) | [File evidence](../reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json) | [Editor evidence](../reports/2026-12-17-bonsai-lantern-workbench-capacity.json) |
 | M55 | [BharatGen Param-1 2.9B Instruct Q4_K_M](../docs/tasks/2026-12-07-param1-instruct/param1-q4.md) | [Native report](../reports/2026-12-07-param1-2p9b-q4-cpu-2k-first-responses.json) | [Model notes](../docs/tasks/2026-12-07-param1-instruct/param1-q4.md) | [Model notes](../docs/tasks/2026-12-07-param1-instruct/param1-q4.md) | [Editor evidence](../reports/2026-12-16-continue-matched-read-only.json) |
-| M56 | [LFM3-1.7B Q4_K_M](../docs/model-research/2026-12-09/lfm3-17b.md) | [Native report](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) | [Coding evidence](../reports/2026-12-16-lfm3-qad-attachment-coding-checklist.json) | [File evidence](../reports/2026-12-15-six-file-completion-after-source-delivery.json) | [Model notes](../docs/model-research/2026-12-09/lfm3-17b.md) |
+| M56 | [LFM3-1.7B Q4_K_M](../docs/model-research/2026-12-09/lfm3-17b.md) | [Native report](../reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json) | [Coding evidence](../reports/2026-12-16-lfm3-qad-attachment-coding-checklist.json) | [File evidence](../reports/2026-12-15-six-file-completion-after-source-delivery.json) | [4K Apply](../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md) and [8K history](../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md) |
 | M57 | [Nemotron 3.5 Bolt E4B](../docs/model-research/2026-12-09/nemotron-bolt-e4b.md) | [Native report](../reports/2026-12-10-nemotron-bolt-e4b-q4-first-cpu-qualification.json) | [Coding evidence](../reports/2026-12-12-bolt-e4b-original-invoice-sql-grades-and-gpt-file-deferral.json) | [File evidence](../reports/2026-12-13-six-file-archived-fact-and-citation-errors.json) | Open |
 | M58 | [BharatGen Param-1-7B base Q2_K](../docs/model-research/2026-12-10/param1-7b-base-q2.md) | [Native report](../reports/2026-12-10-param1-7b-base-q2-cpu-first-qualification.json) | [Model notes](../docs/model-research/2026-12-10/param1-7b-base-q2.md) | Open | Open |
 

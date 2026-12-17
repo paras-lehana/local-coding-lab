@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**17 December · where a long wait starts.** A real [Continue replay](reports/2026-12-17-qwen4-continue-residency.md)
+needed 433 seconds to process 1,399 input tokens at the smallest tested
+resident ceiling, then 186 seconds to ask for the first file. A later
+turn reused 94% of its input but still did not finish. The
+[Tandem comparison](reports/2026-12-17-upstream-tandem-cache-switches.md#why-available-memory-belongs-in-the-comparison)
+explains why we record available RAM, first response and correct completion
+as separate measurements.
+
 **17 December · file freshness and repeat requests.**
 The [eleven December article summaries](research/reviews/2026-12-17-december-article-recheck.md)
 cover Qwen4, Inkling, Flash recurrence, Strata, Tandem and compact models.

@@ -1,5 +1,28 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**17 December · Continue read both files but missed the save.**
+At a 1.25 GiB working-set ceiling the same first request took 619.20 s,
+against 594.00 s at 2 GiB and 362.28 s at 3 GiB. Continue supplied both
+exact files. The second turn reused 1,508 of 1,601 tokens. The third
+reused 1,649 of 1,746 but remained incomplete at 1,200 and 1,800 s.
+All ten files were unchanged. The earlier 3 GiB edit still leads with
+6/6 behavior groups. Retry that profile when the open desktop has room
+and check for an actual reread after a rule change. Increasing context
+alone would not address this particular delay.
+[Timings, memory and tool evidence](../../../reports/2026-12-17-qwen4-continue-residency.md)
+
+**17 December · account for Continue before choosing a profile.**
+The previous dedicated window consumed 1.27 GiB of available RAM and
+1.87 GiB of available commit between the final sample and server
+admission. Allow 1.35 and 2 GiB respectively for scheduling. On two
+qualifying samples, the smallest profile needs 8.35 GiB RAM and
+14 GiB commit before opening. Recheck the original 7 and 12 GiB
+minimums once open. All four original bindings passed the registration
+checks. The 8K Continue test exercises a changed rule. The separate
+two-save implementation still uses 16K.
+[Profile thresholds](../../../reports/2026-12-17-qwen4-editor-reserve-and-sarvam-order.json) ·
+[Two-save context budget](../../../reports/2026-12-17-qwen4-reread-and-two-save-budget.json)
+
 **17 December · second live capacity check.** The isolated Continue
 window selected Qwen4 with one visible composer. Available RAM went
 from 7.86 to 6.59 GiB and available commit from 12.39 to 10.52 GiB.

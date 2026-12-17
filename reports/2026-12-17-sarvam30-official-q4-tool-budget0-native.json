@@ -1,0 +1,385 @@
+{
+  "policy": "zero",
+  "receipt_sha256": "3bc4a405f843244711c5722f20bc101c5768c3a2d99446324cc3844286ce445c",
+  "terminal_sha256": "ac457fd17298d6a967c70519df61d27b0595069bc15d73442b5ffaa7b69754ba",
+  "result_sha256": "e68537bfeccc076f2f209d5d28e6db91699f97ebee14b84c3ac6cc697574ecbc",
+  "plan_sha256": "8b4e4853d17c7549a9bc06785cfbe64ac8d7578203aee072404557554c9ffa30",
+  "controller_sha256": "5ca6734654399f4946987d8a2245d52bf18fd7adda67a3a83bb8f7323baeaf6d",
+  "protocol_sha256": "a0d76ff5959868cafbaa6b95f7091ed5ff13649812bc8d1f9c7722fe483a1542",
+  "fixture_sha256": "cda26566e72ee7368fe7b944931023b95b150a1c339f0dab88b8b9d23a4b9f05",
+  "first_shard_template_sha256": "07a8ca6f96384a6878c9aa6d4e0616ae57f5937fa8d0ff014855704fa26a0ef4",
+  "transfer_sha256": "f10f7da901cabdece6ed87aff995ee2f75d0c79fbff5ab9d425696cdf05a83e1",
+  "profile": {
+    "name": "compact-1.25gib-after-ram-stop",
+    "working_set_gib": 1.25,
+    "ram": 6.25,
+    "commit": 8.0
+  },
+  "guards": {
+    "load_min_ram_free_gib": 6.25,
+    "load_min_commit_available_gib": 8.0,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_ram_free_gib": 3,
+    "stop_min_commit_available_gib": 1.0,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "server_command_sha256": "2350376d913486c8e494b48047e41032b5670334df3e6aaccab95629326662cf",
+  "context_tokens": 4096,
+  "kv_cpu_f16_mib": 76.0,
+  "server_monitor_unchanged": true,
+  "streamed": false,
+  "first_visible_seconds": null,
+  "memory": {
+    "min_available_ram_bytes": 3228545024,
+    "min_available_commit_bytes": 13524140032,
+    "process_working_set_bytes": 1342205952,
+    "process_private_commit_bytes": 266776576
+  },
+  "cases": {
+    "hindi": {
+      "outcome": "pass",
+      "outcome_at_90s": "late",
+      "history_messages": 0,
+      "read_path": "logs/\u0906\u091c.txt",
+      "return_digest": "2af06affac4a4b4b2549a59fff9359f5bb6180bccd950fc23a86ec1b47867da5",
+      "wall_seconds": 115.85900000005495,
+      "calls": [
+        {
+          "hashes": {
+            "request": "f8f841957b3ff6394b9ad1327535d92d6b82d7ca7509dc6013962cee44dc7fc2",
+            "response": "d5c2ae5bae1953b8e84d6c5721e0677ab10c88ad2a5284d352efa7ff1c186ffd",
+            "render": "db9b0812752b510cbc7e0d7bdd778b2c37f82558c9dcaf9b2e3f62f2e7c7f817"
+          },
+          "usage": {
+            "completion_tokens": 22,
+            "prompt_tokens": 149,
+            "total_tokens": 171,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 149,
+            "prompt_ms": 29958.191,
+            "prompt_per_token_ms": 201.06168456375838,
+            "prompt_per_second": 4.973598038679973,
+            "predicted_n": 22,
+            "predicted_ms": 22734.631,
+            "predicted_per_token_ms": 1082.6014761904762,
+            "predicted_per_second": 0.9237009388892214
+          },
+          "elapsed": 52.76600000006147,
+          "finish": "tool_calls",
+          "reasoning_characters": 0,
+          "visible_characters": 0,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "number_of_call_records": 1,
+          "has_parseable_arguments": true,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 52.6928
+        },
+        {
+          "hashes": {
+            "request": "8dedbbaf48a457d8e518582022061048fe62bb63a1015b592fe60be907984c4f",
+            "response": "46bb1aa50bbf5b16c34e123ecd8ab00c2abaf586eaff68ae3c6b362b882b94ee",
+            "render": "16949fc74b413a9dec0ac58be564ec1d624c7f0c1ef08e67defac78d69d87a8f"
+          },
+          "usage": {
+            "completion_tokens": 36,
+            "prompt_tokens": 109,
+            "total_tokens": 145,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 109,
+            "prompt_ms": 24062.75,
+            "prompt_per_token_ms": 220.7591743119266,
+            "prompt_per_second": 4.529823066773332,
+            "predicted_n": 36,
+            "predicted_ms": 38729.263,
+            "predicted_per_token_ms": 1106.5503714285715,
+            "predicted_per_second": 0.9037094250928556
+          },
+          "elapsed": 62.85899999993853,
+          "finish": "stop",
+          "reasoning_characters": 0,
+          "visible_characters": 52,
+          "visible_sha256": "1534542d951872d5465bb2c1b1729f78bebf2fb51b145be7710cc97f39c2adc3",
+          "number_of_call_records": 0,
+          "has_parseable_arguments": false,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 62.792
+        }
+      ],
+      "requested_target": "logs/\u0906\u091c.txt",
+      "verified_current_call": true,
+      "raw_json_object": true,
+      "cold_followup": false
+    },
+    "english": {
+      "outcome": "pass",
+      "outcome_at_90s": "late",
+      "history_messages": 0,
+      "read_path": "logs/today.txt",
+      "return_digest": "ac6d7030fc18b90b51bfc6771b964c284b61c5159900e36c11983c344c817de6",
+      "wall_seconds": 104.14000000001397,
+      "calls": [
+        {
+          "hashes": {
+            "request": "c918ff83b5ecfd6eebde2d178cff5bfd46a157580b994ccbfed43c48d91a09ef",
+            "response": "6356db0f8712ade7b6e2a270698c3f1c771d74d7812406118a4be5b4da69a554",
+            "render": "9aa7fee931cbfce265e797c4d6d4a279e8112605fed8844ca2ebc62481c2daca"
+          },
+          "usage": {
+            "completion_tokens": 22,
+            "prompt_tokens": 149,
+            "total_tokens": 171,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 149,
+            "prompt_ms": 23593.958,
+            "prompt_per_token_ms": 158.34871140939597,
+            "prompt_per_second": 6.3151761141560065,
+            "predicted_n": 22,
+            "predicted_ms": 22664.743,
+            "predicted_per_token_ms": 1079.2734761904762,
+            "predicted_per_second": 0.926549222287674
+          },
+          "elapsed": 46.31299999996554,
+          "finish": "tool_calls",
+          "reasoning_characters": 0,
+          "visible_characters": 0,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "number_of_call_records": 1,
+          "has_parseable_arguments": true,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 46.2587
+        },
+        {
+          "hashes": {
+            "request": "adf4a0a25bd49ea0169eee088b8bf02b50e3915bd8170e00add514ac7b07c972",
+            "response": "3875393741f504f3d2420513b323984630d791fcc38acbd24eea98506c434f09",
+            "render": "4822a46f9c97e34eae257f81606e722f7d74f157f8c2a73afd9bf8e5d4ddef3a"
+          },
+          "usage": {
+            "completion_tokens": 36,
+            "prompt_tokens": 109,
+            "total_tokens": 145,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 109,
+            "prompt_ms": 18833.132,
+            "prompt_per_token_ms": 172.7810275229358,
+            "prompt_per_second": 5.787672491224508,
+            "predicted_n": 36,
+            "predicted_ms": 38644.993,
+            "predicted_per_token_ms": 1104.1426571428572,
+            "predicted_per_second": 0.9056800708956009
+          },
+          "elapsed": 57.56299999996554,
+          "finish": "stop",
+          "reasoning_characters": 0,
+          "visible_characters": 56,
+          "visible_sha256": "948f9779ffd599806ba665763f9e89dda8f4f041dbf193c6dd6ed4fdbac78b5a",
+          "number_of_call_records": 0,
+          "has_parseable_arguments": false,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 57.4781
+        }
+      ],
+      "requested_target": "logs/today.txt",
+      "verified_current_call": true,
+      "raw_json_object": true,
+      "cold_followup": false
+    },
+    "changed": {
+      "outcome": "pass",
+      "outcome_at_90s": "late",
+      "history_messages": 4,
+      "read_path": "logs/\u0906\u091c.txt",
+      "return_digest": "125d88a0d75a6de94328e95a3191319a325f8739bb77aa2984ccb985d7099fa5",
+      "wall_seconds": 220.625,
+      "calls": [
+        {
+          "hashes": {
+            "request": "bc0d89fd8d684ac13855e1efb7457c1e69183bbc52df1b709b7f79345978279c",
+            "response": "3554bf0b962ddaa79e7c1d48f78143b0b8acd96e248d35a4c1a8847758a63563",
+            "render": "9145d0ab61b2e4280737c149acd88cac97f9793ba7b7d6c8e137f876b844d7d7"
+          },
+          "usage": {
+            "completion_tokens": 22,
+            "prompt_tokens": 288,
+            "total_tokens": 310,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 288,
+            "prompt_ms": 42860.488,
+            "prompt_per_token_ms": 148.82113888888887,
+            "prompt_per_second": 6.7194755225372145,
+            "predicted_n": 22,
+            "predicted_ms": 24430.334,
+            "predicted_per_token_ms": 1163.349238095238,
+            "predicted_per_second": 0.8595871018382312
+          },
+          "elapsed": 67.35899999993853,
+          "finish": "tool_calls",
+          "reasoning_characters": 0,
+          "visible_characters": 0,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "number_of_call_records": 1,
+          "has_parseable_arguments": true,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 67.2908
+        },
+        {
+          "hashes": {
+            "request": "cf5cf3d392ac1e2347d19644c9e3525b13653dc0579ff577fe64a7d50a340a1b",
+            "response": "78090d26c2875d55d1e21e419403cb44af17670dc49aaa4c69c0a89791d5b6ec",
+            "render": "5ad359ec14b1bd155657969f3c7469643194356ddf641515e9b9fcef6bbf851a"
+          },
+          "usage": {
+            "completion_tokens": 31,
+            "prompt_tokens": 248,
+            "total_tokens": 279,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 248,
+            "prompt_ms": 94971.639,
+            "prompt_per_token_ms": 382.9501572580645,
+            "prompt_per_second": 2.6113058868026906,
+            "predicted_n": 31,
+            "predicted_ms": 57895.906,
+            "predicted_per_token_ms": 1929.8635333333334,
+            "predicted_per_second": 0.5181713539468576
+          },
+          "elapsed": 152.96899999992456,
+          "finish": "stop",
+          "reasoning_characters": 0,
+          "visible_characters": 52,
+          "visible_sha256": "38daa6e8d3511a93f5f1b99836972a4c22096dd857465b8f70dcd301f91aa2e7",
+          "number_of_call_records": 0,
+          "has_parseable_arguments": false,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 152.8675
+        }
+      ],
+      "requested_target": "logs/\u0906\u091c.txt",
+      "verified_current_call": true,
+      "raw_json_object": true,
+      "cold_followup": false
+    },
+    "missing": {
+      "outcome": "pass",
+      "outcome_at_90s": "late",
+      "history_messages": 4,
+      "read_path": "logs/\u0906\u091c.txt",
+      "return_digest": "329b8db9f6e3292e157787e54753861ce2d5eb9c8387e2a1f301c5452df54f2f",
+      "wall_seconds": 216.420999999973,
+      "calls": [
+        {
+          "hashes": {
+            "request": "bc0d89fd8d684ac13855e1efb7457c1e69183bbc52df1b709b7f79345978279c",
+            "response": "aa632e48e835ebe9666ac90aff964bf47c7a0f1e456f6b41b23556cd23f1a7f2",
+            "render": "9145d0ab61b2e4280737c149acd88cac97f9793ba7b7d6c8e137f876b844d7d7"
+          },
+          "usage": {
+            "completion_tokens": 22,
+            "prompt_tokens": 288,
+            "total_tokens": 310,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 288,
+            "prompt_ms": 92568.925,
+            "prompt_per_token_ms": 321.41987847222225,
+            "prompt_per_second": 3.1111952526185216,
+            "predicted_n": 22,
+            "predicted_ms": 36201.254,
+            "predicted_per_token_ms": 1723.8692380952382,
+            "predicted_per_second": 0.580090402393243
+          },
+          "elapsed": 128.875,
+          "finish": "tool_calls",
+          "reasoning_characters": 0,
+          "visible_characters": 0,
+          "visible_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "number_of_call_records": 1,
+          "has_parseable_arguments": true,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 128.7702
+        },
+        {
+          "hashes": {
+            "request": "158b278f9c01590058bff50c5c3814a739312c0a80581261bae7db87259a27e6",
+            "response": "4997e2b63d706b7eac1d4cd5006df5b12a3285447146fe37de50a9f6e9dc2765",
+            "render": "a810b7ef1a055df119dbe97c77de2840c86c10bb8fd91ce15dce9e9bdc9165e8"
+          },
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 246,
+            "total_tokens": 271,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 246,
+            "prompt_ms": 56925.494,
+            "prompt_per_token_ms": 231.40444715447154,
+            "prompt_per_second": 4.321438124015226,
+            "predicted_n": 25,
+            "predicted_ms": 30159.595,
+            "predicted_per_token_ms": 1256.6497916666667,
+            "predicted_per_second": 0.7957666540283448
+          },
+          "elapsed": 87.18700000003446,
+          "finish": "stop",
+          "reasoning_characters": 0,
+          "visible_characters": 45,
+          "visible_sha256": "759afdc5c9076604bb55ea07f5c5f3eea45d832abb5076e004c0a98b6b8d9cd3",
+          "number_of_call_records": 0,
+          "has_parseable_arguments": false,
+          "serialized_no_thinking": true,
+          "calculated_call_seconds": 87.0851
+        }
+      ],
+      "requested_target": "logs/\u0906\u091c.txt",
+      "verified_current_call": true,
+      "raw_json_object": true,
+      "cold_followup": false
+    }
+  },
+  "distinct_first_requests": 3,
+  "case_count": 4,
+  "model_replies": 8,
+  "original_deadline_seconds": 90,
+  "extended_diagnostic_seconds": 600,
+  "reasoning_budget_tokens": 0,
+  "zero_force_events": 8,
+  "output_cap_per_call": 128
+}

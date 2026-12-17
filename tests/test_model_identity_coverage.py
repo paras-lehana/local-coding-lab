@@ -184,6 +184,42 @@ class IdentityCoverageTests(unittest.TestCase):
             checklist_summary(roster, observed_once)
 
 
+    def test_axis_map_separates_evidence_from_passes_and_missing_notes(self) -> None:
+        def row(key, labels):
+            return candidate("owner/" + key) | {
+                "roster_id": key, "name": key, "status": "incomplete",
+                "checklist": {"full_checklist_complete": False, **labels},
+            }
+
+        axis = "live_vscode_latest"
+        failed = row("M1", {axis: "admission failed"})
+        failed["checklist_evidence"] = {axis: {
+            "evidence_reference": "reports/no-requests.json", "evidence_sha256": "a" * 64,
+        }}
+        models = [failed, row("M2", {axis: "not-tried"}),
+                  row("M3", {axis: "partial-or-not-tried"}), row("M4", {})]
+        result = checklist_summary({"target_distinct_models": 4, "models": models},
+                                   summarize_identities([]))
+        self.assertEqual(result["evidence_by_axis"][axis], {
+            "pinned": ["M1"], "explicitly_untried": ["M2"],
+            "other_notes": ["M3"], "absent": ["M4"],
+        })
+        self.assertEqual(result["models_without_completed_checklists"], 4)
+        self.assertEqual(result["additional_distinct_responses_needed"], 4)
+        for groups in result["evidence_by_axis"].values():
+            self.assertCountEqual(sum(groups.values(), []), ["M1", "M2", "M3", "M4"])
+
+    def test_axis_map_requires_independent_roster_rows(self) -> None:
+        first = candidate("owner/a") | {
+            "roster_id": "M1", "name": "test", "status": "incomplete",
+            "checklist": {"full_checklist_complete": False},
+        }
+        for changes in ({"roster_id": " "}, {"trained_checkpoint_id": "owner/b"},
+                        {"roster_id": "M2"}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                checklist_summary({"target_distinct_models": 2, "models": [first, first | changes]},
+                                  summarize_identities([]))
+
     def test_offline_checklist_evidence_does_not_count_as_native_response(self) -> None:
         payload = b'{"native_inference_attempted": false}\\n'
         reference = "reports/checklist-offline.json"

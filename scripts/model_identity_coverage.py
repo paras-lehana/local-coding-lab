@@ -23,6 +23,13 @@ STAGES = {
 }
 MAX_CATALOG_BYTES = 1024 * 1024
 
+# Common questions only. Keep model-specific diagnostics in the model record.
+COMPARISON_AXES = (
+    "common_coding", "actual_file_grounding", "live_vscode_latest",
+    "long_context", "useful_precision_and_settings", "model_specific_usp",
+    "seeds_and_held_out", "report_retirement_review",
+)
+
 
 def _identity(record: Mapping[str, Any]) -> str:
     """Require an explicit reviewed identity rather than guessing a family."""
@@ -218,6 +225,28 @@ def verify_checklist_report_hashes(records: Iterable[Mapping[str, Any]], root: P
     )
 
 
+def _evidence_map(models: List[Dict[str, Any]]) -> Dict[str, Any]:
+    """Index exact report references. A referenced report may describe a failure."""
+    result = {}
+    for axis in COMPARISON_AXES:
+        buckets: Dict[str, List[str]] = {
+            "pinned": [], "explicitly_untried": [], "other_notes": [], "absent": [],
+        }
+        for model in models:
+            checklist = model["checklist"]
+            if axis in model.get("checklist_evidence", {}):
+                bucket = "pinned"
+            elif axis not in checklist:
+                bucket = "absent"
+            elif checklist[axis] == "not-tried":
+                bucket = "explicitly_untried"
+            else:
+                bucket = "other_notes"
+            buckets[bucket].append(model["roster_id"])
+        result[axis] = buckets
+    return result
+
+
 def checklist_summary(
     roster: Mapping[str, Any], observations: Mapping[str, Any],
 ) -> Dict[str, Any]:
@@ -228,8 +257,17 @@ def checklist_summary(
     observed = set(observations["observed_identities"])
     completed = set(observations["full_checklist_identities"])
     models = []
+    seen_ids: Set[str] = set()
+    seen_models: Set[str] = set()
     for record in roster["models"]:
         identity = _identity(record)
+        key = record.get("roster_id")
+        if not isinstance(key, str) or not key.strip() or key != key.strip():
+            raise ValueError("Missing or invalid roster ID")
+        if key in seen_ids or identity in seen_models:
+            raise ValueError("Duplicate roster ID or trained checkpoint")
+        seen_ids.add(key)
+        seen_models.add(identity)
         checklist = record.get("checklist")
         if not isinstance(checklist, Mapping):
             raise ValueError(f"Missing recorded checklist: {identity}")
@@ -252,6 +290,7 @@ def checklist_summary(
         "distinct_response_target": target,
         "additional_distinct_responses_needed": max(0, target - len(observed)),
         "models_without_completed_checklists": len(models) - len(completed),
+        "evidence_by_axis": _evidence_map(models),
         "models": models,
     }
 
@@ -287,7 +326,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
     parser.add_argument(
         "--include-checklists", action="store_true",
-        help="Include the response target and the recorded checklist for each model.",
+        help="Include checklists and roster IDs by evidence type. Pins are not pass counts.",
     )
     args = parser.parse_args(argv)
     records = _read_catalog(args.catalog)["models"]

@@ -1,5 +1,19 @@
 # Experiment coverage index
 
+**17 December. Compare live editor residency and explicit thinking limits.**
+The ledger now has **2,870 attempts across 2,306 configurations**.
+The three increments preserve every prior attempt. Each tool workflow
+is one attempt, including its intermediate calls.
+
+| Observed condition | Reproducible results |
+|---|---|
+| Qwen4 8K, 1.25 GiB, two real reads, no save | [Tables](../reports/2026-12-17-experiment-tables-qwen4-continue-ws125-real-reads-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-qwen4-continue-ws125-real-reads-v1/manifest.json) · [Seals](../reports/2026-12-17-qwen4-continue-ws125-real-reads-adoption.json) |
+| Sarvam Q4 explicit budget 0, four late correct answers | [Tables](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-tool-budget0-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-tool-budget0-v1/manifest.json) · [Seals](../reports/2026-12-17-sarvam30-official-q4-tool-budget0-adoption.json) |
+| Sarvam Q4 template alone, four capped openings | [Tables](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-tool-template-off-v1/index.md) · [Manifest](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-tool-template-off-v1/manifest.json) · [Seals](../reports/2026-12-17-sarvam30-official-q4-tool-template-off-adoption.json) |
+
+[Continue timing comparison](../reports/2026-12-17-qwen4-continue-residency.md) ·
+[Sarvam required-read comparison](../reports/2026-12-17-sarvam30-official-q4-required-read.md)
+
 **17 December. Record current file reads across three Qwen weight formats.**
 There are **2,861 attempts across 2,297 configurations**. The latest 49
 workflows include 48 scored cases and one unsupported API combination.

@@ -20,6 +20,27 @@ active experts stay resident is worth measuring directly.
 [Current upstream cache documentation](https://github.com/ggml-org/llama.cpp/blob/77aef257b30c24962b5b4254c164f5b32b221389/docs/moe-cache.md) ·
 [Earlier routing controls](2026-12-11-tandem-stock-sm86-configured-and-cache-control.json)
 
+## Why available memory belongs in the comparison
+
+In the [maintainer's November comparison](https://github.com/ewhacc/tandem.cpp/blob/main/docs/results.md#same-day-comparison-with-the-current-strata-and-maya-releases-2026-11-2223)
+Flash-Next IQ3_S with MTP used the same files on an RTX 5070 Ti 16 GB.
+Both engines used their own recommended settings, including different
+draft lengths. These are external cold measurements with Tandem v0.5
+or its development build and Strata v0.2.18.
+
+| Host RAM | Tandem decode | Strata decode | First token at 15.7K, Tandem / Strata |
+|---|---:|---:|---:|
+| 64 GB | 74.3 tok/s | 87.5 tok/s | 9.5 / 4.2 s |
+| 32 GB | 52.4 tok/s | 30.2–35.4 tok/s | 52–54 / 27–31 s |
+
+The faster decoder at 32 GB still took longer to begin the long reply.
+Our 3080 has 10 GB of VRAM. A busy Windows machine with 64 GB installed
+also has a different file cache and paging history from either test.
+Record naturally occurring host headroom before each local pair, the
+working-set limit, cold or warm history, and time to a correct saved
+edit. Repeat pairs within comparable headroom ranges. Leave other
+applications running and avoid artificially exhausting memory.
+
 ## Ordered comparison
 
 1. **Qualify each binary.** Build in separate directories and pin source,

@@ -1,0 +1,54 @@
+{
+  "schema": "local-coding-lab/editor-capacity-schedule-v1",
+  "source_cost_measurement": "2026-12-17-qwen4-after-path-routing-workbench-capacity.json",
+  "source_cost_sha256": "968366d6a59b849cbb89fc655b69c835e70f68edd221da0e491d087ebbdbceb0",
+  "measured_previous_workbench_delta_gib": {
+    "ram": 1.27,
+    "commit": 1.87
+  },
+  "scheduler_estimated_reserve_gib": {
+    "available_ram_gib": 1.35,
+    "available_commit_gib": 2.0
+  },
+  "requirement": "Two consecutive qualifying samples with 1024 MiB VRAM free. All original native admission and stop checks apply again after opening.",
+  "schedule": [
+    {
+      "working_set_gib": 3.0,
+      "ram_before_open_gib": 10.35,
+      "ram_after_open_gib": 9.0,
+      "commit_before_open_gib": 14.0,
+      "commit_after_open_gib": 12.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "ram_before_open_gib": 9.35,
+      "ram_after_open_gib": 8.0,
+      "commit_before_open_gib": 14.0,
+      "commit_after_open_gib": 12.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "ram_before_open_gib": 8.6,
+      "ram_after_open_gib": 7.25,
+      "commit_before_open_gib": 14.0,
+      "commit_after_open_gib": 12.0
+    },
+    {
+      "working_set_gib": 1.0,
+      "ram_before_open_gib": 8.35,
+      "ram_after_open_gib": 7.0,
+      "commit_before_open_gib": 14.0,
+      "commit_after_open_gib": 12.0
+    }
+  ],
+  "bench": "dedicated Continue, 8192 context, synthetic changed rule",
+  "separate_full_two_save_context": 16384,
+  "controller_sha256": "d551691f906be082ba4748285da0907fea83cb401b78b5a0c589f49e6d9848ad",
+  "editor_plan_sha256": "3555649dd8e25fb2925a5c62202aeea6f5dbedd33123b88b4815d59595b02808",
+  "predecessor_plan_sha256": "d103834c157d6d7dc4286c282dd55f943ae88fb6caef0254891f14ec43483795",
+  "budget_control_plan_sha256": "fcae7b7003bdbc4a6796a1a7ad833032fd05fc422599be34371fa0cfa07d9f1a",
+  "handoff_plan_sha256": "0fa98bae01af6fbf93936bc3714561eaed46e6410d1334169915c6bfbcc603eb",
+  "registration_checked_four_profile_bindings": true,
+  "registration_opened_windows": 0,
+  "registration_model_requests": 0
+}

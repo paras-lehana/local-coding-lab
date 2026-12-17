@@ -6,8 +6,11 @@ the project-instruction and saved-edit tests so far. Recursive Flint
 leads the broad frozen coding set. All three Bonsai 2.5 27B packings
 passed the four-source implementation under their completed profiles.
 In a separate small-model trial, requiring a fresh read and a structured
-answer fixed stale file results. Qwen4's changed-rule editor check is
-still open.
+answer fixed stale file results. In Continue, the same Qwen4 request
+took 362 seconds to ask for a file at 3 GiB resident and 619 seconds at
+1.25 GiB. Both requested the correct file. Only the 3 GiB run saved a
+verified change. A fresh edit after the policy changes is still open.
+[What took ten minutes in Continue](reports/2026-12-17-qwen4-continue-residency.md) ·
 [File freshness test](reports/2026-12-17-qwen35-0p8b-tool-freshness.md) ·
 [Rankings by workflow](docs/tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation) ·
 [December article reviews](research/reviews/2026-12-17-december-article-recheck.md) ·

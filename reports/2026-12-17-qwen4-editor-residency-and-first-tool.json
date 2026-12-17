@@ -1,0 +1,209 @@
+{
+  "schema": "local-coding-lab/qwen4-file-tool-residency-v1",
+  "earlier_first_turn": "4ab80fde7aea5a5a02d6fbc8eb0ded02940eb6ff6a6dae1fad61477b1ecd8aa7",
+  "current": {
+    "resident_ceiling_gib": 1.25,
+    "effective_slot_tokens": 8192,
+    "admission_ram_gib": 7.502204895019531,
+    "memory_during_first_turn": {
+      "mapped_sample_count": 499,
+      "minimum_system_available_gib": 5.78662109375,
+      "maximum_owned_working_set_gib": 1.2500190734863281,
+      "maximum_owned_private_commit_gib": 0.956329345703125,
+      "raw_selected_samples_sha256": "e573e921d7b5623ff30d901c1b2c7ba830f9009787030abbfb38c020c2f5b03f"
+    },
+    "wall_seconds": 619.2029999999795,
+    "first_transport_bytes_seconds": 30.233999999938533,
+    "first_visible_sse_seconds": null,
+    "native_timing": {
+      "cache_n": 0,
+      "prompt_n": 1399,
+      "prompt_ms": 432988.831,
+      "prompt_per_token_ms": 309.4988070050036,
+      "prompt_per_second": 3.2310302248881797,
+      "predicted_n": 110,
+      "predicted_ms": 186178.48,
+      "predicted_per_token_ms": 1708.0594495412845,
+      "predicted_per_second": 0.5854597158597492
+    },
+    "prompt_tokens": 1399,
+    "cached_tokens": 0,
+    "finish_reason": "tool_calls",
+    "tool_calls": [
+      {
+        "name": "read_file",
+        "target_file": "src/config_loader.py",
+        "argument_keys": [
+          "filepath"
+        ]
+      }
+    ],
+    "expected_scoped_read": true,
+    "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+    "response_sha256": "085f4eda8e37ef06c1b5311dc7ea8fc8975fe1f15bc8e1f705b9c9affc3df8a0",
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "recorder_receipt_sha256": "9ea9e685dabda9faa38bd5d21d4a8230e7ab1762e9900da90734c018a8d90463"
+  },
+  "arrival_before_window": {
+    "time": 1797516967.8430502,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 8.972698211669922,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 17.608749389648438,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6345.0,
+    "gpu_c": 37.19,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "native_admission": {
+    "time": 1797517108.9098825,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 7.502204895019531,
+    "commit_limit_gib": 93.73804473876953,
+    "commit_available_gib": 15.568241119384766,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6224.0,
+    "gpu_c": 38.16,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "file_return": {
+    "request_sha256": "1879e7fa85dea4f00da9e08c8c9cf8c3f7b869bc8ad1881575af92bbcc5c0a0f",
+    "verified_tool_returns": {
+      "src/config_loader.py": {
+        "method": "exact-plain-tool-return-matched-to-read-file",
+        "file_sha256": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff"
+      }
+    }
+  },
+  "return_receipt_sha256": "39d13cad55a7e098192be940641bde725e50ebe6333ebd29bb65c0c104635baf",
+  "selected_model_verified": true,
+  "identical_first_request_and_command": true,
+  "passive_samples": {
+    "late_prefill": {
+      "samples": 7,
+      "interval_s": 30.05879521369934,
+      "first_offset_s": 400.08525562286377,
+      "last_offset_s": 430.1440508365631,
+      "disk_mib_s": 409.4092442934593,
+      "disk_read_bytes": 12904141824,
+      "disk_write_bytes": 764035072,
+      "process_reported_read_bytes": 0,
+      "process_page_faults": 5513769,
+      "cpu_seconds": 53.171875,
+      "sample_digest": "a731906533e0597879ca1321eaae3f0f145d576ddf9f1c6e57f1d6ba1cefb46d"
+    },
+    "decode": {
+      "samples": 37,
+      "interval_s": 180.19736003875732,
+      "first_offset_s": 435.1468207836151,
+      "last_offset_s": 615.3441808223724,
+      "disk_mib_s": 45.12494248563674,
+      "disk_read_bytes": 8526386176,
+      "disk_write_bytes": 4179222528,
+      "process_reported_read_bytes": 0,
+      "process_page_faults": 83123580,
+      "cpu_seconds": 614.75,
+      "sample_digest": "56a9f8fb3455b11224cdf5dd4beb63a53a99bbbac9f0e9f8055cec8fa34e3b13"
+    }
+  },
+  "observer_sha256": "46333b5a95154e3758a85b8240a3f4a93114821c20dc2ce6422a8b543848c0c7",
+  "read_scope": "Whole physical drive containing E, all processes. Exclude two seconds on either side of the estimated prefilling boundary.",
+  "context_limit": 8192,
+  "reasoning_allowance": 512,
+  "output_cap": 1024,
+  "tools": [
+    "read_file",
+    "edit_existing_file"
+  ],
+  "score_scope": "This report covers complete tool requests only. A changed file and an accepted save require separate proof.",
+  "second_turn": {
+    "resident_ceiling_gib": 1.25,
+    "wall_seconds": 114.84400000004098,
+    "usage": {
+      "completion_tokens": 49,
+      "prompt_tokens": 1601,
+      "total_tokens": 1650,
+      "prompt_tokens_details": {
+        "cached_tokens": 1508
+      }
+    },
+    "native_timing": {
+      "cache_n": 1508,
+      "prompt_n": 93,
+      "prompt_ms": 27774.821,
+      "prompt_per_token_ms": 298.6539892473118,
+      "prompt_per_second": 3.348356412449967,
+      "predicted_n": 49,
+      "predicted_ms": 87013.122,
+      "predicted_per_token_ms": 1812.773375,
+      "predicted_per_second": 0.5516409352603162
+    },
+    "resource_window": {
+      "mapped_sample_count": 93,
+      "minimum_system_available_gib": 6.002540588378906,
+      "maximum_owned_working_set_gib": 1.2500190734863281,
+      "maximum_owned_private_commit_gib": 0.9604225158691406,
+      "raw_selected_samples_sha256": "553846e1931180cb5490c0e94ed94e4cf97dd900f2b17907dd229330a61afad3"
+    },
+    "native_command_sha256": "8a411d271a6053f9a081bf59a86c11c3cc47f5c47ac1cba8d1eaf8110277a7b7",
+    "tool_name": "read_file",
+    "target": "docs/host.md",
+    "request_sha256": "1879e7fa85dea4f00da9e08c8c9cf8c3f7b869bc8ad1881575af92bbcc5c0a0f",
+    "response_sha256": "62c4870bb4b50ac4690ee8b5c64c942dc0f2937feaa27199defb5e7c94644548",
+    "wire_receipt_sha256": "e9d800144142b72a5190dac4d9484c62723b03651ac9516fbc0a03d6ba9fccba",
+    "next_request_verified_read": {
+      "request_sha256": "7b83e681c52aad5fd83bd429c3034e69950360e72dcc9944941293e67b679471",
+      "verified_tool_returns": {
+        "docs/host.md": {
+          "method": "exact-plain-tool-return-matched-to-read-file",
+          "file_sha256": "13e41df574cc7ec6a65426345c1a2eb45463e1d97eae42ac3e38f2b4dc060931"
+        }
+      }
+    },
+    "next_request_verified_read_receipt_sha256": "95439c637dfca450c133292e504e2fc63dc24da8b3b6db1ef8e6d31b32a8e4bc"
+  },
+  "equivalent_second_after_id_normalization": true,
+  "earlier_second_turn": "42735593fd64eceb67c46624ccdb0fa9d814520a5aaa96ab8ac7ec4ec005f9e5",
+  "frozen_snapshot": {
+    "observed_epoch": 1797518331.4691436,
+    "elapsed_seconds": 1200.0004262924194,
+    "frozen_limit_seconds": 1200,
+    "extended_limit_seconds": 1800,
+    "active_request_index": 3,
+    "active_request_sha256": "7b83e681c52aad5fd83bd429c3034e69950360e72dcc9944941293e67b679471",
+    "active_receipt": false,
+    "observed_bytes": 63978,
+    "checked_original_files": 10,
+    "unchanged_files": 10,
+    "target_unchanged": true,
+    "saved_timing_receipt_sha256": null,
+    "phase": "live-agent-turn",
+    "semantic_status_at_frozen_limit": "no verified save",
+    "observation_script_sha256": "1c8ec7ffe5c56eea8f4d69e065908745b9507c1cd87e62c985b56e1afabd85e3"
+  },
+  "frozen_snapshot_sha256": "32b17085bd7ba0e27ef39df03352ce2629f67d03b83bc355a642dc439a05ff7b",
+  "third_turn": {
+    "request_sha256": "7b83e681c52aad5fd83bd429c3034e69950360e72dcc9944941293e67b679471",
+    "receipt_sha256": "c2f5dfe8657fbaf3f1209118723fb0bf6d0bb9d0ac7de158c53ddabf11052e8d",
+    "normalized_matches_three_gib": true,
+    "status": "forwarding-incomplete",
+    "response_bytes": 149133,
+    "wall_seconds": 1066.015000000014,
+    "cancellation_reason": "owned-stop-requested",
+    "response_sha256": "46f2621fac40d03bb1541ce6153c36903a012c6e7c0e6e275b94dcce71fd530a",
+    "last_progress_generation_count": 597,
+    "controller_seconds_at_recorder_close": 1800.8260207176208,
+    "all_original_files_unchanged": true,
+    "save_verified": false,
+    "changed_rule_reached": false,
+    "server_log_sha256": "5cc7e09fee1cedb0f9199ee368f552ede6e312480292d53e83f52d2d304659c2"
+  },
+  "owned_window_closed": true,
+  "closed_job_sha256": "d5e5b0d648deccfd6e62589d3f40bdaa39f7b0a925d0281b644f27f7dd437977",
+  "controller_terminal_sha256": "a14a5ab95ca04c17985730e32e2a64d18e9b3cc836f3386d4497d1de883fd6d3",
+  "monitored_events_unchanged": true
+}

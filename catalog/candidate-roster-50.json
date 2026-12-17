@@ -1412,7 +1412,8 @@
         "status": "incomplete",
         "artifact_identity": "The retired Indic IQ2_M was fully hashed before generation. All six official Q4_K_M shards also matched their publisher hashes and completed the first five native requests.",
         "native_response": "Exact English READY with thinking on. Both Hindi settings and English thinking off capped with reasoning and no final.",
-        "actual_file_grounding": "see-model-report-or-not-tried",
+        "official_q4_budget0_tool": "4/4 correct within 600 seconds, 0/4 within 90 seconds. All eight sampler activations verified. One required read with a tool-free structured final found both live markers, the changed marker and the missing file. No voluntary routing grade.",
+        "actual_file_grounding": "Official Q4 template requested thinking off. All four required-read openings hit 128 output tokens with no usable tool arguments, including the English control. No source reached the model. The two follow-ups are cold repeats. Freshness, missing-source handling and final formatting remain ungraded.",
         "common_coding": "The IQ2_M raw TTL/LRU reply exceeded its output cap and violated the source-only contract. Its one complete, unchanged Python block passed 34/34 in a separate WASI diagnostic. It accepted NaN TTL and Boolean capacity. Other frozen tasks and official Q4 remain open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "At the same 192-output budget, the native 32-token reasoning cap kept the thinking-on English literal exact and reduced end-to-end time from 17.703 to 8.219 seconds. Hindi still translated the protected filename. The extra output allowance also exposed a wrong translation. Official Q4 and larger context remain open.",
@@ -1432,6 +1433,8 @@
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
       "evidence_reference": "reports/2026-12-12-sarvam30-indic-thinking-literal-qualification.json",
       "checklist_evidence": {
+        "official_q4_budget0_tool": {"evidence_reference": "reports/2026-12-17-sarvam30-official-q4-tool-budget0-native.json", "evidence_sha256": "ac1998ec5676e0ac236088ffd70ecb46166a0103bd251e1c2d6060337404956b"},
+        "actual_file_grounding": {"evidence_reference": "reports/2026-12-17-sarvam30-official-q4-tool-template-off-native.json", "evidence_sha256": "cabfa3f14815066e0a461e1ce7f04cf3c1d820efe3d4fc99d82ddd20beedbf35"},
         "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-12-sarvam30-budget32-hindi512-closed.json",
@@ -3643,6 +3646,7 @@
         "full_checklist_complete": false
       },
       "checklist_evidence": {
+        "live_vscode_latest": {"evidence_reference": "reports/2026-12-17-qwen3-lantern-recovered-live-continue.json", "evidence_sha256": "01884323729a2b26b57ec9f4ae1555358e7d83d9cee179b07160e5dcde5dbf0b"},
         "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "matched_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-qwen3-q8-inventory-f16-kv-native.json", "evidence_sha256": "26b72d04afcac1d92ec9180e683551542cebfdfb17def42404d9edc0754ea0a3"},
         "matched_four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-qwen3-q8-four-attachment-native.json", "evidence_sha256": "9ee22cbcd63e4e0de77a8ce1a840ac7d6a205084b3837fa5ec35d61e3c427cc5"},
@@ -3738,6 +3742,7 @@
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "cache_constructor_behavior": "High with the 512-token reasoning cap rejected NaN TTL, Boolean capacity and float capacity and passed fractional expiry. It still failed two prior large-integer expiry cases.",
         "native_two_save_token_budget": "The full authored two-save history reaches 9,620 actual Qwen4 tokens at high and 9,621 at xhigh. The last xhigh request requires 11,797 tokens with the fixed 2,048 reply allowance and 128-token margin. The guarded 16K native test still awaits admission. The separate 8K Continue reread retains its existing scoped fixture and admission requirements.",
+        "live_vscode_residency_and_first_tool": "At a 1.25 GiB resident limit Continue read both exact sources in 619.20 and 114.84 seconds. The third input reused 1649 of 1746 tokens. No edit saved by 1200 or 1800 seconds. No behavior grade. The earlier 3 GiB result retains its separate score.",
         "live_vscode_workbench_post_open_capacity": "The correct Continue composer and model were visible. Native entry checked 6.26 GiB RAM and 10.95 GiB commit against the existing 7 and 12 GiB floors. The owned window closed with zero requests and ten verified fixture hashes. The held-out reread and second save remain open.",
         "full_checklist_complete": false
       },
@@ -3747,6 +3752,7 @@
       "checklist_evidence": {
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_two_save_token_budget": {"evidence_reference": "reports/2026-12-14-sync-planner-native-token-budget.json", "evidence_sha256": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815"},
+        "live_vscode_residency_and_first_tool": {"evidence_reference": "reports/2026-12-17-qwen4-editor-residency-and-first-tool.json", "evidence_sha256": "9119d857298f2f26c72d016628d8b30c613ab101168615923a9a8a2278b707f2"},
         "live_vscode_workbench_post_open_capacity": {"evidence_reference": "reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.json", "evidence_sha256": "29f1040dd38cc430eb5f93156eb73f30426ea8b2fbc8da07347222308e4d2428"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
@@ -4023,7 +4029,7 @@
         "long_context": "At 8K configured, the matched awake 89-token history recovered the label 0/2 with Q4 prefix reuse, 2/2 on a Q4 full replay, and 4/4 on Q6. Both native sleep setups also woke while rebuilding the resent history from zero cached tokens. Larger occupied prompts and live editor continuity remain open.",
         "useful_precision_and_settings": "Matched Q6 and Q4 awake cache controls scored 4/4 and 2/4. Q6 completed the native 1 GiB idle-history check. Its 1.5 GiB CPU diagnostic delivered six exact files and hit the final 1,024-token limit without visible text. In fresh final-only replays the verified 128-token reasoning cutoff yielded 3,126 characters of visible analysis, with no valid final at the overall cap. The original weighted arms remain queued.",
         "model_specific_usp": "Compact CPU KV and recurrent allocation measured. Both native deferred routes discovered the reader before reading the root and delivering all six exact files. Final facts, citations and matched precision remain open.",
-        "live_vscode_latest": "Stock Q4 stopped at a rooted read in all three original Lantern worktrees and with the path cue. QAD with the same cue passed the normal Continue route and proposed an unnecessary unchanged-rule edit, which was refused. QAD recovery, omission, accepted save and Copilot remain open.",
+        "live_vscode_latest": "In Continue, stock Q4 produced rooted reads. On QAD, an explicit thinking-off Apply request saved a 5/5 patch. The next draft scored 4/5 and was declined. A separate 8K run retained the original instruction through 12 requests and cited the active rule, but its final saved code kept an obsolete branch and scored 4/5. Reliable repeat saves and Copilot remain open.",
         "seeds_and_held_out": "Five Q4 seed requests reached the 512-token cap. Two further requests reached 1,024 tokens. With the verified 128-token reasoning budget, QAD finished at seeds 73, 74 and 75, scoring 9/10, 9/10 and 8/10 frozen and 13/18, 13/18 and 9/18 carried. Q6 stayed capped and scored its exact fenced draft separately. Other held-out tasks and the real editor workflow remain open.",
         "report_retirement_review": "pending",
         "supplied_source_replay": "The QAD citation-enum replay with six supplied tool returns recovered 9/9 facts and 1/8 grounded citations.",
@@ -4046,6 +4052,7 @@
       "model_report": "docs/model-research/2026-12-09/lfm3-17b.md",
       "evidence_reference": "reports/2026-12-10-lfm3-q4-cpu2k-first-qualification.json",
       "checklist_evidence": {
+        "live_vscode_latest": {"evidence_reference": "reports/2026-12-17-lfm3-qad-lantern-apply-role-8k-grade.json", "evidence_sha256": "d1940ab7596357b5b88c3bb28bc44306cca3898609cc1ba88882dc00cd7be8f6"},
         "protected_path_replay": {"evidence_reference": "reports/2026-12-17-exact-hindi-path-across-models.json", "evidence_sha256": "bf964af86f44331de1bbf5a1a1c1b0f5820906fea16259a34b35b0cfa4550c17"},
         "qad_cpu_kv_precision": {"evidence_reference": "reports/2026-12-16-lfm3-qad-inventory-q8-kv-native.json", "evidence_sha256": "5ec149614d9481a507dd7da0b0cf23e68a3d7501f1bec21e0bfe5fe205b2f247"},
         "stock_q6_eager_8k_ws1_grounding": {"evidence_reference": "reports/2026-12-16-lfm3-q6-eager-grounding-review.json", "evidence_sha256": "9afcfa90e9e598456d54e98fe325130899c6b1d35c56b0f96faecf5446cdae32"},

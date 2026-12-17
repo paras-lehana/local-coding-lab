@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 20:34 IST. Record the editor delay and retrieval control.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Add the eleven articles and rank by use case | Updated | [Article review](../research/reviews/2026-12-17-december-article-recheck.md) includes an external engine comparison under two RAM sizes. [Rankings](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation) keep editor saves separate from long input. |
+| Compare memory settings in live VS Code | Partial | [Qwen4](../reports/2026-12-17-qwen4-continue-residency.md) read both sources but missed the 30-minute extension at 1.25 GiB. Reserve room for the editor and prefer the proven 3 GiB profile. |
+| Test the next eligible settings | Partial | [Official Sarvam Q4](../reports/2026-12-17-sarvam30-official-q4-required-read.md) went from four incomplete calls to four late correct answers with zero numeric reasoning budget. [2,870 attempts and 2,306 configurations](experiment-matrix.md) across 58 observed model identities. [Evidence by category](model-coverage.md#where-evidence-is-missing) identifies untested areas. |
+
 **17 December 19:28 IST. Verify all three compact Qwen file controls.**
 
 | Owner request | Status | Evidence and next decision |
@@ -10006,7 +10014,7 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 | Item | Date | Status | Remaining evidence |
 |---|---|---|---|
 | Verified current-source saves | 2026-12-17 | Partial | Finish the Qwen4 changed-rule editor turn and saved patch. Keep the small-model tool and schema trials separate. |
-| Sarvam, Tandem and Flash | 2026-12-17 | Partial | The Sarvam 1.25 GiB retry closed. Check its native tool template, finish the Tandem build, compare matched upstream cache controls and qualify Flash recurrence and Strata backends. |
+| Sarvam, Tandem and Flash | 2026-12-17 | Partial | Sarvam's zero reasoning budget recovered four file cases. Test restricting the budget to retrieval. Finish the Tandem build, compare matched upstream cache controls and qualify Flash recurrence and Strata backends. |
 
 ### 16 December current register
 
@@ -10073,6 +10081,7 @@ their dated availability, queue and completion statements are not live state.
 
 | Suggestion | Raised on | Priority | Status |
 |---|---|---|---|
+| Prefer the 3 GiB Qwen4 working set for the next saved edit. Allow 1.7 GiB physical RAM and 2.3 GiB commit for opening the dedicated window, then repeat the live resource checks. | 2026-12-17 | High | One 3 GiB save passed 6/6. The 2 and 1.25 GiB conditions missed the save. A second save with a changed rule remains open. |
 | Require a fresh read for mutable project rules and verify the current tool result before accepting an edit. Separate constrained formatting from retrieval when the server cannot combine both. | 2026-12-17 | High | Verified on three compact Qwen profiles. Test next with competing tools and a saved edit. |
 
 ### 2 December current decisions
