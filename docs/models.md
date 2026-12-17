@@ -1,5 +1,9 @@
 # Models: results, configurations and individual records
 
+The [58-model evidence index](model-coverage.md) links the verified native
+response and recorded coding, file-grounding and editor evidence for each
+tracked checkpoint. Follow a model's card for configurations and open tests.
+
 **17 December. Bonsai stock Q2_0 qualifies on the same trained identity.**
 The 2.5 GiB CPU profile at 4K replied exactly in 9.67 seconds. Use the
 model's experiment card to compare the upstream Q2_0 and Prism PTQ1_0

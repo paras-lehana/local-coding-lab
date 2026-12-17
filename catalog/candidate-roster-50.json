@@ -1397,13 +1397,15 @@
         "artifact_identity": "Exact compact IQ2_M downloaded and fully hashed. Official Q4 remains source-pinned.",
         "native_response": "Exact English READY with thinking on. Both Hindi settings and English thinking off capped with reasoning and no final.",
         "actual_file_grounding": "see-model-report-or-not-tried",
-        "common_coding": "The first frozen TTL/LRU prompt streamed a closed Python fence in 641.47 seconds and reached the output limit after 972.52 seconds. The raw reply failed the source-only contract and has no isolated behavior grade. Other frozen cases remain open.",
+        "common_coding": "The IQ2_M raw TTL/LRU reply exceeded its output cap and violated the source-only contract. Its one complete, unchanged Python block passed 34/34 in a separate WASI diagnostic. It accepted NaN TTL and Boolean capacity. Other frozen tasks and official Q4 remain open.",
         "long_context": "partial-or-not-tried",
         "useful_precision_and_settings": "At the same 192-output budget, the native 32-token reasoning cap kept the thinking-on English literal exact and reduced end-to-end time from 17.703 to 8.219 seconds. Hindi still translated the protected filename. The extra output allowance also exposed a wrong translation. Official Q4 and larger context remain open.",
         "model_specific_usp": "Both exact Hindi-path arms in the 4K CPU run translated the protected filename. The explicit Unicode cue was echoed. The prior offline string tool-return control preserved the Hindi source bytes. Actual file grounding remains open.",
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
-        "report_retirement_review": "pending-for-current-campaign",
+        "report_retirement_review": "The exact tested 10.28 GiB IQ2_M file was retired after full on-disk verification and an exact prefix from the pinned restore revision. Its official Q4 precision, remaining Hindi and editor comparisons remain open.",
+        "iq2_frozen_partial_diagnostic": "The unchanged completed Python block passed 34/34 in WASI despite the whole response reaching its output cap.",
+        "iq2_heldout_constructor_diagnostic": "The isolated IQ2_M draft accepted Boolean capacity and NaN TTL. The NaN entry survived a clock advance.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-11/sarvam-30b-iq2-m-indic.md",
@@ -1428,6 +1430,18 @@
         "model_specific_usp": {
           "evidence_reference": "reports/2026-12-12-sarvam30-compact-coding-and-hindi-verified.json",
           "evidence_sha256": "b5ff09db93fd2039d483b40085c2e56ead43727a4c27c26b903b87824dac1479"
+        },
+        "iq2_frozen_partial_diagnostic": {
+          "evidence_reference": "reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json",
+          "evidence_sha256": "7340024c961e3cccc73ebf829855b59ed63d340abb1516fdaa5e82a2bb22e7cb"
+        },
+        "iq2_heldout_constructor_diagnostic": {
+          "evidence_reference": "reports/2026-12-16-sarvam30-capped-ttl-constructor-wasi.json",
+          "evidence_sha256": "87b130a5944a56dd4ce403442bafd6217fe56bc824b4eec62719046b59f430eb"
+        },
+        "report_retirement_review": {
+          "evidence_reference": "reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json",
+          "evidence_sha256": "eecc93811d80f4c54980939477bf294c561e6928cfa817228d02ed0cda286763"
         }
       }
     },
@@ -3684,14 +3698,14 @@
       "test_question": "Does the 2.5 agent release recover from an invalid tool call, reread changed instructions and land a more reliable edit?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "fully locally verified",
+        "artifact_identity": "All three published plain packings PTQ1_0, PQ2_0 and Q2_0 have verified local hashes and native responses. They share the same recorded trained identity.",
         "native_response": "six exact native greetings across GPU30 and GPU40 The CPU no-prefetch profile with slot checkpoints disabled also returned exact READY in 17.19 seconds on one 4K slot.",
         "actual_file_grounding": "Six exact source bodies, 8/9 facts and 7/8 citations. Bonsai requested all six advertised paths in its first turn, before it received the root. A root-only opener is staged.",
         "common_coding": "Plain and one-proposal CPU PTQ1_0 at both 2.75 and 3.5 GiB returned identical 788-token implementations. All four independently passed 34/34 frozen TTL/LRU checks under the extended allowance. The fenced source still accepts NaN TTL and Boolean capacity. A separate historical GPU30 reply passed 5/5 clock and eviction cases. The compact CPU event layouts remain partial.",
-        "long_context": "997 actual tokens with all four f16 controls passed; CPU q8 replay interrupted",
+        "long_context": "The original 997-token f16 controls passed. Long and edited editor conversations and the interrupted GPU variant remain open.",
         "useful_precision_and_settings": "three effort conditions and two GPU placements; higher quant and long-context tuning pending The bounded no-prefetch CPU loader qualified for one short reply with checkpoints disabled. The four 32-token controls and the paired frozen CPU code prefix are measured. At the same 383-token boundary, one proposal took 924.44 s and plain took 1,199.02 s. The first GPU quarantine remains in effect.",
         "model_specific_usp": "The three-turn known-path tool workflow finished and preserved the full read inventory. The final cache path substituted U+0905 for the source U+0906. Fresh source discovery and recovery remain open.",
-        "live_vscode_latest": "not-tried",
+        "live_vscode_latest": "A dedicated Continue workbench opened, then the native engine was deferred on memory admission. No editor model request ran. The exact source and workbench closeout were verified.",
         "seeds_and_held_out": "not-tried",
         "report_retirement_review": "initial evidence published; weights retained",
         "cache_constructor_behavior": "The exact archived cache rejected Boolean and float capacity and correctly handled fractional expiry. It accepted NaN and retained the value afterward.",
@@ -3708,7 +3722,11 @@
         "four_attachment_medium": "With the matching 256-token cap, medium first showed code at 794.53 seconds. It reached the 1,200-second deadline before completing. The native template rendered a different prompt and supplied the same four sources.",
         "four_attachment_medium_cap32": "Changing only the native reasoning budget to 32 retained the identical 499-token medium render. Code started at 426.67 seconds and completed at 907.27 seconds. All six independent merge behavior groups passed.",
         "four_attachment_xhigh_cap32": "The identical prior 537-token xhigh render with a 32-token cap returned raw Python in 811.36 seconds and passed all six isolated merge groups. The 256-token xhigh run timed out. Thinking off remained faster for the same grade.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "stock_q2_four_sources": "Stock Q2_0 and the earlier PTQ1_0 case returned the same 965-character raw Python and each passed 6/6. Their binary, batching, residency and drafting settings differ.",
+        "pq2_four_sources_batch16": "Prism PQ2_0 with batch and microbatch 16 returned 952 characters matching the earlier completed reply and hit the 1,200-second cutoff. The attempt remains ungraded.",
+        "three_plain_packings_on_prism": "Same Prism CPU build, prompt and resident cap: PQ2_0 16.20 s, PTQ1_0 19.02 s and Q2_0 38.02 s. All returned exact READY. The same Q2_0 file on upstream CPU returned it in 9.67 s. These are first-request literal checks.",
+        "stock_q2_prefix_reuse": "At 8K, 512 MiB of CPU attention KV was reserved. Two checkpoints restored 153/157 tokens and reduced the exact repeat from 67.20 s to 21.13 s."
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md",
       "lineage_review": "Count the vendor-released agentic 2.5 checkpoint once. It shares the Qwen3.8 parent and Bonsai 2 ternary format. PTQ1_0, Q2_0, PQ2_0 and MTP are configuration variants of this release.",
@@ -3751,6 +3769,26 @@
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-15-bonsai-short-draft-counter-closeout.json",
           "evidence_sha256": "1a250ab01d8661c75ec784051b4962395befcc40ed5803367addaac40b2a5e8e"
+        },
+        "stock_q2_four_sources": {
+          "evidence_reference": "reports/2026-12-17-bonsai-stockq2-four-source-native.json",
+          "evidence_sha256": "3ea0a9abe9f8b62ead6785dce34d913777abfc79d49cce96a53291cf579218aa"
+        },
+        "pq2_four_sources_batch16": {
+          "evidence_reference": "reports/2026-12-17-bonsai-pq2-four-source-native.json",
+          "evidence_sha256": "cdbed0570bf369390fe7e2ff61fd00ab2e11185b8ab850ba515e232d1c4bba97"
+        },
+        "three_plain_packings_on_prism": {
+          "evidence_reference": "reports/2026-12-17-bonsai-prism-three-packing.md",
+          "evidence_sha256": "f9bfef2989456d771a24790b8033c49b2c5516369e42bc818c7f976ac1821651"
+        },
+        "stock_q2_prefix_reuse": {
+          "evidence_reference": "reports/2026-12-17-bonsai-stockq2-context-8k-checkpoints2.json",
+          "evidence_sha256": "bb9eff505a62c6afb9062648b0c70d572cf8a762f1da3f875f76b5e93c4f9a19"
+        },
+        "live_vscode_latest": {
+          "evidence_reference": "reports/2026-12-17-bonsai-lantern-workbench-capacity.json",
+          "evidence_sha256": "782098140cf1e3140da306770d0dd9caeb70441842adcbc833b146c445355ef2"
         }
       }
     },

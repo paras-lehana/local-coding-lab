@@ -8,6 +8,7 @@ Its matched four-source replay and Qwen4's changed-rule editor test are
 tracked in the living plan.
 [Rankings by workflow](docs/tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation) ·
 [December article reviews](research/reviews/2026-12-17-december-article-recheck.md) ·
+[Model-by-model evidence index](docs/model-coverage.md) ·
 [Experiment coverage and pending cases](docs/experiment-matrix.md)
 
 **16 December. Test stricter output on two compact models.** A lowercase

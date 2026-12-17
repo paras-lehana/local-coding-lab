@@ -7,6 +7,28 @@ remains available. Official Q4, further literal-path tests and a live
 editor workflow remain open at their recorded pins.
 [Exact retirement and restore receipt](../../../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)
 
+### Official Q4_K_M next precision check
+
+All six official shard names, byte counts and SHA-256 values are pinned
+in roster `M22` at `54e15edbbcb112e7d6c69b612e5041973e953c2f`.
+The previously verified header control matched the IQ2_M template and
+token IDs. Run the same CPU literal prompts and the same bounded reasoning
+comparison before grading code. The top question is whether this official
+deployment preserves `logs/आज.txt` and current policy text where the
+earlier compact pack translated the name. Keep model output, syntax,
+exact Unicode, and actually delivered policy files as separate measures.
+[Roster and exact shard pins](../../../catalog/candidate-roster-50.json) ·
+[Prior matched tokenizer control](../../../reports/2026-12-11-sarvam30-official-vocab-and-q2-runtime.json)
+
+Check every shard's remote range before rotating an inactive file. The
+official pack totals about 18.23 GiB. With the 12.5 GiB lab reserve, the
+transfer needs about 30.73 GiB. The documented Bolt 74B text file is a
+possible rotation candidate if it is idle and its exact restore check
+passes. Its projector and unfinished editor, TypeScript and vision cases
+have separate records. Keep Qwen4 installed for the first qualifying
+changed-policy editor window.
+[Bolt 74B test and restore context](nemotron-bolt-74b.md)
+
 **16 December ? verify the previously closed TTL/LRU draft in WASI.**
 The sole exact Python fence from the 3,072-token capped response passed
 **34/34** frozen checks. The authored control passed 34/34. The same
