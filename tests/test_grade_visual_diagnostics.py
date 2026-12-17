@@ -102,3 +102,16 @@ class ReviewTests(unittest.TestCase):
         manifest = pins(files) | {"image": sha256(b"a different image").hexdigest()}
         with self.assertRaisesRegex(ValueError, "frozen"):
             vision.review(files, manifest, supplied=True)
+
+    def test_stream_without_requested_usage_requires_timings_on_the_stop_event(self):
+        answer = json.dumps(EXPECTED)
+        files = capture(answer)
+        response = json.loads(files["response"])
+        response.pop("usage")
+        events = [json.loads(line) for line in files["events"].splitlines()][:2]
+        events[-1]["event"]["timings"] = response["timings"].copy()
+        stream = "\n".join(map(json.dumps, events))
+        self.assertFalse(vision.check_stream(stream, response, answer, 5))
+        self.assertTrue(vision.check_stream(stream, response, answer, 5, require_usage=False))
+        response["timings"]["prompt_n"] += 1
+        self.assertFalse(vision.check_stream(stream, response, answer, 5, require_usage=False))

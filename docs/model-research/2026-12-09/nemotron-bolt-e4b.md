@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Complete all three audio controls.** Both recordings
+produced exact labels and retry counts. The omitted-audio run returned
+both required nulls. The verified CPU projector decoded 154 and 156
+audio tokens, and the omitted request decoded zero. Attached-image
+quality, wider speech tests and the saved editor workflow remain open.
+[Scored audio report](../../../reports/2026-12-17-bolt-e4b-4k-audio.md)
+
 **17 December. Queue the three audio cases after Qwen4.** The new
 serial observer verified the exact CPU command, projector metadata,
 three frozen request hashes and previous Windows event history. It

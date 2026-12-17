@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December 05:31 IST. Close the three Bolt E4B audio controls.**
+The handoff ended only Qwen4's idle memory observer. Bolt qualified on
+the same apps-open machine and completed the original, replacement
+and omitted audio requests. Both recordings returned 2/2 exact fields
+and the omission returned exact nulls. The corrected stream audit
+uses the stop-event timings when the original request omitted token
+usage. The matrix has 2,747 attempts across 2,184 configurations.
+[Scored run, memory and audit](../reports/2026-12-17-bolt-e4b-4k-audio.md) ·
+[Configuration matrix](experiment-matrix.md)
+
 **17 December 05:20 IST. Close and grade Bonsai at 3.5 GiB resident.**
 The run delivered the same 788-token answer as both 2.75 GiB arms in
 33m 00.48s and independently passed 34/34 frozen checks. The higher

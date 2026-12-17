@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal three Bolt spoken-configuration controls.** The
+ledger has **2,747 attempts across 2,184 configurations** and preserves
+all 2,744 earlier attempt seals. Both audio inputs scored 2/2 fields,
+and the omitted input returned exact nulls with zero audio tokens.
+[Current tables](../reports/2026-12-17-experiment-tables-bolt-e4b-4k-audio-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bolt-e4b-4k-audio-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bolt-e4b-4k-audio-adoption.json)
+
 **17 December. Seal the 3.5 GiB Bonsai plain replay.** The ledger has
 **2,744 attempts across 2,181 configurations**. The new arm completed
 the same 788-token answer as the 2.75 GiB reference and independently

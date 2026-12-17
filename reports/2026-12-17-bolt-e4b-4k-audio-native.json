@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-17",
+  "model": "NVIDIA Nemotron 3.5 Bolt E4B Q4_K_M",
+  "context_tokens": 4096,
+  "deadline_seconds": 600,
+  "profile_args": [
+    "llama-server.exe",
+    "--model",
+    "Nemotron-3.5-Bolt-E4B-Q4_K_M.gguf",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--alias",
+    "lab-bolt-e4b-cpu4k-bounded-audio",
+    "--parallel",
+    "1",
+    "--device",
+    "none",
+    "--gpu-layers",
+    "0",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "4",
+    "--threads-batch",
+    "4",
+    "--batch-size",
+    "16",
+    "--ubatch-size",
+    "16",
+    "--flash-attn",
+    "off",
+    "--cache-type-k",
+    "f16",
+    "--cache-type-v",
+    "f16",
+    "--no-kv-offload",
+    "--no-op-offload",
+    "--no-host",
+    "--load-mode",
+    "mmap",
+    "--lazy-mode",
+    "auto",
+    "--no-repack",
+    "--no-warmup",
+    "--jinja",
+    "--cache-ram",
+    "0",
+    "--ctx-checkpoints",
+    "0",
+    "--fit",
+    "off",
+    "--no-context-shift",
+    "--spec-type",
+    "none",
+    "--offline",
+    "--no-ui",
+    "--verbosity",
+    "4",
+    "--mmproj",
+    "Nemotron-3.5-Bolt-E4B-mmproj-BF16.gguf",
+    "--no-mmproj-offload"
+  ],
+  "plan_sha256": "84a86c09bb5aaf31dff970f5b24bec67fb215f6a9da2b7e01a23355fdf3db82f",
+  "runtime_sha256": "e2f930d1f7a7d8207c4f8ee4185fb4b6cc3f76614d8e3a6e101d02378447c6db",
+  "controller_sha256": "326a4632001ad0fa9dfb292921c5f2407cfe33166d08442bf4abe6bfa70f29b5",
+  "projector_sha256": "c63a6789192d19d8880b0a63c2d56cbda10a3e8f647ed3fd25deceb0bd00244b",
+  "load_floors": {
+    "load_min_ram_free_gib": 7.0,
+    "stop_min_ram_free_gib": 3.25,
+    "load_min_commit_available_gib": 8.0,
+    "stop_min_commit_available_gib": 5.75,
+    "load_min_vram_free_mib": 1024,
+    "stop_min_vram_free_mib": 400,
+    "stop_gpu_c": 84
+  },
+  "observed_modalities": {
+    "audio": true,
+    "vision": true
+  },
+  "event_history_unchanged": true,
+  "owned_job_sha256": "af60672abd88485769ce9c9edf458caef2c57eb14e7efca680addb69987f4ff9",
+  "native_result_sha256": "23bab864a7d504fa04eaefcba7e1def22e9039c8a81f1777e07927de7a126bb0",
+  "peak_commit_job_bytes": 1644736512,
+  "minimum_available_ram_gib": 4.882038116455078,
+  "minimum_available_commit_gib": 9.937637329101562,
+  "maximum_working_set_gib": 2.000019073486328,
+  "native_requests": 3,
+  "ready_seconds": 7.890999999945052,
+  "cases": {
+    "omitted-audio": {
+      "outcome": "complete",
+      "terminal_verified": true,
+      "media_present": false,
+      "grade": {
+        "strict_json": true,
+        "exact": true,
+        "matched_fields": {
+          "label": true,
+          "retries": true
+        }
+      },
+      "finish_reason": "stop",
+      "usage": null,
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 48,
+        "prompt_ms": 1811.945,
+        "prompt_per_token_ms": 37.74885416666667,
+        "prompt_per_second": 26.490870307873582,
+        "predicted_n": 12,
+        "predicted_ms": 12631.666,
+        "predicted_per_token_ms": 1148.3332727272727,
+        "predicted_per_second": 0.8708273318816379
+      },
+      "wall_timing": {
+        "wall_seconds": 14.51500000001397,
+        "finish_reason": "stop",
+        "first_event_seconds": 1.875,
+        "first_content_seconds": 1.875,
+        "error": null
+      },
+      "request_sha256": "73b7b63face9b54aa7f67dbd0cf7ad7ebb96a015155d3934f61c5ad27ebb4105",
+      "source_packet_sha256": "f045fb28b011676d2fa15a5e3776d0d93fe0bb62e16f9a72aeb63f8083243b9f",
+      "response_sha256": "07d99ca7d5770678d19dabd2993845ede21dfcbe1b1dcbe5c7cafd26a2938830",
+      "native_request_log_sha256": "6da1cec2d8543c282f65d3e35d53c72971fd71ca91ab19dd071a138bc2d5d454",
+      "completed_media_review": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 0,
+        "decoded_media_batches": 0,
+        "decoded_media_tokens": 0,
+        "request_encoder_trace_lines": 0
+      },
+      "stream_usage_requested": false,
+      "stream_sha256": "cceb7b627c3fdaa18122abd6463dff7cfed9a4e8e32b877119e86af3e0eee101"
+    },
+    "spoken-config-original": {
+      "outcome": "complete",
+      "terminal_verified": true,
+      "media_present": true,
+      "grade": {
+        "strict_json": true,
+        "exact": true,
+        "matched_fields": {
+          "label": true,
+          "retries": true
+        }
+      },
+      "finish_reason": "stop",
+      "usage": null,
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 204,
+        "prompt_ms": 5763.19,
+        "prompt_per_token_ms": 28.25093137254902,
+        "prompt_per_second": 35.397063084854054,
+        "predicted_n": 20,
+        "predicted_ms": 21037.594,
+        "predicted_per_token_ms": 1107.2417894736843,
+        "predicted_per_second": 0.9031451029998963
+      },
+      "wall_timing": {
+        "wall_seconds": 26.859000000054948,
+        "finish_reason": "stop",
+        "first_event_seconds": 5.827999999979511,
+        "first_content_seconds": 5.827999999979511,
+        "error": null
+      },
+      "request_sha256": "20c25577fe8c5f400e1fba64447ce4d42ae104a248aa9ca93ec6c7c88a4a8428",
+      "source_packet_sha256": "e48d9c354575530ad47159c5414ecd5ba55cfbb2b7d914ce655f44d8ade5649a",
+      "response_sha256": "e6c6260de41c5c7cf73d07cb068e5f40f979668328ea2dfc7d401efe44decb2b",
+      "native_request_log_sha256": "92985cb6b9ad28c942ce63e6146871b4b001ed8f8bb7771daa88822c10a2a932",
+      "completed_media_review": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 1,
+        "decoded_media_batches": 10,
+        "decoded_media_tokens": 154,
+        "request_encoder_trace_lines": 1
+      },
+      "stream_usage_requested": false,
+      "stream_sha256": "4a0a8961f5a8163ff04ad4b182ff0f8fd99a1ab168ca55e22cb811f849678b03"
+    },
+    "spoken-config-replacement": {
+      "outcome": "complete",
+      "terminal_verified": true,
+      "media_present": true,
+      "grade": {
+        "strict_json": true,
+        "exact": true,
+        "matched_fields": {
+          "label": true,
+          "retries": true
+        }
+      },
+      "finish_reason": "stop",
+      "usage": null,
+      "native_timing": {
+        "cache_n": 0,
+        "prompt_n": 206,
+        "prompt_ms": 5824.638,
+        "prompt_per_token_ms": 28.274941747572814,
+        "prompt_per_second": 35.36700478209976,
+        "predicted_n": 19,
+        "predicted_ms": 19285.957,
+        "predicted_per_token_ms": 1071.4420555555555,
+        "predicted_per_second": 0.9333215873083198
+      },
+      "wall_timing": {
+        "wall_seconds": 25.17200000002049,
+        "finish_reason": "stop",
+        "first_event_seconds": 5.891000000061467,
+        "first_content_seconds": 5.891000000061467,
+        "error": null
+      },
+      "request_sha256": "3be6ff940468d7d40c0facf117084f02b481afcb75851eee381adfc1c229384b",
+      "source_packet_sha256": "ae614552139de3100dda371bf856d683672fd569416c06d60a8d15c1016d2330",
+      "response_sha256": "ba03c795488b9197869597c02cf289156b149a6dfb1871083094492c3e6c3641",
+      "native_request_log_sha256": "0c59ec88e50158b1b408b68c6231f6162310119d8cde94765d2e19b1e63013f4",
+      "completed_media_review": {
+        "media_matches_packet": true,
+        "decode_sequence_complete": true,
+        "completed_media_chunks": 1,
+        "decoded_media_batches": 10,
+        "decoded_media_tokens": 156,
+        "request_encoder_trace_lines": 1
+      },
+      "stream_usage_requested": false,
+      "stream_sha256": "d8a4e4d13b0ba9d63709cc39b407c6fb73cc7bced1fd425aea6a17b35e64ce71"
+    }
+  },
+  "server_error_observed": false,
+  "stop_reason": "param1-cpu-short-worker-finished"
+}

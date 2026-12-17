@@ -1,5 +1,17 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 05:31 IST | Use the eligible native slot for the pending Bolt audio capability | [Closed Bolt controls](../reports/2026-12-17-bolt-e4b-4k-audio.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local coding lab update
+
+- Qwen4's idle observer peaked at 11.689 GiB available commit. The lab released that pre-admission observer to run Bolt. The editor case remains open and your apps stayed open.
+- Bolt read both short recordings and returned the exact label and retry count. With no recording it returned nulls. All three native responses were verified and added to the matrix.
+- The original audio packets omitted token-usage events. The audit now checks the complete text and stop-event timings for these packets. Eleven focused tests passed.
+```
+
 | 2026-12-17 05:20 IST | Complete the Bonsai residency trial, grade the result and move to Qwen4 | [Verified native run and grade](../reports/2026-12-17-bonsai-plain-ws35-native.json) |
 
 #### G. Manager Copy Block

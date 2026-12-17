@@ -65,10 +65,10 @@ def score(result: dict, expected: dict) -> dict:
     }
 
 
-def check_stream(raw: str, response: dict, answer: str, deadline: float) -> bool:
+def check_stream(raw: str, response: dict, answer: str, deadline: float, *, require_usage: bool = True) -> bool:
     """Reassemble one direct chat-completion answer within the original deadline."""
     fragments = []
-    finish_seen = False
+    finish_event = None
     usage_event = None
     previous_seconds = -1
     for line in raw.splitlines():
@@ -83,7 +83,7 @@ def check_stream(raw: str, response: dict, answer: str, deadline: float) -> bool
         for choice in event.get("choices", []):
             delta = choice.get("delta", {})
             content = delta.get("content")
-            if delta.get("tool_calls") or choice.get("index", 0) != 0 or finish_seen:
+            if delta.get("tool_calls") or choice.get("index", 0) != 0 or finish_event is not None:
                 return False
             if content is not None:
                 if not isinstance(content, str):
@@ -93,14 +93,18 @@ def check_stream(raw: str, response: dict, answer: str, deadline: float) -> bool
             if reason is not None:
                 if reason != "stop":
                     return False
-                finish_seen = True
+                finish_event = event
         if event.get("usage") is not None:
             usage_event = event
-    return (
-        finish_seen and "".join(fragments) == answer and usage_event is not None
-        and usage_event["usage"] == response.get("usage")
-        and usage_event.get("timings") == response.get("timings")
-    )
+    if finish_event is None or "".join(fragments) != answer:
+        return False
+    if usage_event is not None:
+        return usage_event["usage"] == response.get("usage") and usage_event.get("timings") == response.get("timings")
+    # A request that omitted include_usage can carry timings on the stop event.
+    choices = response.get("choices", [])
+    return (not require_usage and response.get("usage") is None and len(choices) == 1
+            and choices[0].get("finish_reason") == "stop" and isinstance(response.get("timings"), dict)
+            and finish_event.get("timings") == response["timings"])
 
 
 def check_request(request: dict, pins: dict, *, supplied: bool) -> bool:
