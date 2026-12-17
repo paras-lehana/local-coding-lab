@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 08:16 IST | Continue the full model checklist, check safe memory headroom, and compare Bonsai's native effort | [Task log](tasks.md) |
+
 | 2026-12-17 07:45 IST | Reread the approach, review eleven December articles and continue the test plan | [Task log](tasks.md) |
 
 | 2026-12-17 07:04 IST | Continue the checklist, measure safe memory release and move to the next model | [Task log](tasks.md) |
@@ -12872,3 +12874,16 @@ What's next
 - Compare the top models on a saved edit after changing a project instruction.
 - Measure whether faster runtimes and less reasoning preserve correct answers on the same task.
 ```
+
+## 17 December · Qwen4 admission and Bonsai effort controls
+
+The owner asked to continue all model checklists autonomously, use safe memory
+release where practical, and advance once each test is reviewed. Qwen4's editor
+window deferred at 11.31 GiB available commit. All 18 samples met the physical
+RAM floor, and zero requests were sent. The watcher and its child held about
+44 MiB private memory during the window, far below the observed commit gap.
+The successor is the installed Bonsai checkpoint. Its live templates differ
+between `xhigh` and `medium` and preserve the four supplied files. The native
+runtime confirmed the 256-token cap after dispatching `xhigh`. The matching
+`medium` arm remains queued for fresh admission and the isolated grade.
+[Verified handoff](../reports/2026-12-17-qwen4-editor-bonsai-effort-serial-handoff.json)

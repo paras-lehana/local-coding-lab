@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 08:16 IST. Close the Qwen4 admission window and start the matched Bonsai effort test.**
+All 18 samples met the physical RAM requirement. Available commit peaked at
+11.31 GiB against a 12 GiB requirement. The editor sent zero requests. The
+previous compact Qwen closure and Windows event history verified before the
+successor launched. The two Bonsai effort renders differ and contain all
+four exact source bodies. `xhigh` is running at a 256-token reasoning cap,
+with `medium` reserved for the exact follow-up. No code grade yet.
+[Admission and successor pins](../reports/2026-12-17-qwen4-editor-bonsai-effort-serial-handoff.json)
+
 **17 December 08:05 IST. Complete the fast Qwen3 control.** The matched
 Qwen3 0.6B Q8 response finished in 6.85 seconds, returned the starter
 function body and scored 0/6. The first Job helper rejected its duration

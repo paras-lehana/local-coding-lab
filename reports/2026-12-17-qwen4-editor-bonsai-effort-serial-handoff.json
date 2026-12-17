@@ -1,0 +1,49 @@
+{
+  "model": "Qwen4-35B-A3B Q4_K_M",
+  "result": {
+    "outcome": "capacity-deferred-before-fresh-admission",
+    "workbench_opened": false,
+    "native_requests": 0
+  },
+  "reviewed_profiles": [
+    {
+      "working_set_gib": 3.0,
+      "available_ram_gib": 9.0
+    },
+    {
+      "working_set_gib": 2.0,
+      "available_ram_gib": 8.0
+    },
+    {
+      "working_set_gib": 1.25,
+      "available_ram_gib": 7.25
+    },
+    {
+      "working_set_gib": 1.0,
+      "available_ram_gib": 7.0
+    }
+  ],
+  "qwen4_plan_sha256": "504a4785898c8cffeeb7cbd28b712b549ba2e762315ceb4d727aea0e19db701a",
+  "qwen4_result_sha256": "9ddc277f9e578795c90af0f68c400b5b4023e8eb67c93a8cf7c70cecc382ea5f",
+  "qwen4_watcher_samples_sha256": "8a974f8ea0b153a150262f5bc7df764b8e741dd4c7952d9971d9fa90ef7edac7",
+  "sample_count": 18,
+  "sampling_span_seconds": 409.31710147857666,
+  "physical_entry_floor_gib": 7.0,
+  "commit_entry_floor_gib": 12.0,
+  "samples_passing_physical_floor": 18,
+  "samples_passing_commit_floor": 0,
+  "peak_physical_ram_gib": 8.107952117919922,
+  "peak_available_commit_gib": 11.31064224243164,
+  "shortfall_at_peak_commit_gib": 0.6893577575683594,
+  "last_closed_model_report_sha256": "9ee22cbcd63e4e0de77a8ce1a840ac7d6a205084b3837fa5ec35d61e3c427cc5",
+  "next_effort_plan_sha256": "7e188093cc1ded626ef504bdeecc5e0166df967e21f3c55e7f0c872c17c145ee",
+  "successor_efforts": [
+    "xhigh",
+    "medium"
+  ],
+  "successor_caps": {
+    "reasoning_tokens": 256,
+    "total_tokens": 2048,
+    "whole_request_seconds": 1200
+  }
+}
