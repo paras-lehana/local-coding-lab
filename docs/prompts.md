@@ -13797,3 +13797,52 @@ the original deferrals and publish any later actual responses separately.
 ```text
 The smallest Qwen copied the Hindi filename correctly with and without an explicit verbatim instruction. Both took under two seconds. That is a strong literal-copy result, with coding and file retrieval tracked separately. The Q4 and Q6 comparison continues when the existing memory floor is met.
 ```
+
+## 17 December · Recheck archived instruction and file evidence
+
+### A. Request
+
+Continue the full checklist and make progress on instruction accuracy while
+observed available RAM is below the next native profile's entry floor.
+
+### B. Method
+
+Used the frozen six-file fixture and verified the original request, stream
+and rubric receipts for seven archived attempts. Graded native visible text
+whole. In two cases scored a second diagnostic on unchanged contents within
+a complete JSON fence.
+
+### C. Results
+
+Qwen3 4B and 1.7B each had 4/9 facts and 1/8 citations with three and six
+file bodies delivered, respectively. Granite read one file and scored
+2/9 and 0/8. The Phi-4-mini native final showed zero reads, and its extracted
+fence contents scored 2/9 and 0/8. The Devstral 4.5 GiB final was malformed,
+and the 1.5 GiB run reached the deadline with 162 visible characters. Gemma 3
+12B received all six source bodies in the completed staged replay. Its
+unchanged fence contents scored 8/9 and 7/8 after the whole response failed
+JSON parsing. [Wire audit](../reports/2026-12-17-historical-six-file-wire-review.md)
+
+### D. Additional findings
+
+Source delivery, correct facts, exact citations and output conformance can
+fail independently. The Gemma replay executed no new reads. The audit ran
+no native requests and executed no model-generated code.
+
+### E. Pending
+
+Record the remaining exact-copy precision controls, Sarvam coding and cue,
+and a successful Qwen4 reread and saved edit when their admission floors
+are met. Expanded model checklists remain open.
+
+### F. Follow-up
+
+Use the archived request and answer split in future six-file runs. Check
+the complete text and protect the independent source-delivery evidence in
+the native and editor records.
+
+### G. Manager copy
+
+```text
+I checked seven archived replies at the request and stream level. Several models had every file body and still lost facts, returned weak citations or broke the output format. The coverage table now records each of those outcomes separately. Native benchmark totals are unchanged.
+```

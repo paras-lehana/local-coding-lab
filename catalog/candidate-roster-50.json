@@ -2186,7 +2186,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "baseline-failed3of6reads-see-report",
+        "actual_file_grounding": "Q6 GPU16K native result had 3/6 exact sources in the final request, 4/9 facts and 1/8 citations. Strict schema and exact source inventory failed.",
         "common_coding": "Q6 GPU16K delivered all 12 answers and reached all frozen verdicts, with no full task pass. Its interval implementation passed 98/105 in 4.72 seconds, including two mutation failures after equal outputs. Separate CSV boundary checks on exact archived sources: Qwen3 4B Instruct 2507 Q6 0/32. Supplemental weighted scheduling: Instruct 2507 Q6 returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs. Instruct 2507 Q6 passed 3/4 complete dependency-scale cases.",
         "long_context": "1K-and12K-supplied-context-tested",
         "useful_precision_and_settings": "Q6-GPU37-q8KV16K-tested; other-arms-pending",
@@ -2206,6 +2206,10 @@
         "seeds_and_held_out": {
           "evidence_reference": "reports/2026-12-14-pagination-mixed-field-holdout-wasi.json",
           "evidence_sha256": "d3469584151bc27dd6bb52e891b02cd538d206ad1bab431a2c365ba8fa940b99"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
+          "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
         }
       }
     },
@@ -2671,7 +2675,7 @@
         "status": "incomplete",
         "artifact_identity": "Publisher and quantizer revisions and exact local IQ2_XXS SHA-256 verified",
         "native_response": "Exact greeting and Hindi path at 4.5 GiB resident. In a separate 1.5 GiB match, default 253.74/290.89 s and concise explicit 14.03/25.73 s returned the same exact literals.",
-        "actual_file_grounding": "Six exact tool-return bodies reached the 1,451-token final at both 4.5 and 1.5 GiB resident. The matched 4.5 GiB run completed in 981.84 s with invalid JSON and no fact or citation grade. At 1.5 GiB the 1,200.14 s cutoff left a partial final.",
+        "actual_file_grounding": "Both archived 4K CPU final requests contained 6/6 exact sources. The 4.5 GiB run stopped with invalid JSON. A separate opening-object diagnostic scored 6/9 facts and 0/8 citations. The 1.5 GiB run reached its deadline with 162 visible characters and no final grade.",
         "common_coding": "The unchanged source-only SQLite interval query passed 0/20 frozen checks. Python TTL/LRU reached the 1,200 s deadline with unfinished code. The remaining coding tasks and a saved edit are pending.",
         "long_context": "Measured 320 MiB CPU f16 at 2K, 640 MiB at 4K and 1451 actual input tokens. Extended occupied context and changed-rule comparison pending.",
         "useful_precision_and_settings": "2K CPU f16 IQ2_XXS. The matched concise-system condition reduced native input from 1,233 to 19 tokens for READY and 1,254 to 40 for the Hindi path. Both arms completed exact. Empty and fixture-system, alternate KV and Q4 trials pending.",
@@ -2681,6 +2685,7 @@
         "report_retirement_review": "Pending after completion of the new native source and code tests",
         "full_checklist_complete": false
       },
+      "checklist_evidence": {"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
       "model_report": "docs/model-research/2026-12-10/devstral-small-2507-iq2.md",
       "evidence_reference": "reports/2026-12-10-devstral-small2507-iq2-cpu-short.json",
       "tested_artifact": {
@@ -3120,7 +3125,7 @@
         "status": "incomplete",
         "artifact_identity": "Publisher, converter revision and the exact complete local IQ2_XXS file pinned and verified",
         "native_response": "Exact READY in 3.485 s. The Hindi literal finished in 21.015 s and altered the protected filename.",
-        "actual_file_grounding": "Actual 4K linked-file workflow read 1/6 exact sources and scored 2/9 facts, 0/8 grounded citations.",
+        "actual_file_grounding": "The 4K CPU linked-file workflow delivered only AGENTS.md (1/6 exact sources) to the final request. The raw final scored 2/9 facts and 0/8 citations. Strict schema and exact source inventory failed.",
         "common_coding": "Frozen SQL and TTL/LRU both finished at CPU4K. Both failed source-only format. Original source is reviewed for isolated grading.",
         "long_context": "Measured 32.00 MiB at 2K and 64.00 MiB at 4K for f16 attention. Recurrent state was 147.48 MiB in both. Longer occupied retention pending.",
         "useful_precision_and_settings": "IQ2_XXS CPU-only 4 GiB resident. Cache, placement, sampler and publisher Q4 variants remain pending.",
@@ -3130,6 +3135,7 @@
         "report_retirement_review": "Verified weight retained while the frozen code screen and longer-context checks remain open.",
         "full_checklist_complete": false
       },
+      "checklist_evidence": {"actual_file_grounding": {"evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json", "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"}},
       "model_report": "docs/model-research/2026-12-11/granite4-h-small-iq2.md",
       "evidence_reference": "reports/2026-12-11-granite-h-small-iq2-cpu2k-qualification.json",
       "tested_artifact": {
@@ -3236,7 +3242,7 @@
         "status": "incomplete",
         "artifact_identity": "own-full-hash-header-runtime-template-verified",
         "native_response": "observed-cpu4k-greeting-and1k",
-        "actual_file_grounding": "baseline-zero-reads-falseclaim-v3-serving-failure-unscored",
+        "actual_file_grounding": "The original CPU16K terminal reply had zero proved file reads and failed whole-reply JSON parsing. Its unchanged whole-fence contents scored 2/9 facts and 0/8 citations. The separate tool-bridge parser failure remains distinct.",
         "common_coding": "Phi-4-mini Q8 CPU4K reached the original frozen TTL/LRU suite and scored 8/34. The Q4 reply stopped at source screening, then scored 33/34 with a print-enabled diagnostic evaluator. Q6 source-screen and diagnostic outcomes remain separate. Separate CSV boundary checks on exact archived sources: Phi-4-mini Q6 0/32. Supplemental weighted scheduling returned 3 of three exact profits and changed every input list. Both 512-job cases reached the line limit without a profit verdict. Initial CPU Q6 passed 0/4 complete dependency-scale cases. Follow-up CPU Q6 passed 0/4 complete dependency-scale cases.",
         "long_context": "1k-replay-cache1-1011-412-0-format-fail-omission-pass-longer-untried",
         "useful_precision_and_settings": "partial-or-not-tried",
@@ -3252,6 +3258,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-dependency-scale-archive.json",
           "evidence_sha256": "3a428c20b0c46a2ba192689174d91e624cf2e74f2e7bfa8483ea360a77626185"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
+          "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
         }
       }
     },
@@ -3344,7 +3354,7 @@
         "status": "incomplete",
         "artifact_identity": "verified-full-local-sha",
         "native_response": "complete-exact-English-and-Hindi-literals-on-CPU",
-        "actual_file_grounding": "all-six-prefilled-with-full-swa-final-deadline",
+        "actual_file_grounding": "A completed CPU4K replay submitted all 6/6 exact source bodies at 1,739 input tokens. The raw fenced answer failed JSON parsing. Unchanged fence contents scored 8/9 facts and 7/8 citations. Replay executed zero live reads. The original staged archive captured five read replies.",
         "common_coding": "frozen-ttl-lru-4-of-34",
         "long_context": "4k-f16-q8-actual-1k-pair-extended-cold-and-edit-pending",
         "useful_precision_and_settings": "three-residency-conditions-and-default-full-swa-pair",
@@ -3364,6 +3374,10 @@
         "live_vscode_latest": {
           "evidence_reference": "reports/2026-12-16-continue-matched-read-only.json",
           "evidence_sha256": "fe32a967b24d1b50925a6f71ccd84dfa4c165831b44639e2aa9b6ed37fe8873c"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
+          "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
         }
       }
     },
@@ -3484,7 +3498,7 @@
         "status": "incomplete",
         "artifact_identity": "recorded",
         "native_response": "observed-see-report",
-        "actual_file_grounding": "baseline-failed-see-report",
+        "actual_file_grounding": "Q6 GPU16K native result had 6/6 exact sources in the final request, 4/9 facts and 1/8 citations. Strict schema and exact source inventory failed.",
         "common_coding": "At the same 2,048-token output cap, Q6 GPU16K off returned all 12 complete answers and reached all frozen verdicts. Native uncapped returned zero visible finals. The 512-token reasoning ceiling returned ten complete answers; nine reached full grades. In separate virtual-time worker-pool checks, thinking off passed one of three and cap-512 passed zero of three. The original capped Node grade remains unset. Separate CSV boundary checks on exact archived sources: Qwen3 1.7B Q6, off 0/32, Qwen3 1.7B Q6, thinking cap 512 0/32. Supplemental weighted scheduling: Q6 thinking off returned 0 correct profits in 5 numerical verdicts and preserved 0 of five inputs. Q6 reasoning cap 512 returned 0 correct profits in 3 numerical verdicts and preserved 0 of five inputs. Q6 cap-512 passed 1/4 complete dependency-scale cases. Q6 thinking-off passed 0/4 complete dependency-scale cases. A Windows Node replay confirmed a missing full-suite verdict and 6/10 passing named cases with a 250 ms liveness deadline (4 explicit liveness deadlines).",
         "long_context": "1K-and12K-supplied-context-tested",
         "useful_precision_and_settings": "OFF-ON-uncapped-and-cap512-tested; other-arms-pending",
@@ -3500,6 +3514,10 @@
         "common_coding": {
           "evidence_reference": "reports/2026-12-14-worker-pool-windows-named-liveness-checklists.json",
           "evidence_sha256": "0a55a126ff895f73c8b08b068f49cd5484277ca42b24f05d8d566dadba90abe9"
+        },
+        "actual_file_grounding": {
+          "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
+          "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
         }
       }
     },

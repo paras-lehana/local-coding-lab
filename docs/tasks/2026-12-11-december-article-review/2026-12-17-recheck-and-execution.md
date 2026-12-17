@@ -328,6 +328,15 @@ engine or workbench remained to close. The 1.25 GiB Sarvam retry is
 registered at its existing 6.25 GiB RAM and 8 GiB commit entry floors.
 [Quant watch, remaining work and resource evidence](../../../reports/2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json)
 
+**Archived grounding check.** Seven attempts from six checkpoints now have
+separate evidence for source delivery, raw final grading and any separately
+scored extraction. Qwen3 1.7B received all six sources and scored 4/9 facts
+and 1/8 citations, matching the 4B condition that received three. The Gemma
+3 12B staged replay contained all six source bodies and its unchanged JSON
+fence contents earned 8/9 and 7/8, while the whole reply failed parsing.
+This offline review ran zero native requests and leaves native totals and
+open editor tasks unchanged. [Archived grounding audit](../../../reports/2026-12-17-historical-six-file-wire-review.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
