@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Deliver the four-attachment implementation.** The CPU
+profile returned valid raw Python and passed 6/6 checks after 789.98 s.
+The terminal stream preserved all four frozen sources and used 214
+generated tokens. The 3.5 GiB profile with one MTP proposal accepted
+104 of 109 draft tokens. Live file discovery, read recovery and saved
+changes remain separate. [Verified native answer and grade](../../../reports/2026-12-17-bonsai-four-attachment-implementation.md)
+
 **17 December. Queue the same four-attachment implementation.**
 The installed PTQ1_0 CPU profile uses the verified 3.5 GiB working-set
 ceiling and one MTP proposal. It receives the same four file contents

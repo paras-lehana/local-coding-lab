@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal Bonsai's completed four-file implementation.** The
+matrix now has **2,753 attempts across 2,190 configurations** and retains
+all 2,752 earlier attempt seals. Bonsai returned raw Python and passed
+all six isolated merge behavior groups. [Current tables](../reports/2026-12-17-experiment-tables-bonsai-four-attachment-implementation-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-four-attachment-implementation-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-four-attachment-implementation-adoption.json)
+
 **17 December. Seal the matched 2,048-token LFM3 Q6 reply.** The matrix
 contains **2,752 attempts across 2,189 configurations**, preserving all
 2,751 earlier seals. Doubling the reply limit delivered the same initial

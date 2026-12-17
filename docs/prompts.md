@@ -8,12 +8,12 @@
 Local model evaluation, 17 December
 
 What's done
-- Verified Bonsai had started generating on the four exact project files.
+- Bonsai returned valid raw Python from all four exact project files and passed all six behavior checks in 13 minutes 10 seconds.
 - Registered Compact32 Inkling for the same task at two qualified sizes.
 - Linked the measured LFM3 reply limits and Qwen3.5 screenshot results to their checklist entries.
 
 What's next
-- Seal Bonsai's complete or interrupted reply before moving to an eligible Qwen4 editor or Inkling coding run.
+- Advance from the sealed Bonsai result to an eligible Qwen4 editor or Inkling coding run.
 ```
 
 | 2026-12-17 06:19 IST | Continue the full checklist and report the article-driven work, measured ranks and next feasible test | [Updated rankings and checkpoint](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |

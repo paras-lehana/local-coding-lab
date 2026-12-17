@@ -4,7 +4,7 @@
 
 All eleven article summaries and decisions are linked in the
 [article index](../../../articles.md#december-article-by-article-review).
-The canonical matrix now has **2,752 attempts across 2,189 configurations**
+The canonical matrix now has **2,753 attempts across 2,190 configurations**
 for **58 response-observed trained checkpoints**. All expanded checklists
 remain open. Bonsai's four matched residency and draft cells independently
 passed 34/34. Bolt's screenshot replay finished with 11/12 fields and a
@@ -24,12 +24,14 @@ reply limit took 168.03 s and yielded 8,932 characters without a usable
 source file. Bonsai PTQ1_0 gets the identical source and 2,048-token cap
 with its one-proposal CPU profile. [Paired output comparison](../../../reports/2026-12-17-lfm3-q6-implementation-output2048.md)
 
-The Bonsai CPU comparison has dispatched. Its exact render preserves the
-four-file prompt at **501 input tokens** with thinking off, a **2,048-token**
-reply cap and **1,200 s** deadline. A separate lightweight observer checks
-the original stream and owned Job closure. The two setup-only checks sent
-zero requests. The second was a misplaced call to an unbound history
-validator. The corrected handoff retained all 78 records with no new stop.
+The Bonsai CPU comparison returned valid raw Python and passed all six
+isolated merge checks in **789.98 s**. Its exact render used **501 input
+tokens**, thinking off, a **2,048-token** reply cap and the **1,200 s**
+deadline. It first replied after **368.91 s** and accepted 104/109 draft
+tokens. The closed Job retained all tracked event records. The two earlier
+setup-only checks sent zero requests. A fresh Qwen4 editor profile keeps
+priority, followed by Compact32 Inkling on the same four-file task.
+[Bonsai result](../../../reports/2026-12-17-bonsai-four-attachment-implementation.md)
 
 The Tandem maintainer documents that automatic CPU/GPU expert placement
 can change greedy output across repeats as cache timing and arithmetic
@@ -126,7 +128,7 @@ citation grades unchanged. [Admission and storage evidence](../../../reports/202
 | Work | Evidence in hand | Remaining decision or test |
 |---|---|---|
 | Article intake | All eleven supplied entries have a summary, a local assessment and a test decision in the [article index](../../../articles.md#december-article-by-article-review). The two 35B spellings refer to the same open release. | Keep corrections tied to their original claims and identify the actual artifact when a new title appears. |
-| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,752 attempts and 2,189 configurations. All four matched Bonsai extended TTL/LRU settings have their own frozen grade. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
+| Local coverage | 58 distinct trained checkpoints have native replies. The expanded per-model checklist is still open for all 58. The ledger has 2,753 attempts and 2,190 configurations. All four matched Bonsai extended TTL/LRU settings have their own frozen grade. | Finish the source, code, save and model-specific capability rows. [Configuration matrix](../../experiment-matrix.md) |
 | Visual diagnostics | Bolt E4B decoded the image before a RAM stop. Qwen3.5 Q6 and Q8 copied 10/12 fields inside fenced arrays and omitted the requested top-level object. Their no-image controls invented diagnostics. | With schema and cue, Q6 and Q8 returned identical finals, passed omission and scored 10/12 fields. Q6 with the severity enum reached 12/12. [Exact enum control](../../../reports/2026-12-16-qwen35-q6-4k-typed-severity.md) Bolt audio deferred at 6.838 GiB peak available against a 7 GiB entry floor. The Q4/Q6/Q8 severity arms all scored 12/12 with the image. Q4 invented one warning without an image, while both higher quants passed exact omission. [Three-quant vision comparison](../../../reports/2026-12-16-qwen35-q4-4k-typed-severity.md) [Audio admission](../../../reports/2026-12-16-bolt-e4b-4k-audio-admission.json) [Bolt image decode](../../../reports/2026-12-16-bolt-e4b-4k-screenshot.md) · [Matched Qwen controls](../../../reports/2026-12-16-qwen35-q8-4k-typed-abstention.md) |
 | Qwen4 editor | Real source reads, exact citations and an initial saved edit have local evidence. The held-out Canvas workspace and both revision grades are prepared. | Verify the changed rule in a fresh read, the second saved patch and the current behavior in the browser. Repeat in Copilot and compare Flash-Next with the same fixture and request budget. |
 | Qwen4 scheduler | The installed CPU build, candidate default and candidate compact each returned exact READY with thinking off and high. The compact build logged its active scheduler. Its reply times were 11.00 and 42.52 s, compared with 11.43 and 43.80 s on stock. | Use one exact coding workload with each runtime before deciding whether the compact scheduler helps beyond greetings. [Native runtime comparison](../../../reports/2026-12-16-qwen4-compact-scheduler-native-comparison.md) |

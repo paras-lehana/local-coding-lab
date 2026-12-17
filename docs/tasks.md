@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December. Grade Bonsai's complete four-attachment implementation.**
+The 3.5 GiB CPU MTP profile finished in 789.98 seconds with valid raw
+Python. The unchanged reply passed all six merge checks, with 6/6 on the
+authored control and 0/6 on the buggy source. The ledger is at 2,753
+attempts across 2,190 configurations. The fresh Qwen4 editor or the
+registered Inkling comparison can now follow the clean Job closure.
+[Native result](../reports/2026-12-17-bonsai-four-attachment-implementation.md) ·
+[Next compact model](model-research/2026-12-02/inkling.md)
+
 **17 December. Pin the next coding model and reconcile checklist evidence.**
 The live Bonsai four-file request began returning text after 368.91 s.
 Both Compact32 Inkling CPU profiles for the same source and question are
