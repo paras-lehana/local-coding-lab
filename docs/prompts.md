@@ -13355,3 +13355,49 @@ resident and committed memory for each packing.
 ```text
 The published Bonsai packs use the same underlying ternary weights. The lab freed space by retiring one restorable Sarvam file and is testing whether the upstream Bonsai packing keeps the same answers with a better practical runtime. This is an engine and deployment comparison first.
 ```
+
+## 17 December 13:43 IST · Same Bonsai answer across two packings
+
+### A. Request
+
+Compare the upstream Bonsai packing with the established Prism profile,
+verify its coding output, and move on to the RAM KV and remaining pack tests.
+
+### B. Context
+
+The full stock Q2_0 file matched the publisher hash. Both profiles rendered
+501 identical input tokens from the same four project files. The stock CPU
+profile used 2.5 GiB resident and no MTP. The earlier Prism profile used
+3.5 GiB resident and one draft proposal. Both had the same sampler and
+1,200-second limit.
+
+### C. Results
+
+Stock Q2_0 answered READY in 9.67 seconds. The coding reply took 944.42
+seconds and was identical to the earlier PTQ1_0 answer. Each scored 6/6
+in an independent isolated guest run. The matrix has 2,786 attempts,
+2,222 configurations and 58 trained checkpoints with observed responses.
+
+### D. Additional findings
+
+The stock arm showed its first code sooner and finished later. The
+profiles also differ in batch size, threads, binary and drafting. Stock
+reserved 256 MiB CPU F16 KV at 4K. Its native scope ended empty with
+unchanged reviewed Windows events.
+
+### E. Pending
+
+Qwen4's next actual editor save, Bonsai's 8K cache and exact-repeat
+measurements, the draft-free packing comparison, and the full model
+checklists remain open.
+
+### F. Follow-up
+
+Measure reserved CPU KV separately from the prompt tokens each request
+uses. Verify the next edited or repeated prompt and its actual reuse.
+
+### G. Manager copy
+
+```text
+Both Bonsai packings returned identical correct code for the four-source job. The stock version used less resident memory and started writing sooner. The tested Prism profile finished sooner with drafting. We are measuring larger context and repeat reuse separately before choosing a packing.
+```

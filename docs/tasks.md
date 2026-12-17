@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 13:43 IST. Close the Bonsai four-source packing comparison.**
+Stock Q2_0 gave 6/6, emitting the identical Python answer as PTQ1_0 in
+944.42 seconds. The stock profile began writing 159.64 seconds earlier.
+The prior one-proposal PTQ1_0 condition completed 154.44 seconds faster.
+The exact grade and owned closeout are sealed in the **2,786-attempt**
+matrix. Next measure 8K cache reservation and an exact prefix repeat.
+[Matched four-source result](../reports/2026-12-17-bonsai-stockq2-four-source.md)
+
 **17 December 13:26 IST. Qualify Bonsai stock Q2_0.** The full artifact
 matched its publisher SHA-256. The 2.5 GiB CPU arm returned `READY` in
 9.67 seconds at 4K with 256 MiB CPU F16 attention KV. The Job emptied and

@@ -13,6 +13,7 @@ this PC before assigning any quality difference to the packing.
 | 3 | Prism PQ2_0 without MTP | Verify the available fork supports the exact quant and test the same inputs once disk and native admission permit. |
 | 4 | Drafting and held-out file workflow | Compare native drafting after both base profiles qualify. Test ordered rule reads, the actual save and the subsequent changed rule. |
 | 5 | Stock Q2_0 4K and 8K CPU F16 | Compare empty-slot reserved bytes with the same cold greeting, then a longer input and its exact repeat. Record real input tokens, reusable prefix, native prefill and resident/private sampling. |
+| 6 | Stock Q2_0 partial CUDA | Qualify a stock-Q2 Hadamard-compatible CUDA binary and a short low-layer greeting first. Keep one slot, 4K F16 CPU KV and drafting off. Compare offloaded layers and actual VRAM allocation at the same prompt before adding context or raising GPU residency. The earlier Bonsai GPU30/Q8 incident profile stays quarantined. |
 
 At the planning checkpoint E: had **14.79 GiB** free. The **7.15 GiB** stock
 Q2_0 file needs **19.65 GiB** to transfer while retaining the lab's normal
@@ -60,3 +61,9 @@ MTP profile. A comparison of these usable profiles keeps those factors
 visible. The 8K cache diagnostic follows the replay if it qualifies with
 the same resource floors. Slot reservation, token occupancy and process
 working set answer different questions.
+
+The four-source run closed at **944.42 seconds** and passed **6/6** with
+the same 965-character raw Python answer as PTQ1_0. Its Job ended empty.
+The retained PTQ1_0 profile with drafting completed at **789.98 seconds**.
+PQ2_0 and the matched draft-free runtime control remain open.
+[Completed four-source comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md)

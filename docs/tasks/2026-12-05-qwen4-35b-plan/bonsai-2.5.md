@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Stock Q2_0 matches the previous four-file answer.** The
+native 2.5 GiB CPU profile emitted the identical raw Python and passed
+6/6 checks. It started writing at 209.27 seconds and completed in
+944.42 seconds. The different PTQ1_0 CPU profile with one draft proposal
+started at 368.91 seconds and completed in 789.98. Both prompt renders
+contained the same 501 tokens. [Exact packing comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md)
+
 **17 December. Upstream stock Q2_0 returns the exact greeting.** The
 verified 7.15 GiB file served `READY` in 9.67 seconds on CPU in a 4K
 slot with 256 MiB F16 KV and a 2.5 GiB resident cap. The owned scope

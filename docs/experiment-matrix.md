@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add the Bonsai stock Q2_0 packing results.** The lab has
+**2,786 attempts across 2,222 configurations** and retains all 2,784
+earlier seals. Stock Q2_0 passed the exact greeting and delivered the
+same 6/6 raw Python answer as the PTQ1_0 reference on four supplied files.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-stockq2-packing-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-stockq2-packing-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-stockq2-packing-adoption.json)
+
 **17 December. Add QAD's matched 8K Continue result.** The lab has
 **2,784 attempts across 2,220 configurations** with every earlier seal
 preserved. The 8K user turn remained throughout the 12-request workflow,

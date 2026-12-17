@@ -3,7 +3,7 @@
 ## Latest coverage and decision
 
 The checked matrix has **58 distinct trained checkpoints with a native
-response**, **2,784 attempts** and **2,220 configurations**. The expanded
+response**, **2,786 attempts** and **2,222 configurations**. The expanded
 checklist remains open for every checkpoint. Qwen4-35B-A3B Q4 high/512
 still leads the instruction-heavy editor category. LFM3 QAD is a compact
 fallback with one verified 5/5 Apply save. Its 8K Agent retained the
@@ -13,11 +13,12 @@ the final accepted Python kept an obsolete cap and scored 4/5.
 [Separate Apply control](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md) ·
 [8K saved-code recheck](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md)
 
-The next comparison separates one checkpoint from its different storage
-and kernel formats. Bonsai stock Q2_0 has a full matching publisher hash.
-Compare it with its existing PTQ1_0 results before deciding whether to
-make disk space for PQ2_0. Qwen4's changed-policy editor test keeps the
-first eligible slot at its verified commit threshold.
+Stock Q2_0 and PTQ1_0 returned the same independently tested 6/6 raw
+Python. Stock Q2_0 started earlier. The tested PTQ1_0 configuration with
+one draft proposal completed sooner. Measure 8K cache reservation and
+prefix reuse before rotating a weight for the PQ2_0 comparison. Qwen4's
+changed-policy editor test keeps the first qualifying slot.
+[Closed four-file packing comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md) ·
 [Stock Q2_0 and PQ2_0 plan](2026-12-17-bonsai-packing-rotation.md)
 
 ## December 17 coverage checkpoint

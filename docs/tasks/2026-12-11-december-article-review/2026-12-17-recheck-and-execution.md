@@ -4,7 +4,20 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,777 attempts across 2,213 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+The canonical matrix contains **2,786 attempts across 2,222 configurations**.
+All **58 distinct trained checkpoints** produced a native reply. All
+expanded checklists still have open items. Qwen4 leads the verified
+instruction-heavy editor tests and keeps priority at the 12 GiB commit
+gate. Bonsai stock Q2_0 passed its CPU greeting and matched the PTQ1_0
+four-source code, with both grading 6/6. Sarvam-M's exact file was
+retired after its pinned restore and report checks.
+[Matrix](../../experiment-matrix.md) · [Current Bonsai packing work](2026-12-17-bonsai-packing-rotation.md)
+
+The Compact32 cap32 retry finished in 311.70 seconds with 6/6 behavior
+groups and matched the visible prefix of the first, RAM-interrupted
+attempt. The canonical configuration retains both independently sealed
+attempts.
+[Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
 
 **07:58 IST. Sarvam-M's four-file result is closed and sealed.** Three samples admitted the existing 3.5 GiB resident profile. Qwen4's editor did not meet 12 GiB available commit. Sarvam rendered all four source bodies and 478 input tokens, then finished in 347.97 seconds. The raw reply failed syntax. The unchanged Python fragment passed 1/6 behavior groups as a diagnostic. Qwen4's unchanged dedicated editor profiles are registered and retain priority. [Sarvam-M results](../../../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
 
@@ -226,6 +239,14 @@ verification, native greeting and matched benchmark remain separate.
 with drafting off. Its saved-code and timing outcomes are still open.
 [Stock Q2_0 native qualification](../../../reports/2026-12-17-bonsai-stockq2-greeting.md)
 
+**13:43 IST.** Both Bonsai profiles delivered the exact same raw Python
+and graded 6/6. Stock Q2_0 reached the first visible code at 209.27 s and
+finished at 944.42 s. The 3.5 GiB PTQ1_0 run with drafting took 789.98 s
+and began at 368.91 s. Qwen4's changed-policy editor trial still has first
+priority if admitted. The next compact test measures longer CPU KV and
+prefix reuse on the stock packing.
+[Completed four-source comparison](../../../reports/2026-12-17-bonsai-stockq2-four-source.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
@@ -238,8 +259,8 @@ with drafting off. Its saved-code and timing outcomes are still open.
 
 ## Serial order for the next operator
 
-1. Recheck the exact preceding Job receipt and reviewed Windows event history. Take fresh physical RAM, commit and free-disk samples with the existing apps open. The 07:37 sample showed about **8.01 GiB** physical RAM available, **11.21 GiB** host commit headroom and **15.48 GiB** free on E:. Keep the registered admission thresholds. Use the active profile's separate disk, RAM and commit gates.
-2. If the existing Qwen4 editor admission holds, use the reviewed 8K CPU session with Q8 KV and the existing dedicated Continue fixture. Verify actual request inputs, saved diffs and current browser behavior. Use the same task with Flash-Next only once its artifacts and admission are verified. If Qwen4 lacks its **12 GiB** commit admission, take the next eligible compact workload. Sarvam-M's proven 3.5 GiB resident CPU profile needs **7.5 GiB** physical RAM and **10 GiB** commit before launch. Use one slot at 4K, F16 CPU K/V, thinking off and the same four-source request with a 2,048-token answer allowance. Preserve 1,200 seconds for the frozen case. Ensure the native callback closes the owned process on any outcome.
+1. Recheck the exact preceding Job receipt and reviewed Windows event history. Sample available physical RAM, commit and disk with the existing apps open. The Bonsai greeting entered at **7.26 GiB** available physical RAM, **10.02 GiB** available commit and **14.36 GiB** free on E:. Keep the registered thresholds for each condition.
+2. Give Qwen4 the first qualifying editor window at **12 GiB** commit. Run the 8K CPU Q8 KV changed-rule case in the dedicated Continue fixture and verify the successful reread, accepted diff and saved behavior. Use the same task with Flash-Next after its exact artifact and runtime qualify. Below the Qwen4 gate, seal Bonsai stock Q2_0's four-source replay before testing 8K KV reservation and repeated-prefix reuse. Keep the larger packing and Sarvam-M restore cases in the queue at their exact pins.
 3. Seal the native attempt and its exact isolated grade separately. Record pass groups, source bytes, first visible and final latency, finish reason and missing cases. Continue to the next eligible checkpoint or unresolved capability. If admission defers, record the measured shortage and execute the next admitted action. Keep each dimension's prior attempts, including interruptions and output limits.
 4. Benchmark Qwen4 effort and context before swapping weights. Compare `off`, `low`, `high` and `xhigh` on the same task and same total cap. Sweep a server reasoning cap as its own factor. Compare an exact repeat, a middle edit, an omitted source and a restarted session. Increase actual input occupancy only with verified recall and room for the answer. This tests whether the compact index, file-backed lookup and KV savings help an actual coding conversation.
 5. Compare runtime changes on the same frozen files. Upstream cache off/on, then Tandem with matched effective cache bytes, one slot, no drafting, and a fixed CPU-share control after repeated automatic runs. Record cold prefill and final correctness. Then test Strata flat versus calibrated expert order with drafting off, followed by MTP and DFlash2 with checkpoint identity and backend activation verified. Track weight-pack provenance and report mismatches explicitly. Keep model inference, grading, builds and weight transfers serial on this host.
