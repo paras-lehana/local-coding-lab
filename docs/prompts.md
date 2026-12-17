@@ -13570,3 +13570,51 @@ completion time and behavior if the replay finishes.
 ```text
 The third Bonsai packing was quickest on the simple Prism greeting but ran out of time on the coding task just short of the known answer. We also verified that Chariot’s released tokenizers preserve mixed-language project text and can use fewer tokens for Indic instructions. The Chariot language models still need downloadable weights before we can score their answers.
 ```
+
+## 17 December 15:03 IST · Bonsai batch replay and official Sarvam rotation
+
+### A. Request
+
+Complete the interrupted PQ2_0 coding comparison and proceed to the next
+eligible model using exact published weights and frozen tasks.
+
+### B. Method
+
+Replayed the same request twice across the registered batch 16 and 64
+profiles, then graded the complete unmodified Python in WASI. Sampled
+Qwen4 capacity after closure. Checked the six official Sarvam shard
+prefixes and the pinned Bolt 74B restore path before exact retirement.
+
+### C. Results
+
+Batch 64 returned the same 965-character Python as both other Bonsai
+packs and passed 6/6 in 1,149.83 seconds. First code arrived 39.27 seconds
+sooner than batch 16. The checked Windows event history stayed unchanged.
+Qwen4 lacked the required 12 GiB available commit. Rotation freed the
+one Bolt text file and kept its reports and projector.
+
+### D. Additional findings
+
+Attention KV stayed at 256 MiB. Native compute reserve rose from 9.06 to
+36.25 MiB. The smaller workstation profile improves prefill enough to
+finish this answer, with just under a minute to spare. The frozen
+incomplete run retains its own ungraded row.
+
+### E. Pending
+
+Full transfer hashes and the initial English and Hindi Sarvam Q4 pairs,
+Qwen4's held-out editor case, Bonsai batch 128 and matched drafting,
+and the wider model checklists.
+
+### F. Follow-up
+
+Use the official Q4 split set and the earlier IQ2_M literal requests.
+Check native reasoning cap activation and verify the complete answer's
+protected filename. Preserve the retired Bolt restore pin for return to
+its open long-context, editor and vision cases.
+
+### G. Manager copy
+
+```text
+Bonsai PQ2 passed all six Python checks when the batch rose from 16 to 64. It still took just over 19 minutes for this four-file prompt. We freed one verified, restorable Bolt weight to make room for the official Sarvam 30B Q4 pack and will use it to revisit the exact Hindi paths the smaller quant translated.
+```

@@ -267,6 +267,16 @@ preserving all 15 inputs, including mixed-script paths and streaming.
 [Bonsai coding result](../../../reports/2026-12-17-bonsai-pq2-four-source.md) ·
 [Indic Shift result](../../../reports/2026-12-17-chariot-indic-shift-tokenizers.md)
 
+**15:03 IST.** The matched PQ2_0 run passed the same six behavior groups
+at batch 64 and returned byte-identical Python in 1,149.83 s. The next
+Qwen4 samples gave 9.68–10.16 GiB free commit with the applications open,
+below the editor's 12 GiB gate. All six official Sarvam 30B Q4 shards
+passed their pinned range checks. The exact inactive Bolt 74B text file
+was retired after restore and full local hash checks. E: went from about
+17.82 to 38.33 GiB and now accommodates the official Q4 transfer.
+[Matched Bonsai coding result](../../../reports/2026-12-17-bonsai-pq2-batch64-four-source.md) ·
+[Sarvam precision plan](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md#official-q4_k_m-next-precision-check)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

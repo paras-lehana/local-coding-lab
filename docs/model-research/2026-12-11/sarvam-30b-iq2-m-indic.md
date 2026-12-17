@@ -9,6 +9,13 @@ editor workflow remain open at their recorded pins.
 
 ### Official Q4_K_M next precision check
 
+**17 December · official shards qualified for transfer.** All six files
+returned their exact advertised size and a 4,096-byte GGUF prefix at the
+pinned revision. The one inactive Bolt 74B text weight matched its full
+hash and immutable restore prefix before rotation. All six Sarvam full
+hashes and generation remain pending.
+[Artifact preflight and exact retirement](../../../reports/2026-12-17-sarvam30-official-q4-bolt74-rotation.json)
+
 All six official shard names, byte counts and SHA-256 values are pinned
 in roster `M22` at `54e15edbbcb112e7d6c69b612e5041973e953c2f`.
 The previously verified header control matched the IQ2_M template and

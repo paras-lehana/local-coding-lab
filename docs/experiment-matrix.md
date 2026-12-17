@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**17 December. Complete the matched PQ2_0 coding replay at batch 64.**
+The matrix has **2,797 attempts across 2,233 configurations**, keeping all
+2,796 earlier seals. The unchanged prompt produced raw Python in 1,149.83
+seconds, byte-identical to the earlier complete Bonsai replies and 6/6
+in isolated grading.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-pq2-batch64-four-source-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-pq2-batch64-four-source-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-pq2-batch64-four-source-adoption.json)
+
 **17 December. Record PQ2_0's four-source deadline.** The matrix has
 **2,796 attempts across 2,232 configurations**, retaining every earlier
 seal. PQ2_0 emitted the first 952 characters of the verified earlier

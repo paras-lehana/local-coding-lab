@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt 74B-A9B on the RTX 3080
 
+**17 December · archive exact text weights.** The inactive 20.51 GiB
+GGUF matched its full SHA-256 and its pinned publisher restore prefix.
+Rotating that single file made room for official Sarvam 30B Q4. The
+projector, grading evidence and incomplete cases remain recorded. Restore
+the pinned text GGUF before revisiting long-file TypeScript, live editor
+delivery or full screenshot answering.
+[Reproducible rotation](../../../reports/2026-12-17-sarvam30-official-q4-bolt74-rotation.json)
+
 **16 December.** The archived 34/34 cache implementation rejected Boolean
 and float capacity, and passed fractional expiry. A NaN TTL was accepted
 and preserved the stored value after the clock advanced.

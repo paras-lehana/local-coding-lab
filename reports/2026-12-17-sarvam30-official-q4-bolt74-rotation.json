@@ -1,0 +1,161 @@
+{
+    "date":  "2026-12-17",
+    "outcome":  "official-sarvam-shards-preflight-verified-and-bolt-text-exactly-rotated",
+    "qwen4_editor_admission":  {
+                                   "samples":  [
+                                                   {
+                                                       "time":  1797499999.1898077,
+                                                       "platform":  "win32",
+                                                       "ram_total_gib":  63.909725189208984,
+                                                       "ram_free_gib":  7.555118560791016,
+                                                       "commit_limit_gib":  99.76869583129883,
+                                                       "commit_available_gib":  9.909095764160156,
+                                                       "vram_total_mib":  10240.0,
+                                                       "vram_free_mib":  6249.0,
+                                                       "gpu_c":  38.12,
+                                                       "gpu":  "NVIDIA GeForce RTX 3080",
+                                                       "driver":  "621.47"
+                                                   },
+                                                   {
+                                                       "time":  1797500003.2634442,
+                                                       "platform":  "win32",
+                                                       "ram_total_gib":  63.909725189208984,
+                                                       "ram_free_gib":  7.258823394775391,
+                                                       "commit_limit_gib":  99.76869583129883,
+                                                       "commit_available_gib":  9.680477142333984,
+                                                       "vram_total_mib":  10240.0,
+                                                       "vram_free_mib":  6249.0,
+                                                       "gpu_c":  38.12,
+                                                       "gpu":  "NVIDIA GeForce RTX 3080",
+                                                       "driver":  "621.47"
+                                                   },
+                                                   {
+                                                       "time":  1797500007.388482,
+                                                       "platform":  "win32",
+                                                       "ram_total_gib":  63.909725189208984,
+                                                       "ram_free_gib":  7.603874206542969,
+                                                       "commit_limit_gib":  99.76869583129883,
+                                                       "commit_available_gib":  10.157341003417969,
+                                                       "vram_total_mib":  10240.0,
+                                                       "vram_free_mib":  6249.0,
+                                                       "gpu_c":  38.12,
+                                                       "gpu":  "NVIDIA GeForce RTX 3080",
+                                                       "driver":  "621.47"
+                                                   }
+                                               ],
+                                   "floors":  {
+                                                  "load_min_ram_free_gib":  9.0,
+                                                  "load_min_commit_available_gib":  12.0,
+                                                  "load_min_vram_free_mib":  1024,
+                                                  "stop_min_ram_free_gib":  3.0,
+                                                  "stop_min_commit_available_gib":  1.0,
+                                                  "stop_min_vram_free_mib":  400,
+                                                  "stop_gpu_c":  84
+                                              }
+                               },
+    "sarvam_preflight":  {
+                             "status":  "preflight-verified",
+                             "trained_checkpoint_id":  "sarvamai/sarvam-30b",
+                             "publisher_repo":  "sarvamai/sarvam-30b-gguf",
+                             "publisher_revision":  "54e15edbbcb112e7d6c69b612e5041973e953c2f",
+                             "source_roster_sha256":  "fadfd700ec277ab7838723a51c3fba5e582043d0a4f3171c3d7c3a63dd118c68",
+                             "pinned_shards":  [
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+                                                       "bytes":  3920955744,
+                                                       "expected_sha256":  "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+                                                       "first_4096_sha256":  "e44c4feef35d1381bbbce8dd46a333feece0b45ce110fa221533ce8e901fe7c2"
+                                                   },
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+                                                       "bytes":  3585809856,
+                                                       "expected_sha256":  "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+                                                       "first_4096_sha256":  "c02b8d82fddf21bebd3fe1275bb44c66a3abf8f8a316a94f23030641b77138df"
+                                                   },
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+                                                       "bytes":  3700365408,
+                                                       "expected_sha256":  "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+                                                       "first_4096_sha256":  "cd4e09d792a02fef842b2b8e21361660db89231004559ae14554d1e8dccab537"
+                                                   },
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+                                                       "bytes":  3885293184,
+                                                       "expected_sha256":  "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+                                                       "first_4096_sha256":  "f642c5c9ca30a925dfa3b059dc3d6dd69a5182a1132f30e84322ff02892fbad2"
+                                                   },
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+                                                       "bytes":  3867549056,
+                                                       "expected_sha256":  "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+                                                       "first_4096_sha256":  "7622d3fc5a5215318834ba3c34faff5421a0d2e503f7eaa261d34ec11ac5b6dc"
+                                                   },
+                                                   {
+                                                       "filename":  "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+                                                       "bytes":  610812416,
+                                                       "expected_sha256":  "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8",
+                                                       "url":  "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+                                                       "first_4096_sha256":  "60f6495b8036fef040e0123affe14465897a236a5f698dfeb6dd8bd0d9103318"
+                                                   }
+                                               ],
+                             "required_disk_bytes":  32992558464,
+                             "reserved_disk_bytes":  13421772800,
+                             "free_disk_bytes":  19134873600,
+                             "retirement_option":  {
+                                                       "filename":  "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+                                                       "url":  "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF/resolve/e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+                                                       "bytes":  22018326528,
+                                                       "revision":  "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+                                                       "sha256":  "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+                                                       "path":  "E:\\llm\\models\\bolt74-official-text-e0fecb6\\NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+                                                       "matched_remote_prefix_sha256":  "7dfd0a68614bbade3b158317587ed1a38fe668d322df317cbb6dfe9db6c5db9d",
+                                                       "model_report":  "reports/2026-12-12-bolt74-ttl-graded-after-file-ram-stop.json",
+                                                       "model_report_sha256":  "3219c3fc0c903ebd7aef2a8e61d378cabafce8d193ca32b0750e9a8f0551fa01",
+                                                       "archive_action":  "candidate only; exact-file retirement and full local hash still required"
+                                                   }
+                         },
+    "exact_artifact_retirement":  {
+                                      "schema_version":  1,
+                                      "started_utc":  "2026-12-17T09:35:05.8191936Z",
+                                      "status":  "retired",
+                                      "apply":  true,
+                                      "authorization":  "Owner authorized exact-file model rotation for space after report and reproducible restore.",
+                                      "plan_sha256":  "5a29010929a8b93184cc2eb921d35c76d16e6c741a741d3331e599d3256d7b2c",
+                                      "free_bytes_before":  19133997056,
+                                      "items":  [
+                                                    {
+                                                        "id":  "nemotron-bolt-74b-a9b-official-text",
+                                                        "path":  "E:\\llm\\models\\bolt74-official-text-e0fecb6\\NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+                                                        "bytes":  22018326528,
+                                                        "sha256":  "91d63363e782c8a3d5f4be42816eba8e0d42dd2530bd07a7d0d2dc440599af75",
+                                                        "repo":  "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-GGUF",
+                                                        "revision":  "e0fecb69cb3e5e4c5e8a056fa2aec98c78e91246",
+                                                        "filename":  "NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.gguf",
+                                                        "report":  "reports/2026-12-12-bolt74-ttl-graded-after-file-ram-stop.json",
+                                                        "report_sha256":  "3219c3fc0c903ebd7aef2a8e61d378cabafce8d193ca32b0750e9a8f0551fa01",
+                                                        "reason":  "Rotate only the exact inactive text weights after qualified TTL and literal evidence, verified publisher restore range and reviewed incomplete coverage; reserve disk for Sarvam 30B official Q4 shards.",
+                                                        "verified_utc":  "2026-12-17T09:35:05.8078251Z",
+                                                        "deleted":  true,
+                                                        "last_write_utc":  "2026-12-12T01:43:47.7455174Z"
+                                                    }
+                                                ],
+                                      "finished_utc":  "2026-12-17T09:35:10.3376393Z",
+                                      "free_bytes_after":  41152319488
+                                  },
+    "remaining_sarvam":  [
+                             "Complete six full SHA-256 checks",
+                             "Match earlier English/Hindi requests and reasoning cap",
+                             "Frozen code",
+                             "Editor with changed instructions and tools"
+                         ],
+    "remaining_bolt":  [
+                           "TypeScript and long-file evidence",
+                           "Real editor save",
+                           "Full vision answering"
+                       ]
+}

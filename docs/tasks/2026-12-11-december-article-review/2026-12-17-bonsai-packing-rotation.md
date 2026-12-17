@@ -146,3 +146,11 @@ characters**. Its isolated behavior result stays ungraded. Use a fresh
 batch-64 control to see whether faster prefill is sufficient to deliver
 the complete answer within the same budget.
 [Frozen batch-16 outcome](../../../reports/2026-12-17-bonsai-pq2-four-source.md)
+
+**15:03 IST.** Batch 64 produced the matching full reply at 1,149.83 s
+and passed 6/6. First code improved from 436.17 to 396.91 s. Compute
+reserve rose from 9.06 to 36.25 MiB and attention KV stayed at 256 MiB.
+Return to batch 128 and independently verified MTP comparisons after the
+official Sarvam 30B precision and Indic controls. The same changed-rule
+editor coverage remains open for Bonsai.
+[Completed batch-64 replay](../../../reports/2026-12-17-bonsai-pq2-batch64-four-source.md)
