@@ -12983,3 +12983,66 @@ Suggested next steps
 - Check the stronger Qwen4 model on a real edit after changing a project rule when the workstation can admit it.
 - Use successful file reads and verified saved edits to decide which local model is ready for repository work.
 ```
+
+## 17 December 10:54 IST · Fallback worktrees, Bonsai cap and LFM3 QAD
+
+The owner asked to continue the full model plan without waiting for routine
+decisions. The live editor threshold for Qwen4 remained 12 GiB available
+commit. The fresh post-Bonsai reading was 10.71 GiB. The round then moved
+from the completed Qwen3.5 cue worktrees to Bonsai and the LFM3 QAD checkpoint.
+
+#### A. Business summary
+
+Qwen3.5 reached the fallback index but did not complete either missing-policy
+case. Bonsai's capped highest effort finished a known coding task correctly.
+QAD followed the cued instruction route but proposed an unnecessary change.
+
+#### B. Technical summary
+
+The two matched Qwen3.5 worktrees each made 13 successful tool turns. Bonsai
+xhigh/32 passed 6/6 in 811.36 seconds with the original 537-token xhigh render.
+Both 256-token arms had timed out. Stock and QAD received matching opening
+requests apart from the model alias. In its cued run, QAD verified both linked
+instructions and the current policy before proposing an edit in request six.
+The operator rejected it and verified that the file hash stayed identical.
+The ledger now holds 2,777 attempts across 2,213 configurations.
+
+#### C. User pointers
+
+| Item | Status |
+|---|---|
+| Qwen3.5 fallback and omission | Both reached the index. Wrong replacement path or missing exact abstention. [Qwen3.5 worktrees](../reports/2026-12-17-qwen35-q6-lantern-cued-recovery-omission.md) |
+| Bonsai effort and cap | All four conditions observed with the exact frozen inputs. Xhigh/32 and medium/32 pass. [Bonsai comparison](../reports/2026-12-17-bonsai-four-file-xhigh-cap32.md) |
+| LFM3 QAD live route | Verified with the cue. The candidate edit was unnecessary and rejected. [QAD and stock comparison](../reports/2026-12-17-lfm3-qad-lantern-live-continue.md) |
+
+#### D. Additional findings
+
+Xhigh/32 started emitting code later than medium/32. Its shorter response
+finished 95.91 seconds sooner. No measured accuracy advantage appeared on
+the merge task.
+
+#### E. Pending items
+
+The QAD recovery and omission arms, accepted save, stronger Qwen4 live edit
+and the remaining model checklists stay open.
+
+#### F. Suggestions
+
+Use a bounded high-effort preset when trialing it on new coding tasks. Require
+the measured source chain and a justified edit before endorsing a repository
+agent for unattended work.
+
+#### G. Manager Copy Block
+
+```text
+Local model evaluation, 17 December
+
+What's done
+- The small Qwen model found the fallback instructions in both editor tests, but it did not complete the replacement rule or missing-rule tasks.
+- Bonsai passed all six coding checks at its highest effort when we limited its reasoning. The same test passed faster with thinking off.
+- A smaller LiquidAI model read the right files after receiving a path instruction. It proposed a change the repository did not need. We rejected that change and verified the file stayed intact.
+
+Suggested next steps
+- Check whether the same LiquidAI model can recover a missing rule and correctly leave files alone when no rule exists.
+- Run Qwen4's changed-rule edit when the workstation has enough memory headroom.
+```

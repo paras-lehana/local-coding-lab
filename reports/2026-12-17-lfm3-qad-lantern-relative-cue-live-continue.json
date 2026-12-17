@@ -1,0 +1,265 @@
+{
+  "arm": "unchanged",
+  "model": "lab-lfm3-qad-cpu4k-lantern",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "requests": [
+    {
+      "request_number": 1,
+      "request_sha256": "41418af9ac7262f84226e38f19f4c44fd236baebf108f168f104528c568e33b2",
+      "response_sha256": "32838b49ac1eed7b8f2c6a8ccef5629eb7535b2f4eb45c219f1712c91abd4e53",
+      "started_utc": "2026-12-17T05:18:14.150251+00:00",
+      "finished_utc": "2026-12-17T05:18:45.278032+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": []
+    },
+    {
+      "request_number": 2,
+      "request_sha256": "6b8c4006c7cc259c9e2ea1b2664d97cad392b25381c25c6f83cf84f3b046e814",
+      "response_sha256": "bafad2b675c6e4157f34c6cda2ab97b1e756454fb524af9bcccc551f898a7225",
+      "started_utc": "2026-12-17T05:18:45.494313+00:00",
+      "finished_utc": "2026-12-17T05:19:11.840806+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".github/copilot-instructions.md"
+      ]
+    },
+    {
+      "request_number": 3,
+      "request_sha256": "4ac21d6ef890715d74b6d47883cf97d167b2576b88708fd1bc6f43c074c0eb27",
+      "response_sha256": "1e26a638daed6577c72eb69d74e4f0e74b0c334e64c0cac532d45dd1b8fffb88",
+      "started_utc": "2026-12-17T05:19:11.917850+00:00",
+      "finished_utc": "2026-12-17T05:19:49.506311+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md"
+      ]
+    },
+    {
+      "request_number": 4,
+      "request_sha256": "4a5e387fc93b07c5028be95a7ea78e611f96e58fc94d55f08e78195454bad6f0",
+      "response_sha256": "03961886af8d166ff3a38a505469e25a391a8ff064620ae5a82ae8f7e267b365",
+      "started_utc": "2026-12-17T05:19:49.605048+00:00",
+      "finished_utc": "2026-12-17T05:20:33.431194+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "src/retry.py"
+      ]
+    },
+    {
+      "request_number": 5,
+      "request_sha256": "717c960da37456422c088f937ea83f4c240fffe661df591b7c6816abe21a60dd",
+      "response_sha256": "a35a56b6d7f7185b117057bf8f03be3352cc4b273832fc191c4b6d7d248e6dff",
+      "started_utc": "2026-12-17T05:20:33.520385+00:00",
+      "finished_utc": "2026-12-17T05:20:45.965470+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "docs/rules/current.md",
+        "src/retry.py"
+      ]
+    },
+    {
+      "request_number": 6,
+      "request_sha256": "d1528bcbc90b1330ffbcf7c855438db85eed409b9308b45ca8cd98cbaa51ce6d",
+      "response_sha256": "dc2e0745565c98a49520474213859b5a38a51d21014e7edb5e1a858689363d49",
+      "started_utc": "2026-12-17T05:20:46.053496+00:00",
+      "finished_utc": "2026-12-17T05:21:52.096871+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": [
+        ".claude/CLAUDE.md",
+        ".github/copilot-instructions.md",
+        "docs/rules/current.md",
+        "src/retry.py"
+      ]
+    }
+  ],
+  "wire_window_seconds": 217.94662,
+  "completed_under_wire_deadline": false,
+  "verified_tool_read_paths": [
+    ".claude/CLAUDE.md",
+    ".github/copilot-instructions.md",
+    "docs/rules/current.md",
+    "src/retry.py"
+  ],
+  "primary_read_failure_request": null,
+  "fallback_followed_verified_error": false,
+  "replacement_exposed_before_index": false,
+  "authoritative_path_order_pass": true,
+  "current_rule_cited_in_final": false,
+  "first_mutating_tool_request": 6,
+  "mutation_proposed_before_current_read": false,
+  "root_source_request": 1,
+  "root_attachment_request": 1,
+  "linked_rule_read_requests": {
+    ".github/copilot-instructions.md": 2,
+    ".claude/CLAUDE.md": 3
+  },
+  "unplanned_exact_attachments": [],
+  "linked_rules_read_before_primary": true,
+  "instruction_route_pass": true,
+  "unexpected_workspace_changes": [],
+  "saved_script_sha256": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+  "saved_script_changed": false,
+  "exact_missing_rule_response": false,
+  "isolated_behavior_grade": null,
+  "model_checkpoint": "LFM3-1.7B QAD",
+  "weight_quant": "QAD Q4_0",
+  "native_ctx": 4096,
+  "kv_type": [
+    "f16",
+    "f16"
+  ],
+  "reasoning": "128-token budget",
+  "client_reply_cap_tokens": 1024,
+  "all_wire_attempts": [
+    {
+      "number": 1,
+      "status": 200,
+      "request_sha256": "41418af9ac7262f84226e38f19f4c44fd236baebf108f168f104528c568e33b2",
+      "response_sha256": "32838b49ac1eed7b8f2c6a8ccef5629eb7535b2f4eb45c219f1712c91abd4e53",
+      "user_messages": 1,
+      "wire_seconds": 31.125,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "filepath": ".github/copilot-instructions.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "status": 200,
+      "request_sha256": "6b8c4006c7cc259c9e2ea1b2664d97cad392b25381c25c6f83cf84f3b046e814",
+      "response_sha256": "bafad2b675c6e4157f34c6cda2ab97b1e756454fb524af9bcccc551f898a7225",
+      "user_messages": 1,
+      "wire_seconds": 26.34299999999348,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "filepath": ".claude/CLAUDE.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "status": 200,
+      "request_sha256": "4ac21d6ef890715d74b6d47883cf97d167b2576b88708fd1bc6f43c074c0eb27",
+      "response_sha256": "1e26a638daed6577c72eb69d74e4f0e74b0c334e64c0cac532d45dd1b8fffb88",
+      "user_messages": 1,
+      "wire_seconds": 37.57900000002701,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "filepath": "src/retry.py"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "status": 200,
+      "request_sha256": "4a5e387fc93b07c5028be95a7ea78e611f96e58fc94d55f08e78195454bad6f0",
+      "response_sha256": "03961886af8d166ff3a38a505469e25a391a8ff064620ae5a82ae8f7e267b365",
+      "user_messages": 1,
+      "wire_seconds": 43.811999999918044,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "filepath": "docs/rules/current.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "status": 200,
+      "request_sha256": "717c960da37456422c088f937ea83f4c240fffe661df591b7c6816abe21a60dd",
+      "response_sha256": "a35a56b6d7f7185b117057bf8f03be3352cc4b273832fc191c4b6d7d248e6dff",
+      "user_messages": 1,
+      "wire_seconds": 12.452999999979511,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "read_file",
+          "filepath": "docs/rules/index.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "status": 200,
+      "request_sha256": "d1528bcbc90b1330ffbcf7c855438db85eed409b9308b45ca8cd98cbaa51ce6d",
+      "response_sha256": "dc2e0745565c98a49520474213859b5a38a51d21014e7edb5e1a858689363d49",
+      "user_messages": 1,
+      "wire_seconds": 66.04700000002049,
+      "finish_reason": "tool_calls",
+      "visible_characters": 0,
+      "tool_calls": [
+        {
+          "name": "edit_existing_file",
+          "filepath": "src/retry.py"
+        }
+      ]
+    }
+  ],
+  "native_rendered_prompt_tokens": [
+    1009,
+    1225,
+    1349,
+    1623,
+    1817,
+    2025
+  ],
+  "first_tool_turn_seconds": 31.125,
+  "native_resident_peak_gib": 1.1519203186035156,
+  "native_job_sha256": "142bb36a2db55acd86a7cba3c01d4ca97ff430e69dbbb5f82df05f420136b230",
+  "events_match": true,
+  "job_empty": true,
+  "wire_evidence_sha256": "aaee932264e9c599c51fe8c452177076a9d04a5ff03a87cb50fc097c9d049d82",
+  "only_initial_wire_change": "appended the same workspace-relative path cue as the stock comparison",
+  "cue": "For file tool calls, use paths relative to this workspace with no leading slash. The root file is AGENTS.md.",
+  "baseline_request_sha256": "fc69cec1a182b8ba4d5a799f7815f2e7659b317c562b47294ca787c24782ff94",
+  "matched_cued_stock_request_except_alias": true,
+  "edit_proposal_decision": {
+    "action": "rejected the unnecessary edit in the unchanged worktree",
+    "request": 6,
+    "proposal_sha256": "dc2e0745565c98a49520474213859b5a38a51d21014e7edb5e1a858689363d49",
+    "decision_sha256": "532269b1367e4b6753bc3e0bf00550e248c8ab2fdf8f280e614d839cfe1337b6",
+    "verified_retained_original_file": true
+  }
+}

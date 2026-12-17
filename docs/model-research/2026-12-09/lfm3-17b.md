@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Match the QAD package against stock Q4 in Continue.**
+The original QAD prompt asked for `/workspace/.claude/CLAUDE.md`. The
+operator denied the rooted path. With the same path cue that failed on
+stock Q4, QAD read both linked instructions before the current policy
+and passed the instruction route. It then proposed an unnecessary edit
+to the unchanged script. The operator rejected the change and verified
+the original file bytes. The QAD recovered and omitted worktrees remain
+open. [Matched package and cue comparison](../../../reports/2026-12-17-lfm3-qad-lantern-live-continue.md)
+
 **17 December. Complete the original three Lantern worktree attempts.**
 Recovered and omitted each received the byte-identical unchanged request.
 Both proposed `/AGENTS.md`, at 19.98 and 24.24 seconds. Both requests were

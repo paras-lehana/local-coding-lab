@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 10:54 IST. Close the paired LFM3 QAD workbenches.** QAD's
+original prompt proposed a rooted Claude path. The stock relative-path cue
+made QAD read both linked instructions and the current policy in order.
+It then proposed editing the already-correct script. Rejected the proposed
+change and verified exact retained bytes. Both native Jobs and editor
+windows closed. Keep the QAD recovery and omission controls open.
+[Matched package evidence](../reports/2026-12-17-lfm3-qad-lantern-live-continue.md)
+
 **17 December 10:43 IST. Grade Bonsai's final effort and cap condition.**
 Xhigh/32 returned raw Python in 811.36 seconds and passed all six isolated
 checks. At the same cap it finished before medium/32. Thinking off still

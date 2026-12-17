@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add two matched LFM3 QAD live editor conditions.** The
+matrix has **2,777 attempts across 2,213 configurations**, retaining all
+2,775 earlier seals. The cued arm passed the instruction route and then
+proposed an unnecessary edit that was refused before the file was saved.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-qad-lantern-live-continue-adoption.json)
+
 **17 December. Complete the Bonsai effort and cap comparison.** The
 matrix has **2,775 attempts across 2,211 configurations** with all 2,774
 earlier seals retained. Xhigh with 32 reasoning tokens passed 6/6 in
