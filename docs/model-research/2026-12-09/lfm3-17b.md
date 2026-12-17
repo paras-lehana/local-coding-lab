@@ -1,5 +1,11 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Preserve the user instruction at 8K.** The matched real
+Continue run kept its original user turn through all 12 requests and cited
+the exact active rule. CPU attention KV rose from 53 to 101 MiB. The first
+direct save included code fences and failed syntax. The second removed
+them but kept the withdrawn cap and scored 4/5. [Matched 4K and 8K evidence](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md)
+
 **17 December. Save a correct QAD patch by turning off thinking for Apply.**
 The Agent received its original request and used the established fallback.
 The separate Apply role changed one field. Continue saved valid Python,

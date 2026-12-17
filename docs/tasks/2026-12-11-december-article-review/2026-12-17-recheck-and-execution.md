@@ -204,6 +204,14 @@ both client context budgets from 4K to 8K while retaining the Apply role.
 [Sarvam mode comparison](../../../reports/2026-12-17-sarvam-m-four-attachment-thinking-on.md) ·
 [Bolt depth diagnostic](../../../reports/2026-12-17-bolt-e4b-four-attachment-nested-copy-diagnostic.json)
 
+**13:04 IST. Separate verified context retention from code correctness.**
+At 8K the original QAD user turn survived all 12 requests. The model cited
+the exact rule, saved a literal fenced file, then fixed its syntax
+while keeping the withdrawn cap. The terminal file passed 4/5. The actual
+KV reservation was 101 MiB, up from 53 MiB at 4K. Both accepted files and the
+inner draft were graded unchanged. Idle commit after closure was 9.93 GiB,
+still below Qwen4's 12 GiB editor floor. [The matched 4K and 8K workflow](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

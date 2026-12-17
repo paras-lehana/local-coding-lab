@@ -1,0 +1,62 @@
+{
+  "first_save_sha256": "d84cd98e543b496b1c7767caad1cb4609b7c97d42b609403be6883cde36462e9",
+  "second_save_sha256": "d0f1fdc2c54015f9785a109de3925acf696e080c2bf4b02b03de7b6bb26be48f",
+  "terminal_save_sha256": "d0f1fdc2c54015f9785a109de3925acf696e080c2bf4b02b03de7b6bb26be48f",
+  "verified_first_save_matches_fenced_tool_argument_ignoring_trailing_whitespace": true,
+  "first_edit_response_sha256": "e832a0f46902c610ea0bfd8ecb7961575dfc2177a28cb510a1c2e045115b1e7b",
+  "second_edit_response_sha256": "f6388ec33c19e386c8af37f63895d3185acc6d364c0785e577e4ad8923c4a1e8",
+  "frozen_checks_sha256": "39ab8182339c15d501f6ac90d63bdc2ccd233d936f7bceeb34327d218029f8b9",
+  "native_job_sha256": "f050b106c77f8c2c3ae194ae33817d7c8e8ccf7c3d7b1bc2e7422daf1699230b",
+  "grades": {
+    "fenced_draft": {
+      "groups": {
+        "test_cap_and_large_attempts": false,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    },
+    "first_save": {
+      "groups": null,
+      "line": 1,
+      "status": "syntax_error"
+    },
+    "second_save": {
+      "groups": {
+        "test_cap_and_large_attempts": false,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    },
+    "terminal_save": {
+      "groups": {
+        "test_cap_and_large_attempts": false,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    }
+  },
+  "guest_receipt": {
+    "returncode": 0,
+    "elapsed_seconds": 3.3589999999385327,
+    "max_working_set_bytes": 309899264,
+    "min_available_ram_bytes": 7477481472,
+    "guest_assets": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "packet_sha256": "18f94b3ecdb5b9b61adacffba5a3ddffda6ca72138442484cacbc9c44081994e",
+    "output_sha256": "1291ae7d22058cd6d98ae59bcc4d17926fa4696f519638b3194da998cbfb186f",
+    "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guest_fuel_limit": 3900000000,
+    "guest_memory_bytes": 134217728
+  }
+}

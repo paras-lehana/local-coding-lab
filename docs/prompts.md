@@ -13272,3 +13272,46 @@ native cache allocation in the 8K arm.
 ```text
 Sarvam's thinking-on coding turn did not reach a file before the 20-minute benchmark cutoff. Bolt's two already-passing versions also passed a deeper JSON isolation check and used the same repeated-copy algorithm. The next editor trial keeps the repaired Apply step and doubles context to see whether the original coding instructions survive longer.
 ```
+## 17 December 13:05 IST · QAD context retention and saved-code quality
+
+### A. Request
+
+Check whether a larger local context keeps linked instructions in use during
+real edits and record the work before advancing other models.
+
+### B. Context and method
+
+Matched the prior 4K QAD workbench with an 8K native slot and 8K settings for
+both Continue roles. The first Agent request was byte-identical. Verified the
+actual tool returns, accepted file snapshots, final reply and the private
+WASI behavior checks.
+
+### C. Results
+
+The 8K Agent kept the user turn through all 12 requests and gave a final reply
+in 615.71 seconds with the exact replacement citation. The first direct save
+included Markdown fences. The second saved Python scored 4/5 because an old
+2,000 ms branch survived. CPU attention KV reserved 101 MiB instead of 53 MiB.
+The matrix now has 2,784 attempts across 2,220 configurations.
+
+### D. Additional findings
+
+This replay performed direct edits without a separate Apply request, even
+though the verified Apply role remained configured. The larger context kept
+the user messages while the model still combined old and new behavior.
+
+### E. Pending
+
+Qwen4's next changed-rule editor case and matched higher-pack deployment
+comparisons, followed by remaining model checklists and held-out cases.
+
+### F. Follow-up
+
+Keep exact prompt retention, citation, tool delivery and tested saved behavior
+as independent fields when comparing larger contexts and heavier quants.
+
+### G. Manager copy
+
+```text
+The larger editor context kept the original instruction available for the whole test and the model cited the right file. Its actual saved code still kept an old rule and failed one test. The lab verified that the larger slot used 48 MiB more CPU attention cache. That makes the context benefit measurable without conflating it with coding accuracy.
+```

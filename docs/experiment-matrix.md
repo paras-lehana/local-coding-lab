@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Add QAD's matched 8K Continue result.** The lab has
+**2,784 attempts across 2,220 configurations** with every earlier seal
+preserved. The 8K user turn remained throughout the 12-request workflow,
+with a correct citation and four of five saved-file checks.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-apply-role-8k-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-apply-role-8k-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k-adoption.json)
+
 **17 December. Record the matched Sarvam thinking-on deadline.** The lab
 preserved all earlier seals and recorded **2,783 attempts across 2,219
 configurations**. The model wrote visible thought and returned no complete

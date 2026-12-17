@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 13:04 IST. Close QAD's matched 8K editor workflow.** The
+original user instruction stayed through all 12 requests. The final cited
+the active rule after 615.71 seconds. The first accepted file saved Markdown
+fences. The second parsed as Python but kept the withdrawn cap and passed
+four of five groups. Native CPU KV grew from 53 to 101 MiB, and the Job
+closed under unchanged Windows records. [Exact context and saved code comparison](../reports/2026-12-17-lfm3-qad-lantern-apply-role-8k.md)
+
 **17 December 12:50 IST. Close the matched Sarvam thinking-on case.** At
 the fixed deadline it had sent 1,779 visible thought characters without a
 complete file. The owned Job emptied under unchanged Windows events. The
