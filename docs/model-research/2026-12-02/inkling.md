@@ -1,5 +1,13 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December raw Python from four supplied files.** The 3K CPU cap128
+profile completed in 315.09 seconds. Its original source passed 6/6 in
+the pinned isolate, with the authored control at 6/6 and the original
+buggy source at 0/6. It used the same source messages as Bonsai and
+LFM3 under model-specific templates. A 32-token reasoning control is
+prepared with the same prompt and output limits.
+[Measured implementation and comparator](../../../reports/2026-12-17-inkling32-four-attachment-implementation.md)
+
 **17 December four-file coding handoff.** The frozen merge implementation
 task is staged for Compact32 using the same source and question received by
 LFM3 and Bonsai. The qualified CPU profile uses one 3K slot, F16 K/V, a

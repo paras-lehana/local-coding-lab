@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December. Compact32 Inkling passes the four-file implementation.**
+The 3K CPU F16 profile returned raw Python in 315.09 seconds and passed
+all six behavior checks. It was 2.51 times faster than Bonsai on the
+same source messages, with a different template and reasoning profile.
+The next registered control changes the reasoning cap from 128 to 32.
+[Matched results](../reports/2026-12-17-inkling32-four-attachment-implementation.md)
+
 **17 December. Grade Bonsai's complete four-attachment implementation.**
 The 3.5 GiB CPU MTP profile finished in 789.98 seconds with valid raw
 Python. The unchanged reply passed all six merge checks, with 6/6 on the

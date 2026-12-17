@@ -10,10 +10,11 @@ Local model evaluation, 17 December
 What's done
 - Bonsai returned valid raw Python from all four exact project files and passed all six behavior checks in 13 minutes 10 seconds.
 - Registered Compact32 Inkling for the same task at two qualified sizes.
+- Compact32 used the 3K profile and also passed all six checks, in 5 minutes 15 seconds.
 - Linked the measured LFM3 reply limits and Qwen3.5 screenshot results to their checklist entries.
 
 What's next
-- Advance from the sealed Bonsai result to an eligible Qwen4 editor or Inkling coding run.
+- Compare 32 and 128 reasoning tokens on the same Compact32 task. Retain the Qwen4 editor test for its approved Windows commit window.
 ```
 
 | 2026-12-17 06:19 IST | Continue the full checklist and report the article-driven work, measured ranks and next feasible test | [Updated rankings and checkpoint](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |

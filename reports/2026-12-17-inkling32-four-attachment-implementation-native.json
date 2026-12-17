@@ -1,0 +1,158 @@
+{
+  "terminal": {
+    "outcome": "native-closed",
+    "selected_context": 3072,
+    "native_requests": 1,
+    "native_result_sha256": "0a82e1f942ad796c1801b31abed8a45cd87fe72d2957baf83f3fa3c19bbb6598",
+    "native_job_sha256": "b12ee4e7164677b7cc16c92a41c7aebb23a43e7c1b2657a077d9793a5b53eac1"
+  },
+  "native_scope_verified": true,
+  "matched_bonsai_messages": true,
+  "case": {
+    "input_tokens": 574,
+    "render_sha256": "8b04f2e01c20c42c505a5649218265d29dba25cb65e615d4f94b7533952dcade",
+    "token_vector_sha256": "fa4fc6d68333fad696e387bde540fefb501fa71d8562e10a1b3165f501f75adf",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 3072,
+    "output_tokens": 2048,
+    "status": "complete",
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 478,
+      "prompt_tokens": 574,
+      "total_tokens": 1052,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 574,
+      "prompt_ms": 79979.779,
+      "prompt_per_token_ms": 139.33759407665505,
+      "prompt_per_second": 7.1768140294561205,
+      "predicted_n": 478,
+      "predicted_ms": 235038.64,
+      "predicted_per_token_ms": 492.7434800838575,
+      "predicted_per_second": 2.0294535400647313
+    },
+    "wire_timing": {
+      "wall_seconds": 315.094000000041,
+      "finish_reason": "stop",
+      "first_event_seconds": 80.04700000002049,
+      "first_content_seconds": 142.31300000008196,
+      "error": null
+    },
+    "request_sha256": "428aa399e4217df86c6fc823045394e9806ab344237c82248e2a8e3db4ae97e0",
+    "response_sha256": "0584a7302e9d74a1b0023170638fb86b506de70b4d1dd41c7516c22477a897bd",
+    "stream_sha256": "e2befb9e5951c0d3ddd2f9b16b8db04f3a5adb0ec87c8114174c0d40a0cba8f0",
+    "error": null
+  },
+  "plan_sha256": "88c2352236847c6b5ce5fdf6c3c18616f53a08b4e6f1cc0fc40d4e19f6888188",
+  "source_screen": {
+    "parsed_candidate": true,
+    "raw_source": true,
+    "source_sha256": "77a80810414923c3017df2b6fc4ebd653640d5f3d31d662d0fa505c40c4febad",
+    "contains_merge_config": true
+  },
+  "finish_reasons": [
+    "stop"
+  ],
+  "visible_characters": 1199,
+  "visible_sha256": "77a80810414923c3017df2b6fc4ebd653640d5f3d31d662d0fa505c40c4febad",
+  "context": 3072,
+  "output_cap": 2048,
+  "reasoning_cap": 128,
+  "kv": {
+    "k": "f16",
+    "v": "f16"
+  },
+  "resource": {
+    "native_admission": {
+      "time": 1797470652.542904,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.9220428466796875,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 11.389328002929688,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6314.0,
+      "gpu_c": 37.84,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "min_available_ram_gib": 6.249515533447266,
+    "min_available_commit_gib": 10.04427719116211
+  },
+  "reasoning_budget_activated": true,
+  "reasoning_budget_exhausted": true,
+  "server_stop": "param1-cpu-short-worker-finished",
+  "grade": {
+    "syntax_screen": {
+      "answer_sha256": "77a80810414923c3017df2b6fc4ebd653640d5f3d31d662d0fa505c40c4febad",
+      "fenced_blocks": 0,
+      "raw_source_only": true,
+      "status": "parsed",
+      "signature_matches": true,
+      "source_sha256": "77a80810414923c3017df2b6fc4ebd653640d5f3d31d662d0fa505c40c4febad"
+    },
+    "grades": {
+      "authored": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      },
+      "original_buggy": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": false,
+          "dictionary_scalar_conflicts": false,
+          "false_and_empty_values": false,
+          "invalid_roots": false,
+          "nested_defaults_and_unknown_keys": false,
+          "repeated_calls": false
+        }
+      },
+      "exact_candidate": {
+        "status": "graded",
+        "groups": {
+          "deep_mutable_isolation": true,
+          "dictionary_scalar_conflicts": true,
+          "false_and_empty_values": true,
+          "invalid_roots": true,
+          "nested_defaults_and_unknown_keys": true,
+          "repeated_calls": true
+        }
+      }
+    },
+    "guest_receipt": {
+      "returncode": 0,
+      "elapsed_seconds": 4.157000000006519,
+      "max_working_set_bytes": 310292480,
+      "min_available_ram_bytes": 8167428096,
+      "guest_assets": {
+        "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+        "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+      },
+      "packet_sha256": "2782a8d7214f78898d87911175557a034e3cb64dd2c0793d1f3d2d85cba42456",
+      "output_sha256": "9e06b0aeddd1e0753da0e27aa914835f693af894d497c9c5de6d89da22f30000",
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728
+    },
+    "fresh_unchanged_candidate": true,
+    "frozen_checks_sha256": "4069c09261ea41a19cae32e65aaaa239fddd697c2dd3255d1850575e3af48c98"
+  },
+  "grade_sha256": "1b7eb54e7399a48be7fdffaed3c032a7bf24f386eb480eea8339ae079a8e2ddb"
+}

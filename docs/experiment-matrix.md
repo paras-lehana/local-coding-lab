@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal Compact32 Inkling's completed four-file implementation.**
+The matrix reaches **2,754 attempts across 2,191 configurations** and
+keeps all 2,753 earlier seals. The model returned raw Python and passed
+6/6 isolated behavior groups. [Current tables](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-implementation-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-implementation-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-inkling32-four-attachment-implementation-adoption.json)
+
 **17 December. Seal Bonsai's completed four-file implementation.** The
 matrix now has **2,753 attempts across 2,190 configurations** and retains
 all 2,752 earlier attempt seals. Bonsai returned raw Python and passed
