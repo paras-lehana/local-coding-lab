@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Complete the matched screenshot and omission retry.**
+With the same 2 GiB CPU resident ceiling and 7 GiB RAM admission,
+the attached-image reply completed in 233.64 s. It decoded 253 image
+tokens, returned strict JSON, and recovered 11/12 fields. The omitted
+image decoded zero media tokens and produced two invented diagnostics.
+Both replies were terminal. The owned Job closed with unchanged
+monitored events. [Matched screenshot report](../../../reports/2026-12-17-bolt-e4b-screenshot-retry.md)
+
 **17 December 06:10 IST. Start the unchanged screenshot pair.**
 The preceding Qwen4 window deferred at 11.636 GiB commit after 18
 samples, with zero workbench or model requests. The Bolt scope then

@@ -455,6 +455,13 @@ that fallback. [Qwen Cloud model catalog](https://docs.qwencloud.com/developer-g
 
 ### December article-by-article review
 
+**17 December · validate the small-model guide on a real screenshot.**
+The CPU Bolt E4B Q4 projector reproduced both original request packets.
+The attached image finished with 11/12 fields in 233.64 s and the
+omission invented two diagnostics. Qwen3.5 Q6 and Q8 passed both under
+the typed severity setup. Equalize the request schema before assigning
+the difference to weights. [Bolt screenshot replay](reports/2026-12-17-bolt-e4b-screenshot-retry.md)
+
 | Supplied article | What the author reports | What it means on our RTX 3080 | Experiment or decision |
 |---|---|---|---|
 | **Can Your Mac Run Qwen4–35B-A3B?** | At a suitable precision the MoE decodes around three times faster than dense 27B on the author's Mac. Choice of app affects whether the n-gram table consumes active memory or can stay file-backed. | Windows has separate system RAM and 10 GiB VRAM. File mapping can still consume physical RAM through the page cache. Shard totals, runtime, cold page reads and prefix reuse all matter. New publisher shards allow a fixed n-gram table during the Q4/Q5/Q6 comparison. [Exact local and publisher table layout](reports/2026-12-10-qwen4-constant-engram-precision-preflight.json) [Model and deployment guide](https://unsloth.ai/docs/models/qwen4) | Keep the installed Q4 control. Consider UD-IQ4_XS at the next storage rotation. Measure working set, commit, disk reads, prefill and visible decode for cold, repeat and middle-edit requests. |

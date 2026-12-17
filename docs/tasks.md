@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 06:19 IST. Finish both Bolt screenshot requests.**
+The image scored 11/12 fields and the omission invented two diagnostic
+rows. The sealed matrix added two attempts, reaching 2,750 attempts and
+2,187 configurations. The next pinned LFM3 Q6 stock implementation
+retry holds all inference settings fixed and requires 7.75 GiB entry
+RAM before and after review. [Bolt report](../reports/2026-12-17-bolt-e4b-screenshot-retry.md) ·
+[Article and ranking checkpoint](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md)
+
 **17 December 06:10 IST. Advance from Qwen4 memory admission to Bolt.**
 Qwen4's 18 eligibility readings peaked at 11.636 GiB commit against
 12 GiB required. It closed before opening a workbench or sending a

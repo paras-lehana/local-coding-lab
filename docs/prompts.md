@@ -1,5 +1,22 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 06:19 IST | Continue the full checklist and report the article-driven work, measured ranks and next feasible test | [Updated rankings and checkpoint](tasks/2026-12-11-december-article-review/2026-12-16-decision-and-ranking.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local model evaluation, 17 December
+
+What's done
+- All eleven new articles have individual summaries and decisions.
+- Bolt E4B completed the screenshot experiment. It recovered eleven of twelve fields, then invented two rows in the independent no-image case.
+- The ledger preserves 2,750 attempts across 2,187 configurations and covers 58 trained checkpoints.
+
+What's next
+- Replay the compact LFM3 coding request with the original settings and a larger starting RAM reserve.
+- Verify Qwen4's changed instruction and second saved edit when it has enough available memory. All expanded model checklists remain open.
+```
+
 | 2026-12-17 06:10 IST | Start the next model when Qwen4's verified window closes below capacity | [Active Bolt screenshot retry](model-research/2026-12-09/nemotron-bolt-e4b.md) |
 
 #### G. Manager Copy Block

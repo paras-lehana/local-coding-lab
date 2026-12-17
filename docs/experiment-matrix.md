@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the two Bolt screenshot replays.** The ledger has
+**2,750 attempts across 2,187 configurations** and retains all 2,748
+earlier attempt seals. The attached screenshot scored 11/12 diagnostic
+fields. The omission returned two unsupported diagnostics.
+[Current tables](../reports/2026-12-17-experiment-tables-bolt-e4b-screenshot-retry-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bolt-e4b-screenshot-retry-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bolt-e4b-screenshot-retry-adoption.json)
+
 **17 December. Seal the fourth Bonsai residency and drafting arm.**
 The ledger contains **2,748 attempts across 2,185 configurations**
 and preserves all 2,747 earlier seals. At 3.5 GiB, one proposal
