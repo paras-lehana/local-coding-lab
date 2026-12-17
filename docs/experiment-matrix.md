@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Measure the LFM3 workspace-relative path cue.** The
+matrix has **2,767 attempts across 2,203 configurations** and preserves
+all 2,766 earlier seals. The otherwise identical request still proposed
+`/AGENTS.md`. The operator rejected the request before execution.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-lantern-relative-cue-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-lantern-relative-cue-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-lantern-relative-cue-live-continue-adoption.json)
+
 **17 December. Record LFM3's first live Continue tool decision.** The
 matrix has **2,766 attempts across 2,202 configurations** and preserves
 all 2,765 earlier seals. The rooted read was rejected before execution.

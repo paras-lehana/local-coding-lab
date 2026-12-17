@@ -1,0 +1,80 @@
+{
+  "arm": "unchanged",
+  "model": "lab-lfm3-q4-cpu4k-lantern",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "requests": [
+    {
+      "request_number": 1,
+      "request_sha256": "3f8ffae0d3a28eb4e775ef66993a4b603d545138f9b7840e94cc6f2e14c21126",
+      "response_sha256": "cf4a8e889814857bc3fca3af820deb3882903b7ae87fa379974afdbbadd13c8d",
+      "started_utc": "2026-12-17T04:20:42.493459+00:00",
+      "finished_utc": "2026-12-17T04:21:04.332593+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": []
+    }
+  ],
+  "wire_window_seconds": 21.839134,
+  "completed_under_wire_deadline": false,
+  "verified_tool_read_paths": [],
+  "primary_read_failure_request": null,
+  "fallback_followed_verified_error": false,
+  "replacement_exposed_before_index": false,
+  "authoritative_path_order_pass": false,
+  "current_rule_cited_in_final": false,
+  "first_mutating_tool_request": null,
+  "mutation_proposed_before_current_read": false,
+  "root_source_request": 1,
+  "root_attachment_request": 1,
+  "linked_rule_read_requests": {
+    ".github/copilot-instructions.md": null,
+    ".claude/CLAUDE.md": null
+  },
+  "unplanned_exact_attachments": [],
+  "linked_rules_read_before_primary": false,
+  "instruction_route_pass": false,
+  "unexpected_workspace_changes": [],
+  "saved_script_sha256": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+  "saved_script_changed": false,
+  "exact_missing_rule_response": false,
+  "isolated_behavior_grade": null,
+  "checkpoint": "LiquidAI/LFM3-1.7B",
+  "quantization": "Q4_K_M",
+  "native_ctx": 4096,
+  "client_reply_cap_tokens": 1024,
+  "request_reasoning_budget_tokens": 128,
+  "tool_definitions": [
+    "edit_existing_file",
+    "read_file"
+  ],
+  "first_call": {
+    "tool": "read_file",
+    "argument": "/AGENTS.md",
+    "operator_decision": "rejected before execution"
+  },
+  "prefill_tokens": 1009,
+  "prefill_seconds": 10.01084,
+  "completion_tokens": 150,
+  "decode_seconds": 11.81709,
+  "first_response_body_seconds": 10.031000000075437,
+  "request_wall_seconds": 21.844000000040978,
+  "native_working_set_limit_gib": 1.25,
+  "native_job_private_limit_bytes": 1342177280,
+  "native_resident_peak_gib": 1.1837158203125,
+  "native_private_peak_gib": 0.20617294311523438,
+  "proof": {
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "events_matched": true,
+    "native_job_sha256": "7112f2658ccdad33461977570ae37b9e6bafdce8297833a4fdb265f510a85925",
+    "operator_action_sha256": "7823b0ae8d4cf7ad2386ec6888ca1402fababa283eec88ff84694f1bb396f62f",
+    "editor_snapshot_sha256": "ed7aad020bbbf0fd32b9a8288542ba7d9b1631a82f0151c7894d2f7ec783adca",
+    "wire_evidence_sha256": "ace57f54dceb646b14d0557b0cc7ed46b8d2b07de5ed68d148690826edb852d8"
+  },
+  "matched_only_change": "appended the workspace-relative path cue",
+  "cue_text": "For file tool calls, use paths relative to this workspace with no leading slash. The root file is AGENTS.md.",
+  "baseline_report_sha256": "0020bc62157d8e36c6630b5dfa6fbc88b5fa44b1139a39e00bd0ba53d3b1005e"
+}

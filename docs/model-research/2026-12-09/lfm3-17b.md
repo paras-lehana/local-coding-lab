@@ -1,5 +1,14 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. The matched path cue repeats the rooted read.** The
+second normal Continue request changed only the appended workspace-relative
+path instruction. LFM3 still selected `/AGENTS.md` after 21.84 seconds.
+Both proposals were rejected before execution. No reads, final answer or
+edit were verified. Preserve this result alongside the earlier API chain
+that completed six reads using different tool instructions.
+[Path-cued trial](../../../reports/2026-12-17-lfm3-lantern-relative-cue-live-continue.json) ·
+[API chain](../../../reports/2026-12-10-lfm3-q4-eager-deferred-real-grounding.json)
+
 **17 December. Run the first standard Continue Agent Lantern turn with stock Q4.**
 The request supplied the exact root attachment and both advertised tools.
 The model selected a structured `read_file` for `/AGENTS.md` in 19.45 s.

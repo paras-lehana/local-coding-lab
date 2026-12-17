@@ -12907,10 +12907,12 @@ Bonsai's medium arm then passed all six checks at a 32-token reasoning
 cap. It took 907.27 seconds with the same rendered 499-token input as
 medium/256. The first LFM3 live editor turn asked to read `/AGENTS.md` in
 19.45 seconds. The operator refused the rooted path before execution and
-closed the owned scope. The canonical ledger has 2,766 attempts across
-2,202 configurations. The next relative-path cue is a separate condition.
+closed the owned scope. Adding only an explicit workspace-relative cue
+produced the same rooted read and no verified file return. The canonical
+ledger has 2,767 attempts across 2,203 configurations.
 [Bonsai cap test](../reports/2026-12-17-bonsai-four-file-medium-cap32.md) ·
-[LFM3 editor trace](../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue.json)
+[LFM3 editor trace](../reports/2026-12-17-lfm3-lantern-rooted-read-live-continue.json) ·
+[Matched LFM3 cue](../reports/2026-12-17-lfm3-lantern-relative-cue-live-continue.json)
 
 #### Manager copy
 

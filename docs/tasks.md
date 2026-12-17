@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 09:52 IST. Close LFM3's live path-cue control.** The
+otherwise identical request explicitly asked for a workspace-relative path
+and supplied `AGENTS.md` as the expected spelling. LFM3 still proposed
+`/AGENTS.md` at 21.84 seconds. Rejected it before execution and closed the
+owned workbench and backend. The checklist keeps the recovery and omission
+cases open. Recheck the priority Qwen4 editor headroom, then advance the
+next admitted model on the frozen live route.
+[Exact controlled live result](../reports/2026-12-17-lfm3-lantern-relative-cue-live-continue.json)
+
 **17 December 09:44 IST. Seal the next model's first live editor turn.**
 LFM3 Q4 returned a structured read of `/AGENTS.md` after 19.45 seconds.
 The verified Continue workbench displayed the request for approval. The
