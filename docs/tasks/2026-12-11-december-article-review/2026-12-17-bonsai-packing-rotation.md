@@ -85,3 +85,30 @@ reserved 512 MiB F16 KV and 149.62 MiB recurrent state. With the same
 restored 153 of 157 prompt tokens and saved 46.08 seconds on the repeat.
 The checkpoint comparison still owes edited and long editor prompts.
 [Measured allocation and exact repeat](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)
+
+**Next exact packing acquisition.** The same stock Q2_0 and 15-token
+greeting returned exactly `READY` on both CPU binaries. The tested
+b13016 setup took 9.67 seconds. The older Prism CPU variant took 38.02
+seconds with the same arguments and resident limit. Both loaded 402
+Hadamard-folded weights. One cold sample per build is a compatibility
+control, so repeat before treating the difference as a stable rate.
+
+Plain PQ2_0 needs **19.26 GiB** free with the usual 12.5 GiB reserve.
+E: had **14.35 GiB** free. The candidate for exact retirement is the
+inactive **10.28 GiB Sarvam 30B Indic IQ2_M** file. Its reported coding
+draft passed 34/34 in isolation, while the whole reply exceeded its
+output cap and the two Hindi controls translated a protected filename.
+The pinned remote file returned a matching binary prefix and total size.
+Keep the official Sarvam Q4 and unfinished editor and Hindi tests open.
+Preserve both installed Bonsai packs for a three-packing comparison.
+[Sarvam 30B report and pending cases](../../model-research/2026-12-11/sarvam-30b-iq2-m-indic.md) ·
+[Pinned PQ2_0 source](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/blob/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PQ2_0.gguf)
+
+The exact retirement completed and lifted free space to **24.62 GiB**.
+The pinned **6.76 GiB** PQ2_0 transfer is active. Its full SHA-256 and
+one-slot Prism launch still need their own receipts. Run draft-free
+PTQ1_0 and PQ2_0 on the same Prism CPU binary and 2.5 GiB profile as
+the recorded Q2_0 greeting. Preserve the matched source test and a cold
+and exact-repeat benchmark for the qualified candidate.
+[Exact prior Q2 runtime pair](../../../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json) ·
+[Sarvam 30B retirement with restore proof](../../../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)

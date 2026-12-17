@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 13:59 IST. Verify the same Q2 file on Prism and begin PQ2_0.**
+At identical 4K CPU settings the Prism variant returned `READY` in
+38.02 seconds. The upstream variant returned it in 9.67 seconds. Both
+loaded the same 402 Hadamard-folded weights. The reported Sarvam 30B
+Indic IQ2_M file was retired after an exact remote-prefix restore check,
+raising E: free space from 14.35 to 24.62 GiB. The pinned PQ2_0 transfer
+has started. [Runtime pair](../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json) ·
+[Sarvam restore receipt](../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)
+
 **17 December 13:53 IST. Verify Bonsai's 8K recurrent checkpoint reuse.**
 With the same 8K slot and 2.5 GiB cap, two in-memory checkpoints reused
 153 of 157 tokens and reduced the exact repeat from 67.20 to 21.13 s.

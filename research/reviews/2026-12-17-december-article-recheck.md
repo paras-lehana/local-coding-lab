@@ -41,3 +41,23 @@ groups, with zero reasoning characters in the Apply response. The later
 draft lost the cap check and was refused. Smaller models can yield useful
 patches when the editor applies them cleanly and preserves review.
 [Exact Apply role control](../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
+
+The compact-model article now has a Windows packing control. Bonsai
+2.5 PTQ1_0 and stock Q2_0 returned byte-identical Python and passed
+6/6 checks on four supplied files. Stock started speaking sooner and
+took longer to finish in the measured configuration. The binary, batching,
+resident cap and drafting differed between the completed cases. The
+exact 15-token greeting has now qualified the same Q2_0 file under both
+CPU binaries. The no-draft three-packing comparison continues on one
+Prism build.
+[Local coding comparison](../../reports/2026-12-17-bonsai-stockq2-four-source.md) ·
+[Matched CPU runtime greeting](../../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json)
+
+The local repeat result adds a useful control for the Mac-app and Strata
+articles. With the same 8K slot and exact input, llama.cpp refused to
+reuse recurrent state with context checkpoints off. Two checkpoints
+restored a 153-token prefix and reduced the completed repeat from
+67.20 to 21.13 seconds. Record cold prefill, repeat, edited history and
+restart separately before transferring a snapshot-speed claim across
+engines.
+[Matched RAM and repeat result](../../reports/2026-12-17-bonsai-stockq2-context-reuse.md)

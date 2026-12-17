@@ -1,5 +1,12 @@
 # Sarvam 30B Indic IQ2_M on the Windows RTX 3080
 
+**17 December · retire the exact tested IQ2_M file for Bonsai PQ2_0.**
+The 10.28 GiB weight matched its pinned SHA-256 and the first 4,096 bytes
+from the immutable restore URL. The archived coding and Hindi evidence
+remains available. Official Q4, further literal-path tests and a live
+editor workflow remain open at their recorded pins.
+[Exact retirement and restore receipt](../../../reports/2026-12-17-sarvam30-retirement-for-bonsai-pq2.json)
+
 **16 December ? verify the previously closed TTL/LRU draft in WASI.**
 The sole exact Python fence from the 3,072-token capped response passed
 **34/34** frozen checks. The authored control passed 34/34. The same

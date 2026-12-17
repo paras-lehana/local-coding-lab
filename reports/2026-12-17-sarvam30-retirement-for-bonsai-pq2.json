@@ -1,0 +1,45 @@
+{
+  "status": "exact_file_retired_and_restore_verified",
+  "retired_artifact": {
+    "id": "sarvam-30b-iq2-m-indic",
+    "bytes": 11036736448,
+    "sha256": "c67b7b403dcdf27c08bd319125e3c4d09e45cc213d0bf4f2e4900aa2ca55d62b",
+    "repo": "deepak-p-yadav/sarvam-30b-IQ2_M-indic",
+    "revision": "224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c",
+    "filename": "sarvam-30b-IQ2_M-indic",
+    "report": "reports/2026-12-16-sarvam30-capped-ttl-draft-wasi.json",
+    "report_sha256": "7340024c961e3cccc73ebf829855b59ed63d340abb1516fdaa5e82a2bb22e7cb"
+  },
+  "relative_path": "models/sarvam30-indic-iq2-m-224bcb4/sarvam-30b-IQ2_M-indic.gguf",
+  "restore": {
+    "name": "sarvam30-restore",
+    "url": "https://huggingface.co/deepak-p-yadav/sarvam-30b-IQ2_M-indic/resolve/224bcb4aa50bf6fdd79fbbaded19dde2782e2c0c/sarvam-30b-IQ2_M-indic",
+    "expected_bytes": 11036736448,
+    "verified": true,
+    "status": 206,
+    "content_range": "bytes 0-4095/11036736448",
+    "bytes": 4096,
+    "prefix_sha256": "7e9fe38c37b00569ec7abe7c4bcb4a0a7e9b2e918b30604387af54581308949b"
+  },
+  "next_artifact": {
+    "name": "bonsai-pq2-prefix",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+    "expected_bytes": 7253354848,
+    "verified": true,
+    "status": 206,
+    "content_range": "bytes 0-4095/7253354848",
+    "bytes": 4096,
+    "prefix_sha256": "7524acfc1c2549917c6f9d7dc875e451de83b7a20993e972e67439c5a6ed054d",
+    "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85"
+  },
+  "retirement_receipt_sha256": "afed69e195bc05fae7de2f9e878cd0973daeeaaeed94ab4a09b755fbf127b954",
+  "reserve_bytes": 13421772800,
+  "free_bytes_before": 15402328064,
+  "free_bytes_after": 26439061504,
+  "remaining_sarvam_checks": [
+    "official Q4",
+    "changed-rule editor workflow",
+    "protected Hindi filenames and held-out Indic coding"
+  ],
+  "next_status": "pinned and transferring; wait for the full hash and native test"
+}

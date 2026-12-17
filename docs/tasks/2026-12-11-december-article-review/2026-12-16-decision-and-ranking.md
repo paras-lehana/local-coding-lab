@@ -23,6 +23,29 @@ Qwen4's changed-policy editor test keeps the first qualifying slot.
 [Exact prefix reuse](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md) ·
 [Stock Q2_0 and PQ2_0 plan](2026-12-17-bonsai-packing-rotation.md)
 
+## Settings for this workstation
+
+The measured editor baseline is **Qwen4-35B-A3B Q4_K_M, high effort,
+512 reasoning tokens**, with a single 8K CPU slot for the live changed-rule
+check. Favor verified accepted changes and grounded citations when deciding
+whether Q5, Q6 or another model improves that workflow. Compare `xhigh`
+under the same output allowance. Greeting scores only confirm the template
+switch. The latest compact trials show cases where more thinking increased
+wait time while the coding grade stayed the same.
+[Qwen4 editor and effort results](../2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md) ·
+[Bonsai matched effort results](../../../reports/2026-12-17-bonsai-four-file-xhigh-cap32.md)
+
+For a compact CPU deployment, keep cached prompt time and native
+completion time separate. The stock Bonsai CPU command uses
+`--no-kv-offload` and measured F16 KV in RAM. At 8K, two context
+checkpoints reused 153 of 157 prompt tokens. The exact follow-up took
+21.13 instead of 67.20 seconds, with about 299 MiB more process-private
+memory. Keep both settings available while measuring longer edited prompts
+and the real Continue or Copilot workflow. Use the separate thinking-off
+Apply role for the proven QAD save behavior.
+[Stock Bonsai memory and prefix reuse](../../../reports/2026-12-17-bonsai-stockq2-context-reuse.md) ·
+[QAD saved-file Apply control](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
+
 ## December 17 coverage checkpoint
 
 All eleven article summaries and decisions are linked in the

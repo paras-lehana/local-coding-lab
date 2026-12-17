@@ -1,5 +1,11 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Stock Q2_0 qualifies on both CPU binaries.** The same
+15-token request returned `READY` in 9.67 seconds with the b13016 build
+and 38.02 with the verified Prism CPU build. Both loaded 402 Hadamard
+weights. The PQ2_0 acquisition has started for a single-engine comparison
+with PTQ1_0 and Q2_0. [Same-file CPU runtime control](../../../reports/2026-12-17-bonsai-q2-llama-vs-prism-cpu.json)
+
 **17 December. Recurrent checkpoints make an exact repeat reusable.**
 At 8K on stock Q2_0, attention KV reserved 512 MiB. Two checkpoints
 raised maximum process private memory by about 299 MiB and let the

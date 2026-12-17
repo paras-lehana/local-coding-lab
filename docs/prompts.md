@@ -13444,3 +13444,45 @@ settings. Keep memory limits, artifact hashes and acceptance checks visible.
 ```text
 Bonsai's larger context reserved more RAM. Two checkpoints let an exact repeat skip 153 of its 157 prompt tokens and finish 46 seconds sooner. This kept the model and prompt unchanged. We still need to measure a changed prompt and the real editor workflow.
 ```
+
+## 17 December 13:59 IST · Same-Q2 engine control and PQ2_0 rotation
+
+### A. Request
+
+Keep the alternate Bonsai packing comparison moving under the disk limit.
+
+### B. Method
+
+Held the stock Q2_0 artifact, 15-token prompt, CPU placement, 4K slot,
+F16 cache and 2.5 GiB cap fixed. Changed the executable and its libraries.
+The next PQ2_0 file uses the tested Prism backend with drafting disabled.
+
+### C. Results
+
+Both runtimes loaded 402 Hadamard-folded weights and returned exact READY.
+The upstream build took 9.67 seconds and the Prism build took 38.02 seconds.
+The Sarvam 30B Indic IQ2_M restore prefix and on-disk SHA-256 matched, so
+retiring its one file raised E: free space to 24.62 GiB. PQ2_0 is transferring
+at its pinned publisher revision.
+
+### D. Additional findings
+
+The installed Ryzen 7 5800X has AVX2. The exact Prism release source has a
+PQ2_0 AVX2 path without the original Intel comparison’s VNNI requirement.
+This establishes an eligible test path. The CPU rate needs a local result.
+
+### E. Pending
+
+PQ2_0 full SHA-256, the matched PTQ1_0/PQ2_0 plain CPU replies and their
+frozen coding cases, plus the Qwen4 changed-policy editor priority case.
+
+### F. Follow-up
+
+Recheck the first result with one runtime and fixed placement. Then compare
+cold prefill, true long prompt reuse, source-only delivery and executable code.
+
+### G. Manager copy
+
+```text
+Both CPU engines ran the same Bonsai Q2 file correctly. The first short response was quicker on upstream llama.cpp. The lab is now downloading the third packing and will compare them on one engine before concluding what the packaging changes.
+```
