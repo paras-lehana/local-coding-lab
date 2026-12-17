@@ -13142,3 +13142,49 @@ normal Agent request stays byte-identical. Measure the actual saved file.
 ```text
 We ran the higher-precision stock LiquidAI model on the same live repository exercise. It found the fallback index but continually used the wrong replacement path, then stopped at the benchmark deadline without a saved edit. The separate coding and editor rankings stay the same. The next small experiment will test whether we can keep deep reasoning in chat while disabling it for the step that writes code into the file.
 ```
+## 17 December 12:07 IST · Separate Continue Apply reasoning
+
+### A. Request
+
+Keep the live benchmark moving and tune settings that affect saved code.
+
+### B. Instructions and method
+
+Reused the frozen Lantern recovered worktree, its byte-identical Agent
+opening and the same QAD CPU runtime. Verified the actual Apply request
+changed only `enable_thinking`. Accepted the first patch, preserved the
+physical save, refused a later cap regression and graded both sources in WASI.
+
+### C. Results
+
+| Check | Outcome |
+|---|---|
+| Effective Apply setting | Thinking off in the actual request. Zero reasoning characters returned. |
+| Saved file | 5/5 on first and terminal saved bytes. Both include the correct 1,800 ms cap. |
+| Second proposal | 4/5, failed the cap group. Rejected and original accepted file preserved. |
+| Full Agent task | No final after refusal. Original user turn left the wire history after seven requests. |
+| Closeout | Both owned processes exited. One new informational uptime record, with exact hashes and retained history. |
+
+### D. Additional findings
+
+The dedicated Apply request took 15.23 seconds, versus 25.38 seconds with
+shared reasoning enabled. The change fixed the observed saved-file failure
+while the model still tried to restore the obsolete behavior later.
+
+### E. Pending
+
+Repeat across models, test Qwen4's second save when admitted, compare
+Flash-Next and finish the remaining model checklists. The current matrix has
+2,781 attempts across 2,217 configurations. No additional trained identity
+was credited for a setting test.
+
+### F. Follow-up
+
+Test the prior-ranked model with the same saved-file evidence. Keep chat
+reasoning and Apply settings independent in the isolated comparisons.
+
+### G. Manager copy
+
+```text
+The same local model now saved correct code in the live editor after we turned off thinking only for the Apply step. The saved file passed all five tests. The Agent later suggested a regression that the operator rejected, so this improves the editing configuration but does not establish unattended coding. The lab preserved the raw request evidence and the reviewed Windows uptime record.
+```

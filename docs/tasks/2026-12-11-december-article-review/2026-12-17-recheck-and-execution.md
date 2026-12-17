@@ -164,6 +164,16 @@ Apply-role replay retains the Agent prompt and profile and changes only
 Apply's thinking field. Qwen4 can take its next live slot when 12 GiB of
 commit headroom is available. [Stock Q6 comparison](../../../reports/2026-12-17-lfm3-q6-lantern-recovered-live-continue.md)
 
+**12:05 IST. Verify the Apply-role change and preserve the review gate.**
+The first Apply response used thinking off on the exact matched request
+and its accepted source passed 5/5. The second proposed edit restored the
+withdrawn cap. Its isolated draft failed that behavior group. Rejection
+preserved the first file, and the Agent ended without a final. The single
+new Windows record was a reviewed informational uptime event, so preserve
+both snapshots and the empty Job receipt for the next exact admission.
+Qwen4 remains the priority when commit permits. Keep the full paired editor
+tasks on the other models open. [Exact Apply role control](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

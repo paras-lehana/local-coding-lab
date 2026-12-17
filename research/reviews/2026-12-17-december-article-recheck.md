@@ -34,3 +34,10 @@ the tool argument. Both files failed syntax. Test a separate Apply model
 entry with thinking disabled while keeping the Agent's settings fixed.
 [LFM3 exact editor evidence](../../reports/2026-12-17-lfm3-qad-lantern-apply-diagnostic.md) ·
 [Continue role configuration](https://docs.continue.dev/customize/model-roles/apply)
+
+The dedicated Apply replay confirmed the difference. The outbound Apply
+request differed only in thinking. The actual accepted save passed all five
+groups, with zero reasoning characters in the Apply response. The later
+draft lost the cap check and was refused. Smaller models can yield useful
+patches when the editor applies them cleanly and preserves review.
+[Exact Apply role control](../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)

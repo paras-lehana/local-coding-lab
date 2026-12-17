@@ -1,5 +1,13 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Save a correct QAD patch by turning off thinking for Apply.**
+The Agent received its original request and used the established fallback.
+The separate Apply role changed one field. Continue saved valid Python,
+and that file passed 5/5 isolated groups. The Agent's later proposal
+reintroduced the old cap. The operator rejected it and retained the first
+save. The second draft passed 4/5. The missing final, omission and reliable
+repeat edit checks remain open. [Live Apply role comparison](../../../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
+
 **17 December. Match stock Q6 against QAD on the live fallback.** Both
 profiles held one 4K CPU slot and the same 1.25 GiB resident ceiling. Q6
 read the root and Claude router, received the primary error and read the

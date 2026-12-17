@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 12:05 IST. Verify the exact saved script with a dedicated Apply role.**
+The original QAD Agent request matched byte for byte. The separate Apply
+request changed only thinking, saved valid Python and took 15.23 seconds
+instead of 25.38. The first and terminal saved files passed all five
+isolated behaviors. The later regressing draft passed 4/5 and was rejected.
+The closeout comparison preserved one new informational uptime record and
+the verified empty Job. The Agent final and autonomous edit review stay open.
+[Apply role comparison and isolated grades](../reports/2026-12-17-lfm3-qad-lantern-apply-role-control.md)
+
 **17 December 11:50 IST. Close the stock Q6 live fallback at the deadline.**
 The identical cued worktree opened the root, Claude router and fallback
 index. It skipped the Copilot rules and used the wrong replacement path

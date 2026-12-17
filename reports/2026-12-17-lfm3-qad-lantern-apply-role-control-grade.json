@@ -1,0 +1,83 @@
+{
+  "apply_effective_thinking": false,
+  "matched_baseline_except_thinking": true,
+  "request_different_keys": [
+    "chat_template_kwargs"
+  ],
+  "apply_request": 10,
+  "apply_request_sha256": "7baa493f4eb945284039c2a2c8127ec52334b4dadee390a1321b685ab014b2d6",
+  "apply_response_sha256": "0851e1c68bb56618ac90472f11dc42ef4736d1d16fe46abe3b07d412865e16a7",
+  "visible_characters": 454,
+  "reasoning_characters": 0,
+  "apply_finish_reason": "stop",
+  "apply_wall_seconds": 15.234000000054948,
+  "apply_first_body_seconds": 5.969000000040978,
+  "first_saved_sha256": "f84c0dcf433c536d367dfe99395ada226a6a965c4dfea37238d55ed8432c5bcb",
+  "terminal_saved_sha256": "f84c0dcf433c536d367dfe99395ada226a6a965c4dfea37238d55ed8432c5bcb",
+  "first_saved_syntax": true,
+  "terminal_saved_syntax": true,
+  "refused_apply_draft_response_sha256": "5563dfd1f7c3f71329b49c3cba227f2e2c812664782bc54e948b32df2a938cf4",
+  "frozen_checks_sha256": "39ab8182339c15d501f6ac90d63bdc2ccd233d936f7bceeb34327d218029f8b9",
+  "grades": {
+    "initial_save": {
+      "groups": {
+        "test_cap_and_large_attempts": true,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    },
+    "refused_apply_draft": {
+      "groups": {
+        "test_cap_and_large_attempts": false,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    },
+    "terminal_save": {
+      "groups": {
+        "test_cap_and_large_attempts": true,
+        "test_changed_progression_before_cap": true,
+        "test_invalid_type": true,
+        "test_negative_int": true,
+        "test_result_type": true
+      },
+      "status": "graded"
+    }
+  },
+  "guest_receipt": {
+    "returncode": 0,
+    "elapsed_seconds": 4.077999999979511,
+    "max_working_set_bytes": 310497280,
+    "min_available_ram_bytes": 7313698816,
+    "guest_assets": {
+      "wasmtime.exe": "6386502b2369300a764008f8e430f39c3bba56e639606b8ee66e289f7a86ba48",
+      "python-3.12.0.wasm": "e5dc5a398b07b54ea8fdb503bf68fb583d533f10ec3f930963e02b9505f7a763"
+    },
+    "packet_sha256": "db68bec7832a59d9609fa2b4d50785557f8b4ecac70516732b564354174acd26",
+    "output_sha256": "ea9e056ebf5191c8030304c3590c0f01ab4098008798a543fec98b9b68b026ad",
+    "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "guest_fuel_limit": 3900000000,
+    "guest_memory_bytes": 134217728
+  },
+  "native_job_sha256": "e5d9943d2644de423f705356015ae71a534cff50b61857c00c7b2fbffa0f8039",
+  "uptime_closeout": {
+    "record_id": 91650,
+    "provider": "EventLog",
+    "event_id": 6013,
+    "level": 4,
+    "event_utc": "2026-12-17T06:30:01.1558549Z",
+    "uptime_seconds": 596880,
+    "boot_utc": "2026-12-10T08:42:00.5000000Z",
+    "seconds_from_boot_at_event": 596880.6558549,
+    "earlier_pids_absent": true,
+    "events_before_sha256": "8e1545ea07f62b629af68a9c6796180c5873701fe1fbc4774528cf4e66a54b69",
+    "events_after_sha256": "c882d3f9a3c279a6961c857be241b6e31d81988a7b80286d5662dca228e8ea24",
+    "job_sha256": "e5d9943d2644de423f705356015ae71a534cff50b61857c00c7b2fbffa0f8039"
+  }
+}

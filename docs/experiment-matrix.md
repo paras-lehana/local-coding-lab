@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Verify Continue's dedicated Apply role.** The matrix has
+**2,781 attempts across 2,217 configurations** with all earlier seals
+preserved. The actual saved script passed 5/5 with thinking off during Apply.
+The later regressing proposal was refused and the Agent gave no final reply.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-apply-role-control-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-qad-lantern-apply-role-control-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-qad-lantern-apply-role-control-adoption.json)
+
 **17 December. Add the stock Q6 worktree.** The lab preserved all 2,779
 earlier seals and now has **2,780 attempts across 2,216 configurations**.
 Q6 verified the missing primary and fallback index but used the wrong
