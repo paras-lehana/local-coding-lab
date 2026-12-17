@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+**17 December. When an instruction changes, does the assistant reread it?**
+On Qwen3.5 0.8B, two file tools and automatic choice gave 10/24 correct
+answers. Requiring a call raised that to 21/24. The earlier single
+required read and structured answer scored 12/12. Some tool requests
+included an old answer before the file was read. Check the actual
+return before accepting an edit.
+[Compare all tool policies](reports/2026-12-17-qwen35-0p8b-competing-tools.md) ·
+[Reproduce the table](scripts/compare_protected_path_tools.py)
+
 **17 December. Current results and next tests.** The Windows RTX 3080
 campaign has measured 58 trained checkpoints. Qwen4-35B-A3B Q4 leads
 the project-instruction and saved-edit tests so far. Recursive Flint

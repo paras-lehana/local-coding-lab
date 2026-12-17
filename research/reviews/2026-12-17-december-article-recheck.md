@@ -1,5 +1,15 @@
 # December article recheck for the RTX 3080
 
+**What transferred from the coding and compact-model articles.** Tool
+selection changes results even on an identical file fixture. The
+[two-tool control](../../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
+found text containing an outdated value alongside a valid read request.
+The [Sarvam control](../../reports/2026-12-17-sarvam30-official-q4-required-read.md)
+found that the thinking-off marker alone still left four tool calls
+unfinished. Inspect current reads, interim text and the final answer
+separately. These tests used Qwen3.5 and Sarvam. They cannot establish
+that Qwen4, Bonsai or Inkling have the same failure.
+
 **Two checks changed the test order.** With a small working set, the
 [live Qwen4 editor](../../reports/2026-12-17-qwen4-continue-residency.md)
 reused 1,649 of 1,746 input tokens on its third call yet missed the

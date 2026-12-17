@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**17 December. Compare competing file tools and the previous answer.**
+The latest snapshot covers **2,930 attempts and 2,366 configurations**.
+All 2,870 earlier attempt hashes match. The 60 new workflows contain
+96 model replies. The previous single-required row is a reference.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-competing-tools-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-0p8b-competing-tools-v1/manifest.json) ·
+[Ledger proof](../reports/2026-12-17-qwen35-0p8b-competing-tools-adoption.json) ·
+[Read the results](../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
+
 **17 December. Compare live editor residency and explicit thinking limits.**
 The ledger now has **2,870 attempts across 2,306 configurations**.
 The three increments preserve every prior attempt. Each tool workflow

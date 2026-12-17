@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 21:05 IST | Compare automatic and required file calls with competing tools | [Record](#december-tool-ordering-and-prior-answer-format) |
+
 | 2026-12-17 20:36 IST | Compare Qwen4 live editor memory and Sarvam tool budgets | [Record](#qwen4-editor-residency-and-sarvam-file-control) |
 
 | 2026-12-17 19:10 IST | Check the December blog claims, compare actual file reads and continue through memory limits | [Record](#december-research-and-actual-file-reads) |
@@ -14276,4 +14278,120 @@ We also found a way to help Sarvam read the right Hindi and English files, notic
 Suggested next steps
 
 Keep Qwen4 as the reference. Verify a second saved change after an instruction changes. Compare Flash on the same exercise, and test whether smaller models still choose the right file when given several tools.
+```
+
+## December tool ordering and prior answer format
+
+17 December 2026, 21:05 IST.
+
+### Original prompt
+
+“new blogs coming in, add to research, plan etc, then we continue our plan.”
+The owner also asked for an individual summary of each item, current
+progress, recommendations and leaders by metric. Continue the campaign
+without further approval prompts, keep applications open and reclaim
+safe memory where possible. The full source list and the research
+decisions are in the [eleven-item review](../research/reviews/2026-12-17-december-article-recheck.md).
+
+### Pre-flight context
+
+Read the lab AGENTS, README, task log, methodology, November and December
+campaign guidance, the shared Codex guide, Claude router, platform and
+logging rules, experiments and agent-context guidance. The work used
+the existing Windows lab branch, one CPU-only Job at a time, the original
+memory gates and all 25 reviewed event records. No public report includes
+private editor text, machine paths or model credentials.
+
+### A. Business Summary
+
+Qwen4-35B-A3B Q4 high/512 leads linked project files and a saved edit.
+Qwen3.5-9B Q4 and Bonsai 2.5 27B PTQ1_0 follow on file grounding.
+Recursive Flint leads the broader frozen coding set. All 58 observed
+checkpoints have open checklist items. [Results by metric and next tests](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation)
+
+### B. Technical Summary
+
+All 15 serial CPU Jobs closed with unchanged monitored event histories.
+The comparison has 60 workflows and 96 model replies in addition to the
+earlier single-required cases. The public request builder, comparison
+reader and tests live under scripts and tests. The [per-model record](tasks/2026-12-04-qwen35-0p8b/2026-12-04-qwen35-0p8b-v0.13.9.md)
+and [experiment report](../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
+document the exact settings and score semantics. The latest
+[ledger and tables](experiment-matrix.md) preserve all 2,870 prior
+attempt seals and add 60 to reach 2,930 attempts across 2,366
+configurations. Updated the roster, coverage index, README, research,
+articles, plan and task logs. The project branch remains
+experiment/flint-precision-20261024. The roster and shared guidance
+retain the earlier editor and Sarvam measurements.
+
+The full unit suite passed 675 tests, the six PowerShell files parsed
+and the new table regenerated from both public measurement files.
+The audit found no issues across 14,239 files. The staged check verified
+39 paths, 20 byte-identical sealed files and 233 added local links.
+The roster validated 53 response reports and 242 checklist references.
+The default Windows Git check treats sealed CSV line endings as trailing
+whitespace. The CR-at-EOL check passed and the CSV bytes are unchanged.
+The first private verifier selected another module with the same
+name. Pinning the verifier to its own directory resolved the import.
+No model was rerun to correct a report and no raw transcript was
+published.
+
+### C. User Pointer Status Table
+
+| # | Pointer Task | Original Pointer Text | Status | What Was Done |
+|---|---|---|---|---|
+| 1 | Update research | add to research, plan etc | DONE | Updated articles.md, the eleven-item review and the active plan. |
+| 2 | Compare by task | best model by rank and by different metrics | DONE | Ranked file grounding, saves, broad coding, SQL, long history, small models and screenshots separately. |
+| 3 | Mac article | learning for local hosting | DONE | Treat lookup placement and backend as variables. Measure cold input and commit on Windows. |
+| 4 | Deployment guide | new insights | DONE | Test actual file tools and saved behavior with one slot and measured KV use. |
+| 5 | Qwen4 coding | slower than Qwen3.6 | DONE | Compare completed correct edits at equal budgets. Keep the measured high/512 reference. |
+| 6 | Inkling | try inkling or with different params | DONE | The 32- and 128-token controls both passed 6/6. More files and a saved edit remain open. |
+| 7 | Parameter count | 3B Active, 57B Inside | DONE | Separate active compute, lookup, auxiliary weights and actual package size. |
+| 8 | Identify 435B | can we try that | DONE | The supplied text identifies Qwen4 35B-A3B, already tested. No separate 435B release verified. |
+| 9 | Thinking overlay | some general trick | DONE | The original Flash adapter reduced tokens by 34.2% and time by 2.1% in its publisher study. Direct coding regressed. |
+| 10 | Strata | do you find some new thing | DONE | Pinned the backend fallback and changed expert ordering. No speed claim from a setup demo. |
+| 11 | December picks | add to your plan | DONE | Matched Bolt and LFM3 with existing evidence. |
+| 12 | Individual summaries | summary of their blog too | DONE | Each source has a claim, local interpretation and next test. |
+| 13 | Continue testing | continue our plan | PARTIALLY DONE | Three Qwen packs and Sarvam Q4 advanced. All expanded checklists remain open. |
+| 14 | Tandem | build a benchmark and baseline | PARTIALLY DONE | Verified source differences. A matched native runtime comparison remains open. |
+| 15 | Bonsai | different version maybe | PARTIALLY DONE | Three packings passed four-source coding. Held-out errors remain. No fine-tuning performed. |
+
+### D. Additional Findings & Unrequested Work
+
+Required selection with two offered tools gave 21/24 strict answers
+against 10/24 with automatic selection. With a single required read
+the earlier condition gave 12/12. Some correct calls also included
+stale preliminary text. The one-tool Q4 automatic follow-ups differed
+from the earlier stale results by a Markdown fence around the previous
+answer, five rendered tokens. Preserve the actual serialized history
+when comparing models and require the current file bytes for an edit.
+
+### E. Pending & Deferred Items
+
+| # | Item | Status | Reason |
+|---|---|---|---|
+| 1 | Qwen4 reread and second save | Pending | The latest three live memory samples peaked at 8.06 GiB free against a 10.7 GiB scheduling target. No editor opened. |
+| 2 | More file states and an actual editor display check | Pending | Determine whether stale text reaches the user and repeat with independent source markers. |
+| 3 | Tandem, Strata and Flash | Partial | The verified incremental compiler run started at 21:07 IST with GPU devices masked. Validate its terminal status and linked runtime before any performance claim. |
+| 4 | Expanded campaign | Partial | Every observed checkpoint has open work. No blanket promotion or completion claim. |
+
+### F. Agent Suggestions
+
+Use a dedicated read when changing instructions must be current.
+Validate the returned path, absence and type before using the answer.
+Compare matched saved behavior and long conversation use on Qwen4
+and Flash before recommending a permanent switch.
+
+### G. Manager Copy Block
+
+```text
+What's done
+
+We reviewed all eleven articles and tested their most useful ideas on this Windows PC. We now have results from 58 models. Qwen4 leads for work across project files, and Recursive Flint leads the wider coding tests. Qwen4 saved a correct change with more memory available. Under a tighter limit it found both files but could not save the edit within 30 minutes.
+
+The latest small-model comparison showed why file handling matters. With two tools available, the models got 10 of 24 answers right when free to choose whether to use a tool. Requiring a call raised that to 21. A few responses repeated outdated information while asking for the latest file.
+
+Suggested next steps
+
+Keep Qwen4 as the reference. Verify that a changed instruction reaches the next saved edit. Compare Flash on that same task and measure how long each setup takes to finish a correct change.
 ```

@@ -1,5 +1,19 @@
 # Task log — Local Coding Lab
 
+**17 December 21:07 IST. Resume the Tandem compiler.** Checked the
+closing Qwen CPU receipt and all monitored Windows records. The
+previous compiler Jobs, source and Ninja graph matched the pinned
+checkpoint. One incremental build started with CUDA devices masked.
+[Thresholds and remaining runtime work](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
+**17 December 21:04 IST. Verify competing file tools and turn history.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Apply the article lessons to current experiments | Updated | [All eleven summaries](../research/reviews/2026-12-17-december-article-recheck.md) and [rankings](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation) include task-specific evidence and open tests. |
+| Test all applicable settings and protect project instructions | Partial | 60 more [workflows](../reports/2026-12-17-qwen35-0p8b-competing-tools.md) with three packs, two tool orders and both tool policies. Earlier source answers appeared in text before the new read. A required choice scored 21/24 against 10/24 voluntary. |
+| Keep testing the next eligible model or engine | Partial | Qwen4 peaked at 8.06 GiB free before opening the workbench, below the 10.7 GiB scheduling target. Give its next qualifying live test priority. Resume the verified Tandem graph when the CPU and memory window qualifies. The [ledger](experiment-matrix.md) has 2,930 attempts and 2,366 configurations. |
+
 **17 December 20:34 IST. Record the editor delay and retrieval control.**
 
 | Owner request | Status | Evidence and next decision |
@@ -10013,6 +10027,7 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 | Item | Date | Status | Remaining evidence |
 |---|---|---|---|
+| Client display of stale preliminary answers | 2026-12-17 | Pending | The compact API responses sometimes contained the old value before the verified read. Check the actual editor display, new markers, length-matched history and a saved edit. |
 | Verified current-source saves | 2026-12-17 | Partial | Finish the Qwen4 changed-rule editor turn and saved patch. Keep the small-model tool and schema trials separate. |
 | Sarvam, Tandem and Flash | 2026-12-17 | Partial | Sarvam's zero reasoning budget recovered four file cases. Test restricting the budget to retrieval. Finish the Tandem build, compare matched upstream cache controls and qualify Flash recurrence and Strata backends. |
 
@@ -10082,7 +10097,7 @@ their dated availability, queue and completion statements are not live state.
 | Suggestion | Raised on | Priority | Status |
 |---|---|---|---|
 | Prefer the 3 GiB Qwen4 working set for the next saved edit. Allow 1.7 GiB physical RAM and 2.3 GiB commit for opening the dedicated window, then repeat the live resource checks. | 2026-12-17 | High | One 3 GiB save passed 6/6. The 2 and 1.25 GiB conditions missed the save. A second save with a changed rule remains open. |
-| Require a fresh read for mutable project rules and verify the current tool result before accepting an edit. Separate constrained formatting from retrieval when the server cannot combine both. | 2026-12-17 | High | Verified on three compact Qwen profiles. Test next with competing tools and a saved edit. |
+| Require a fresh read for mutable project rules and verify the current tool result before accepting an edit. Separate constrained formatting from retrieval when the server cannot combine both. | 2026-12-17 | High | Verified on three compact Qwen profiles. Competing tools still caused routing errors. Check a real saved edit and suppress stale provisional content before taking action. |
 
 ### 2 December current decisions
 

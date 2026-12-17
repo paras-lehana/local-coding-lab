@@ -4,6 +4,34 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**21:07 IST · Tandem v0.7.2.** After the [60 file workflows](../../../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
+closed, the earlier [SM86 graph and 33 retained entries](../../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
+were rechecked against both build receipts. The exact compiler job
+resumed with one Ninja worker, CUDA devices masked, at least 5.25 GiB
+available RAM and 13.1 GiB available commit on eight consecutive
+samples. The 3.35 and 12 GiB stop floors remain in effect. Preserve
+partial objects if any limit is reached. Check the linked file,
+dependencies and effective cache settings before a runtime trial.
+This is a build checkpoint and has no model speed score.
+
+**17 December, client behavior.** The [current ledger](../../experiment-matrix.md)
+records **2,930 attempts across 2,366 configurations**. Among 58
+observed checkpoints, none has a complete expanded checklist.
+With two available tools the compact model achieved 10/24 strict
+answers under voluntary choice and 21/24 with a required tool.
+When read appeared first, all six voluntary follow-ups repeated the
+old value. Protect mutable instructions with a real, verified read.
+
+The 3 GiB Qwen4 reopening check
+peaked at 8.06 GiB of free RAM against 10.7 GiB before opening the
+workbench. No editor opened. Continue to give a matching 3 GiB run
+priority when capacity permits. The compact client experiment offers
+a metadata function beside the requested file read. Under required
+choice, Q8 passed 8/8 across both positions, Q6 passed 7/8 and Q4
+passed 6/8. With just one voluntary tool and a structured final Q4
+passed 4/4 and Q6 and Q8 did not call it. All results are for one
+small checkpoint. [Evidence by tool choice](../../../reports/2026-12-17-qwen35-0p8b-competing-tools.md)
+
 **17 December, live editor follow-up.** Qwen4 verified two file reads
 in Continue. Under the 1.25 GiB resident limit the first call took
 619.20 s and the second took 114.84 s. The third call reused 1,649 of
@@ -55,7 +83,7 @@ measure any benefit.
 | Use the 268 MiB recurrence overlay | The original Flash-Next evaluation used fewer tokens but improved total wall time only 2.1% and lost some direct coding cases. | Compare the stock model, adapter at one pass and adapter at two passes. Measure completion and retry rates in addition to time. |
 | Try a smaller pack or fine-tune | Bonsai packing, batch size and Inkling effort have already changed successful delivery. | Establish a repeatable residual error across client settings and held-out examples before training. Keep test fixtures out of the training set. |
 
-The canonical matrix contains **2,870 attempts across 2,306 configurations**.
+Before adding the 60 competing-tool workflows the matrix had 2,870 attempts across 2,306 configurations.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -575,13 +603,13 @@ the correct marker. No earlier marker can pass the absent case.
 **Next decision.** Recheck for the 3 GiB Qwen4 profile at each Job
 boundary. Budget at least 1.7 GiB of RAM and 2.3 GiB of commit for
 opening the workbench after the last observed 1.47 and 2.04 GiB changes.
-Keep the live post-open checks. If capacity falls short, compare two
-tools on the small Qwen. Offer both read and metadata lookup in both
-orders. Compare automatic and required choice, with the same tool-free
-structured final. Only execute an allowed read. Do not count a metadata
-lookup as source access. Preserve the four single-tool states, 90 s
-per case and three weight formats. Then return to the editor. For
-Sarvam, isolate which of the two turns benefits from the zero cap.
+Keep the live post-open checks. After the two-tool experiment, repeat
+the change and absence cases with new markers. Randomize the order of
+raw and fenced JSON in supplied history, with the same generated tool
+IDs and file contents on each pair. Include a length-matched control.
+Verify a fresh call independently of any answer before accepting an
+edit. Capture what the live client displays alongside the tool call.
+For Sarvam, isolate which turn benefits from the zero cap.
 
 ## Ranking for this workstation
 

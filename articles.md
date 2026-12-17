@@ -1,5 +1,14 @@
 # Article ledger: claims, evidence and experiments
 
+**17 December · what an agent actually returns.** The coding and
+small-model articles raise the question of tool reliability. In our
+[tool-order test](reports/2026-12-17-qwen35-0p8b-competing-tools.md),
+Q8 passed 8/8 with two tools when a call was required. With one
+voluntary tool it made no call. In [Sarvam's budget test](reports/2026-12-17-sarvam30-official-q4-required-read.md)
+an explicit zero budget recovered four file answers but none met the
+90-second limit. Compare the first tool decision and final answer
+under the intended client settings before choosing a larger quant.
+
 **17 December · where a long wait starts.** A real [Continue replay](reports/2026-12-17-qwen4-continue-residency.md)
 needed 433 seconds to process 1,399 input tokens at the smallest tested
 resident ceiling, then 186 seconds to ask for the first file. A later
