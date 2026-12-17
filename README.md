@@ -1,5 +1,15 @@
 # Local Coding Lab
 
+**17 December. Current results and next tests.** The Windows RTX 3080
+campaign has measured 58 trained checkpoints. Qwen4-35B-A3B Q4 leads
+the project-instruction and saved-edit tests so far. Recursive Flint
+leads the broad frozen coding set. Bonsai stock Q2_0 now serves on CPU.
+Its matched four-source replay and Qwen4's changed-rule editor test are
+tracked in the living plan.
+[Rankings by workflow](docs/tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#ranking-for-this-workstation) ·
+[December article reviews](research/reviews/2026-12-17-december-article-recheck.md) ·
+[Experiment coverage and pending cases](docs/experiment-matrix.md)
+
 **16 December. Test stricter output on two compact models.** A lowercase
 severity enum brought Qwen3.5 Q8's screenshot result from 10/12 to 12/12.
 LFM3 QAD's JSON source envelope completed quickly but copied the buggy

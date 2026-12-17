@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**17 December 13:26 IST. Qualify Bonsai stock Q2_0.** The full artifact
+matched its publisher SHA-256. The 2.5 GiB CPU arm returned `READY` in
+9.67 seconds at 4K with 256 MiB CPU F16 attention KV. The Job emptied and
+the reviewed Windows event snapshots matched. The four-source coding
+replay has the same prompt and sampling as the prior PTQ1_0 case and is
+registered with drafting off. [Qualification](../reports/2026-12-17-bonsai-stockq2-greeting.md)
+
 **17 December 13:10 IST. Rotate one reported weight for Bonsai stock Q2_0.**
 Checked the full Sarvam-M IQ2_XS hash and both pinned publisher binary
 prefixes. Retired only the enumerated Sarvam file after verifying native

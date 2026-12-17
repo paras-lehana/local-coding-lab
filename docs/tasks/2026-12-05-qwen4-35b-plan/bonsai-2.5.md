@@ -1,5 +1,12 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Upstream stock Q2_0 returns the exact greeting.** The
+verified 7.15 GiB file served `READY` in 9.67 seconds on CPU in a 4K
+slot with 256 MiB F16 KV and a 2.5 GiB resident cap. The owned scope
+closed with unchanged Windows event history. The four-file replay uses
+the same coding request as the PTQ1_0 comparator and leaves drafting off.
+[Stock greeting and measured footprint](../../../reports/2026-12-17-bonsai-stockq2-greeting.md)
+
 **17 December. The matched xhigh cap32 arm passes 6/6.** The identical
 537-token xhigh prompt returned raw Python at 811.36 seconds. The first
 code arrived at 465.61 seconds and the runtime forced the end of reasoning

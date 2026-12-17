@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+**17 December. Bonsai stock Q2_0 qualifies on the same trained identity.**
+The 2.5 GiB CPU profile at 4K replied exactly in 9.67 seconds. Use the
+model's experiment card to compare the upstream Q2_0 and Prism PTQ1_0
+packing results, with separate runtime and drafting settings.
+[Exact stock greeting](../reports/2026-12-17-bonsai-stockq2-greeting.md) ·
+[Bonsai experiment card](tasks/2026-12-05-qwen4-35b-plan/bonsai-2.5.md)
+
 **17 December.** Fourteen coding checklist entries now state their
 verified historical results or their untried status. This preserves
 the different task suites and limits. The number of response-observed

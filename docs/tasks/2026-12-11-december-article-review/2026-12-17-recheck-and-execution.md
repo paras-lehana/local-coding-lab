@@ -220,6 +220,12 @@ and the full hash, rotate the inactive tested Sarvam-M IQ2_XS. The stock
 verification, native greeting and matched benchmark remain separate.
 [Storage and packing plan](2026-12-17-bonsai-packing-rotation.md)
 
+**13:26 IST.** The exact stock Q2_0 file was verified and the guarded
+2.5 GiB CPU server returned `READY` in 9.67 seconds. The 4K slot reserved
+256 MiB CPU F16 KV. The same four-source coding payload is registered
+with drafting off. Its saved-code and timing outcomes are still open.
+[Stock Q2_0 native qualification](../../../reports/2026-12-17-bonsai-stockq2-greeting.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

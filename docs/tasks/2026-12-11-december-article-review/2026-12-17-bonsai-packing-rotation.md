@@ -12,6 +12,7 @@ this PC before assigning any quality difference to the packing.
 | 2 | Match the existing PTQ1_0 plain CPU profile | Hold source, sampling, slot, cache and deadline fixed. Compare cold greeting, 34 frozen TTL/LRU behaviors, the four-file merge and thread and residency stats. Keep different binaries visible in the comparison. |
 | 3 | Prism PQ2_0 without MTP | Verify the available fork supports the exact quant and test the same inputs once disk and native admission permit. |
 | 4 | Drafting and held-out file workflow | Compare native drafting after both base profiles qualify. Test ordered rule reads, the actual save and the subsequent changed rule. |
+| 5 | Stock Q2_0 4K and 8K CPU F16 | Compare empty-slot reserved bytes with the same cold greeting, then a longer input and its exact repeat. Record real input tokens, reusable prefix, native prefill and resident/private sampling. |
 
 At the planning checkpoint E: had **14.79 GiB** free. The **7.15 GiB** stock
 Q2_0 file needs **19.65 GiB** to transfer while retaining the lab's normal
@@ -35,3 +36,27 @@ The base PQ2_0 artifact is 7,253,354,848 bytes, SHA-256
 `103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85`.
 Both are pinned to publisher revision `28a7093cc25bc151cc2b284c5570f12ce343fdcf`.
 [Pinned publisher files](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/tree/28a7093cc25bc151cc2b284c5570f12ce343fdcf)
+
+The first native request is a deterministic, thinking-off greeting in one
+4K CPU slot with F16 KV, memory mapping and drafting disabled. The 3.5 GiB
+resident cap requires 7.5 GiB available RAM and 10.0 GiB available commit.
+A 2.5 GiB cap requires 6.6 GiB available RAM and 9.5 GiB available commit.
+Both start with at least 4 GiB of physical headroom above the resident cap.
+Three consecutive samples must qualify. The lower-cap arm is a launch
+qualification and will have its own label in the timing comparison.
+
+The transfer finished with the full publisher SHA-256 and **14.36 GiB**
+free on E:. The 2.5 GiB condition qualified and returned `READY` in
+**9.67 seconds**. The loaded server reported 256 MiB of CPU attention KV
+and 402 Hadamard-folded weights. The same four-source coding payload as
+the earlier PTQ1_0 case is now registered with drafting off.
+[Stock Q2_0 qualification](../../../reports/2026-12-17-bonsai-stockq2-greeting.md)
+
+The four-source stock Q2_0 request rendered byte-for-byte identically
+to the earlier PTQ1_0 request and used **501 tokens** on both. The stock
+run used 2.5 GiB resident, four CPU threads, batch 16 and no MTP. The
+existing PTQ1_0 case uses a different binary, resident cap, batching and
+MTP profile. A comparison of these usable profiles keeps those factors
+visible. The 8K cache diagnostic follows the replay if it qualifies with
+the same resource floors. Slot reservation, token occupancy and process
+working set answer different questions.
