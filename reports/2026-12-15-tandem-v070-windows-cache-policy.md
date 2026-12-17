@@ -27,6 +27,11 @@ from the pinned v0.7.0 release commit and exercises its Windows branches.
 
 ## Windows settings to carry into the comparison
 
+The staged v0.7.2 source matches this policy. A later eight-arm reproduction
+varied admission thresholds and decay on the same three traces. Faster decay
+helped the uniform case while losing hits on the hot-set case.
+[December 17 follow-up](2026-12-17-tandem-v072-fetch-parameter-witness.md)
+
 - Compare default and explicit LRU at a fixed expert cache size, CPU share
   and prompt with drafting off. Leave numeric frequency and fractional
   rounding as individual follow-ups. Log actual cache hits, GPU uploads and

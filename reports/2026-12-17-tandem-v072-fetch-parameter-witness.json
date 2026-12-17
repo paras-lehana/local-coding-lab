@@ -1,0 +1,705 @@
+{
+  "schema": "tandem-v072-fetch-policy-parameter-witness-v1",
+  "test_type": "synthetic CPU planner replay",
+  "compiled_binary_runs": 16,
+  "max_owned_job_commit_mib": 1.848,
+  "original_controller_baseline_reused_after_bookkeeping_error": true,
+  "published_default_output_identical": true,
+  "archived_controller_sha256": "6e14f5d7ec90b30f48f0c9cdac38b523b95aa95f36e2b570edae9984a77030d1",
+  "min_sampled_physical_ram_gib": 3.485,
+  "min_sampled_commit_gib": 12.43,
+  "source_commit": "8a4d3518991f087e087a18d7a988af05f3be41bc",
+  "exact_policy_source_sha256": "d71810ccd791eec1b0fd98b3164024c01b6fbb5fcabb9f95fa67d1244a49a5f5",
+  "included_fragments_sha256": "67d39141dc4ba83f05ec8395c9e97a48dc5fb51293971514f92f6f2fa122543f",
+  "prior_report_sha256": "241788b2b2eebd83e1932bec34f0d91d28d91de052bf444f7891ddb4d9550cbe",
+  "binaries_sha256": {
+    "original": "dc4b89cd792654c9ad77b90abfc1eb44ea72326323e3d198c73860f202aafe19",
+    "published-rebuild": "dcd7334be645bcdb98c06ce85b9622af032f9da97b4a9ac9356f2955d6971282"
+  },
+  "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+  "resource_samples_sha256": "d9c2a19d812584b6caf42381a0c207d86734d3c8b66aca153c03deefd55f581a",
+  "samples": 55,
+  "peak_ram_gib": 3.874,
+  "native_model_requests": 0,
+  "results": [
+    {
+      "arm": "default",
+      "settings": {},
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "e195380db76ab4c9473a7c437c174d2f886362a3f681aeaa7e48e6bddf33db81",
+          "stdout_sha256": "3a0da338f812bc97df782086a71bf46d9801a9b8119a636076ed3dbf651dba9e",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 156,
+              "unique_uploads": 167,
+              "unique_cpu_dispatches": 317
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "5aa8a1389cf26e433860dd520b89f13c305a0bd66a9442f18a27e8260a7c0dae",
+          "stdout_sha256": "3a0da338f812bc97df782086a71bf46d9801a9b8119a636076ed3dbf651dba9e",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 156,
+              "unique_uploads": 167,
+              "unique_cpu_dispatches": 317
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "explicit-default",
+      "settings": {
+        "LLAMA_MOE_FR": "0.7,4,1,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "edbb6328d07975c436fce34ed46872a105b8bf4d844c52fbf058693383c583e8",
+          "stdout_sha256": "3a0da338f812bc97df782086a71bf46d9801a9b8119a636076ed3dbf651dba9e",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 156,
+              "unique_uploads": 167,
+              "unique_cpu_dispatches": 317
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "e7642703df45b400189ff4427a6df2b35fc666b666b89e021be585253eba6f4a",
+          "stdout_sha256": "3a0da338f812bc97df782086a71bf46d9801a9b8119a636076ed3dbf651dba9e",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 156,
+              "unique_uploads": 167,
+              "unique_cpu_dispatches": 317
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "decay-035",
+      "settings": {
+        "LLAMA_MOE_FR": "0.35,4,1,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "08f0652d4db521c33aefa8959b88ad54ece36191ade690ce0b4bc811b8147752",
+          "stdout_sha256": "58d7275787db29b686b8912be2febfed67f7a7aec17522dda485c4577e7315c1",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 254,
+              "unique_uploads": 352,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 195,
+              "unique_uploads": 163,
+              "unique_cpu_dispatches": 282
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "5ee766e3a8f4e943b91596a3cf2c2c970560929280f53d7c05015e90c1b5cb8d",
+          "stdout_sha256": "58d7275787db29b686b8912be2febfed67f7a7aec17522dda485c4577e7315c1",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 254,
+              "unique_uploads": 352,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 195,
+              "unique_uploads": 163,
+              "unique_cpu_dispatches": 282
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "decay-095",
+      "settings": {
+        "LLAMA_MOE_FR": "0.95,4,1,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "4775e37109bbaa65a5e31ea2c3111c290dca7f568d789d6ac5c3794d7a5789dc",
+          "stdout_sha256": "bea4da1a9c3244ecc92fdc2bc0b055b8d993e8a1ce911deac37685103fbbaa02",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 630,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 2
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 23,
+              "unique_uploads": 169,
+              "unique_cpu_dispatches": 448
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "f5f4b74b1b6456f1b183ca95967d4f7d868fdd4317eaa8acdc92524711e0cb6c",
+          "stdout_sha256": "bea4da1a9c3244ecc92fdc2bc0b055b8d993e8a1ce911deac37685103fbbaa02",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 630,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 2
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 23,
+              "unique_uploads": 169,
+              "unique_cpu_dispatches": 448
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "decay-every-1",
+      "settings": {
+        "LLAMA_MOE_FR": "0.7,1,1,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "e4cdb38d0f21e6786784d41e58a25b85f20cb764be48bd3473d7d26a43d38c6a",
+          "stdout_sha256": "9c6adcd80871a0cadc4087cfe63a1b2338a8f18768fd07727c00bfe7ef2a4374",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 234,
+              "unique_uploads": 362,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 177,
+              "unique_uploads": 163,
+              "unique_cpu_dispatches": 300
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "4743b0835c34769ea757f2beff3a15c0bce0a83bd94a8da47b19558c84e9843a",
+          "stdout_sha256": "9c6adcd80871a0cadc4087cfe63a1b2338a8f18768fd07727c00bfe7ef2a4374",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 234,
+              "unique_uploads": 362,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 177,
+              "unique_uploads": 163,
+              "unique_cpu_dispatches": 300
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "decay-every-16",
+      "settings": {
+        "LLAMA_MOE_FR": "0.7,16,1,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "03b2b050c8213fe6f81e6cf16b0997cec5304b1c8cc7eb6a048b5fb489711033",
+          "stdout_sha256": "af7177ffa04731be90c0087386f1330e5dd2d07c5c10688133f8296759697c61",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 28,
+              "unique_uploads": 174,
+              "unique_cpu_dispatches": 438
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "40d753b352bebf4e2733e14aa39d75b5b34d0abdcbdcf194de4bff16bebb3c7b",
+          "stdout_sha256": "af7177ffa04731be90c0087386f1330e5dd2d07c5c10688133f8296759697c61",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 323,
+              "unique_cpu_dispatches": 0
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 632,
+              "unique_uploads": 166,
+              "unique_cpu_dispatches": 0
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 28,
+              "unique_uploads": 174,
+              "unique_cpu_dispatches": 438
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "minimum-2",
+      "settings": {
+        "LLAMA_MOE_FR": "0.7,4,2,0"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "08cf4917c7f4f6bf3660996f5e9db979440f1a742b36e064413985ef173274de",
+          "stdout_sha256": "22fa18ff04daf2a2bdc7a35a025a1bc5e2c51771babe2f54432cc9faa8205323",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 3,
+              "unique_cpu_dispatches": 320
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 628,
+              "unique_uploads": 6,
+              "unique_cpu_dispatches": 164
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 152,
+              "unique_uploads": 159,
+              "unique_cpu_dispatches": 329
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "ea629411546466155c399c6227de5308848f9265f3a977d9769e2cf85da0fcf3",
+          "stdout_sha256": "22fa18ff04daf2a2bdc7a35a025a1bc5e2c51771babe2f54432cc9faa8205323",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 312,
+              "unique_uploads": 3,
+              "unique_cpu_dispatches": 320
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 628,
+              "unique_uploads": 6,
+              "unique_cpu_dispatches": 164
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 152,
+              "unique_uploads": 159,
+              "unique_cpu_dispatches": 329
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "margin-2",
+      "settings": {
+        "LLAMA_MOE_FR": "0.7,4,1,2"
+      },
+      "complete_two_binary_reproduction": true,
+      "witnesses": [
+        {
+          "binary": "original",
+          "job_receipt_sha256": "ab5e8021bf9d3f6f13de8985706f7d2e0e264754c86a0240acd3116a45dff942",
+          "stdout_sha256": "529edf48a8e74ad5940ef32f70fddea9193598d66326f5239af579ea1a5c5e5f",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 337,
+              "unique_uploads": 8,
+              "unique_cpu_dispatches": 290
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 635,
+              "unique_uploads": 11,
+              "unique_cpu_dispatches": 151
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 5,
+              "unique_uploads": 105,
+              "unique_cpu_dispatches": 530
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        },
+        {
+          "binary": "published-rebuild",
+          "job_receipt_sha256": "0f5229ff68542417ea8f8802b90039c2ad6c28bd3f210298da730bfba78a7856",
+          "stdout_sha256": "529edf48a8e74ad5940ef32f70fddea9193598d66326f5239af579ea1a5c5e5f",
+          "exit_code": 0,
+          "stop_reason": null,
+          "owned_job_empty": true,
+          "scenarios": {
+            "hot_scan": {
+              "share": 1.0,
+              "routed_pairs": 640,
+              "hit_pairs": 337,
+              "unique_uploads": 8,
+              "unique_cpu_dispatches": 290
+            },
+            "shifted": {
+              "share": 1.0,
+              "routed_pairs": 800,
+              "hit_pairs": 635,
+              "unique_uploads": 11,
+              "unique_cpu_dispatches": 151
+            },
+            "uniform": {
+              "share": 0.35,
+              "routed_pairs": 640,
+              "hit_pairs": 5,
+              "unique_uploads": 105,
+              "unique_cpu_dispatches": 530
+            },
+            "cpu_only": {
+              "share": 0.0,
+              "routed_pairs": 640,
+              "hit_pairs": 0,
+              "unique_uploads": 0,
+              "unique_cpu_dispatches": 640
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "not_run": []
+}

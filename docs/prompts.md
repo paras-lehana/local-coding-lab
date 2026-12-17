@@ -13895,3 +13895,50 @@ Track citation format separately from fact retention in occupied-context runs.
 ```text
 Tandem started but Windows ran below the RAM floor before the compile graph was ready. The stopped build files are preserved. Both small Qwens remembered the supplied facts at 12K. The 1.7B profile repeatedly put values where file paths belonged, and the 4B profile cited the right paths.
 ```
+
+## 17 December · Measure Tandem fetch-policy parameter effects
+
+### A. Request
+
+Keep testing settings while the weighted model runs and full compile require
+more available physical memory.
+
+### B. Method
+
+Reused the two independently compiled, pinned cache-policy fixtures. Held
+the input routes, cache size and CPU/GPU shares fixed. Compared default,
+explicit defaults, two decay factors, two decay periods, minimum usage and
+margin. Verified all 16 process receipts and byte-identical output per arm.
+
+### C. Results
+
+The faster `0.35` decay increased uniform hits from 156 to 195 while lowering
+CPU dispatches from 317 to 282. It lost 58 hits on the stable hot-set trace.
+A margin of 2 slightly improved hot-set hits and shifted 290 misses to CPU.
+The fixed-trace result carries no weighted latency or accuracy grade.
+[Planner reproduction](../reports/2026-12-17-tandem-v072-fetch-parameter-witness.md)
+
+### D. Additional findings
+
+Explicit default fields matched default in the fixture. In the server, an
+explicit fetch rule also disables automatic margin control, so compare that
+arm before assigning differences to the decay setting. The first collection
+controller missed an optional stop-reason field. The resumed collection
+verified and reused the already closed baseline process.
+
+### E. Pending
+
+Finish the full Tandem configure at its reviewed headroom, then build and
+compare identical GGUF bytes. Run the existing Qwen precision controls when
+their model admission qualifies.
+
+### F. Follow-up
+
+Capture cache hits, CPU dispatches, uploads, cold prefill and response quality
+in the same weighted trial. Retain the automatic default reference.
+
+### G. Manager copy
+
+```text
+Fast cache decay helped when expert routes kept changing and hurt when the same experts stayed hot. The Windows planner reproduced both outcomes on two builds. Compare automatic defaults before trying a fixed faster decay on real coding prompts.
+```

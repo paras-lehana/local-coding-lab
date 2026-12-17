@@ -358,6 +358,23 @@ returned all six correct paths on every substantive variant.
 [Tandem configure](../../../reports/2026-12-17-tandem-v072-configure-ram-stop.md) ·
 [Qwen3 context comparison](../../../reports/2026-12-17-qwen3-supplied-12k-archive-recheck.md)
 
+**Tandem fetch-policy controls.** Sixteen owned Windows processes reproduced
+eight settings across the two existing compiled fixtures. Faster decay
+increased uniform-trace hits from 156 to 195 and reduced CPU dispatches
+from 317 to 282. It lost 58 hits in the separate hot-set trace. Keep automatic
+defaults first in weighted tests. Use an explicit-default arm before changing
+decay, since specifying fetch settings also turns off automatic margin tuning.
+[Planner comparison](../../../reports/2026-12-17-tandem-v072-fetch-parameter-witness.md)
+
+The following 63-sample serial watch peaked at 3.640 GiB available physical
+RAM and 12.641 GiB available commit. It dispatched neither the compact Qwen
+precision checks nor the Tandem retry with 256 MiB more starting headroom.
+Windows later reported 3,216 MiB of standby pages within its 3,391 MiB
+available RAM. VS Code, Edge and Java held 24.58 GiB combined in private
+working sets. No lab-owned engine or compiler remained to release. The
+watch archive SHA-256 is
+`72988c1c85080487049f0a7b7c7542e5de0b55e0a9f21ee3b5a65d3de55206f1`.
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
