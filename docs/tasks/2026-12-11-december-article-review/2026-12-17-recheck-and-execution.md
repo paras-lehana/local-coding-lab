@@ -4,6 +4,15 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Flash-Next overlay review complete.**
+[731 publisher pairs](../../../reports/2026-12-18-flash-loop-output-limits.md) show a net seven
+more correct answers, with concentrated gains on tasks where the
+baseline hit its output ceiling. The planned Flash-Next comparison
+now includes a second output allowance for both arms after the
+original matched test. Keep the stock, adapter-loaded one-pass
+and two-pass rows distinct. A length stop may still score. Preserve
+the native order below and the hardware review prerequisite.
+
 **18 December · Repeated reads and missing instructions.**
 [22 real model conversations](../../../reports/2026-12-18-lantern-read-repetition.md)
 include all 19 previously compared sessions plus three Inkling

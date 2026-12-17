@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · Flash-Next two-pass adapter.**
+The [published FP8 results](../reports/2026-12-18-flash-loop-output-limits.md) include 18
+newly correct LiveCodeBench answers, of which 17 followed a stock
+length stop. Direct HumanEval+ lost seven net. The local rank is
+unchanged. Test completion at matched output limits on this host.
+
 **18 December · Real model behavior and client delivery.**
 The [four-model table](../reports/2026-12-18-lantern-read-repetition.md#expanded-comparison)
 covers 22 recorded conversations. LFM3 QAD made the best assisted

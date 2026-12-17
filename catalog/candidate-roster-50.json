@@ -802,7 +802,8 @@
         "live_vscode_latest": "not-tried",
         "seeds_and_held_out": "partial-or-not-tried",
         "report_retirement_review": "The raw Q2 shard set has exact restore pins. The older Strata draft expert cache was reproduced byte for byte and retired. Restore it from its retained GGUF for the legacy MTP arm. Native comparisons remain open.",
-        "full_checklist_complete": false
+        "full_checklist_complete": false,
+        "external_looped_flash_output_limits": "External evidence only. Recounted 731 original H200 pairs. Seventeen of 18 LiveCodeBench wins followed a stock cap. No local inference or promotion."
       },
       "model_report": "docs/tasks/2026-10-26-flash-next/2026-10-26-flash-next-v0.10.0.md",
       "evidence_reference": "reports/2026-11-09-flash-q2-static-qualification.json",
@@ -830,6 +831,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-13-strata-mtp-cache-rotation-and-qwen35-q8.json",
           "evidence_sha256": "7429262af0849ae6acb906fb0ab7d216d5d76f989afcd660d9c8005755a81461"
+        },
+        "external_looped_flash_output_limits": {
+          "evidence_reference": "reports/2026-12-18-flash-loop-output-limits.json",
+          "evidence_sha256": "14edb7ed78b0459293aa65ebe688bbeafa81032432d8524ae4f90e12e6ac6ebe"
         }
       }
     },

@@ -6,6 +6,7 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-18 | Flash-Next adapter evidence | Recomputed five published suites. Seventeen of 18 new LiveCodeBench successes came after a stock cap. | [Output-limit analysis](../../reports/2026-12-18-flash-loop-output-limits.md) |
 | 2026-12-18 | Search and direct reads | 22 isolated Continue sessions. Path separator control recovered five cases. Both searches missed hidden rules. | [Paired results](../../reports/2026-12-18-continue-search-and-read.md) |
 | 2026-12-18 | Repetition in four model families | 22 archived trials. Five Qwen3.5 Q6 runs repeated identical results while the original instruction was still present. | [Expanded comparison](../../reports/2026-12-18-lantern-read-repetition.md) |
 | 2026-12-18 | Whole-file and line range delivery | Twelve editor sessions. Four exact multi-line calls, four extra leading line feeds and one false result past EOF. | [Comparison and citation checker](../../reports/2026-12-18-continue-line-ranges.md) |

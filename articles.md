@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Does the 268 MiB overlay fix excessive thinking?**
+
+| Article | What the underlying data show | Local decision |
+|---|---|---|
+| Your Local AI Is Thinking Too Much | [Recounted all 731 original pairs](reports/2026-12-18-flash-loop-output-limits.md). Seventeen of 18 new LiveCodeBench successes followed a stock length stop. HumanEval+ direct regressed by seven. The card and score file disagree about sampling. | Test stock and looped generation with fixed budgets and a second, longer control. Keep direct coding separate. The H200 suite used 34.2% fewer tokens and saved 2.1% elapsed time. |
+
 **18 December · What the hosting and long-context articles leave open.**
 
 | Claim to test | Local check | Decision |

@@ -1,5 +1,13 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**18 December · [Recount of the original overlay](../../../reports/2026-12-18-flash-loop-output-limits.md).**
+In the publisher's 731 FP8 pairs the two-pass model gained seven
+correct answers. Of 18 LiveCodeBench gains, 17 came after stock
+hit the limit. Both completed normally on 144 tasks, with one gain
+and three losses there. Direct code fell from 138 to 131 passes.
+Keep one pass as the reference. Test output allowance separately
+from context capacity and use matched saved edits. No new inference.
+
 **15 December · replay the loop controls on the original long chat.**
 The signed Windows frontend passed all nine publisher tests. The original
 51,534-token request rendered identically at the mock engine for explicit

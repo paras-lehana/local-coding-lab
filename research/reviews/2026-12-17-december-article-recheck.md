@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**18 December · The strongest new evidence about the 268 MiB overlay.**
+A [recount of 1,462 published output records](../../reports/2026-12-18-flash-loop-output-limits.md) shows
+17 of 18 LiveCodeBench recoveries followed a stock output limit.
+In 692 paired observations where both arms finished normally,
+the second pass gained 11 and lost 21 across all suites. That
+subset depends on the outcome. Retain all 731 in the primary
+comparison. Verify reasoning settings and measure whether a
+larger answer allowance helps the baseline before adding a pass.
+
 **18 December · What a larger context cannot repair.**
 The [compact model review](../../reports/2026-12-18-lantern-read-repetition.md)
 found 33 calls to one missing index with an 8K window versus nine

@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · Recount the Flash-Next blog's paired evidence.**
+[731 public pairs](../reports/2026-12-18-flash-loop-output-limits.md) and twelve data pins verified locally
+and from a fresh download. Separate output-limit recovery from
+direct code quality. Matched Windows T1/T2 testing remains open.
+
 **18 December · Why a coding assistant misses files.**
 
 | Request | Status | Evidence and next decision |

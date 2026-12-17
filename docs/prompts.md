@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Flash-Next adapter output limits | [Record](prompts-2026-12-18.md#flash-next-adapter-output-limits) |
+
 | 2026-12-18 IST | Windows search and repeated reads | [Record](prompts-2026-12-18.md#windows-search-and-repeated-reads) |
 
 | 2026-12-18 IST | Bounded reads and citations | [Record](prompts-2026-12-18.md#bounded-reads-and-citations) |

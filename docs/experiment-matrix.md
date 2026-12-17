@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · External Flash-Next evidence.** [Five-suite table](../reports/2026-12-18-flash-loop-output-limits.md)
+and [finish groups](../reports/2026-12-18-flash-loop-output-limits.json) recount the original
+publisher's T1 and T2 pass labels, lengths, output tokens and times.
+No local scores or new inference records. Preserve both finish reasons
+and both grades in the future matched adapter comparison.
+
 **18 December · Archived conversations and Windows retrieval.**
 [22 recorded trials by model and setting](../reports/2026-12-18-lantern-read-repetition-cohort.json)
 add linked reads, verified route, final, changed file, complete pass
