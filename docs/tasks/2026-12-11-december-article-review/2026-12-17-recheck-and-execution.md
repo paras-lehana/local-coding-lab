@@ -4,6 +4,52 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**23:32 IST · Q4 full first set and three Q6 answers.**
+With exactly matching rendered prompts between packs, Q4 passed
+both plain cases and copied the obsolete value in both fenced
+cases. Q6 copied the old value on all three delivered answers. Its
+plain deletion request stopped at 2.790 GiB free. The initial
+[eight attempts](../../../reports/2026-12-17-qwen35-0p8b-prior-answer-format-initial.md) preserve this
+interruption without a score. The original Inkling retry sent no
+requests in 121 samples with 1.285–5.495 GiB available. The ledger
+now holds 2,942 attempts in 2,378 configurations.
+
+The fresh Q6 retry requires four samples with at least 5.35 GiB
+available before dispatch, with the same in-run floor and limits.
+After clean closure proceed through the 11 remaining four-case
+profiles in the registered order. The matched 48-case comparison
+includes the first complete Q4 set and full fresh profiles only.
+Store the interrupted Q6 observation separately. The broader
+Qwen4, Bolt, Inkling and runtime comparisons remain open.
+
+**23:15 IST · A resource stop and the next compact control.** The
+first 128-token replay admitted at 7.94 GiB available. Windows
+reached 2.991 GiB during prefill, below the 3 GiB floor. Last
+progress was 224 of 1,781 input tokens. The Job exited, all 79
+monitored records matched, and the client saw a reset. No answer
+or quality grade. [Evidence](../../../reports/2026-12-17-inkling32-lantern-final-request-cap128-memory-stop.json)
+The fresh retry checks the same request digest, exact native
+arguments and prior closure. Require five successive samples of
+at least 5.75 GiB physical and 11.5 GiB commit before retrying.
+The old model process is gone. No owner app was closed or trimmed.
+
+If that window stays unavailable, run the smaller [file history
+control](../../../scripts/protected_path_history_format.py) after
+the watcher relinquishes the machine. An earlier matched Q4 pair
+suggested sensitivity to the five tokens of a Markdown code block.
+Hold all previous messages fixed except the exact JSON wrapper.
+Use a constructed prior exchange for each of two markers, change or
+remove the real Hindi file, leave two decoys, and verify any new
+call against the bytes returned. Run Q4, Q6 and Q8 once with free
+tool selection and once with a required read, four cases per
+condition and two prior markers. Rotate pack order. Keep one CPU
+slot, 2K context, Q8 KV, 1 GiB working set, no cache reuse, seed
+73, temperature zero, 128 output tokens per request and 90 s per
+case. Separate direct stale replies, preliminary stale text, fresh
+reads and strict finals. No original-read credit for a supplied
+history. Compare paired results within each pack. Preserve all
+earlier failures, including admission and resource failures.
+
 **22:58 IST · Three completed observations, zero final answers.**
 The [4K control](../../../reports/2026-12-17-inkling32-lantern-live-cache.md#keeping-the-question-through-the-last-file-read)
 preserved the question and restored 1,595 of 1,781 tokens on the

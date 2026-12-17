@@ -1,5 +1,12 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December · 128-token last-request replay.** The cold replay
+used the exact sixth request. Windows available RAM fell below 3 GiB
+during input processing. The last counter was 224 of 1,781 tokens.
+No answer was graded. Keep the replay open and separate from the
+three editor results.
+[Host memory and closure](../../../reports/2026-12-17-inkling32-lantern-final-request-cap128.md)
+
 **17 December · 4K retains the question.** The same five requests
 completed in 483.84 s. The sixth carried all five file returns
 and the original question. The server restored 1,595 of 1,781 input

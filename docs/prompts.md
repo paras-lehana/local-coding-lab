@@ -1,5 +1,9 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 23:33 IST | Cold replay and previous-answer formatting | [Record](prompts-2026-12-17-late.md#cold-replay-and-previous-answer-formatting) |
+
+| 2026-12-17 22:59 IST | Verify Inkling file retrieval, checkpoint reuse and question retention | [Record](#inkling-in-continue-with-and-without-reusable-state) |
+
 | 2026-12-17 21:34 IST | Compare the same live Continue file task and prepare the next eligible checkpoints | [Record](#compact-continue-results-across-three-policy-states) |
 
 | 2026-12-17 21:05 IST | Compare automatic and required file calls with competing tools | [Record](#december-tool-ordering-and-prior-answer-format) |

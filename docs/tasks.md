@@ -1,5 +1,21 @@
 # Task log — Local Coding Lab
 
+**17 December 23:32 IST. Verify fresh reads after a prior answer.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Test smaller model and quantization controls | Partial | [Two initial Qwen packs](../reports/2026-12-17-qwen35-0p8b-prior-answer-format-initial.md) produced seven answers. Two were correct fresh reads and five repeated the prior marker. The eighth case reached the memory floor. |
+| Keep the logs and ranking honest | Updated | [Ledger](experiment-matrix.md) includes the Q6 stop and the earlier Inkling stop. Neither received a quality score. Fifteen focused history tests passed. |
+| Continue the matched comparison | In progress | The next fresh Q6 process requires four consecutive eligible samples. The 48-case headline will use full profiles only. |
+
+**17 December 23:18 IST. Preserve the interrupted replay.**
+
+| Owner request | Status | Evidence and next decision |
+|---|---|---|
+| Test more reasoning on the same input | Interrupted | [Inkling 128-token replay](../reports/2026-12-17-inkling32-lantern-final-request-cap128.md) reached a host memory stop during prefill. The model never started generating an answer. |
+| Check for stale model memory | Checked | The Job exited cleanly. The new watcher saw Windows fall below 2 GiB free with no lab engine active. The small Ollama processes had no loaded model. A background launcher showed continued I/O. No app was trimmed or closed. |
+| Move to the next eligible experiment | Registered | [Prior answer format](../scripts/protected_path_history_format.py) controls two file states, two previous markers, two display formats, two tool policies and three quantizations. Four focused tests passed. The next worker checks predecessor closure and available RAM. |
+
 **17 December 22:58 IST. Keep the file question in view.**
 
 | Owner request | Status | Evidence and next decision |

@@ -161,6 +161,10 @@ tools listed, no actions executed and a native budget of 128. Cold
 processing of a single request has a different time cost from the
 six-turn test in Continue.
 
+The [first 128-token replay](2026-12-17-inkling32-lantern-final-request-cap128.md)
+stopped on available host memory during prefill. It provides no
+evidence yet on whether the larger budget prevents the loop.
+
 ```powershell
 python -m scripts.compare_inkling_checkpoints --check reports/2026-12-17-inkling32-lantern-live-cache.md
 ```

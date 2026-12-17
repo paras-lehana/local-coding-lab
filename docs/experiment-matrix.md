@@ -1,5 +1,24 @@
 # Experiment coverage index
 
+**17 December. Qwen previous-answer format, initial pair.**
+Seven delivered answers and one memory stop bring the ledger to
+**2,942 attempts across 2,378 configurations**. All 2,934 prior
+attempt seals matched. The initial synthetic history earns no read
+credit. The unfinished Q6 case has no quality grade.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-prior-answer-format-initial-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-0p8b-prior-answer-format-initial-v1/manifest.json) ·
+[Ledger check](../reports/2026-12-17-qwen35-0p8b-prior-answer-format-initial-adoption.json) ·
+[First comparison](../reports/2026-12-17-qwen35-0p8b-prior-answer-format-initial.md)
+
+**17 December. Inkling final-request diagnostic.** The 128-token
+replay adds a resource stop without a quality grade. All 2,933
+earlier seals matched. The ledger now has **2,934 attempts across
+2,370 configurations**.
+[Current tables](../reports/2026-12-17-experiment-tables-inkling32-lantern-final-request-cap128-memory-stop-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-lantern-final-request-cap128-memory-stop-v1/manifest.json) ·
+[Proof](../reports/2026-12-17-inkling32-lantern-final-request-cap128-memory-stop-adoption.json) ·
+[Memory and input progress](../reports/2026-12-17-inkling32-lantern-final-request-cap128.md)
+
 **17 December. Inkling 4K in Continue.** All 2,932 earlier seals
 matched. The sixth request retained the original question and the
 exact source. The run adds one workflow, bringing the ledger to

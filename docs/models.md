@@ -1,5 +1,13 @@
 # Models: results, configurations and individual records
 
+**17 December. A previous answer can mislead the next file check.**
+With identical prior JSON, a code fence changed both Q4 file
+decisions. Q6 copied the stale marker with and without a fence.
+One Q6 case stopped before a response arrived and has no score. Inkling's
+separate 128-token replay stopped during prompt processing.
+[Qwen3.5-0.8B initial cases](../reports/2026-12-17-qwen35-0p8b-prior-answer-format-initial.md) ·
+[Inkling replay](../reports/2026-12-17-inkling32-lantern-final-request-cap128.md)
+
 **17 December. Inkling-2-Mini Compact32.** The three new Continue
 workflows each followed linked instructions but produced no final
 answer in 20 minutes. Two checkpoints cut three matched follow-ups
