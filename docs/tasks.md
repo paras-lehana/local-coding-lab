@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · [Instruction refresh](../reports/2026-12-18-continue-instruction-refresh.md) and [current decision](../reports/2026-12-18-rtx3080-decision.md).**
+Verified all ten requests. Reloading the isolated window updated
+both automatic rules. The previous exchange was absent. Keep the
+changed-rule model save and other providers open.
+
 **18 December · Follow the linked instructions after a change.**
 
 | Request | Status | Evidence and next decision |

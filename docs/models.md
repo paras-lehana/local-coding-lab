@@ -1,5 +1,8 @@
 # Models: results, configurations and individual records
 
+[RTX 3080 shortlist by task](../reports/2026-12-18-rtx3080-decision.md) · [Automatic rule freshness](../reports/2026-12-18-continue-instruction-refresh.md).
+Keep these client checks separate from the saved-code rankings.
+
 **18 December · What the agent actually receives.**
 [25 Windows client checks](../reports/2026-12-18-continue-linked-rules.md) verified automatic
 instructions, linked reads, late policies and repetition warnings.

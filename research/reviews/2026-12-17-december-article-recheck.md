@@ -1,5 +1,10 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Shortlist and article decisions](../../reports/2026-12-18-rtx3080-decision.md).**
+The [new-chat control](../../reports/2026-12-18-continue-instruction-refresh.md) preserved an old project rule
+even without the earlier conversation. Use exact source markers when
+testing whether a fresh chat or a faster repeated prompt is correct.
+
 **18 December · What reaches the model.** [25 client tests](../../reports/2026-12-18-continue-linked-rules.md)
 found that automatic instructions could stay stale after a disk
 edit. Both 4K and 128K missed a late rule through a whole-file read.

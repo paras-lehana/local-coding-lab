@@ -1,5 +1,10 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [One decision per article](reports/2026-12-18-rtx3080-decision.md#the-eleven-articles-in-one-minute).**
+Compare cold and repeated conversations after checking the actual
+instruction revision. [Window refresh controls](reports/2026-12-18-continue-instruction-refresh.md) show
+why a fresh conversation can still begin with an outdated rule.
+
 **18 December · Applying the app and context advice to real editor traffic.**
 
 | Question from the hosting articles | Local finding | What to measure next |

@@ -1,5 +1,10 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Refresh after editing](../../../reports/2026-12-18-continue-instruction-refresh.md).**
+The two fresh-chat controls without reloading sent old rules, even
+with only a single user message. Require an explicit reread on the
+next Qwen4 run. No new inference performance is claimed here.
+
 **18 December · [Request sizes in Continue](../../../reports/2026-12-18-continue-linked-rules.md).**
 The offline renderer matched three earlier native prompts down to
 the token IDs. A new scripted changed-policy request used 2,094 input

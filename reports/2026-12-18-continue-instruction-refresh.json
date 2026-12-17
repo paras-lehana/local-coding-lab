@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "scope": "Windows Continue 2.0.0 scripted rule refresh",
+  "native_attempts": 0,
+  "slot": 131072,
+  "output_allowance": 1024,
+  "baseline_calibration": [
+    {
+      "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "context": 8192,
+      "input_tokens": 1399,
+      "output_budget": 1024,
+      "remaining": 5769,
+      "render_sha256": "63752c1a15acf47423736e8b3d41e1e34b9b12c46d4541f7213ecb8fe23dc4b2",
+      "token_vector_sha256": "026d86a0e910b77d9205c001b469b85ee4e42120e9c6f5fc3cc1e739cf4ebede"
+    },
+    {
+      "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "context": 8192,
+      "input_tokens": 1601,
+      "output_budget": 1024,
+      "remaining": 5567,
+      "render_sha256": "c13171fae8faedffc47b49eb6ea146377dc9cdc36418d58c1737a540f8dfc8f1",
+      "token_vector_sha256": "fb3e26f00d6fc2c20134c48074db750a079c1bfc355b3d7f751c709abc0267ae"
+    },
+    {
+      "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "context": 8192,
+      "input_tokens": 1746,
+      "output_budget": 1024,
+      "remaining": 5422,
+      "render_sha256": "25f5b70fbc120ee5bf29510a157b9469a2c4322dac77b78b66f40faca55587f5",
+      "token_vector_sha256": "ca9a6921f377075313d6c64303af06c3494cb255f85ff5f44c7cda83f54b0ed9"
+    }
+  ],
+  "before": {
+    "AGENTS.md": "91c4382fe99e734c3817cc6f39e5adb904cebcac0b5f0f0a964b0c1a8e00baf8",
+    "CLAUDE.md": "34c575b2dcd496437cc1ba64c5552698b556e5fc7da6939bee06162fe0d4e2ef",
+    "AGENT.md": "9aa1c5c9ce82904a0269035b788acf2026b0bd94f9a30522c337583932b77223",
+    ".claude/CLAUDE.md": "a258c27195fad8198d0a4e496f37c63ac4a2e366d482f0fbe2aead1d7c7f88bd",
+    ".github/copilot-instructions.md": "aa162e177b37c1eb6d6bee4e38d26014a77f9ce786bc57e7c4be256577b1230d",
+    ".continue/rules/lantern.md": "dae47733ed9e99421573221bf852ad79f199a29bc5f57e5579ff52daeeb6c899"
+  },
+  "after": {
+    "AGENTS.md": "705c3bb9176b50b08ca14f3eb2fb5388dd5022ae96b7e8a82e712c2a1d3a8233",
+    "CLAUDE.md": "46aa043a2e796b5584fef0624ffa0ec19181f9ed00d50b443d65d2284ec80b86",
+    "AGENT.md": "b9ed46063f73095d2dcf746b5d4d181ed3f0743748dfebad26b0216fae584d6a",
+    ".claude/CLAUDE.md": "7961be69fb98bff520b311e2280f09dcc66fb759a95e5f342af7fc6e25314040",
+    ".github/copilot-instructions.md": "54711e6a5de9a9df07a2409bb6ceb294dd7302d94b7bc3ca47e761a276efc703",
+    ".continue/rules/lantern.md": "c752235b06644a30e0c09b308c75aa21be40d883fcec7304177fce0e3952b709"
+  },
+  "sessions": [
+    {
+      "action": {
+        "reload": false,
+        "new_chat": false,
+        "previous_before_new_chat": true,
+        "prior_visible": true,
+        "delay_s": 33.422
+      },
+      "case": "stay",
+      "closed": true,
+      "events_unchanged": true,
+      "turns": [
+        {
+          "sha256": "83ed08b263b34214a1e43e28aa33dbaa65a52eb7a42f7087e7af0201a64d4a74",
+          "text_sha256": "be25e4ae06e9a7a7a040c4826f21bdc800a651d28bfeab1cc574f6d019a4be88",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 854,
+          "output_budget": 1024,
+          "remaining": 129194,
+          "render_sha256": "49c457127d5e709334263ed84f7a67140f890c7af5dfc2cc086e75ba7e2df43c",
+          "token_vector_sha256": "3c050307e3dc76edde481d5008fc2d8f1c19c9d21b2f54720f6ac1399a7c30d0"
+        },
+        {
+          "sha256": "15f7947b3c99feeef3ed56fcfd4160307bbb5325bc653fa31ae65816ec3d14b2",
+          "text_sha256": "977b9269d38afa409aad31c774915be24f05450842cab1143402fc8837f44af2",
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": true,
+          "context": 131072,
+          "input_tokens": 887,
+          "output_budget": 1024,
+          "remaining": 129161,
+          "render_sha256": "4bad0e235f2d0a766d51b42c4f65d980b43b3bd6e9b48fcf272b7d4176fd54b9",
+          "token_vector_sha256": "0f684fc491320c7e79bbe26f614f4c136680327c46020631ae66b344c9f4045a"
+        }
+      ],
+      "client_sha256": "2507c26673814dfcebce6f7fb6adf0e56279c7dfe9797e3cc64aa4e03056afb6",
+      "controller_sha256": "854f768ebab1abdb6fba5749df77e3facc07f0afcfa748b37171b69b51196466",
+      "editor_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa"
+    },
+    {
+      "action": {
+        "reload": false,
+        "new_chat": true,
+        "previous_before_new_chat": true,
+        "prior_visible": false,
+        "delay_s": 27.296
+      },
+      "case": "newchat",
+      "closed": true,
+      "events_unchanged": true,
+      "turns": [
+        {
+          "sha256": "7cb8f10f4dbaf68ec1dd344f067c51e869e47740731ef2225efa6d02a1c4a648",
+          "text_sha256": "be25e4ae06e9a7a7a040c4826f21bdc800a651d28bfeab1cc574f6d019a4be88",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 854,
+          "output_budget": 1024,
+          "remaining": 129194,
+          "render_sha256": "49c457127d5e709334263ed84f7a67140f890c7af5dfc2cc086e75ba7e2df43c",
+          "token_vector_sha256": "3c050307e3dc76edde481d5008fc2d8f1c19c9d21b2f54720f6ac1399a7c30d0"
+        },
+        {
+          "sha256": "6ec744ccb66f72c726cfe8c1ab3049e4140bc044c5579cc7774bde8d2727c8e1",
+          "text_sha256": "8ba06c3df29ca4482c6a9afb6ae01a2d2742f407f15fc7866ad8e3bf2189fdf6",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 851,
+          "output_budget": 1024,
+          "remaining": 129197,
+          "render_sha256": "4ecd31ff89d4455ac54ab18f46602f263278668dd6c7b762bfb01c5dc59d2117",
+          "token_vector_sha256": "caeb696e62837eacf22679dfb1215baebc335065e250de36982b30e705902282"
+        }
+      ],
+      "client_sha256": "bdc55bc7b9c9a6bcd9978a3a78ac2b7f2906acb14ddd2e672978b1f56681de0c",
+      "controller_sha256": "854f768ebab1abdb6fba5749df77e3facc07f0afcfa748b37171b69b51196466",
+      "editor_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa"
+    },
+    {
+      "action": {
+        "reload": true,
+        "new_chat": false,
+        "previous_before_new_chat": false,
+        "prior_visible": false,
+        "delay_s": 29.734
+      },
+      "case": "reload",
+      "closed": true,
+      "events_unchanged": true,
+      "turns": [
+        {
+          "sha256": "232124d7502eb11008d94e21d6c79e1a21c7455602366cf90d451823f29a120e",
+          "text_sha256": "be25e4ae06e9a7a7a040c4826f21bdc800a651d28bfeab1cc574f6d019a4be88",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 854,
+          "output_budget": 1024,
+          "remaining": 129194,
+          "render_sha256": "49c457127d5e709334263ed84f7a67140f890c7af5dfc2cc086e75ba7e2df43c",
+          "token_vector_sha256": "3c050307e3dc76edde481d5008fc2d8f1c19c9d21b2f54720f6ac1399a7c30d0"
+        },
+        {
+          "sha256": "0795f9da7c53816feea53ee139731314778cdaba665913a7da4aee9b4883ae70",
+          "text_sha256": "471af9233bf6b24cbccf2508426419edb9c99048031365272a0bbf9fc37c6a75",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [],
+          "new": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 849,
+          "output_budget": 1024,
+          "remaining": 129199,
+          "render_sha256": "123822688b8337fa61af09cef08d7ce66189bfa64d62a92e9887eab329b83c3a",
+          "token_vector_sha256": "dbff84d55d247f55ec7f9063da35e49688f42eafb770586c903506c18bd72e48"
+        }
+      ],
+      "client_sha256": "e8bf7f3154059b74970aa5325ce0de19cf07deedc44a5f8c2f088694b73c450c",
+      "controller_sha256": "854f768ebab1abdb6fba5749df77e3facc07f0afcfa748b37171b69b51196466",
+      "editor_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa"
+    },
+    {
+      "action": {
+        "reload": true,
+        "new_chat": true,
+        "previous_before_new_chat": false,
+        "prior_visible": false,
+        "delay_s": 37.938
+      },
+      "case": "reloadnew",
+      "closed": true,
+      "events_unchanged": true,
+      "turns": [
+        {
+          "sha256": "9f6d4acc4c80695e686740b4735b4c0a21b98439247ad56eeabfbce0b666c7dd",
+          "text_sha256": "be25e4ae06e9a7a7a040c4826f21bdc800a651d28bfeab1cc574f6d019a4be88",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 854,
+          "output_budget": 1024,
+          "remaining": 129194,
+          "render_sha256": "49c457127d5e709334263ed84f7a67140f890c7af5dfc2cc086e75ba7e2df43c",
+          "token_vector_sha256": "3c050307e3dc76edde481d5008fc2d8f1c19c9d21b2f54720f6ac1399a7c30d0"
+        },
+        {
+          "sha256": "2cb09da59ae6d3be3bcae7d873bc4a229d76c43f7685d551325d9834a912af44",
+          "text_sha256": "471af9233bf6b24cbccf2508426419edb9c99048031365272a0bbf9fc37c6a75",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [],
+          "new": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 849,
+          "output_budget": 1024,
+          "remaining": 129199,
+          "render_sha256": "123822688b8337fa61af09cef08d7ce66189bfa64d62a92e9887eab329b83c3a",
+          "token_vector_sha256": "dbff84d55d247f55ec7f9063da35e49688f42eafb770586c903506c18bd72e48"
+        }
+      ],
+      "client_sha256": "78159dfe9602b1737e4c82286af57b68f5be0faed918b49c285339de51e5dc7d",
+      "controller_sha256": "854f768ebab1abdb6fba5749df77e3facc07f0afcfa748b37171b69b51196466",
+      "editor_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa"
+    },
+    {
+      "action": {
+        "reload": false,
+        "new_chat": true,
+        "previous_before_new_chat": true,
+        "prior_visible": false,
+        "delay_s": 67.297
+      },
+      "case": "late-newchat",
+      "closed": true,
+      "events_unchanged": true,
+      "turns": [
+        {
+          "sha256": "f4c1d0c1384e40cec9a7ddb0ada2b3fa2dd1c1bfaec9dadca0136977152af26e",
+          "text_sha256": "be25e4ae06e9a7a7a040c4826f21bdc800a651d28bfeab1cc574f6d019a4be88",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 854,
+          "output_budget": 1024,
+          "remaining": 129194,
+          "render_sha256": "49c457127d5e709334263ed84f7a67140f890c7af5dfc2cc086e75ba7e2df43c",
+          "token_vector_sha256": "3c050307e3dc76edde481d5008fc2d8f1c19c9d21b2f54720f6ac1399a7c30d0"
+        },
+        {
+          "sha256": "7197feb3ce6d27e2d5450d6077fea362a5d7ff9b2197b7fa699b62aecd618d88",
+          "text_sha256": "8ba06c3df29ca4482c6a9afb6ae01a2d2742f407f15fc7866ad8e3bf2189fdf6",
+          "roles": [
+            "system",
+            "user"
+          ],
+          "old": [
+            "AGENTS.md",
+            ".continue/rules/lantern.md"
+          ],
+          "new": [],
+          "previous_exchange": false,
+          "context": 131072,
+          "input_tokens": 851,
+          "output_budget": 1024,
+          "remaining": 129197,
+          "render_sha256": "4ecd31ff89d4455ac54ab18f46602f263278668dd6c7b762bfb01c5dc59d2117",
+          "token_vector_sha256": "caeb696e62837eacf22679dfb1215baebc335065e250de36982b30e705902282"
+        }
+      ],
+      "client_sha256": "a8a2099de8be1b8a61a1e3322e163b99f2d868fbf7bf34ba1f32e8dbed163df5",
+      "controller_sha256": "1105f80fc45afc6ab798f7e4fcba008cb68fb46916b608323cf8caf79359092b",
+      "editor_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa"
+    }
+  ]
+}

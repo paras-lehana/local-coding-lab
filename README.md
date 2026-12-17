@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+[RTX 3080 model rankings and eleven article takeaways](reports/2026-12-18-rtx3080-decision.md) ·
+[When to refresh Continue instructions](reports/2026-12-18-continue-instruction-refresh.md)
+
+On this Windows installation, both reload tests picked up edited
+workspace rules. Starting a new chat alone still sent the old rules.
+Use a verified file read to keep a conversation going after an edit.
+
 **Coding with instruction files in Windows Continue?** In the
 [linked rule tests](reports/2026-12-18-continue-linked-rules.md), the initial request included
 `AGENTS.md` and skipped the bodies of linked files. An explicit

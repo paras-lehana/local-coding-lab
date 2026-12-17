@@ -4,6 +4,18 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Current rankings and article decisions](../../../reports/2026-12-18-rtx3080-decision.md).**
+[Five more Windows sessions](../../../reports/2026-12-18-continue-instruction-refresh.md) bring the scripted
+client total to 91. New chat alone kept both automatic rules stale,
+including after a longer wait. Both reloads delivered fresh rules and
+omitted the previous exchange. The ten requests add no model grade.
+
+| State | Next check |
+|---|---|
+| Complete | Same chat, fresh chat, reload, both actions and a delayed new-chat control for external disk edits. |
+| Next client work | Compare a save inside the editor with an external change. Verify a targeted refresh if the client supports one. Continue with independent Copilot and SSH, then a late rule with unknown line numbers. |
+| Next model work | Keep the interrupted Inkling profile quarantined. After hardware review and a qualified changed condition, run the Qwen4 saved edit with verified current rules, then the existing tuning and backend order below. |
+
 **18 December · Linked-file and client controls complete.**
 [25 Windows sessions](../../../reports/2026-12-18-continue-linked-rules.md) tested rule
 loading, policy replacement, fallback, withdrawal, misleading

@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · [Window and chat refresh](../reports/2026-12-18-continue-instruction-refresh.md).**
+Five sessions, ten scripted requests, zero tools and zero new
+inference scores. Covers two reloads, a retained chat and two
+new-chat controls including a longer wait. This brings the scripted
+client series to 91 completed sessions.
+
 **18 December · Client and offline controls.**
 [Linked rules and repetition](../reports/2026-12-18-continue-linked-rules.md) account for
 214 requests and 164 tool returns. The [title comparison](../reports/2026-12-18-continue-title-and-fresh-read.md)
