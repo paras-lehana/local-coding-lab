@@ -1,5 +1,22 @@
 # Experiment coverage index
 
+**17 December. Register Qwen3.5 0.8B Q8 exact Hindi path copies.** The
+matrix has **2,805 attempts across 2,241 configurations**, preserving
+all 2,803 earlier attempt seals. The compact model returned the protected
+path verbatim on both message variants.
+[Current tables](../reports/2026-12-17-experiment-tables-qwen35-0p8b-q8-hindi-path-copy-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-qwen35-0p8b-q8-hindi-path-copy-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-qwen35-0p8b-q8-hindi-path-copy-adoption.json)
+
+**17 December. Preserve the official Sarvam coding RAM stop.** The
+matrix has **2,803 attempts across 2,239 configurations**, keeping all
+earlier seals. The active 4K TTL/LRU request completed prefill and the
+guard stopped the Job at 2.72 GiB available RAM. No visible code or
+behavior grade is recorded for this request.
+[Current tables](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-coding-ram-stop-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-sarvam30-official-q4-coding-ram-stop-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-sarvam30-official-q4-coding-ram-stop-adoption.json)
+
 **17 December. Add official Sarvam 30B Q4 literal controls.** The matrix
 has **2,802 attempts across 2,238 configurations**, preserving all 2,797
 earlier seals. Two English cases passed exactly. Three Hindi cases

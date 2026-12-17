@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,802 attempts across 2,238 configurations**.
+The canonical matrix contains **2,805 attempts across 2,241 configurations**.
 All **58 distinct trained checkpoints** produced a native reply. All
 expanded checklists still have open items. Qwen4 leads the verified
 instruction-heavy editor tests and keeps priority at the 12 GiB commit
@@ -310,6 +310,15 @@ It sent zero requests. The compact two-prompt comparison has one fresh
 admission watch before trying a smaller resident profile. A process
 inventory found no remaining lab-owned engine or workbench to release.
 
+**16:22 IST.** The Qwen3.5 0.8B Q8 fresh-admission run copied the exact
+protected Hindi path on both message variants, in 0.89 and 1.61 s.
+Official Sarvam Q4 translated the same original path under both thinking
+settings. The first Qwen Q4_K_M and Q6_K attempts deferred before dispatch
+with peaks of 4.13 and 4.06 GiB available physical RAM. They have a fresh
+admission watch with the same profile, messages and sampler. The Sarvam
+protected-cue Q4 arm stays open.
+[Exact compact baseline](../../../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
@@ -377,5 +386,6 @@ available physical RAM. Commit headroom measures separate backing capacity.
 | Compact four-source implementation | **Bonsai 2.5 27B, Bolt E4B and Inkling Compact32** each reached 6/6 under their documented settings. The exact Inkling 32-token replay delivered raw Python in 311.70 s. Bolt started showing text in 10.74 s and took 379.70 s total. | Preserve each model's template and delivery evidence. A good supplied-source answer establishes no real file discovery or saved change. |
 | SQLite | **GPT-OSS 20B MXFP4 medium** produced raw SQL and scored 20/20 frozen plus 5/5 held-out on intervals. **Qwen4 and Qwen2.5-Coder 14B** tied at 18/18 carried-stock inventory stages. | Interval reporting and transactional inventory use different contracts. |
 | Small-model file scan and vision | **Bolt E4B Q4** scored 7/9 facts and 6/8 citations in 98.66 s. **Qwen3.5 0.8B Q6/Q8** led the typed screenshot pair with 12/12 fields and exact omission. | Match the response schema before assigning differences to the weights. |
+| Compact exact Hindi path | **Qwen3.5 0.8B Q8** copied the original path with and without the verbatim cue in 0.89 and 1.61 s. | This checks exact supplied text. The official Sarvam Q4 cue case and the same-model Qwen precision controls are separate. [Matched messages](../../../reports/2026-12-17-qwen35-0p8b-hindi-path-copy.md) |
 
 [References for each metric](2026-12-16-decision-and-ranking.md#rank-by-the-task-you-care-about)

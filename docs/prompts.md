@@ -13753,3 +13753,47 @@ capacity-stopped stream independently of any retry.
 ```text
 Sarvam reached reasoning on the cache task and the Windows RAM guard stopped its process before code appeared. We kept the partial stream. The smaller Qwen is queued for the same Hindi path check when RAM recovers.
 ```
+
+## 17 December 16:22–16:36 IST · Exact Hindi copy on a smaller Qwen
+
+### A. Request
+
+Continue with the next admitted model and test whether it preserves the
+filename the larger Sarvam deployments translated.
+
+### B. Method
+
+Used the existing 2K, CPU Q8 KV, 1 GiB Qwen3.5 0.8B profile. Preserved
+the two exact user messages from the Sarvam original and cued replay.
+Disabled thinking in the Qwen-specific template. Checked the full returned
+path, exact message bytes and native request records.
+
+### C. Results
+
+Both Q8 replies returned `logs/आज.txt` exactly, in 0.89 and 1.61 seconds.
+The native scope closed with unchanged monitored events. Initial Q4 and
+Q6 admissions peaked at 4.13 and 4.06 GiB and sent zero requests. The
+resumed publication validated the existing staged ledger, all earlier
+attempt seals and table checksums before promoting its two Q8 rows.
+
+### D. Additional findings
+
+Qwen allocated 12.75 MiB of CPU attention KV in the 2K slot. The Q8
+attempts establish a supplied-text exactness result. The two models have
+different templates and reasoning controls.
+
+### E. Pending
+
+The Q4 and Q6 identical-message follow-ups, the Sarvam Q4 verbatim cue and
+its frozen coding retry, and saved edits on the linked-instruction cases.
+
+### F. Follow-up
+
+Let the Q4 and Q6 capacity watcher use the existing memory floors. Keep
+the original deferrals and publish any later actual responses separately.
+
+### G. Manager copy
+
+```text
+The smallest Qwen copied the Hindi filename correctly with and without an explicit verbatim instruction. Both took under two seconds. That is a strong literal-copy result, with coding and file retrieval tracked separately. The Q4 and Q6 comparison continues when the existing memory floor is met.
+```

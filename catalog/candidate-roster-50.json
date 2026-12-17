@@ -1829,6 +1829,7 @@
         "context_message_boundary_12260": "The 12,260-token split restored 6,016 tokens after a source edit and 12,256 on exact repeat.",
         "context_slot32k_fixed_input": "Increasing the CPU slot from 16K to 32K raised Q8 K/V allocation from 102 to 204 MiB at identical input and preserved all four visible answers.",
         "context_slot32k_occupied_18421": "All three 18,421-token source-backed turns retained 7/7 facts and 3/6 exact citations. Exact repeat reused 18,417 input tokens and the source edit reused 9,097.",
+        "exact_hindi_path_q8_cpu2k": "The 1 GiB Q8 CPU profile copied the protected Hindi path exactly with both original and cued prompts in 0.89 and 1.61 seconds. Q4 and Q6 remain open controls.",
         "cache_value_precision_at_32k": "Q8 keys and Q4 values allocated 156 MiB versus 204 MiB for Q8/Q8. Cold and repeat fell from 7/7 to 6/7 facts. The source edit retained 7/7 facts and 1,951 cached tokens.",
         "workbench_source_preparation": "All three Q4 Lantern workspaces matched the frozen source bytes. Nine files changed since the earlier Q8 source review. Live requests and saved edits remain open.",
         "cache_key_precision_at_32k": "Q4 keys and values reduced cache allocation to 108 MiB. Cold and repeat scored 7/7 facts and 2/6 citations. The edit retrieved the changed rule with zero exact citations. Repeat and edit reused 4,125 and 1,951 tokens across all three precisions. Larger occupied input and live file retrieval remain open.",
@@ -1918,6 +1919,7 @@
         "context_message_boundary_12260": {"evidence_reference": "reports/2026-12-16-qwen35-q4-12260-context-split-q8-native.json", "evidence_sha256": "736f933199d9921352f0f17ebc3a8b7d0f756251775b86d35f13caf766b31190"},
         "context_slot32k_fixed_input": {"evidence_reference": "reports/2026-12-16-qwen35-q4-4129-slot32k-context-native.json", "evidence_sha256": "247abe29e0cda41bd104077845da0145aa52a4cbde64c6bbcc11ed67e7f434b8"},
         "context_slot32k_occupied_18421": {"evidence_reference": "reports/2026-12-16-qwen35-q4-18421-slot32k-context-native.json", "evidence_sha256": "cd686a6fce5d5104105b04bf7ad33df32b28da5a0cb66a66e49f5a8a2317e79b"},
+        "exact_hindi_path_q8_cpu2k": {"evidence_reference": "reports/2026-12-17-qwen35-0p8b-q8-hindi-path-copy-native.json", "evidence_sha256": "d1e17ce43563865f9de0b7731bcbd9b7967ecb0a052ccaabde274f0e0c3897ac"},
         "seeds_and_held_out": {"evidence_reference": "reports/2026-12-16-qwen35-q8-bounded-inventory-native.json", "evidence_sha256": "a20ac5a1e29dee348d4d51e4afdd91c3bd616430ef1b39ace394fa5662d53a76"},
         "artifact_identity": {
           "evidence_reference": "reports/2026-12-13-qwen35-0p8b-q4-rotation-and-queue-recovery.json",
