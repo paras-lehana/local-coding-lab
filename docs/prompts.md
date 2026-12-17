@@ -13846,3 +13846,52 @@ the native and editor records.
 ```text
 I checked seven archived replies at the request and stream level. Several models had every file body and still lost facts, returned weak citations or broke the output format. The coverage table now records each of those outcomes separately. Native benchmark totals are unchanged.
 ```
+
+## 17 December 17:04 IST · Advance Tandem and confirm the Qwen3 context pair
+
+### A. Request
+
+Continue the whole benchmark plan. Use an available slot without closing
+the desktop applications, then record and advance from the observed result.
+
+### B. Method
+
+Started the pinned Tandem SM86 configure after eight resource samples,
+with CUDA masked and one owned Windows Job. Preserved the stopped output
+and measured a second window with 256 MiB more start headroom, keeping the
+same source, recipe and running floors. Separately compared the two 12K
+Qwen3 profiles using their exact submitted API requests and archived streams.
+
+### C. Results
+
+Tandem stopped after 5.67 seconds at 3.324 GiB free physical memory. Commit
+had 12.621 GiB left. The Job emptied, and CMake had produced no usable graph.
+The second window dispatched zero processes. The Qwen3 4B and 1.7B profiles
+both returned seven facts per substantive turn. The 1.7B profile wrote six
+fact labels and values in the citation fields on the cold and repeat turns.
+The 4B profile kept all six paths. The edited turn had correct paths in both.
+[Configure evidence](../reports/2026-12-17-tandem-v072-configure-ram-stop.md) ·
+[Qwen3 archive receipt](../reports/2026-12-17-qwen3-supplied-12k-archive-recheck.md)
+
+### D. Additional findings
+
+The configure stopped while its process tree had peaked at 84.84 MiB of
+private commit. The triggering metric was host physical headroom. The
+supplied-context pair used different KV precision and GPU layer placement.
+
+### E. Pending
+
+Finish Tandem configure, build the pinned executable and compare it to
+current upstream on the same GGUF. Continue the native compact, Sarvam and
+Qwen4 editor cases when their original gates qualify.
+
+### F. Follow-up
+
+Keep the exact partial compiler output separate from the next attempt.
+Track citation format separately from fact retention in occupied-context runs.
+
+### G. Manager copy
+
+```text
+Tandem started but Windows ran below the RAM floor before the compile graph was ready. The stopped build files are preserved. Both small Qwens remembered the supplied facts at 12K. The 1.7B profile repeatedly put values where file paths belonged, and the 4B profile cited the right paths.
+```

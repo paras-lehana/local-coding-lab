@@ -1,0 +1,78 @@
+{
+  "schema": "tandem-v072-owned-configure-observer-stop-v1",
+  "started_utc": "2026-12-17T11:34:21.349477+00:00",
+  "source_commit": "8a4d3518991f087e087a18d7a988af05f3be41bc",
+  "source_stage_sha256": "8cd8372bbbe883edf2b15e211944e2755fc34f3b2674170d34a6110d40a2e514",
+  "configure_recipe_sha256": "d900148ede96d7c81928b2885b272c69ea30fe3ada1c7e2a8f70f2310eef0fee",
+  "configure_controller_sha256": "0a0a8e0a129b32aef2a2d1e8cce2e0a474de5c727a01a376beeb62c63b6ad757",
+  "configure": {
+    "outcome": "physical-ram-guard-stop",
+    "native_configure_processes_started": 1,
+    "native_model_requests": 0,
+    "completed_build_graph": false,
+    "new_runtime_binary": false,
+    "cuda_devices_masked": true,
+    "logical_process_exit_code": 3758096385,
+    "stop_label": "compile-headroom-or-model-priority",
+    "wall_seconds": 5.672
+  },
+  "load": {
+    "ram_min_gib": 3.35,
+    "commit_min_gib": 12.25,
+    "samples_required": 8,
+    "initial_admission_watch": {
+      "outcome": "configure-stopped",
+      "compiler_exit": 3758096385,
+      "stop_reason": "compile-headroom-or-model-priority",
+      "configure_requests": 1,
+      "samples": 13,
+      "peak_admissible_streak": 8,
+      "samples_sha256": "a4d0369b77b1619f3b752435368206166c730b55d5b0a506381b11d79a648eed",
+      "ram_gib_range": [
+        3.264,
+        3.562
+      ],
+      "commit_gib_range": [
+        12.495,
+        12.883
+      ],
+      "disk_gib_min": 20.082,
+      "active_engines": false,
+      "active_model_queues": false
+    }
+  },
+  "running": {
+    "ram_min_gib": 3.35,
+    "commit_min_gib": 12,
+    "samples": 18,
+    "final_available_ram_gib": 3.3243,
+    "final_available_commit_gib": 12.6213,
+    "completed_owned_cleanup": true,
+    "peak_owned_job_commit_mib": 84.83984375,
+    "resources_sha256": "7d775d38dd53a8a9e7df4ca70c7cb592f56e1434965f5db2a58979daf35cadee",
+    "job_receipt_sha256": "68866d64fd91267fdc3b621240f1446e02e729380625deee3814ce9355dc13be",
+    "job_events_sha256": "51d3b2ea45449cc0b1efc92b49afe140c5a847191da8a1a5a92f07499807feee"
+  },
+  "preserved_generated_files": {
+    "t-configure.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "t-vcvars.log": "9229c1e61d7ec8fe8d47f5dfdfe10f1e0b078e0f1586ab19c4635560200b5390",
+    "tb/CMakeFiles/CMakeConfigureLog.yaml": "cb75b514806b2da80af5d341763e4925b696bc1872ddde045eb32b9859af12c1"
+  },
+  "fresh_higher_headroom_retry": {
+    "outcome": "capacity-deferred",
+    "configure_requests": 0,
+    "samples": 65,
+    "samples_sha256": "5593af39c9b46433d0c1f6a63675c824769cb87464fb0cd3359cdb869e753eb2",
+    "comparison_ram_gib": 3.803,
+    "ram_gib_range": [
+      3.038,
+      3.762
+    ],
+    "commit_gib_range": [
+      11.857,
+      12.637
+    ],
+    "active_engines": false,
+    "active_model_queues": false
+  }
+}

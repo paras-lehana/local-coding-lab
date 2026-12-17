@@ -346,13 +346,25 @@ large consumers were active desktop applications and VS Code's Java tooling.
 No lab-owned process remained to release. The sample archive SHA-256 is
 `85044f94b2fc5c3d025491902d4b2674f821d8e0789a63ed78befc2c0c4aba2c`.
 
+**17:04 IST and after.** Tandem v0.7.2 did start its pinned configure in
+an owned Job. Available physical RAM reached 3.324 GiB, and the 3.35 GiB
+guard stopped it before it produced a full CMake cache or graph. The
+closed Job and generated partial output are preserved. A new watch with
+more launch headroom collected 65 samples and dispatched zero requests.
+The 12K Qwen3 4B and 1.7B archive check bound eight unchanged replies to
+their inputs. Both returned all seven facts and used the changed rule.
+The 1.7B model repeated the facts in the citation fields twice, while 4B
+returned all six correct paths on every substantive variant.
+[Tandem configure](../../../reports/2026-12-17-tandem-v072-configure-ram-stop.md) ·
+[Qwen3 context comparison](../../../reports/2026-12-17-qwen3-supplied-12k-archive-recheck.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
 | Qwen4 precision and context | Q4 artifact is known. Installed Q4 package 32.90 GB. Published Q5/Q6 and GSQ-RCO choices are documented with lookup and storage dependencies. | Fix the exact lookup tensor and MTP state before changing trunk precision. Grade the same short code and long changed-rule packet at Q4, Q5 and Q6 as space permits. Use a separate IQ3_XXS deployment arm. Its BF16-table publisher score does not carry over to an arm with a Q8 table. [Storage and table proof](../../../reports/2026-12-12-qwen4-gsq-publisher-table-and-kv-preflight.json) |
 | Qwen3.8 Flash-Next | Prior exploration established a historical reference and specific capacity/incident evidence. | Compare the same saved-edit fixture as Qwen4 after qualified stock serving, exact artifact restoration and sufficient disk. Pair original Alex A T=1 and T=2 with bare stock and measure time to correct code. Only advance T=3 or the merged overlay after T=2 evidence. Keep Swift 1.5 and other re-trained checkpoints distinct. |
 | Inkling and Bonsai | Both have isolated Python behavior results, including Bonsai's 34/34 TTL/LRU and Compact32's 6/6 four-source merge at 32 and 128 reasoning tokens. Both capped Bonsai reasoning arms reached the frozen deadline. | Test actual file use, failed-read recovery, changed-rule save and exact Hindi literals. Compare Prism PTQ1_0/PQ2_0 and stock Q2_0 with sampling verified. Choose a fine-tune experiment if a repeated residual failure survives these controls and a disjoint held-out set is available. |
-| Tandem and Strata | Tandem v0.7.2 sources and Windows compiler preflight are verified. Strata v0.2.33 package and SM86 route are pinned. | Tandem configure waits for **12.25 GiB** commit and its build preflight. Then use current upstream cache off/on and Tandem on identical GGUF with drafting off. Strata Compact v2 needs about **38.87 GiB** free including reserve, and the compatible route needs separate admission. Keep the packed comparison labeled as a deployment comparison when file bytes differ. |
+| Tandem and Strata | Tandem v0.7.2 source and Windows compiler preflight are verified. Its first owned configure stopped at the physical RAM guard. Strata v0.2.33 package and SM86 route are pinned. | Finish the configure at the existing **12.25 GiB** commit gate with enough free physical RAM to keep its monitor above **3.35 GiB**. Then use current upstream cache off/on and Tandem on identical GGUF with drafting off. Strata Compact v2 needs about **38.87 GiB** free including reserve, and the compatible route needs separate admission. Keep the packed comparison labeled as a deployment comparison when file bytes differ. |
 | Small and multilingual controls | Bolt, LFM3, Sarvam-M and other small models already have native evidence. Bolt's latest four-file code passed 6/6. Its separate image omission exposed fabricated fields. Sarvam-M's raw code failed and its extracted fragment passed 1/6. | Try the next admitted compact control on the frozen benchmark. Follow Sarvam-M with the correct-answer and missing-source checks, then a real file-read/changed-rule test where its client can supply compatible tool results. |
 | Qwen “435B” | The body and the publisher list identify Qwen4-35B-A3B. | A separate 435B entry requires a verified publisher artifact. The theoretical weight floor for a literal 435B at two bits is about 101.3 GiB, before metadata, context and work buffers. A hypothetical SSD-backed run would require its own compatible pack and verified runtime. [Publisher releases](https://github.com/QwenLM/Qwen4#news) |
 

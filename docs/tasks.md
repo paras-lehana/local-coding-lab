@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 17:04 IST. Tandem reaches configure.** The exact SM86 recipe
+started after eight qualifying samples. An owned Job stop at 3.324 GiB
+of available RAM preserved partial output. The higher-headroom retry
+deferred before launch. The supplied 12K Qwen3 archive review verified
+eight original responses and isolated the smaller model's citation error.
+[Tandem configure record](../reports/2026-12-17-tandem-v072-configure-ram-stop.md) ·
+[Qwen3 context comparison](../reports/2026-12-17-qwen3-supplied-12k-archive-recheck.md)
+
 **17 December 14:40 IST. Close PQ2_0's coding deadline and test Indic Shift.**
 PQ2_0 emitted the same first 952 characters as the two earlier completed
 Bonsai runs and hit the frozen 1,200-second limit. The separate Chariot

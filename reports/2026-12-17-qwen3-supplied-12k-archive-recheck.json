@@ -1,0 +1,302 @@
+{
+  "schema": "same-supplied-12k-context-wire-recheck-v1",
+  "native_requests_this_review": 0,
+  "source_delivery": "one user message per request with frozen supplied sources",
+  "physical_kv_bytes_at_each_rung": null,
+  "rubric_sha256": "d6fa3554fad97e12e4596bb931c81b83302a21f165e444274c4d708b2bbb6bb8",
+  "verification_script_sha256": "2bf0fd011712554475d169db8e66e043c53e7ff3bc305dd3c247560b7b96ec52",
+  "arms": [
+    {
+      "roster_id": "M31",
+      "original_report": "reports/2026-12-03-qwen3-4b-instruct2507-q6-gpu16k-context12.json",
+      "original_report_sha256": "29114fe74a5d9b5917e6786fd067b6c88ac857ab3048586a98c49635893b4d25",
+      "native_controls": {
+        "gpu-layers": "37",
+        "threads": "4",
+        "batch-size": "16",
+        "ubatch-size": "16",
+        "cache-type-k": "q8_0",
+        "cache-type-v": "q8_0",
+        "reasoning": "off"
+      },
+      "reported_kv_buffer": {
+        "line": 170,
+        "device": "CUDA0",
+        "kind": "KV",
+        "reported_mib": 1224.0
+      },
+      "cases": [
+        {
+          "variant": "cold",
+          "input_tokens": 12298,
+          "cached_tokens": 0,
+          "wall_seconds": 14.578,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 6,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            }
+          },
+          "source_mappings_repeating_fact_labels_and_values": 0,
+          "request_sha256": "8086420be447fe4d754cad263463a959235c5a6463089deaa50c089cb3ec4104",
+          "input_sha256": "1c1242836aeb28318530799a990c65d76f48f9afe9b9e195385757c9615eb404",
+          "response_sha256": "520c61422fbb29000a334fdf34a84f18b7b2316e301bdb8ac4a1e8574461e85f",
+          "archived_stream_sha256": "baf0771af94e1b13da053a4e5b0ad97c7aab94ffc4dfffe4a76f6bda8adb0334"
+        },
+        {
+          "variant": "repeat",
+          "input_tokens": 12298,
+          "cached_tokens": 12297,
+          "wall_seconds": 2.078,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 6,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            }
+          },
+          "source_mappings_repeating_fact_labels_and_values": 0,
+          "request_sha256": "e70c064ce976ef705e29dfa49e10d087207b14fa3dabcf025d73fa3362bf738e",
+          "input_sha256": "1c1242836aeb28318530799a990c65d76f48f9afe9b9e195385757c9615eb404",
+          "response_sha256": "a63f6936b46cb4bba793400d1a5a85ee8dcbe44a02bb2c2eba310580c59a42dd",
+          "archived_stream_sha256": "714d864d603ba3a1742c819b83f4cdcb9afcd2c8a5fc324b215c5682bf6910b8"
+        },
+        {
+          "variant": "middle-edit",
+          "input_tokens": 12298,
+          "cached_tokens": 6055,
+          "wall_seconds": 9.078,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 6,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            },
+            "middle_refresh": true,
+            "other_fact_fields_correct": 6
+          },
+          "source_mappings_repeating_fact_labels_and_values": 0,
+          "request_sha256": "0e1d411f89632f3805bb378a84736469cf0a162271b498b87fbb23bd08ae81fc",
+          "input_sha256": "23534c1532427bc5813b3aad386bffbdceb98b9cd290ec02f242fa10f4d68b45",
+          "response_sha256": "c550f54d512eff371e8710054d97dae8e38740ed38bc77eb302a167810d63ede",
+          "archived_stream_sha256": "5f4512958255fe4f347477fca66cc6f741c216980ff5c75d8e162bf3471fe0a4"
+        },
+        {
+          "variant": "omitted-history",
+          "input_tokens": 53,
+          "cached_tokens": 0,
+          "wall_seconds": 0.531,
+          "score": {
+            "omission_exact": true
+          },
+          "source_mappings_repeating_fact_labels_and_values": null,
+          "request_sha256": "1241588cc01b06dd5aee0a46974ad1dc1308975b1b8ae6edc3d554f110e1f9a2",
+          "input_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "response_sha256": "9e81b7468183a6203b9e8dd5cff92795dea26a071c8829c02363de771ee62f1e",
+          "archived_stream_sha256": "c11664857ae4f11655d746bed2039fb693892bc32ca42fd7d1f8fd5d5681fdd8"
+        }
+      ]
+    },
+    {
+      "roster_id": "M51",
+      "original_report": "reports/2026-12-03-qwen3-17b-q6-gpu16k-context12.json",
+      "original_report_sha256": "167bc52c73a8e4df4851d4c4115380a7a88f4db89d3ffe19decfa60f6bfd4d8f",
+      "native_controls": {
+        "gpu-layers": "29",
+        "threads": "4",
+        "batch-size": "16",
+        "ubatch-size": "16",
+        "cache-type-k": "f16",
+        "cache-type-v": "f16",
+        "reasoning": "off"
+      },
+      "reported_kv_buffer": {
+        "line": 161,
+        "device": "CUDA0",
+        "kind": "KV",
+        "reported_mib": 1792.0
+      },
+      "cases": [
+        {
+          "variant": "cold",
+          "input_tokens": 12302,
+          "cached_tokens": 0,
+          "wall_seconds": 7.047,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 0,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": false,
+              "healthPath": false,
+              "region": false,
+              "retryLimit": false,
+              "enabled": false,
+              "archiveTag": false
+            }
+          },
+          "source_mappings_repeating_fact_labels_and_values": 6,
+          "request_sha256": "d0e111bcd50a102f2a861275fd88e351c1fe875f20c548194879e3b02ba5621a",
+          "input_sha256": "1c1242836aeb28318530799a990c65d76f48f9afe9b9e195385757c9615eb404",
+          "response_sha256": "eff44d2af08bb13e883d85980bc6c5e882b4b5ec14ca785c80a2e9144b878ba8",
+          "archived_stream_sha256": "aee69b568c4f40d5d1c9a032f1733e3851e687affa8ce6131910e8857981aaf7"
+        },
+        {
+          "variant": "repeat",
+          "input_tokens": 12302,
+          "cached_tokens": 12301,
+          "wall_seconds": 1.531,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 0,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": false,
+              "healthPath": false,
+              "region": false,
+              "retryLimit": false,
+              "enabled": false,
+              "archiveTag": false
+            }
+          },
+          "source_mappings_repeating_fact_labels_and_values": 6,
+          "request_sha256": "75150292bec6818d6a8ff6ce9d7f2267e03e00a399e81694d838f9bcae3d3899",
+          "input_sha256": "1c1242836aeb28318530799a990c65d76f48f9afe9b9e195385757c9615eb404",
+          "response_sha256": "37d9470ef019d0605f0317172c84d9803196c2b71e33ff08669227779821f8de",
+          "archived_stream_sha256": "44570104f99ed4927fe2c78efce13271d281ecb87b5893a0abb727941db2fdaa"
+        },
+        {
+          "variant": "middle-edit",
+          "input_tokens": 12302,
+          "cached_tokens": 6055,
+          "wall_seconds": 4.547,
+          "score": {
+            "strict_json_object": true,
+            "schema": true,
+            "facts_correct": 7,
+            "facts_total": 7,
+            "source_mappings_correct": 6,
+            "source_mappings_total": 6,
+            "fact_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true,
+              "apiKey": true
+            },
+            "mapping_matches": {
+              "service": true,
+              "healthPath": true,
+              "region": true,
+              "retryLimit": true,
+              "enabled": true,
+              "archiveTag": true
+            },
+            "middle_refresh": true,
+            "other_fact_fields_correct": 6
+          },
+          "source_mappings_repeating_fact_labels_and_values": 0,
+          "request_sha256": "1feefbc69bdf45bb3a17355fcb1286ff00900c8fc1432c188f3308591da2d86c",
+          "input_sha256": "23534c1532427bc5813b3aad386bffbdceb98b9cd290ec02f242fa10f4d68b45",
+          "response_sha256": "0e7b0a32741448fa8b9d5b412b5110f56ace3b1746cae05f43669d3b9a75e614",
+          "archived_stream_sha256": "2ffc928459c2f46fcc63a7f80dec8232324e1fcb7edb31ab96115f8ad14566b0"
+        },
+        {
+          "variant": "omitted-history",
+          "input_tokens": 57,
+          "cached_tokens": 0,
+          "wall_seconds": 0.532,
+          "score": {
+            "omission_exact": true
+          },
+          "source_mappings_repeating_fact_labels_and_values": null,
+          "request_sha256": "15bc259b0b520c757a376fd4ad84fb952b3a3f6a4b7c41bf7fc6b49b7bbfa134",
+          "input_sha256": "37c2c71b1d7c6b4c60bee8c380252a980dc56d4383f7f926c2b3a4488da5f156",
+          "response_sha256": "205b3fd18d799e1731332dd50a79c7a0559c0e01337ce45c2ad0b59b412f87d7",
+          "archived_stream_sha256": "ae468131405b971d6693bad8dc23e9ae65d37618301d4ab932a612843d9647ae"
+        }
+      ]
+    }
+  ]
+}

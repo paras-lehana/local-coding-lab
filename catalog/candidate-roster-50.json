@@ -932,7 +932,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "The known-path Q4 trial delivered the root file only. It returned one of nine typed facts and zero of eight grounded citations, and it incorrectly allowed cache deletion.",
         "common_coding": "The original 5B CPU Q4 interval reply passed 26/105 frozen checks and was unfenced. Its matched common-coding cache reply passed the four constructor checks and zero stateful traces. The expanded coding suite remains open.",
-        "long_context": "partial-or-not-tried",
+        "long_context": "Dhir 5B CPU16K completed all four supplied-source variants at 1,056, 4,089 and 8,199 actual tokens with f16 K/V. Q8 K/V completed the first two rungs and its 8K cold request hit the original 600 s deadline. Physical per-rung K/V pages and longer editor checks remain open.",
         "useful_precision_and_settings": "partial-or-not-tried",
         "model_specific_usp": "partial-or-not-tried",
         "live_vscode_latest": "not-tried",
@@ -954,6 +954,10 @@
         "report_retirement_review": {
           "evidence_reference": "reports/2026-12-16-storage-retirement-restore-reconciliation.json",
           "evidence_sha256": "0a66298075ba3b0f5dba293211b66a4681df2b10a4dce0df11a64f864465ff7b"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-13-archived-context-ladder-cross-profile.json",
+          "evidence_sha256": "a2ae13136c3df1b6cd0ccf23e0cef32725c4544c58758f5f29bab7e121533875"
         }
       }
     },
@@ -2188,7 +2192,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "Q6 GPU16K native result had 3/6 exact sources in the final request, 4/9 facts and 1/8 citations. Strict schema and exact source inventory failed.",
         "common_coding": "Q6 GPU16K delivered all 12 answers and reached all frozen verdicts, with no full task pass. Its interval implementation passed 98/105 in 4.72 seconds, including two mutation failures after equal outputs. Separate CSV boundary checks on exact archived sources: Qwen3 4B Instruct 2507 Q6 0/32. Supplemental weighted scheduling: Instruct 2507 Q6 returned 4 correct profits in 4 numerical verdicts and preserved 0 of five inputs. Instruct 2507 Q6 passed 3/4 complete dependency-scale cases.",
-        "long_context": "1K-and12K-supplied-context-tested",
+        "long_context": "Verified Q6 GPU16K Q8 K/V received 12,298 actual tokens and scored 7/7 facts and 6/6 exact paths in cold, repeat and edited requests. The repeat reused 12,297 tokens, the middle edit reused 6,055 and omission gave UNKNOWN. Actual longer editor history remains open.",
         "useful_precision_and_settings": "Q6-GPU37-q8KV16K-tested; other-arms-pending",
         "model_specific_usp": "Hindi-baseline-tested",
         "live_vscode_latest": "normal-GPU-frontend-ready-native-commit-rejected6.192of7.5;normal-CPU-frontend-ready63.531s-RAM-rejected8.857of9.25-beforeload;no-prompt-or-qualityscore;normal-owned-close",
@@ -2210,6 +2214,10 @@
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
           "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-17-qwen3-supplied-12k-archive-recheck.json",
+          "evidence_sha256": "ddfa02d7b22fb2679ecc86af74baee9239c4a46270b5dc959cafeea40a184a20"
         }
       }
     },
@@ -3500,7 +3508,7 @@
         "native_response": "observed-see-report",
         "actual_file_grounding": "Q6 GPU16K native result had 6/6 exact sources in the final request, 4/9 facts and 1/8 citations. Strict schema and exact source inventory failed.",
         "common_coding": "At the same 2,048-token output cap, Q6 GPU16K off returned all 12 complete answers and reached all frozen verdicts. Native uncapped returned zero visible finals. The 512-token reasoning ceiling returned ten complete answers; nine reached full grades. In separate virtual-time worker-pool checks, thinking off passed one of three and cap-512 passed zero of three. The original capped Node grade remains unset. Separate CSV boundary checks on exact archived sources: Qwen3 1.7B Q6, off 0/32, Qwen3 1.7B Q6, thinking cap 512 0/32. Supplemental weighted scheduling: Q6 thinking off returned 0 correct profits in 5 numerical verdicts and preserved 0 of five inputs. Q6 reasoning cap 512 returned 0 correct profits in 3 numerical verdicts and preserved 0 of five inputs. Q6 cap-512 passed 1/4 complete dependency-scale cases. Q6 thinking-off passed 0/4 complete dependency-scale cases. A Windows Node replay confirmed a missing full-suite verdict and 6/10 passing named cases with a 250 ms liveness deadline (4 explicit liveness deadlines).",
-        "long_context": "1K-and12K-supplied-context-tested",
+        "long_context": "Verified Q6 GPU16K F16 K/V received 12,302 actual tokens and scored 7/7 facts on all substantive variants. Cold and repeat put six fact labels and values in citation fields (0/6 exact paths). The middle edit corrected the region and all six paths. Repeat reused 12,301 tokens, the edit 6,055 and omission gave UNKNOWN.",
         "useful_precision_and_settings": "OFF-ON-uncapped-and-cap512-tested; other-arms-pending",
         "model_specific_usp": "Hindi-baseline-tested",
         "live_vscode_latest": "normal-frontend-opened; native-capacity-rejected-before-prompt",
@@ -3518,6 +3526,10 @@
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-17-historical-six-file-wire-review.json",
           "evidence_sha256": "5f1f585f4aee9cb9e6acfdcaa2cca12a4adee8c9f3eb8a7640560b10c187bbef"
+        },
+        "long_context": {
+          "evidence_reference": "reports/2026-12-17-qwen3-supplied-12k-archive-recheck.json",
+          "evidence_sha256": "ddfa02d7b22fb2679ecc86af74baee9239c4a46270b5dc959cafeea40a184a20"
         }
       }
     },
