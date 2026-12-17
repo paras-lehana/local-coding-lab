@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal Bonsai's xhigh four-file deadline.** The matrix has
+**2,760 attempts across 2,196 configurations** with all 2,759 earlier
+seals retained. Native thinking used its 256-token allowance and first
+visible code arrived in 925.78 seconds. The case ended incomplete.
+[Current tables](../reports/2026-12-17-experiment-tables-bonsai-four-file-xhigh-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bonsai-four-file-xhigh-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bonsai-four-file-xhigh-adoption.json)
+
 **17 December. Seal the fast compact Qwen3 four-file control.** The
 matrix has **2,759 attempts across 2,195 configurations** with all 2,758
 earlier seals retained. The exact block arrived in 6.85 seconds and

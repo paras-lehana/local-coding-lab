@@ -12885,5 +12885,8 @@ RAM floor, and zero requests were sent. The watcher and its child held about
 The successor is the installed Bonsai checkpoint. Its live templates differ
 between `xhigh` and `medium` and preserve the four supplied files. The native
 runtime confirmed the 256-token cap after dispatching `xhigh`. The matching
-`medium` arm remains queued for fresh admission and the isolated grade.
+`xhigh` arm first showed code at 925.78 seconds and reached its 1,200-second
+deadline before completing. The original thinking-off run passed 6/6 in
+789.98 seconds. The `medium` arm follows under the same effort-test budgets.
 [Verified handoff](../reports/2026-12-17-qwen4-editor-bonsai-effort-serial-handoff.json)
+[Sealed xhigh result](../reports/2026-12-17-bonsai-four-file-xhigh.md)

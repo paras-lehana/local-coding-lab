@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 08:36 IST. Complete the xhigh effort measurement and advance to medium.**
+Bonsai's 256-token thinking cap activated and was exhausted. First code
+arrived at 925.78 seconds, after the thinking-off reference had already
+completed with 6/6. The xhigh arm timed out at 1,200 seconds and keeps its
+partial stream without a code grade. The owned CPU Job and event history
+verified. Continue with `medium` under the same budgets.
+[Exact xhigh evidence](../reports/2026-12-17-bonsai-four-file-xhigh.md)
+
 **17 December 08:16 IST. Close the Qwen4 admission window and start the matched Bonsai effort test.**
 All 18 samples met the physical RAM requirement. Available commit peaked at
 11.31 GiB against a 12 GiB requirement. The editor sent zero requests. The

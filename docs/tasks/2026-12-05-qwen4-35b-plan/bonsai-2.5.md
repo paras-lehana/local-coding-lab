@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Compare xhigh with the completed non-thinking run.**
+With a native 256-token reasoning budget, `xhigh` emitted its first code
+at 925.78 seconds and timed out at 1,200 seconds. The same four source
+messages gave a 6/6 complete answer in 789.98 seconds with thinking off.
+The native engine and 3.5 GiB CPU profile were held fixed. The `medium`
+control keeps the same budgets as `xhigh`.
+[Matched request and runtime evidence](../../../reports/2026-12-17-bonsai-four-file-xhigh.md)
+
 **17 December. Deliver the four-attachment implementation.** The CPU
 profile returned valid raw Python and passed 6/6 checks after 789.98 s.
 The terminal stream preserved all four frozen sources and used 214
