@@ -1,5 +1,12 @@
 # LiquidAI LFM3-1.7B
 
+**17 December. Complete the original three Lantern worktree attempts.**
+Recovered and omitted each received the byte-identical unchanged request.
+Both proposed `/AGENTS.md`, at 19.98 and 24.24 seconds. Both requests were
+refused before execution. The model never reached the different policies on
+disk, so the attempts record the opening failure and leave successful rule
+recovery unverified. [Worktree comparison](../../../reports/2026-12-17-lfm3-lantern-recovery-omission-live-continue.md)
+
 **17 December. The matched path cue repeats the rooted read.** The
 second normal Continue request changed only the appended workspace-relative
 path instruction. LFM3 still selected `/AGENTS.md` after 21.84 seconds.

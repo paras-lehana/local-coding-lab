@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Finish the two remaining original LFM3 worktree openings.**
+The matrix has **2,769 attempts across 2,205 configurations**, preserving
+all 2,767 earlier seals. Recovered and omitted both stopped at the same
+rooted read decision as the original unchanged worktree.
+[Current tables](../reports/2026-12-17-experiment-tables-lfm3-lantern-recovery-omission-live-continue-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-lfm3-lantern-recovery-omission-live-continue-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-lfm3-lantern-recovery-omission-live-continue-adoption.json)
+
 **17 December. Measure the LFM3 workspace-relative path cue.** The
 matrix has **2,767 attempts across 2,203 configurations** and preserves
 all 2,766 earlier seals. The otherwise identical request still proposed

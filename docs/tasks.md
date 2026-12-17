@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December 10:01 IST. Close LFM3's remaining original worktree openings.**
+Recovered and omitted received the original unchanged request byte for byte.
+LFM3 requested `/AGENTS.md` in both worktrees. The operator rejected the
+requests before execution, so neither run reached its distinct policy.
+Verified both owned Job closures. The Qwen3.5 Q6 profile opened the next
+dedicated Continue workbench while Qwen4's larger commit requirement held.
+[LFM3 worktree comparison](../reports/2026-12-17-lfm3-lantern-recovery-omission-live-continue.md)
+
 **17 December 09:52 IST. Close LFM3's live path-cue control.** The
 otherwise identical request explicitly asked for a workspace-relative path
 and supplied `AGENTS.md` as the expected spelling. LFM3 still proposed

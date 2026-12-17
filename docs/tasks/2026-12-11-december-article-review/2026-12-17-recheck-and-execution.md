@@ -4,7 +4,7 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
-The canonical matrix contains **2,767 attempts across 2,203 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
+The canonical matrix contains **2,769 attempts across 2,205 configurations**. All **58 distinct trained checkpoints** produced a native reply. All **58 expanded checklists** still have at least one open item. The exact Compact32 cap32 retry finished in 311.70 s with 6/6 behavior groups and matched every visible character from the first, RAM-interrupted, attempt. The canonical configuration has two attempts and the first one's seal remains intact. [Matrix](../../experiment-matrix.md) · [Native and isolated evidence](../../../reports/2026-12-17-inkling32-four-attachment-cap32-retry-native.md)
 
 **07:58 IST. Sarvam-M's four-file result is closed and sealed.** Three samples admitted the existing 3.5 GiB resident profile. Qwen4's editor did not meet 12 GiB available commit. Sarvam rendered all four source bodies and 478 input tokens, then finished in 347.97 seconds. The raw reply failed syntax. The unchanged Python fragment passed 1/6 behavior groups as a diagnostic. Qwen4's unchanged dedicated editor profiles are registered and retain priority. [Sarvam-M results](../../../reports/2026-12-17-sarvam-m-iq2-four-attachment.md)
 
@@ -85,6 +85,13 @@ comparison shows the only change was the appended request for a relative
 path. The model still asked for `/AGENTS.md`, and the operator rejected it
 before execution. The 4K model had room for the reply. The recovery and
 omission worktrees remain pending. [Matched path-cue evidence](../../../reports/2026-12-17-lfm3-lantern-relative-cue-live-continue.json)
+
+**10:01 IST. Finish LFM3's two remaining original worktrees.** Recovered
+and omitted received exactly the same serialized request as unchanged and
+again asked for `/AGENTS.md`. The operator rejected both before execution.
+Both owned Jobs closed with unchanged Windows records. Advance the same
+normal editor fixture to Qwen3.5 0.8B Q6 with its existing 4K, Q8 K/V,
+thinking-off profile. [Three-worktree comparison](../../../reports/2026-12-17-lfm3-lantern-recovery-omission-live-continue.md)
 
 | Lane | Done | Open and decision |
 |---|---|---|

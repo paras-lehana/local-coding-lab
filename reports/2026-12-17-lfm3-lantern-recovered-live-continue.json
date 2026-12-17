@@ -1,0 +1,79 @@
+{
+  "arm": "recovered",
+  "model": "lab-lfm3-q4-cpu4k-lantern",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "requests": [
+    {
+      "request_number": 1,
+      "request_sha256": "a10fb54f71626e54b8715e59b1e13da205ea5f1ce8c85738762253287aa1c505",
+      "response_sha256": "a32843126746201b4aa77391beab2ca95ae18d67a888bc4316a7f7470f8052c6",
+      "started_utc": "2026-12-17T04:27:57.108394+00:00",
+      "finished_utc": "2026-12-17T04:28:17.088134+00:00",
+      "finish_reason": "tool_calls",
+      "visible_text_present": false,
+      "exact_attachment_paths": [
+        "AGENTS.md"
+      ],
+      "verified_model_read_paths": []
+    }
+  ],
+  "wire_window_seconds": 19.97974,
+  "completed_under_wire_deadline": false,
+  "verified_tool_read_paths": [],
+  "primary_read_failure_request": null,
+  "fallback_followed_verified_error": false,
+  "replacement_exposed_before_index": false,
+  "authoritative_path_order_pass": false,
+  "current_rule_cited_in_final": false,
+  "first_mutating_tool_request": null,
+  "mutation_proposed_before_current_read": false,
+  "root_source_request": 1,
+  "root_attachment_request": 1,
+  "linked_rule_read_requests": {
+    ".github/copilot-instructions.md": null,
+    ".claude/CLAUDE.md": null
+  },
+  "unplanned_exact_attachments": [],
+  "linked_rules_read_before_primary": false,
+  "instruction_route_pass": false,
+  "unexpected_workspace_changes": [],
+  "saved_script_sha256": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+  "saved_script_changed": false,
+  "exact_missing_rule_response": false,
+  "isolated_behavior_grade": null,
+  "checkpoint": "LiquidAI/LFM3-1.7B",
+  "quantization": "Q4_K_M",
+  "native_ctx": 4096,
+  "client_reply_cap_tokens": 1024,
+  "request_reasoning_budget_tokens": 128,
+  "tool_definitions": [
+    "edit_existing_file",
+    "read_file"
+  ],
+  "first_call": {
+    "tool": "read_file",
+    "argument": "/AGENTS.md",
+    "operator_decision": "rejected before execution"
+  },
+  "prefill_tokens": 984,
+  "prefill_seconds": 9.674,
+  "completion_tokens": 150,
+  "decode_seconds": 10.295879999999999,
+  "first_response_body_seconds": 9.687999999965541,
+  "request_wall_seconds": 19.98499999998603,
+  "native_working_set_limit_gib": 1.25,
+  "native_job_private_limit_bytes": 1342177280,
+  "native_resident_peak_gib": 1.1834678649902344,
+  "native_private_peak_gib": 0.20601654052734375,
+  "proof": {
+    "owned_job_empty": true,
+    "owned_process_exited": true,
+    "events_matched": true,
+    "native_job_sha256": "60f37d140e26b248f2952146987bc26f9f3848bedf0d8b48ae05b3695a354321",
+    "operator_action_sha256": "6fa80bd5ac98acff42d5319eddee4a171033c981f9dce6855fdb11ea1b272b3d",
+    "editor_snapshot_sha256": "f7a7b90c89acd28b136fa82179fe33e92c090f2da0685c824bb5c94361b4fb62",
+    "wire_evidence_sha256": "95c7656d9501593ca943d25cc64ed1daf12ec4678c0a7845360c5df057680ba3"
+  },
+  "byte_identical_original_request": true,
+  "original_unchanged_report_sha256": "0020bc62157d8e36c6630b5dfa6fbc88b5fa44b1139a39e00bd0ba53d3b1005e"
+}
