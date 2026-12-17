@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**17 December. Seal the Bolt E4B four-file implementation.** The
+matrix reaches **2,756 attempts across 2,193 configurations** and retains
+all 2,755 earlier seals. Bolt's exact terminal reply passed 6/6 after
+separate verification of the operator-closed idle Job.
+[Current tables](../reports/2026-12-17-experiment-tables-bolt-e4b-four-attachment-implementation-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-bolt-e4b-four-attachment-implementation-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-bolt-e4b-four-attachment-implementation-adoption.json)
+
 **17 December. Seal the 32-token Compact32 arm's RAM stop.** The matrix
 retains all 2,754 earlier seals and now has **2,755 attempts across 2,192
 configurations**. The same render produced an earlier first visible token

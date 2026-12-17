@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**17 December. Grade and seal the Bolt E4B four-file response.** Bolt's
+valid raw Python passed 6/6 after 379.70 seconds. The reply began at
+10.73 seconds. The launcher omitted its worker stop signal, so the
+owned idle server was closed separately. The original response has a
+normal stop and verified usage. The native Job and original controller
+error both remain pinned. The launcher now signals closure and the exact
+Inkling cap32 retry can follow. [Measured results](../reports/2026-12-17-bolt-e4b-four-attachment-implementation.md)
+
 **17 December. Seal the Inkling RAM stop and check idle app memory.**
 The 32-token reasoning arm began visible output 41.08 seconds earlier
 than cap128 and crossed the 3 GiB RAM guard before completing. A one-time

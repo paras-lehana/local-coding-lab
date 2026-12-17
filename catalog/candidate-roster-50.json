@@ -3942,6 +3942,7 @@
         "spoken_audio_admission": "The three frozen WAV packets remain pinned. The independent entry window peaked at 6.838 GiB available RAM against the 7 GiB gate and sent zero requests. The second window peaked at 5.241 GiB RAM and 7.582 GiB available commit across 175 samples. It also sent zero requests.",
         "spoken_audio_second_admission": "This admission closed with zero requests before the original, replacement and omitted WAV requests were later executed in a new scope.",
         "spoken_audio_native": "4K CPU Q4 and the pinned projector passed all three original spoken-config controls. The two WAVs decoded 154 and 156 audio tokens and each returned 2/2 exact fields. The omitted case had zero audio tokens and returned both null fields. This evidence covers these short controlled inputs.",
+        "four_attachment_implementation": "The 4K F16 2 GiB CPU profile returned raw Python on four exact supplied files in 379.70 seconds and passed all six isolated behavior groups. The stream had a normal reply stop. The owned idle server required operator closure because the launcher omitted the callback stop signal. The original final and the empty Job were independently verified.",
         "full_checklist_complete": false
       },
       "model_report": "docs/model-research/2026-12-09/nemotron-bolt-e4b.md",
@@ -3949,6 +3950,7 @@
       "checklist_evidence": {
         "spoken_audio_second_admission": {"evidence_reference": "reports/2026-12-16-bolt-e4b-audio-second-admission.json", "evidence_sha256": "d53d22b5e19098e498a2cb3a9d13b529843628e53ea1fe315608614a349a9219"},
         "spoken_audio_native": {"evidence_reference": "reports/2026-12-17-bolt-e4b-4k-audio-native.json", "evidence_sha256": "4912e5d728118ce9060f17e89ced2c3a0901274f52dce13422b053a74bb050a6"},
+        "four_attachment_implementation": {"evidence_reference": "reports/2026-12-17-bolt-e4b-four-attachment-implementation-native.json", "evidence_sha256": "2c8266bcb4a2435888a4e827972ab7f62d2524d7778512fa272a4b84ca0bfeb6"},
         "native_screenshot_and_omission": {"evidence_reference": "reports/2026-12-16-bolt-e4b-4k-screenshot-native.json", "evidence_sha256": "aed74b9ea7634b5ae0c13cd84f554eeb365978a493afcc717263240aff8a763f"},
         "native_screenshot_and_omission_retry": {"evidence_reference": "reports/2026-12-17-bolt-e4b-screenshot-retry-native.json", "evidence_sha256": "3cd576a65d81ba2851196b0b787a9f37792a5b93a5216b2a820495c8874932f0"},
         "spoken_audio_admission": {"evidence_reference": "reports/2026-12-16-bolt-e4b-4k-audio-admission.json", "evidence_sha256": "a064528442817cbcf113e41632be9d726afdbb300de5773c098d0f8af1ffdeb4"},

@@ -10,9 +10,10 @@ Local model evaluation, 17 December
 What's done
 - Compared 32 and 128 reasoning tokens on the exact same Inkling request. The shorter setting started writing sooner and stopped when available RAM fell below the guard.
 - Measured a one-time resident-memory trim of the idle Ollama app. Both the app and server stayed open.
+- Tested Bolt E4B on the same four source files. It began writing after eleven seconds and finished with six of six behavior checks.
 
 What's next
-- Give the same four files to the first eligible editor or the established Bolt E4B CPU profile, holding the usual memory guards.
+- Retry the interrupted 32-token Inkling run with the same settings and memory guards.
 ```
 
 | 2026-12-17 06:40 IST | Resume the complete model checklist and advance after the running Bonsai comparison | [Task log](tasks.md) |

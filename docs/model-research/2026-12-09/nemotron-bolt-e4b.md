@@ -1,5 +1,13 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December. Pass the four-file implementation.** Bolt returned raw
+Python in 379.70 seconds and passed all six independent checks. First
+visible text arrived at 10.73 seconds on the proven 2 GiB CPU profile.
+The original callback left the owned server idle after the final reply.
+A verified operator closeout preserved the stream and checked the empty
+Job independently. The next launcher uses an explicit stop signal.
+[Exact native result and controls](../../../reports/2026-12-17-bolt-e4b-four-attachment-implementation.md)
+
 **17 December four-file implementation handoff.** The existing 4K CPU
 F16 profile at 2 GiB resident is registered on the same source messages,
 2,048-output limit and 1,200 s deadline used for Bonsai and Inkling.
