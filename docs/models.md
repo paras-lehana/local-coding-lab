@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Copilot controls](../reports/2026-12-18-copilot-project-edit.md).**
+The instrumented caller saved a known three-line correction and reread
+it. A model must independently select the files, derive the change and
+save its own solution to earn a grade. The next Qwen4 trial should
+capture the [actual input budget](../reports/2026-12-18-copilot-local-delivery.md).
+
 **18 December · Check file identity before ranking a model.**
 The [workspace tests](../reports/2026-12-18-continue-multi-root.md)
 found mixed-project results even when each request returned a file.

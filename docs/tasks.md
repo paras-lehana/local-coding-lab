@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**18 December · [Copilot and file delivery](../reports/2026-12-18-copilot-local-delivery.md).**
+Seven budget profiles produced 35 fresh chats. Three other successful
+profiles tested the [instruction revisions and actual saved diff](../reports/2026-12-18-copilot-project-edit.md).
+An independent header control recorded retries. [Both SSH paths](../reports/2026-12-18-copilot-ssh-backend.md)
+passed a short stream with an active test responder.
+[Remaining work](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · [Section discovery](../reports/2026-12-18-continue-locate-policy.md) and [project selection](../reports/2026-12-18-continue-multi-root.md).**
 Five late sections arrived exactly and three unsafe lookups stopped.
 The two-folder tests found cross-project reads. Thirteen completed

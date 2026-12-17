@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**18 December · Client delivery and backend availability.**
+[The Copilot controls](../../reports/2026-12-18-copilot-local-delivery.md)
+showed a dropped user message at small budgets, including six visible
+acknowledgements with no greeting in the captured messages. Both
+[remote routes](../../reports/2026-12-18-copilot-ssh-backend.md)
+worked with a temporary backend. First verify the question, source
+bodies and listener before comparing a runtime's speed.
+
 **18 December · The hosting articles need two extra controls.**
 [File identity](../../reports/2026-12-18-continue-multi-root.md)
 failed silently in 14 of 20 relative reads across two folders.

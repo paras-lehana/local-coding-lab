@@ -1,5 +1,10 @@
 # Experiment coverage index
 
+**18 December · [Copilot budget sweep](../reports/2026-12-18-copilot-local-delivery.md).**
+Eleven isolated profiles, 62 accepted requests and 26 tool returns
+are separate from the 111 Continue sessions. [Five test streams](../reports/2026-12-18-copilot-ssh-backend.md)
+verified transport. Neither control adds a model invocation or score.
+
 **18 December · 111 completed scripted Windows client sessions.**
 The new [eight section checks](../reports/2026-12-18-continue-locate-policy.md)
 and [five workspace checks](../reports/2026-12-18-continue-multi-root.md)

@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Copilot delivery and cost](../../../reports/2026-12-18-copilot-local-delivery.md).**
+The 64K and 128K budget profiles both delivered all three instructions
+in every greeting. Qwen4 input estimates were about 32.6K in Copilot
+Agent and 28.3K in Local Agent. This cannot fit the prepared 8K
+backend. [A scripted saved change](../../../reports/2026-12-18-copilot-project-edit.md)
+now provides an editor control. The model's own changed-rule test
+remains open. Never overstate the slot in client settings.
+
 **18 December · [Budget for locating a rule](../../../reports/2026-12-18-continue-locate-policy.md).**
 Two paired scripted profiles sent identical Qwen4 input vectors in
 4,096 and 131,072 slots. Their last requests used 2,191 and 2,263

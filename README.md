@@ -1,5 +1,14 @@
 # Local Coding Lab
 
+[Why a greeting can fail in Copilot](reports/2026-12-18-copilot-local-delivery.md) ·
+[Changed instructions and a saved patch](reports/2026-12-18-copilot-project-edit.md) ·
+[Testing both SSH paths](reports/2026-12-18-copilot-ssh-backend.md)
+
+The editor displayed 23 replies to 35 controlled greetings. Only 16
+requests contained both the question and all three instruction
+files. The first tested slot that preserved both in every mode was
+64K. Check request content and backend availability before tuning.
+
 [Choosing the right project](reports/2026-12-18-continue-multi-root.md) ·
 [Finding the current rule in a long file](reports/2026-12-18-continue-locate-policy.md)
 

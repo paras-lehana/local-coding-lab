@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "experiment": "SSH backend presence and stream control",
+  "inference": false,
+  "remote_chat_ui": false,
+  "host_labels": "Anonymous hosts A and B",
+  "temporary": {
+    "date": "2026-12-18T04:52:39+05:30",
+    "windows_backend": "ConnectionRefusedError",
+    "windows_forward": "RemoteDisconnected",
+    "results": [
+      {
+        "alias": "A",
+        "commit": "b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97",
+        "active": true,
+        "loopback": true,
+        "node": "24.22.3",
+        "original": "UND_ERR_SOCKET",
+        "status": 200,
+        "sse": true,
+        "chunks": 3,
+        "digest": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2",
+        "terminal": true,
+        "correct": true,
+        "temporary_closed": true,
+        "existing_preserved": true
+      },
+      {
+        "alias": "B",
+        "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+        "active": false,
+        "loopback": true,
+        "node": "24.22.3",
+        "original": "UND_ERR_SOCKET",
+        "status": 200,
+        "sse": true,
+        "chunks": 3,
+        "digest": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2",
+        "terminal": true,
+        "correct": true,
+        "temporary_closed": true,
+        "existing_preserved": true
+      }
+    ],
+    "probe_sha256": "b46b41905d504cedccdcf25a45bb2c2f6617a278a8ce00559a2ee96cfc4cf073",
+    "reply_sha256": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2"
+  },
+  "existing": {
+    "date": "2026-12-18T04:53:39+05:30",
+    "windows_backend": "ConnectionRefusedError",
+    "windows_forward": "RemoteDisconnected",
+    "results": [
+      {
+        "alias": "A",
+        "node": "24.22.3",
+        "status": 200,
+        "sse": true,
+        "chunks": 3,
+        "digest": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2",
+        "terminal": true,
+        "correct": true
+      },
+      {
+        "alias": "B",
+        "node": "24.22.3",
+        "status": 200,
+        "sse": true,
+        "chunks": 3,
+        "digest": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2",
+        "terminal": true,
+        "correct": true
+      },
+      {
+        "alias": "Windows return path",
+        "status": 200,
+        "digest": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2"
+      }
+    ],
+    "probe_sha256": "b46b41905d504cedccdcf25a45bb2c2f6617a278a8ce00559a2ee96cfc4cf073",
+    "reply_sha256": "02243dc1443457b7cf1d43cfcf1bc70e71101ab653420500c64dc966c84fa1e2",
+    "listener_seconds": 2.859,
+    "closed": true,
+    "original_tunnels_preserved": true,
+    "after_health": "ConnectionRefusedError",
+    "after_forwarded": "RemoteDisconnected"
+  }
+}

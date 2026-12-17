@@ -1,5 +1,7 @@
 # Task reports
 
+[Copilot prompt budget](../../reports/2026-12-18-copilot-local-delivery.md) · [Saved patch](../../reports/2026-12-18-copilot-project-edit.md) · [Remote route controls](../../reports/2026-12-18-copilot-ssh-backend.md)
+
 [Discover a current section](../../reports/2026-12-18-continue-locate-policy.md) · [Resolve two workspace roots](../../reports/2026-12-18-continue-multi-root.md)
 
 [Nested merge comparison](../../reports/2026-12-18-merge-copy-work.md) · [Continue saves and rule refresh](../../reports/2026-12-18-continue-saved-rules.md)

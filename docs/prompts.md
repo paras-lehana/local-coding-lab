@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Copilot delivery and remote routes | [Record](prompts-2026-12-18.md#copilot-delivery-and-remote-routes) |
+
 | 2026-12-18 IST | Section discovery and workspace roots | [Record](prompts-2026-12-18.md#section-discovery-and-workspace-roots) |
 
 | 2026-12-18 IST | Saved rules and nested merge work | [Record](prompts-2026-12-18.md#saved-rules-and-nested-merge-work) |

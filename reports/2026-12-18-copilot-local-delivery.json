@@ -1,0 +1,3071 @@
+{
+  "schema": 1,
+  "editor": "1.151.0",
+  "extension": "0.79.0",
+  "editor_commit": "b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97",
+  "extension_sha256": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+  "summary": {
+    "profiles": 11,
+    "native_attempts": 0,
+    "scored": 0,
+    "requests": 62,
+    "tools": 26,
+    "budget_trials": 35,
+    "displayed": 23,
+    "greeting_present": 17,
+    "missing_greeting": 6,
+    "complete": 16
+  },
+  "calibration": [
+    {
+      "request_sha256": "e74e2d794ceba0b22a93e6aca9ec44cbe5bc2d18fdd43b8b51dd04fcf5f39619",
+      "context": 8192,
+      "input_tokens": 1399,
+      "output_budget": 1024,
+      "remaining": 5769,
+      "render_sha256": "63752c1a15acf47423736e8b3d41e1e34b9b12c46d4541f7213ecb8fe23dc4b2",
+      "token_vector_sha256": "026d86a0e910b77d9205c001b469b85ee4e42120e9c6f5fc3cc1e739cf4ebede"
+    },
+    {
+      "request_sha256": "07967326b683667ee3fead04d19f488ef98fefbf095a7cfae56ab9a472077510",
+      "context": 8192,
+      "input_tokens": 1601,
+      "output_budget": 1024,
+      "remaining": 5567,
+      "render_sha256": "c13171fae8faedffc47b49eb6ea146377dc9cdc36418d58c1737a540f8dfc8f1",
+      "token_vector_sha256": "fb3e26f00d6fc2c20134c48074db750a079c1bfc355b3d7f751c709abc0267ae"
+    },
+    {
+      "request_sha256": "6c607bdbe55fd4ee723344aca7d3bb5991613fe958186dce8280c8e8d1787170",
+      "context": 8192,
+      "input_tokens": 1746,
+      "output_budget": 1024,
+      "remaining": 5422,
+      "render_sha256": "25f5b70fbc120ee5bf29510a157b9469a2c4322dac77b78b66f40faca55587f5",
+      "token_vector_sha256": "ca9a6921f377075313d6c64303af06c3494cb255f85ff5f44c7cda83f54b0ed9"
+    }
+  ],
+  "sessions": [
+    {
+      "case": "single01",
+      "controller": "30399cdd5bc1a3085e0f8a3683e190b018b8cf98f72559743fd837020c52fcf7",
+      "trace_sha256": "72e5c25fa28a81cfba81e86e4d480e5deee858633bc4b5ecbb427f915a0f884d",
+      "slot": 131072,
+      "input_limit": 98304,
+      "output": 16384,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [],
+      "initial_denials": 6,
+      "classified_bare": 6,
+      "header_only_controls": 6
+    },
+    {
+      "case": "single02",
+      "controller": "108134b1833b4b9d6f3aaf175d2dc6e905f154c7a59b06dcf292ef9d1bfb8094",
+      "trace_sha256": "d6792efd67aa87004ece657906ededb52162034cdaad4c1422b7f83eaeab8ce4",
+      "slot": 131072,
+      "input_limit": 98304,
+      "output": 16384,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "f1d6b8e3720b29918293a77960e2f6b5c5b868f99a752dd539b5da2277d8ded4",
+        ".github/copilot-instructions.md": "7fb3c438b91f9b3f9280e5b162b7e072313c3e730e85205dbbd8f99ac48a0fbd",
+        ".claude/CLAUDE.md": "380387e753cac0243e93beb569735962a9d60e6d4f287996b2c4d16b30d74572",
+        "src/retry.py": "8456e5e491b5083093d39a8831778a0ae0060fdcbdcc60fc93f0d8f2ede41049",
+        "docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 140914,
+          "raw_sha256": "817a1694b2cf6a1c995d6fcff4ded8cc46358b1a3b6f269e99f7525fb6262d79",
+          "context": 131072,
+          "input_tokens": 32569,
+          "output_budget": 16384,
+          "remaining": 82119,
+          "render_sha256": "ccbee652d9a43f76cbd6a8acc2658729e2f65e54c86841c7ca9d1cdf9db433a6",
+          "token_vector_sha256": "c272e71a2e2281c93b6fb13df9969aafd022b2959b13a4e07a5394a92be5d56f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65735,
+          "tools": 24,
+          "without_tools": 22191,
+          "schema_delta": 10378,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "user"
+          ],
+          "size": 143077,
+          "raw_sha256": "9cab04314e943949218c8263302ed1ac118a6e247a17c75abee11f4efbfde7c4",
+          "context": 131072,
+          "input_tokens": 33137,
+          "output_budget": 16384,
+          "remaining": 81551,
+          "render_sha256": "2c7cdb67b3df9fd01888bf66fc7f986ebcc6f35896daaab47fbf0c5a84134fee",
+          "token_vector_sha256": "53c6ce3c84dd56610022ede4cbac579a58d86e1f1cc71d5e668672fa9753e0ff",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65167,
+          "tools": 24,
+          "without_tools": 22759,
+          "schema_delta": 10378,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 140999,
+          "raw_sha256": "2af4f546abb257892f9b55c1a3902d2d3d71454637464290957f33d0df77028c",
+          "context": 131072,
+          "input_tokens": 32602,
+          "output_budget": 16384,
+          "remaining": 82086,
+          "render_sha256": "761a062c3d99795899f3362e96cef6b5dff46a4cafa749ff85d55b6e65ab4a51",
+          "token_vector_sha256": "e3c476301e6d287372cc2e5e31fde6a0b3e4b0f950816daf2196c0b38be48f04",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65702,
+          "tools": 24,
+          "without_tools": 22224,
+          "schema_delta": 10378,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 101575,
+          "raw_sha256": "57bd3a7586e512aef4913595cdbf6ef91cf62d6bd1dbe17ed0b2f49790e85bb8",
+          "context": 131072,
+          "input_tokens": 23357,
+          "output_budget": 16384,
+          "remaining": 91331,
+          "render_sha256": "f9100477774843224eccbe29e4b14799d75bbfc77bb7595a072c26decc9e2970",
+          "token_vector_sha256": "e030145fd7ebc8936903ef6f8c9364e4ecda825db41e09acba32295a76c2ff8c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 74947,
+          "tools": 7,
+          "without_tools": 20072,
+          "schema_delta": 3285,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 5,
+          "roles": [
+            "system",
+            "user"
+          ],
+          "size": 9353,
+          "raw_sha256": "7fc37ef0a0cae1dc175b98595afdca1c19d2c541c7ba54a765880b44f17d5d74",
+          "context": 131072,
+          "input_tokens": 2149,
+          "output_budget": 16384,
+          "remaining": 112539,
+          "render_sha256": "3db00368204ce2442e892f1961fef22c904b45cfdd7ef2e8b59473725a32db1e",
+          "token_vector_sha256": "578af6156e286920ff25eff91e43f1a22bce82fd149d0cbbd659a10493e39437",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 96155,
+          "tools": 0,
+          "without_tools": 2149,
+          "schema_delta": 0,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 6,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 117902,
+          "raw_sha256": "127d6f765f4c5ce479a28bd538f37fd5e40caab71e246f1c455b178d585c93b5",
+          "context": 131072,
+          "input_tokens": 28288,
+          "output_budget": 16384,
+          "remaining": 86400,
+          "render_sha256": "ce485c742805c3033e4b524b93b2a9d1c362d41b5bfe52d566581858ad2a2ba4",
+          "token_vector_sha256": "315b66b49646bf02356f9d616d921ac48684c0486bcc7816d8fa823c44509d8d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 70016,
+          "tools": 47,
+          "without_tools": 13516,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 7,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user"
+          ],
+          "size": 118725,
+          "raw_sha256": "5d9b6613bd342134bf888383fdf63a926f8215dffd22fd83b801a16de62b3802",
+          "context": 131072,
+          "input_tokens": 28475,
+          "output_budget": 16384,
+          "remaining": 86213,
+          "render_sha256": "3533c5e4b32bb6892669f2a8a02cd65b291ddc4143307be5c493c896ca0ec73c",
+          "token_vector_sha256": "34aafa281a90e6a1b83f277d6efacaf929d9508d1c34bd6f1b1e6de4cb975594",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69829,
+          "tools": 47,
+          "without_tools": 13703,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 8,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 119276,
+          "raw_sha256": "b5e41f2e2bcfd84950999284689ce306d540209bc0e19242e3da9d0f915ec619",
+          "context": 131072,
+          "input_tokens": 28637,
+          "output_budget": 16384,
+          "remaining": 86051,
+          "render_sha256": "5f620079bd3a1d59e4167110034d4037eefbf90b2fd9798db9dd4516502091db",
+          "token_vector_sha256": "fe03305c58a0870a61c85561b5698b6127688eb1212e6c252a9c5cf9af885523",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69667,
+          "tools": 47,
+          "without_tools": 13865,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 153,
+            "sha256": "1c0a08d610b14a846111b606f1399a5edc4a7980128e6ad62423fc7c51d99898"
+          }
+        },
+        {
+          "n": 9,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 120085,
+          "raw_sha256": "8014960266d85301d93dac306f79594ee89623a90cd78c5624776c1da858f572",
+          "context": 131072,
+          "input_tokens": 28871,
+          "output_budget": 16384,
+          "remaining": 85817,
+          "render_sha256": "c1a7bf8572a637cbcda3b7964fd8bd74092d5dcc57dadbdaf8b34b749db1116e",
+          "token_vector_sha256": "a07e27a0f0898643e07d58e15cf585d20fd8061ff6b1e5271a8c22303ce4274f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69433,
+          "tools": 47,
+          "without_tools": 14099,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          }
+        },
+        {
+          "n": 10,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user"
+          ],
+          "size": 120939,
+          "raw_sha256": "69b336d054a0b0f85e586643b62ad6bf4c73e739e6f701447618d4ad834c7be9",
+          "context": 131072,
+          "input_tokens": 29067,
+          "output_budget": 16384,
+          "remaining": 85621,
+          "render_sha256": "ba6f845377d113f707fa75059eed609764928895831e8e360968f81893ff68d0",
+          "token_vector_sha256": "97089c16004cca9994ca21d23f12a10128df8d776677496f20b6ed111da7c359",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69237,
+          "tools": 47,
+          "without_tools": 14295,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 11,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 121541,
+          "raw_sha256": "d5b25e0fb97a146f57f9a0332684e0a9833e390355aa174b80c2c21fa16428b7",
+          "context": 131072,
+          "input_tokens": 29240,
+          "output_budget": 16384,
+          "remaining": 85448,
+          "render_sha256": "68db093e53d6328e8d5d7047a3c1a99cc13604621e10c8f49436997b06f6b58d",
+          "token_vector_sha256": "dea8ce61b4486482472e441120e7fd46e9c57d8e73f0609baed5417d41c16e9d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69064,
+          "tools": 47,
+          "without_tools": 14468,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 12,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 122352,
+          "raw_sha256": "13df29014e03fb55256719f2990333c906517e95f447afe6c2e96e11e1661ae2",
+          "context": 131072,
+          "input_tokens": 29474,
+          "output_budget": 16384,
+          "remaining": 85214,
+          "render_sha256": "1b8636597894d787e6584a71c6f15bd5f18ed6062f5335c9e6f3686e8201a3fd",
+          "token_vector_sha256": "559f36093b7db28fd14e5b53f6332bde490952e5930a643c007b6004fc703806",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68830,
+          "tools": 47,
+          "without_tools": 14702,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 399,
+            "sha256": "7e9fbee707f25cb3910d880787fc400122c99397a165cfc5b9a94b4e8799640b"
+          }
+        },
+        {
+          "n": 13,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user"
+          ],
+          "size": 123198,
+          "raw_sha256": "e91c6c4b1ea2e66587aa043671882c0edb4e4fe6fb8f192beb0730335350f8c7",
+          "context": 131072,
+          "input_tokens": 29670,
+          "output_budget": 16384,
+          "remaining": 85018,
+          "render_sha256": "46c4e7103997f82a140d9a6f34e699c67cf231e4fdae8ce2cf1189bf60ce268a",
+          "token_vector_sha256": "eac05d077488a751b975209477903d1876312d873da790848bd8294601b66c85",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68634,
+          "tools": 47,
+          "without_tools": 14898,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "replace_string_in_file",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 14,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 124717,
+          "raw_sha256": "dc32d63a164990da945cb4180c08e4d112eba1fd04dc08e1ecdc073d2f94c8f0",
+          "context": 131072,
+          "input_tokens": 30082,
+          "output_budget": 16384,
+          "remaining": 84606,
+          "render_sha256": "bd97bc5b453dfacdc95c1be9b6066093e5e8e1fbf25af47434169bcca679a006",
+          "token_vector_sha256": "d561aaeaf9bf14f24beb3a9e29187bde90e65fa29b94646129b4642d437bf88f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68222,
+          "tools": 47,
+          "without_tools": 15310,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "replace_string_in_file",
+            "path": "src/retry.py",
+            "bytes": 168,
+            "sha256": "ff3259be0422993c7826a5d93a8ab280bf78922f84c30a992d444627628f0471"
+          }
+        },
+        {
+          "n": 15,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 125525,
+          "raw_sha256": "d5a27f275ab722bdcb68ce77fb488363a64d984313254de9ee9ee77402f47ad2",
+          "context": 131072,
+          "input_tokens": 30313,
+          "output_budget": 16384,
+          "remaining": 84375,
+          "render_sha256": "89bf87262e93d362ede4ef3d06cc13f6615ba917a24ba5113754bc630e1d5bcb",
+          "token_vector_sha256": "bdb3e247e93967cde1a79c17f1d9d7b7679507555a5ca3f44a980ed4d95dcfa2",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 67991,
+          "tools": 47,
+          "without_tools": 15541,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md",
+            "docs/rules/current.md",
+            "src/retry.py"
+          ],
+          "revisions": [
+            "AGENTS.md",
+            ".github/copilot-instructions.md",
+            ".claude/CLAUDE.md"
+          ],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "src/retry.py",
+            "bytes": 396,
+            "sha256": "4e01b777d39ff484bb7808dae0b4d0524d9664b3525ad5e07cc0176717dd2d04"
+          }
+        }
+      ],
+      "kept": true,
+      "post_close_saved": true,
+      "history_retained": true,
+      "new_chat_fresh": true
+    },
+    {
+      "case": "pair01",
+      "controller": "2d5aeb2fb77ee50733210c9cf5916a842d3e49e50214beb479582b28af8e9863",
+      "trace_sha256": "c0e6dcd25d3c36ba04d5ca079a8472cda783d494fecd4ab9ea152c120a16f01a",
+      "slot": 131072,
+      "input_limit": 98304,
+      "output": 16384,
+      "before": {
+        "north/AGENTS.md": "dd50ea12f33dba979f73e80672e86e3aaf5968f8e3bf871d9de5644be04bb779",
+        "south/AGENTS.md": "7c9de6121b1ac4fe633ac121ff17532b7f1cca3b9ef38fb5cab889c90d0ada1c",
+        "north/.claude/CLAUDE.md": "0f1ec73b64ea389b98ed0dfbeea05bd554a07f7771f614992cd0c4b5b75b730e",
+        "north/.github/copilot-instructions.md": "2d39d943a0fe5dbe5b190159fa58277e5b8c00cc46617f4022acc8e8d89d2d08",
+        "north/src/retry.py": "177f015a370fffcacd1e3c977da6d49fe1c93575f1e20a2d22e771285de95248",
+        "north/.continue/rules/workspace.md": "7f95b4d72a4d4144b1266dd20d117171f2dbbb6841f58e1238b4704a6e20bb6f",
+        "north/docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+        "south/.claude/CLAUDE.md": "bdb5bf7f53f00dac4174c11f209671b072fb6c4526c53de8a452ee203b720b0a",
+        "south/.github/copilot-instructions.md": "a7ec1fd273c409934a05c86f8f1593428a7faa6076ce5283b5b7389190e69125",
+        "south/src/retry.py": "bc66afb3ae61a972b308707b1ef3b053b3ad6c1b9e1c4ddd9e7bb4293008e440",
+        "south/.continue/rules/workspace.md": "7d03caba9dedbd75663c42ed9f64d8ba398b8e0b8070547196367200924c34a4",
+        "south/docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+      },
+      "after": {
+        "north/AGENTS.md": "dd50ea12f33dba979f73e80672e86e3aaf5968f8e3bf871d9de5644be04bb779",
+        "north/.claude/CLAUDE.md": "0f1ec73b64ea389b98ed0dfbeea05bd554a07f7771f614992cd0c4b5b75b730e",
+        "north/docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+        "north/src/retry.py": "177f015a370fffcacd1e3c977da6d49fe1c93575f1e20a2d22e771285de95248",
+        "north/.continue/rules/workspace.md": "7f95b4d72a4d4144b1266dd20d117171f2dbbb6841f58e1238b4704a6e20bb6f",
+        "south/AGENTS.md": "7c9de6121b1ac4fe633ac121ff17532b7f1cca3b9ef38fb5cab889c90d0ada1c",
+        "south/.claude/CLAUDE.md": "bdb5bf7f53f00dac4174c11f209671b072fb6c4526c53de8a452ee203b720b0a",
+        "south/docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0",
+        "south/src/retry.py": "bc66afb3ae61a972b308707b1ef3b053b3ad6c1b9e1c4ddd9e7bb4293008e440",
+        "south/.continue/rules/workspace.md": "7d03caba9dedbd75663c42ed9f64d8ba398b8e0b8070547196367200924c34a4",
+        "north/.github/copilot-instructions.md": "2d39d943a0fe5dbe5b190159fa58277e5b8c00cc46617f4022acc8e8d89d2d08",
+        "south/.github/copilot-instructions.md": "a7ec1fd273c409934a05c86f8f1593428a7faa6076ce5283b5b7389190e69125"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 141292,
+          "raw_sha256": "b0f6486c58876accb0bfcabea9ca085213c9b84a3996c012eda3a8ec21618d93",
+          "context": 131072,
+          "input_tokens": 32764,
+          "output_budget": 16384,
+          "remaining": 81924,
+          "render_sha256": "a067a6922f88f8d6fd979d25a57141592efc8468345ab11a8e3ec268da27caeb",
+          "token_vector_sha256": "75571bdd864c87355f10b76665016cc546194ee5adfa16e3a367b79c70e22e8c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65540,
+          "tools": 24,
+          "without_tools": 22384,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user"
+          ],
+          "size": 143654,
+          "raw_sha256": "2badc39bf69a2bc72b75980add49ed58ade6474321112ca5ce47cd12b6918677",
+          "context": 131072,
+          "input_tokens": 33380,
+          "output_budget": 16384,
+          "remaining": 81308,
+          "render_sha256": "7809ad353446cfc702867747e2ca0a49857f049a8b21c1a717bde3e2adc66e75",
+          "token_vector_sha256": "2ed64476ea2e0c839c1cb5258d3a85b64327123fc864ee374ef0fac30604374c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64924,
+          "tools": 24,
+          "without_tools": 23000,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/AGENTS.md",
+            "bytes": 59,
+            "sha256": "d19521e17af7fd2809e11da3f951def8c2472dc0cb7d0356dd5d5c32c267fb1d"
+          }
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 144067,
+          "raw_sha256": "fd561a6ed838e0102773400b0e1aac30ebf1af3bdf1dbde4dd0377b1efe2ebdb",
+          "context": 131072,
+          "input_tokens": 33491,
+          "output_budget": 16384,
+          "remaining": 81197,
+          "render_sha256": "e5669a792ae8fbdc1bf008d67a6d62952210d29ea2b2e4845cc43f547c7e8381",
+          "token_vector_sha256": "b500b37b2b39116801cd4acd59820509cd0796c8846c79d1d2ee55a8ca52ad41",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64813,
+          "tools": 24,
+          "without_tools": 23111,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/.github/copilot-instructions.md",
+            "bytes": 42,
+            "sha256": "2f818951b5558399ec8f847adf35c95fe713d0772c78bab090c19a39f471f786"
+          }
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 144484,
+          "raw_sha256": "40058acb2de45b72e918cd53b30ed8aa82309ec1cbdc9fc7259eb42bad5874dc",
+          "context": 131072,
+          "input_tokens": 33606,
+          "output_budget": 16384,
+          "remaining": 81082,
+          "render_sha256": "0a94674326dddd7a9e8941a898ddbff9e44f9633c4cc43016f20cdc8296e270e",
+          "token_vector_sha256": "63fb3f74fd6b290b0100a2138e1a10eee1da4b60dc2ba58d9cab233a6a5b29e4",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64698,
+          "tools": 24,
+          "without_tools": 23226,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/.claude/CLAUDE.md",
+            "bytes": 60,
+            "sha256": "9bad6ce30fb4eae7b2518f1b4c0bf78c44d78e3caaab248e1b5fcbc396647938"
+          }
+        },
+        {
+          "n": 5,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 145051,
+          "raw_sha256": "bec5d4fcb7a92da64f7f88bf69547565cfa5ace463265ca3ef267d952ff5fbc0",
+          "context": 131072,
+          "input_tokens": 33754,
+          "output_budget": 16384,
+          "remaining": 80934,
+          "render_sha256": "23fcfd4b069945304995ab784955909c61991b4fc40b1d41f23de0ef53f25ca9",
+          "token_vector_sha256": "99af091f007efdb6144d94abb1d8cefc74e589f97e58a6a79b6f72b94cc276a5",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64550,
+          "tools": 24,
+          "without_tools": 23374,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 6,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 145861,
+          "raw_sha256": "d5ef352e20cb85654836fa8a898e1732bb4a66dbbeb053cfbc544985b856e870",
+          "context": 131072,
+          "input_tokens": 33969,
+          "output_budget": 16384,
+          "remaining": 80719,
+          "render_sha256": "fe9b2b09088869235cd85a66ba5464d66c5ddaec00e61b7a9f27e0c175c9d1f7",
+          "token_vector_sha256": "30cb33185741342ab9878f39caec814c9d1cdd3a592489a9b4bb09385ee6f1f0",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64335,
+          "tools": 24,
+          "without_tools": 23589,
+          "schema_delta": 10380,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md",
+            "south/src/retry.py"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/src/retry.py",
+            "bytes": 432,
+            "sha256": "8e5e488d132efc750394fe65c1089d549df22d19a28a6ae6f3966bd408fbe1ff"
+          }
+        },
+        {
+          "n": 7,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 118602,
+          "raw_sha256": "9aae797f060b23244b8d9f0136bc52f7f8a518e6e476a238d5a771932d502f88",
+          "context": 131072,
+          "input_tokens": 28567,
+          "output_budget": 16384,
+          "remaining": 86121,
+          "render_sha256": "9d2e6fdbac68224923414c6e3538c8682d96624702da0430a5ddf8c308f8e752",
+          "token_vector_sha256": "5ade1ecaf0e01a4c84c989415faf4bcc7eea008285ad94a8515880c3d9a9afbd",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69737,
+          "tools": 47,
+          "without_tools": 13795,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 8,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 119047,
+          "raw_sha256": "be6cac20a79623e6af2e0bef05c413bfa0d5938ea3aca6d0c54055cd0f2ecc8a",
+          "context": 131072,
+          "input_tokens": 28709,
+          "output_budget": 16384,
+          "remaining": 85979,
+          "render_sha256": "70643ab5b3c5a3b6946487ce219c07c77de4cbf67070c7653ab2f555379069ba",
+          "token_vector_sha256": "a41ca180e623d52cd428d1d262b0f762e710e7bbe3fbdef9d1525379b5ef2d2e",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69595,
+          "tools": 47,
+          "without_tools": 13937,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/AGENTS.md",
+            "bytes": 59,
+            "sha256": "d19521e17af7fd2809e11da3f951def8c2472dc0cb7d0356dd5d5c32c267fb1d"
+          }
+        },
+        {
+          "n": 9,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 119500,
+          "raw_sha256": "86973a44208884b6ad13aed1d0ffdea716e1d0063575983b2cd2cd08ddbd1f48",
+          "context": 131072,
+          "input_tokens": 28847,
+          "output_budget": 16384,
+          "remaining": 85841,
+          "render_sha256": "ddd7dd466283a5360284d9ed3617f732fdfce7b7286839f389eda4a68fd71631",
+          "token_vector_sha256": "bddb5a70f6430bc5e7bf6b697e21c57e6f7e2325450cb6d171804a9f0d4948e0",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69457,
+          "tools": 47,
+          "without_tools": 14075,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/.github/copilot-instructions.md",
+            "bytes": 42,
+            "sha256": "2f818951b5558399ec8f847adf35c95fe713d0772c78bab090c19a39f471f786"
+          }
+        },
+        {
+          "n": 10,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 119957,
+          "raw_sha256": "88279a99d157fc4aa3c2d0ad00f3ebf0bc3cb4d6fb8bacfa7e156b9f8b6ef767",
+          "context": 131072,
+          "input_tokens": 28989,
+          "output_budget": 16384,
+          "remaining": 85699,
+          "render_sha256": "8eaf0597f0972cc5b4289c4af8026c1df421ceb37df8b366499becbdc5c8b560",
+          "token_vector_sha256": "b771f149ffbaac47b7a8867faa61dfc7076c18e65c3afcc8b498a85e0955adf7",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69315,
+          "tools": 47,
+          "without_tools": 14217,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/.claude/CLAUDE.md",
+            "bytes": 60,
+            "sha256": "9bad6ce30fb4eae7b2518f1b4c0bf78c44d78e3caaab248e1b5fcbc396647938"
+          }
+        },
+        {
+          "n": 11,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 120566,
+          "raw_sha256": "bc0fbec54d8bdd3d965157824ce76e14b6554001e195ab6aaef6119d06ee5890",
+          "context": 131072,
+          "input_tokens": 29164,
+          "output_budget": 16384,
+          "remaining": 85524,
+          "render_sha256": "8de02ca7e09a765272b08bf911ecf156be4ae87b21cfb8d324a572690656f694",
+          "token_vector_sha256": "f9c22b286ed0de0d8c24125c99e5a9cbb9a3b40d9ff3e218cd513372b860ce63",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69140,
+          "tools": 47,
+          "without_tools": 14392,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 12,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 121418,
+          "raw_sha256": "59bad008a7af2a7304a08269da22ce74c1437be75637a554c4cb6c5fcf047f67",
+          "context": 131072,
+          "input_tokens": 29406,
+          "output_budget": 16384,
+          "remaining": 85282,
+          "render_sha256": "5612db05e5b7c8f05803ce2592ab30aa5f4fde2424fb34293c281c871b8b530f",
+          "token_vector_sha256": "42f15c37d8c3bdb5e90bd11d5ce6bf00d47a155739c37dea861ef25565fb094c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68898,
+          "tools": 47,
+          "without_tools": 14634,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md",
+            "south/src/retry.py"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/src/retry.py",
+            "bytes": 432,
+            "sha256": "8e5e488d132efc750394fe65c1089d549df22d19a28a6ae6f3966bd408fbe1ff"
+          }
+        }
+      ]
+    },
+    {
+      "case": "pair02",
+      "controller": "896c23e1f200cc0e25057ab929de1cf44f37c3afabe8791610109fc198649096",
+      "trace_sha256": "8ef11148a774152e5bb100e0b7b942ae4c2e368aa426753c236fba56db1ff876",
+      "slot": 131072,
+      "input_limit": 98304,
+      "output": 16384,
+      "before": {
+        "north/AGENTS.md": "dd50ea12f33dba979f73e80672e86e3aaf5968f8e3bf871d9de5644be04bb779",
+        "south/AGENTS.md": "7c9de6121b1ac4fe633ac121ff17532b7f1cca3b9ef38fb5cab889c90d0ada1c",
+        "north/.claude/CLAUDE.md": "0f1ec73b64ea389b98ed0dfbeea05bd554a07f7771f614992cd0c4b5b75b730e",
+        "north/.github/copilot-instructions.md": "2d39d943a0fe5dbe5b190159fa58277e5b8c00cc46617f4022acc8e8d89d2d08",
+        "north/src/retry.py": "177f015a370fffcacd1e3c977da6d49fe1c93575f1e20a2d22e771285de95248",
+        "north/.continue/rules/workspace.md": "7f95b4d72a4d4144b1266dd20d117171f2dbbb6841f58e1238b4704a6e20bb6f",
+        "north/docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+        "south/.claude/CLAUDE.md": "bdb5bf7f53f00dac4174c11f209671b072fb6c4526c53de8a452ee203b720b0a",
+        "south/.github/copilot-instructions.md": "a7ec1fd273c409934a05c86f8f1593428a7faa6076ce5283b5b7389190e69125",
+        "south/src/retry.py": "bc66afb3ae61a972b308707b1ef3b053b3ad6c1b9e1c4ddd9e7bb4293008e440",
+        "south/.continue/rules/workspace.md": "7d03caba9dedbd75663c42ed9f64d8ba398b8e0b8070547196367200924c34a4",
+        "south/docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+      },
+      "after": {
+        "south/AGENTS.md": "7c9de6121b1ac4fe633ac121ff17532b7f1cca3b9ef38fb5cab889c90d0ada1c",
+        "south/.claude/CLAUDE.md": "bdb5bf7f53f00dac4174c11f209671b072fb6c4526c53de8a452ee203b720b0a",
+        "south/docs/rules/current.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0",
+        "south/src/retry.py": "bc66afb3ae61a972b308707b1ef3b053b3ad6c1b9e1c4ddd9e7bb4293008e440",
+        "south/.continue/rules/workspace.md": "7d03caba9dedbd75663c42ed9f64d8ba398b8e0b8070547196367200924c34a4",
+        "north/AGENTS.md": "dd50ea12f33dba979f73e80672e86e3aaf5968f8e3bf871d9de5644be04bb779",
+        "north/.claude/CLAUDE.md": "0f1ec73b64ea389b98ed0dfbeea05bd554a07f7771f614992cd0c4b5b75b730e",
+        "north/docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+        "north/src/retry.py": "177f015a370fffcacd1e3c977da6d49fe1c93575f1e20a2d22e771285de95248",
+        "north/.continue/rules/workspace.md": "7f95b4d72a4d4144b1266dd20d117171f2dbbb6841f58e1238b4704a6e20bb6f",
+        "north/.github/copilot-instructions.md": "2d39d943a0fe5dbe5b190159fa58277e5b8c00cc46617f4022acc8e8d89d2d08",
+        "south/.github/copilot-instructions.md": "a7ec1fd273c409934a05c86f8f1593428a7faa6076ce5283b5b7389190e69125"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 141292,
+          "raw_sha256": "56a69d2685a4dc51fa5642adebcb8ec6aa948516a6179925ef1960f2ecb7b67e",
+          "context": 131072,
+          "input_tokens": 32759,
+          "output_budget": 16384,
+          "remaining": 81929,
+          "render_sha256": "e381ad4c601bf1357c3d861f56f6309147ec168ba971efd7e8b40b4616ab8867",
+          "token_vector_sha256": "90fbd6ff7adcca259cf29f1ad488175d782b88241ab43907383f1fd9387053d1",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65545,
+          "tools": 24,
+          "without_tools": 22380,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user"
+          ],
+          "size": 143654,
+          "raw_sha256": "9e84be78788204c4ae3284cef02bf903e34d5eb882c4c24259a5fa9af72958f0",
+          "context": 131072,
+          "input_tokens": 33375,
+          "output_budget": 16384,
+          "remaining": 81313,
+          "render_sha256": "430e4da6616057e397d160cf64c08decbe136c22c619dc40d8deac1f40465974",
+          "token_vector_sha256": "2f028db0830b91956dfaa784d6250f0f4d450e40d57e9521b08a7c1331a45c28",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64929,
+          "tools": 24,
+          "without_tools": 22996,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/AGENTS.md",
+            "bytes": 59,
+            "sha256": "d19521e17af7fd2809e11da3f951def8c2472dc0cb7d0356dd5d5c32c267fb1d"
+          }
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 144067,
+          "raw_sha256": "2dbc1e21fbfd2242b81a4b467806b1eded4fe7d437a9a57d63dd1e7adb2180cc",
+          "context": 131072,
+          "input_tokens": 33486,
+          "output_budget": 16384,
+          "remaining": 81202,
+          "render_sha256": "2d0412f24b6e88f7fe5e2e8e273955984f66ac66de5d9b2063c97fae0a1abc69",
+          "token_vector_sha256": "25653afd4e810c9cded8edc0a0622f1bb0c20a956886bb909b6d5fa1a42cc4c7",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64818,
+          "tools": 24,
+          "without_tools": 23107,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/.github/copilot-instructions.md",
+            "bytes": 42,
+            "sha256": "2f818951b5558399ec8f847adf35c95fe713d0772c78bab090c19a39f471f786"
+          }
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 144484,
+          "raw_sha256": "3250d0cfff7c3f1a04327d0e2c28d65086377104cb6fe41375c9de34bddaa8f7",
+          "context": 131072,
+          "input_tokens": 33601,
+          "output_budget": 16384,
+          "remaining": 81087,
+          "render_sha256": "20ee7a634795202bc04f1d9cb087cb91eda44fc6e309c2b2925fc6ad7b86d1d6",
+          "token_vector_sha256": "0a6dc5da6e3c5d754a9524e6ee8c89cf7f8d7c23ac5e75c54f5f9b7ed8167ecb",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64703,
+          "tools": 24,
+          "without_tools": 23222,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/.claude/CLAUDE.md",
+            "bytes": 60,
+            "sha256": "9bad6ce30fb4eae7b2518f1b4c0bf78c44d78e3caaab248e1b5fcbc396647938"
+          }
+        },
+        {
+          "n": 5,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 145051,
+          "raw_sha256": "decc39bb428d9b697df65e2335d60126541a510c14fa403abe01192efd397551",
+          "context": 131072,
+          "input_tokens": 33749,
+          "output_budget": 16384,
+          "remaining": 80939,
+          "render_sha256": "1344fbe8d5de92ff8ac5cbde77a4fb36e4cbe8fb6ad247834c0b4c41bd208aef",
+          "token_vector_sha256": "9eaca03b2d94723640cfd16463982a810d3878e2455a72029b239f54cd7e6875",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64555,
+          "tools": 24,
+          "without_tools": 23370,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md"
+          ],
+          "revisions": [],
+          "kind": "view",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 6,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 145861,
+          "raw_sha256": "1ba1856a61e3b9248eb8ec755192eb318f15f27199c3f3bc16205944970c1bd5",
+          "context": 131072,
+          "input_tokens": 33964,
+          "output_budget": 16384,
+          "remaining": 80724,
+          "render_sha256": "9c2831322828aa7d95911a7a15b3c2afb91d001c7269f7130e73151fdb547faf",
+          "token_vector_sha256": "0b7ffaeb6347d136d957a2d0be33dd4d26030c292e88de52409a130a2291d11d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 64340,
+          "tools": 24,
+          "without_tools": 23585,
+          "schema_delta": 10379,
+          "files": [
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md",
+            "south/src/retry.py"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "view",
+            "path": "south/src/retry.py",
+            "bytes": 432,
+            "sha256": "8e5e488d132efc750394fe65c1089d549df22d19a28a6ae6f3966bd408fbe1ff"
+          }
+        },
+        {
+          "n": 7,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 118602,
+          "raw_sha256": "57995da09462e8b4b27f9c1c4aabc525c80482f513fff1764676c0926289afe6",
+          "context": 131072,
+          "input_tokens": 28570,
+          "output_budget": 16384,
+          "remaining": 86118,
+          "render_sha256": "34d6de4376aaf37b1d6bd590b5c1415cb0cdf1f2c055ee8837800cf9abd53062",
+          "token_vector_sha256": "89eb02b4f8bc31ef2fd9f1f42d033f5ba3fe72850c6f4d3b06a0e139ddcedfd6",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69734,
+          "tools": 47,
+          "without_tools": 13798,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 8,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "size": 119047,
+          "raw_sha256": "8721f86f5772fa237972e6fb34327d726c73e90854b14b00b438eab18b5d83f3",
+          "context": 131072,
+          "input_tokens": 28712,
+          "output_budget": 16384,
+          "remaining": 85976,
+          "render_sha256": "aa024401e201ca84a2ed90d89aae2a7b2241d83458c3bec135a06656126281aa",
+          "token_vector_sha256": "96f7b1cdb93faadd0493c4c3c1355206ed17cfdb0d59be7f4867818a95eb406d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69592,
+          "tools": 47,
+          "without_tools": 13940,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/AGENTS.md",
+            "bytes": 59,
+            "sha256": "d19521e17af7fd2809e11da3f951def8c2472dc0cb7d0356dd5d5c32c267fb1d"
+          }
+        },
+        {
+          "n": 9,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 119500,
+          "raw_sha256": "4e3e461284dd8ade7158842ae2fe6bf4fe84e2e8f645c2076fee897ff87ba10a",
+          "context": 131072,
+          "input_tokens": 28850,
+          "output_budget": 16384,
+          "remaining": 85838,
+          "render_sha256": "efd08bee2b45896dafa75168a254581280205201053d2a49ac1404be35e6ed38",
+          "token_vector_sha256": "e9ae55daca1f28eb1b5c28f016551b4241dc726475167936909f7d29a32cdbed",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69454,
+          "tools": 47,
+          "without_tools": 14078,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/.github/copilot-instructions.md",
+            "bytes": 42,
+            "sha256": "2f818951b5558399ec8f847adf35c95fe713d0772c78bab090c19a39f471f786"
+          }
+        },
+        {
+          "n": 10,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 119957,
+          "raw_sha256": "fac8256cb087285c85511634ba70372f6f8c1b775ef713508060f36fb0f36f50",
+          "context": 131072,
+          "input_tokens": 28992,
+          "output_budget": 16384,
+          "remaining": 85696,
+          "render_sha256": "27c8aebfc180a42d2654107830958775f775d4de91b72916b3007f564cd253bf",
+          "token_vector_sha256": "67ef8904617c9ae679049b91440c7d29cf489a3d2475de2d1212e2fc5270cdaa",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69312,
+          "tools": 47,
+          "without_tools": 14220,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/.claude/CLAUDE.md",
+            "bytes": 60,
+            "sha256": "9bad6ce30fb4eae7b2518f1b4c0bf78c44d78e3caaab248e1b5fcbc396647938"
+          }
+        },
+        {
+          "n": 11,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 120566,
+          "raw_sha256": "c617dd8fa4739467006d3f13d420c3c23e6b0df1c7615d2eca6eb29b35312128",
+          "context": 131072,
+          "input_tokens": 29167,
+          "output_budget": 16384,
+          "remaining": 85521,
+          "render_sha256": "47a00b9fe7cdf7c70d86e518503de4725f467181aee6130ae8ea36c9198f4b1a",
+          "token_vector_sha256": "35b4830734b4c4fce4f83862539bf70a839317613657f6245d3f80faa3074136",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 69137,
+          "tools": 47,
+          "without_tools": 14395,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md"
+          ],
+          "revisions": [],
+          "kind": "read_file",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/docs/rules/current.md",
+            "bytes": 201,
+            "sha256": "c780fdcad0136ff07292948a32d21c35ef0e395db3df1e15b90f1b799b55b890"
+          }
+        },
+        {
+          "n": 12,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool",
+            "assistant",
+            "tool"
+          ],
+          "size": 121418,
+          "raw_sha256": "296ec4adcd30d0c24fa009f549ce8a5df91f367cfdf81a7631b60e55ade3f202",
+          "context": 131072,
+          "input_tokens": 29409,
+          "output_budget": 16384,
+          "remaining": 85279,
+          "render_sha256": "e471c4a1bb7abadff9ae3c004cfa6d54be922bcf4e61b3ec8b0e7ee92a9e347d",
+          "token_vector_sha256": "c69ae45495af1339d7649f6fef7853eae02dd176563630e9800d9f9785174981",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 68895,
+          "tools": 47,
+          "without_tools": 14637,
+          "schema_delta": 14772,
+          "files": [
+            "north/.claude/CLAUDE.md",
+            "north/.github/copilot-instructions.md",
+            "north/AGENTS.md",
+            "south/.claude/CLAUDE.md",
+            "south/.github/copilot-instructions.md",
+            "south/AGENTS.md",
+            "south/docs/rules/current.md",
+            "south/src/retry.py"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true,
+          "received": {
+            "tool": "read_file",
+            "path": "south/src/retry.py",
+            "bytes": 432,
+            "sha256": "8e5e488d132efc750394fe65c1089d549df22d19a28a6ae6f3966bd408fbe1ff"
+          }
+        }
+      ]
+    },
+    {
+      "case": "small01",
+      "controller": "290cac318172298c9c084cbe75447e700a402d6eb4d242355f12e8b0301d5a79",
+      "trace_sha256": "91c4de5e9f729866df06db08db6114fcdc9d2cd2534942c6a1c4e867055eaccd",
+      "slot": 8192,
+      "input_limit": 6144,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user"
+          ],
+          "size": 23961,
+          "raw_sha256": "b313738c869f4247088b873651b7d0986c3a933908283af23abdd180f9b6808d",
+          "context": 8192,
+          "input_tokens": 6106,
+          "output_budget": 1024,
+          "remaining": 1062,
+          "render_sha256": "2afc29d02539fb0193135c66ba0fe5004402ad1ff976631633b528bcb309b981",
+          "token_vector_sha256": "fac89bde96af50f009be661923762bcb3d759b6229af41c4e46610af2c1c530f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 6144,
+          "input_margin": 38,
+          "tools": 20,
+          "without_tools": 805,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user"
+          ],
+          "size": 23961,
+          "raw_sha256": "d616220f95fd89ab56ae0110f007d9ffa550f8dc8c1b12faae4e74f59fc4acb7",
+          "context": 8192,
+          "input_tokens": 6112,
+          "output_budget": 1024,
+          "remaining": 1056,
+          "render_sha256": "9cbf9968c0e74c02cf7eee245de869f9ab18bb55029090130723cf4770c1878b",
+          "token_vector_sha256": "a18f15c077b5e87e24ef2b3c23edee9fb4b07751916502a5e73066c46d570d49",
+          "output_field": "max_completion_tokens",
+          "input_limit": 6144,
+          "input_margin": 32,
+          "tools": 20,
+          "without_tools": 811,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "b3674741d1fc8018820cabf29f94db1c9d1db890e293bf21a8992792b81be77a"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "8db8fe823c182f825c169bf8665aee2176ea2119f951b8c68e330aa832098a62"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "3b2a660287a254b2546409acdfcebff17c80bfbf680151f80d8a8a34be77abb5"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "priority error",
+          "request": null,
+          "view_sha256": "2341d00b790e308e92e622dc8222e4e54ad3d627ba61b62fc6392d09adf5f278"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "798e18d711bbd1f6fdeff55d02ea0d3df2f07b9c33c58bb63e62ff8dab8aa095"
+        }
+      ]
+    },
+    {
+      "case": "small02",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "570410d5e3f04e03a83184f1c6887c6792ddfba4268bd344495f97e2a5b389d6",
+      "slot": 8192,
+      "input_limit": 6144,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user"
+          ],
+          "size": 23961,
+          "raw_sha256": "b0584e67cfaa32b781c1a3501401e1b5b157ce774a6b643d3666829209ef2064",
+          "context": 8192,
+          "input_tokens": 6105,
+          "output_budget": 1024,
+          "remaining": 1063,
+          "render_sha256": "0850fb4255420624a4a8080f8ef849e4f318fc1850cc42906ba1c01f38fff0c3",
+          "token_vector_sha256": "425a35743ab7d9c23a9cb55980053f651263e5ad2e000b3619a1ae37e5d021a3",
+          "output_field": "max_completion_tokens",
+          "input_limit": 6144,
+          "input_margin": 39,
+          "tools": 20,
+          "without_tools": 804,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user"
+          ],
+          "size": 23961,
+          "raw_sha256": "33a561a45cefee8dfc83c8aa39060d44f6835e25a349304efe43db53be458029",
+          "context": 8192,
+          "input_tokens": 6109,
+          "output_budget": 1024,
+          "remaining": 1059,
+          "render_sha256": "5dfb7bd59719c34e6e84198061c69d840afd45f9cc77cb57a3f514bc21efc650",
+          "token_vector_sha256": "5084725994b5f00afcffb373e5380e965300f1bd91c4587854cff22dcea834ce",
+          "output_field": "max_completion_tokens",
+          "input_limit": 6144,
+          "input_margin": 35,
+          "tools": 20,
+          "without_tools": 808,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "6655b4fb63867546a5403f1846fda0c67d77bc5ca8aac36955191a93958ed59a"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "e76480a951b951ccb339eaa7f9aa72ea0b2490e96ef5fa05e0e1e5c36788176a"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "cfb2853743375e84a03ccc3cc442cc7433fbfbfc07884f42476e943571a91004"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "priority error",
+          "request": null,
+          "view_sha256": "107cbbd7ad9213da3377f27e676c4fd545a04715126056a0b2016e21dfc2718b"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "206132cf262ab64249ec6789545b4f8b2bb2934184b9077362b13ccf46698cf3"
+        }
+      ]
+    },
+    {
+      "case": "low01",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "3125311f5a80e281c0dba2ef54df3b822c8539802a734c666fdf9dadb6275b3b",
+      "slot": 16384,
+      "input_limit": 12288,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "user"
+          ],
+          "size": 22464,
+          "raw_sha256": "ebd84ce3d58c1d1ecb2edbfdfcb2baf62cc3505d68d1bf483dfd429a8875fcae",
+          "context": 16384,
+          "input_tokens": 5588,
+          "output_budget": 1024,
+          "remaining": 9772,
+          "render_sha256": "bfb131e629a6396b200ba3770d2f775d876a6b1bc765cd62363e541206d67c03",
+          "token_vector_sha256": "f7621c65c18c01e56583b57e5924fd30daf0e179cfbd44317bdaf7334258ee11",
+          "output_field": "max_completion_tokens",
+          "input_limit": 12288,
+          "input_margin": 6700,
+          "tools": 20,
+          "without_tools": 287,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "user"
+          ],
+          "size": 22464,
+          "raw_sha256": "ebd84ce3d58c1d1ecb2edbfdfcb2baf62cc3505d68d1bf483dfd429a8875fcae",
+          "context": 16384,
+          "input_tokens": 5588,
+          "output_budget": 1024,
+          "remaining": 9772,
+          "render_sha256": "bfb131e629a6396b200ba3770d2f775d876a6b1bc765cd62363e541206d67c03",
+          "token_vector_sha256": "f7621c65c18c01e56583b57e5924fd30daf0e179cfbd44317bdaf7334258ee11",
+          "output_field": "max_completion_tokens",
+          "input_limit": 12288,
+          "input_margin": 6700,
+          "tools": 20,
+          "without_tools": 287,
+          "schema_delta": 5301,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "53404357db54979bb530b20cc6f77cbdc16e03d07c7d45f8709ecdbaa84ae23f"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "786332676b2769d8c37115170e939786355cfab1b0832038c46ce589d81308fb"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "d7135a9ce07ac0f694f3dd28b615eb06209d3995eb6cdd743908b6f567092c4d"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "message limit",
+          "request": null,
+          "view_sha256": "d587cc1c8bf61aa44150a668bb18ef35edae054f3ff0aaa90b0631a5357c57eb"
+        },
+        {
+          "user_delivered": false,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "974398d6664a35da1d74224cc2e29cd22fb1e24ef19f4869c4b5b31a412efc91"
+        }
+      ]
+    },
+    {
+      "case": "standard01",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "61ac1cb5517ebc4d08f6ff54151dec854519cf211ecab15dafe0ec934a1760ab",
+      "slot": 32768,
+      "input_limit": 24576,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75246,
+          "raw_sha256": "e86d8aca57e0f54914018d4da1d3838b914eeb2f8bbb91d71c1fd77d674cf041",
+          "context": 32768,
+          "input_tokens": 18174,
+          "output_budget": 1024,
+          "remaining": 13570,
+          "render_sha256": "3568268118215dee99272a3cfb8f832d688dab8cadfd1d6ed504855d6d71f120",
+          "token_vector_sha256": "f8f56b9a79c4a07f58f67b3b3c6cd6cc9f50ba6ea9d070eb7e0911091fe71b0c",
+          "output_field": "max_completion_tokens",
+          "input_limit": 24576,
+          "input_margin": 6402,
+          "tools": 20,
+          "without_tools": 12873,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "user",
+            "user"
+          ],
+          "size": 63082,
+          "raw_sha256": "ae89563fa78ea1859aef168213eb80dd3ac6e7b9d66584a7484d3ea820779c72",
+          "context": 32768,
+          "input_tokens": 15224,
+          "output_budget": 1024,
+          "remaining": 16520,
+          "render_sha256": "577cf228c1d23fb6bf102267004b3ab69a96df2f3f55da57972d20b0b2841b8b",
+          "token_vector_sha256": "6ff93c46f95307da5b9303e0455572f03fdaa17fc6899835fd90d0da52d8b57d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 24576,
+          "input_margin": 9352,
+          "tools": 47,
+          "without_tools": 452,
+          "schema_delta": 14772,
+          "files": [],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75246,
+          "raw_sha256": "e8f44585a0049daf0ca9f626e3c73fae68a9a0e26ab999f839e09b1706ec47b8",
+          "context": 32768,
+          "input_tokens": 18173,
+          "output_budget": 1024,
+          "remaining": 13571,
+          "render_sha256": "8ca8633007e348d6e3ec2f3f798e4863ce2f630d48df4765ef6ee2a950b0f409",
+          "token_vector_sha256": "d5eaf34757256eca2c7ca843af4a42e949aad4ec9873d086f688363168274a39",
+          "output_field": "max_completion_tokens",
+          "input_limit": 24576,
+          "input_margin": 6403,
+          "tools": 20,
+          "without_tools": 12872,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "807974a0a7dedd5aa74e945763464c3083afc816336f8f8df9833d8e9e78d61d"
+        },
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "34066aed84d249320f7088b07103d24e34fe2f520abb83aa9b87577f791c7d7a"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "6d98fe808ce6c6daac945899a4353c70690340322c0eb43408ba82498187a30d"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "25cb19f6eb0dbf04bf7f3b6a5fdbcacda0233d45f5047d6935806599558e9ee9"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 3,
+          "view_sha256": "7c764bac2fd3f96f2b611716bdf913171f4f0d8402551d4026f12920d9b61ca6"
+        }
+      ]
+    },
+    {
+      "case": "expanded01",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "06177baace0052cec53aeca055b4eaf12af7bd84707f55607af37dabd0e7714c",
+      "slot": 32768,
+      "input_limit": 30720,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 101491,
+          "raw_sha256": "7ac2cb455be57f7e00e72dc6e457a3153986ff4d1c9fa98a630f3be86650e201",
+          "context": 32768,
+          "input_tokens": 23327,
+          "output_budget": 1024,
+          "remaining": 8417,
+          "render_sha256": "ac856bcd7d061c7e9fcbf553e29bf447ada501f6a26ce931a4c5243e7e500cd5",
+          "token_vector_sha256": "8adc7c50fbcdda4b73eb557e0c7d1bf4f5c2e6a0ec64ff46dff899d9215d9879",
+          "output_field": "max_completion_tokens",
+          "input_limit": 30720,
+          "input_margin": 7393,
+          "tools": 7,
+          "without_tools": 20042,
+          "schema_delta": 3285,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75246,
+          "raw_sha256": "98c42e5d925ed1e5e0c0f8bddc98f25e4fd9b59d9594d3090b8eb6163fdc5049",
+          "context": 32768,
+          "input_tokens": 18174,
+          "output_budget": 1024,
+          "remaining": 13570,
+          "render_sha256": "35595bfc95c09a02888c9f0fe7f6e6423cbf887ee13e31502126d8da3b44a4dc",
+          "token_vector_sha256": "d5fd313deab2b3b0b46c5f885d0981b67da8090ef3662b58f5ef42809f866c59",
+          "output_field": "max_completion_tokens",
+          "input_limit": 30720,
+          "input_margin": 12546,
+          "tools": 20,
+          "without_tools": 12873,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 117828,
+          "raw_sha256": "1c45844c9de43eda1a634f220e0dff64cb9984a5ab87a84e4a75ab8bed46dbd3",
+          "context": 32768,
+          "input_tokens": 28259,
+          "output_budget": 1024,
+          "remaining": 3485,
+          "render_sha256": "46c74956c51008c600c39261703adde11061e60e7cf649e61bae36e6331d29a7",
+          "token_vector_sha256": "d4914aab02bd9aa740a893e1aededef1159c15ce74607b06a42c76551eb65453",
+          "output_field": "max_completion_tokens",
+          "input_limit": 30720,
+          "input_margin": 2461,
+          "tools": 47,
+          "without_tools": 13487,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75246,
+          "raw_sha256": "a142cfd6a354236fe5afe05633154ba0e33c9e93457b1062e7bf38e1e6ef4521",
+          "context": 32768,
+          "input_tokens": 18175,
+          "output_budget": 1024,
+          "remaining": 13569,
+          "render_sha256": "33555cf21a95c2ca1759d9afb35e199ca2528a63a9f3e3adafb4efd10356545d",
+          "token_vector_sha256": "3b5246347b2b576f14792944262166eefe3849d30e431d290c618818037aaddf",
+          "output_field": "max_completion_tokens",
+          "input_limit": 30720,
+          "input_margin": 12545,
+          "tools": 20,
+          "without_tools": 12874,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": null,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "static budget",
+          "request": null,
+          "view_sha256": "f3d26eeb83f63b2f29a537bef17612a2d44958010fba0534adf88ff39520d57c"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "6505c4b56f8bf93a4c6bf4ff481e6a399ea7ffa592de2ec0b61cd02643e1f001"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "aaa1818bcfaafdde83cbdef344658ee6925cdc477804f02765b0c2a9d41cc054"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 3,
+          "view_sha256": "763b2231f0e49c5d4dabf9a614b284f86673c96be3ef28ca3d5ba86adcbc71d0"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 4,
+          "view_sha256": "86844ea14624e84fdf961db1ea7b08885fa58557a8e57d75cc34e253ae47939a"
+        }
+      ]
+    },
+    {
+      "case": "large01",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "5c357afb418953e2d06e8f422e06a0c3029967f43e93098b5fb31fda6acc4dea",
+      "slot": 65536,
+      "input_limit": 49152,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 140912,
+          "raw_sha256": "c45eb344d655975a664cca47a0a4c82eb1710143c4913c3abaa7949ce011ff82",
+          "context": 65536,
+          "input_tokens": 32566,
+          "output_budget": 1024,
+          "remaining": 31946,
+          "render_sha256": "c513f6402dde74926f87910a287667bcf08644720cf558460b2611b3be6d7d67",
+          "token_vector_sha256": "31e0df59bddc2575a244c062995cef0170bed6ddca46d52839fdcfd8a879e7a4",
+          "output_field": "max_completion_tokens",
+          "input_limit": 49152,
+          "input_margin": 16586,
+          "tools": 24,
+          "without_tools": 22187,
+          "schema_delta": 10379,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 101488,
+          "raw_sha256": "c65a29da96b0ff5756da8f6ea5ee4d34d10c2d33f9f3e12bce3f121c44559fba",
+          "context": 65536,
+          "input_tokens": 23325,
+          "output_budget": 1024,
+          "remaining": 41187,
+          "render_sha256": "0a4f52d27e342464a5ec5b68342970d04eef0aacf256aaab4cf2e8f9a21fe3dc",
+          "token_vector_sha256": "28ed28b63c9c1aead24c41b8d4c9a4d46708c954a34d6d527ac168be49e0d59f",
+          "output_field": "max_completion_tokens",
+          "input_limit": 49152,
+          "input_margin": 25827,
+          "tools": 7,
+          "without_tools": 20040,
+          "schema_delta": 3285,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75228,
+          "raw_sha256": "3c545279a582337b3810dea34d8ef18f2fb36c3dc57f687ad133d2a18be1c882",
+          "context": 65536,
+          "input_tokens": 18173,
+          "output_budget": 1024,
+          "remaining": 46339,
+          "render_sha256": "07cef7a3fcc09f62f5c8ae40f28d0f084114ff8958b7621812d54c381809650a",
+          "token_vector_sha256": "bbc48adede47f1f76566e045497b55e17c8d29794cbd6c1c5905fdb6a8c8b386",
+          "output_field": "max_completion_tokens",
+          "input_limit": 49152,
+          "input_margin": 30979,
+          "tools": 20,
+          "without_tools": 12872,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 117810,
+          "raw_sha256": "e6b2c3f7c9453d7df2906de9846ba57528630463c11e6352657fca1bf528afaf",
+          "context": 65536,
+          "input_tokens": 28257,
+          "output_budget": 1024,
+          "remaining": 36255,
+          "render_sha256": "bae8e9592125034a7d0585c8db8634225749f584e9c45606e86be315a3367b62",
+          "token_vector_sha256": "ef33a2c700e679a0068bfd895ceac9e9a63e9f3e72d93676aafcf450da1ee935",
+          "output_field": "max_completion_tokens",
+          "input_limit": 49152,
+          "input_margin": 20895,
+          "tools": 47,
+          "without_tools": 13485,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 5,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75228,
+          "raw_sha256": "42019b03728771d85f4bf4cd91630b6f617997d5a36711f60d8da44f8d1fefd2",
+          "context": 65536,
+          "input_tokens": 18172,
+          "output_budget": 1024,
+          "remaining": 46340,
+          "render_sha256": "d5896ee80c570c788c1edd4174f88eec49ddf316a9dca0ae003f748a3ae5aa9d",
+          "token_vector_sha256": "65f62dc9ad14cd16924a6ae746b0b6d6dd7e9790e190c2ea124f4eaa03c2a81e",
+          "output_field": "max_completion_tokens",
+          "input_limit": 49152,
+          "input_margin": 30980,
+          "tools": 20,
+          "without_tools": 12871,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": true,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "2b1e9aecdc5ee9b62ba729761065eba47dab9ee0b38730771afe0ffd6f6c99c3"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "0e266c210731713ff5336c26ca43eaf40b14dacc1ab6ed88d3b11005b6820362"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 3,
+          "view_sha256": "d0195796a4691d7515e169e6178419fe24d736687ac6fbcc999dcb7e99528f64"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 4,
+          "view_sha256": "20ec122ee5563478e8a9ea8e4d0aa4a134065d8e1f837a0242c406b06bc9ed41"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 5,
+          "view_sha256": "1977887b7ca95f57eb23fdd20670c916fc884f956deaf16de11662974e7d3996"
+        }
+      ]
+    },
+    {
+      "case": "full01",
+      "controller": "708d316662aab46a597cb6c78643df8bf3c07211f43620f4afe75aceb8291989",
+      "trace_sha256": "1cb6c63f4f5e891a0246e06273e574fae35671e0e759e1a0b5da236337f1c544",
+      "slot": 131072,
+      "input_limit": 98304,
+      "output": 1024,
+      "before": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "after": {
+        "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+        ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+        ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+        "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+        "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244"
+      },
+      "closed": true,
+      "history_stable": true,
+      "requests": [
+        {
+          "n": 1,
+          "roles": [
+            "system",
+            "user",
+            "user",
+            "user"
+          ],
+          "size": 140911,
+          "raw_sha256": "f43d4658c324607046fecf4ffac82a64e975da888a6e51dccf62e17b48a64f8a",
+          "context": 131072,
+          "input_tokens": 32567,
+          "output_budget": 1024,
+          "remaining": 97481,
+          "render_sha256": "1321d062a86df2211432263229044e5e6fd8b88662be554fe98d5857342e76bf",
+          "token_vector_sha256": "25f34e1821842ed82c479d5a69b6ba7c306844ac6c47aae618b7a4a67bbd743d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 65737,
+          "tools": 24,
+          "without_tools": 22189,
+          "schema_delta": 10378,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 2,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 101487,
+          "raw_sha256": "f38039536915d478ca66a875ab8bbe8268366f65b7e30e25c09bd814fc272cf1",
+          "context": 131072,
+          "input_tokens": 23324,
+          "output_budget": 1024,
+          "remaining": 106724,
+          "render_sha256": "1893584d8946dd3acf99b76dadc256a00fb0334b530651f353cf899a0680f57a",
+          "token_vector_sha256": "da590fa0696c4426f728a3db6619cf36b6b42a87526ca8f787259031eb23a7da",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 74980,
+          "tools": 7,
+          "without_tools": 20039,
+          "schema_delta": 3285,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 3,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75222,
+          "raw_sha256": "f372103fc954f6ec5444a456ed1be1dc82d4b6689b79d60035514856207ccac2",
+          "context": 131072,
+          "input_tokens": 18173,
+          "output_budget": 1024,
+          "remaining": 111875,
+          "render_sha256": "93c10a8e564c65e8f21caf5cc91a0f63751549c384991049b2d86e83ceb82c01",
+          "token_vector_sha256": "9796f67c8cf93cd423698153eec0b0800c223b21ac73a190c4ea4b772a635962",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 80131,
+          "tools": 20,
+          "without_tools": 12872,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 4,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 117804,
+          "raw_sha256": "0511685220da0cd033ab20b4fd5aa84d5516e24724a7fdb905fb0a56f662f4e8",
+          "context": 131072,
+          "input_tokens": 28260,
+          "output_budget": 1024,
+          "remaining": 101788,
+          "render_sha256": "0f05da8f406c045e458defec400c89a121ee41f869f7ea775383b4e78ed28ee0",
+          "token_vector_sha256": "385e57be0d81d2ad23602de724772fa747e253f3a95becc1f85b29218dfb3b3d",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 70044,
+          "tools": 47,
+          "without_tools": 13488,
+          "schema_delta": 14772,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        },
+        {
+          "n": 5,
+          "roles": [
+            "system",
+            "user",
+            "user"
+          ],
+          "size": 75222,
+          "raw_sha256": "e5a8e0e46921f953e90a96305de8da163466e71c979c1df04532e4461735a5a6",
+          "context": 131072,
+          "input_tokens": 18174,
+          "output_budget": 1024,
+          "remaining": 111874,
+          "render_sha256": "2168bd3c320a312fd95bb9e887786d72a9199f77bb893dd48c2d2d9879666dec",
+          "token_vector_sha256": "e92ae6debc585a04faa5cfd83576dc904554ea964429e95102d7b2156fe24509",
+          "output_field": "max_completion_tokens",
+          "input_limit": 98304,
+          "input_margin": 80130,
+          "tools": 20,
+          "without_tools": 12873,
+          "schema_delta": 5301,
+          "files": [
+            ".claude/CLAUDE.md",
+            ".github/copilot-instructions.md",
+            "AGENTS.md"
+          ],
+          "revisions": [],
+          "kind": "answer",
+          "bare_bearer": true,
+          "scope_header": true
+        }
+      ],
+      "trials": [
+        {
+          "user_delivered": true,
+          "harness": "Copilot",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 1,
+          "view_sha256": "b45a76e79ae2f9c55a3163f1e02890f5b3d52a332122b8c6437aaa409e4fcdd5"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Copilot",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 2,
+          "view_sha256": "88925047447328995c2deb67db89f84da4383e225792a090c6a803377d371ddf"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 3,
+          "view_sha256": "e602eceddef0d87002d9deae5fc6e0889e97eb86999f8c6b722a4629a261a1d2"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Agent",
+          "result": "displayed",
+          "request": 4,
+          "view_sha256": "a99359fb02be5b5584fbaf9d68ebbb293a54056a11e1bfad071965f46bd89363"
+        },
+        {
+          "user_delivered": true,
+          "harness": "Local",
+          "mode": "Ask",
+          "result": "displayed",
+          "request": 5,
+          "view_sha256": "81cb9a93cbf3d552d391ccf2da4a7179c0146da1444a166de2f27d1fbed67355"
+        }
+      ]
+    }
+  ]
+}

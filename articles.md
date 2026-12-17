@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · What the new hosting checks change**
+
+| Articles | Local evidence | Consequence |
+|---|---|---|
+| Qwen4 sizing, Mac runtime and deployment guide | [35 Copilot greetings](reports/2026-12-18-copilot-local-delivery.md) included six displayed responses without the actual question. | Check input allowance and delivered text at each setting. Record the tool list. |
+| Qwen4 versus Inkling and the compact guide | The [scripted Local Agent save](reports/2026-12-18-copilot-project-edit.md) passed a changed-policy control. | Compare real model edits against the same verified source transitions. |
+| Strata and Tandem hosting | [Both remote paths](reports/2026-12-18-copilot-ssh-backend.md) failed with the Windows destination closed and passed with a controlled listener. | Record server availability, remote reachability and generation timing separately. |
+
 **18 December · Additional controls for the Qwen4 deployment articles.**
 
 | Question | Result on this PC | Next comparison |

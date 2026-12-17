@@ -4,6 +4,23 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Windows Copilot and both remote transports.**
+[35 greeting controls](../../../reports/2026-12-18-copilot-local-delivery.md)
+yielded 23 visible replies, 17 delivered questions and 16 complete
+question-plus-instruction sets. All four modes worked in the tested
+64K and 128K profiles. [One scripted saved edit](../../../reports/2026-12-18-copilot-project-edit.md)
+survived closure. Across two folder orders 20/20 explicit reads
+reached the target. [Five synthetic streams](../../../reports/2026-12-18-copilot-ssh-backend.md)
+passed when a backend was available. These are separate from
+the 111 Continue sessions. The native ledger is unchanged.
+
+| State | Next action |
+|---|---|
+| Verified | 11 isolated Windows profiles, 62 accepted requests and 26 tool returns. Both original remote forwards preserved. Windows 8080 returned to its prior offline state. |
+| Next client work | Reproduce the actual Remote SSH chat in an isolated workspace. Confirm where the provider runs, which user content and tool definitions arrived, a revised rule and a saved diff. Add a longer streamed control. Keep owner sessions untouched and separate local return traffic from remote traffic. |
+| Model work | Follow the [incident procedure](../../../reports/2026-12-18-inkling32-whea124-stop.md) before fresh inference. Keep the interrupted Inkling condition closed. Start the next eligible Qwen4 high/512 changed-rule run with a verified input, then compare effort, cache, Flash-Next and remaining models. Do not set the client budget above the measured backend slot. |
+| Coverage | 58 full checklists open. [2,419 configurations](../../../reports/2026-12-18-experiment-tables-merge-copy-work-v1/index.md) and 3,014 ledger entries. No new score for the programmed endpoint. |
+
 **18 December · Choosing the project and current section.**
 [Five two-folder sessions](../../../reports/2026-12-18-continue-multi-root.md)
 found 6/20 target reads with relative paths and 20/20 with trusted
