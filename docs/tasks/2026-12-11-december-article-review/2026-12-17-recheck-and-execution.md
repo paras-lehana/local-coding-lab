@@ -337,6 +337,15 @@ fence contents earned 8/9 and 7/8, while the whole reply failed parsing.
 This offline review ran zero native requests and leaves native totals and
 open editor tasks unchanged. [Archived grounding audit](../../../reports/2026-12-17-historical-six-file-wire-review.md)
 
+**17:00–17:01 IST.** Thirty-three samples found no loaded engine and no
+active model queue. Available RAM ranged from 2.462 to 3.617 GiB, below the
+4.25 GiB compact quant floor. Available commit ranged from 10.239 to
+11.996 GiB, below Tandem's 12.25 GiB configure floor. E: had 20.082 GiB
+free. No model or compiler launched. Earlier process attribution showed the
+large consumers were active desktop applications and VS Code's Java tooling.
+No lab-owned process remained to release. The sample archive SHA-256 is
+`85044f94b2fc5c3d025491902d4b2674f821d8e0789a63ed78befc2c0c4aba2c`.
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
