@@ -3644,6 +3644,7 @@
         "report_retirement_review": "incomplete: model report and ledger published with current limitations. Verified Q4 shards remain installed for the active comparisons",
         "cache_constructor_behavior": "High with the 512-token reasoning cap rejected NaN TTL, Boolean capacity and float capacity and passed fractional expiry. It still failed two prior large-integer expiry cases.",
         "native_two_save_token_budget": "The full authored two-save history reaches 9,620 actual Qwen4 tokens at high and 9,621 at xhigh. The last xhigh request requires 11,797 tokens with the fixed 2,048 reply allowance and 128-token margin. The guarded 16K native test still awaits admission. The separate 8K Continue reread retains its existing scoped fixture and admission requirements.",
+        "live_vscode_workbench_post_open_capacity": "The correct Continue composer and model were visible. Native entry checked 6.26 GiB RAM and 10.95 GiB commit against the existing 7 and 12 GiB floors. The owned window closed with zero requests and ten verified fixture hashes. The held-out reread and second save remain open.",
         "full_checklist_complete": false
       },
       "model_report": "docs/tasks/2026-12-05-qwen4-35b-plan/qwen4-35b-q4.md",
@@ -3652,6 +3653,7 @@
       "checklist_evidence": {
         "cache_constructor_behavior": {"evidence_reference": "reports/2026-12-16-ttl-constructors-across-archive.json", "evidence_sha256": "0aca6bb67a7dfb1f33926f53819b17af386f7725a89ac19d29d73fe4e1609c81"},
         "native_two_save_token_budget": {"evidence_reference": "reports/2026-12-14-sync-planner-native-token-budget.json", "evidence_sha256": "28d1c23c3636e7ccc2f6334921d43bdd8def2efc4d95940fd433032362332815"},
+        "live_vscode_workbench_post_open_capacity": {"evidence_reference": "reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.json", "evidence_sha256": "29f1040dd38cc430eb5f93156eb73f30426ea8b2fbc8da07347222308e4d2428"},
         "actual_file_grounding": {
           "evidence_reference": "reports/2026-12-13-bonsai-qwen4-known-path-file-route-comparison.json",
           "evidence_sha256": "38da8b2764893e387dd684cb7ee9244e1999c0a26194fd81a0b4302fe0925289"

@@ -288,6 +288,14 @@ dedicated Continue fixture. The three Sarvam coding and Hindi follow-ups
 are registered with the previous readiness and validation controls.
 [Sarvam results by arm](../../../reports/2026-12-17-sarvam30-official-q4-literals.md)
 
+**16:07 IST.** The owned Qwen4 Continue workbench opened with the correct
+local model selected. Native admission found 6.26 GiB RAM and 10.95 GiB
+commit after the workbench opened. Zero requests ran. Closing that window
+left the ten initial file hashes intact. The follow-up advanced to the
+official Sarvam 4K, 2 GiB resident comparison and retained the Qwen4
+changed-rule and second-save cases as pending.
+[Actual workbench and memory evidence](../../../reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |

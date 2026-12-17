@@ -1,5 +1,13 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**17 December · measure the dedicated workbench's memory cost.** The 1 GiB
+candidate qualified on two pre-open samples. The Continue composer showed
+the correct local model. A fresh backend check found 6.26 GiB RAM and
+10.95 GiB commit, below the required 7 and 12 GiB. The window closed with
+zero requests and all ten fixture hashes intact. The changed-rule reread
+and second save remain pending.
+[Measured workbench admission failure](../../../reports/2026-12-17-qwen4-after-sarvam-workbench-capacity.md)
+
 **17 December. Reconcile the 8K editor reread and full 16K workflow.**
 The two-save authored xhigh trace requires 11,797 tokens with reply
 room. Its 16K native fixture stays queued. The verified 8K Continue

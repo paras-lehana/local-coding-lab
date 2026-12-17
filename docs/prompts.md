@@ -13665,3 +13665,46 @@ context.
 ```text
 Official Sarvam 30B Q4 answered both English greetings but repeated the cheaper version's Hindi filename translation error. Extra thinking made that answer take over seven minutes. The Q4 pack is installed and verified, and the frozen code and exact-path follow-ups are registered.
 ```
+
+## 17 December 16:07 IST · Qwen4 workbench capacity after opening VS Code
+
+### A. Request
+
+Prioritize an actual Qwen4 Continue attempt for the held-out instruction
+reread when the reviewed editor profile qualifies.
+
+### B. Method
+
+Verified the preceding Sarvam Job and event records. Selected the original
+1 GiB Qwen4 profile using two fresh samples. Opened the dedicated Continue
+workbench and verified the visible composer and selected model. Rechecked
+physical memory and commit before native process creation.
+
+### C. Results
+
+Pre-open values reached 7.20–7.62 GiB RAM and 12.34–12.84 GiB commit.
+The native entry check with the window open found 6.26 and 10.95 GiB.
+The existing 7 and 12 GiB floors deferred the run with zero requests.
+The owned workbench closed and all ten fixture hashes matched.
+
+### D. Additional findings
+
+With the lab window closed, two samples reached 6.59–6.74 GiB RAM and
+11.81–11.98 GiB commit. These are system-wide values. The run measured the
+effect on entry headroom and established zero native inference.
+
+### E. Pending
+
+The held-out changed-rule read and second accepted save in Continue,
+the matched Copilot workflow and Qwen4's 16K native two-save comparison.
+
+### F. Follow-up
+
+Advance the admitted Sarvam 4K coding and exact-Hindi validation while
+retaining the Qwen4 queue and its reviewed memory thresholds.
+
+### G. Manager copy
+
+```text
+We reached the real Continue window with Qwen4 selected. Opening the dedicated window used enough workstation headroom to fail the final model-load check. No prompt was sent. The window closed cleanly, and the Sarvam coding comparison proceeded.
+```
