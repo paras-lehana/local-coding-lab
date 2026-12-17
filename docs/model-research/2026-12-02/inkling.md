@@ -1,5 +1,14 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December four-file coding handoff.** The frozen merge implementation
+task is staged for Compact32 using the same source and question received by
+LFM3 and Bonsai. The qualified CPU profile uses one 3K slot, F16 K/V, a
+1.50 GiB working-set ceiling, minimal effort, 128 reasoning tokens and
+2,048 output tokens. The existing 2K profile provides a separately labeled
+1,024-output comparison if the 3K admission floor is unavailable. Neither
+profile has sent this new request. A fresh Qwen4 editor admission takes
+priority. [Original comparison](../../../reports/2026-12-17-lfm3-q6-implementation-output2048.md)
+
 **17 December reasoning budget.** At 32 tokens per reasoning block,
 Compact32 returned a complete six-file answer with 7/9 facts and 6/8
 citations. It changed the two Devanagari values and returned the file

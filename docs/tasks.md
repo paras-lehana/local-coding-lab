@@ -1,5 +1,15 @@
 # Task log — Local Coding Lab
 
+**17 December. Pin the next coding model and reconcile checklist evidence.**
+The live Bonsai four-file request began returning text after 368.91 s.
+Both Compact32 Inkling CPU profiles for the same source and question are
+registered and validated without loading weights. The 3K and 2K runs need
+11 and 10 GiB of available Windows commit respectively. Qwen4's editor keeps
+first priority on a qualifying sample. The checklist now links LFM3's two
+reply limits and Qwen3.5's three-quant screenshot and omission results.
+[Next model](model-research/2026-12-02/inkling.md) ·
+[Updated roster](../catalog/candidate-roster-50.json)
+
 **17 December. Close LFM3 Q6's matched reply-budget comparison.**
 The longer reply reached 2,048 tokens and still left its code unfinished.
 The complete shorter prefix matched. The next serial model is Bonsai
