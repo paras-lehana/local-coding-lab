@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+**18 December · Continue displayed the obsolete file value.**
+In [four real editor sessions](../reports/2026-12-18-continue-provisional-file-answer.md) using recorded
+Q8 responses, forwarding text beside a read left the old value
+visible and sent it back in both follow-ups. Withholding that text
+removed it in both sessions. A failed read also conflated an
+absent file with an inaccessible one. No model score was added.
+
 **18 December. Inkling-2-Mini Compact32.** The second frozen
 128-token trial stopped during a system restart. The first had
 stopped at a RAM guard. Both have zero scored answers. Preserve

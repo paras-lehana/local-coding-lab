@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · Continue displayed the obsolete file value.**
+In [four real editor sessions](../../reports/2026-12-18-continue-provisional-file-answer.md) using recorded
+Q8 responses, forwarding text beside a read left the old value
+visible and sent it back in both follow-ups. Withholding that text
+removed it in both sessions. A failed read also conflated an
+absent file with an inaccessible one. No model score was added.
+
 **When better precision does not solve a file error.** In the
 [48-case follow-up](../../reports/2026-12-17-qwen35-0p8b-prior-answer-format.md), Q6 and Q8 both
 copied the old file value on every voluntary turn. Q4 did so on

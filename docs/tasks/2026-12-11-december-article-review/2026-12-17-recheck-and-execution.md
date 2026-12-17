@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · The client display check is complete.** Four
+[isolated Continue sessions](../../../reports/2026-12-18-continue-provisional-file-answer.md) with
+two recorded Q8 replies confirmed that stale text stayed on screen
+and in the next request in both forwarded cases. It was absent in
+both read-only cases. Both changed-file reads matched the exact
+bytes. Both absent-file reads returned an ambiguous access error.
+This test adds no native attempts. A failed read alone cannot prove
+that an instruction file was deleted.
+
+| Next step | Evidence needed |
+|---|---|
+| Client and file errors | Compare a missing file with a denied read. Require independent verification before allowing a replacement. Keep the exact tool error in follow-up prompts. |
+| Instruction-heavy reference | After reviewed recovery, compare the exact client request including provisional text against a read-only version. Check the saved Qwen4 edit before and after changing the rule. |
+| Follow-on trials | Retain the pending Flash-Next, Tandem, Bolt, alternate packs and extended per-model checks. Do not resume the interrupted queue. |
+
 **18 December · Restart during CPU-only prompt processing.** Windows
 recorded 0x124 and a fatal memory error during the new Inkling
 128-token trial. It reached 672/1,781 input tokens in the recorded

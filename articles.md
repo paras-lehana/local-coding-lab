@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Continue displayed the obsolete file value.**
+In [four real editor sessions](reports/2026-12-18-continue-provisional-file-answer.md) using recorded
+Q8 responses, forwarding text beside a read left the old value
+visible and sent it back in both follow-ups. Withholding that text
+removed it in both sessions. A failed read also conflated an
+absent file with an inaccessible one. No model score was added.
+
 **17 December · what an agent actually returns.** The coding and
 small-model articles raise the question of tool reliability. In our
 [tool-order test](reports/2026-12-17-qwen35-0p8b-competing-tools.md),

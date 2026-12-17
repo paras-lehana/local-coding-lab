@@ -1,5 +1,12 @@
 # Local Coding Lab
 
+**18 December · Continue displayed the obsolete file value.**
+In [four real editor sessions](reports/2026-12-18-continue-provisional-file-answer.md) using recorded
+Q8 responses, forwarding text beside a read left the old value
+visible and sent it back in both follow-ups. Withholding that text
+removed it in both sessions. A failed read also conflated an
+absent file with an inaccessible one. No model score was added.
+
 **18 December. A restart interrupted one CPU-only Inkling test.**
 Windows reported a fatal memory error during prompt processing.
 Four connection keepalives arrived with no model output. This trial

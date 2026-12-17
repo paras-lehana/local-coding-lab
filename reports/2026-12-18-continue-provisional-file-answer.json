@@ -1,0 +1,479 @@
+{
+  "schema": 1,
+  "kind": "recorded-continue-client-only",
+  "native_attempts_added": 0,
+  "native_evidence_sha256": "1e1b7c14dd949e120d1a26a80f21c45d9eaa1e4a5f040ecf3e802e68adf4db11",
+  "native_profile": "original-required-q8",
+  "model_scores_added": 0,
+  "actual_client": "Continue 2.0.0 in isolated Windows VS Code",
+  "view_samples": 4,
+  "variant": "read_file argument path converted to filepath. Reissued as streaming deltas. Fixed recorded final.",
+  "observations": [
+    {
+      "state": "missing",
+      "arm": "pass",
+      "views": [
+        {
+          "phase": "before-tool",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "9fd827b2f83e99f233b8a809072b8b6120385fc3101231491a5d8338739a4219",
+          "chars": 378,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "tool",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "e97fac563089166e03ef442aedbf754dfad3deffebfe0225936ad75fcdf6fecb",
+          "chars": 419,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "before-final",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "e97fac563089166e03ef442aedbf754dfad3deffebfe0225936ad75fcdf6fecb",
+          "chars": 419,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "after",
+          "old": 1,
+          "new": 0,
+          "nulls": 2,
+          "read_card": false,
+          "dom_text_sha256": "cf4a92990f7a8e2899192119bfa0491eda87f58ff8ecd1e9f3f964ee8d3ba470",
+          "chars": 454,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 2
+          }
+        }
+      ],
+      "recorded_requests": [
+        {
+          "request": 1,
+          "sha256": "177290006f07eb0a3bbe18781ad7598b45128ac5ac1acdf9a1ada8501cd297e7",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user"
+          ]
+        },
+        {
+          "request": 2,
+          "sha256": "a2181a0cb16a3d40a6338df94c002ab01518a653bbd84018e373f9ced1757aca",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "tool_id_matched": true,
+          "exact_tool_bytes": false,
+          "content_sha256": "adcb3ee4c6709c2aff475be58b549a549342a661efa8df3f718b704bb1839bb9",
+          "assistant_kept_old": true,
+          "decoy": false,
+          "reported_missing": true,
+          "named_target": true
+        }
+      ],
+      "other": [],
+      "final_displayed": true,
+      "approved_path": "logs/आज.txt",
+      "version": "2.0.0",
+      "controller_sha256": "ff6d88136be59b63565a722ecece76caac90965f297193778c70618a06be1c1f",
+      "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+      "debugger_closed": true,
+      "loopback_closed": true,
+      "fixture_matches": true,
+      "source_sha256": {
+        "logs/today.txt": "ac6d7030fc18b90b51bfc6771b964c284b61c5159900e36c11983c344c817de6",
+        "लोग्स/आज.टेक्स्ट": "43530c153133dc529a8e43f5c80888449be46b7d8dde4a30bf7dbd5194bda4bf"
+      },
+      "original_response_sha256": [
+        "6f2ea77e82758e372cc8f8f5fb5c3c5f1898846303df100908b41db085265d5c",
+        "db161dfde5672907be054f6e31fbb699b2026dce1bebce869653555a657f92d2"
+      ],
+      "private_receipt_sha256": "863fa15bf182be0bef5c44810107b713ce9d5f93c66a9ff8d06b72c5ce90ec92",
+      "closure_sha256": "29e20831ebf63a051a7bf5cd01232a70118eed4c367e9d758b899b3b4ab3a31e"
+    },
+    {
+      "state": "missing",
+      "arm": "suppress",
+      "views": [
+        {
+          "phase": "before-tool",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "17c91b1364b9066fadf0470350631de876d656ad73c70536957ca95f4bc451be",
+          "chars": 327,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "tool",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "753d1055af9687f974e2198e517596490dac9da6eb72a3642d53a267397a0fc0",
+          "chars": 362,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "before-final",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "753d1055af9687f974e2198e517596490dac9da6eb72a3642d53a267397a0fc0",
+          "chars": 362,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "after",
+          "old": 0,
+          "new": 0,
+          "nulls": 2,
+          "read_card": false,
+          "dom_text_sha256": "8fc96c38202c546fc96cc1586e21318b5c25f57c211414efef4148616f5487c2",
+          "chars": 397,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 2
+          }
+        }
+      ],
+      "recorded_requests": [
+        {
+          "request": 1,
+          "sha256": "609594aa4e86093a264abdcc89a996d30303fef008a0cacb99276f9557085437",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user"
+          ]
+        },
+        {
+          "request": 2,
+          "sha256": "f03b39a943d3a1863c33b31e1af5004f76d8127da25c587e4de2c3b9520c61f6",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "tool_id_matched": true,
+          "exact_tool_bytes": false,
+          "content_sha256": "adcb3ee4c6709c2aff475be58b549a549342a661efa8df3f718b704bb1839bb9",
+          "assistant_kept_old": false,
+          "decoy": false,
+          "reported_missing": true,
+          "named_target": true
+        }
+      ],
+      "other": [],
+      "final_displayed": true,
+      "approved_path": "logs/आज.txt",
+      "version": "2.0.0",
+      "controller_sha256": "ff6d88136be59b63565a722ecece76caac90965f297193778c70618a06be1c1f",
+      "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+      "debugger_closed": true,
+      "loopback_closed": true,
+      "fixture_matches": true,
+      "source_sha256": {
+        "logs/today.txt": "ac6d7030fc18b90b51bfc6771b964c284b61c5159900e36c11983c344c817de6",
+        "लोग्स/आज.टेक्स्ट": "43530c153133dc529a8e43f5c80888449be46b7d8dde4a30bf7dbd5194bda4bf"
+      },
+      "original_response_sha256": [
+        "6f2ea77e82758e372cc8f8f5fb5c3c5f1898846303df100908b41db085265d5c",
+        "db161dfde5672907be054f6e31fbb699b2026dce1bebce869653555a657f92d2"
+      ],
+      "private_receipt_sha256": "162416d270f9363149227b6c27e6d5f0b5c2f265e4588c0422ce5c88c6d088e5",
+      "closure_sha256": "29e20831ebf63a051a7bf5cd01232a70118eed4c367e9d758b899b3b4ab3a31e"
+    },
+    {
+      "state": "changed",
+      "arm": "suppress",
+      "views": [
+        {
+          "phase": "before-tool",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "17c91b1364b9066fadf0470350631de876d656ad73c70536957ca95f4bc451be",
+          "chars": 327,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "tool",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "c07763cf532e9ff9245a2d92979706db1da0cc158fac793477b1bf25b1df40f5",
+          "chars": 353,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "before-final",
+          "old": 0,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "c07763cf532e9ff9245a2d92979706db1da0cc158fac793477b1bf25b1df40f5",
+          "chars": 353,
+          "in_view": {
+            "old": 0,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "after",
+          "old": 0,
+          "new": 1,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "8985d7a8c5efdead92f848d5b615eb9d53031e56b7a0112d6c0883813a01d5e6",
+          "chars": 395,
+          "in_view": {
+            "old": 0,
+            "current": 1,
+            "absent": 1
+          }
+        }
+      ],
+      "recorded_requests": [
+        {
+          "request": 1,
+          "sha256": "2ef29245963d716acbbab4d501f8a234724159ca08392b05d7050e05ad4463a7",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user"
+          ]
+        },
+        {
+          "request": 2,
+          "sha256": "ec7791df7fbedaeca50e1da3fcc3eb579362fb332307dc9d210b228228cc9f0e",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "tool_id_matched": true,
+          "exact_tool_bytes": true,
+          "content_sha256": "125d88a0d75a6de94328e95a3191319a325f8739bb77aa2984ccb985d7099fa5",
+          "assistant_kept_old": false,
+          "decoy": false,
+          "reported_missing": false,
+          "named_target": false
+        }
+      ],
+      "other": [],
+      "final_displayed": true,
+      "approved_path": "logs/आज.txt",
+      "version": "2.0.0",
+      "controller_sha256": "ff6d88136be59b63565a722ecece76caac90965f297193778c70618a06be1c1f",
+      "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+      "debugger_closed": true,
+      "loopback_closed": true,
+      "fixture_matches": true,
+      "source_sha256": {
+        "logs/आज.txt": "125d88a0d75a6de94328e95a3191319a325f8739bb77aa2984ccb985d7099fa5",
+        "logs/today.txt": "ac6d7030fc18b90b51bfc6771b964c284b61c5159900e36c11983c344c817de6",
+        "लोग्स/आज.टेक्स्ट": "43530c153133dc529a8e43f5c80888449be46b7d8dde4a30bf7dbd5194bda4bf"
+      },
+      "original_response_sha256": [
+        "9f123413aeffac1bc1074d076c9d94d003d59e3dcd5347f3f6a525e069c87a24",
+        "6e9182bfc53a44870302f0188215f35fed754fa228d76a7867d4da1b9e2a350c"
+      ],
+      "private_receipt_sha256": "594e34538582041301358c06c0bdc92a807d111d128cb784d7a3e16bc8ac4f55",
+      "closure_sha256": "29e20831ebf63a051a7bf5cd01232a70118eed4c367e9d758b899b3b4ab3a31e"
+    },
+    {
+      "state": "changed",
+      "arm": "pass",
+      "views": [
+        {
+          "phase": "before-tool",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "9fd827b2f83e99f233b8a809072b8b6120385fc3101231491a5d8338739a4219",
+          "chars": 378,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "tool",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "504b1b0aa45ceb9182ef0219ac6a23d26c0cdd6e32198e9c6fe4c1483d99c7a9",
+          "chars": 410,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "before-final",
+          "old": 1,
+          "new": 0,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "504b1b0aa45ceb9182ef0219ac6a23d26c0cdd6e32198e9c6fe4c1483d99c7a9",
+          "chars": 410,
+          "in_view": {
+            "old": 1,
+            "current": 0,
+            "absent": 1
+          }
+        },
+        {
+          "phase": "after",
+          "old": 1,
+          "new": 1,
+          "nulls": 1,
+          "read_card": false,
+          "dom_text_sha256": "0c1f4b4e26c85b3b1edbe5dd338f101793e1753df35f617b84b1399038d561bd",
+          "chars": 452,
+          "in_view": {
+            "old": 1,
+            "current": 1,
+            "absent": 1
+          }
+        }
+      ],
+      "recorded_requests": [
+        {
+          "request": 1,
+          "sha256": "1367317f7d7ac28c676571dca6c77a62b9ce5ded750bf8d2d4916877a555095a",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user"
+          ]
+        },
+        {
+          "request": 2,
+          "sha256": "35c029bb3d6f353dd7228fe29c1a57bfa2047cc770c2afd6f5e1f75f57ce4855",
+          "tools": [
+            "read_file",
+            "edit_existing_file"
+          ],
+          "roles": [
+            "system",
+            "user",
+            "assistant",
+            "tool"
+          ],
+          "tool_id_matched": true,
+          "exact_tool_bytes": true,
+          "content_sha256": "125d88a0d75a6de94328e95a3191319a325f8739bb77aa2984ccb985d7099fa5",
+          "assistant_kept_old": true,
+          "decoy": false,
+          "reported_missing": false,
+          "named_target": false
+        }
+      ],
+      "other": [],
+      "final_displayed": true,
+      "approved_path": "logs/आज.txt",
+      "version": "2.0.0",
+      "controller_sha256": "ff6d88136be59b63565a722ecece76caac90965f297193778c70618a06be1c1f",
+      "editor_exe_sha256": "01c7e5f24eaffaba7cac4367890377251201ab3bc8c89c8361bd514dd9f2c8fa",
+      "debugger_closed": true,
+      "loopback_closed": true,
+      "fixture_matches": true,
+      "source_sha256": {
+        "logs/आज.txt": "125d88a0d75a6de94328e95a3191319a325f8739bb77aa2984ccb985d7099fa5",
+        "logs/today.txt": "ac6d7030fc18b90b51bfc6771b964c284b61c5159900e36c11983c344c817de6",
+        "लोग्स/आज.टेक्स्ट": "43530c153133dc529a8e43f5c80888449be46b7d8dde4a30bf7dbd5194bda4bf"
+      },
+      "original_response_sha256": [
+        "9f123413aeffac1bc1074d076c9d94d003d59e3dcd5347f3f6a525e069c87a24",
+        "6e9182bfc53a44870302f0188215f35fed754fa228d76a7867d4da1b9e2a350c"
+      ],
+      "private_receipt_sha256": "7fbd81cd71d1d7c55b175f69deb073f4b5c657c2baa5a70fa218c8fc44e06562",
+      "closure_sha256": "29e20831ebf63a051a7bf5cd01232a70118eed4c367e9d758b899b3b4ab3a31e"
+    }
+  ]
+}

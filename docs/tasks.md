@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**18 December · Client test completed without inference.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Check the actual Continue display and next request | Verified | [Four editor sessions](../reports/2026-12-18-continue-provisional-file-answer.md). Old marker on screen and in history 2/2 when forwarded and 0/2 when omitted. All trial profiles closed. |
+| Verify current reads and failed reads | Verified for synthetic source | Current bytes 2/2. The missing-file error also permits an access issue. Keep denied access and deletion separate in the next benchmark. |
+| Preserve rankings and plan | Updated | No added model scores. The hardware stop and all 58 extended checklists remain open. |
+
 **18 December · The Inkling retry was interrupted by a restart.**
 
 | Request | Status | Evidence and next decision |
