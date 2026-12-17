@@ -1,5 +1,20 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-17 07:04 IST | Continue the checklist, measure safe memory release and move to the next model | [Task log](tasks.md) |
+
+#### G. Manager Copy Block
+
+```text
+Local model evaluation, 17 December
+
+What's done
+- Compared 32 and 128 reasoning tokens on the exact same Inkling request. The shorter setting started writing sooner and stopped when available RAM fell below the guard.
+- Measured a one-time resident-memory trim of the idle Ollama app. Both the app and server stayed open.
+
+What's next
+- Give the same four files to the first eligible editor or the established Bolt E4B CPU profile, holding the usual memory guards.
+```
+
 | 2026-12-17 06:40 IST | Resume the complete model checklist and advance after the running Bonsai comparison | [Task log](tasks.md) |
 
 #### G. Manager Copy Block

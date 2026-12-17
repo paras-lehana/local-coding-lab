@@ -1,0 +1,71 @@
+{
+  "terminal": {
+    "outcome": "native-closed",
+    "native_requests": 1,
+    "native_job_sha256": "bf16beaaee8dfa5b2831bad0b2e51123a0a8747770519b6178d10e6d58fff0a2",
+    "native_result_sha256": "bff8e2f2a7cc8975de6518d705f05e9630656bbb87c5160e57214399a59fa66c"
+  },
+  "native_scope_verified": true,
+  "matched_bonsai_messages": true,
+  "matched_cap128_render_and_payload": true,
+  "prior_cap128_report_sha256": "1652b30cbcf9fd91f53b2d72fce30259ee0d9096aa073fac9f4b9c2e0469fb3c",
+  "case": {
+    "input_tokens": 574,
+    "render_sha256": "8b04f2e01c20c42c505a5649218265d29dba25cb65e615d4f94b7533952dcade",
+    "token_vector_sha256": "fa4fc6d68333fad696e387bde540fefb501fa71d8562e10a1b3165f501f75adf",
+    "source_sha256": {
+      "src/config_loader.py": "9fa72de9856b1446f041d7f925de606989e15cb87e179660ffa710abd29139ff",
+      ".claude/CLAUDE.md": "d39a91d7b728539bcae9097d5f6fda6413cf8451ce6766a1934c389784ec6b7d",
+      ".github/instructions/v2/python.md": "ea0547bcc0909a2d0bdcd1bff26ea06fef1a35d3aa218d07fdb51647d8717ca8",
+      "docs/config-contract.md": "2fdb47962dc0836ac22b70ee49e1b0ab9b025762f8cd84f19bce3dcaccb58235"
+    },
+    "context_tokens": 3072,
+    "output_tokens": 2048,
+    "status": "infrastructure_error",
+    "finish_reason": null,
+    "usage": null,
+    "timings": null,
+    "wire_timing": null,
+    "request_sha256": "15df8cc2fbf8928bfdd072fd1be66374ddc62a5674667c63c29580dffbce6752",
+    "response_sha256": null,
+    "stream_sha256": "e69a90b7e4a1619dfd89786e663718510c2b194017065f843439a764ae3b3d45",
+    "error": "worker_exit_1"
+  },
+  "plan_sha256": "ad3765082202bcbf8f888106b6c534f55c6e97a811731d69e399806f5074133b",
+  "source_screen": {
+    "parsed_candidate": false,
+    "raw_source": null
+  },
+  "finish_reasons": [],
+  "visible_characters": 1406,
+  "visible_sha256": "01bc6ee34e09344ce80deca14c3ca8cc9b083bb4f8e6c0b63a711843d0594c26",
+  "context": 3072,
+  "output_cap": 2048,
+  "reasoning_cap": 32,
+  "kv": {
+    "k": "f16",
+    "v": "f16"
+  },
+  "resource": {
+    "native_admission": {
+      "time": 1797471210.605851,
+      "platform": "win32",
+      "ram_total_gib": 63.909725189208984,
+      "ram_free_gib": 7.665008544921875,
+      "commit_limit_gib": 99.76869583129883,
+      "commit_available_gib": 11.075050354003906,
+      "vram_total_mib": 10240.0,
+      "vram_free_mib": 6300.0,
+      "gpu_c": 36.09,
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "driver": "621.47"
+    },
+    "min_available_ram_gib": 2.9356040954589844,
+    "min_available_commit_gib": 5.595710754394531
+  },
+  "reasoning_budget_activated": true,
+  "reasoning_budget_exhausted": true,
+  "server_stop": "ram_free_gib below 3 or unavailable",
+  "grade": null,
+  "grade_sha256": null
+}

@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**17 December. Seal the 32-token Compact32 arm's RAM stop.** The matrix
+retains all 2,754 earlier seals and now has **2,755 attempts across 2,192
+configurations**. The same render produced an earlier first visible token
+and an interrupted final. [Current tables](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-cap32-v1/index.md) ·
+[Manifest](../reports/2026-12-17-experiment-tables-inkling32-four-attachment-cap32-v1/manifest.json) ·
+[Adoption](../reports/2026-12-17-inkling32-four-attachment-cap32-adoption.json)
+
 **17 December. Seal Compact32 Inkling's completed four-file implementation.**
 The matrix reaches **2,754 attempts across 2,191 configurations** and
 keeps all 2,753 earlier seals. The model returned raw Python and passed

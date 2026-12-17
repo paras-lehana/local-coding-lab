@@ -1,0 +1,71 @@
+{
+    "scope":  "One working-set trim of the inactive Ollama desktop process between local model jobs",
+    "loaded_ollama_models":  0,
+    "app_identity_preserved":  true,
+    "app_or_service_exited":  false,
+    "cap32_native_closed_first":  true,
+    "private_measurements_sha256":  "cb74d106a44e23d661e625ddee59c8d5607e9d5600e66ebc2664fdfea5bee72e",
+    "measurements":  [
+                         {
+                             "phase":  "before-observation",
+                             "available_ram_gib":  3.5682334899902344,
+                             "available_commit_gib":  6.835346221923828,
+                             "app_working_set_bytes":  4702715904,
+                             "app_private_bytes":  4704870400,
+                             "app_cpu_seconds":  55.609375,
+                             "sample_epoch":  1797471771.4077592
+                         },
+                         {
+                             "phase":  "immediately-before-trim",
+                             "available_ram_gib":  3.6621322631835938,
+                             "available_commit_gib":  6.939228057861328,
+                             "app_working_set_bytes":  4702715904,
+                             "app_private_bytes":  4704870400,
+                             "app_cpu_seconds":  55.609375,
+                             "sample_epoch":  1797471776.535264
+                         },
+                         {
+                             "phase":  "immediately-after-trim",
+                             "available_ram_gib":  4.084644317626953,
+                             "available_commit_gib":  6.940700531005859,
+                             "app_working_set_bytes":  0,
+                             "app_private_bytes":  4704870400,
+                             "app_cpu_seconds":  55.609375,
+                             "sample_epoch":  1797471777.2594666
+                         },
+                         {
+                             "phase":  "follow-up",
+                             "available_ram_gib":  4.208305358886719,
+                             "available_commit_gib":  7.001804351806641,
+                             "app_working_set_bytes":  0,
+                             "app_private_bytes":  4704870400,
+                             "app_cpu_seconds":  55.609375,
+                             "sample_epoch":  1797471780.3293452
+                         },
+                         {
+                             "phase":  "follow-up",
+                             "available_ram_gib":  4.332305908203125,
+                             "available_commit_gib":  7.15350341796875,
+                             "app_working_set_bytes":  0,
+                             "app_private_bytes":  4704870400,
+                             "app_cpu_seconds":  55.609375,
+                             "sample_epoch":  1797471787.4193125
+                         },
+                         {
+                             "phase":  "follow-up",
+                             "available_ram_gib":  4.319557189941406,
+                             "available_commit_gib":  7.195598602294922,
+                             "app_working_set_bytes":  741376,
+                             "app_private_bytes":  4532371456,
+                             "app_cpu_seconds":  55.75,
+                             "sample_epoch":  1797471802.4869468
+                         }
+                     ],
+    "later_admission_snapshot":  {
+                                     "epoch":  1797471968.991,
+                                     "available_ram_gib":  8.052734375,
+                                     "available_commit_gib":  11.348812103271484,
+                                     "app_working_set_bytes":  14585856,
+                                     "app_private_bytes":  66183168
+                                 }
+}

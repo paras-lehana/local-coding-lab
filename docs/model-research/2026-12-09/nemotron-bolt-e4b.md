@@ -1,5 +1,12 @@
 # NVIDIA Nemotron 3.5 Bolt E4B
 
+**17 December four-file implementation handoff.** The existing 4K CPU
+F16 profile at 2 GiB resident is registered on the same source messages,
+2,048-output limit and 1,200 s deadline used for Bonsai and Inkling.
+Native Bolt thinking is off. The controller keeps its 7 GiB RAM and 8 GiB
+commit entry floors and yields to a freshly eligible Qwen4 editor range.
+[Shared coding example and previous results](../../../reports/2026-12-17-inkling32-four-attachment-implementation.md)
+
 **17 December. Complete the matched screenshot and omission retry.**
 With the same 2 GiB CPU resident ceiling and 7 GiB RAM admission,
 the attached-image reply completed in 233.64 s. It decoded 253 image

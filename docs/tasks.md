@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December. Seal the Inkling RAM stop and check idle app memory.**
+The 32-token reasoning arm began visible output 41.08 seconds earlier
+than cap128 and crossed the 3 GiB RAM guard before completing. A one-time
+working-set trim targeted the idle Ollama desktop app after the native Job
+closed. The app and server stayed open with zero models loaded. At a later
+sample, available RAM and commit were 8.05 and 11.35 GiB. The existing Bolt
+E4B profile can take the matched coding task under fresh admission.
+[Exact replay and memory observation](../reports/2026-12-17-inkling32-four-attachment-cap32.md)
+
 **17 December. Compact32 Inkling passes the four-file implementation.**
 The 3K CPU F16 profile returned raw Python in 315.09 seconds and passed
 all six behavior checks. It was 2.51 times faster than Bonsai on the

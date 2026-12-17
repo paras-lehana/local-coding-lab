@@ -1,5 +1,13 @@
 # Inkling 2: requested Small and separate Mini
 
+**17 December matched reasoning control.** At 32 reasoning tokens the
+same four-file request first wrote visible text at 101.23 seconds, 41.08
+seconds before the completed 128-token reference. Windows available RAM
+fell to 2.936 GiB, below the 3 GiB stop floor, and the native reply had
+no normal terminal. Keep the partial stream ungraded and the prior 6/6
+result bound to 128 reasoning tokens.
+[Exact one-factor replay and memory check](../../../reports/2026-12-17-inkling32-four-attachment-cap32.md)
+
 **17 December raw Python from four supplied files.** The 3K CPU cap128
 profile completed in 315.09 seconds. Its original source passed 6/6 in
 the pinned isolate, with the authored control at 6/6 and the original
