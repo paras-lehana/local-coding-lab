@@ -12887,6 +12887,15 @@ between `xhigh` and `medium` and preserve the four supplied files. The native
 runtime confirmed the 256-token cap after dispatching `xhigh`. The matching
 `xhigh` arm first showed code at 925.78 seconds and reached its 1,200-second
 deadline before completing. The original thinking-off run passed 6/6 in
-789.98 seconds. The `medium` arm follows under the same effort-test budgets.
+789.98 seconds. The `medium` arm began visible code at 794.53 seconds
+and also timed out. The ledger now has 2,761 attempts and 2,197
+configurations. The next test uses three prepared Continue profiles
+for the frozen unchanged, recovered and omitted Lantern workspaces.
 [Verified handoff](../reports/2026-12-17-qwen4-editor-bonsai-effort-serial-handoff.json)
 [Sealed xhigh result](../reports/2026-12-17-bonsai-four-file-xhigh.md)
+
+#### Manager copy
+
+```text
+On the same coding task, the model finished and passed all six checks with thinking off. Medium began writing sooner than the highest setting, but both reasoning settings ran out of time. The next test checks whether the model can recover when a project instruction file is missing.
+```

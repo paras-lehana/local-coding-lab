@@ -1,0 +1,125 @@
+{
+  "question": "Which portions of the same four-file workload account for the different visible start times?",
+  "reports": {
+    "xhigh": "3425125b3e9f670da1bd587880b98b0c4e697975778464698b184808212698a1",
+    "medium": "a5ef4b3549e3245b7a28fc1cdbfa9c58ff979187fecadefefd6e2eab30c255c7"
+  },
+  "identical_token_counts": {
+    "64": {
+      "xhigh": {
+        "seconds": 514.765999999945,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 124878.921,
+        "draft_n": 34,
+        "draft_n_accepted": 30
+      },
+      "medium": {
+        "seconds": 470.625,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 109916.094,
+        "draft_n": 33,
+        "draft_n_accepted": 31
+      }
+    },
+    "128": {
+      "xhigh": {
+        "seconds": 633.3279999999795,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 243453.725,
+        "draft_n": 66,
+        "draft_n_accepted": 62
+      },
+      "medium": {
+        "seconds": 576.6870000000345,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 215979.893,
+        "draft_n": 65,
+        "draft_n_accepted": 63
+      }
+    },
+    "192": {
+      "xhigh": {
+        "seconds": 766.125,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 376246.249,
+        "draft_n": 98,
+        "draft_n_accepted": 93
+      },
+      "medium": {
+        "seconds": 683.859000000055,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 323145.903,
+        "draft_n": 97,
+        "draft_n_accepted": 95
+      }
+    },
+    "256": {
+      "xhigh": {
+        "seconds": 912.8439999999246,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 522956.577,
+        "draft_n": 132,
+        "draft_n_accepted": 123
+      },
+      "medium": {
+        "seconds": 791.25,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 430537.594,
+        "draft_n": 129,
+        "draft_n_accepted": 127
+      }
+    },
+    "320": {
+      "xhigh": {
+        "seconds": 1066.640999999945,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 676746.266,
+        "draft_n": 165,
+        "draft_n_accepted": 154
+      },
+      "medium": {
+        "seconds": 908.75,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 548040.729,
+        "draft_n": 164,
+        "draft_n_accepted": 156
+      }
+    },
+    "386": {
+      "xhigh": {
+        "seconds": 1197.7189999999246,
+        "prompt_ms": 389811.76,
+        "predicted_ms": 807842.19,
+        "draft_n": 199,
+        "draft_n_accepted": 186
+      },
+      "medium": {
+        "seconds": 1020.359000000055,
+        "prompt_ms": 360636.516,
+        "predicted_ms": 659656.596,
+        "draft_n": 197,
+        "draft_n_accepted": 188
+      }
+    }
+  },
+  "response_start_delta_seconds": 131.25,
+  "last_streamed_timing": {
+    "xhigh": {
+      "tokens": 386,
+      "seconds": 1197.7189999999246,
+      "prompt_ms": 389811.76,
+      "predicted_ms": 807842.19,
+      "draft_n": 199,
+      "draft_n_accepted": 186
+    },
+    "medium": {
+      "tokens": 486,
+      "seconds": 1198.765000000014,
+      "prompt_ms": 360636.516,
+      "predicted_ms": 838063.011,
+      "draft_n": 250,
+      "draft_n_accepted": 235
+    }
+  },
+  "limits": "The token counts align for timing. The two template renders and generated tokens differ."
+}

@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**17 December 09:00 IST. Close medium and bind the Bonsai Lantern controls.**
+`Medium` produced first code at 794.53 seconds and timed out. At the
+386-token boundary it was 177.36 seconds ahead of `xhigh`. Both used the
+full 256-token thinking cap. The thinking-off reference completed with
+6/6. Prepared three separate pristine Continue workspaces and verified
+the 4K Bonsai profile for the live file-recovery evaluation.
+[Matched effort report](../reports/2026-12-17-bonsai-four-file-xhigh.md) ·
+[Owned editor preflight](../reports/2026-12-17-bonsai-lantern-editor-preflight.json)
+
 **17 December 08:36 IST. Complete the xhigh effort measurement and advance to medium.**
 Bonsai's 256-token thinking cap activated and was exhausted. First code
 arrived at 925.78 seconds, after the thinking-off reference had already

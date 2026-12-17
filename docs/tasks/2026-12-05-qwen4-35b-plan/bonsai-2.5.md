@@ -1,5 +1,13 @@
 # Bonsai 2.5 27B · RTX 3080 experiment card
 
+**17 December. Close the matched reasoning pair.** `Medium` began code
+at 794.53 seconds versus 925.78 seconds for `xhigh`. Both spent the full
+256-token reasoning budget and timed out. Thinking off completed with
+6/6 checks. Three dedicated Continue workspaces are ready for the
+unchanged-rule, fallback-read and omitted-policy controls.
+[Pair results](../../../reports/2026-12-17-bonsai-four-file-xhigh.md) ·
+[Prepared workspaces](../../../reports/2026-12-17-bonsai-lantern-editor-preflight.json)
+
 **17 December. Compare xhigh with the completed non-thinking run.**
 With a native 256-token reasoning budget, `xhigh` emitted its first code
 at 925.78 seconds and timed out at 1,200 seconds. The same four source

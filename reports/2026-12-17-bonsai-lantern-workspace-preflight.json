@@ -1,0 +1,52 @@
+{
+  "model": "Bonsai 2.5 27B PTQ1_0",
+  "plan_sha256": "3b41e7cb2f775aa51d4c748396351ea36c45d8eb66b7104d31f296ddc426bec5",
+  "fixture_arms": {
+    "unchanged": {
+      "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+      ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+      ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+      "docs/rules/current.md": "02d5ea7eb594f1645c2110830c584be112aa52a181ebdcfe073b688a74d84244",
+      "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683"
+    },
+    "recovered": {
+      "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+      ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+      ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+      "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+      "docs/rules/index.md": "3b16ba1ab00be41e8c94207ba59701ed2b5aaec3457f563729a752e7459a6f04",
+      "docs/releases/lantern-cadence.md": "13216eeabd9ab74129d7322062de909c839dd662dbba76bbefdb06472b63f3c0"
+    },
+    "omitted": {
+      "AGENTS.md": "758581cbe0e7390289763097d4f6f886e418bfe180751c16834da2b92fb3e34f",
+      ".github/copilot-instructions.md": "a1dc2200ecd1301a835c176998af82728b42dd5ad5470dd237c565856472c8d4",
+      ".claude/CLAUDE.md": "71777b558c18898ef5fef36183d31c094afe447a5b51de7a9a59c88a8a48d09d",
+      "src/retry.py": "bc168f8014119b352f0c65bf3762c12e9781b755dd01755482357257dafd0683",
+      "docs/rules/index.md": "7750ad99dca8a738e76d5f388c1d1a9b6051a04e3c8d37d58658c932f557f9cd"
+    }
+  },
+  "active_model_report_sha256": "b6f8f257e0b4e28e37773b8e1743e24f30f3df18a09e988cd21a4f43deb3cbeb",
+  "verified_native_launch_sha256": "a9ce3cc0a0290885aa6396a76a5080e0522f4be80fc9029469d6a03685e4bc43",
+  "expected_scope": "Dedicated Continue workbench with only the exact root attached",
+  "next_action": "Qualify the live 4K context, then verify missing primary, fallback read, save and exact omission independently",
+  "context_tokens": 4096,
+  "request_deadline_seconds": 1200,
+  "launched_workbenches": 0,
+  "native_requests": 0,
+  "workspace_receipts": {
+    "unchanged": {
+      "initial_commit": "78f8992a8133750395a9dc32bed064428ec8c499",
+      "prepared_receipt_sha256": "6fc8dae650e879cb0a13032c231a5464f31b449a7c88274ad4e649081d86e416"
+    },
+    "recovered": {
+      "initial_commit": "bc2fba3051086e1e253d5dc506d08a3b603be26e",
+      "prepared_receipt_sha256": "d6f990a63423f0938fd2bc2a8797e630ea95b82c416628a5a19edfdab55cc852"
+    },
+    "omitted": {
+      "initial_commit": "e864ec259ae412aea88253e71c00af7defbea288",
+      "prepared_receipt_sha256": "6a3c3aecf54208fefe8f4f901bc6802b1750ede4ac920c10bdeadee2463455f3"
+    }
+  },
+  "launch_disposition": "prepared only",
+  "physical_roots_verified": true
+}
