@@ -1,0 +1,224 @@
+{
+  "schema": "local-coding-lab/gguf-quant-tokenizer-header-invariant-v1",
+  "header_only": true,
+  "full_weight_hashes_recomputed": false,
+  "native_model_requests": 0,
+  "inspector_sha256": "e70974cf24826a68a8a618b20df8fa770e8283a3c497ce6e8ef95f589a18b831",
+  "groups": [
+    {
+      "family": "Qwen3.5 0.8B",
+      "same_encoded_tokenizer_fields": true,
+      "differing_tokenizer_fields": [],
+      "same_tensor_names_and_shapes": true,
+      "artifacts": [
+        {
+          "quant": "Q4_K_M",
+          "artifact_filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+          "observed_bytes": 532517120,
+          "pinned_full_weight_sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+          "prior_identity_record_sha256": "c5a82c4bd41d191b9745670c12af9316f2ae231718979d56272ccfa279f323a1",
+          "previous_bounded_header_hash_matched": null,
+          "encoded_tokenizer_sha256": "de52c444b498639f223b2644bf2b7fbdc7c8b2d94dde00754e6444ad69ca6619",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "a59ed4bb8c2c5809a9ce559824a5c233c7a7cfe2f4bd43e00e522361a81843c0",
+            "tokenizer.chat_template": "c12ece154a1c421f0a3e765584491ed0786239be4209ac008edbcb4084182c95"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35"
+          },
+          "tensor_names_and_shapes_sha256": "2bf22eda9172c1ba515c03c0b191c61a11a34b744bf44014b4fe29eae8ce96d4",
+          "tensor_type_set": [
+            0,
+            8,
+            12,
+            13,
+            14
+          ],
+          "tensor_count": 320,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start_bytes": 10961920
+        },
+        {
+          "quant": "Q6_K",
+          "artifact_filename": "Qwen3.5-0.8B-Q6_K.gguf",
+          "observed_bytes": 639029504,
+          "pinned_full_weight_sha256": "8408c5c222111cec253682b49eece2a02ed641ded68490001ec4ee160e71098e",
+          "prior_identity_record_sha256": "2044dd12c47633e42996d6b13dc0fc69e329481119e22afb8e16cbb36dc951b5",
+          "previous_bounded_header_hash_matched": null,
+          "encoded_tokenizer_sha256": "de52c444b498639f223b2644bf2b7fbdc7c8b2d94dde00754e6444ad69ca6619",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "a59ed4bb8c2c5809a9ce559824a5c233c7a7cfe2f4bd43e00e522361a81843c0",
+            "tokenizer.chat_template": "c12ece154a1c421f0a3e765584491ed0786239be4209ac008edbcb4084182c95"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35"
+          },
+          "tensor_names_and_shapes_sha256": "2bf22eda9172c1ba515c03c0b191c61a11a34b744bf44014b4fe29eae8ce96d4",
+          "tensor_type_set": [
+            0,
+            8,
+            14
+          ],
+          "tensor_count": 320,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start_bytes": 10961920
+        },
+        {
+          "quant": "Q8_0",
+          "artifact_filename": "Qwen3.5-0.8B-Q8_0.gguf",
+          "observed_bytes": 811843840,
+          "pinned_full_weight_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+          "prior_identity_record_sha256": "d1e17ce43563865f9de0b7731bcbd9b7967ecb0a052ccaabde274f0e0c3897ac",
+          "previous_bounded_header_hash_matched": null,
+          "encoded_tokenizer_sha256": "de52c444b498639f223b2644bf2b7fbdc7c8b2d94dde00754e6444ad69ca6619",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "a59ed4bb8c2c5809a9ce559824a5c233c7a7cfe2f4bd43e00e522361a81843c0",
+            "tokenizer.chat_template": "c12ece154a1c421f0a3e765584491ed0786239be4209ac008edbcb4084182c95"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35"
+          },
+          "tensor_names_and_shapes_sha256": "2bf22eda9172c1ba515c03c0b191c61a11a34b744bf44014b4fe29eae8ce96d4",
+          "tensor_type_set": [
+            0,
+            8
+          ],
+          "tensor_count": 320,
+          "metadata_end_bytes": 10943082,
+          "tensor_data_start_bytes": 10961920
+        }
+      ]
+    },
+    {
+      "family": "Ternary Bonsai 2.5 27B",
+      "same_encoded_tokenizer_fields": true,
+      "differing_tokenizer_fields": [],
+      "same_tensor_names_and_shapes": true,
+      "artifacts": [
+        {
+          "quant": "PTQ1_0",
+          "artifact_filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+          "observed_bytes": 5993834848,
+          "pinned_full_weight_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+          "prior_identity_record_sha256": "54d4de0790421cce25883441bbd646b152cb5e1653346d148dc6198ac60123a7",
+          "previous_bounded_header_hash_matched": true,
+          "encoded_tokenizer_sha256": "f413dcbae37450cbd3ed2f0f5b73d7450b24b84b827ec1e6b4914aa0151727e3",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.bos_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.add_bos_token": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe",
+            "tokenizer.chat_template": "c404dfab2b64d4f598d72940ade0e0a1a42cc1dda4ce69a32b85dabc74207280"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35",
+            "tokenizer.ggml.add_bos_token": false
+          },
+          "tensor_names_and_shapes_sha256": "60f68f82183301c30f7a0b5ea558a3b552a0572ffbfa3d2131d3054c75d0e33f",
+          "tensor_type_set": [
+            0,
+            143
+          ],
+          "tensor_count": 851,
+          "metadata_end_bytes": 11070631,
+          "tensor_data_start_bytes": 11120992
+        },
+        {
+          "quant": "PQ2_0",
+          "artifact_filename": "Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+          "observed_bytes": 7253354848,
+          "pinned_full_weight_sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+          "prior_identity_record_sha256": "54d4de0790421cce25883441bbd646b152cb5e1653346d148dc6198ac60123a7",
+          "previous_bounded_header_hash_matched": true,
+          "encoded_tokenizer_sha256": "f413dcbae37450cbd3ed2f0f5b73d7450b24b84b827ec1e6b4914aa0151727e3",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.bos_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.add_bos_token": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe",
+            "tokenizer.chat_template": "c404dfab2b64d4f598d72940ade0e0a1a42cc1dda4ce69a32b85dabc74207280"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35",
+            "tokenizer.ggml.add_bos_token": false
+          },
+          "tensor_names_and_shapes_sha256": "60f68f82183301c30f7a0b5ea558a3b552a0572ffbfa3d2131d3054c75d0e33f",
+          "tensor_type_set": [
+            0,
+            142
+          ],
+          "tensor_count": 851,
+          "metadata_end_bytes": 11070631,
+          "tensor_data_start_bytes": 11120992
+        },
+        {
+          "quant": "Q2_0",
+          "artifact_filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+          "observed_bytes": 7673194848,
+          "pinned_full_weight_sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+          "prior_identity_record_sha256": "54d4de0790421cce25883441bbd646b152cb5e1653346d148dc6198ac60123a7",
+          "previous_bounded_header_hash_matched": true,
+          "encoded_tokenizer_sha256": "f413dcbae37450cbd3ed2f0f5b73d7450b24b84b827ec1e6b4914aa0151727e3",
+          "tokenizer_field_sha256": {
+            "tokenizer.ggml.model": "35b5fa96b5f7fc8c0addda0366ee9029c0e3f4c0fb1b604032bc88054dc127a6",
+            "tokenizer.ggml.pre": "0eec5afe652b51a6f219feb6fd8f3975d782abde075ba8c55cd875280dd21355",
+            "tokenizer.ggml.tokens": "869290532de410966a10d91ac7ae4732e0b2cd4e922526eb80721e2cb9c12e63",
+            "tokenizer.ggml.token_type": "4bddc4d296effefebabd3a691aae0da83cfda957a7609e395a20ee1e6b5dc018",
+            "tokenizer.ggml.merges": "7f25b97883a9768c07745d8c6c2ea8bcf732391d28db490ea3308472e5906e01",
+            "tokenizer.ggml.eos_token_id": "2b0547c6fd6bc4dd9d5f3566dc0921aba18beb176bd8a830ed548053ff846530",
+            "tokenizer.ggml.padding_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.bos_token_id": "f099a39272b432c161b735a5509b9bec426cc05f9057cb03faa5c83904ff1bb7",
+            "tokenizer.ggml.add_bos_token": "e16ab60aa1eeb7074ca590e8a95bc4ce6264aa74f4f79359e580ede60b892bbe",
+            "tokenizer.chat_template": "c404dfab2b64d4f598d72940ade0e0a1a42cc1dda4ce69a32b85dabc74207280"
+          },
+          "tokenizer_policy": {
+            "tokenizer.ggml.model": "gpt2",
+            "tokenizer.ggml.pre": "qwen35",
+            "tokenizer.ggml.add_bos_token": false
+          },
+          "tensor_names_and_shapes_sha256": "60f68f82183301c30f7a0b5ea558a3b552a0572ffbfa3d2131d3054c75d0e33f",
+          "tensor_type_set": [
+            0,
+            42
+          ],
+          "tensor_count": 851,
+          "metadata_end_bytes": 11070631,
+          "tensor_data_start_bytes": 11120992
+        }
+      ]
+    }
+  ]
+}

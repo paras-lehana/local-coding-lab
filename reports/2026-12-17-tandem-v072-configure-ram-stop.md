@@ -23,3 +23,7 @@ performance still requires the same-weight upstream comparisons.
 
 [Sealed configure and retry evidence](2026-12-17-tandem-v072-configure-ram-stop.json) ·
 [Exact source pins](2026-12-16-tandem-v072-windows-source-stage.md)
+
+A later owned configure completed and its generated graph validated 344
+actions. The incremental build now has 33 preserved output entries.
+[Later configure and build checkpoint](2026-12-17-tandem-v072-configured-build-checkpoint.md)

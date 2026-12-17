@@ -13942,3 +13942,54 @@ in the same weighted trial. Retain the automatic default reference.
 ```text
 Fast cache decay helped when expert routes kept changing and hurt when the same experts stayed hot. The Windows planner reproduced both outcomes on two builds. Compare automatic defaults before trying a fixed faster decay on real coding prompts.
 ```
+
+## 17 December · Complete Tandem configure and verify quant input metadata
+
+### A. Request
+
+Continue the native runtime and quant comparisons in the next available
+resource window and preserve useful partial progress.
+
+### B. Method
+
+Reused the pinned SM86 configure recipe in a fresh owned Job after eight
+qualifying samples. Validated the generated Ninja graph and ran the serial
+build with the existing running floors. After a clean stop and more launch
+headroom, resumed the same graph from its original Ninja log. Separately
+hashed the stored tokenizer fields of six installed GGUFs without loading
+a model.
+
+### C. Results
+
+CMake completed in 29.73 seconds and the Ninja dry run verified 344 actions.
+The first build preserved 33 output entries before hitting the physical RAM
+floor. The incremental retry stopped at the commit floor and preserved the
+same log. Qwen3.5 0.8B Q4, Q6 and Q8 match on all eight tokenizer fields.
+The three Bonsai packings match on their ten fields. Tensor names and shapes
+match within both model families.
+[Build receipts](../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md) ·
+[GGUF metadata results](../reports/2026-12-17-gguf-quant-tokenizer-header-invariants.md)
+
+### D. Additional findings
+
+The Tandem retry needs more commit as well as physical headroom for a CUDA
+compile action. The compact quant results establish equal stored metadata.
+A serving template override remains independently observable.
+
+### E. Pending
+
+Resume the incremental build from the preserved graph, verify the linked
+runtime and run the same-GGUF comparison. Collect the exact compact Qwen
+literal answers at Q4 and Q6 and resume the larger editor tests as admitted.
+
+### F. Follow-up
+
+Use the GGUF fingerprint option to verify tokenizer, merges and embedded
+template invariants before comparing future packings. Record the actual
+rendered requests from the serving runtime independently.
+
+### G. Manager copy
+
+```text
+Tandem now has a verified Windows build graph and preserved compiled outputs. The link still needs more headroom. Qwen's three compact quants and Bonsai's three packings each use identical stored tokenizers and chat templates, so the next within-family comparisons can hold those inputs fixed.
+```

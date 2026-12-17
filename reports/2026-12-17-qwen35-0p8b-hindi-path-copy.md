@@ -26,3 +26,7 @@ monitored events. Initial Q4_K_M and Q6_K admission attempts peaked at
 4.13 and 4.06 GiB. Separate 40-sample watches peaked at 3.21 and 2.26 GiB,
 below the shared 4.25 GiB entry floor. Both lower-precision files still owe
 their native comparisons. [Closed admission watches](2026-12-17-qwen35-0p8b-hindi-quant-capacity-retry.json)
+
+The installed Q4, Q6 and Q8 files match byte for byte on all eight encoded
+tokenizer and chat-template fields. The native rendered requests and literal
+answers for Q4 and Q6 remain pending. [Exact header comparison](2026-12-17-gguf-quant-tokenizer-header-invariants.md)

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from hashlib import sha256
 import json
 from pathlib import Path
 import struct
@@ -47,22 +48,43 @@ def read_value(stream: BinaryIO, kind: int, retain: bool) -> Any:
     raise ValueError(f'Unknown GGUF metadata type {kind}')
 
 
+def field_sha256(stream: BinaryIO, start: int, end: int, available_bytes: int) -> str:
+    """Hash one encoded metadata value without retaining its array in memory."""
+    if not start < end <= available_bytes:
+        raise ValueError('Metadata field extends beyond available bytes')
+    stream.seek(start)
+    digest = sha256()
+    remaining = end - start
+    while remaining:
+        chunk = stream.read(min(remaining, 65536))
+        if not chunk:
+            raise ValueError('Truncated GGUF metadata field')
+        digest.update(chunk)
+        remaining -= len(chunk)
+    return digest.hexdigest()
+
+
 def inspect(path: Path, total_bytes: int | None = None, *,
-            include_tokenizer_scalars: bool = False) -> dict:
+            include_tokenizer_scalars: bool = False,
+            include_tokenizer_fingerprints: bool = False) -> dict:
     """Inspect a local GGUF file or a saved bounded header."""
     with path.open('rb') as stream:
-        return inspect_stream(stream, path.stat().st_size, total_bytes,
-                              include_tokenizer_scalars=include_tokenizer_scalars)
+        return inspect_stream(
+            stream, path.stat().st_size, total_bytes,
+            include_tokenizer_scalars=include_tokenizer_scalars,
+            include_tokenizer_fingerprints=include_tokenizer_fingerprints)
 
 
 def inspect_stream(stream: BinaryIO, available_bytes: int,
                    total_bytes: int | None = None, *,
-                   include_tokenizer_scalars: bool = False) -> dict:
+                   include_tokenizer_scalars: bool = False,
+                   include_tokenizer_fingerprints: bool = False) -> dict:
     """Read metadata and tensor descriptors from a seekable binary prefix.
 
-    The optional fields expose BOS/EOS/EOT IDs and tokenizer policies for
-    qualification. They do not establish vocabulary or tokenizer equivalence.
-    The declared full size can exceed the prefix size for range inspection.
+    Scalar fields expose tokenizer policies and special token IDs. Optional
+    fingerprints compare the encoded field types and payloads, including arrays.
+    Runtime rendering still depends on the loader and request settings. The
+    declared full size can exceed the available prefix for range inspection.
     """
     if stream.read(4) != b'GGUF':
         raise ValueError('Not a GGUF file')
@@ -73,16 +95,24 @@ def inspect_stream(stream: BinaryIO, available_bytes: int,
     if count > 10000:
         raise ValueError('Unexpected metadata count')
     result = {'gguf_version': version, 'tensor_count': tensors}
+    fingerprints = {}
     for _ in range(count):
         key = read_value(stream, 8, True)
+        field_start = stream.tell()
         kind = read_number(stream, 'I')
         keep = (not key.startswith('tokenizer.') or 'chat_template' in key
                 or (include_tokenizer_scalars and kind != 9))
         value = read_value(stream, kind, keep)
         if keep:
             result[key] = value
+        if include_tokenizer_fingerprints and key.startswith('tokenizer.'):
+            if key in fingerprints:
+                raise ValueError('Duplicate GGUF tokenizer metadata field')
+            fingerprints[key] = field_sha256(stream, field_start, stream.tell(), available_bytes)
     if stream.tell() > available_bytes:
         raise ValueError('Metadata extends beyond available bytes')
+    if include_tokenizer_fingerprints:
+        result['tokenizer_field_sha256'] = fingerprints
     result['metadata_end_bytes'] = stream.tell()
     if tensors > 100000:
         raise ValueError('Unexpected tensor count')
@@ -121,13 +151,17 @@ def main() -> None:
     parser.add_argument(
         '--include-tokenizer-scalars', action='store_true',
         help='Include tokenizer IDs/policy strings; skip vocabulary/merge arrays')
+    parser.add_argument(
+        '--include-tokenizer-fingerprints', action='store_true',
+        help='Hash each encoded tokenizer metadata field, including vocabulary and merges')
     args = parser.parse_args()
     if args.output.exists():
         parser.error('Output already exists')
     args.output.parent.mkdir(parents=True, exist_ok=True)
     metadata = inspect(
         args.model, args.total_bytes,
-        include_tokenizer_scalars=args.include_tokenizer_scalars)
+        include_tokenizer_scalars=args.include_tokenizer_scalars,
+        include_tokenizer_fingerprints=args.include_tokenizer_fingerprints)
     args.output.write_text(json.dumps(metadata, indent=2), encoding='utf-8')
 
 

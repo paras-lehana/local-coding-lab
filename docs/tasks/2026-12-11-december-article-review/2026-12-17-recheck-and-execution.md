@@ -375,13 +375,27 @@ working sets. No lab-owned engine or compiler remained to release. The
 watch archive SHA-256 is
 `72988c1c85080487049f0a7b7c7542e5de0b55e0a9f21ee3b5a65d3de55206f1`.
 
+**Compact quant input preflight.** Qwen3.5 0.8B Q4, Q6 and Q8 match on all
+eight encoded tokenizer fields, including their stored chat template. The
+three Bonsai packings match across ten tokenizer fields. The tensor names
+and shapes are also the same within each family. These header measurements
+confirm which model-side input controls are held fixed. Continue to verify
+the actual template arguments and rendered requests when the native runs
+start. [Exact header comparison](../../../reports/2026-12-17-gguf-quant-tokenizer-header-invariants.md)
+
+**Tandem v0.7.2 Windows configure passed.** The complete generated SM86
+graph was validated with 344 dry-run actions. Two serial build scopes closed
+at the RAM and commit floors respectively. Keep the hash-pinned graph and
+33 logged output paths for incremental resumption. The linked server and
+weighted comparison remain pending. [Configure and build checkpoint](../../../reports/2026-12-17-tandem-v072-configured-build-checkpoint.md)
+
 | Lane | Done | Open and decision |
 |---|---|---|
 | Qwen4 35B | Real six-file grounding 9/9 facts and 8/8 citations. One saved Continue patch, 6/6 behavior groups. A stock/compact-scheduler greeting pair and cache sizing controls also completed. | First eligible editor slot goes to the held-out changed-rule exercise. Verify a fresh successful read, a second saved patch and behavior in the dedicated workspace. Then repeat the matching Copilot check. |
 | Qwen4 precision and context | Q4 artifact is known. Installed Q4 package 32.90 GB. Published Q5/Q6 and GSQ-RCO choices are documented with lookup and storage dependencies. | Fix the exact lookup tensor and MTP state before changing trunk precision. Grade the same short code and long changed-rule packet at Q4, Q5 and Q6 as space permits. Use a separate IQ3_XXS deployment arm. Its BF16-table publisher score does not carry over to an arm with a Q8 table. [Storage and table proof](../../../reports/2026-12-12-qwen4-gsq-publisher-table-and-kv-preflight.json) |
 | Qwen3.8 Flash-Next | Prior exploration established a historical reference and specific capacity/incident evidence. | Compare the same saved-edit fixture as Qwen4 after qualified stock serving, exact artifact restoration and sufficient disk. Pair original Alex A T=1 and T=2 with bare stock and measure time to correct code. Only advance T=3 or the merged overlay after T=2 evidence. Keep Swift 1.5 and other re-trained checkpoints distinct. |
 | Inkling and Bonsai | Both have isolated Python behavior results, including Bonsai's 34/34 TTL/LRU and Compact32's 6/6 four-source merge at 32 and 128 reasoning tokens. Both capped Bonsai reasoning arms reached the frozen deadline. | Test actual file use, failed-read recovery, changed-rule save and exact Hindi literals. Compare Prism PTQ1_0/PQ2_0 and stock Q2_0 with sampling verified. Choose a fine-tune experiment if a repeated residual failure survives these controls and a disjoint held-out set is available. |
-| Tandem and Strata | Tandem v0.7.2 source and Windows compiler preflight are verified. Its first owned configure stopped at the physical RAM guard. Strata v0.2.33 package and SM86 route are pinned. | Finish the configure at the existing **12.25 GiB** commit gate with enough free physical RAM to keep its monitor above **3.35 GiB**. Then use current upstream cache off/on and Tandem on identical GGUF with drafting off. Strata Compact v2 needs about **38.87 GiB** free including reserve, and the compatible route needs separate admission. Keep the packed comparison labeled as a deployment comparison when file bytes differ. |
+| Tandem and Strata | Tandem v0.7.2 has a verified SM86 Ninja graph and 33 completed output entries. Strata v0.2.33 package and SM86 route are pinned. | Resume the serial build with headroom for the CUDA compile, then compare current upstream cache off/on and Tandem with identical GGUF and drafting off. Strata Compact v2 needs **38.87 GiB** free including reserve, and the compatible route needs separate admission. Keep the packed comparison labeled as a deployment comparison when file bytes differ. |
 | Small and multilingual controls | Bolt, LFM3, Sarvam-M and other small models already have native evidence. Bolt's latest four-file code passed 6/6. Its separate image omission exposed fabricated fields. Sarvam-M's raw code failed and its extracted fragment passed 1/6. | Try the next admitted compact control on the frozen benchmark. Follow Sarvam-M with the correct-answer and missing-source checks, then a real file-read/changed-rule test where its client can supply compatible tool results. |
 | Qwen “435B” | The body and the publisher list identify Qwen4-35B-A3B. | A separate 435B entry requires a verified publisher artifact. The theoretical weight floor for a literal 435B at two bits is about 101.3 GiB, before metadata, context and work buffers. A hypothetical SSD-backed run would require its own compatible pack and verified runtime. [Publisher releases](https://github.com/QwenLM/Qwen4#news) |
 

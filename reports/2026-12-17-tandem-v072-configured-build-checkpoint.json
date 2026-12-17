@@ -1,0 +1,95 @@
+{
+  "schema": "local-coding-lab/tandem-v072-configure-completed-build-checkpoint-v1",
+  "source_commit": "8a4d3518991f087e087a18d7a988af05f3be41bc",
+  "configure": {
+    "started_utc": "2026-12-17T11:53:49.490822+00:00",
+    "seconds_including_cleanup": 29.734,
+    "status": "exited",
+    "exit_code": 0,
+    "sha256": "6d326f4072901f8fac0d76113305126424e17fdd49f899b13184a337d47d91a3",
+    "process_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "peak_job_commit_mib": 286.387,
+    "closed_owned_process_tree": true
+  },
+  "ninja_dry_run": {
+    "started_utc": "2026-12-17T11:54:19.237336+00:00",
+    "seconds_including_cleanup": 0.406,
+    "status": "exited",
+    "exit_code": 0,
+    "sha256": "937483da1cdd51cfa9ab8f2ba171488cffbc66dab0d4b48d118e9f2ae1d1f950",
+    "process_log_sha256": "cf17bbff940196182b10f7650beea1f6d48ef8e26edff281d2ac04a9dd5eea65",
+    "peak_job_commit_mib": 7.102,
+    "closed_owned_process_tree": true
+  },
+  "configure_admission": {
+    "outcomes": {
+      "configure": {
+        "outcome": "configured-and-graph-checked",
+        "job_helper_sha256": "9ef1c1e5c2fbe5dfdc29862bfde1ac9c9e826e305ce2d84ef2b6597f8cb2b7c0",
+        "graph_files": {
+          "CMakeCache.txt": "5bc44a623b0188ef8278a9196a650e0226e3c113c3f7ad77bf0587c00baa69b1",
+          "build.ninja": "f828307e1bf07f0c9caf6308385f59eba8c7b9f3bade1eb6bf67f8f091514c99",
+          "compile_commands.json": "837c09637d20aab539ee95a31aa554579d8000cd1f44ba87c32fd78e3257408f"
+        }
+      }
+    },
+    "samples": 15,
+    "peak_compile_streak": 8,
+    "peak_compact_streak": 0,
+    "available_ram_gib": [
+      3.74,
+      3.934
+    ],
+    "available_commit_gib": [
+      12.59,
+      12.804
+    ],
+    "samples_sha256": "76c721942ec63d2da3f4a4192521791cfea0ab32c388aebdec6ba7e63f16d5b6"
+  },
+  "planned_ninja_actions_at_configure": 344,
+  "first_build": {
+    "owned_job": {
+      "started_utc": "2026-12-17T11:55:25.220990+00:00",
+      "seconds_including_cleanup": 58.125,
+      "status": "observer-stop",
+      "exit_code": 3758096385,
+      "sha256": "ea8ebbb8465e2f294bf95ccabb527572703b0cee7fa968aef03b5acbf1651bfc",
+      "process_log_sha256": "e5ae82146ca45ecfebab5e7dbac0de9f09cae2c989c1d1b6b6e574fa37a2a550",
+      "peak_job_commit_mib": 480.762,
+      "closed_owned_process_tree": true
+    },
+    "resource_samples_sha256": "342026f6b40cc1599f6bb9ea84b858c64ed04ae6d43637c1c4b3e17fa0914950",
+    "sample_count": 194,
+    "triggered_floors": [
+      "available-physical-ram"
+    ],
+    "last_available_ram_gib": 3.3465,
+    "last_available_commit_gib": 12.2205,
+    "command_sha256": "ac563cf1d4160ea822d945d26a7b48524294e020830b094630365317407be050"
+  },
+  "incremental_retry": {
+    "owned_job": {
+      "started_utc": "2026-12-17T11:58:55.532183+00:00",
+      "seconds_including_cleanup": 13.453,
+      "status": "observer-stop",
+      "exit_code": 3758096385,
+      "sha256": "8bda97184757b34f16962eb097132e7fd933fbdaaa5272934bcf63088e9459da",
+      "process_log_sha256": "9229c1e61d7ec8fe8d47f5dfdfe10f1e0b078e0f1586ab19c4635560200b5390",
+      "peak_job_commit_mib": 671.961,
+      "closed_owned_process_tree": true
+    },
+    "resource_samples_sha256": "38494e01405ff299cd0b4593aa2e4235437884f6ef6569fa41de631dc4d3448a",
+    "sample_count": 52,
+    "triggered_floors": [
+      "available-commit"
+    ],
+    "last_available_ram_gib": 3.4209,
+    "last_available_commit_gib": 11.988,
+    "command_sha256": "229c3f8d83882a76b5c02fd1ce02cd837b2ef5c323f0252dfc5c1dae65229e8f"
+  },
+  "linked_server_available": false,
+  "ninja_log_sha256": "f2ede854cce0a5353f14d003089fd5933b2b2e97f5c260b48a630292092112d6",
+  "completed_output_entries_preserved": 33,
+  "additional_logged_outputs_during_retry": 0,
+  "runtime_model_requests": 0
+}

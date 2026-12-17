@@ -1,6 +1,7 @@
 """Verify tokenizer qualification reads without loading model tensors."""
 from __future__ import annotations
 
+from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
 import struct
@@ -75,6 +76,27 @@ class TokenizerMetadataTests(unittest.TestCase):
             path.write_bytes(inert_header()[:-1])
             with self.assertRaisesRegex(ValueError, 'Truncated GGUF string'):
                 gguf_metadata.inspect(path, include_tokenizer_scalars=True)
+
+    def test_fingerprint_covers_array_type_and_exact_token_bytes(self) -> None:
+        original = inert_header()
+        encoded_tokens = struct.pack('<IIQ', 9, 8, 2) + gguf_string('नमस्ते') + gguf_string('x')
+        changed = original.replace(encoded_tokens, encoded_tokens[:-1] + b'y')
+        scan = lambda data: gguf_metadata.inspect_stream(
+            BytesIO(data), len(data), include_tokenizer_fingerprints=True)
+        first = scan(original)['tokenizer_field_sha256']
+        last = scan(changed)['tokenizer_field_sha256']
+        self.assertEqual(first['tokenizer.ggml.tokens'], sha256(encoded_tokens).hexdigest())
+        self.assertEqual({key for key in first if first[key] != last[key]},
+                         {'tokenizer.ggml.tokens'})
+        self.assertNotIn('tokenizer_field_sha256',
+                         gguf_metadata.inspect_stream(BytesIO(original), len(original)))
+
+    def test_fingerprint_respects_supplied_prefix_limit(self) -> None:
+        header = inert_header()
+        cutoff = header.index(b'tokenizer.ggml.merges') - 1
+        with self.assertRaisesRegex(ValueError, 'Metadata field extends'):
+            gguf_metadata.inspect_stream(BytesIO(header), cutoff,
+                                         include_tokenizer_fingerprints=True)
 
     def test_bounded_stream_uses_declared_full_size_for_tensor_spans(self) -> None:
         """A range need only contain the header, with a complete directory."""
