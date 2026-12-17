@@ -6,6 +6,8 @@ Detailed reusable experiment evidence remains in the repository's `reports/`.
 
 | Date | Task | Status | Report |
 |---|---|---|---|
+| 2026-12-18 | Greeting and fresh root instructions | Two controlled sessions. One extra title call, old automatic rule and correct explicit read. | [Greeting](../../reports/2026-12-18-continue-title-and-fresh-read.md) |
+| 2026-12-18 | Source routing, client budgets and repeated reads | 25 controlled sessions, 214 requests and 164 tool returns. | [Results and local checkers](../../reports/2026-12-18-continue-linked-rules.md) |
 | 2026-12-18 | Flash-Next adapter evidence | Recomputed five published suites. Seventeen of 18 new LiveCodeBench successes came after a stock cap. | [Output-limit analysis](../../reports/2026-12-18-flash-loop-output-limits.md) |
 | 2026-12-18 | Search and direct reads | 22 isolated Continue sessions. Path separator control recovered five cases. Both searches missed hidden rules. | [Paired results](../../reports/2026-12-18-continue-search-and-read.md) |
 | 2026-12-18 | Repetition in four model families | 22 archived trials. Five Qwen3.5 Q6 runs repeated identical results while the original instruction was still present. | [Expanded comparison](../../reports/2026-12-18-lantern-read-repetition.md) |

@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**18 December · What reaches the model.** [25 client tests](../../reports/2026-12-18-continue-linked-rules.md)
+found that automatic instructions could stay stale after a disk
+edit. Both 4K and 128K missed a late rule through a whole-file read.
+Explicit lines worked in both. [Two short exchanges](../../reports/2026-12-18-continue-title-and-fresh-read.md)
+identified an extra title call after the greeting. Measure each
+request's actual content and role when transferring a performance
+claim between apps.
+
 **18 December · The strongest new evidence about the 268 MiB overlay.**
 A [recount of 1,462 published output records](../../reports/2026-12-18-flash-loop-output-limits.md) shows
 17 of 18 LiveCodeBench recoveries followed a stock output limit.

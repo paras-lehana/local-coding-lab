@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · Linked-file and client controls complete.**
+[25 Windows sessions](../../../reports/2026-12-18-continue-linked-rules.md) tested rule
+loading, policy replacement, fallback, withdrawal, misleading
+alternatives, a long policy and third-read warnings. [Two more](../../../reports/2026-12-18-continue-title-and-fresh-read.md)
+tested the greeting and an explicit root reread. The total is 86
+completed scripted client sessions. The follow-up request still
+carried the old automatic marker after the edit. The direct tool
+returned the new text. No changes to native scores.
+
+| Status | Work |
+|---|---|
+| Confirmed | The Qwen4 counter matched three complete archived native token vectors. The six ordinary projects plus the range controls were tested at 4,096 and 131,072. The repeat checker found the five archived loops while the user turn was present. |
+| Next client work | Compare the same saved change in an existing chat, fresh chat and reloaded window. Verify the appropriate Copilot and remote provider paths independently. Test discovery of the correct span when the endpoint is not given line numbers. |
+| Next native work | After the documented hardware review and changed-condition qualification, repeat the Qwen4 3 GiB saved edit with a changed rule. Verify exact final source, turn and file, then compare effort and cache settings, Flash-Next stock and adapter budgets, and Tandem. Preserve the original incident and all open checklists. |
+
 **18 December · Flash-Next overlay review complete.**
 [731 publisher pairs](../../../reports/2026-12-18-flash-loop-output-limits.md) show a net seven
 more correct answers, with concentrated gains on tasks where the

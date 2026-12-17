@@ -1,5 +1,15 @@
 # Local Coding Lab
 
+**Coding with instruction files in Windows Continue?** In the
+[linked rule tests](reports/2026-12-18-continue-linked-rules.md), the initial request included
+`AGENTS.md` and skipped the bodies of linked files. An explicit
+read recovered the edited revision while the system message still
+held the old one. [Two greeting checks](reports/2026-12-18-continue-title-and-fresh-read.md)
+also isolated the extra call for a title. Use the local
+[Qwen4 prompt counter](scripts/measure_qwen4_request.py) and
+[repeated-read checker](scripts/check_continue_progress.py) on
+saved requests. Both keep the text on your computer.
+
 **If your coding assistant misses a rule, check the search result first.**
 [22 Windows editor checks](reports/2026-12-18-continue-search-and-read.md)
 found that stock Continue search returned a match in 3 of 10 positive

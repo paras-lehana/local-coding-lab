@@ -1,5 +1,13 @@
 # Models: results, configurations and individual records
 
+**18 December · What the agent actually receives.**
+[25 Windows client checks](../reports/2026-12-18-continue-linked-rules.md) verified automatic
+instructions, linked reads, late policies and repetition warnings.
+[Two further sessions](../reports/2026-12-18-continue-title-and-fresh-read.md) isolated the title
+request. The Qwen4 renderer matched three earlier native token
+vectors and the warning tool recognized five archived compact
+Qwen loops. No model rank or native configuration changed.
+
 **18 December · Flash-Next two-pass adapter.**
 The [published FP8 results](../reports/2026-12-18-flash-loop-output-limits.md) include 18
 newly correct LiveCodeBench answers, of which 17 followed a stock

@@ -1,5 +1,15 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Request sizes in Continue](../../../reports/2026-12-18-continue-linked-rules.md).**
+The offline renderer matched three earlier native prompts down to
+the token IDs. A new scripted changed-policy request used 2,094 input
+tokens at both 4K and 128K. A moved policy used 2,248. The 128K
+whole-file reader could still omit the new rule at byte 100,000.
+An exact range restored it. A [fresh greeting](../../../reports/2026-12-18-continue-title-and-fresh-read.md)
+used 816 input tokens and the default client made one extra title
+call. These results measure delivery and estimated input, with no
+new Qwen answer or speed measurement.
+
 **18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** The Q4 experts4 high/512 answer passed all six ordinary and fractional traces. It lost a live value on both large-integer prefixes, giving 6/12 overall and 3/5 on the earlier clock checks. It alone rejected both a NaN lifetime and a Boolean capacity. Retest an explicit integer-preserving implementation before using this code. The original 34/34 score stays separate. This was a replay of returned code.
 
 **17 December · Continue read both files but missed the save.**

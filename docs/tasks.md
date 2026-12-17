@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+**18 December · Follow the linked instructions after a change.**
+
+| Request | Status | Evidence and next decision |
+|---|---|---|
+| Test linked instructions and missing sources | Client phase measured | [25 sessions](../reports/2026-12-18-continue-linked-rules.md). Verify current file returns even with 128K. Repetition warnings recovered all five historical loops. |
+| Understand greeting overhead | Client phase measured | [Matched title settings](../reports/2026-12-18-continue-title-and-fresh-read.md) isolated a single extra call arriving after the greeting stream. |
+| Recover disk space | Verified | Removed 88 byte-identical compiled script cache copies from closed lab profiles. Kept a reference and verified the original receipts. Recovered 1.34 GiB of logical disk space. |
+| Continue the campaign | Open | Check fresh sessions and provider-specific delivery. Keep the original interrupted profile closed. [Current position](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position). |
+
 **18 December · Recount the Flash-Next blog's paired evidence.**
 [731 public pairs](../reports/2026-12-18-flash-loop-output-limits.md) and twelve data pins verified locally
 and from a fresh download. Separate output-limit recovery from

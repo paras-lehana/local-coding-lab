@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**18 December · Client and offline controls.**
+[Linked rules and repetition](../reports/2026-12-18-continue-linked-rules.md) account for
+214 requests and 164 tool returns. The [title comparison](../reports/2026-12-18-continue-title-and-fresh-read.md)
+adds seven requests including two file returns. With the 59 earlier
+client sessions the total is now **86**. These scripted controls add
+zero inference attempts to the 3,007 native and diagnostic records.
+Do not assign a model a new file-following score on this basis.
+
 **18 December · External Flash-Next evidence.** [Five-suite table](../reports/2026-12-18-flash-loop-output-limits.md)
 and [finish groups](../reports/2026-12-18-flash-loop-output-limits.json) recount the original
 publisher's T1 and T2 pass labels, lengths, output tokens and times.

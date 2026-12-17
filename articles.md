@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Applying the app and context advice to real editor traffic.**
+
+| Question from the hosting articles | Local finding | What to measure next |
+|---|---|---|
+| Does a larger window preserve a long policy? | [At 4K and 128K](reports/2026-12-18-continue-linked-rules.md) both full-file reads missed a late change. Only the smaller profile returned a size error. Both line reads recovered the update. | Verify the requested source revision and end of the file before comparing model recall. |
+| Can a simple greeting generate more work? | [Two matched greetings](reports/2026-12-18-continue-title-and-fresh-read.md) gave identical main requests. The default client sent a separate 91-token title prompt after the reply. | Separate title traffic, cold prefill, reasoning and first visible text on a real model. |
+
 **18 December · Does the 268 MiB overlay fix excessive thinking?**
 
 | Article | What the underlying data show | Local decision |
