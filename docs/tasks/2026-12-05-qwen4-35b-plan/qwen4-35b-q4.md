@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Copilot versus the tested slot](../../../reports/2026-12-18-editor-slot-budget.md).**
+The largest completed slot in the frozen ledger was 16,384. The peak
+remote request projected to 90,047 with the requested reply. With
+only the two used tools and no repeated updates, 51,139 would suffice
+arithmetically. The three earlier Continue inputs all fit at 16K.
+A real 64K run and a changed-policy save remain open.
+
 **18 December · Remote inputs.** The [first two remote greetings](../../../reports/2026-12-18-copilot-remote-editor.md)
 measured 36,846 and 29,002 estimated Qwen4 tokens. One workload grew
 to 73,663. The [offline repeat check](../../../reports/2026-12-18-copilot-catalog-cost.md)

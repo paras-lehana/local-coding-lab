@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+[Check whether a real editor request fits](experiments/editor-budget/README.md) ·
+[See the 58-model comparison](reports/2026-12-18-editor-slot-budget.md)
+
+The largest remote Qwen4 request needed 90,047 tokens including its
+reply allowance. A smaller tool list and removing exact repetitions
+brought the offline projection to 51,139. Check the backend slot
+before increasing the editor's advertised context.
+
 [Remote SSH setup and saved edits](reports/2026-12-18-copilot-remote-editor.md) ·
 [Check repeated skill lists](reports/2026-12-18-copilot-catalog-cost.md)
 

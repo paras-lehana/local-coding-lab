@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Measured context across 58 models](reports/2026-12-18-editor-slot-budget.md).**
+The local hosting guides recommend checking runtime context. On our
+remote coding trace, 44 complete templates with reference slots
+ranged from 66,614 to 84,071 peak input tokens. Tool selection and
+repeated skill updates deserve separate controls before changing KV.
+
 **18 December · Remote coding follow-up**
 
 | Articles | Measured locally | Consequence |

@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Per-model context and delivery](../reports/2026-12-18-editor-slot-budget.md#all-58-checkpoints).**
+Includes each recorded reference slot, both reply budgets, control
+counts and links back to the underlying reports. Four models failed
+the tool-description checks, five rejected requests, two needed
+isolated vocabulary tests and one had no embedded template.
+
 **18 December · [Remote request budgets](../reports/2026-12-18-copilot-catalog-cost.md).**
 With the Qwen4 counter, one real remote conversation grew from 36,846
 to 73,663 input tokens. Verify budget and delivery on the selected

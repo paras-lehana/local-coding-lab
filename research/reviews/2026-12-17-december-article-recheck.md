@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Cross-model check of the hosting advice](../../reports/2026-12-18-editor-slot-budget.md).**
+The largest request used 73,663 tokens with Qwen4, 73,837 with
+Flash-Next's GGUF and 84,071 with Inkling Mini. On Qwen4, keeping
+only the two required tools saved 15,672 tokens, while exact catalog
+repeats accounted for another 23,236. No KV setting changed.
+
 **18 December · Remote hosting follow-up.** The [Remote SSH tests](../../reports/2026-12-18-copilot-remote-editor.md)
 showed that selecting Local could still send requests from a remote
 extension host. A shifted skill order preceded [two exact repetitions](../../reports/2026-12-18-copilot-catalog-cost.md)

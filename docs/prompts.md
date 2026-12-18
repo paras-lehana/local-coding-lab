@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Cross-model editor context | [Record](prompts-2026-12-18.md#cross-model-editor-context) |
+
 | 2026-12-18 IST | Remote editor and catalog growth | [Record](prompts-2026-12-18.md#remote-editor-and-catalog-growth) |
 
 | 2026-12-18 IST | Copilot delivery and remote routes | [Record](prompts-2026-12-18.md#copilot-delivery-and-remote-routes) |

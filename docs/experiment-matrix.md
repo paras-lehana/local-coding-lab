@@ -1,5 +1,10 @@
 # Experiment coverage index
 
+**18 December · [58 editor budget rows](../reports/2026-12-18-editor-slot-budget.md#all-58-checkpoints).**
+Four controls per remote request and three separate Continue inputs
+were checked against available templates. The [offline data](../reports/2026-12-18-editor-slot-budget.json)
+stays outside the native ledger. No model generated a new answer.
+
 **18 December · [Remote editor controls](../reports/2026-12-18-copilot-remote-editor.md).**
 Two remote projects, four chats, 44 accepted requests, 20 tool returns,
 two verified patches and two delayed replies. The [catalog comparison](../reports/2026-12-18-copilot-catalog-cost.md)

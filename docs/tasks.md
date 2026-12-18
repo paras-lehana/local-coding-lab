@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · [Editor slot study](../reports/2026-12-18-editor-slot-budget.md).**
+Checked all 58 model identities and four input variants. At the
+recorded reference sizes, seven of 44 comparable profiles fit every
+request after both changes. No quality ranking changed. [Next work](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · [Both Remote SSH editors tested](../reports/2026-12-18-copilot-remote-editor.md).**
 Both routed the selected custom model through the Local harness.
 The editor closed with the correct saved file in each fixture.

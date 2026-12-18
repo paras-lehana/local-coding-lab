@@ -1,5 +1,11 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
+Original Q3_K_XL fit 42/44 remote requests on paper at the historical
+73,728-token setting with 16,384 for output. All 44 fit when reserving
+1,024. Keeping the full allowance and removing exact catalog repeats
+also fit all 44. Test the latter first to protect coding output.
+
 **14 December · confirm the original IQ3 worker pool with real timers.**
 The same archived UD-IQ3_XXS reply passed **3/3** in confined Windows Node,
 including rejection while a peer stayed pending. The process monitor saw

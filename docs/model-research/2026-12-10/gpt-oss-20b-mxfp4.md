@@ -1,5 +1,11 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
+At 66,614 input tokens, GPT-OSS had the smallest peak among the
+44 comparable profiles. That still exceeds a 64K slot before any
+answer. Keep the two-tool control and verify file delivery when
+comparing the smaller Continue task.
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The MXFP4 run finished in 50.48 s. This case covers only the requested filename.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

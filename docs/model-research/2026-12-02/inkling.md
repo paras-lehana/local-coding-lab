@@ -1,5 +1,11 @@
 # Inkling 2: requested Small and separate Mini
 
+**18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
+IQ2 and Compact32 returned identical token counts on the replay.
+The peak was 84,071, the largest among the 44 comparable checkpoints.
+The smaller Continue trace peaked at 1,926. This measurement used no
+weight tensors and leaves the interrupted Compact32 trial closed.
+
 **18 December. [Repeated merge work](../../../reports/2026-12-18-merge-copy-work.md).** Both Compact32 answers passed 12/12 additional merge cases. At depth 96 the cap32 code used 292 Python calls and cap128 used 293. Both skipped discarded subtrees. This supports the generated implementation on this task. Live file discovery remains open. Measured from existing replies in an isolated guest.
 
 **18 December · [22 recorded Continue conversations](../../../reports/2026-12-18-lantern-read-repetition.md).**

@@ -1,5 +1,9 @@
 # Task reports
 
+**18 December · [All 58 editor budget outcomes](../../reports/2026-12-18-editor-slot-budget.md).**
+[Current priorities](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+include the real editor tool picker and the separate hardware review.
+
 [Remote SSH file edits](../../reports/2026-12-18-copilot-remote-editor.md) · [Repeated skill catalogs](../../reports/2026-12-18-copilot-catalog-cost.md)
 
 [Copilot prompt budget](../../reports/2026-12-18-copilot-local-delivery.md) · [Saved patch](../../reports/2026-12-18-copilot-project-edit.md) · [Remote route controls](../../reports/2026-12-18-copilot-ssh-backend.md)

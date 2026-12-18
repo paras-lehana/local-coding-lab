@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [58 model-specific editor budgets](../../../reports/2026-12-18-editor-slot-budget.md).**
+Compared the 44 captured remote requests, three prior Continue inputs
+and four tool and catalog controls with the actual text templates.
+The table lists exclusions. Seven comparable reference slots covered
+the full remote trace after both controls. Qwen4 still needs a larger
+verified slot for that traffic. The native ranking is unchanged.
+
+| State | Action |
+|---|---|
+| Done | Checked 60 header profiles twice with tensor-free counters, validated the policy, source and tool text, recovered the nested Flash Q2 path and linked the 58 model reports. No native answer credit. |
+| Next independent test | Use a disposable profile and the real VS Code tool picker on the same revision-changing task. Compare the actual tool list, transmitted rules, model input, tool execution, saved bytes and delayed reply with the previous trace. Check whether a fresh session or persistent skill order avoids the repeated updates. Preserve user settings and owner windows. |
+| Next model comparison | Check the archived Flash-Next Strata frontend against the same inputs. Verify the tool schemas, source versions and token counts before comparing the GGUF and Strata numbers. Keep Continue and Copilot on a matched assignment for an overhead comparison. |
+| Hardware and native trial | [Incident procedure](../../../reports/2026-12-18-inkling32-whea124-stop.md) still applies. Preserve old stops, review evidence of a changed condition and qualify a fresh scope before a new load. Then run Qwen4 high/512 on the changed rule, followed by Qwen3.6 and Gemma 4 26B as long-input controls. Retain the remaining quantization, engine and model queue. |
+| Open | All 58 complete model checklists. Neither token counts nor a programmed editor action count as an answer. |
+
 **18 December · [Both remote editor workflows verified](../../../reports/2026-12-18-copilot-remote-editor.md).**
 Two real Remote SSH windows used Local plus Agent, the remote provider
 and an isolated recording endpoint on Windows. Across four chats, 24

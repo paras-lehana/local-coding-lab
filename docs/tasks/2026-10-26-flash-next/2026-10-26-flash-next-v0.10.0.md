@@ -1,5 +1,12 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
+The Q2 GGUF produced a peak of 73,837 input tokens in the llama.cpp
+formatter. The two offline controls together reduced it to 34,929.
+The old 32K Strata greeting cannot establish capacity for that.
+Recheck the same texts through Strata's own frontend before drawing
+a runtime conclusion.
+
 **18 December · [Recount of the original overlay](../../../reports/2026-12-18-flash-loop-output-limits.md).**
 In the publisher's 731 FP8 pairs the two-pass model gained seven
 correct answers. Of 18 LiveCodeBench gains, 17 came after stock
