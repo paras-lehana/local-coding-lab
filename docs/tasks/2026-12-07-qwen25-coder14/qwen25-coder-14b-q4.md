@@ -1,5 +1,10 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
+The Q4 response reproduced 44/120 and 1/32 additional partition checks.
+Only 3/24 new layouts passed and no new input passed in all three
+layouts.
+
 **17 December · protected Hindi filename.** 2 exact, 0 other completed, 0 ungraded. Both F16 and Q8 CPU KV produced exact paths in about 18 s at 4K.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

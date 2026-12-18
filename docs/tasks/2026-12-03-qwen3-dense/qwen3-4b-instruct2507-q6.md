@@ -1,5 +1,10 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
+The Q6 implementation scored 4/120 original and 0/24 additional checks.
+It passed none of the eight long cases. Supplied-context recall did not
+carry over to parsing.
+
 **14 December ? TypeScript pagination holdout.** The archived
 Q6 Instruct answer passed **14/14** mixed-field runtime checks.
 The original strict compiler reported TS2322. Neither the

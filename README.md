@@ -1,5 +1,13 @@
 # Local Coding Lab
 
+[Latest comparison table](reports/2026-12-18-experiment-tables-csv-retention-v1/index.md) ·
+[When a deleted file still reaches Copilot](reports/2026-12-18-editor-deleted-policy.md) ·
+[CSV code from 16 responses](reports/2026-12-18-csv-retention.md)
+
+On the Windows fixture a new chat could still return a deleted
+policy. Require an up-to-date index before editing. The new coding
+comparison also shows why to test memory use alongside correct output.
+
 [Compare Continue and Copilot on one saved edit](reports/2026-12-18-matched-editors.md) ·
 [Check a missing question](scripts/check_editor_question.py) ·
 [Qwen4 effort in Strata](reports/2026-12-18-strata-083-effort.md)

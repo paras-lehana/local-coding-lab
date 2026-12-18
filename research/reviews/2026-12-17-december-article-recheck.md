@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · Editor and code evidence for the deployment articles.**
+[A fresh chat](../../reports/2026-12-18-editor-deleted-policy.md)
+could still supply deleted content as a new tool result. Separately,
+[the CSV comparison](../../reports/2026-12-18-csv-retention.md) found
+a whole character buffer in code that passed 120/120. Test source
+freshness and code behavior before interpreting a speed claim.
+
 **18 December · What a thinking setting controls.**
 [44 simulated output streams](../../reports/2026-12-18-strata-answer-room.md)
 show why to report the final answer separately. On Strata Control

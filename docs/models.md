@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [CSV results for 16 recorded requests](../reports/2026-12-18-csv-retention.md).**
+Gemma 4 12B QAT led the original and long-input checks, but buffered
+the whole sample as characters. Gemma 26B passed 6/8 long inputs.
+The leading Qwen4 result for file-grounded work is unchanged.
+[All settings](../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md).
+
 **18 December · [Matched editor comparison for 58 models](../reports/2026-12-18-matched-editors.md).**
 Qwen4's tested 16K slot fits the smaller Continue traffic. Copilot
 delivered the same work at a 32K client setting. The [Strata effort

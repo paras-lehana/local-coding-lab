@@ -1,5 +1,10 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
+Both Q6 thinking-off and cap512 responses reproduced 4/120 and passed
+none of the extra 24 partitions. Neither setting delivered a reliable
+incremental parser.
+
 **14 December · Windows worker-pool liveness.**
 The GPU16K Q6 reply with the 512-token cap passed **6/10** individual
 Windows Node checks. Four checks stayed pending, including synchronous

@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**18 December · Deleted policies and CSV correctness.**
+[Eleven editor profiles](../reports/2026-12-18-editor-deleted-policy.md)
+and [27 isolated guests](../reports/2026-12-18-csv-retention.md) complete.
+No inference ran. The [plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+keeps native qualification and further source freshness checks open.
+
 [18 December · Qwen4 reply limits](../reports/2026-12-18-strata-answer-room.md).
 Confirmed the actual request fields, 288 thresholds, 44 synthetic
 streams and the difference between API and template history handling.

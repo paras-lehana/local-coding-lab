@@ -4,6 +4,22 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Deleted policy and decoy checks](../../../reports/2026-12-18-editor-deleted-policy.md)
+and [CSV archive extension](../../../reports/2026-12-18-csv-retention.md) complete.**
+Eleven client profiles tested a retired path, 144 request bodies
+and three verified synthetic saves. Copilot returned the exact old
+text in six profiles. The first guarded attempt stopped before an
+edit. The explicit index route delivered the new source or the
+withdrawal. All 27 isolated CSV guests exited successfully.
+[The table](../../../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md)
+now contains 3,030 records across 2,419 configurations.
+
+| State | Action |
+|---|---|
+| Next editor controls | Check an already-read index. Compare overwriting, removing and recreating it, a fresh session and a closed and reopened workspace. Verify the index revision and path before any write. Stop on a mismatch. Isolate an unsaved buffer in a separate profile. |
+| Next coding checks | Separate blank CRLF records, embedded CRLF, Hindi, emoji and the trailing delimiter. Test each independently on the archived CSV finalists. Compare whole-input retention on larger inputs at different points during parsing. Preserve the original scores. |
+| Native queue | No independent change to the documented hardware condition. Keep the interrupted scope closed. Retain the earlier 86 events and 28 stopping records. Qwen4 high/512 remains the first prospective generated save, followed by the pending effort, cache and backend comparisons. All 58 full checklists remain open. |
+
 **18 December · [Budget and history control](../../../reports/2026-12-18-strata-answer-room.md) complete.**
 The 64 matched client inputs specified neither effort nor a reasoning
 cap. At 8,192 total output tokens, the tested service picked high

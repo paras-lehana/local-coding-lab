@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
+High/512 reproduced 75/120 original checks and 12/32 additional
+partitions. It passed 18/24 new partitions. Blank CRLF records and the
+mixed trailing-delimiter case failed in all layouts. Check the
+individual features before blaming Unicode handling.
+
 **18 December · [Reasoning threshold, output and history](../../../reports/2026-12-18-strata-answer-room.md).**
 Strata's tested defaults picked a 6,144 threshold for an 8,192
 output. Request `reasoning_budget_tokens` at the top level to compare

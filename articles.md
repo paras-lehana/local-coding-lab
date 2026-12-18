@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Two controls for the Qwen4 and local agent articles.**
+
+| Claim to check | Observation | Next comparison |
+|---|---|---|
+| A fresh editor session should refresh instructions | Six [Copilot read results](reports/2026-12-18-editor-deleted-policy.md) returned old bytes after deletion, including one new chat. | Check the index revision and target independently before any write. |
+| Coding pass counts predict useful implementations | Gemma 12B passed 120/120 yet held all sampled characters. Qwen4 and Qwen3.6 Q4 passed 18/24 [additional cases](reports/2026-12-18-csv-retention.md) with different defects. | Record per-case failures, retained input and the exact block selected from a multi-draft answer. |
+
 **18 December · Qwen4 reasoning and local hosting.**
 The [Strata threshold test](reports/2026-12-18-strata-answer-room.md)
 found an automatic wrap-up threshold at 6,144 of 8,192 output tokens.

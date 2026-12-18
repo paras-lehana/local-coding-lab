@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**18 December · [Current table](../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md) ·
+[Manifest](../reports/2026-12-18-experiment-tables-csv-retention-v1/manifest.json) ·
+[Selection record](../reports/2026-12-18-csv-retention-adoption.json).**
+The ledger now has 3,030 entries, 2,419 configurations and 564 metrics.
+The 682-column export adds [four CSV measurements](../reports/2026-12-18-csv-retention.md)
+to 16 recorded answers. Other configurations show these cells as untried.
+The [deleted-instruction study](../reports/2026-12-18-editor-deleted-policy.md)
+used scripted actions and added no model scores.
+
 [Strata answer-room matrix](../reports/2026-12-18-strata-answer-room.md) · 64 histories,
 288 threshold checks, 18 field controls and 44 scripted streams.
 Runtime behavior only. The scored model ledger is unchanged.

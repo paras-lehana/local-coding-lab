@@ -1,5 +1,7 @@
 # Task reports
 
+[Deleted policy controls](../../reports/2026-12-18-editor-deleted-policy.md) · [CSV behavior and retention](../../reports/2026-12-18-csv-retention.md) · [Latest experiment table](../../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md)
+
 **18 December · [Continue and Copilot on identical files](../../reports/2026-12-18-matched-editors.md) ·
 [Strata and Qwen4 effort](../../reports/2026-12-18-strata-083-effort.md).**
 Check the latest user message and source bytes before scoring an answer.
