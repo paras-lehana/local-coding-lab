@@ -1,5 +1,14 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Qwen3 1.7B Q6 off | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 0.3 |
+| Qwen3 1.7B Q6 on | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 2.4 |
+| Qwen3 1.7B Q6 off | Customers | 0/20 | 0/5 | 0/5 | 0/4 | Unknown `o.quantity` | 0.6 |
+| Qwen3 1.7B Q6 on | Customers | 0/20 | 0/5 | 0/5 | 0/4 | Unknown `o.quantity` | 3.1 |
+
 **18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
 On 150 valid inputs, thinking off passed none. The cap-512 answer
 passed 92 and all 234 cycle cases. It lost ten of 25 legal orders

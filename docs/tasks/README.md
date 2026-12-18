@@ -1,5 +1,9 @@
 # Task reports
 
+[Seven-task coding comparison](../../reports/2026-12-18-seven-coding-tasks.md) ·
+[SQL scale checks](../../reports/2026-12-18-sqlite-scale.md) ·
+[Qwen4 query review](../../reports/2026-12-18-qwen4-sql-review.md)
+
 [Remote draft and Undo comparison](../../reports/2026-12-18-remote-editor-drafts.md) · Copilot on two hosts, four completed profiles, twenty verified reads.
 
 [18 December · Builds and schedules](../../reports/2026-12-18-builds-and-schedules.md) ·

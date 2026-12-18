@@ -1,5 +1,11 @@
 # Inkling 2: requested Small and separate Mini
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Inkling 2 Mini IQ2 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 282.9 |
+
 **18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
 IQ2 and Compact32 returned identical token counts on the replay.
 The peak was 84,071, the largest among the 44 comparable checkpoints.

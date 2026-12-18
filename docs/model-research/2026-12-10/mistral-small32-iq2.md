@@ -1,5 +1,11 @@
 # Mistral Small 3.2 24B Instruct 2506 · UD-IQ2_XXS
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Mistral Small 3.2 | Bookings | 0/20 | 0/5 | 0/5 | 0/4 | Syntax error | 257.1 |
+
 **17 December · protected Hindi filename.** 2 exact, 0 other completed, 0 ungraded. Both runs finished inside 138 s. Supplied text and live retrieval have separate grades.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

@@ -1,5 +1,11 @@
 # DeepSeek-R1-Distill-Qwen-14B Q4_K_M on Windows
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| R1 Distill Qwen 14B | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 338.5 |
+
 **17 December · protected Hindi filename.** 0 exact, 0 other completed, 2 ungraded. The 192- and 640-token settings both exhausted their output allowance.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

@@ -1,5 +1,14 @@
 # OpenAI gpt-oss-20b · native MXFP4 and Harmony
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| GPT-OSS 20B low | Bookings | 0/20 | 3/5 | 5/5 | 0/4 | Wrong rows | 405.9 |
+| GPT-OSS 20B medium | Bookings | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 1004.2 |
+
+The medium request retained the low alias. The recorded reasoning parameter distinguishes the two replies.
+
 **18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
 At 66,614 input tokens, GPT-OSS had the smallest peak among the
 44 comparable profiles. That still exceeds a 64K slot before any

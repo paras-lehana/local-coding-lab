@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Seven coding tasks](../../reports/2026-12-18-seven-coding-tasks.md).**
+Qwen3.6 IQ3 and Q4 both returned directly usable SQL on two tasks.
+The [Qwen4 report query](../../reports/2026-12-18-qwen4-sql-review.md) needed 97,700 measured
+steps without secondary indexes at 32 customers. A reviewer version
+needed 10,200. Include database work, column names and amount
+checks when comparing the deployment articles' coding claims.
+
 **18 December · [Remote deployment control](../../reports/2026-12-18-remote-editor-drafts.md).**
 On both hosts a file read could return an unsaved revision.
 After Undo, earlier messages retained the discarded rule even

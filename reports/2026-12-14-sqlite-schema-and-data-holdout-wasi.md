@@ -1,5 +1,7 @@
 # Archived SQLite queries on data and column-name edge cases
 
+[Index comparison](2026-12-18-sqlite-scale.md) · The earlier edge-case results reproduced. Paired index checks and 12 more replies are now available.
+
 **Qwen4 35B Q4** passed **5/5 reporting and 5/5 interval cases** for
 both ordered rows and exact result-column names. **GPT-OSS 20B
 MXFP4 medium** also passed **5/5 intervals** and delivered bare SQL

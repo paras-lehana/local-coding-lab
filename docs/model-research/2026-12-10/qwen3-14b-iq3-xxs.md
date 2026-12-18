@@ -1,5 +1,11 @@
 # Qwen3-14B IQ3_XXS on the compact CPU profile
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Qwen3 14B IQ3 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 347.7 |
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 1 ungraded. Thinking off finished in 24.61 s. The separate thinking-on request hit the RAM guard.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

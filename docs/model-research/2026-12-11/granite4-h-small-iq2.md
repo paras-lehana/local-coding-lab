@@ -1,5 +1,11 @@
 # IBM Granite 4.0 H-Small IQ2_XXS
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Granite 4 H-Small | Bookings | 0/20 | 0/5 | 0/5 | 0/4 | Prose or fence in query | 198.9 |
+
 **17 December · protected Hindi filename.** 0 exact, 1 other completed, 0 ungraded. The model transliterated the directory and extension. A literal filesystem lookup would change.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

@@ -1,5 +1,11 @@
 # Devstral Small 1.1 2507 UD-IQ2_XXS
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Devstral Small 2507 | Bookings | 0/20 | 0/5 | 0/5 | 0/4 | Syntax error | 350.4 |
+
 **17 December · protected Hindi filename.** 2 exact, 0 other completed, 0 ungraded. Each CPU run needed over four minutes for the filename. Check cold input separately from decoding.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

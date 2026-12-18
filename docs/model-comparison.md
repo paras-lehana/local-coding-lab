@@ -1,5 +1,12 @@
 # Current model comparison
 
+[Seven matched tasks](../reports/2026-12-18-seven-coding-tasks.md) · [61 SQL replies](../reports/2026-12-18-sqlite-scale.md) · [All settings](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md)
+
+Both original Flint configurations passed all seven behavioral tasks.
+November Flint led on correct raw output at 5/7. October Flint led
+at 4/7 under 1,200 seconds per task. Qwen3.6 Q4 and IQ3 delivered
+both SQL queries directly. Qwen4 remains first for file-grounded work.
+
 [Five tasks under matched scoring](../reports/2026-12-18-five-coding-tasks.md) · [Dependency and scheduling study](../reports/2026-12-18-builds-and-schedules.md) · [Current table](../reports/2026-12-18-experiment-tables-builds-v1/index.md)
 
 Gemma 4 26B and both Flint settings passed all five behavioral

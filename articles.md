@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [SQLite scale tests](reports/2026-12-18-sqlite-scale.md) · [Seven-task summary](reports/2026-12-18-seven-coding-tasks.md)**
+
+| Coding claim to test | Observed result | Practical follow-up |
+|---|---|---|
+| A passing query is ready for the application. | Gemma 26B returned every correct booking row under two wrong names. Gemma 12B's later customer query returned 1,370 cents instead of 435. | Validate column names and duplicate line items alongside rows. |
+| Slower generation produces more efficient programs. | Qwen4 passed the customer task. A [reviewer rewrite](reports/2026-12-18-qwen4-sql-review.md) reduced measured work from 97,700 to 10,200 steps on 32 customers. | Compare generated statements on identical data and indexes. Keep reviewer changes separate. |
+
 **18 December · [Remote file delivery](reports/2026-12-18-remote-editor-drafts.md)**
 
 | Deployment question | SSH evidence | Practical check |

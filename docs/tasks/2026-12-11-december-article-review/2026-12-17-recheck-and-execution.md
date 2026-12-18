@@ -4,13 +4,25 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md) complete.**
+All 49 earlier replies reproduced the original rows and edge
+results. Added twelve older answers across the six matched settings.
+Sixty-seven controlled guests covered the unique queries and five
+controls. A [Qwen4 review](../../../reports/2026-12-18-qwen4-sql-review.md) ran four more
+guests and reduced the 32-customer work count from 97,700 to 10,200
+in a separate authored version. [Seven tasks](../../../reports/2026-12-18-seven-coding-tasks.md)
+now compare 42 replies. Both original Flint settings passed every
+behavioral task. [Current export](../../../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md)
+contains 3,154 records, 2,419 configurations, 619 metrics and 737
+columns. All 3,093 prior seals remain unchanged.
+
 **18 December · [Dependency and scheduling batch](../../../reports/2026-12-18-builds-and-schedules.md) complete.**
 Verified 58 isolated executions covering 29 archived answers. Seven
 dependency replies passed all 384 cases in two fresh processes.
 Three other replies changed verdicts. All six weighted scheduling
 replies preserved the input and returned five correct profits.
 [Five tasks on six settings](../../../reports/2026-12-18-five-coding-tasks.md) separates raw output,
-behavior and elapsed time. [Current table](../../../reports/2026-12-18-experiment-tables-builds-v1/index.md) has
+behavior and elapsed time. [Prior table](../../../reports/2026-12-18-experiment-tables-builds-v1/index.md) has
 3,093 records on 2,419 configurations, 593 metrics and 711 columns.
 
 * [Remote draft comparison](../../../reports/2026-12-18-remote-editor-drafts.md)
@@ -19,16 +31,21 @@ behavior and elapsed time. [Current table](../../../reports/2026-12-18-experimen
   result, but each history retained one or two copies of the
   discarded restoration. Next compare a fresh chat after Undo
   against a revision-specific reread in the original session.
-* Next coding work covers twelve preserved SQLite responses on the
-  same six settings. All twelve have a matching prompt and a stop
-  finish. Ten have prior public response hashes. For Gemma 12B the
-  reviewed booking text matches the original. Its reviewed report
-  query is the third fenced block in the original. Compare all
-  three blocks separately and retain first versus final behavior.
-  Check the original databases and five new schema and data cases
-  per task in isolation. Keep raw output, executable syntax, exact
-  ordered rows, column names and request timings distinct.
-  Follow with JavaScript and TypeScript where replies survive.
+* Next coding work covers 18 JavaScript and TypeScript responses
+  on the same six settings. All have the original prompt, a stop
+  finish and visible content. For Qwen3.6 Q4, the first JS pool
+  attempt contains benchmark metadata alone. Use the separate
+  [resumed requests](../../../reports/2026-10-24-qwen-q4-native-js-resume.json)
+  for both JavaScript tasks. Verify the effective profile and
+  public evidence before combining the runs. Retain that original
+  incomplete attempt. Match the merger, promise pool and validation
+  tests, use restricted execution, and grade response format,
+  behavior, input preservation and timing separately. Verify a
+  real TypeScript type check independently of any JS execution.
+* For the later twelve-task comparison, Qwen3.6 Q4 returned no
+  visible TTL code. Both early Flint CSV responses hit length
+  with no visible code. Gemma 12B's selected CSV answer differs
+  from the full reply. Preserve gaps and prior reviewed selections.
 * Keep each original deadline, all 58 incomplete checklists,
   the 86 historical records and the interrupted Inkling scope.
   After [hardware review](../../../reports/2026-12-18-inkling32-whea124-stop.md)

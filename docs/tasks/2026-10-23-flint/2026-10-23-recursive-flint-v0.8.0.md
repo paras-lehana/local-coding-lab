@@ -1,5 +1,16 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Flint October IQ3_XXS | Customers | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 100.6 |
+| Flint October IQ3_XXS | Bookings | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 131.0 |
+| Flint November Q3_K_XL | Customers | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 366.5 |
+| Flint November Q3_K_XL | Bookings | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 453.3 |
+
+Both settings also passed all [seven behavioral tasks](../../../reports/2026-12-18-seven-coding-tasks.md). Both put SQL inside Markdown.
+
 **18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
 Both profiles returned correct raw Python on build and schedule.
 Each passed both full graph runs, depth and overlaps. Across the

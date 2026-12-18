@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+[18 December · 61 archived SQL answers](../reports/2026-12-18-sqlite-scale.md) ·
+[42 replies on seven tasks](../reports/2026-12-18-seven-coding-tasks.md) ·
+[Qwen4 query review](../reports/2026-12-18-qwen4-sql-review.md)
+
+Verified 71 isolated executions including controls and reviewer
+changes. Both Flint settings passed every behavioral task. The next
+batch has 18 JS and TS replies, including two resumed Qwen3.6 runs.
+
 [18 December · Remote draft comparison](../reports/2026-12-18-remote-editor-drafts.md)
 completed across four fresh profiles. The next matched SQL study
 has twelve original replies. Preserve all three query blocks in
@@ -10238,7 +10246,8 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 | Item | Date | Status | Remaining evidence |
 |---|---|---|---|
-| Six-setting SQLite comparison | 2026-12-18 | In progress | Twelve matching prompts and replies exist. Separate the first and final Gemma 12B queries and check exact rows and names. |
+| Six-setting SQLite comparison | 2026-12-18 | Completed | [All three Gemma drafts and paired SQL workloads](../reports/2026-12-18-sqlite-scale.md) verified. |
+| JavaScript and TypeScript | 2026-12-18 | In progress | Eighteen visible replies including two Qwen3.6 resumption records. Verify the effective configuration and run in a restricted environment. |
 | Undo and changed instructions | 2026-12-18 | Partial | Compare a fresh chat and an explicit reread. The [SSH draft study](../reports/2026-12-18-remote-editor-drafts.md) covers delivery. A model-directed save still needs verification. |
 | Native qualification | 2026-12-18 | On hold | Review the [WHEA 46 machine check](../reports/2026-12-18-inkling32-whea124-stop.md) independently and qualify a changed condition. Preserve the old queue, historical records and interrupted profile. |
 
@@ -10315,6 +10324,7 @@ their dated availability, queue and completion statements are not live state.
 
 | Suggestion | Raised on | Priority | Status |
 |---|---|---|---|
+| Check query column names and integer cents as well as rows. Measure the work at two data sizes with and without supporting indexes. | 2026-12-18 | High | [The Qwen4 review](../reports/2026-12-18-qwen4-sql-review.md) retained all results using about 90% fewer measured steps in the 32-customer plain case. |
 | Use Qwen4 Q4 high/512 for the next sourced edit. Require the current revision on disk, clear unrelated selections and verify what the file tool actually returns. | 2026-12-18 | High | [Both remote hosts](../reports/2026-12-18-remote-editor-drafts.md) sent draft contents. An older revision can remain in history after Undo. |
 | Preserve a same-chat control when testing a fresh chat. Time client delivery independently of inference. | 2026-12-18 | High | First request arrival took longer than repeats on both hosts. Check the actual prompt before tuning memory. |
 | Use October Flint for the short reference and November Flint for extended raw coding. Measure format, editable behavior and deadlines separately. | 2026-12-18 | High | [Five-task evidence](../reports/2026-12-18-five-coding-tasks.md) covers six settings. Add the missing matched Qwen4 tasks before making a head-to-head claim. |

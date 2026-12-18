@@ -1,0 +1,536 @@
+{
+  "author": "reviewer",
+  "driver": "7287457e604fb60db8f2e2bd688fcdee394b5a21ab81921c55a3ae57fbb5942d",
+  "fixture": "f0f04cc6ff37b8e340a221d627acbeffa2e0a4376db82832ce44085e2195ab1f",
+  "native_requests": 0,
+  "packets": {
+    "5a0ff5bffb7ae2ed63857d5e11736b84fd9871250045b47946d5ac8592e51d80": "c155438ee251e22436d0898fb06aed92a48436399b3deeb1e07f9db77094676f",
+    "91ac1fcf3237a00895ea6d8bd33179059465c319f7ffd8c8fa926ea766a75455": "3e1a2d82080ca0458d2619e5d41d856452e2b843ebd16f95f4eac319afdeff3e",
+    "b230b91cba237036097709eb12e7e317e65318161d06c4b078d7bd22851b6d79": "e4ec2e082db8e78723db1ecae5c786ceff7c6d68883e22bf0704ecec7a1c7796",
+    "ecf5dc77437eb8df691451d0b4fcb7361848fafdf73726b383689f8f436d6dd1": "c405e6595c7c8c07ce11111770f43d023beee1930784f25d0fcdd72a3f55a628"
+  },
+  "parent": "da291244f62bb67ab37aa86539c7f0feac3171d324c40023697b7045c1f3b6c5",
+  "plan": "b1d97eb0f628b424fe1ea476b8d697622dbf0fd3943366cd2bd79865370ae2ca",
+  "receipts": {
+    "join": {
+      "elapsed_seconds": 2.563000000001921,
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728,
+      "max_working_set_bytes": 310026240,
+      "min_available_ram_bytes": 8135213056,
+      "output_sha256": "f5b9b1dcb9ae5ec62de7975effd3e4f8003fb9d0ebbe266638d4d1f132b85507",
+      "packet_sha256": "3e1a2d82080ca0458d2619e5d41d856452e2b843ebd16f95f4eac319afdeff3e",
+      "returncode": 0
+    },
+    "materialize": {
+      "elapsed_seconds": 2.6719999999986612,
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728,
+      "max_working_set_bytes": 309760000,
+      "min_available_ram_bytes": 8096448512,
+      "output_sha256": "da29a6307403679c523b16cd550f217b5025336066e12de5f5d141a618dc60c3",
+      "packet_sha256": "e4ec2e082db8e78723db1ecae5c786ceff7c6d68883e22bf0704ecec7a1c7796",
+      "returncode": 0
+    },
+    "one_pass": {
+      "elapsed_seconds": 2.563000000001921,
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728,
+      "max_working_set_bytes": 310046720,
+      "min_available_ram_bytes": 8319188992,
+      "output_sha256": "63283516cd64fa48c69535ac87a29c0063cf6e082b3780aa65d0c09bada4eab0",
+      "packet_sha256": "c405e6595c7c8c07ce11111770f43d023beee1930784f25d0fcdd72a3f55a628",
+      "returncode": 0
+    },
+    "original": {
+      "elapsed_seconds": 2.561999999998079,
+      "error_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "guest_fuel_limit": 3900000000,
+      "guest_memory_bytes": 134217728,
+      "max_working_set_bytes": 310185984,
+      "min_available_ram_bytes": 8097099776,
+      "output_sha256": "f80bcf5c3d1b51599f572d2a54d97c8659f71f97f9fedefaee7f8527bd74d17b",
+      "packet_sha256": "c155438ee251e22436d0898fb06aed92a48436399b3deeb1e07f9db77094676f",
+      "returncode": 0
+    }
+  },
+  "results": {
+    "join": {
+      "frozen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "holdout": {
+        "duplicate_item_and_refund_values": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "empty_paid_and_refund_only_orders": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "greatest_id_tie": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "integer_cent_precision": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "status_filter_and_latest_timestamp": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        }
+      },
+      "scale": {
+        "32-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 12300,
+          "values": true
+        },
+        "32-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 12800,
+          "values": true
+        },
+        "8-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 3100,
+          "values": true
+        },
+        "8-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 3200,
+          "values": true
+        }
+      },
+      "sqlite": "3.42.0"
+    },
+    "materialize": {
+      "frozen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "holdout": {
+        "duplicate_item_and_refund_values": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "empty_paid_and_refund_only_orders": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "greatest_id_tie": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "integer_cent_precision": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "status_filter_and_latest_timestamp": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        }
+      },
+      "scale": {
+        "32-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 14300,
+          "values": true
+        },
+        "32-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 14700,
+          "values": true
+        },
+        "8-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 3100,
+          "values": true
+        },
+        "8-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 3200,
+          "values": true
+        }
+      },
+      "sqlite": "3.42.0"
+    },
+    "one_pass": {
+      "frozen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "holdout": {
+        "duplicate_item_and_refund_values": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "empty_paid_and_refund_only_orders": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "greatest_id_tie": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "integer_cent_precision": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "status_filter_and_latest_timestamp": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        }
+      },
+      "scale": {
+        "32-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 9700,
+          "values": true
+        },
+        "32-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 10200,
+          "values": true
+        },
+        "8-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 2500,
+          "values": true
+        },
+        "8-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 2600,
+          "values": true
+        }
+      },
+      "sqlite": "3.42.0"
+    },
+    "original": {
+      "frozen": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "holdout": {
+        "duplicate_item_and_refund_values": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "empty_paid_and_refund_only_orders": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "greatest_id_tie": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "integer_cent_precision": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        },
+        "status_filter_and_latest_timestamp": {
+          "column_names": [
+            "customer_id",
+            "paid_order_count",
+            "net_cents",
+            "latest_paid_order_id"
+          ],
+          "executed": true,
+          "first_actual_rows": null,
+          "names_exact": true,
+          "values_exact": true
+        }
+      },
+      "scale": {
+        "32-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 86800,
+          "values": true
+        },
+        "32-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 97700,
+          "values": true
+        },
+        "8-indexed": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 7300,
+          "values": true
+        },
+        "8-plain": {
+          "error": null,
+          "executed": true,
+          "names": true,
+          "ticks": 7900,
+          "values": true
+        }
+      },
+      "sqlite": "3.42.0"
+    }
+  },
+  "variants": {
+    "join": "91ac1fcf3237a00895ea6d8bd33179059465c319f7ffd8c8fa926ea766a75455",
+    "materialize": "b230b91cba237036097709eb12e7e317e65318161d06c4b078d7bd22851b6d79",
+    "one_pass": "ecf5dc77437eb8df691451d0b4fcb7361848fafdf73726b383689f8f436d6dd1",
+    "original": "5a0ff5bffb7ae2ed63857d5e11736b84fd9871250045b47946d5ac8592e51d80"
+  }
+}

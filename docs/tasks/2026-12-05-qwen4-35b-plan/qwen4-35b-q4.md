@@ -1,5 +1,14 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Qwen4 35B Q4 high | Bookings | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 280.7 |
+| Qwen4 35B Q4 high | Customers | 20/20 | 5/5 | 5/5 | 4/4 | Correct | 200.1 |
+
+Both queries passed all 29 cases after extraction. On 32 customers the original used 97,700 SQLite VM steps without secondary indexes. An [independent rewrite](../../../reports/2026-12-18-qwen4-sql-review.md) used 10,200 in the same test. Only the original counts toward the model.
+
 **18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
 The four-expert high answer passed all 384 cases in both processes.
 All six historical Flint, Qwen3.6 and Gemma 4 settings also passed.

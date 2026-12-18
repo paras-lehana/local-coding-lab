@@ -1,5 +1,12 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Qwen3 4B Instruct Q6 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 2.4 |
+| Qwen3 4B Instruct Q6 | Customers | 0/20 | 0/5 | 0/5 | 0/4 | Unknown `po.order_id` | 2.7 |
+
 **18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
 All 25 plain legal orders passed, but repeating every prerequisite
 left one pass. Omitting already referenced empty keys alone left all

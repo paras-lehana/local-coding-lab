@@ -1,5 +1,11 @@
 # DeepSeek R1 Distill Qwen 32B IQ2_XXS on the Windows RTX 3080
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| R1 Distill Qwen 32B | Bookings | 0/20 | 0/5 | 0/5 | 0/4 | Syntax error | 560.6 |
+
 **17 December · protected Hindi filename.** 0 exact, 3 other completed, 2 ungraded. One completed reply added two newlines. The other two changed or omitted the expected text. Two requests lack a completed response.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

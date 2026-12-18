@@ -1,9 +1,6 @@
 """Check paired graph and weighted scheduling results against the original records."""
 from __future__ import annotations
 
-import csv
-from pathlib import Path
-
 from benchmarks.checks import dependency_variants as fixture
 from scripts.continue_linked_rules import ROOT, require, sha
 from scripts.review_python_graph_checks import groups
@@ -227,60 +224,13 @@ def check(study: dict, proof: dict) -> dict:
     return computed
 
 
-def verify_pages(folder: Path, seal: str) -> dict:
-    """Validate both table generations, including untouched pages."""
-    file = folder / "manifest.json"
-    require(sha(file.read_bytes()) == seal, "manifest")
-    meta = read(file)
-    require(meta["rows"] == 2419 and meta["columns"] == (711 if folder == TABLES else 698), "dimensions")
-    for page in meta["pages"]:
-        for entry in page["files"]:
-            path = folder / entry["path"]
-            require(path.parent == folder and path.suffix in (".csv", ".md"),
-                    "page path")
-            raw = path.read_bytes()
-            if path.suffix == ".md":
-                raw = raw.replace(b"\r\n", b"\n")
-            require(len(raw) == entry["bytes"] and sha(raw) == entry["sha256"],
-                    "table page")
-    return meta
-
-
 def export(selected: dict, proof: dict) -> None:
-    """Compare every configuration and metric against the preceding export."""
+    """Compare the graph and scheduling export to the prior interval data."""
+    from scripts.verify_table_expansion import compare
+
     old = read(REPORT.parent / "2026-12-18-interval-output-and-mutation-adoption.json")
-    prev = verify_pages(PREVIOUS, old["manifest_sha256"])
-    new = verify_pages(TABLES, proof["manifest_sha256"])
-    headers = new["headers"]
-    require(headers[:-len(NEW)] == prev["headers"] and
-            [h.rsplit("(", 1)[-1][:-1] for h in headers[-len(NEW):]]
-            == list(NEW), "changed columns")
-    positions = {h.rsplit("(", 1)[-1][:-1]: i for i, h in enumerate(headers)
-                 if h.endswith(")")}
-
-    def records(folder: Path, manifest: dict):
-        """Read row order across page boundaries that moved with row width."""
-        for page in manifest["pages"]:
-            name, = [x["path"] for x in page["files"] if x["path"].endswith(".csv")]
-            with (folder / name).open(encoding="utf8", newline="") as handle:
-                reader = csv.reader(handle)
-                require(next(reader) == manifest["headers"], "page headers")
-                for key, row in zip(page["configuration_ids"], reader, strict=True):
-                    require(row[1] == key and len(row) == len(manifest["headers"]), "table row")
-                    yield row
-
-    seen = set()
-    for older, actual in zip(records(PREVIOUS, prev), records(TABLES, new), strict=True):
-        cfg = actual[1]
-        require(cfg not in seen and older[1] == cfg, "duplicate or reordered row")
-        seen.add(cfg)
-        older.extend(["not-tried"] * len(NEW))
-        for field, value in selected.get(cfg, {}).items():
-            i = positions[field]
-            require(older[i] == "not-tried", "overwrite")
-            older[i] = value
-        require(older == actual, "unrelated configuration change")
-    require(len(seen) == 2419 and set(selected) <= seen, "export coverage")
+    compare(PREVIOUS, TABLES, old["manifest_sha256"],
+            proof["manifest_sha256"], selected, list(NEW), 2419, 698)
 
 
 if __name__ == "__main__":

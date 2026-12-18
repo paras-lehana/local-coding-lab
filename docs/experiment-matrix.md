@@ -1,5 +1,16 @@
 # Experiment coverage index
 
+**18 December · [Latest SQLite export](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-sql-scale-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-sqlite-scale-adoption.json)**
+
+The [SQLite comparison](../reports/2026-12-18-sqlite-scale.md) adds 61 diagnostic
+records on 55 existing configurations. The 3,154 records now
+cover 2,419 settings, 619 metrics and 737 columns. The 26 new fields
+distinguish each task, raw delivery, exact ordered rows and names,
+index layout and SQLite work. All 3,093 earlier records remain.
+The [seven-task summary](../reports/2026-12-18-seven-coding-tasks.md) adds no duplicate
+scores. The [reviewer rewrites](../reports/2026-12-18-qwen4-sql-review.md)
+carry no model credit.
+
 **18 December · [Current comparison](../reports/2026-12-18-experiment-tables-builds-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-builds-v1/manifest.json) · [Ledger mapping](../reports/2026-12-18-builds-and-schedules-adoption.json).**
 [Builds and schedules](../reports/2026-12-18-builds-and-schedules.md) add 29 archival
 records across 23 configurations. The 3,093 records span 2,419

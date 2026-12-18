@@ -1,5 +1,7 @@
 # Archived SQLite behavior across reporting and interval queries
 
+[Expanded replay](2026-12-18-sqlite-scale.md) · All 49 results were reproduced and 12 older replies added to the scale comparison.
+
 Can each deployment return a usable query against the specified SQLite
 schema? Require correct ordered rows across all 20 frozen databases.
 Track response formatting separately. The archive includes 49 exact

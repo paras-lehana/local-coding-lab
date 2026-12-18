@@ -1,5 +1,7 @@
 # Five coding tasks on six historical settings
 
+[Seven-task extension](2026-12-18-seven-coding-tasks.md) · Same six settings with reporting and booking queries added.
+
 **For a coding assistant with clear output instructions, choose the
 October Flint answer set as the under-20-minute reference.** Four of
 its five responses were directly usable in the requested format.

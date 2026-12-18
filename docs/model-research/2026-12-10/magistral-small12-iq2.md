@@ -1,5 +1,11 @@
 # Magistral Small 1.2 24B 2509 · UD-IQ2_XXS
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Magistral Small 1.2 | Bookings | 0/20 | 0/5 | 0/5 | 0/4 | Syntax error | 524.2 |
+
 **17 December · protected Hindi filename.** 0 exact, 1 other completed, 1 ungraded. One answer translated the filename to English. The second request lacks a completed response.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

@@ -1,5 +1,14 @@
 # Flint 1.1 intact and expert-pruned comparisons
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Flint 1.1 WS3.5 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 77.7 |
+| Flint 1.1 WS2.5 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 149.1 |
+
+Both settings returned the same query. They share one replay result.
+
 **18 December · [Cache clock checks](../../../reports/2026-12-18-ttl-translated-clock.md).** Intact IQ2 on CPU at 2.5 and 3.5 GiB produced identical code. It passed 12/12 traces and 5/5 clock checks, accepted Boolean capacity and retained a value with a NaN lifetime. This result says nothing about pruned weights. The original 34/34 score stays separate. This was a replay of returned code.
 
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The intact Flint 1.1 file took 28.23 s. Keep its result separate from the first Flint release.

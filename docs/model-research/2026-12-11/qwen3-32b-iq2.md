@@ -1,5 +1,11 @@
 # Qwen3-32B IQ2_XXS on the Windows RTX 3080
 
+**18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
+
+| Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |
+|---|---|---:|---:|---:|---:|---|---:|
+| Qwen3 32B IQ2 | Bookings | 0/20 | 0/5 | 5/5 | 0/4 | Wrong rows | 445.1 |
+
 **17 December · protected Hindi filename.** 1 exact, 0 other completed, 0 ungraded. The IQ2 answer took 47.83 s. A fresh changed-path check remains useful.
 [Matched user message and per-attempt evidence](../../../reports/2026-12-17-exact-hindi-path-across-models.md)
 

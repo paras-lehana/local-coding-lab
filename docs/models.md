@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+[Seven-task results](../reports/2026-12-18-seven-coding-tasks.md) · [Customer and booking queries](../reports/2026-12-18-sqlite-scale.md) · [Current export](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md)
+
+The thirty linked model reports now include 61 SQL observations from
+55 configurations. The [Qwen4 review](../reports/2026-12-18-qwen4-sql-review.md) separates the
+generated query from three authored changes.
+
 [Five-task comparison](../reports/2026-12-18-five-coding-tasks.md) ·
 [Build and scheduling detail](../reports/2026-12-18-builds-and-schedules.md) · [Current export](../reports/2026-12-18-experiment-tables-builds-v1/index.md)
 
