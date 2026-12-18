@@ -1,6 +1,14 @@
 # Local Coding Lab
 
-[Latest comparison table](reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md) ·
+[Interval correctness](reports/2026-12-18-interval-output-and-mutation.md) ·
+[Drafts and chat saves](reports/2026-12-18-editor-drafts.md) ·
+[Latest comparison table](reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
+
+An answer can find the right times and still fail because it changed
+the caller's list. The latest comparison separates missing time,
+adjacent pieces and changes to input data.
+
+[Stock and invoice table](reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md) ·
 [Stock and invoice tests](reports/2026-12-18-archived-invoices-and-stock.md) ·
 [Five CSV bugs to test](reports/2026-12-18-csv-factorial.md) ·
 [When a deleted file still reaches Copilot](reports/2026-12-18-editor-deleted-policy.md) ·

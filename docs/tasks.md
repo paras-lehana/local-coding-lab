@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+[18 December · Interval regression](../reports/2026-12-18-interval-output-and-mutation.md) identifies two Qwen3.6
+failure modes. [Updated export](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md) adds six metrics and
+preserves prior grades. Next check dependency ordering and schedules.
+
 [18 December · Draft and disk results](../reports/2026-12-18-editor-drafts.md)
 cover 22 reads, the unrelated draft save and the selection control.
 Keep remote behavior and generated edits separate.

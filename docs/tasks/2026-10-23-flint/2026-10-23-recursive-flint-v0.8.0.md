@@ -1,5 +1,12 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [Interval extension](../../../reports/2026-12-18-interval-output-and-mutation.md).**
+Both archived responses scored 105/105, 20/20 and 768/768.
+The October UD-IQ3_XXS answer used a fence and took 503.0 s.
+November UD-Q3_K_XL returned raw Python in 552.5 s. Each
+answer passes the new interval behavior checks. Keep their
+original deadlines and invoice results separate.
+
 **18 December · [Stock and two-file invoices](../../../reports/2026-12-18-archived-invoices-and-stock.md).**
 Both UD-IQ3_XXS and UD-Q3_K_XL supplied raw Python and two-file JSON,
 passed the frozen tasks and every additional behavior check. The

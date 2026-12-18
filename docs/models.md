@@ -1,5 +1,9 @@
 # Models: results, configurations and individual records
 
+[Interval subtraction](../reports/2026-12-18-interval-output-and-mutation.md) and [unsaved policy reads](../reports/2026-12-18-editor-drafts.md)
+extend the per-model evidence. The broader ranking is unchanged.
+[Current settings and grades](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
+
 **18 December · [Stock and two-file changes](../reports/2026-12-18-archived-invoices-and-stock.md).**
 Flint UD-IQ3_XXS met the raw output requirements and both sets of
 behavior checks under the original deadline. Qwen3.6 Q4 and Gemma 26B

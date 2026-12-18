@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Interval subtraction replay | [Record](prompts-2026-12-18.md#interval-subtraction-replay) |
+
 | 2026-12-18 IST | Unsaved policy reads | [Record](prompts-2026-12-18.md#unsaved-policy-reads) |
 
 | 2026-12-18 IST | Workspace restart and delay | [Record](prompts-2026-12-18.md#workspace-restart-and-delay) |

@@ -1,5 +1,9 @@
 # Held-out Python intervals at large offsets and widths
 
+[Six additional solutions](2026-12-18-interval-output-and-mutation.md)
+were tested on the same twenty cases and a new four-cell grid. The
+earlier table below retains its own cohort.
+
 **Qwen4 35B Q4 and Qwen3 4B Instruct 2507 Q6 each passed all 20
 checks.** Both returned the exact sorted intervals and preserved
 both inputs on five geometries under all four coordinate settings.

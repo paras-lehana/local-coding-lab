@@ -4,6 +4,25 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Six interval comparisons](../../../reports/2026-12-18-interval-output-and-mutation.md) complete.**
+Reproduced 630 original checks and added 120 scale and 4,608 layout
+cases across six responses. Seven guests closed. The [current export](../../../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
+has 3,064 records, 2,419 settings and 580 metrics. Four replies were
+correct throughout. One of those four followed raw output instructions.
+
+* Next coding checks cover the same historical settings on dependency
+  ordering and weighted schedules. Regrade original cases, hold cycles
+  separate from legal graphs, check implied and duplicate prerequisites,
+  then check returned profit and input preservation on overlapping jobs.
+* Check selected and unselected drafts against an isolated remote disk.
+  Do not change owner settings. The [local read study](../../../reports/2026-12-18-editor-drafts.md)
+  did not test SSH.
+* All 58 full checklists remain open. Preserve the 86 reviewed records
+  and the exact Inkling quarantine. After independent [memory review](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+  and a qualified new run, Qwen4 high/512 is first for a changed policy
+  and actual saved code. Keep longer contexts and precision comparisons
+  queued with their original controls.
+
 **18 December · [Unsaved and saved instructions](../../../reports/2026-12-18-editor-drafts.md).**
 Six completed windows, 44 messages and 22 reads. In four five-step
 windows, all eight unsaved tool reads matched the visible buffer.

@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · [Latest export](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-interval-review-v1/manifest.json) · [Ledger mapping](../reports/2026-12-18-interval-output-and-mutation-adoption.json).**
+[The interval review](../reports/2026-12-18-interval-output-and-mutation.md) fills 126 cells for six configurations.
+The export covers 2,419 configurations across 59 pages. Its 698
+columns include 580 metrics. All 3,058 earlier records remain in
+the new total of 3,064. Six new fields default to untried elsewhere.
+
 **18 December · [Current comparison](../reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-archived-invoices-v1/manifest.json) · [Selection](../reports/2026-12-18-archived-invoices-and-stock-adoption.json).**
 [Stock and two-module invoices](../reports/2026-12-18-archived-invoices-and-stock.md)
 fill 132 previously untried cells on six earlier configurations.

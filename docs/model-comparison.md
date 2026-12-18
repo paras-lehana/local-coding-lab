@@ -1,5 +1,12 @@
 # Current model comparison
 
+[Six preserved interval programs](../reports/2026-12-18-interval-output-and-mutation.md) · [Full table](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
+
+Gemma 12B generated the fastest correct function among the six.
+November Flint alone met the raw Python requirement with full
+behavior. The two Qwen3.6 settings failed for different reasons.
+Keep source-only formatting and caller mutation visible in reviews.
+
 **18 December · [Twelve more checked responses](../reports/2026-12-18-archived-invoices-and-stock.md).**
 For the two-module invoice and atomic stock tasks, October Flint
 returned both requested formats and passed all checks in 157 and

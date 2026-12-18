@@ -1,5 +1,8 @@
 # Task reports
 
+[18 December · Interval output and input preservation](../../reports/2026-12-18-interval-output-and-mutation.md) ·
+[Editor's view and saved files](../../reports/2026-12-18-editor-drafts.md)
+
 [18 December · Stock and invoice benchmarks](../../reports/2026-12-18-archived-invoices-and-stock.md)
 
 [18 December · CSV regressions across 16 recorded answers](../../reports/2026-12-18-csv-factorial.md)

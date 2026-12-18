@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Quantization and coding evidence](../../reports/2026-12-18-interval-output-and-mutation.md).**
+A Qwen3.6 IQ3 solution returned the correct covered cells on 768
+examples but split adjacent intervals. A Q4 answer dropped valid
+output and changed caller data. Preserve both failures in future
+matched precision and reasoning tests.
+
 **18 December · [Client context follow-up](../../reports/2026-12-18-editor-drafts.md).**
 An editor can send an instruction twice, as selected text and as a
 file read. Both tested clients could return a draft absent from disk.

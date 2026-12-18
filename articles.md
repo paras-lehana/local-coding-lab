@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Coding guides and editor setup**
+
+| Article theme | Observed locally | Next test |
+|---|---|---|
+| Qwen4, Inkling and local deployment | [Selected draft text](reports/2026-12-18-editor-drafts.md) entered Copilot history before a read. Both clients could return unsaved policy content. | Record selection, latest tool bytes and saved files before comparing engines. |
+| How much precision matters for coding | [Qwen3.6 Q4](reports/2026-12-18-interval-output-and-mutation.md) missed the final range and wrote into caller data. IQ3 kept all cells on the new grid but left adjacent parts split. | Retain both defects as regression tests for matched settings. Different budgets and single answers cannot settle precision. |
+
 **18 December · [Comparing task fit across models](reports/2026-12-18-archived-invoices-and-stock.md).**
 
 | Article theme | Additional local evidence | Next evaluation |
