@@ -1,5 +1,17 @@
 # Current model comparison
 
+**18 December · [CSV correctness and input retention](../reports/2026-12-18-csv-factorial.md).**
+The same recorded requests now have two additional controlled checks.
+Neither score changes the original coding suite or instruction ranking.
+
+| Selected answer | Controlled inputs /120 | Endings /150 | Observed defect |
+|---|---:|---:|---|
+| Gemma 4 12B QAT | 118 | 145 | Lost a final standalone quoted empty field and buffered all input. |
+| Qwen3.6 Q4 | 72 | 120 | Split commas in quotes and changed embedded CRLF. |
+| Gemma 4 26B QAT | 68 | 120 | Lost or joined data after an unquoted LF. |
+| Qwen4 Q4 high/512 | 48 | 60 | Joined records across CRLF and added a row after a final LF. |
+| Qwen3.6 IQ3_S | 36 | 64 | Dropped the separator after a closing quote. |
+
 **17 December. Exact filenames in 25 checkpoints with pinned requests.**
 Fifteen returned `logs/आज.txt` exactly at least once. Qwen3.5 0.8B Q8
 and Bolt E4B took 0.89 and 1.61 s. Inkling copied it in all four

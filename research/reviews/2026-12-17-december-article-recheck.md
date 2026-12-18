@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Coding claim follow-up](../../reports/2026-12-18-csv-factorial.md).**
+Qwen4's mixed example failed on the CRLF between records, including
+with plain ASCII. Gemma 26B failed on an unquoted row followed by LF.
+Preserve original line endings when comparing code across operating
+systems. A score that combines both can hide opposite failures.
+
 **18 December · Editor and code evidence for the deployment articles.**
 [A fresh chat](../../reports/2026-12-18-editor-deleted-policy.md)
 could still supply deleted content as a new tool result. Separately,

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Qwen4 coding articles and the December guide](reports/2026-12-18-csv-factorial.md).**
+
+| Question | Local result | Practical change |
+|---|---|---|
+| Was Hindi or emoji responsible for the mixed CSV error? | The Qwen4 program passed 32 mixed LF inputs and failed all 32 with CRLF between rows. Each symbol substitution left the verdict unchanged. | Test ASCII twins and change one separator at a time. Keep language ability separate. |
+| Does a high coding score ensure an efficient program? | The selected Gemma 12B answer led both matrices and kept all 8,192 characters in a list, even for 512 completed rows. | Check prefix growth on many rows and one field of the same total length. |
+
 **18 December · Two controls for the Qwen4 and local agent articles.**
 
 | Claim to check | Observation | Next comparison |

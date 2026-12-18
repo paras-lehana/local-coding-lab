@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
+High/512 passed 48/120 controlled inputs and 60/150 endings. Changing LF
+between rows to CRLF broke 32/32 matched pairs. Hindi, symbols and the
+trailing delimiter caused no such flips. Its code merged rows or added a
+spurious row. Keep this risk separate from its instruction score.
+
 **18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
 High/512 reproduced 75/120 original checks and 12/32 additional
 partitions. It passed 18/24 new partitions. Blank CRLF records and the

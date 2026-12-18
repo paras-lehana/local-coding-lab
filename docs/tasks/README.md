@@ -1,5 +1,7 @@
 # Task reports
 
+[18 December · CSV regressions across 16 recorded answers](../../reports/2026-12-18-csv-factorial.md)
+
 [Deleted policy controls](../../reports/2026-12-18-editor-deleted-policy.md) · [CSV behavior and retention](../../reports/2026-12-18-csv-retention.md) · [Latest experiment table](../../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md)
 
 **18 December · [Continue and Copilot on identical files](../../reports/2026-12-18-matched-editors.md) ·

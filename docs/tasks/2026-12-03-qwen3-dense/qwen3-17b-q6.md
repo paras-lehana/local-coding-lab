@@ -1,5 +1,11 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
+Thinking off passed neither matrix input in all layouts. Cap512 passed
+0/120 and 1/150. Both held an exact prefix only at the two early
+observations of the long single field. Neither returned correct rows for
+that field or the many-record input.
+
 **18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
 Both Q6 thinking-off and cap512 responses reproduced 4/120 and passed
 none of the extra 24 partitions. Neither setting delivered a reliable

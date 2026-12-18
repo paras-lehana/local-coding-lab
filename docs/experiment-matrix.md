@@ -1,5 +1,12 @@
 # Experiment coverage index
 
+**18 December · [Current comparison](../reports/2026-12-18-experiment-tables-csv-factorial-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-csv-factorial-v1/manifest.json) · [Selection](../reports/2026-12-18-csv-factorial-adoption.json).**
+[Controlled CSV inputs](../reports/2026-12-18-csv-factorial.md) add ten columns.
+The 692-column table covers 2,419 configurations and 574 metrics.
+The 3,046 records include 16 new diagnostic entries. Three selected
+programs raised before consuming input, leaving their copy observation
+unmeasured. The remaining 2,403 configurations have no new grades.
+
 **18 December · [Current table](../reports/2026-12-18-experiment-tables-csv-retention-v1/index.md) ·
 [Manifest](../reports/2026-12-18-experiment-tables-csv-retention-v1/manifest.json) ·
 [Selection record](../reports/2026-12-18-csv-retention-adoption.json).**

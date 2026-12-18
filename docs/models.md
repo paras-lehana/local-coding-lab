@@ -1,5 +1,10 @@
 # Models: results, configurations and individual records
 
+**18 December · [Sixteen CSV answers compared](../reports/2026-12-18-csv-factorial.md).**
+Gemma 4 12B QAT led both new groups. Qwen4 joined rows separated by
+CRLF, while Gemma 26B lost data after an unquoted LF. Verify import
+code with both types of line endings. [New settings table](../reports/2026-12-18-experiment-tables-csv-factorial-v1/index.md).
+
 **18 December · [CSV results for 16 recorded requests](../reports/2026-12-18-csv-retention.md).**
 Gemma 4 12B QAT led the original and long-input checks, but buffered
 the whole sample as characters. Gemma 26B passed 6/8 long inputs.

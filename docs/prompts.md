@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | CSV record boundaries and buffering | [Record](prompts-2026-12-18.md#csv-record-boundaries-and-buffering) |
+
 | 2026-12-18 IST | Previously read indexes | [Record](prompts-2026-12-18.md#previously-read-indexes) |
 
 | 2026-12-18 IST | Deleted policy and CSV retention | [Record](prompts-2026-12-18.md#deleted-policy-and-csv-retention) |

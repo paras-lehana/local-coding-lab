@@ -4,6 +4,20 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [CSV single-feature controls and follow-up](../../../reports/2026-12-18-csv-factorial.md) complete.**
+Tested all 19 preserved programs, keeping the original 16 selections.
+Sixty guests closed. The first 120 controlled inputs, 150 follow-up
+inputs and two equal-length probes are separate from the frozen grade.
+The [table](../../../reports/2026-12-18-experiment-tables-csv-factorial-v1/index.md) now has
+3,046 records across 2,419 configurations. No fresh inference ran.
+
+| State | Action |
+|---|---|
+| Closed | Isolated Hindi, symbols, CRLF inside quotes, CRLF between rows, final newline and trailing comma. Measured prefix copies at 256, 2,048 and 8,192 characters and at return. |
+| Next independent checks | Compare the same deleted index after complete process exit and workspace reopening. Check intentionally unsaved buffers and remote file providers separately. Preserve observed tool bytes and compare them with both disk and visible editor state. |
+| Next model evidence | Locate older archived implementations on the other frozen coding tasks, check complete answer and source identity, compare them in isolation and keep missing or truncated cases open. Reuse both CSV matrices on future eligible replies. |
+| Native queue | Retain all 86 reviewed observations, 28 stopping records and the exact interruption. After independent evidence of changed hardware conditions, use a new bounded qualification, then Qwen4 Q4_K_M high/512, CPU Q8 KV and a changed-rule save. Compare effort, context, quantization, Flash-Next and remaining backends. All 58 full model checklists remain open. |
+
 **18 December · [Previously read index](../../../reports/2026-12-18-copilot-index-revisions.md) checked.**
 Both orders picked up an overwrite, an immediate replacement and a
 restored withdrawal. Four reads after deletion returned the last

@@ -1,5 +1,10 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
+Passed 50/360 individual calls in the first matrix with zero all-layout
+passes, then 6/150 complete endings. Returned exact rows for 512 short
+records but failed one quoted field with the same total length.
+
 **18 December · [CSV retention and parsing](../../../reports/2026-12-18-csv-retention.md).**
 The Q4 response reproduced 44/120 and 1/32 additional partition checks.
 Only 3/24 new layouts passed and no new input passed in all three

@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · [CSV record boundaries](../reports/2026-12-18-csv-factorial.md).**
+All 60 isolated runs closed. The selected Qwen4 program fused
+CRLF-separated records. Gemma 12B led both matrices and retained
+all 8,192 characters of both test streams. [Current plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 [18 December · Previously read indexes](../reports/2026-12-18-copilot-index-revisions.md).
 Eight correct reads while present and four obsolete returns after
 deletion. Both fresh chats retained the obsolete tool result.

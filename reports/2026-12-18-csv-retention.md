@@ -1,5 +1,10 @@
 # CSV coding across 16 recorded responses
 
+[The single-feature follow-up](2026-12-18-csv-factorial.md) resolves
+the earlier tie. Qwen4 combined rows across CRLF. The selected
+Gemma 12B program retained a growing character list in two larger
+inputs. The original results below remain unchanged.
+
 **Gemma 4 12B QAT produced the strongest selected output on the
 older correctness tests.** Its reviewed fourth block passed all 120
 original checks, all 32 additional partitions and all eight long
