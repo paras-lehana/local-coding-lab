@@ -1,5 +1,12 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
+Both profiles returned correct raw Python on build and schedule.
+Each passed both full graph runs, depth and overlaps. Across the
+[five matched tasks](../../../reports/2026-12-18-five-coding-tasks.md), October met the format and
+behavior requirements within 1,200 seconds on four. November
+passed five with extended time and three within 1,200 seconds.
+
 **18 December · [Interval extension](../../../reports/2026-12-18-interval-output-and-mutation.md).**
 Both archived responses scored 105/105, 20/20 and 768/768.
 The October UD-IQ3_XXS answer used a fence and took 503.0 s.

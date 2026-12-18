@@ -1,5 +1,11 @@
 # Qwen3-4B-Instruct-2507 Q6: strong supplied-context recall, unreliable coding
 
+**18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
+All 25 plain legal orders passed, but repeating every prerequisite
+left one pass. Omitting already referenced empty keys alone left all
+25 correct. Both independent processes returned the same verdicts.
+Deduplicate edges before counting prerequisite degrees.
+
 **18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
 Passed 0/120 controlled inputs and 3/150 endings in all layouts. The
 three passes did not generalize to either 8,192-character stream.

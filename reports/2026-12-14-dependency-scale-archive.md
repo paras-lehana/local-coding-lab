@@ -1,5 +1,9 @@
 # Dependency resolution at realistic graph depth
 
+[The paired graph replay](2026-12-18-builds-and-schedules.md)
+adds six depth results and compares every prior answer on all
+directed three-task graphs without self-loops in six forms.
+
 **Follow-up.** The two initially unscored Gemma cases subsequently passed.
 Gemma finished at **2/4** and all seventeen replies have complete verdicts.
 The table below records the original supplemental review.

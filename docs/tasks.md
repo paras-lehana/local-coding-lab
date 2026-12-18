@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+[18 December · Build and scheduling evidence](../reports/2026-12-18-builds-and-schedules.md) and
+[the five-task summary](../reports/2026-12-18-five-coding-tasks.md) add 427 measured cells, 13
+columns and distinct checks for legal graphs, cycles and replays.
+Next compare SSH draft reads and archived SQLite responses.
+
 [18 December · Interval regression](../reports/2026-12-18-interval-output-and-mutation.md) identifies two Qwen3.6
 failure modes. [Updated export](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md) adds six metrics and
 preserves prior grades. Next check dependency ordering and schedules.

@@ -1,5 +1,9 @@
 # Weighted scheduling with unsorted and overlapping jobs
 
+[Six settings compared](2026-12-18-builds-and-schedules.md)
+reproduced October Flint and added five older solutions on the same
+five overlap checks.
+
 Qwen4 Q4 and original Flint returned the correct profit and preserved the
 caller's job list on all five supplemental cases. Both backward scans passed the four cases that returned a profit, and both mutated every input. Their 512-job overlap cases reached the 12,000-line ceiling without a returned profit.
 

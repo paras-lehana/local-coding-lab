@@ -1,5 +1,14 @@
 # Experiment coverage index
 
+**18 December · [Current comparison](../reports/2026-12-18-experiment-tables-builds-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-builds-v1/manifest.json) · [Ledger mapping](../reports/2026-12-18-builds-and-schedules-adoption.json).**
+[Builds and schedules](../reports/2026-12-18-builds-and-schedules.md) add 29 archival
+records across 23 configurations. The 3,093 records span 2,419
+settings, 593 metrics and 711 columns. Thirteen new fields distinguish
+valid orders under each layout, cycle handling, input preservation,
+repeat results and raw Python for each task. All 3,064 earlier seals
+remain unchanged. [Five tasks on the same six settings](../reports/2026-12-18-five-coding-tasks.md)
+summarizes thirty replies without adding duplicate records.
+
 **18 December · [Latest export](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-interval-review-v1/manifest.json) · [Ledger mapping](../reports/2026-12-18-interval-output-and-mutation-adoption.json).**
 [The interval review](../reports/2026-12-18-interval-output-and-mutation.md) fills 126 cells for six configurations.
 The export covers 2,419 configurations across 59 pages. Its 698

@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
+The four-expert high answer passed all 384 cases in both processes.
+All six historical Flint, Qwen3.6 and Gemma 4 settings also passed.
+The Qwen4 reply had an extra Markdown fence. Keep the generated
+changed-rule editor save separate from these function-only tests.
+
 **18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
 High/512 passed 48/120 controlled inputs and 60/150 endings. Changing LF
 between rows to CRLF broke 32/32 matched pairs. Hindi, symbols and the

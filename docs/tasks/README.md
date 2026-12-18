@@ -1,5 +1,8 @@
 # Task reports
 
+[18 December · Builds and schedules](../../reports/2026-12-18-builds-and-schedules.md) ·
+[Thirty answers across five tasks](../../reports/2026-12-18-five-coding-tasks.md)
+
 [18 December · Interval output and input preservation](../../reports/2026-12-18-interval-output-and-mutation.md) ·
 [Editor's view and saved files](../../reports/2026-12-18-editor-drafts.md)
 

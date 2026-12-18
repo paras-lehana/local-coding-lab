@@ -4,6 +4,30 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Dependency and scheduling batch](../../../reports/2026-12-18-builds-and-schedules.md) complete.**
+Verified 58 isolated executions covering 29 archived answers. Seven
+dependency replies passed all 384 cases in two fresh processes.
+Three other replies changed verdicts. All six weighted scheduling
+replies preserved the input and returned five correct profits.
+[Five tasks on six settings](../../../reports/2026-12-18-five-coding-tasks.md) separates raw output,
+behavior and elapsed time. [Current table](../../../reports/2026-12-18-experiment-tables-builds-v1/index.md) has
+3,093 records on 2,419 configurations, 593 metrics and 711 columns.
+
+* Next client work tests deliberately selected and unselected
+  drafts against the remote file provider. Independently verify
+  the saved bytes and isolate the workspace and client profile.
+* Next coding work checks earlier SQLite reporting and consecutive
+  groups on the same six settings. Verify a matching terminal
+  answer before running the earlier schema and data variations.
+  Record unavailable outputs separately. Follow with JavaScript
+  and TypeScript where matching replies survive.
+* Keep each original deadline, all 58 incomplete checklists,
+  the 86 historical records and the interrupted Inkling scope.
+  After [hardware review](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+  and a new qualified run, Qwen4 high/512 on the changed rule and
+  saved code remains first. The effort, long-context, precision,
+  KV, Flash and backend work stays open.
+
 **18 December · [Six interval comparisons](../../../reports/2026-12-18-interval-output-and-mutation.md) complete.**
 Reproduced 630 original checks and added 120 scale and 4,608 layout
 cases across six responses. Seven guests closed. The [current export](../../../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)

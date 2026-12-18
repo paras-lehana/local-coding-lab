@@ -1,5 +1,10 @@
 # Qwen3-1.7B Q6: fast dense control, weak thinking-off coding
 
+**18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
+On 150 valid inputs, thinking off passed none. The cap-512 answer
+passed 92 and all 234 cycle cases. It lost ten of 25 legal orders
+after key reversal and failed 24 of 25 with implied prerequisites.
+
 **18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
 Thinking off passed neither matrix input in all layouts. Cap512 passed
 0/120 and 1/150. Both held an exact prefix only at the two early

@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Coding guide follow-up](../../reports/2026-12-18-five-coding-tasks.md).**
+The fastest of six historical settings on five tasks still failed an
+invoice. Seven answers passed all [build cases](../../reports/2026-12-18-builds-and-schedules.md) in both
+processes. Three changed verdicts between processes. Keep input
+variations and repeatability in the deployment comparison.
+
 **18 December · [Quantization and coding evidence](../../reports/2026-12-18-interval-output-and-mutation.md).**
 A Qwen3.6 IQ3 solution returned the correct covered cells on 768
 examples but split adjacent intervals. A Q4 answer dropped valid

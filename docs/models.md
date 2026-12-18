@@ -1,5 +1,12 @@
 # Models: results, configurations and individual records
 
+[Five-task comparison](../reports/2026-12-18-five-coding-tasks.md) ·
+[Build and scheduling detail](../reports/2026-12-18-builds-and-schedules.md) · [Current export](../reports/2026-12-18-experiment-tables-builds-v1/index.md)
+
+The per-model notes cover each tested graph setting. Across
+23 replies, seven passed every case twice. Three changed verdicts
+in fresh processes.
+
 [Interval subtraction](../reports/2026-12-18-interval-output-and-mutation.md) and [unsaved policy reads](../reports/2026-12-18-editor-drafts.md)
 extend the per-model evidence. The broader ranking is unchanged.
 [Current settings and grades](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)

@@ -1,8 +1,17 @@
 # Local Coding Lab
 
+[Latest comparison table](reports/2026-12-18-experiment-tables-builds-v1/index.md) ·
+[Five tasks on six settings](reports/2026-12-18-five-coding-tasks.md) ·
+[Which answers can order a build?](reports/2026-12-18-builds-and-schedules.md)
+
+Seven of 23 saved dependency answers passed all 384 graph variants
+twice. Two compact models tied at 336 despite failing on different
+inputs. The five-task comparison separates code that runs from code
+ready to paste into a source file.
+
 [Interval correctness](reports/2026-12-18-interval-output-and-mutation.md) ·
 [Drafts and chat saves](reports/2026-12-18-editor-drafts.md) ·
-[Latest comparison table](reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
+[Interval comparison table](reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
 
 An answer can find the right times and still fail because it changed
 the caller's list. The latest comparison separates missing time,

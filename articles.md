@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Graph and scheduling controls](reports/2026-12-18-builds-and-schedules.md) · [Five-task summary](reports/2026-12-18-five-coding-tasks.md)**
+
+| Question from the coding guides | Local evidence | Practical next step |
+|---|---|---|
+| Does an overall coding score transfer to a repository? | Qwen3 4B and Qwen3.5 2B tied on 336 of 384 graph cases. Repeated prerequisites broke the former and implied prerequisites broke the latter. | Use both graph representations and repeat the same source in fresh processes. |
+| Should we choose by token rate? | November Flint returned five correct raw answers but needed over 20 minutes twice. Gemma 12B was fastest across the five and failed the invoice. | Compare elapsed time to working code and raw output separately. |
+
 **18 December · Coding guides and editor setup**
 
 | Article theme | Observed locally | Next test |

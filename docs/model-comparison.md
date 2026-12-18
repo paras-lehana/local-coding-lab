@@ -1,5 +1,12 @@
 # Current model comparison
 
+[Five tasks under matched scoring](../reports/2026-12-18-five-coding-tasks.md) · [Dependency and scheduling study](../reports/2026-12-18-builds-and-schedules.md) · [Current table](../reports/2026-12-18-experiment-tables-builds-v1/index.md)
+
+Gemma 4 26B and both Flint settings passed all five behavioral
+groups. For raw output within 20 minutes per task, October Flint
+led these six settings on four of five. Qwen4 passed all 384
+build cases twice and retains the instruction lead.
+
 [Six preserved interval programs](../reports/2026-12-18-interval-output-and-mutation.md) · [Full table](../reports/2026-12-18-experiment-tables-interval-review-v1/index.md)
 
 Gemma 12B generated the fastest correct function among the six.

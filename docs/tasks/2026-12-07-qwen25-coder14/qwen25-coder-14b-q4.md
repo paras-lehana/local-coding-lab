@@ -1,5 +1,11 @@
 # Qwen2.5-Coder-14B-Instruct Q4_K_M on Windows
 
+**18 December · [Build order and scheduling](../../../reports/2026-12-18-builds-and-schedules.md).**
+The archived Python answer raised other exceptions on all 384
+dependency cases across both processes. The earlier overlap test
+also exposed caller mutation. Keep these results separate from
+inventory behavior.
+
 **18 December · [CSV record boundaries](../../../reports/2026-12-18-csv-factorial.md).**
 Passed 50/360 individual calls in the first matrix with zero all-layout
 passes, then 6/150 complete endings. Returned exact rows for 512 short
