@@ -1,5 +1,38 @@
 # Check a real editor request before allocating a long context
 
+## Check which tools and skills actually arrived
+
+The [live picker trial](../../reports/2026-12-18-copilot-tool-picker.md)
+used private test profiles. For the same project and model, select
+**Local**, **Agent**, then **Configure Tools**. Clear the list, expand
+**read** and **edit**, check only **readFile** and **editFiles**, and
+confirm. Send `hi` once per fresh chat. Use the following order.
+
+1. Read and edit.
+2. All tools.
+3. Read and edit again.
+4. Read alone.
+
+Record only the four Chat Completions JSON bodies in a private
+directory on a controlled endpoint. Avoid authentication headers,
+production credentials and personal projects. Run from the repository
+root with Python 3.10 or later and the lab dependencies.
+
+```powershell
+python -m scripts.compare_copilot_picker `
+  "$private/read-edit.json" "$private/all.json" `
+  "$private/read-edit-again.json" "$private/read.json"
+python -m scripts.verify_copilot_picker
+```
+
+The first command uses the previously captured bodies and prints only
+aggregate counts and comparisons. Set `$private` to your directory first.
+This check expects the same greeting, three-message text format, tool
+names and separate output field as the tested provider. Examine changes
+to system text, available skills and agents before comparing total
+tokens. Use the second command independently to verify the public
+study without private captures.
+
 [58-model study](../../reports/2026-12-18-editor-slot-budget.md) · [Python utility](../../scripts/editor_slot_budget.py) · [CPU helper](count.cpp)
 
 The utility reads one saved Chat Completions request on the local

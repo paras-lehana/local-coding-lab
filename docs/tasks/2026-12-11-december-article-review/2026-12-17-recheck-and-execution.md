@@ -4,6 +4,20 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Real tool picker](../../../reports/2026-12-18-copilot-tool-picker.md) and
+[Flash-Next frontend check](../../../reports/2026-12-18-flash-strata-editor.md) complete.**
+These supersede the two next steps in the previous entry. Neither
+changed a coding grade or a production setting.
+
+| State | Action |
+|---|---|
+| Done | Both SSH workspaces read the right rule and code, saved a controlled edit, displayed a delayed reply and reread both files without editing tools. Checked fresh chats with reduced, all, reduced and read selections. Replayed 60 headers for 58 model rows and compared 109 inputs with archived Strata. |
+| Finding | With the reduced tools A still repeated its skill update twice. On B the visible skills went from 56 to 21 with all tools and back to 56. Test delivery before inferring a model forgot a file. |
+| Next client test | Use the same one-folder project, file hashes, policy mutation, question, read sequence, patch and output allowance in Continue and Copilot. Compare actual instructions, tool arguments, first request, changed reread, saved bytes, UI final and per-turn input. Keep provider-specific envelopes. Separate automatic discovery from explicitly named files. Repeat the same task in a fresh chat to distinguish catalog changes from task changes. |
+| Next runtime test | Compare the next eligible Strata frontend to 0.1.79 on the archived long prompt and these same requests. Keep drafting off in the first native control. Keep stock, adapter bypass, two passes, increased output and expert caching as distinct rows. |
+| Hardware and native trials | Preserve the [Inkling incident](../../../reports/2026-12-18-inkling32-whea124-stop.md), affected profile and earlier queue. A fresh native scope requires reviewed evidence of a changed condition. Then qualify Qwen4 high/512, 8K, CPU Q8 KV, 3 GiB working-set target on a saved changed-rule task, followed by Qwen3.6 and Gemma 4 26B long-input controls. Retain all earlier model, quantization and runtime work. |
+| Open | All 58 complete checklists. No new inference score. |
+
 **18 December · [58 model-specific editor budgets](../../../reports/2026-12-18-editor-slot-budget.md).**
 Compared the 44 captured remote requests, three prior Continue inputs
 and four tool and catalog controls with the actual text templates.

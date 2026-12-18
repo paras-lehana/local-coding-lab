@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Real VS Code tool selection](../../../reports/2026-12-18-copilot-tool-picker.md).**
+Read plus edit reduced the two controlled remote greetings by 16,772
+and 8,745 tokens. The largest Qwen4 input still reached 53,502.
+The same input would need 69,886 with a full answer. Test a small
+Continue task first. The controlled file saves give no new Qwen4 grade.
+
 **18 December · [Copilot versus the tested slot](../../../reports/2026-12-18-editor-slot-budget.md).**
 The largest completed slot in the frozen ledger was 16,384. The peak
 remote request projected to 90,047 with the requested reply. With

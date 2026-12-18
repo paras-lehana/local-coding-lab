@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**18 December · Two more checks on the deployment advice.**
+The [real VS Code selection](../../reports/2026-12-18-copilot-tool-picker.md)
+changed the skills offered to one host as well as its tools.
+In [109 pairs](../../reports/2026-12-18-flash-strata-editor.md),
+Flash-Next used 18–473 fewer input tokens with archived Strata.
+The no-tool counts matched. These measurements explain part of
+prompt size. They do not measure the speed of either engine.
+
 **18 December · [Cross-model check of the hosting advice](../../reports/2026-12-18-editor-slot-budget.md).**
 The largest request used 73,663 tokens with Qwen4, 73,837 with
 Flash-Next's GGUF and 84,071 with Inkling Mini. On Qwen4, keeping

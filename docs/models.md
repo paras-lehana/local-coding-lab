@@ -1,5 +1,10 @@
 # Models: results, configurations and individual records
 
+**18 December · [Tool selection and context](../reports/2026-12-18-copilot-tool-picker.md).**
+Original Flint and Gemma 4 12B profiles fit 44/44 recorded workflow
+requests with 16K reserved. Those are capacity results. Qwen4 still
+leads the source and edit checks. [Flash-Next runtime comparison](../reports/2026-12-18-flash-strata-editor.md).
+
 **18 December · [Per-model context and delivery](../reports/2026-12-18-editor-slot-budget.md#all-58-checkpoints).**
 Includes each recorded reference slot, both reply budgets, control
 counts and links back to the underlying reports. Four models failed

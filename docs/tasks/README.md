@@ -1,5 +1,9 @@
 # Task reports
 
+**18 December · [VS Code tool selection](../../reports/2026-12-18-copilot-tool-picker.md) ·
+[Flash-Next paired input sizes](../../reports/2026-12-18-flash-strata-editor.md).**
+Two live workflows, 58 model rows and a separate 109-input comparison.
+
 **18 December · [All 58 editor budget outcomes](../../reports/2026-12-18-editor-slot-budget.md).**
 [Current priorities](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
 include the real editor tool picker and the separate hardware review.

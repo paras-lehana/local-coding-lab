@@ -1,5 +1,10 @@
 # Experiment coverage index
 
+**18 December · [Two live tool selections and all 58 model rows](../reports/2026-12-18-copilot-tool-picker.md).**
+Two recorded slots fit the reduced remote workflow with full output.
+The [109 paired Flash-Next inputs](../reports/2026-12-18-flash-strata-editor.md)
+show the separate effect of the runtime. No model answers were generated.
+
 **18 December · [58 editor budget rows](../reports/2026-12-18-editor-slot-budget.md#all-58-checkpoints).**
 Four controls per remote request and three separate Continue inputs
 were checked against available templates. The [offline data](../reports/2026-12-18-editor-slot-budget.json)

@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Evidence for the hosting and Strata articles.**
+The [real picker](reports/2026-12-18-copilot-tool-picker.md) changed
+the skill and agent lists as well as the tool count. On the busiest
+reduced Flash-Next request, [Strata saved 36 tokens](reports/2026-12-18-flash-strata-editor.md).
+Two repeated updates cost 21,026. Record the editor payload before
+drawing conclusions about runtime speed or effective context.
+
 **18 December · [Measured context across 58 models](reports/2026-12-18-editor-slot-budget.md).**
 The local hosting guides recommend checking runtime context. On our
 remote coding trace, 44 complete templates with reference slots

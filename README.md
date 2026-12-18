@@ -1,5 +1,8 @@
 # Local Coding Lab
 
+[Select tools for a remote project](reports/2026-12-18-copilot-tool-picker.md) ·
+[Flash-Next prompt sizes in Strata and llama.cpp](reports/2026-12-18-flash-strata-editor.md)
+
 [Check whether a real editor request fits](experiments/editor-budget/README.md) ·
 [See the 58-model comparison](reports/2026-12-18-editor-slot-budget.md)
 

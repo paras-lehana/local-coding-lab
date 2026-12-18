@@ -1,5 +1,12 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**18 December · [Archived Strata and llama.cpp comparison](../../../reports/2026-12-18-flash-strata-editor.md).**
+The model tokenizer reproduced 51,534 tokens on the native archive.
+In 109 matched inputs the Strata conversion saved 18–473 tokens and
+kept the function definitions. The reduced peak still needed 53,640
+input tokens. The previous 32K greeting cannot establish a usable
+coding slot. The runtime and adapter quality trials remain open.
+
 **18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
 The Q2 GGUF produced a peak of 73,837 input tokens in the llama.cpp
 formatter. The two offline controls together reduced it to 34,929.

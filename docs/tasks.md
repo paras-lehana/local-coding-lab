@@ -1,5 +1,11 @@
 # Task log — Local Coding Lab
 
+**18 December · [Remote picker](../reports/2026-12-18-copilot-tool-picker.md) and
+[Flash-Next replay](../reports/2026-12-18-flash-strata-editor.md).**
+Both remote fixtures saved and reread the expected patch. Compared
+109 paired Strata and llama.cpp inputs. Check the clients on matching
+tasks next. [Current position](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · [Editor slot study](../reports/2026-12-18-editor-slot-budget.md).**
 Checked all 58 model identities and four input variants. At the
 recorded reference sizes, seven of 44 comparable profiles fit every

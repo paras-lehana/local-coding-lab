@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Live tool selection and Flash-Next | [Record](prompts-2026-12-18.md#live-tool-selection-and-flash-next) |
+
 | 2026-12-18 IST | Cross-model editor context | [Record](prompts-2026-12-18.md#cross-model-editor-context) |
 
 | 2026-12-18 IST | Remote editor and catalog growth | [Record](prompts-2026-12-18.md#remote-editor-and-catalog-growth) |
