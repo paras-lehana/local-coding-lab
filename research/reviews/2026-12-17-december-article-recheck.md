@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Twelve coding assignments](../../reports/2026-12-18-twelve-coding-tasks.md).**
+Both Flint CSV replies and the Qwen3.6 Q4 cache reply stopped
+at 16,384 output tokens with no visible code. Before applying a
+reasoning adapter, measure output allowance and time to an actual
+answer. [Cache and CSV checks](../../reports/2026-12-18-cache-and-streaming.md) distinguish
+a missing answer from code that failed tests.
+
 **18 December · [Ten coding assignments](../../reports/2026-12-18-ten-coding-tasks.md).**
 Three [worker pools](../../reports/2026-12-18-javascript-typescript-replay.md) passed
 the original 11 checks yet scheduled work after a synchronous

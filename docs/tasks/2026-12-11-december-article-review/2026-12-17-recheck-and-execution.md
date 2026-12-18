@@ -4,6 +4,28 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Twelve coding tasks](../../../reports/2026-12-18-twelve-coding-tasks.md) reconciled.**
+The [last two assignments](../../../reports/2026-12-18-cache-and-streaming.md) added
+five TTL answers, four verified CSV selections and three length
+stops. All 18 isolated Python guests closed. The two original
+Flint settings lead on strict behavior with 9/12 each. This
+closes the six historical comparisons. Every model's full
+deployment checklist remains open. The [current table](../../../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
+has 3,184 records on 2,419 settings, 655 metrics and 773 columns.
+
+* Next, test whether starting a fresh chat after Undo prevents a
+  discarded rule from returning in the request. Compare it to
+  an explicit revision-specific reread in the original chat. Use
+  a dedicated synthetic workspace, a scripted client endpoint
+  and the [same source manifests](../../../reports/2026-12-18-remote-editor-drafts.md).
+  Verify the actual user message, previous tool returns, latest
+  tool body and saved file. Start locally before SSH and keep
+  scripted transport outcomes separate from model grades.
+* Retain the three 16,384-token length stops for a paired follow-up.
+  After hardware review, compare output allowance and reasoning
+  effort separately. Keep original frozen scores and time spent
+  on missing answers visible. No retry of a quarantined condition.
+
 **18 December · [Ten coding tasks](../../../reports/2026-12-18-ten-coding-tasks.md) complete.**
 The [JS and TS comparison](../../../reports/2026-12-18-javascript-typescript-replay.md)
 verified 18 answers in 30 isolated Jobs with 19 additional
@@ -16,16 +38,10 @@ after a 13.86 GiB run. The original interruption remains ungraded.
 The [current table](../../../reports/2026-12-18-experiment-tables-typed-v1/index.md) has
 3,172 records, 2,419 settings, 636 metrics and 754 columns.
 
-* Next reconcile the six historical TTL and CSV pairs with
-  [translated clocks](../../../reports/2026-12-18-ttl-translated-clock.md),
-  [CSV retention](../../../reports/2026-12-18-csv-retention.md) and
-  [CSV combinations](../../../reports/2026-12-18-csv-factorial.md).
-  Verify exact source before applying a prior check. Distinguish
-  no visible answer, a reviewed selection, a compiler failure
-  and a missing supplemental test. Run missing eligible checks
-  in restricted guests before expanding the ten-task comparison.
-  Preserve separate labels for the smaller Q4 working set and
-  the original settings.
+The [translated clock](../../../reports/2026-12-18-ttl-translated-clock.md),
+[CSV retention](../../../reports/2026-12-18-csv-retention.md) and
+[CSV combinations](../../../reports/2026-12-18-csv-factorial.md)
+are now reconciled with the six historical settings.
 
 **18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md) complete.**
 All 49 earlier replies reproduced the original rows and edge
@@ -56,10 +72,8 @@ behavior and elapsed time. [Prior table](../../../reports/2026-12-18-experiment-
   against a revision-specific reread in the original session.
 * [Original worker interruption and resumed JS](../../../reports/2026-12-18-javascript-typescript-replay.md)
   verified. Keep the run change visible on any follow-up.
-* For the later twelve-task comparison, Qwen3.6 Q4 returned no
-  visible TTL code. Both early Flint CSV responses hit length
-  with no visible code. Gemma 12B's selected CSV answer differs
-  from the full reply. Preserve gaps and prior reviewed selections.
+* Keep the documented fourth Gemma CSV block and the three
+  length stops distinct from any future completions.
 * Keep each original deadline, all 58 incomplete checklists,
   the 86 historical records and the interrupted Inkling scope.
   After [hardware review](../../../reports/2026-12-18-inkling32-whea124-stop.md)

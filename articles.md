@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Twelve coding tasks](reports/2026-12-18-twelve-coding-tasks.md) · [Cache and streaming evidence](reports/2026-12-18-cache-and-streaming.md)**
+
+| Claim to check | Measured here | Next use |
+|---|---|---|
+| A bigger thinking allowance always improves delivery. | Both Flint CSV replies and one Qwen cache reply stopped after 16,384 output tokens with no visible code. | Compare output allowance and reasoning effort separately on the same task. |
+| Original passing checks establish input safety. | Four cache answers passed all 34 original tests but accepted NaN. The strongest CSV answer buffered every character. | Keep adversarial input and resource measurements beside correctness. |
+
 **18 December · [Worker failure and compiler tests](reports/2026-12-18-javascript-typescript-replay.md) · [Ten coding tasks](reports/2026-12-18-ten-coding-tasks.md)**
 
 | Question raised by the local coding guides | What we found | Next check |

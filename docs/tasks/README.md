@@ -1,5 +1,7 @@
 # Task reports
 
+[Twelve coding tasks](../../reports/2026-12-18-twelve-coding-tasks.md) · [Cache and CSV](../../reports/2026-12-18-cache-and-streaming.md) · [Full table](../../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
+
 [Ten coding tasks](../../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../../reports/2026-12-18-experiment-tables-typed-v1/index.md)
 
 [Seven-task coding comparison](../../reports/2026-12-18-seven-coding-tasks.md) ·

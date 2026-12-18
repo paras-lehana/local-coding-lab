@@ -1,5 +1,8 @@
 # Ten coding tasks on the RTX 3080 workstation
 
+[Twelve assignments](2026-12-18-twelve-coding-tasks.md) adds the
+cache and CSV tasks, including time spent on three length stops.
+
 **For coding without an editor, I prefer the original October Flint
 IQ3_XXS.** It tied November Flint on behavior, delivered one more
 correct raw answer within 20 minutes per prompt, and needed 48

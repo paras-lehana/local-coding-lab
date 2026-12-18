@@ -1,5 +1,15 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [Cache and streaming](../../../reports/2026-12-18-cache-and-streaming.md) · [Twelve tasks](../../../reports/2026-12-18-twelve-coding-tasks.md)**
+
+Both Flint settings passed all 34 ordinary cache cases and 17
+boundary and clock checks. Both accepted NaN as a lifetime.
+Neither returned visible CSV code within 16,384 output tokens.
+October spent 761 seconds and November 3,003 on those blanks.
+Each passed 9/12 with strict input checks. October delivered
+five raw successes inside 20 minutes each. November delivered
+seven with longer waits allowed.
+
 **18 December · [JS and TS review](../../../reports/2026-12-18-javascript-typescript-replay.md) · [Ten-task comparison](../../../reports/2026-12-18-ten-coding-tasks.md)**
 
 Both earlier Flint settings passed the 14 merge cases and all

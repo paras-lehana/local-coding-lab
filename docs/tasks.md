@@ -1,5 +1,14 @@
 # Task log — Local Coding Lab
 
+[Twelve coding tasks](../reports/2026-12-18-twelve-coding-tasks.md) · [Cache and CSV](../reports/2026-12-18-cache-and-streaming.md) · [Full table](../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
+
+The twelve-task comparison verified 69 visible answers and three
+output-limit stops. Both Flint settings reached 10/12 for ordinary
+workloads and 9/12 with the stricter constructor checks. October gave
+five raw, strict successes within the time target. November gave seven
+with longer waits allowed. Qwen3.6 Q4 reached 8/12 in a separate
+series with a changed memory limit.
+
 [Ten coding tasks](../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../reports/2026-12-18-experiment-tables-typed-v1/index.md)
 
 Both original Flint settings passed 9/10 behavioral tasks.

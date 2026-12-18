@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Cache, streaming and twelve assignments | [Record](prompts-2026-12-18.md#cache-streaming-and-twelve-assignments) |
+
 | 2026-12-18 IST | JavaScript and TypeScript comparison | [Record](prompts-2026-12-18.md#javascript-and-typescript-comparison) |
 
 | 2026-12-18 IST | SQL scale and seven-task comparison | [Record](prompts-2026-12-18.md#sql-scale-and-seven-task-comparison) |

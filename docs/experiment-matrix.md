@@ -1,6 +1,14 @@
 # Experiment coverage index
 
-**18 December · [Latest JS and TS export](../reports/2026-12-18-experiment-tables-typed-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-typed-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-javascript-typescript-replay-adoption.json)**
+**18 December · [Twelve-task export](../reports/2026-12-18-experiment-tables-twelve-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-twelve-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-cache-and-streaming-adoption.json)**
+
+The [cache and streaming comparison](../reports/2026-12-18-cache-and-streaming.md) adds twelve
+delivery records with 94 measured cells and 19 new columns.
+The table now has 3,184 records on 2,419 settings, 655 metrics
+and 773 columns. Three length stops have no code scores. Verified
+all 3,172 earlier seals. [Twelve-task summary](../reports/2026-12-18-twelve-coding-tasks.md)
+
+**18 December · [JS and TS export](../reports/2026-12-18-experiment-tables-typed-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-typed-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-javascript-typescript-replay-adoption.json)**
 
 The [JS and TS comparison](../reports/2026-12-18-javascript-typescript-replay.md) adds 18 diagnostic records
 and 90 cells on six existing historical rows. The matrix has 3,172
