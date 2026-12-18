@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**18 December · Testing the articles’ context advice.** A [fresh chat](../../reports/2026-12-18-undo-recovery.md)
+removed the earlier selection and tool return after a policy change.
+All three complete instruction files remained in Copilot. Continue
+included one and named two. [Token counts](../../reports/2026-12-18-undo-context.md)
+separate history from the tool list and output reserve. Apply this
+check to both Qwen4 and Flash-Next before changing model precision
+or KV storage.
+
 **18 December · [Twelve coding assignments](../../reports/2026-12-18-twelve-coding-tasks.md).**
 Both Flint CSV replies and the Qwen3.6 Q4 cache reply stopped
 at 16,384 output tokens with no visible code. Before applying a

@@ -1,5 +1,9 @@
 # Check a real editor request before allocating a long context
 
+For a policy change, [check discarded history](../../reports/2026-12-18-undo-recovery.md#use-the-checker-on-your-own-test)
+before sizing the next request. [The recovery comparison](../../reports/2026-12-18-undo-context.md)
+measures four real clients across the available text profiles.
+
 ## Check which tools and skills actually arrived
 
 The [live picker trial](../../reports/2026-12-18-copilot-tool-picker.md)

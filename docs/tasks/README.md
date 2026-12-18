@@ -1,5 +1,9 @@
 # Task reports
 
+**18 December · Instruction recovery.** [Eight VS Code sessions](../../reports/2026-12-18-undo-recovery.md) ·
+[Context across 58 identities](../../reports/2026-12-18-undo-context.md) ·
+[Next step](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+
 [Twelve coding tasks](../../reports/2026-12-18-twelve-coding-tasks.md) · [Cache and CSV](../../reports/2026-12-18-cache-and-streaming.md) · [Full table](../../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
 
 [Ten coding tasks](../../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../../reports/2026-12-18-experiment-tables-typed-v1/index.md)

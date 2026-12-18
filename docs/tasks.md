@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**18 December · [Undo recovery](../reports/2026-12-18-undo-recovery.md) and
+[context](../reports/2026-12-18-undo-context.md).** Rechecked four clients,
+two conversation states, 96 requests and 60 text profiles. One retained SSH trace is supplemental after a low RAM exit. Published a
+[private request checker](../scripts/check_editor_recovery.py).
+The [work queue](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+retains the changed-rule save and hardware review.
+
 [Twelve coding tasks](../reports/2026-12-18-twelve-coding-tasks.md) · [Cache and CSV](../reports/2026-12-18-cache-and-streaming.md) · [Full table](../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
 
 The twelve-task comparison verified 69 visible answers and three

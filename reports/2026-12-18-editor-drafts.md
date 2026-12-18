@@ -1,5 +1,7 @@
 # What Copilot and Continue read before you save
 
+[Follow-up after Undo](2026-12-18-undo-recovery.md) · The latest read was correct in both arms. A new conversation removed the discarded revision.
+
 [Remote SSH follow-up](2026-12-18-remote-editor-drafts.md) · The two Copilot profiles on each host matched the local draft, selection and Undo results.
 
 **Both clients could read a draft that was absent from disk.** In the

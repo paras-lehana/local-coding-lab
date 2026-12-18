@@ -1,5 +1,12 @@
 # Current model comparison
 
+**18 December · [Four editor profiles](../reports/2026-12-18-undo-recovery.md).**
+Resetting the conversation after an incorrect policy removed earlier
+versions from all 16 follow-up requests. The [cost by checkpoint](../reports/2026-12-18-undo-context.md)
+includes the actual tool list and reserves output separately.
+This changes setup guidance only. Keep the [twelve coding tasks](../reports/2026-12-18-twelve-coding-tasks.md)
+and [six-file ranking](../reports/2026-12-18-rtx3080-decision.md) separate.
+
 [Twelve coding tasks](../reports/2026-12-18-twelve-coding-tasks.md) · [Cache and CSV](../reports/2026-12-18-cache-and-streaming.md) · [Full table](../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
 
 The twelve-task comparison verified 69 visible answers and three

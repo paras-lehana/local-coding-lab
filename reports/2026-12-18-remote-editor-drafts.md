@@ -1,5 +1,7 @@
 # What remote Copilot reads after a policy is undone
 
+[New Chat follow-up](2026-12-18-undo-recovery.md) · On both hosts a new conversation retained all three instruction bodies and removed discarded selections and tool results. The retained B trace had a low RAM exit and is supplemental.
+
 **Save the intended policy before asking for an edit.** If an unsaved
 instruction was shared and then undone, give the assistant the current
 revision and require a fresh file read. Check the saved bytes separately.

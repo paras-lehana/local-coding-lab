@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Editor follow-up.** The [eleven blog summaries](research/reviews/2026-12-17-december-article-recheck.md)
+now link to [fresh-chat recovery](reports/2026-12-18-undo-recovery.md) and
+[post-Undo token counts](reports/2026-12-18-undo-context.md). A fresh
+conversation removed the discarded rule in all four clients.
+The linked instruction bodies still needed explicit reads in Continue.
+
 **18 December · [Twelve coding tasks](reports/2026-12-18-twelve-coding-tasks.md) · [Cache and streaming evidence](reports/2026-12-18-cache-and-streaming.md)**
 
 | Claim to check | Measured here | Next use |

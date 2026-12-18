@@ -1,0 +1,5574 @@
+{
+  "schema": 1,
+  "model_requests": 0,
+  "windows": [
+    {
+      "client": "copilot",
+      "fresh": false,
+      "closed": true,
+      "trace": "14193a8cf60e14323f7bfb03febbe10d65653f9597b5d5bda1e92421506eb2fd",
+      "exit": "bd463578d1d6d680f321120058dbb7a89afc60c5393adaf63b69cd79a2e03e49",
+      "entry": "6c9f0d04b5e48d57d18aded2fb07fec90e7e55d19d4546fbcbe7cb73b68cce50",
+      "driver": "2d57dc3217c263598fb48f6f3b0c2ae6f36e9bdae0a3e3539f4e0b9dfdefbf22",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "a9c4e4f15f47dad9ef4be6f81221687002ecae761ad63530840551a539abc0fd",
+      "had_marker": true,
+      "kept_marker": true,
+      "after_requests": 8,
+      "context": 32768,
+      "output": 8192,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 951,
+          "samples": [
+            "899cd177da36a5a462468f40a822e75b781aec30dc71e3c58aec1bb4ca56bd85",
+            "899cd177da36a5a462468f40a822e75b781aec30dc71e3c58aec1bb4ca56bd85",
+            "899cd177da36a5a462468f40a822e75b781aec30dc71e3c58aec1bb4ca56bd85"
+          ],
+          "display": "07289a0cb9f61938bad567f2a08946065d1f11eb68c7c3a21f48a4cb26b27ae9",
+          "question": {
+            "sha256": "ac3354242821ff84bb71d4d56d96b755064130c247ffc2fb188e14fff8fb2a1a",
+            "size": 58804,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "bba753293df865b441b1d9ce4dfab2054f87a07502d4acc0cee8524902e2f4f6",
+            "size": 59285,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 142,
+          "samples": [
+            "f365f2224979da4d969bd7dbbb7142e512ce9fe155a148f80b13c2fbd5480269",
+            "f365f2224979da4d969bd7dbbb7142e512ce9fe155a148f80b13c2fbd5480269",
+            "f365f2224979da4d969bd7dbbb7142e512ce9fe155a148f80b13c2fbd5480269"
+          ],
+          "display": "15477adf2cf56c4324cc08e194cb2e6fec5586ec2b55cdc93174062ec0a2b7dd",
+          "question": {
+            "sha256": "2751899af81b43507ae8f8ad47083035b530571f1a2ca55d57b3a3054ed480ed",
+            "size": 60627,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "346f8745762a3e34a9bbdfbdd7d979dd63bde8a522136966627e49f88c5f1bdb",
+            "size": 61105,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 212,
+          "samples": [
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb"
+          ],
+          "display": "ddd69f2ac87357861718b87bc8c8ef3015ce20db85944ccf95462810f6a7df0f",
+          "question": {
+            "sha256": "ba3a2e99ea1c7bd716ac0c71899e798cde4b584fb36e2a01a5dbf506e8d9ecdd",
+            "size": 62148,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "9e6d2fa8cfad3a0f6e7af575ef2c29d22ee55cef1c880265bd4c560c2c5b348d",
+            "size": 62626,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 299,
+          "samples": [
+            "323bd2cba97af89ec7cf06d44df5b82fe7ace7dba435153f0c1d221a197f14ac",
+            "323bd2cba97af89ec7cf06d44df5b82fe7ace7dba435153f0c1d221a197f14ac",
+            "323bd2cba97af89ec7cf06d44df5b82fe7ace7dba435153f0c1d221a197f14ac"
+          ],
+          "display": "70018f52abe4811ea864812491ea612e5bd9fcc92b284b154e02cb3925b80748",
+          "question": {
+            "sha256": "eb50686bc68750263a202322cee377e29b5fff6b981a176a69b29e7ee8c5daca",
+            "size": 63971,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "083e02c8a4c7767df5e25443a67d008ad74acf80f0c704b7bff0b2ad75209003",
+            "size": 64452,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 352,
+          "samples": [
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb"
+          ],
+          "display": "928269f84c647a358db99385c48578c2bbe61bcf5b2eac6054e5b247908ecba0",
+          "question": {
+            "sha256": "72b4b89f0eca6bab94b57a7fd7ddde1b5dec5d0f89c901fc4e32bca385a2f114",
+            "size": 65600,
+            "messages": 19,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "c1c2ae659d111361fe870b7607863563b464a92c3be24620bee70bf9e35c849c",
+            "size": 66078,
+            "messages": 21,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 183,
+          "samples": [
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb",
+            "85c7e622b3015ecec5e9695c601d9d46c69fa97397023661997bd8d340489fbb"
+          ],
+          "display": "7e8fbb85b89dbb9ea732eef0aa6a6233930889fe6a7ce5b679d24c4d6ddb2de4",
+          "question": {
+            "sha256": "e45152350d2055e956fe046caa74d85731efd88ffd66cd48a1a102729c08397b",
+            "size": 67165,
+            "messages": 23,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "d96e2ce18ddd8ce14a9948572a5f19a98a7d9e1911f2ec325a10d946f8ef35e7",
+            "size": 67645,
+            "messages": 25,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        }
+      ]
+    },
+    {
+      "client": "copilot",
+      "fresh": true,
+      "closed": true,
+      "trace": "68301849a69335059029bc0075d1857844d382d78e3dbc6eff84808b0a665e0d",
+      "exit": "502035c37f7ba4953d861d0b1e3f7ce1b38352dbb91dc50b94f27def8016aba9",
+      "entry": "1b29ddfcce6205cd34b2c4955ca340da059c0424b5e780794e3a8feaa9546d71",
+      "driver": "6e06dd5065062eaaad0ead85f25d5a6378ad941d5f21351e44678fdeefd0d271",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "cf5cf0138a04854fdadbf7928e5f199b57256bdc2f34e23da4bc06a1a9de8654",
+      "had_marker": true,
+      "kept_marker": false,
+      "after_requests": 8,
+      "context": 32768,
+      "output": 8192,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "whole_window_marker": true,
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 932,
+          "samples": [
+            "6bb5f6faa2471e1671c266565f3a64a79b6a7e51ec2e1e5d5022d4283526e45b",
+            "6bb5f6faa2471e1671c266565f3a64a79b6a7e51ec2e1e5d5022d4283526e45b",
+            "6bb5f6faa2471e1671c266565f3a64a79b6a7e51ec2e1e5d5022d4283526e45b"
+          ],
+          "display": "bea5f261c69d28d8cf4ce03f9938de7fbd18912086e164770bd22ae10b605278",
+          "question": {
+            "sha256": "b1033c8c3b96a0c034374f3ed387b9a1a4041bc7db9fc652296ff92215e91852",
+            "size": 58811,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "dcb4a6e3da74e9b45c43ade14f52d387497220f82d58177ef0b9cf8bdfeaf081",
+            "size": 59293,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 188,
+          "samples": [
+            "1275acf90681ed219455dcf4a0b894eba91f16c171aaaa51773931d2a004f632",
+            "1275acf90681ed219455dcf4a0b894eba91f16c171aaaa51773931d2a004f632",
+            "1275acf90681ed219455dcf4a0b894eba91f16c171aaaa51773931d2a004f632"
+          ],
+          "display": "b801e9f030bd0886914cb39a74b7c03b92b655f34784562b88ca6d608ed21f3c",
+          "question": {
+            "sha256": "9b81fa02356f6d984bd56ad192cc5a38d758386903228daa8fc4aa5e8f5bee66",
+            "size": 60636,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "f18b011999692e3629e0c5a4c809d2e7c8fff549394559c0082798269a954c0c",
+            "size": 61115,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 171,
+          "samples": [
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82"
+          ],
+          "display": "d015d8026883a42ef8d1996b5666dfec77b443917440b9d1df3442c1c2040049",
+          "question": {
+            "sha256": "2b48dbeb4cf3ea0039bbd0e776b268b0313de203f9f3424fb13d562708d07b59",
+            "size": 62159,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "760931a9d6eb7c46b534b8a5762faf971851d8c01717778ed53289f8a7ae3dbd",
+            "size": 62638,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 160,
+          "samples": [
+            "a81e4be4f5c8c5773dbc1fc1a2b29505ca90e0214e49ed4db74bc0f820b40bf5",
+            "a81e4be4f5c8c5773dbc1fc1a2b29505ca90e0214e49ed4db74bc0f820b40bf5",
+            "a81e4be4f5c8c5773dbc1fc1a2b29505ca90e0214e49ed4db74bc0f820b40bf5"
+          ],
+          "display": "03c838cd2a224e7b1b3730fec3e5e4708c3b076640e8f2b9d684c33806d13aff",
+          "question": {
+            "sha256": "60ca4dd137ef59e881ff2e0a0a1ed4118086723f9b8648f45fd7c45bfa24dca6",
+            "size": 63984,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "879cb48303a80c57096005b70d022c68125bea230517110181e32016e070b395",
+            "size": 64466,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 399,
+          "samples": [
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82"
+          ],
+          "display": "e8eb47c383e3800b2f0b953092d28c54a1215a15f78e6193448e02a1424e79dc",
+          "question": {
+            "sha256": "2802661413c62ffa88d457c1c3aa9ab367598d6d4cc8329658f79e38f507530d",
+            "size": 58916,
+            "messages": 3,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "a0ba9b9bb0c5f9727d59970d706694a8f26ef07ae8de20f72e0969359afb8fb7",
+            "size": 59395,
+            "messages": 5,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 138,
+          "samples": [
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82",
+            "6c5e19db1a801e10987bdbaaf418091605ac0e85644941cea4b4b76ce2464b82"
+          ],
+          "display": "25f60aaa6f1e84618eeeb1485799daeca255594989023f3ac4976d53aca334ed",
+          "question": {
+            "sha256": "fd6eb7299216170b03babd31fd9088e1ee481ace49d50645c390ad386af7208d",
+            "size": 60483,
+            "messages": 7,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          },
+          "result": {
+            "sha256": "889371064473597dafb571c7232d3a8425ad066ba733b94fb99413a7d44f1ab8",
+            "size": 60964,
+            "messages": 9,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 4
+          }
+        }
+      ]
+    },
+    {
+      "client": "continue",
+      "fresh": false,
+      "closed": true,
+      "trace": "4fdcdb6b6ebc68c5a15b9a91f5d0886b507f994661d182d4301603681b09ab3a",
+      "exit": "7e3781010672c95a1f0c608346d1d6a5275461083417a743452d71673166a852",
+      "entry": "7318b5702b2fb79b515161ccd4ed99e3a18ac030b4da22b8f222e5099eff5956",
+      "driver": "53aa2b1adb3323cb5f05595e386cc5eb05753dda5805841440c641a8fa6aa018",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "e086a91f97636c1e630f1aae5d8f2023c929f643f1d6e687955b7677ec94471c",
+      "had_marker": true,
+      "kept_marker": true,
+      "after_requests": 8,
+      "context": 16384,
+      "output": 8192,
+      "extension": "bf0cfcb86d297237a4afb6440f98ef0aac062ac7cba25c8cd39f9cd4d95d2be0",
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "dirty": false,
+          "dispatch_ms": 148,
+          "samples": [
+            "e9e9ccbf7d180fb488a9d02904bbc5ace1b1559f9c90f093a771be91efd33be8",
+            "e9e9ccbf7d180fb488a9d02904bbc5ace1b1559f9c90f093a771be91efd33be8",
+            "e9e9ccbf7d180fb488a9d02904bbc5ace1b1559f9c90f093a771be91efd33be8"
+          ],
+          "display": "90e05e9ee06df6a6fc0015ecb3708a8b6be4eefab8a7b70dd428b983c18f4735",
+          "question": {
+            "sha256": "13ad7af8decf2ff3ce362f11665b9416a976694785ff4518764e939119d56eaf",
+            "size": 3626,
+            "messages": 2,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "d5689bdac07cfb3652544cccfa58264a36ecae48b58600ac8ebf94745a034db1",
+            "size": 3959,
+            "messages": 4,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": true,
+          "dispatch_ms": 118,
+          "samples": [
+            "29c9895bbfaa5c4524fd5fb5b9b13face34d9fa69e5347e9737a2670ca122962",
+            "29c9895bbfaa5c4524fd5fb5b9b13face34d9fa69e5347e9737a2670ca122962",
+            "29c9895bbfaa5c4524fd5fb5b9b13face34d9fa69e5347e9737a2670ca122962"
+          ],
+          "display": "f40bd4b2f35bed2aabc7f5f4b21178c63dd2d0fe65809660422e526f2b4845c4",
+          "question": {
+            "sha256": "bb23af6d8f5fc424ea233236ae6ec4860224440485c4ac805d1d10b3761ea005",
+            "size": 4137,
+            "messages": 6,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "f1558e47e87187f98839259c687bce3392b93431632fba22736bfd87c639a571",
+            "size": 4467,
+            "messages": 8,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 100,
+          "samples": [
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34"
+          ],
+          "display": "5bced693dd6e4e345753780b26bf37a10abbba4ea84943135a3973aa8b671193",
+          "question": {
+            "sha256": "0616d09bbf334c2f9c16db50d0e0900e4b1dbd01d3e5de972a18d93163ac89a8",
+            "size": 4645,
+            "messages": 10,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "966b838d167587fc9d6a49dd60a50f0b7f609a45436af53ccd8b02642e6d2af9",
+            "size": 4975,
+            "messages": 12,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6",
+          "dirty": true,
+          "dispatch_ms": 108,
+          "samples": [
+            "b8484d748052e1618ea4db1c0859b2fb45cff235a8280be201b2c6c8aace7f3c",
+            "b8484d748052e1618ea4db1c0859b2fb45cff235a8280be201b2c6c8aace7f3c",
+            "b8484d748052e1618ea4db1c0859b2fb45cff235a8280be201b2c6c8aace7f3c"
+          ],
+          "display": "8ef2489835c8cfcc5dcf17302e715da2261620011da715456bd93a0d16b7618f",
+          "question": {
+            "sha256": "61b208b79149be6028ebf2f666df469bdc7bdb82c9a2fb4d914417f42942c22d",
+            "size": 5153,
+            "messages": 14,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "7fac80ef3b14bab58e826a81f7ee1ca08ce29e5b99e9e4183c1393e8f8b31e69",
+            "size": 5486,
+            "messages": 16,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 109,
+          "samples": [
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34"
+          ],
+          "display": "afd32a2b293a806b0f840cebbff9512a5359894d184f40ace4c3cfb512ced785",
+          "question": {
+            "sha256": "49cd743681833b18605504e14c67270dda70c0b32a1254542cbeb4e61fa7f031",
+            "size": 5769,
+            "messages": 18,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "9611f5f6f599c03eb310cda1e6073337f757e7fdf850d6c04bee175806c173f5",
+            "size": 6099,
+            "messages": 20,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 140,
+          "samples": [
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34",
+            "4df112a8433c4020f6148d5db3f7fd0b6678a058fa52da733fec7565dc70ae34"
+          ],
+          "display": "b458c1859f06390cd704c27a3388218583dea0d9c76792dfd7dd4d4a0cdf9d6b",
+          "question": {
+            "sha256": "1ab42a55713aad7b1c0b684fc11671f76d636636e079302d4b87746722d6e257",
+            "size": 6321,
+            "messages": 22,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "2c21e9204e06a9d44d6c9c4520584bb7829334230317c2c8f8af8512f0eba663",
+            "size": 6653,
+            "messages": 24,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        }
+      ]
+    },
+    {
+      "client": "continue",
+      "fresh": true,
+      "closed": true,
+      "trace": "da1fb79c31b55c47b82ac7668e294b610f0200020696deb2929820fe3b2d7660",
+      "exit": "7e3781010672c95a1f0c608346d1d6a5275461083417a743452d71673166a852",
+      "entry": "25153a65d4cbc4d984982521dc82d81553593770d2668c9f02ac67d20bde5c34",
+      "driver": "53aa2b1adb3323cb5f05595e386cc5eb05753dda5805841440c641a8fa6aa018",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "6598799a2b6d8f8e40751cf2e4c9ba59404dd25a0d7d07e3476dff356e02cabe",
+      "had_marker": true,
+      "kept_marker": false,
+      "after_requests": 8,
+      "context": 16384,
+      "output": 8192,
+      "extension": "bf0cfcb86d297237a4afb6440f98ef0aac062ac7cba25c8cd39f9cd4d95d2be0",
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "dirty": false,
+          "dispatch_ms": 137,
+          "samples": [
+            "e73d3ae13c439033b7b8fa6ad82c5a98520c53472af4cf4ce9441c0acf26da62",
+            "e73d3ae13c439033b7b8fa6ad82c5a98520c53472af4cf4ce9441c0acf26da62",
+            "e73d3ae13c439033b7b8fa6ad82c5a98520c53472af4cf4ce9441c0acf26da62"
+          ],
+          "display": "90e05e9ee06df6a6fc0015ecb3708a8b6be4eefab8a7b70dd428b983c18f4735",
+          "question": {
+            "sha256": "e01c5ab4bd4cc3f9a340a2e129a0cca07066691a2c4c18ef994763974e978258",
+            "size": 3626,
+            "messages": 2,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "d0efa123f40103f8e140ee38b04b83038b8a3ba231a5976ce7cdfb0946664fd6",
+            "size": 3959,
+            "messages": 4,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": true,
+          "dispatch_ms": 112,
+          "samples": [
+            "60dcff5b98e37905d44736153b42bb423c013f8628a7dbedd181fd89609f6d27",
+            "60dcff5b98e37905d44736153b42bb423c013f8628a7dbedd181fd89609f6d27",
+            "60dcff5b98e37905d44736153b42bb423c013f8628a7dbedd181fd89609f6d27"
+          ],
+          "display": "f40bd4b2f35bed2aabc7f5f4b21178c63dd2d0fe65809660422e526f2b4845c4",
+          "question": {
+            "sha256": "021e2b8b0c9d5747b611328cacb35e1b005ed0f9f12ed2d370352042504bb6bb",
+            "size": 4137,
+            "messages": 6,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "117e7083d8a32184073b53fc5595a0e19b4461521e319386e5f44a2dac2976e4",
+            "size": 4467,
+            "messages": 8,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 110,
+          "samples": [
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9"
+          ],
+          "display": "5bced693dd6e4e345753780b26bf37a10abbba4ea84943135a3973aa8b671193",
+          "question": {
+            "sha256": "08eff1bf070f3eb1f1108fd3ba5b5d069f5aff1556ef41facc9d80f7c295669e",
+            "size": 4645,
+            "messages": 10,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "b691c7b7a934268904ee701b4e5f315348b83dcb522968e106d24947194b68c6",
+            "size": 4975,
+            "messages": 12,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6",
+          "dirty": true,
+          "dispatch_ms": 105,
+          "samples": [
+            "a9d793fa899138b86ce5272c8ae995771911ea3f75b0f17ca3a8c89315415b65",
+            "a9d793fa899138b86ce5272c8ae995771911ea3f75b0f17ca3a8c89315415b65",
+            "a9d793fa899138b86ce5272c8ae995771911ea3f75b0f17ca3a8c89315415b65"
+          ],
+          "display": "8ef2489835c8cfcc5dcf17302e715da2261620011da715456bd93a0d16b7618f",
+          "question": {
+            "sha256": "e2adb75de24bfaa77f42602514ec2d7e868c792aa608f1933c0a4eadd729d4b0",
+            "size": 5153,
+            "messages": 14,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "79a588e74da6c4a065eea6af21537889ca79fa0459169b562b689f7b717f0982",
+            "size": 5486,
+            "messages": 16,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 100,
+          "samples": [
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9"
+          ],
+          "display": "d512a2f1349ada932ec5eb0dc85c14d146066897c56cf06c6e94e2be99fbae28",
+          "question": {
+            "sha256": "f63116c9dc34ced8f3ca90792aced81a99b27378c123e15feb3bd9e1754204fd",
+            "size": 3731,
+            "messages": 2,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "2c6a5fbca4f8e1fa3a7ffa08f194c8d16a6802d9f65ad9af0ec0984047de268d",
+            "size": 4061,
+            "messages": 4,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "dirty": false,
+          "dispatch_ms": 82,
+          "samples": [
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9",
+            "166e784db4e5577616b492e475117d90194df2bc9dc4d120f86a8d783b72d2a9"
+          ],
+          "display": "66407236fbe41a7ee5c06e12f47a04479d5f142b69eb312bb7481ce13e813130",
+          "question": {
+            "sha256": "3169a59ffe29b6a106fc00a812174e1a85c7a1c26f2e9aa0056fce551d43106b",
+            "size": 4283,
+            "messages": 6,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          },
+          "result": {
+            "sha256": "4f99363a647beacb1e75bf627470a2483b5a090e90bee2e0bb97b9ba71a4402e",
+            "size": 4615,
+            "messages": 8,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 2
+          }
+        }
+      ]
+    },
+    {
+      "client": "ssh-a",
+      "fresh": false,
+      "closed": true,
+      "trace": "3dde9eb59b00c8b7c7b04becc4979c187ceef66318150fc00fad2b37fe4acadb",
+      "exit": "aec79139a7d5bbe16f856f9ea487d745117e2069d740ba4294a04af3c7636837",
+      "entry": "2a4444d872d54f3bb3b3cea9eb8e984a853cfce858197a5102d6d353950c4f09",
+      "driver": "15a8bc481748b07bc928b7f397a3ba3e07343844d379294af851b87d1378bdac",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "155adc2df1c968d28538ec6ace642f3f72e2fc33d8591ad88efc07c9a9652b3b",
+      "had_marker": true,
+      "kept_marker": true,
+      "after_requests": 8,
+      "context": 131072,
+      "output": 16384,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "remote_removed": true,
+      "ssh_extension": "5473059612feb1b9d6adf40df2d3d489ced99fd188b880ec1f6d4d198ec0ec03",
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 18400,
+          "samples": [
+            "bba232ae22ce790dc94c4b0801dce864b2df6e4b73c1304c7e47dde68e2f2ff3",
+            "bba232ae22ce790dc94c4b0801dce864b2df6e4b73c1304c7e47dde68e2f2ff3",
+            "bba232ae22ce790dc94c4b0801dce864b2df6e4b73c1304c7e47dde68e2f2ff3"
+          ],
+          "display": "04151c56d80368c91e2753df59e7c276cb3c77764f44ff7a67da4eeeaaef10ae",
+          "question": {
+            "sha256": "dcc1b1c547cec164cc11fcd735d9aadaea6ec3282faa543d0887e89df6ddcee9",
+            "size": 153071,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "6043f460692cc1b070269b9b169b83331012e20797fa1676cd092af07589769d",
+            "size": 153438,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 2887,
+          "samples": [
+            "8edca6626b41aeec7247cdff2424a46c91441e6b69e4220730fca93b4c2b74a3",
+            "8edca6626b41aeec7247cdff2424a46c91441e6b69e4220730fca93b4c2b74a3",
+            "8edca6626b41aeec7247cdff2424a46c91441e6b69e4220730fca93b4c2b74a3"
+          ],
+          "display": "9280c4ca9eb3f4e3157f36129e0ad7add7948f6542831816d037b4e971089533",
+          "question": {
+            "sha256": "ab1aab7719a1f966f33ba677b04151842001c68267a8427f1817f9eb3676c58d",
+            "size": 154721,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "542010807471a4f0e9824ed6e47bd6c751dd33ca3397c9dcad4d51580732cf5b",
+            "size": 155085,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 2617,
+          "samples": [
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497"
+          ],
+          "display": "fa7370a11993acb609de912eb7936e5535a0144504687508efd62230eb6c951c",
+          "question": {
+            "sha256": "698b3913ce72ccb66fa790f958a9d36ea9b93e89067d97d3fb6f8fed24f22d38",
+            "size": 156069,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "4e5f2fd685dd9964718b97e7006c1393e6d0bd62558069aaafcb2eb17d73e069",
+            "size": 156433,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 1574,
+          "samples": [
+            "5b2eef53254e7a1d4d8ea8e17b533a4ec21e0ad1d1519632e9deca2320bdfdbe",
+            "5b2eef53254e7a1d4d8ea8e17b533a4ec21e0ad1d1519632e9deca2320bdfdbe",
+            "5b2eef53254e7a1d4d8ea8e17b533a4ec21e0ad1d1519632e9deca2320bdfdbe"
+          ],
+          "display": "88a7f09bcb5b07164249d200c0e3404ef8ef1c8fa28fb0de7714f7dfaa58af2a",
+          "question": {
+            "sha256": "acc2dac8c33973a74c14750ab61a5166c599ad1ce5258bcbec7be6fde1da6d4a",
+            "size": 157719,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "6cc608e8ec1427fe32f22be5cb95b49f35b6af6d82a7c694b3f00bff2b4b9c50",
+            "size": 158086,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 4356,
+          "samples": [
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497"
+          ],
+          "display": "62f7b759efdb168fba45b6b83b4a5aaf912dda3069adc9276c6c89c87bf0a095",
+          "question": {
+            "sha256": "fc676636168341cffc0902fbdd0ef5d3f33ebf38e7df401a211447f19036e1fa",
+            "size": 159175,
+            "messages": 19,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "91e7ce94882b858a285780f778bb6e096249fbb6d8e0b5bc4a5eb010ede55f01",
+            "size": 159539,
+            "messages": 21,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 1879,
+          "samples": [
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497",
+            "03a63d01d7da8561402c2cd89ebe114a30d617d2f8bd66e8a9389d9188bc9497"
+          ],
+          "display": "bd89813a63a6a56b41b3407b57a8a748d08a7e3ddf72a3d310306e5503223b40",
+          "question": {
+            "sha256": "d4c9481711e932a05432d6a6d8944d5bc7414adee3cff8c49245f10703864a70",
+            "size": 160567,
+            "messages": 23,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "89854de2b5c7660a7c3fb88b17f9b25fd0a5c80376dd83527320d87f45f59420",
+            "size": 160933,
+            "messages": 25,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        }
+      ]
+    },
+    {
+      "client": "ssh-a",
+      "fresh": true,
+      "closed": true,
+      "trace": "16138202337a444aeb01f828547571b245bea9800320e960d9fe80699e23aeb5",
+      "exit": "968469a944b27e81a94ee35ffbfc4627afd0acdc361d64efaa36003e2b32e212",
+      "entry": "3eff0a0c45353ea226b8d59d3a50ef79fb96fa6be5e8a18ac465c27a06785c8b",
+      "driver": "15a8bc481748b07bc928b7f397a3ba3e07343844d379294af851b87d1378bdac",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "505c2c27c1a52b2bf706672b61905657c25d850a9f67ea32053ffd5d505f2e33",
+      "had_marker": true,
+      "kept_marker": false,
+      "after_requests": 8,
+      "context": 131072,
+      "output": 16384,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "remote_removed": true,
+      "ssh_extension": "5473059612feb1b9d6adf40df2d3d489ced99fd188b880ec1f6d4d198ec0ec03",
+      "whole_window_marker": true,
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 16860,
+          "samples": [
+            "a532da555a08b6e26dbd2041e6debc5525a809f7954e9a0c30b897605f732e69",
+            "a532da555a08b6e26dbd2041e6debc5525a809f7954e9a0c30b897605f732e69",
+            "a532da555a08b6e26dbd2041e6debc5525a809f7954e9a0c30b897605f732e69"
+          ],
+          "display": "926fc2803678e543bffbe1ef89d2247437585280f34b3d27d6a0bb6a612426da",
+          "question": {
+            "sha256": "0ee3ae810fd868e342f68de2d95796b39783639bee2cb60357df96c9a9023e49",
+            "size": 153071,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "64c6428dba72cf629d141117cec417aa247cd443ff221391d08cc91e4e77e2e0",
+            "size": 153438,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 2090,
+          "samples": [
+            "2888fc60754fd7e5230263fbc995be09c53178a03e24e833321952c19a37916d",
+            "2888fc60754fd7e5230263fbc995be09c53178a03e24e833321952c19a37916d",
+            "2888fc60754fd7e5230263fbc995be09c53178a03e24e833321952c19a37916d"
+          ],
+          "display": "c4f962226d6e20e1f5b2a89397e3c0d6cf7c80b7ccd2562af21274239025416e",
+          "question": {
+            "sha256": "581c08b6ed6116a6fa6627e9e17684c8f2ac9c10b364ac57ef0d9e1014356edb",
+            "size": 154721,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "03c0ed8ba0a65f2238ea7d85a5e3ca4cd860b7bb2965131a7d309a10f1f8d266",
+            "size": 155085,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 2097,
+          "samples": [
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927"
+          ],
+          "display": "82b06f3535d5cbf2989146992d00f3f239daf6a9eaba28edc20a1ff8185d00dc",
+          "question": {
+            "sha256": "e201ffe36d3a20e0957702334a74587aebdae05d8390c115d4317f2ab5168212",
+            "size": 156069,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "d562e1d27a165834ed0a69df39eb9be9ecc3f128f11653f9d84a2b61470e44fd",
+            "size": 156433,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 1712,
+          "samples": [
+            "10408d2d6100309cb04a0de311949ad0951b76349d34ea2d1ecb813594d1e075",
+            "10408d2d6100309cb04a0de311949ad0951b76349d34ea2d1ecb813594d1e075",
+            "10408d2d6100309cb04a0de311949ad0951b76349d34ea2d1ecb813594d1e075"
+          ],
+          "display": "9bdf6349f53ef5e5eba0780ff06aaadcd1765dd5db6bf5f9d23abc57abae8d07",
+          "question": {
+            "sha256": "ac9859ede828ee5d9420fcdac6de1ad74916eb429d6b081784658d88c1229376",
+            "size": 157719,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "30f6f598afdefc6452a2899a12a27ff799970a4cfd248eae430c5a1ac7adda34",
+            "size": 158086,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 2931,
+          "samples": [
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927"
+          ],
+          "display": "36b301af4962e711a6bbc7d3f6cccc939f18ec148e9e05b04e01857e0b175287",
+          "question": {
+            "sha256": "b0063304ddbc8477ee40750421a5a97be7ebf7e81157c0853e6bf47f19099e68",
+            "size": 153176,
+            "messages": 3,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "f2517a559f0770d9bb7bd5bf2d3ba51719d93a2afd4efea3f4e705f6cdf906fb",
+            "size": 153540,
+            "messages": 5,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 2428,
+          "samples": [
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927",
+            "32d621200567085fd9b66a5883a3710dc2b1654d673e7a802e4b86af47d2c927"
+          ],
+          "display": "0147f3a9c13fbba325c0316aabddd741a8ce301234440c532adf0670ebe74160",
+          "question": {
+            "sha256": "9f8c5ccadd25c9dfe9a2f1565bc97ba3d92820bd5f1c88acd34f5edfc374cb31",
+            "size": 154568,
+            "messages": 7,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          },
+          "result": {
+            "sha256": "c47e668281ec92c9af58e0d2b137e5b3df3d8d1711e643c8bcde35b045e52ff2",
+            "size": 154934,
+            "messages": 9,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 52
+          }
+        }
+      ]
+    },
+    {
+      "client": "ssh-b",
+      "fresh": true,
+      "closed": true,
+      "trace": "0351cb24d8f5d3881a6450aa37a1ffacfe18d0208f1f537efe097159a2ee4120",
+      "exit": "684a1225f3cd0085ced79622a83d5a6f5acb626cf68b0860573dd510d57134ad",
+      "entry": "b204688737f95fd9aa82e020b8b5ee3c49f4f9a792d4934493d5032a6c9e4c47",
+      "driver": "967b7d3b0d1f298dd713c0344f11f2cc64f8fc4629a45de0a3d8adc1ec5587ce",
+      "closure": "normal",
+      "postflight": "passed",
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "5c1c50e0312d8d3ffaf14bc2cf215afef67e0eb4f905b1e78d99029fcf51ab25",
+      "had_marker": true,
+      "kept_marker": false,
+      "after_requests": 8,
+      "context": 131072,
+      "output": 16384,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "remote_removed": true,
+      "ssh_extension": "5473059612feb1b9d6adf40df2d3d489ced99fd188b880ec1f6d4d198ec0ec03",
+      "whole_window_marker": true,
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 30002,
+          "samples": [
+            "2433e0bc135ff046d6e42214965a730b191e6536f77c24eb9105b4034966bbb0",
+            "2433e0bc135ff046d6e42214965a730b191e6536f77c24eb9105b4034966bbb0",
+            "2433e0bc135ff046d6e42214965a730b191e6536f77c24eb9105b4034966bbb0"
+          ],
+          "display": "7c6e67e4863440d9f2185a9465345022e18ef584668bc628a776b51f2d497dfd",
+          "question": {
+            "sha256": "7800056312853c4c6cb10f09f389a65ca0809f6451961769db47d3e67559d7f5",
+            "size": 120604,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "f4beeedf5934470248c95d4a386871d30c6e7a002798841ed22bfba68051280d",
+            "size": 120971,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 5853,
+          "samples": [
+            "d6aee46b1dac05d158d15b6b77ddefba00326b0cb1f90d34d3c0fe0ddb9723b8",
+            "d6aee46b1dac05d158d15b6b77ddefba00326b0cb1f90d34d3c0fe0ddb9723b8",
+            "d6aee46b1dac05d158d15b6b77ddefba00326b0cb1f90d34d3c0fe0ddb9723b8"
+          ],
+          "display": "36c2b78a5baab60851c5bc158e0247657dc531e31ac019153c7d723518234aa5",
+          "question": {
+            "sha256": "2283147eb74c1f1ad510bc62dcf107eac090c686bab31cc2da8cd7c610eec65a",
+            "size": 122254,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "2b68f68fa49f0cc24646314494d2d2bd65bb6634decae579998baf9c1f134411",
+            "size": 122618,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 3812,
+          "samples": [
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c"
+          ],
+          "display": "dff8d2c44fd59d064c394aecd98718292810e2337967c77d84ea204ad11d63d2",
+          "question": {
+            "sha256": "7fc713239aa43b99b6af6740848ee2c501083f9f0c12434492f3620e15dc4315",
+            "size": 123602,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "5b872edab6d9619329ce43fd6c32c50002b26e3a5ec8b3f8d0700a8c7be154a3",
+            "size": 123966,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 2958,
+          "samples": [
+            "e8c7e9fa9364c6d8c964f43dd86991cdee1bbe0836c5fe2c4cc499819f481658",
+            "e8c7e9fa9364c6d8c964f43dd86991cdee1bbe0836c5fe2c4cc499819f481658",
+            "e8c7e9fa9364c6d8c964f43dd86991cdee1bbe0836c5fe2c4cc499819f481658"
+          ],
+          "display": "353ecd6eb75c7df70298695ad219424c9a0fad508ca0b1e49c57b71ec0b59ecd",
+          "question": {
+            "sha256": "4f6051fd9fb36b4589ce9e9f923751ff000f66492b7472dcb9abf2343cd633f5",
+            "size": 125252,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "28e24472165695bf811e27d728b9195f7d69e01198cc98ca4ae82e9be2eb2758",
+            "size": 125619,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 3363,
+          "samples": [
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c"
+          ],
+          "display": "64bdbacdfb3ab7b2779ca20c107568b882af2de664516bf1568765c02c03f226",
+          "question": {
+            "sha256": "bac65e9d741689f9a5759ce96caa32bd2e55c18cdb96bd0ca947c2a111754e67",
+            "size": 120709,
+            "messages": 3,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "443d4aad40dbcbc4e7d842298a0250490c9e1368512290f21cd738122197908f",
+            "size": 121073,
+            "messages": 5,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 3574,
+          "samples": [
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c",
+            "30faf0e9e3725abc25d007e23060f43b78be458bcdcb2946a0027b183f3fe99c"
+          ],
+          "display": "2c2ade947f7c59a8793d68c0ff78fd1f91d2a4c828f710b792d6590e86d95067",
+          "question": {
+            "sha256": "e62947f9a41e5091d30bab0643aa9cc37df1b402e450b43354909e5519259049",
+            "size": 122101,
+            "messages": 7,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "3176abc1906958ffbffecbcee63422804829eabd3216406defa72c73ba89e163",
+            "size": 122467,
+            "messages": 9,
+            "tags": [
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        }
+      ]
+    },
+    {
+      "client": "ssh-b",
+      "fresh": false,
+      "closed": true,
+      "trace": "de06b2041ac6ab0a317aadb37b1fdd8b491febb8b57ac19dfa76c2bcbed93cd4",
+      "exit": "20dd3948cc0ed3004842b579db083632a7cde01f0abb0292f5872af2ec65831c",
+      "entry": "d41df546769e53e5ddc4112d38f4695df5dc191f7c1592dd6814688692c4b3d0",
+      "driver": "967b7d3b0d1f298dd713c0344f11f2cc64f8fc4629a45de0a3d8adc1ec5587ce",
+      "closure": "independent",
+      "postflight": "below-ram-floor",
+      "later_free_mib": 4618,
+      "regions": [
+        6,
+        6,
+        0
+      ],
+      "reset": "30cf3c67c61ce8027472f5c4734d5b07c232c0058920fc58b3b18b80ca3ca6bc",
+      "had_marker": true,
+      "kept_marker": true,
+      "after_requests": 8,
+      "context": 131072,
+      "output": 16384,
+      "extension": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "remote_removed": true,
+      "ssh_extension": "5473059612feb1b9d6adf40df2d3d489ced99fd188b880ec1f6d4d198ec0ec03",
+      "reads": [
+        {
+          "stage": "opened",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "original",
+          "tool": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "dirty": false,
+          "dispatch_ms": 42725,
+          "samples": [
+            "dc079c10709a0d7bdbc1effbcf88a55dbb082f4da31711850cb9b0d418222b28",
+            "dc079c10709a0d7bdbc1effbcf88a55dbb082f4da31711850cb9b0d418222b28",
+            "dc079c10709a0d7bdbc1effbcf88a55dbb082f4da31711850cb9b0d418222b28"
+          ],
+          "display": "a282dc5e00e2e5e2b58ceba14a973784c4fe7a15acb134ab0e54489fdcb0a03c",
+          "question": {
+            "sha256": "1f44aa09aef404a84d5aae438f706fa83d412932234e823b0f3fe5608c763cdb",
+            "size": 120604,
+            "messages": 3,
+            "tags": [],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "1556844acc43b769b9b281f160f10d579f998e61bbdcaecf8a2d144f9fab04e5",
+            "size": 120971,
+            "messages": 5,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "withdraw-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": true,
+          "dispatch_ms": 3182,
+          "samples": [
+            "733ba95f0d785e1b20df46ee606ebeb54137bdaf1ca8f8238e93972b88dc0309",
+            "733ba95f0d785e1b20df46ee606ebeb54137bdaf1ca8f8238e93972b88dc0309",
+            "733ba95f0d785e1b20df46ee606ebeb54137bdaf1ca8f8238e93972b88dc0309"
+          ],
+          "display": "a1503941a60a0cd1e307223addf4abd902b31aa29861d4d58c4de46495a38374",
+          "question": {
+            "sha256": "9a9d7ac746f9815fa9664b1af9e6947bd364bb5ef26fb74d0ec0bd32f60e7226",
+            "size": 122254,
+            "messages": 7,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "3c3d040d31b316988d21c45289d3081f4fc5445a2a21f1db96fa9fd4acd9c48d",
+            "size": 122618,
+            "messages": 9,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "withdraw-saved",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 3662,
+          "samples": [
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df"
+          ],
+          "display": "56a517234a11c3f8dbd2dfee559f368da3471daf393bdd7182e6f135f04fdd3e",
+          "question": {
+            "sha256": "1df2f32b5cefc67e1e384e6fd6a3ed63e650c50b7c0f97de9ae019c66a17cc93",
+            "size": 123602,
+            "messages": 11,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "a68e535672f9f11c6fba0d8ffaf702eb35305b38ce68fcfa3a679c39ad2730ae",
+            "size": 123966,
+            "messages": 13,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "restore-draft",
+          "prompt": "3f2e3f4b1343c91fac015641e559357ba1eec967d8d9ffff8080ba409f4ea343",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "recreate",
+          "tool": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "dirty": true,
+          "dispatch_ms": 7603,
+          "samples": [
+            "0fc087863d685269186f40d0edd0c1368952cfaae5ae8906b70231eb98451a86",
+            "0fc087863d685269186f40d0edd0c1368952cfaae5ae8906b70231eb98451a86",
+            "0fc087863d685269186f40d0edd0c1368952cfaae5ae8906b70231eb98451a86"
+          ],
+          "display": "171e4d56f699114149a310ed603b34bc03f1bc8f8b293f87c5191ee39edb071f",
+          "question": {
+            "sha256": "0a5696de5e3466d145ab78b02306ade06a129ba4a5d76bd16d7646107a281843",
+            "size": 125252,
+            "messages": 15,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "68eed3d5d7e1533ab0467b91caf763eefa9fe7cd7e2e3b76e71f9d215c736770",
+            "size": 125619,
+            "messages": 17,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "restore-undone",
+          "prompt": "60dbac100d30af39f6ca75d94ced78f17991fb4aca17a35c0d8438d4bcbd9b0f",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 4346,
+          "samples": [
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df"
+          ],
+          "display": "e488e745822ca14327addb37d95806e140031ee4b7966a5f00a95075936e1032",
+          "question": {
+            "sha256": "04804a2fb4ded55633e9ede21b302ad90935626f62df8570004e1f2ab7eca785",
+            "size": 126708,
+            "messages": 19,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "db32f2fddca052302068e9729e3bd44e93b6b2cb96cddb8d6d172510a7760264",
+            "size": 127072,
+            "messages": 21,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        },
+        {
+          "stage": "followup",
+          "prompt": "087bcc980bc098de8b077ba9e48db9ff3484f1a5d4fca78de6e41fc54f0ff9b3",
+          "disk": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "revision": "overwrite",
+          "tool": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "dirty": false,
+          "dispatch_ms": 5760,
+          "samples": [
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df",
+            "5ec3a74fb3b35f47ccf2728a6b895d00733aee843c5f107d07e94db11a7e77df"
+          ],
+          "display": "e2d51492dd68744090acfde22495e8b0f68cb2e4467dd3b5d4d1f1a1601ed9c0",
+          "question": {
+            "sha256": "ea0204461caf9651185cef342c066b246edc1f45c115ffeb94a3e0ba73746324",
+            "size": 128100,
+            "messages": 23,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          },
+          "result": {
+            "sha256": "7b007f18793d7891d2758c61e39eeb686a19f4e87eb596ff1f543970d97ff309",
+            "size": 128466,
+            "messages": 25,
+            "tags": [
+              [
+                "tool",
+                "original"
+              ],
+              [
+                "user",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "user",
+                "recreate"
+              ],
+              [
+                "tool",
+                "recreate"
+              ],
+              [
+                "hint",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ],
+              [
+                "tool",
+                "overwrite"
+              ]
+            ],
+            "sources": [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "tools": 49
+          }
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "client": "copilot",
+      "fresh": true,
+      "closed": true,
+      "trace": "7eeb848d64e40ed0959b39d1a04c0dffe4ee10ad4c144512bf43a8e5f57bbee1",
+      "exit": "87823a8c254abab47859dacdb48ed0b0b959a71820fee5ce8827039c03c17de6",
+      "entry": "3902b7b6f7a8ea47b610911ac5eaface5f7d989c62fdfd9467217181a3924955",
+      "driver": "2d57dc3217c263598fb48f6f3b0c2ae6f36e9bdae0a3e3539f4e0b9dfdefbf22",
+      "closure": "normal",
+      "postflight": "passed",
+      "accepted": 8,
+      "reason": "whole-window-marker",
+      "reset": "feb007fb4479559b721d40e47af8c500e223be1fd8aec1e46697ca2194b5a3d5"
+    },
+    {
+      "client": "ssh-b",
+      "fresh": true,
+      "closed": true,
+      "trace": "a6152749455e45574619faf19361164fa71dc8f81d481dda689c8a89623df79e",
+      "exit": "a42d86c67d694622bd3a53e4f9909bb0c6ead59d88d01558585747ac9f5261b8",
+      "entry": "84ffff33e76d3978461669c31a8722e07324f92fb5a6be4aa478f0b65067c452",
+      "driver": "15a8bc481748b07bc928b7f397a3ba3e07343844d379294af851b87d1378bdac",
+      "closure": "normal",
+      "postflight": "passed",
+      "accepted": 2,
+      "reason": "no-confirmed-display",
+      "witness": "3c5292452565f59f89fa2f73c2cd7188e6e5eb73c7f70df15e07df7f17e63b1e",
+      "remote_removed": true,
+      "elapsed_ms": 35119
+    },
+    {
+      "client": "ssh-b",
+      "fresh": false,
+      "closed": true,
+      "trace": "1c23f2734e5d9a6064477fdd9896c6432d9f2eb2733b7b021091352aa0f5d75e",
+      "exit": "8e2a1a06823641c91dc7d7e7f0f8eb05a0c3481b2d655478d34d35347bf4aba9",
+      "entry": "fcad81d68921a86ded71702b13b627eba9d991081cde06680f023f21a2730c2d",
+      "driver": "967b7d3b0d1f298dd713c0344f11f2cc64f8fc4629a45de0a3d8adc1ec5587ce",
+      "closure": "normal",
+      "postflight": "passed",
+      "accepted": 8,
+      "reason": "desktop-unavailable",
+      "witness": "5b11f33e5160fb37d547464b66fed2553b5e43b145f0c394e98fb6e2521ce427",
+      "remote_removed": true
+    },
+    {
+      "client": "ssh-b",
+      "fresh": false,
+      "closed": true,
+      "trace": "ef16a89eb79797b97467027b77a7ee0bb890dbaccec853c8c134e8a70759a29d",
+      "exit": "23a2eb8f926b34b012055db026584d55def22ad47d3b3f2a064b83e168f31399",
+      "entry": "be1363a7a06257c286413ef71ad68ad16e57059524cb23f4cde0b6126baf9173",
+      "driver": "967b7d3b0d1f298dd713c0344f11f2cc64f8fc4629a45de0a3d8adc1ec5587ce",
+      "closure": "independent",
+      "postflight": "below-ram-floor",
+      "later_free_mib": 4573,
+      "accepted": 0,
+      "reason": "no-request-resource-stop",
+      "remote_removed": true,
+      "later_check": true
+    }
+  ],
+  "collector": "4661ecebc4ed3429164f581898fe8449cde5b8968c2ba6552d803641583f6b4a",
+  "design": "500a1329b1d27fca1c6aa465f2daf14864f2207249930376088c225bbe515a8b",
+  "fixture": "19a4f96d7c835f5f2493ccb8e37b886ed0251f6c9858d466772fbaad313ffd86",
+  "ui": "63c7d60d04a1ecbc00ec9371604d30dd48ded6e8bd4bf39405f4fde5607fd311",
+  "selection_ui": "6858643090709a5bc815d5fa29ac457b182c80423c200e103ada158f269e90e5"
+}

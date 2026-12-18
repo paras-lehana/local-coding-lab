@@ -4,6 +4,33 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Fresh chat after Undo](../../../reports/2026-12-18-undo-recovery.md) complete.**
+Seven regular profiles returned 42 correct tool bodies in 84 requests.
+An eighth retained SSH B trace added six reads in 12 requests. That
+trace is supplemental after a low RAM exit and independent cleanup.
+The earlier draft arrived 28 times in the retained conversations and
+zero times in the new conversations after Undo. Continue delivered
+the root file and named both linked instructions. Copilot delivered
+all three. See [template and slot costs](../../../reports/2026-12-18-undo-context.md)
+and the [local checker](../../../scripts/check_editor_recovery.py).
+
+* **Next independent check** — keep the new conversation, ask
+  Continue to read both linked instructions explicitly, then read
+  the withdrawn index and ask about the saved rule again. Compare
+  against a control with a real current link. Alter just one linked
+  instruction after the first read. Check that the next response
+  includes the revised body and identify any old copies independently.
+  Measure prompt cost with the same editor profiles and reserves.
+* **Next model work** — preserve the [hardware stop](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+  and require independent recovery evidence plus a fresh bounded
+  qualification before sustained inference. Then test Qwen4 35B Q4
+  high with 512 reasoning tokens, CPU Q8 KV and the 3 GiB target on
+  the changed-rule saved edit. Preserve the original 8K comparison.
+  Use a separately verified larger slot for longer editor requests.
+  Retain the effort, precision, KV, Flash-Next, adapter, Tandem and
+  compact model arms. No scripted request completes a model checklist.
+  All 58 remain open.
+
 **18 December · [Twelve coding tasks](../../../reports/2026-12-18-twelve-coding-tasks.md) reconciled.**
 The [last two assignments](../../../reports/2026-12-18-cache-and-streaming.md) added
 five TTL answers, four verified CSV selections and three length
@@ -13,14 +40,9 @@ closes the six historical comparisons. Every model's full
 deployment checklist remains open. The [current table](../../../reports/2026-12-18-experiment-tables-twelve-v1/index.md)
 has 3,184 records on 2,419 settings, 655 metrics and 773 columns.
 
-* Next, test whether starting a fresh chat after Undo prevents a
-  discarded rule from returning in the request. Compare it to
-  an explicit revision-specific reread in the original chat. Use
-  a dedicated synthetic workspace, a scripted client endpoint
-  and the [same source manifests](../../../reports/2026-12-18-remote-editor-drafts.md).
-  Verify the actual user message, previous tool returns, latest
-  tool body and saved file. Start locally before SSH and keep
-  scripted transport outcomes separate from model grades.
+* [Fresh chat after Undo](../../../reports/2026-12-18-undo-recovery.md)
+  was subsequently tested in local and SSH profiles. Results
+  describe source delivery only.
 * Retain the three 16,384-token length stops for a paired follow-up.
   After hardware review, compare output allowance and reasoning
   effort separately. Keep original frozen scores and time spent
