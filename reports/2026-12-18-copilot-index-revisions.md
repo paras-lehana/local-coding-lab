@@ -1,5 +1,10 @@
 # Keep an explicit withdrawal in the project index
 
+**[Process restart and elapsed-time controls](2026-12-18-copilot-workspace-restart.md).**
+Both fresh processes reported the deleted file missing. Waiting
+about 72 seconds in an open window returned stale content once and
+a missing-file error once. No fixed expiry was established.
+
 **Keep the policy index at a stable path and write a new revision
 when a policy is withdrawn.** On this Windows Copilot build, deleting
 the index left the last revision readable in the same window. Starting

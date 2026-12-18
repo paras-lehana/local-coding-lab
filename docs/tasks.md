@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+[18 December · Workspace reopening](../reports/2026-12-18-copilot-workspace-restart.md)
+verified both new-process reads, an inconsistent time control and
+all 17 tool results. Next compare unsaved buffers and remote reads.
+
 [18 December · Six inventory and invoice settings](../reports/2026-12-18-archived-invoices-and-stock.md)
 reproduced all original scores and added 216 transaction calls and
 30 helper checks. Both Flint answers satisfied the raw formats.

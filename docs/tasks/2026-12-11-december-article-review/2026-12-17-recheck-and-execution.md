@@ -4,6 +4,25 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Full workspace reopening tested](../../../reports/2026-12-18-copilot-workspace-restart.md).**
+Four owned VS Code processes completed 17 reads and closed. The
+two complete restarts returned missing. Delays of 71.756 and
+71.710 seconds in a running process split between a stale result
+and a genuine error. Verify a current index revision on disk.
+
+* Next client work covers unsaved editor state versus disk, then
+  the remote file provider in isolation. Keep same-path deletions
+  distinct from restoring a different revision.
+* [Stock and invoice results](../../../reports/2026-12-18-archived-invoices-and-stock.md)
+  and the [CSV controls](../../../reports/2026-12-18-csv-factorial.md)
+  are recorded. The [current table](../../../reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md)
+  has 3,058 records and 2,419 settings. The scripted read controls
+  add no model calls. All 58 full checklists are open.
+* Native work still requires the [memory review](../../../reports/2026-12-18-inkling32-whea124-stop.md).
+  Keep every prior record and the interrupted scope closed. Then
+  qualify a new bounded run before Qwen4 high/512 changed-rule
+  generation, long controls, precision, KV, engine and model trials.
+
 **18 December · [Six earlier settings compared on two coding tasks](../../../reports/2026-12-18-archived-invoices-and-stock.md).**
 All twelve original grades reproduced. Each of six reservations
 passed 18 carried and 18 independent calls. Four invoice solutions

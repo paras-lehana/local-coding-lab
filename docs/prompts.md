@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Workspace restart and delay | [Record](prompts-2026-12-18.md#workspace-restart-and-delay) |
+
 | 2026-12-18 IST | Stock and invoice extension | [Record](prompts-2026-12-18.md#stock-and-invoice-extension) |
 
 | 2026-12-18 IST | CSV record boundaries and buffering | [Record](prompts-2026-12-18.md#csv-record-boundaries-and-buffering) |
