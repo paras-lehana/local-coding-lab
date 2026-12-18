@@ -1,5 +1,12 @@
 # Current model comparison
 
+**18 December · [Twelve more checked responses](../reports/2026-12-18-archived-invoices-and-stock.md).**
+For the two-module invoice and atomic stock tasks, October Flint
+returned both requested formats and passed all checks in 157 and
+277 seconds. November Flint passed in the extended cohort. Qwen3.6
+Q4 and Gemma 26B passed the behavior checks. Gemma 12B led the CSV
+diagnostics but failed all five extra invoices. Keep leaders by task.
+
 **18 December · [CSV correctness and input retention](../reports/2026-12-18-csv-factorial.md).**
 The same recorded requests now have two additional controlled checks.
 Neither score changes the original coding suite or instruction ranking.

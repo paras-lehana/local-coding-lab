@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Business logic controls](../../reports/2026-12-18-archived-invoices-and-stock.md).**
+The original Flint IQ3 answer satisfied raw formats, inventory
+rollback and invoice delegation together. The same Gemma 12B setting
+that led the CSV diagnostic failed five invoice checks. Keep format,
+money calculations, source discovery and editor delivery separate.
+
 **18 December · [Coding claim follow-up](../../reports/2026-12-18-csv-factorial.md).**
 Qwen4's mixed example failed on the CRLF between records, including
 with plain ASCII. Gemma 26B failed on an unquoted row followed by LF.

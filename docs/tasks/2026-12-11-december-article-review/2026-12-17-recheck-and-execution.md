@@ -4,6 +4,22 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Six earlier settings compared on two coding tasks](../../../reports/2026-12-18-archived-invoices-and-stock.md).**
+All twelve original grades reproduced. Each of six reservations
+passed 18 carried and 18 independent calls. Four invoice solutions
+met all five extra tests. October Flint was the only one of the six
+to pass both tasks in raw formats within the original 1,200 seconds
+per task. November Flint exceeded that limit twice.
+[Latest table](../../../reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md)
+contains 3,058 records across 2,419 configurations.
+
+| Work | Current action |
+|---|---|
+| Complete | Matched twelve October and November requests to both earlier prompts, replayed original grades and used the December fixtures for stock and invoices. All 14 guests closed. |
+| Next independent work | Test complete workspace restart and unsaved edits on the deleted index in a disposable client. Check the remote provider separately. Expand the comparative archive where an ungraded, matching request and source survive. |
+| Native qualification | No verified change to the [memory stop](../../../reports/2026-12-18-inkling32-whea124-stop.md). Retain the exact quarantine, old queue and all 86 records. Qualify a new bounded scope only after review. Then run Qwen4 high/512 on a changed instruction and saved code, Qwen3.6 and Gemma 26B as long controls, followed by effort, quantization, KV and backend work. |
+| Remaining | All 58 full checklists. No model was loaded, removed or promoted by the archive review. |
+
 **18 December · [CSV single-feature controls and follow-up](../../../reports/2026-12-18-csv-factorial.md) complete.**
 Tested all 19 preserved programs, keeping the original 16 selections.
 Sixty guests closed. The first 120 controlled inputs, 150 follow-up

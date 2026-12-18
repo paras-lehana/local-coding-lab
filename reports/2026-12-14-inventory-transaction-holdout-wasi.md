@@ -1,5 +1,8 @@
 # Python inventory reservation across rejected calls
 
+[Six additional programs](2026-12-18-archived-invoices-and-stock.md)
+passed both modes. The original sixteen remain separate below.
+
 The original requests tested whether one reservation validates every
 quantity, aggregates duplicate SKUs and updates stock atomically. This
 replay tests what happens on the **next** reservation after a rejected

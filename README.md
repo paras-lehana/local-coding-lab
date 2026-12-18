@@ -1,6 +1,7 @@
 # Local Coding Lab
 
-[Latest comparison table](reports/2026-12-18-experiment-tables-csv-factorial-v1/index.md) ·
+[Latest comparison table](reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md) ·
+[Stock and invoice tests](reports/2026-12-18-archived-invoices-and-stock.md) ·
 [Five CSV bugs to test](reports/2026-12-18-csv-factorial.md) ·
 [When a deleted file still reaches Copilot](reports/2026-12-18-editor-deleted-policy.md) ·
 [CSV code from 16 responses](reports/2026-12-18-csv-retention.md)

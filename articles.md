@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Comparing task fit across models](reports/2026-12-18-archived-invoices-and-stock.md).**
+
+| Article theme | Additional local evidence | Next evaluation |
+|---|---|---|
+| Qwen4 coding and the December guide | The six additional stock solutions passed every transaction. Four of the six invoice pairs passed all helper cases. October Flint met both output formats under the original deadline. | Test each archived setting against the same business rules and file format. Require discovery and a saved diff separately. |
+| Quantization choice | Flint UD-IQ3_XXS passed both tasks. Qwen3.6 UD-IQ3_S omitted the cents conversion. The deployments differ in model and settings. | Keep a matched precision crossover on the plan. A bit-width cutoff alone cannot rank these answers. |
+
 **18 December · [Qwen4 coding articles and the December guide](reports/2026-12-18-csv-factorial.md).**
 
 | Question | Local result | Practical change |

@@ -1,5 +1,11 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [Stock and two-file invoices](../../../reports/2026-12-18-archived-invoices-and-stock.md).**
+Both UD-IQ3_XXS and UD-Q3_K_XL supplied raw Python and two-file JSON,
+passed the frozen tasks and every additional behavior check. The
+October pair finished in 157 and 277 seconds, November in 1,205
+and 1,538. Preserve the original deadline and extended cohorts.
+
 **18 December · [Editor slot comparison](../../../reports/2026-12-18-editor-slot-budget.md).**
 Original Q3_K_XL fit 42/44 remote requests on paper at the historical
 73,728-token setting with 16,384 for output. All 44 fit when reserving

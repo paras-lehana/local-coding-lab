@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Stock and two-file changes](../reports/2026-12-18-archived-invoices-and-stock.md).**
+Flint UD-IQ3_XXS met the raw output requirements and both sets of
+behavior checks under the original deadline. Qwen3.6 Q4 and Gemma 26B
+passed the behavior checks with at least one fenced answer.
+[Updated table](../reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md).
+
 **18 December · [Sixteen CSV answers compared](../reports/2026-12-18-csv-factorial.md).**
 Gemma 4 12B QAT led both new groups. Qwen4 joined rows separated by
 CRLF, while Gemma 26B lost data after an unquoted LF. Verify import

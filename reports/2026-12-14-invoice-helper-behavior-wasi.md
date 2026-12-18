@@ -1,5 +1,9 @@
 # Archived invoice totals and shared helper reuse
 
+[Six additional settings](2026-12-18-archived-invoices-and-stock.md)
+add four joint 5/5 results. The original comparison below reports
+its own earlier cohort.
+
 **Qwen2.5-Coder 14B Q4 CPU** was the only archived implementation to
 pass all five cases jointly for exact cents, unchanged inputs and a
 single call to the imported helper with the exact taxed subtotal. Its

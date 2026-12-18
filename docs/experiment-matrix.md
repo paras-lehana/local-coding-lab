@@ -1,5 +1,13 @@
 # Experiment coverage index
 
+**18 December · [Current comparison](../reports/2026-12-18-experiment-tables-archived-invoices-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-archived-invoices-v1/manifest.json) · [Selection](../reports/2026-12-18-archived-invoices-and-stock-adoption.json).**
+[Stock and two-module invoices](../reports/2026-12-18-archived-invoices-and-stock.md)
+fill 132 previously untried cells on six earlier configurations.
+The inventory source-format cell refers to the stock answer. The
+raw two-file format cell refers to the invoice. All 3,046 prior
+records remain. The 3,058 records still cover 2,419 configurations
+and 574 metrics in 692 columns.
+
 **18 December · [Current comparison](../reports/2026-12-18-experiment-tables-csv-factorial-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-csv-factorial-v1/manifest.json) · [Selection](../reports/2026-12-18-csv-factorial-adoption.json).**
 [Controlled CSV inputs](../reports/2026-12-18-csv-factorial.md) add ten columns.
 The 692-column table covers 2,419 configurations and 574 metrics.
