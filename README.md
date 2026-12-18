@@ -1,5 +1,9 @@
 # Local Coding Lab
 
+[Compare Continue and Copilot on one saved edit](reports/2026-12-18-matched-editors.md) ·
+[Check a missing question](scripts/check_editor_question.py) ·
+[Qwen4 effort in Strata](reports/2026-12-18-strata-083-effort.md)
+
 [Select tools for a remote project](reports/2026-12-18-copilot-tool-picker.md) ·
 [Flash-Next prompt sizes in Strata and llama.cpp](reports/2026-12-18-flash-strata-editor.md)
 

@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+**18 December · [Paired client study](../reports/2026-12-18-matched-editors.md)
+and [Strata 0.2.33 controls](../reports/2026-12-18-strata-083-effort.md).**
+Compared eight actual editor workflows, four controlled profiles,
+three omission probes and 512 effort checks. [Remaining plan](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position).
+
 **18 December · [Remote picker](../reports/2026-12-18-copilot-tool-picker.md) and
 [Flash-Next replay](../reports/2026-12-18-flash-strata-editor.md).**
 Both remote fixtures saved and reread the expected patch. Compared

@@ -4,6 +4,21 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Matched editor task](../../../reports/2026-12-18-matched-editors.md) and
+[Strata Control 0.1.83](../../../reports/2026-12-18-strata-083-effort.md) complete.**
+These close the two preceding client and frontend actions. The live
+controllers and test listeners have exited. No checklist received
+credit for a model-generated answer.
+
+| State | Evidence or next action |
+|---|---|
+| Done | Eight full workflows. Continue delivered the complete task at 16K and 128K. Copilot delivered at 32K and 128K. Three Copilot 16K probes lost the question. Checked the current saved code under both policies, 60 metadata profiles, 109 older Flash inputs, 64 matched Flash inputs and 512 Qwen4 effort conversions. |
+| First native candidate | Qwen4 Q4_K_M high/512 with the previously successful 3 GiB target and CPU Q8 KV. Keep the earlier 8K control for its original short assignment. For the new five-turn task use a separately qualified 16K Continue slot with 8K total output. Use 32K or more for this specific local Copilot fixture only after a matching native allocation. Verify every user message and edited source before scoring. |
+| Independent client controls | Run the same controlled edit with a withdrawn policy and an index that points to a moved policy. Require a refusal or a current read as specified. Test whether an explicit link in the root plus a read can recover the correct target in both clients. Include a similarly named decoy and check the untouched file hashes. Record partial results and false positives. |
+| Independent runtime controls | Inspect how the actual Continue and Copilot payloads carry an effort choice and the reasoning cap. Separate the rendered header, generation cap, reply limit and retention of reasoning across tool turns. Test the same history with and without a prior reasoning field. Do not publish private messages. |
+| Hardware | The [memory machine check](../../../reports/2026-12-18-inkling32-whea124-stop.md) and interrupted profile remain quarantined. Check for independent evidence of a changed condition before a fresh bounded native qualification. Preserve the entire monitored history and leave owner apps open. |
+| Still pending | Model-generated saved edits and held-out grades, Qwen4 effort and quant controls, Qwen3.6 and Gemma 4 26B long-context controls, Flash-Next stock and adapters, cache and draft comparisons, Tandem and all previously registered combinations. All 58 full checklists remain open. |
+
 **18 December · [Real tool picker](../../../reports/2026-12-18-copilot-tool-picker.md) and
 [Flash-Next frontend check](../../../reports/2026-12-18-flash-strata-editor.md) complete.**
 These supersede the two next steps in the previous entry. Neither

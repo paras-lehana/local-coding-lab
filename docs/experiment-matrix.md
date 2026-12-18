@@ -1,5 +1,11 @@
 # Experiment coverage index
 
+**18 December · [Same assignment, two clients](../reports/2026-12-18-matched-editors.md).**
+Eight complete workflows and three missing-question controls.
+With 8K output reserved, 27 comparable profiles fit Continue and 13
+fit Copilot. [512 effort checks](../reports/2026-12-18-strata-083-effort.md)
+measured input conversion separately.
+
 **18 December · [Two live tool selections and all 58 model rows](../reports/2026-12-18-copilot-tool-picker.md).**
 Two recorded slots fit the reduced remote workflow with full output.
 The [109 paired Flash-Next inputs](../reports/2026-12-18-flash-strata-editor.md)

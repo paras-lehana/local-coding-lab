@@ -1,5 +1,11 @@
 # Qwen3.8-Flash-Next: refreshed quant and engine investigation
 
+**18 December · [Control 0.1.83 measured](../../../reports/2026-12-18-strata-083-effort.md).**
+Reproduced all 109 prior frontend cases, then compared 64 inputs on
+the same Continue and Copilot task. The new peak inputs were 2,793
+and 17,495 for Strata with the Flash-Next Q2 tokenizer. Retain the
+separate long remote trace and native qualifications.
+
 **18 December · [Archived Strata and llama.cpp comparison](../../../reports/2026-12-18-flash-strata-editor.md).**
 The model tokenizer reproduced 51,534 tokens on the native archive.
 In 109 matched inputs the Strata conversion saved 18–473 tokens and

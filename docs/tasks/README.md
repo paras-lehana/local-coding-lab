@@ -1,5 +1,9 @@
 # Task reports
 
+**18 December · [Continue and Copilot on identical files](../../reports/2026-12-18-matched-editors.md) ·
+[Strata and Qwen4 effort](../../reports/2026-12-18-strata-083-effort.md).**
+Check the latest user message and source bytes before scoring an answer.
+
 **18 December · [VS Code tool selection](../../reports/2026-12-18-copilot-tool-picker.md) ·
 [Flash-Next paired input sizes](../../reports/2026-12-18-flash-strata-editor.md).**
 Two live workflows, 58 model rows and a separate 109-input comparison.

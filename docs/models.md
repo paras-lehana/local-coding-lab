@@ -1,5 +1,11 @@
 # Models: results, configurations and individual records
 
+**18 December · [Matched editor comparison for 58 models](../reports/2026-12-18-matched-editors.md).**
+Qwen4's tested 16K slot fits the smaller Continue traffic. Copilot
+delivered the same work at a 32K client setting. The [Strata effort
+controls](../reports/2026-12-18-strata-083-effort.md) leave the measured
+coding grades unchanged.
+
 **18 December · [Tool selection and context](../reports/2026-12-18-copilot-tool-picker.md).**
 Original Flint and Gemma 4 12B profiles fit 44/44 recorded workflow
 requests with 16K reserved. Those are capacity results. Qwen4 still

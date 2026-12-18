@@ -1,5 +1,14 @@
 # December article recheck for the RTX 3080
 
+**18 December · Matched deployment follow-up.**
+[Eight actual editor workflows](../../reports/2026-12-18-matched-editors.md)
+delivered the same changed-policy task at different minimum tested
+settings. Copilot could return a visible answer after losing the
+question. [Qwen4 effort](../../reports/2026-12-18-strata-083-effort.md)
+had four distinct input encodings. Strata's medium alias produced
+high. The archived and newer Flash-Next frontends matched on 109
+inputs. Keep model reasoning quality and generation speed open.
+
 **18 December · Two more checks on the deployment advice.**
 The [real VS Code selection](../../reports/2026-12-18-copilot-tool-picker.md)
 changed the skills offered to one host as well as its tools.

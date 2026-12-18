@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Follow-up to the Qwen4 hosting and Strata articles.**
+[The same five-turn edit](reports/2026-12-18-matched-editors.md) held
+the questions, replies, files and changes fixed. Copilot dropped
+the question in three 16K probes. Continue preserved the task at 16K.
+[Strata Control 0.1.83](reports/2026-12-18-strata-083-effort.md)
+mapped Qwen4 medium to high and max to xhigh in all 64 cases per level.
+Check the actual template before attributing a score to effort.
+
 **18 December · Evidence for the hosting and Strata articles.**
 The [real picker](reports/2026-12-18-copilot-tool-picker.md) changed
 the skill and agent lists as well as the tool count. On the busiest

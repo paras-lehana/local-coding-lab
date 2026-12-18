@@ -1,5 +1,12 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Matched Windows assignment](../../../reports/2026-12-18-matched-editors.md).**
+With 8,192 reserved, Continue needed 10,805 including the reply.
+Copilot needed 25,524. A visible Copilot response at 16K could omit
+the actual question. The [Strata controls](../../../reports/2026-12-18-strata-083-effort.md)
+verified off, low, high and xhigh. Medium mapped to high and max to
+xhigh. The controlled patch is a client reference only.
+
 **18 December · [Real VS Code tool selection](../../../reports/2026-12-18-copilot-tool-picker.md).**
 Read plus edit reduced the two controlled remote greetings by 16,772
 and 8,745 tokens. The largest Qwen4 input still reached 53,502.
