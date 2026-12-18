@@ -1,5 +1,16 @@
 # Recursive Flint on RTX 3080 10 GB
 
+**18 December · [JS and TS review](../../../reports/2026-12-18-javascript-typescript-replay.md) · [Ten-task comparison](../../../reports/2026-12-18-ten-coding-tasks.md)**
+
+Both earlier Flint settings passed the 14 merge cases and all
+37 pagination cases under strict TypeScript. October's worker pool
+passed the original 11 checks but started a second job after a
+synchronous throw. November read Set length and started no workers.
+A reviewer changed length to size and recovered the original
+behavior, but one failure trace still broke. Both settings scored
+9/10 on behavior. October gave 5/10 usable raw answers inside
+the time target. November gave 7/10 with longer waits allowed.
+
 **18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
 
 | Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |

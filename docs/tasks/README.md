@@ -1,5 +1,7 @@
 # Task reports
 
+[Ten coding tasks](../../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../../reports/2026-12-18-experiment-tables-typed-v1/index.md)
+
 [Seven-task coding comparison](../../reports/2026-12-18-seven-coding-tasks.md) ·
 [SQL scale checks](../../reports/2026-12-18-sqlite-scale.md) ·
 [Qwen4 query review](../../reports/2026-12-18-qwen4-sql-review.md)

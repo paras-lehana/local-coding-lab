@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Worker failure and compiler tests](reports/2026-12-18-javascript-typescript-replay.md) · [Ten coding tasks](reports/2026-12-18-ten-coding-tasks.md)**
+
+| Question raised by the local coding guides | What we found | Next check |
+|---|---|---|
+| Does working code justify unattended use? | Three pools passed 11/11 but all three dispatched work after a synchronous exception. | Record which actions started after failure and whether any were duplicated. |
+| Does compiling guarantee correct input handling? | Correcting Gemma 12B's type still left two null cases broken. Qwen3.6 IQ3 passed 37/37 at runtime but failed strict compilation. | Require both strict compilation and mixed valid and invalid fields. |
+
 **18 December · [SQLite scale tests](reports/2026-12-18-sqlite-scale.md) · [Seven-task summary](reports/2026-12-18-seven-coding-tasks.md)**
 
 | Coding claim to test | Observed result | Practical follow-up |

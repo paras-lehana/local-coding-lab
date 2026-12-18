@@ -4,6 +4,29 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Ten coding tasks](../../../reports/2026-12-18-ten-coding-tasks.md) complete.**
+The [JS and TS comparison](../../../reports/2026-12-18-javascript-typescript-replay.md)
+verified 18 answers in 30 isolated Jobs with 19 additional
+controls and reviewer checks. Three preflight Jobs confirmed
+isolation and rejection monitoring. No worker pool met all
+failure requirements. October and November Flint each passed
+9/10 behavioral tasks. Five series kept one source run. The
+Qwen3.6 Q4 JS answers resumed at 11.74 GiB maximum working set
+after a 13.86 GiB run. The original interruption remains ungraded.
+The [current table](../../../reports/2026-12-18-experiment-tables-typed-v1/index.md) has
+3,172 records, 2,419 settings, 636 metrics and 754 columns.
+
+* Next reconcile the six historical TTL and CSV pairs with
+  [translated clocks](../../../reports/2026-12-18-ttl-translated-clock.md),
+  [CSV retention](../../../reports/2026-12-18-csv-retention.md) and
+  [CSV combinations](../../../reports/2026-12-18-csv-factorial.md).
+  Verify exact source before applying a prior check. Distinguish
+  no visible answer, a reviewed selection, a compiler failure
+  and a missing supplemental test. Run missing eligible checks
+  in restricted guests before expanding the ten-task comparison.
+  Preserve separate labels for the smaller Q4 working set and
+  the original settings.
+
 **18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md) complete.**
 All 49 earlier replies reproduced the original rows and edge
 results. Added twelve older answers across the six matched settings.
@@ -31,17 +54,8 @@ behavior and elapsed time. [Prior table](../../../reports/2026-12-18-experiment-
   result, but each history retained one or two copies of the
   discarded restoration. Next compare a fresh chat after Undo
   against a revision-specific reread in the original session.
-* Next coding work covers 18 JavaScript and TypeScript responses
-  on the same six settings. All have the original prompt, a stop
-  finish and visible content. For Qwen3.6 Q4, the first JS pool
-  attempt contains benchmark metadata alone. Use the separate
-  [resumed requests](../../../reports/2026-10-24-qwen-q4-native-js-resume.json)
-  for both JavaScript tasks. Verify the effective profile and
-  public evidence before combining the runs. Retain that original
-  incomplete attempt. Match the merger, promise pool and validation
-  tests, use restricted execution, and grade response format,
-  behavior, input preservation and timing separately. Verify a
-  real TypeScript type check independently of any JS execution.
+* [Original worker interruption and resumed JS](../../../reports/2026-12-18-javascript-typescript-replay.md)
+  verified. Keep the run change visible on any follow-up.
 * For the later twelve-task comparison, Qwen3.6 Q4 returned no
   visible TTL code. Both early Flint CSV responses hit length
   with no visible code. Gemma 12B's selected CSV answer differs

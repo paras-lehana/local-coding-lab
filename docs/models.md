@@ -1,5 +1,13 @@
 # Models: results, configurations and individual records
 
+[Ten coding tasks](../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../reports/2026-12-18-experiment-tables-typed-v1/index.md)
+
+Both original Flint settings passed 9/10 behavioral tasks.
+October led on raw output inside 20 minutes per task with 5/10.
+November provided 7/10 with longer waits allowed. Qwen3.6 Q4's
+8/10 combines two working-set limits. None of the six worker pools
+met all failure checks.
+
 [Seven-task results](../reports/2026-12-18-seven-coding-tasks.md) · [Customer and booking queries](../reports/2026-12-18-sqlite-scale.md) · [Current export](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md)
 
 The thirty linked model reports now include 61 SQL observations from

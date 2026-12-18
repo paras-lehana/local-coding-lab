@@ -1,5 +1,13 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Ten coding assignments](../../reports/2026-12-18-ten-coding-tasks.md).**
+Three [worker pools](../../reports/2026-12-18-javascript-typescript-replay.md) passed
+the original 11 checks yet scheduled work after a synchronous
+throw. Count actual tool invocations when comparing agentic
+benchmarks. Keep the original output, compiler verdict, execution
+and revised code separate. Both Flint configurations reached
+9/10 on the broader behavior tests.
+
 **18 December · [Seven coding tasks](../../reports/2026-12-18-seven-coding-tasks.md).**
 Qwen3.6 IQ3 and Q4 both returned directly usable SQL on two tasks.
 The [Qwen4 report query](../../reports/2026-12-18-qwen4-sql-review.md) needed 97,700 measured

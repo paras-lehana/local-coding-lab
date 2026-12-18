@@ -1,5 +1,13 @@
 # Current model comparison
 
+[Ten coding tasks](../reports/2026-12-18-ten-coding-tasks.md) · [JS and TS replays](../reports/2026-12-18-javascript-typescript-replay.md) · [Configuration table](../reports/2026-12-18-experiment-tables-typed-v1/index.md)
+
+Both original Flint settings passed 9/10 behavioral tasks.
+October led on raw output inside 20 minutes per task with 5/10.
+November provided 7/10 with longer waits allowed. Qwen3.6 Q4's
+8/10 combines two working-set limits. None of the six worker pools
+met all failure checks.
+
 [Seven matched tasks](../reports/2026-12-18-seven-coding-tasks.md) · [61 SQL replies](../reports/2026-12-18-sqlite-scale.md) · [All settings](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md)
 
 Both original Flint configurations passed all seven behavioral tasks.

@@ -1,6 +1,16 @@
 # Experiment coverage index
 
-**18 December · [Latest SQLite export](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-sql-scale-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-sqlite-scale-adoption.json)**
+**18 December · [Latest JS and TS export](../reports/2026-12-18-experiment-tables-typed-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-typed-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-javascript-typescript-replay-adoption.json)**
+
+The [JS and TS comparison](../reports/2026-12-18-javascript-typescript-replay.md) adds 18 diagnostic records
+and 90 cells on six existing historical rows. The matrix has 3,172
+records, 2,419 settings, 636 metrics and 754 columns. The two
+Qwen3.6 Q4 JS observations identify the resumed working set. Their
+original interrupted row is preserved. Gemma 26B TS could not load,
+so both runtime fields remain unmeasured. All 3,154 earlier seals
+remain unchanged. [Ten-task comparison](../reports/2026-12-18-ten-coding-tasks.md)
+
+**18 December · [SQLite export](../reports/2026-12-18-experiment-tables-sql-scale-v1/index.md) · [Manifest](../reports/2026-12-18-experiment-tables-sql-scale-v1/manifest.json) · [Configuration mapping](../reports/2026-12-18-sqlite-scale-adoption.json)**
 
 The [SQLite comparison](../reports/2026-12-18-sqlite-scale.md) adds 61 diagnostic
 records on 55 existing configurations. The 3,154 records now

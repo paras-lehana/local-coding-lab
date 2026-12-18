@@ -1,5 +1,8 @@
 # Seven comparable coding tasks on six settings
 
+[Ten-task follow-up](2026-12-18-ten-coding-tasks.md) adds JavaScript
+and TypeScript. It keeps the resumed Qwen3.6 Q4 answers separate.
+
 **Choose October Flint for a 20-minute-per-prompt reference, and
 November Flint when strict output format matters more than waiting.**
 The two Flint settings each supplied functionally correct solutions
