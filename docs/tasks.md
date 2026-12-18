@@ -10234,6 +10234,14 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 ## Agent Deferred
 
+### 18 December editor and coding comparisons
+
+| Item | Date | Status | Remaining evidence |
+|---|---|---|---|
+| Six-setting SQLite comparison | 2026-12-18 | In progress | Twelve matching prompts and replies exist. Separate the first and final Gemma 12B queries and check exact rows and names. |
+| Undo and changed instructions | 2026-12-18 | Partial | Compare a fresh chat and an explicit reread. The [SSH draft study](../reports/2026-12-18-remote-editor-drafts.md) covers delivery. A model-directed save still needs verification. |
+| Native qualification | 2026-12-18 | On hold | Review the [WHEA 46 machine check](../reports/2026-12-18-inkling32-whea124-stop.md) independently and qualify a changed condition. Preserve the old queue, historical records and interrupted profile. |
+
 ### 17 December file retrieval and runtime checks
 
 | Item | Date | Status | Remaining evidence |
@@ -10302,6 +10310,15 @@ their dated availability, queue and completion statements are not live state.
 | Chrome DevTools browser_url substitution | 2026-10-17 | Separate editor tooling issue | Deferred outside current campaign |
 
 ## Agent Suggestions
+
+### 18 December coding and editor controls
+
+| Suggestion | Raised on | Priority | Status |
+|---|---|---|---|
+| Use Qwen4 Q4 high/512 for the next sourced edit. Require the current revision on disk, clear unrelated selections and verify what the file tool actually returns. | 2026-12-18 | High | [Both remote hosts](../reports/2026-12-18-remote-editor-drafts.md) sent draft contents. An older revision can remain in history after Undo. |
+| Preserve a same-chat control when testing a fresh chat. Time client delivery independently of inference. | 2026-12-18 | High | First request arrival took longer than repeats on both hosts. Check the actual prompt before tuning memory. |
+| Use October Flint for the short reference and November Flint for extended raw coding. Measure format, editable behavior and deadlines separately. | 2026-12-18 | High | [Five-task evidence](../reports/2026-12-18-five-coding-tasks.md) covers six settings. Add the missing matched Qwen4 tasks before making a head-to-head claim. |
+| Repeat dependency tasks with duplicates and implied roots in fresh processes. | 2026-12-18 | High | [Three answers](../reports/2026-12-18-builds-and-schedules.md) changed verdicts on identical inputs. |
 
 ### 17 December source verification
 
