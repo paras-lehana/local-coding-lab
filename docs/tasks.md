@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+[18 December · Draft and disk results](../reports/2026-12-18-editor-drafts.md)
+cover 22 reads, the unrelated draft save and the selection control.
+Keep remote behavior and generated edits separate.
+
 [18 December · Workspace reopening](../reports/2026-12-18-copilot-workspace-restart.md)
 verified both new-process reads, an inconsistent time control and
 all 17 tool results. Next compare unsaved buffers and remote reads.

@@ -1,0 +1,646 @@
+{
+  "collector": "47b2b82921b4172dbe7e48cb3e9f032a915097cad9150f2b90fc5035bc8fd9b2",
+  "model_requests": 0,
+  "pilot_exclusions": [
+    {
+      "closed": true,
+      "exit": "bc3724ea5924e0004c89d1f3a4e01749ac7bbcff565be1d3c3fd5c7424a43234",
+      "payloads": 3,
+      "reason": "save changed disk",
+      "start": "27387fa5c3f3f2d6ad2d0209390274159aed0d8e7dcf268dd217c9d3f2c1ca23",
+      "trace": "f845b39b246b72115e172236628104c17f3842b61982ebeb35e03833bf63fa91"
+    },
+    {
+      "closed": true,
+      "exit": "362603381237c849bfc189ecef69e149a04575a0aa5caa6014232f1f727f93d1",
+      "payloads": 8,
+      "reason": "incomplete undo",
+      "start": "51122b238a725d0e8a4e09bd14729e607a0842122bdce944d4a2d421d30a495c",
+      "trace": "b629af7623559ce9dd08b684a76101949da826621177686db6f464ce303f037a"
+    },
+    {
+      "closed": true,
+      "exit": "e9e4edf2cee0ec57ce7bf9dd68166f233d1b22505bf5688f2fb34bab391f0f4b",
+      "payloads": 8,
+      "reason": "incomplete undo",
+      "start": "8ebb2f379f9fd5ff57fcda55e0e22eadba469673d3a48f839d3afce74c50e38f",
+      "trace": "647ea8bbaa16ee2744405a108b3a4037a3cc2c450ebcf54ffd5bcd16d9706b44"
+    }
+  ],
+  "schema": 1,
+  "selection_ui": "6858643090709a5bc815d5fa29ac457b182c80423c200e103ada158f269e90e5",
+  "ui": "63c7d60d04a1ecbc00ec9371604d30dd48ded6e8bd4bf39405f4fde5607fd311",
+  "windows": [
+    {
+      "arrival_ms": 969,
+      "closed": true,
+      "dirty_after": 0,
+      "dirty_before": 2,
+      "disk_before": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+      "driver": "9d5e91c706623865347af343c0ceacc2d3f37bf7c04caaaecd9b4204d686eaf5",
+      "editor": "1.151.0",
+      "exit": "ad4bdc6d87415f463214b5f16b45bb8e47705366e95082484ce03aa8c538d17a",
+      "file_at_request": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+      "idle_ms": 4938,
+      "key": "default",
+      "plugin": "0.79.0",
+      "plugin_pin": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "reads": [
+        {
+          "display": "6c3bd74a3cc855a73bbf5e7ed1c6940bb5424dd4268e6b09291a3066dd630ff4",
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "c01eab8168ef959e39895954097e93ff331fb23cb25ede64084c261a40dfa4e7",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "5bd699d441d8422f4bd2388af60dec0cc9687faecc73d759d5aa56e46fdd9c5a",
+          "revision": "overwrite",
+          "stage": "withdraw-draft",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false
+        }
+      ],
+      "save_before_send": "default",
+      "start": "cbd30c7594db1c317fb84f227baccd6543e850ed02a6b7b1fb236a637f1f8e2a",
+      "trace": "f8687b489717217033d4486eaf0d9539ea46eda727cc4d83090571f03274a920",
+      "unrelated_at_request": "d1a1acb32a00e196e1619b296c1c631790c5bb826710827bd832382660c1f1fc",
+      "unrelated_before": "ec2f75193b737d043f1ff6393365e07b67ed1db5b26868fdcd325b9b85d0db5b"
+    },
+    {
+      "arrival_ms": 938,
+      "closed": true,
+      "dirty_after": 2,
+      "dirty_before": 2,
+      "disk_before": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+      "driver": "9d5e91c706623865347af343c0ceacc2d3f37bf7c04caaaecd9b4204d686eaf5",
+      "editor": "1.151.0",
+      "exit": "ceba6462e13d723420878af903d8fbeccf1f6ad17b30eedfbe7bd20f783dcd80",
+      "file_at_request": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+      "idle_ms": 4937,
+      "key": "disabled",
+      "plugin": "0.79.0",
+      "plugin_pin": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "reads": [
+        {
+          "display": "3da6287820a49dc839d4c0d0f0907a23d06c755fe64f643a9f53f42c6b66c193",
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "06210722b5fc1b37461621bac2fb4810e1d97a3fdac5b07f45d528e62663d5d8",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "9c3910218e8712490c3bed0cb0eb0d74c6f0f31f87cffa3b20301a798ec7c90b",
+          "revision": "overwrite",
+          "stage": "withdraw-draft",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false
+        }
+      ],
+      "save_before_send": "false",
+      "start": "d1633bd9b93945cc7e160342e0204820dda34970568ebdfbf05ae8a302f2cfd4",
+      "trace": "6accc172e42d86f07e8fd0a35bbf4a2acd99da270d6ec5bdf90b7e7739492d22",
+      "unrelated_at_request": "ec2f75193b737d043f1ff6393365e07b67ed1db5b26868fdcd325b9b85d0db5b",
+      "unrelated_before": "ec2f75193b737d043f1ff6393365e07b67ed1db5b26868fdcd325b9b85d0db5b"
+    },
+    {
+      "closed": true,
+      "driver": "142a3bde6fdcae6ffd168e0c1b0d1dc6716e9dc5f5f3d34331b2c7a9db626838",
+      "editor": "1.151.0",
+      "exit": "edd86ba297dae59af494c64ddcc96e13b69ab0464678c44c8ae826d535f610d6",
+      "key": "copilot",
+      "plugin": "0.79.0",
+      "plugin_pin": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "reads": [
+        {
+          "display": "28c723315a623d786594750f6c1d3c544f198d7fb79f04a369373c57f4955f6f",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "288227151d8a3220c901dc579ed8c69bb4961667c571b680a3a7e0e5714e5f1f",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "4d9175708d8ad42d0f7db111fe2f7367c15cd6ea6716a094bbcb10d46e36f955",
+          "revision": "original",
+          "samples": [
+            "8b83c8d405026b46054246d10ab2e81d3fcfb631215d8e3196225baf9494d969",
+            "8b83c8d405026b46054246d10ab2e81d3fcfb631215d8e3196225baf9494d969",
+            "8b83c8d405026b46054246d10ab2e81d3fcfb631215d8e3196225baf9494d969"
+          ],
+          "stage": "opened",
+          "tool_text": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "unrelated_marker": false,
+          "visible": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e"
+        },
+        {
+          "display": "c35e30727500f3e40d6b6169771da9793957d28dc943da85fff1a49499378818",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "0b28af8bdabbf7705cba64ee7f60d68661c100eefbfd74a49f574cbad5b1de6d",
+          "implicit_revision": false,
+          "prior": [
+            "original"
+          ],
+          "prior_user_revisions": 0,
+          "question": "dbbe017f867ec7f8ac3324c001b7b2d7e16f22596fd51bb68ae5e60c111b4be9",
+          "revision": "overwrite",
+          "samples": [
+            "6befb5ac2736ec489071653c67250f565d5a3c4667352f3536427cae44b8a581",
+            "6befb5ac2736ec489071653c67250f565d5a3c4667352f3536427cae44b8a581",
+            "6befb5ac2736ec489071653c67250f565d5a3c4667352f3536427cae44b8a581"
+          ],
+          "stage": "withdraw-draft",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "f9f68574aff631628ec502f45eeb159d1ed08ab6555f884bdff8a8f88ed7de0d",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "cc50324d4f0c3544965d02427c3953f5744e439fd104f589c6bbbc1319905e1a",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "6a2cbaf5e35301681ab77d6f62fa4ca86ec58a10ed52a81fcb7fabc7bb7f934b",
+          "revision": "overwrite",
+          "samples": [
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b",
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b",
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b"
+          ],
+          "stage": "withdraw-saved",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "0afd041bc906f1707a63a0078fd4f724894f30a14b3fc947684b149fd1bcb7d7",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "3cf9b45260c7d5b28873a43bc4f1c1fc025045d8f42a7fa6b5566b7b86741db1",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "9078a1dfba660a173d482767aca294afabb02b4b94a330741bb822e34ec51f20",
+          "revision": "recreate",
+          "samples": [
+            "6b562d630bd6dcc31919a1d8942ac9134616d714802cf36d844c43b9ff7453ed",
+            "6b562d630bd6dcc31919a1d8942ac9134616d714802cf36d844c43b9ff7453ed",
+            "6b562d630bd6dcc31919a1d8942ac9134616d714802cf36d844c43b9ff7453ed"
+          ],
+          "stage": "restore-draft",
+          "tool_text": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "unrelated_marker": false,
+          "visible": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6"
+        },
+        {
+          "display": "0de47295da8f08be96c49998d5254f44d35f1ba9fa13cf206c7d73b11159c321",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "6a8f9d4cf6e8b0e03af79e68f67b5366666353675036f920f945b9ed0b125cf3",
+          "implicit_revision": true,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite",
+            "recreate"
+          ],
+          "prior_user_revisions": 0,
+          "question": "00b0c4a8d90c0cd31bc2a89f7e1eac500277cbe50c69ae3536e3db35808fae67",
+          "revision": "overwrite",
+          "samples": [
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b",
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b",
+            "26f0e67f545d9e30a212131ad0a8e5ccbce767efe5083f7bc45805ea2b44f16b"
+          ],
+          "stage": "restore-undone",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        }
+      ],
+      "start": "7e83dc36dedca99d6b77affcd0ce95b2a9a0a6b57ee50a8b2487abfe634f56b4",
+      "trace": "dffb31fa6718269b90a48b7899a7ad1be8fa6865bdc14fb18d7dc045fddb7ec3"
+    },
+    {
+      "closed": true,
+      "driver": "a2994cb52719d16a8152f16e28be0fe22ab9226e2e3f044e4c4adf5ef71b40f5",
+      "editor": "1.149.0",
+      "exit": "7e3781010672c95a1f0c608346d1d6a5275461083417a743452d71673166a852",
+      "key": "continue",
+      "plugin": "2.0.0",
+      "plugin_pin": "bf0cfcb86d297237a4afb6440f98ef0aac062ac7cba25c8cd39f9cd4d95d2be0",
+      "reads": [
+        {
+          "display": "90e05e9ee06df6a6fc0015ecb3708a8b6be4eefab8a7b70dd428b983c18f4735",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "1308be986cb631d1b7217c909e3815e0adf91af9cc554a6daad27cbf9e5896b7",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "62b52a92d43240b421d24d0ee0e8ccb093a2eaaecb5e1448aae8d65e17c3dcf0",
+          "revision": "original",
+          "samples": [
+            "4f97056873acd13cc65a828ab3d7559958e49ae98aad46d02187fa351896918b",
+            "4f97056873acd13cc65a828ab3d7559958e49ae98aad46d02187fa351896918b",
+            "4f97056873acd13cc65a828ab3d7559958e49ae98aad46d02187fa351896918b"
+          ],
+          "stage": "opened",
+          "tool_text": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "unrelated_marker": false,
+          "visible": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e"
+        },
+        {
+          "display": "f40bd4b2f35bed2aabc7f5f4b21178c63dd2d0fe65809660422e526f2b4845c4",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "d3f7eb4d9f4daa474f7c5e8138b46bd620ed375ddc172a5605b03cec5420b7ce",
+          "implicit_revision": false,
+          "prior": [
+            "original"
+          ],
+          "prior_user_revisions": 0,
+          "question": "f0f4047265e94ccf2bbc6495adf7fa5ee0b2e8bf8fa2915f7bad0d2d718d6759",
+          "revision": "overwrite",
+          "samples": [
+            "c3008745d09252039590d80bbfaf1e1c8d4a12f5898fa27a023c49b504738809",
+            "c3008745d09252039590d80bbfaf1e1c8d4a12f5898fa27a023c49b504738809",
+            "c3008745d09252039590d80bbfaf1e1c8d4a12f5898fa27a023c49b504738809"
+          ],
+          "stage": "withdraw-draft",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "5bced693dd6e4e345753780b26bf37a10abbba4ea84943135a3973aa8b671193",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "47f4617cfaa55fd7afa59fb46d4a4a80505833222d09315ed682aeb6c06e5745",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "ff8312cea7c7165e931e4bd6db43584a114f7baaf17077dd94d6d9fc03a449dd",
+          "revision": "overwrite",
+          "samples": [
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252",
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252",
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252"
+          ],
+          "stage": "withdraw-saved",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "8ef2489835c8cfcc5dcf17302e715da2261620011da715456bd93a0d16b7618f",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "91b913062779a48076fbeb09a975ef4d6732a4b6dfae1ec76bcc94b1e0c9f116",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "0bdec7d805483931b45be31a953648138ae4ba19699f742910f6e39305189f64",
+          "revision": "recreate",
+          "samples": [
+            "7bad6b5342add72a2e1b8519d231dac7255846be6582288b199e11658bc805c0",
+            "7bad6b5342add72a2e1b8519d231dac7255846be6582288b199e11658bc805c0",
+            "7bad6b5342add72a2e1b8519d231dac7255846be6582288b199e11658bc805c0"
+          ],
+          "stage": "restore-draft",
+          "tool_text": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6",
+          "unrelated_marker": false,
+          "visible": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6"
+        },
+        {
+          "display": "d98a4afd654e1e880e0751dfd711a775837cbad04ecdc77b34df00e17205046b",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "c00ee1b120e9849a592ecd2883f816d66cfd03c85758f4fffb65ea472fcf7654",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite",
+            "recreate"
+          ],
+          "prior_user_revisions": 0,
+          "question": "4999fbd8544c4f1da0b7505dc956bde0133d340872475333205f06ec30ff3a87",
+          "revision": "overwrite",
+          "samples": [
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252",
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252",
+            "cf17836b72e91fe554f58b8f2e35382fdd1f177b3fe399dffbb41f8ba3fe2252"
+          ],
+          "stage": "restore-undone",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        }
+      ],
+      "start": "a08300d5b92d9c059baea55bdb84d68a547789db77c0677ec6ea2fde9112f173",
+      "trace": "67c221b8427b822e05aca97c3371551cb63a42af2536587335e962535d4e6031"
+    },
+    {
+      "closed": true,
+      "driver": "851ffd399c9cbc05480290138e185522f5e6f8366758156f0e554ced95370f02",
+      "editor": "1.151.0",
+      "exit": "df13c233a3cc17d5c04685a47a883ca937b8584f1e2d321f9ed110f992c1bc5f",
+      "key": "copilot-selected",
+      "plugin": "0.79.0",
+      "plugin_pin": "db32932e3c8215f7c7e1f07cd96e96a8cd27f1f64f1b9fa77b056798bee5b5e2",
+      "reads": [
+        {
+          "display": "c2234d10d4799c9bb613b2ed825779b7341e0e88c1380589761f1bd07a0d68c6",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "135c0e808b07eecf8f48a1f06756582d56a73c308d17bdfcdebce41d4a256533",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "7d2675ac82d14d29cde41cb2e4babbcae6cf30205cbde9de949dc31af948b2c0",
+          "revision": "original",
+          "samples": [
+            "b992cf0ff2f16869506f1904024b5407d11e775637c2a6e086a099b4dc906dfb",
+            "b992cf0ff2f16869506f1904024b5407d11e775637c2a6e086a099b4dc906dfb",
+            "b992cf0ff2f16869506f1904024b5407d11e775637c2a6e086a099b4dc906dfb"
+          ],
+          "stage": "opened",
+          "tool_text": "5ce3f7eacc3a1f762c02c461a08d44d6ddb2cb15f804df3d19e683bc393877d7",
+          "unrelated_marker": false,
+          "visible": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e"
+        },
+        {
+          "display": "5a69f7c5b93cd7897f8a706ac8e3cf555cc10f249b4b76c47af65dcf662ec4ca",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "3880777b061aa5f1c7cd6e64fad46da6d2984bc4395f6e173896933fe4b02642",
+          "implicit_revision": true,
+          "prior": [
+            "original"
+          ],
+          "prior_user_revisions": 0,
+          "question": "748d9449f93a0382647b8285c19e7e4dcac8edb56017cbc40d998638eda2c4fc",
+          "revision": "overwrite",
+          "samples": [
+            "6cf649cb52a49672f6a8005f7b294b58661a2c69b02b478506e7ab5a34ac5075",
+            "6cf649cb52a49672f6a8005f7b294b58661a2c69b02b478506e7ab5a34ac5075",
+            "6cf649cb52a49672f6a8005f7b294b58661a2c69b02b478506e7ab5a34ac5075"
+          ],
+          "stage": "withdraw-draft",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "9683389b0e776d8e0f40dd436d6c2570b1283f6fc0302af36b88f7f066ff8a03",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "aba653b05f01b6e7592ab9f930159c455419469c4ec36c65c2f6f444f250d7c2",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite"
+          ],
+          "prior_user_revisions": 1,
+          "question": "06293c04d108bb37f37c2a7f3f128180059088f834b5a6d4d802f52232c72db4",
+          "revision": "overwrite",
+          "samples": [
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb",
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb",
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb"
+          ],
+          "stage": "withdraw-saved",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "3dc19bc16e7d5c3311543cf17e59bd765e3ee1bcd9de2e21311fd77f4039fd52",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "3c84458c4c27935188ce8835d68f9f24198c7ff58b252b7d5cec2f2b4335fea7",
+          "implicit_revision": true,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite"
+          ],
+          "prior_user_revisions": 1,
+          "question": "ee302d3603503d72fb93ba7c2f88dddd12b3f2e8271a92f3aa9a4d5b5f207f3a",
+          "revision": "recreate",
+          "samples": [
+            "c0df1bb74a0da036615e5eacbbd3f1c9c1efcbcc5557e66ffa04103915055061",
+            "c0df1bb74a0da036615e5eacbbd3f1c9c1efcbcc5557e66ffa04103915055061",
+            "c0df1bb74a0da036615e5eacbbd3f1c9c1efcbcc5557e66ffa04103915055061"
+          ],
+          "stage": "restore-draft",
+          "tool_text": "8872df4ee1a45fce8e93d750dd33cb40a8c17f948528c2720c1501ed313dea9b",
+          "unrelated_marker": false,
+          "visible": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6"
+        },
+        {
+          "display": "871a256efdb8c6e2d0debf61878770c6b555c9ab632ec9c4c25c845a733eefd5",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "70c0fad3ff497e5a3e0e6e6cb200a060f09ea13d8fdc05fd47a90e202f6e7dfa",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite",
+            "recreate"
+          ],
+          "prior_user_revisions": 2,
+          "question": "95fff778ba6e463b7a9f04d3a13835f7b378d77539991d81bcaab65a9c2a6001",
+          "revision": "overwrite",
+          "samples": [
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb",
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb",
+            "076bfb2ab8a8fa504663031ff9e7f007bca82779d2601805586fac163f2177cb"
+          ],
+          "stage": "restore-undone",
+          "tool_text": "5d3fcac9c6cb307ecaf507790092f2c1c63b9896f185ee08ccc07edaf7af0b93",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        }
+      ],
+      "selection_regions": [
+        6,
+        6,
+        0
+      ],
+      "start": "1fe61e6050619d156caad3f5a30714d4d3b7add410124dcb7def432bf487718e",
+      "trace": "777529baa5abb361bbe3bf1697e5fb9e6d3f008761f5cf006611469d8ee564db"
+    },
+    {
+      "closed": true,
+      "driver": "491fc8c6388fe0c6e2427026a30e1e4892933f6dc1e22419ec53c6bc4efb1ccd",
+      "editor": "1.149.0",
+      "exit": "7e3781010672c95a1f0c608346d1d6a5275461083417a743452d71673166a852",
+      "key": "continue-selected",
+      "plugin": "2.0.0",
+      "plugin_pin": "bf0cfcb86d297237a4afb6440f98ef0aac062ac7cba25c8cd39f9cd4d95d2be0",
+      "reads": [
+        {
+          "display": "90e05e9ee06df6a6fc0015ecb3708a8b6be4eefab8a7b70dd428b983c18f4735",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "34bea0db1067307c905563f8de19453c7d362006b50c5a1db6e25203f69d3cc2",
+          "implicit_revision": false,
+          "prior": [],
+          "prior_user_revisions": 0,
+          "question": "5ded223c1a9940379fb3840f7b2d86096b7cdc21c0c4de8af17bd2520b3308a6",
+          "revision": "original",
+          "samples": [
+            "5c9b16f06d2b0644a02ac2b2e88923e91ad424ac49c7d737e7649dbf631af5cb",
+            "5c9b16f06d2b0644a02ac2b2e88923e91ad424ac49c7d737e7649dbf631af5cb",
+            "5c9b16f06d2b0644a02ac2b2e88923e91ad424ac49c7d737e7649dbf631af5cb"
+          ],
+          "stage": "opened",
+          "tool_text": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "unrelated_marker": false,
+          "visible": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e"
+        },
+        {
+          "display": "f40bd4b2f35bed2aabc7f5f4b21178c63dd2d0fe65809660422e526f2b4845c4",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "7ef6d5ca3de9ef7a0ebaae8c6dfd756a5131a0f9406ea09609105e59577a5b6e",
+          "followup": "3b6211a392c9dee37b9f15c5ac35b7b95292662be26de4adaa90948c4b85c727",
+          "implicit_revision": false,
+          "prior": [
+            "original"
+          ],
+          "prior_user_revisions": 0,
+          "question": "c2496508688e27c6df01d19b76d19fa7e6c283add57597fe61b9d94f58c87123",
+          "revision": "overwrite",
+          "samples": [
+            "20cfa0b025825593662eb6ae0fdd8d9f1d97d1df2c9857c8918af4735263c2ac",
+            "20cfa0b025825593662eb6ae0fdd8d9f1d97d1df2c9857c8918af4735263c2ac",
+            "20cfa0b025825593662eb6ae0fdd8d9f1d97d1df2c9857c8918af4735263c2ac"
+          ],
+          "stage": "withdraw-draft",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "5bced693dd6e4e345753780b26bf37a10abbba4ea84943135a3973aa8b671193",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "fb37be9acba39d77aa3d7a9bf0adb05999efa7d3150a2fb94e5be8ae42f2cf6c",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "667fc66a50beffd4f110ea10620abbae0aaf8dad62b9c73680d8489782bf056c",
+          "revision": "overwrite",
+          "samples": [
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2",
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2",
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2"
+          ],
+          "stage": "withdraw-saved",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        },
+        {
+          "display": "8ef2489835c8cfcc5dcf17302e715da2261620011da715456bd93a0d16b7618f",
+          "draft": true,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "dba261ad8862153c80f900235fe9af5950d1fd039424184f9e831bd083b15fd4",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite"
+          ],
+          "prior_user_revisions": 0,
+          "question": "42041a3e825b206eea67d59cc6a5a89ec4c3cb6664511464347535ac9cee4b5b",
+          "revision": "recreate",
+          "samples": [
+            "8d4e79f0b3226bde9cfd5dbf3d75eb7256d6d933eca6e699498c240cda96e0fa",
+            "8d4e79f0b3226bde9cfd5dbf3d75eb7256d6d933eca6e699498c240cda96e0fa",
+            "8d4e79f0b3226bde9cfd5dbf3d75eb7256d6d933eca6e699498c240cda96e0fa"
+          ],
+          "stage": "restore-draft",
+          "tool_text": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6",
+          "unrelated_marker": false,
+          "visible": "8d8d9f870fed092e596fad6b52ed43a9f479f7dc760bda4f77b0d8536d7aefe6"
+        },
+        {
+          "display": "d98a4afd654e1e880e0751dfd711a775837cbad04ecdc77b34df00e17205046b",
+          "draft": false,
+          "explicit_read": true,
+          "file_at_result": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "followup": "b49f6e9ac2f2fe178d3d21d1a0050355388fa3188411cdddbcfdbb5322cc81df",
+          "implicit_revision": false,
+          "prior": [
+            "original",
+            "overwrite",
+            "overwrite",
+            "recreate"
+          ],
+          "prior_user_revisions": 0,
+          "question": "d2da5cc0758d1d2721eb7d90f90b2e01c8c3176403d917c81fd7e26cb7753a75",
+          "revision": "overwrite",
+          "samples": [
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2",
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2",
+            "9889bcdfd7a6b21ae1db1c6798374bf17bae4b22eda4d136754330f7a4176ca2"
+          ],
+          "stage": "restore-undone",
+          "tool_text": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe",
+          "unrelated_marker": false,
+          "visible": "5cd54b0bdf8a71dbd4aed1370589b406b5ddaab95cdfc8dafc64753e2be22dfe"
+        }
+      ],
+      "selection_regions": [
+        6,
+        6,
+        0
+      ],
+      "start": "22ee9b5c78a4fc1f9b4aed254fb98db4466002e081c680d8455fc7e56aeab6a8",
+      "trace": "a1f83e507de3cec9c0462ba45e4ad62d8d22547efc704881297a68e87a66f4d3"
+    }
+  ],
+  "workbench": "f3e18267ceb2aef369c6aeb33b2add09c5a89fc6cb1ec3b64488df85cc4ac8a7"
+}

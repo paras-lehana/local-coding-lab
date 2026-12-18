@@ -4,6 +4,25 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Unsaved and saved instructions](../../../reports/2026-12-18-editor-drafts.md).**
+Six completed windows, 44 messages and 22 reads. In four five-step
+windows, all eight unsaved tool reads matched the visible buffer.
+The default Copilot chat saved an unrelated draft along with the
+requested file. Treat selection, earlier messages, current tool
+response and saved code as separate evidence. Three incomplete
+pilots are preserved and excluded. All nine processes closed.
+
+* Next client check compares a remote provider with the local
+  result in a disposable workspace. Use an explicit selection
+  control and verify the remote disk independently.
+* Next coding work checks earlier interval responses for dropped
+  output, unmerged segments and input mutation. Keep the frozen
+  score and wider examples separate.
+* All 58 full checklists remain open. The [memory review](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+  still precedes fresh inference. Preserve all 86 records and the
+  interrupted profile. Keep Qwen4 high/512 first for a generated
+  changed-rule save after a fresh qualification.
+
 **18 December · [Full workspace reopening tested](../../../reports/2026-12-18-copilot-workspace-restart.md).**
 Four owned VS Code processes completed 17 reads and closed. The
 two complete restarts returned missing. Delays of 71.756 and

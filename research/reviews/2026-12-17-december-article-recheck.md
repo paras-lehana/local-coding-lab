@@ -1,5 +1,11 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Client context follow-up](../../reports/2026-12-18-editor-drafts.md).**
+An editor can send an instruction twice, as selected text and as a
+file read. Both tested clients could return a draft absent from disk.
+For deployment comparisons, pin the on-disk source revision, record
+the selection and distinguish historical messages from fresh reads.
+
 **18 December · [Business logic controls](../../reports/2026-12-18-archived-invoices-and-stock.md).**
 The original Flint IQ3 answer satisfied raw formats, inventory
 rollback and invoice delegation together. The same Gemma 12B setting

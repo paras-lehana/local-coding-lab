@@ -1,5 +1,10 @@
 # When a new chat still sees a deleted instruction
 
+**Before reopening**, review the [unsaved draft tests](2026-12-18-editor-drafts.md).
+Sending Copilot chat with the default setting saved both named tabs
+in a two-file workspace. Either client could read a version that
+existed only in the editor.
+
 **Fully closing and reopening the dedicated VS Code process cleared
 the stale result in this test.** Reopening the same workspace with
 the same profile, endpoint and tools was sufficient. Switching to a
