@@ -4,6 +4,19 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Previously read index](../../../reports/2026-12-18-copilot-index-revisions.md) checked.**
+Both orders picked up an overwrite, an immediate replacement and a
+restored withdrawal. Four reads after deletion returned the last
+revision, including two fresh chats. This completes the same-window
+index controls below. Both dedicated clients have exited.
+
+* Still open for delivery testing are a complete workspace restart,
+  a deliberately unsaved buffer and Remote SSH revision handling.
+* For code quality, run the CSV single-feature controls and separate
+  retention probes described below. Keep the fresh native Qwen4
+  qualification dependent on independent memory review. No model
+  or hardware setting changed during these controls.
+
 **18 December · [Deleted policy and decoy checks](../../../reports/2026-12-18-editor-deleted-policy.md)
 and [CSV archive extension](../../../reports/2026-12-18-csv-retention.md) complete.**
 Eleven client profiles tested a retired path, 144 request bodies

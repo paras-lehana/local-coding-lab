@@ -1,5 +1,10 @@
 # When a deleted instruction still reaches Copilot
 
+**Follow-up.** [Two previously read indexes](2026-12-18-copilot-index-revisions.md)
+updated correctly while present. Deleting an index returned old
+content in both profiles and in both new chats. Prefer a stable
+index with an explicit withdrawal and verify its revision.
+
 **Six fresh Copilot profiles returned the exact obsolete policy in a
 new file-tool result after deletion.** In a seventh profile the file
 had never been read before deletion. That read produced an explicit
@@ -12,7 +17,8 @@ of a rule can change, put its current location or withdrawal in an
 authoritative index and require a new index check before editing.
 In the two Copilot recovery tests this let the controller distinguish
 a withdrawal from a replacement despite the stale first result.
-We did not test whether an index read earlier can itself go stale.
+In these first profiles the index was new. The follow-up above
+checks an index the client had already read.
 
 [Evidence](2026-12-18-editor-deleted-policy.json) ·
 [Reproducible questions and fixtures](../scripts/editor_relocation.py) ·
@@ -94,8 +100,7 @@ to an existing policy had worked in the earlier paired experiment.
   explicit stale results, captured history counts and coverage.
   Private payloads and UI captures stay local.
 
-**Next test.** Prime the index itself before changing it. Compare
-an in-place index update against deletion and recreation, an unsaved
-buffer, and a reopened workspace. Stop before editing if the
+**Next test.** Compare the two index orders with an unsaved
+buffer and a reopened workspace. Stop before editing if the
 observed index revision disagrees with the current disk revision.
 Use a model-generated run separately when native qualification resumes.

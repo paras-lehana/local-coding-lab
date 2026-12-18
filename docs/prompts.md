@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Previously read indexes | [Record](prompts-2026-12-18.md#previously-read-indexes) |
+
 | 2026-12-18 IST | Deleted policy and CSV retention | [Record](prompts-2026-12-18.md#deleted-policy-and-csv-retention) |
 
 | 2026-12-18 IST | Qwen4 answer room and retained history | [Record](prompts-2026-12-18.md#qwen4-answer-room-and-retained-history) |

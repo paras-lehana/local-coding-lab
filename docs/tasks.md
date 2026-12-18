@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+[18 December · Previously read indexes](../reports/2026-12-18-copilot-index-revisions.md).
+Eight correct reads while present and four obsolete returns after
+deletion. Both fresh chats retained the obsolete tool result.
+
 **18 December · Deleted policies and CSV correctness.**
 [Eleven editor profiles](../reports/2026-12-18-editor-deleted-policy.md)
 and [27 isolated guests](../reports/2026-12-18-csv-retention.md) complete.
