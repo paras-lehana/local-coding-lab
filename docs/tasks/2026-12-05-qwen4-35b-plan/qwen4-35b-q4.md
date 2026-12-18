@@ -1,5 +1,11 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**18 December · [Reasoning threshold, output and history](../../../reports/2026-12-18-strata-answer-room.md).**
+Strata's tested defaults picked a 6,144 threshold for an 8,192
+output. Request `reasoning_budget_tokens` at the top level to compare
+512 with 2,048. High and xhigh matched on thresholds. The history
+option did not survive the tested API conversion. No model ran here.
+
 **18 December · [Matched Windows assignment](../../../reports/2026-12-18-matched-editors.md).**
 With 8,192 reserved, Continue needed 10,805 including the reply.
 Copilot needed 25,524. A visible Copilot response at 16K could omit

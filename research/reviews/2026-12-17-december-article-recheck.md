@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · What a thinking setting controls.**
+[44 simulated output streams](../../reports/2026-12-18-strata-answer-room.md)
+show why to report the final answer separately. On Strata Control
+0.1.83 the automatic threshold was absent at 1,023 total tokens and
+active at 1,024. Check explicit thresholds before drawing conclusions
+about longer reasoning, multiple passes or model speed.
+
 **18 December · Matched deployment follow-up.**
 [Eight actual editor workflows](../../reports/2026-12-18-matched-editors.md)
 delivered the same changed-policy task at different minimum tested

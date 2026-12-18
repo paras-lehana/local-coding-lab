@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+[18 December · Qwen4 reply limits](../reports/2026-12-18-strata-answer-room.md).
+Confirmed the actual request fields, 288 thresholds, 44 synthetic
+streams and the difference between API and template history handling.
+Next compare withdrawn and moved sources in the two editors.
+
 **18 December · [Paired client study](../reports/2026-12-18-matched-editors.md)
 and [Strata 0.2.33 controls](../reports/2026-12-18-strata-083-effort.md).**
 Compared eight actual editor workflows, four controlled profiles,

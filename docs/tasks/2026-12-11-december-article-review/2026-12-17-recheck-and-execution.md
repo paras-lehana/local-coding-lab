@@ -4,6 +4,24 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**18 December · [Budget and history control](../../../reports/2026-12-18-strata-answer-room.md) complete.**
+The 64 matched client inputs specified neither effort nor a reasoning
+cap. At 8,192 total output tokens, the tested service picked high
+and a 6,144 threshold. The 288 threshold checks, 18 field controls
+and 44 mock streams close the independent runtime action below.
+No native or editor ranking changed.
+
+* **Next independent action** — run the withdrawn and moved policy
+  controls below, with a similarly named decoy. Verify what the
+  endpoint received and the unchanged disk state on a missing policy.
+* **First eligible model work** — retain the reviewed memory-fault
+  condition below. Once independently qualified, run Qwen4 high/512.
+  On Strata use top-level `reasoning_budget_tokens`. Compare high
+  and xhigh at 512, 2,048 and the service default at fixed 8,192
+  output, then low and off. Record visible finals, repetition, exact
+  source reads, answer length, correctness and saved behavior. Keep
+  the original llama.cpp result a separate reference.
+
 **18 December · [Matched editor task](../../../reports/2026-12-18-matched-editors.md) and
 [Strata Control 0.1.83](../../../reports/2026-12-18-strata-083-effort.md) complete.**
 These close the two preceding client and frontend actions. The live

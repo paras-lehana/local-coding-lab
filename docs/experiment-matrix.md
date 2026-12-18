@@ -1,5 +1,9 @@
 # Experiment coverage index
 
+[Strata answer-room matrix](../reports/2026-12-18-strata-answer-room.md) · 64 histories,
+288 threshold checks, 18 field controls and 44 scripted streams.
+Runtime behavior only. The scored model ledger is unchanged.
+
 **18 December · [Same assignment, two clients](../reports/2026-12-18-matched-editors.md).**
 Eight complete workflows and three missing-question controls.
 With 8K output reserved, 27 comparable profiles fit Continue and 13

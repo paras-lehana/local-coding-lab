@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Qwen4 answer room and retained history | [Record](prompts-2026-12-18.md#qwen4-answer-room-and-retained-history) |
+
 | 2026-12-18 IST | Matched Windows editors and effort | [Record](prompts-2026-12-18.md#matched-windows-editors-and-effort) |
 
 | 2026-12-18 IST | Live tool selection and Flash-Next | [Record](prompts-2026-12-18.md#live-tool-selection-and-flash-next) |

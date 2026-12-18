@@ -1,5 +1,13 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · Qwen4 reasoning and local hosting.**
+The [Strata threshold test](reports/2026-12-18-strata-answer-room.md)
+found an automatic wrap-up threshold at 6,144 of 8,192 output tokens.
+A total cap below 1,024 disabled this automatic behavior. A separate
+repetition cutoff produced the same length finish. Keep explicit
+budget, total room and visible completion separate when evaluating
+the articles on thinking time and model speed.
+
 **18 December · Follow-up to the Qwen4 hosting and Strata articles.**
 [The same five-turn edit](reports/2026-12-18-matched-editors.md) held
 the questions, replies, files and changes fixed. Copilot dropped
