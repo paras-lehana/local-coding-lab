@@ -1,5 +1,10 @@
 # Task log — Local Coding Lab
 
+[18 December · Remote draft comparison](../reports/2026-12-18-remote-editor-drafts.md)
+completed across four fresh profiles. The next matched SQL study
+has twelve original replies. Preserve all three query blocks in
+Gemma 12B’s reporting response.
+
 [18 December · Build and scheduling evidence](../reports/2026-12-18-builds-and-schedules.md) and
 [the five-task summary](../reports/2026-12-18-five-coding-tasks.md) add 427 measured cells, 13
 columns and distinct checks for legal graphs, cycles and replays.

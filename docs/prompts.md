@@ -1,5 +1,7 @@
 # Prompt log — Local Coding Lab
 
+| 2026-12-18 IST | Remote draft and Undo comparison | [Record](prompts-2026-12-18.md#remote-draft-and-undo-comparison) |
+
 | 2026-12-18 IST | Build order and five-task comparison | [Record](prompts-2026-12-18.md#build-order-and-five-task-comparison) |
 
 | 2026-12-18 IST | Interval subtraction replay | [Record](prompts-2026-12-18.md#interval-subtraction-replay) |

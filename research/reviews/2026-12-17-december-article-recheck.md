@@ -1,5 +1,12 @@
 # December article recheck for the RTX 3080
 
+**18 December · [Remote deployment control](../../reports/2026-12-18-remote-editor-drafts.md).**
+On both hosts a file read could return an unsaved revision.
+After Undo, earlier messages retained the discarded rule even
+when the current tool call returned the correct one. Compare the
+actual history and disk version before attributing an error to
+KV precision, effort or the inference engine.
+
 **18 December · [Coding guide follow-up](../../reports/2026-12-18-five-coding-tasks.md).**
 The fastest of six historical settings on five tasks still failed an
 invoice. Seven answers passed all [build cases](../../reports/2026-12-18-builds-and-schedules.md) in both

@@ -1,5 +1,7 @@
 # Remote SSH editing through a Windows loopback endpoint
 
+[Follow-up with unsaved rules](2026-12-18-remote-editor-drafts.md) · Both hosts returned draft text through the file tool. Confirm the disk revision separately.
+
 **Select Local in the session picker, Agent in the mode picker and
 the custom endpoint in the model picker.** On both remote hosts, the
 Copilot session showed the configured model in management but explained

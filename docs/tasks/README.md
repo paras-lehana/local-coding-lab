@@ -1,5 +1,7 @@
 # Task reports
 
+[Remote draft and Undo comparison](../../reports/2026-12-18-remote-editor-drafts.md) · Copilot on two hosts, four completed profiles, twenty verified reads.
+
 [18 December · Builds and schedules](../../reports/2026-12-18-builds-and-schedules.md) ·
 [Thirty answers across five tasks](../../reports/2026-12-18-five-coding-tasks.md)
 

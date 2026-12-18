@@ -1,5 +1,11 @@
 # Article ledger: claims, evidence and experiments
 
+**18 December · [Remote file delivery](reports/2026-12-18-remote-editor-drafts.md)**
+
+| Deployment question | SSH evidence | Practical check |
+|---|---|---|
+| Does more context resolve conflicting instructions? | After Undo, all four sessions still sent the discarded rule in their history. The current read was correct. | Ask for the revision, check it against disk and require the edit to use that exact revision. |
+
 **18 December · [Graph and scheduling controls](reports/2026-12-18-builds-and-schedules.md) · [Five-task summary](reports/2026-12-18-five-coding-tasks.md)**
 
 | Question from the coding guides | Local evidence | Practical next step |

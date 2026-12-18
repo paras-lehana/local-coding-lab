@@ -13,14 +13,22 @@ replies preserved the input and returned five correct profits.
 behavior and elapsed time. [Current table](../../../reports/2026-12-18-experiment-tables-builds-v1/index.md) has
 3,093 records on 2,419 configurations, 593 metrics and 711 columns.
 
-* Next client work tests deliberately selected and unselected
-  drafts against the remote file provider. Independently verify
-  the saved bytes and isolate the workspace and client profile.
-* Next coding work checks earlier SQLite reporting and consecutive
-  groups on the same six settings. Verify a matching terminal
-  answer before running the earlier schema and data variations.
-  Record unavailable outputs separately. Follow with JavaScript
-  and TypeScript where matching replies survive.
+* [Remote draft comparison](../../../reports/2026-12-18-remote-editor-drafts.md)
+  completed. Four profiles on two hosts matched the local
+  controls on all twenty reads. Undo corrected the next tool
+  result, but each history retained one or two copies of the
+  discarded restoration. Next compare a fresh chat after Undo
+  against a revision-specific reread in the original session.
+* Next coding work covers twelve preserved SQLite responses on the
+  same six settings. All twelve have a matching prompt and a stop
+  finish. Ten have prior public response hashes. For Gemma 12B the
+  reviewed booking text matches the original. Its reviewed report
+  query is the third fenced block in the original. Compare all
+  three blocks separately and retain first versus final behavior.
+  Check the original databases and five new schema and data cases
+  per task in isolation. Keep raw output, executable syntax, exact
+  ordered rows, column names and request timings distinct.
+  Follow with JavaScript and TypeScript where replies survive.
 * Keep each original deadline, all 58 incomplete checklists,
   the 86 historical records and the interrupted Inkling scope.
   After [hardware review](../../../reports/2026-12-18-inkling32-whea124-stop.md)
