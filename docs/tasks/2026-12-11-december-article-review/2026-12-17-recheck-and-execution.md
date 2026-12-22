@@ -18,13 +18,16 @@ as separate configurations of the same trained identity.
    for 110 requests. All 54 file returns in the four new profiles matched
    disk. All eight retained final requests after the edit still carried
    the old rule. No fresh counterpart did. Preserve both for inference.
-3. [ ] Verify the CPU and SM86 runtime for the exact GGUF types, update
-   the storage plan, review hardware recovery independently and pass a
-   fresh bounded qualification. Preserve all stopping records and the
-   interrupted Inkling profile. No unattended restart of old jobs.
-4. [ ] First eligible inference pair — Q4_K_M and NVIDIA-derived GGUF
+3. [x] Complete the [bounded runtime and storage checks](../../../reports/2026-12-23-qwen4-nvfp4-local-qualification.md).
+   Both CPU and SM86 passed the small FP8 lookup and scaled NVFP4 expert
+   checks. Retained all 28 stopping records. Exact rotation reclaimed
+   44.53 GiB with recovery pins. The baseline is installed and returned
+   two exact greetings. No old interrupted scope was resumed.
+4. [ ] Complete the resumable download and full-file SHA-256, then run
+   the first inference pair — Q4_K_M and NVIDIA-derived GGUF
    with the same runner, 8K slot, CPU Q8 KV, high/512, one sequence,
-   no draft or projector. Start with a short reply. Repeat the six-file
+   no draft or projector. A one-time queue starts with the short reply
+   after verification and admission. Repeat the six-file
    and saved-edit cases, then the changed-rule test below. Score source
    fidelity, actual saves and tests before timing. Never transfer NVIDIA's
    Blackwell numbers to a GGUF result.

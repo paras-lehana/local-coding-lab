@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+**23 December · [NVFP4 admission and baseline](../reports/2026-12-23-qwen4-nvfp4-local-qualification.md).**
+Closed CPU and CUDA operation checks. Reclaimed 44.53 GiB from ten
+exact pinned weights. Began the NVIDIA-derived download and qualified
+the Q4_K_M greeting plus a correct fresh-rule replay in 512.53 s.
+The owned queue waits for full verification.
+Generation from the new checkpoint and the full comparison remain open.
+
 **23 December · [NVIDIA release](../reports/2026-12-23-qwen4-nvfp4.md) and
 [linked revisions](../reports/2026-12-23-linked-revision.md).**
 Completed the first comparison and the explicit-read experiment.

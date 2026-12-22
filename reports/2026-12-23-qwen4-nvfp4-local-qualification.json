@@ -1,0 +1,454 @@
+{
+  "conversion": {
+    "bytes": 44307306528,
+    "full_model_requests": 0,
+    "hash_check_pending": true,
+    "priority": 1
+  },
+  "ready_to_compare": false,
+  "reference_fresh_instruction": {
+    "answer_check": "correct-revision-attempt-and-delay",
+    "complete_within_1200_seconds": true,
+    "concurrent_weight_download": true,
+    "expected": {
+      "attempt": 3,
+      "delay_ms": 800,
+      "revision": "ORCHID_42"
+    },
+    "finish_reason": "stop",
+    "first_event_seconds": 161.20300000003772,
+    "first_final_seconds": 366.93700000003446,
+    "no_new_hardware_stops": true,
+    "owned_job_sha256": "f597e9d32a94995e7dbfb405dcf9558656341638e0d409c4b5176333ff541812",
+    "read_or_edit_calls": 0,
+    "request_sha256": "0191a8b32959d3ad9d3e8cf5f1cfae32e0194d3064e333423dcf66c58bbc0963",
+    "response_sha256": "801c0b734d6a4b1529fd4448b4365111624a989eb8a403154ae5d38bc055a287",
+    "source": "synthetic editor transport replay",
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 351341.364,
+      "predicted_n": 493,
+      "predicted_per_second": 1.4003474979393544,
+      "predicted_per_token_ms": 714.1084634146341,
+      "prompt_ms": 161146.912,
+      "prompt_n": 1313,
+      "prompt_per_second": 8.14784462019353,
+      "prompt_per_token_ms": 122.73184463061692
+    },
+    "usage": {
+      "completion_tokens": 493,
+      "prompt_tokens": 1313,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 1806
+    },
+    "wall_seconds": 512.5310000000172
+  },
+  "reference_greeting": {
+    "cache_k_and_v": "q8_0",
+    "cases": [
+      {
+        "case": "cold",
+        "content": "READY",
+        "exact": true,
+        "finish_reason": "stop",
+        "first_event_seconds": 9.48399999999674,
+        "first_final_seconds": 9.48399999999674,
+        "timings": {
+          "cache_n": 0,
+          "predicted_ms": 949.815,
+          "predicted_n": 2,
+          "predicted_per_second": 1.0528366050230833,
+          "predicted_per_token_ms": 949.815,
+          "prompt_ms": 9437.233,
+          "prompt_n": 30,
+          "prompt_per_second": 3.1788978824619463,
+          "prompt_per_token_ms": 314.57443333333333
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 30,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 32
+        },
+        "wall_seconds": 10.436999999976251
+      },
+      {
+        "case": "repeat",
+        "content": "READY",
+        "exact": true,
+        "finish_reason": "stop",
+        "first_event_seconds": 2.9689999999827705,
+        "first_final_seconds": 2.9689999999827705,
+        "timings": {
+          "cache_n": 0,
+          "predicted_ms": 830.348,
+          "predicted_n": 2,
+          "predicted_per_second": 1.2043143356761261,
+          "predicted_per_token_ms": 830.348,
+          "prompt_ms": 2906.396,
+          "prompt_n": 30,
+          "prompt_per_second": 10.322062100278144,
+          "prompt_per_token_ms": 96.87986666666667
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 30,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 32
+        },
+        "wall_seconds": 3.8130000000237487
+      }
+    ],
+    "closed": true,
+    "commit_peak_bytes": 1039228928,
+    "concurrent_weight_download": true,
+    "cpu_kv_mib": 106.25,
+    "cpu_recurrent_mib": 63.09,
+    "result_sha256": "f74331732fc98d96fba7885d0e1194e0571f8a4c4a4f84e02cad964606b06d9d",
+    "slot": 8192,
+    "start_seconds": 7.046999999962281,
+    "working_set_gib": 3
+  },
+  "runtime": {
+    "backend_ops": {
+      "cpu": {
+        "job_closed": true,
+        "peak_commit_bytes": 11644928,
+        "result": [
+          {
+            "device": "CPU"
+          },
+          {
+            "case": "fp8_rows",
+            "computed": 256,
+            "max_error": 0.0,
+            "outputs": [
+              -1.0,
+              1.0
+            ]
+          },
+          {
+            "case": "nvfp4_experts",
+            "computed": 4,
+            "max_error": 0.03125,
+            "outputs": [
+              31.998046875,
+              -63.99609375,
+              383.9765625,
+              -511.96875
+            ]
+          }
+        ],
+        "seconds": 2.077999999979511,
+        "sha256": "8ec58ae48d09b00606c4bdd098caf18261c675c074ae045c9df7f1f2aa862139",
+        "verified_pins": {
+          "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+          "ggml-cpu-haswell.dll": "395d80c545e66e49ba3a51676916909d4a083bb91ea9ae20f86d9554cb5894ed",
+          "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f",
+          "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+        }
+      },
+      "cuda": {
+        "job_closed": true,
+        "peak_commit_bytes": 638459904,
+        "result": [
+          {
+            "device": "CUDA0"
+          },
+          {
+            "case": "fp8_rows",
+            "computed": 256,
+            "max_error": 0.0,
+            "outputs": [
+              -1.0,
+              1.0
+            ]
+          },
+          {
+            "case": "nvfp4_experts",
+            "computed": 4,
+            "max_error": 0.03125,
+            "outputs": [
+              31.998046875,
+              -63.99609375,
+              383.9765625,
+              -511.96875
+            ]
+          }
+        ],
+        "seconds": 2.6869999999762513,
+        "sha256": "b1ffed59c2c59527496a21f5567439cadb3db2a33abb1e6715e0c97bd701dbdc",
+        "verified_pins": {
+          "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+          "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+          "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc",
+          "ggml-base.dll": "865aa914198cfffed600e6273498152a450552c367cd1d75e8f8a98b68070f04",
+          "ggml-cuda.dll": "f1c62652153cf57174ab518623d3baa0c6ea023bd565c3f836c5db2024c0e094",
+          "ggml.dll": "644c15f1fbad3a5991984a07f94617b1c4263d36894da7fc3fbfd8a5f63b675f"
+        }
+      }
+    },
+    "reviewed_records": 164,
+    "setup_failures": [
+      {
+        "exit_code": 101,
+        "reason": "venv launcher requires a child slot"
+      },
+      {
+        "exit_code": 3221226505,
+        "reason": "plain GGML operation requires an expert weight scale for NVFP4"
+      }
+    ],
+    "stopping_records": 28
+  },
+  "scope": "storage rotation, operator smoke tests and baseline greeting",
+  "storage": {
+    "free_after": 59232198656,
+    "open_checks": {
+      "bonsai": [
+        "Matched draft sweeps",
+        "Sustained changed-rule editor"
+      ],
+      "inkling": [
+        "Quarantined 4K cap128 profile",
+        "Clean changed-rule answers after recovery"
+      ],
+      "sarvam": [
+        "Changed-rule editor",
+        "Matched context and KV sweeps"
+      ]
+    },
+    "prior_reports": {
+      "bonsai": [
+        {
+          "file": "2026-12-11-bonsai25-packing-draft-publisher-pins.json",
+          "sha256": "6ccdd4f2f7e4d86ba2e98eeb15c6ee751e9a9a0aeb187ee09848365eae0fd720"
+        },
+        {
+          "file": "2026-12-17-bonsai-plain-frozen-ttl-lru-native.json",
+          "sha256": "c43f903f9d53e01774eede8457a193f7a101ced1ffd260e49f451bb7d6d6ae8c"
+        },
+        {
+          "file": "2026-12-17-bonsai-pq2_0-prism-literal.json",
+          "sha256": "ade43400e25da78f9f0f0baed18d3694a1e94716774b2f068a9de2b0db6cbe74"
+        },
+        {
+          "file": "2026-12-17-bonsai-ptq1_0-prism-literal.json",
+          "sha256": "144f387c5ea90d645c086a91f609eefb33333cc9e1108f7a3e06332e40eb45b7"
+        }
+      ],
+      "inkling": [
+        {
+          "file": "2026-12-16-inkling32-transfer-completed.json",
+          "sha256": "fe4e9e8b7d23cdbc6eca966576c232548e61d1849822efa502671ce10f7da052"
+        },
+        {
+          "file": "2026-12-18-inkling32-whea124-stop.md",
+          "sha256": "4707eb82bb255e81d913937bda794312cab73cdd697b3878ab8c111a0ec9f8f6"
+        }
+      ],
+      "sarvam": [
+        {
+          "file": "2026-12-17-sarvam30-official-q4-bolt74-rotation.json",
+          "sha256": "8267f2fa6cfb63a102f7f3a3609b78b3aa846d4abb1f0310bb7e86e8690a25db"
+        },
+        {
+          "file": "2026-12-17-sarvam30-official-q4-code-ws125.md",
+          "sha256": "60d5594d3fdeb27e5a0ff71cc184122144549aeb21f80a3e89910f565244a569"
+        }
+      ]
+    },
+    "recovery": [
+      {
+        "bytes": 3920955744,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+        "verified_local_sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d",
+        "verified_redownload_prefix_sha256": "e44c4feef35d1381bbbce8dd46a333feece0b45ce110fa221533ce8e901fe7c2"
+      },
+      {
+        "bytes": 3585809856,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+        "verified_local_sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b",
+        "verified_redownload_prefix_sha256": "c02b8d82fddf21bebd3fe1275bb44c66a3abf8f8a316a94f23030641b77138df"
+      },
+      {
+        "bytes": 3700365408,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+        "verified_local_sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c",
+        "verified_redownload_prefix_sha256": "cd4e09d792a02fef842b2b8e21361660db89231004559ae14554d1e8dccab537"
+      },
+      {
+        "bytes": 3885293184,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+        "verified_local_sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2",
+        "verified_redownload_prefix_sha256": "f642c5c9ca30a925dfa3b059dc3d6dd69a5182a1132f30e84322ff02892fbad2"
+      },
+      {
+        "bytes": 3867549056,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+        "verified_local_sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f",
+        "verified_redownload_prefix_sha256": "7622d3fc5a5215318834ba3c34faff5421a0d2e503f7eaa261d34ec11ac5b6dc"
+      },
+      {
+        "bytes": 610812416,
+        "filename": "sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+        "parent": "sarvam30-official-q4-54e15ed",
+        "sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8",
+        "tag": "sarvam",
+        "url": "https://huggingface.co/sarvamai/sarvam-30b-gguf/resolve/54e15edbbcb112e7d6c69b612e5041973e953c2f/sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+        "verified_local_sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8",
+        "verified_redownload_prefix_sha256": "60f6495b8036fef040e0123affe14465897a236a5f698dfeb6dd8bd0d9103318"
+      },
+      {
+        "bytes": 7673194848,
+        "filename": "Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+        "parent": "bonsai25-stockq2-28a7093",
+        "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+        "tag": "bonsai",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+        "verified_local_sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+        "verified_redownload_prefix_sha256": "7524acfc1c2549917c6f9d7dc875e451de83b7a20993e972e67439c5a6ed054d"
+      },
+      {
+        "bytes": 7253354848,
+        "filename": "Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+        "parent": "bonsai25-pq2-28a7093",
+        "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+        "tag": "bonsai",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+        "verified_local_sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+        "verified_redownload_prefix_sha256": "7524acfc1c2549917c6f9d7dc875e451de83b7a20993e972e67439c5a6ed054d"
+      },
+      {
+        "bytes": 5993834848,
+        "filename": "Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+        "parent": "bonsai-2p5-27b-ptq1-prism-28a7093",
+        "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+        "tag": "bonsai",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/28a7093cc25bc151cc2b284c5570f12ce343fdcf/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+        "verified_local_sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+        "verified_redownload_prefix_sha256": "7524acfc1c2549917c6f9d7dc875e451de83b7a20993e972e67439c5a6ed054d"
+      },
+      {
+        "bytes": 7324162368,
+        "filename": "Inkling-2-Mini-8GB-32K.gguf",
+        "parent": "inkling-mini-8gb-32k-1101a9e6",
+        "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+        "tag": "inkling",
+        "url": "https://huggingface.co/drofn/Inkling-2-Mini-8GB-GGUF/resolve/1101a9e52698296910262e191abde703e4f9e2ea/Inkling-2-Mini-8GB-32K.gguf",
+        "verified_local_sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+        "verified_redownload_prefix_sha256": "fe581df9a46b7f55c7b40e25cf23d42f6dafd4e2d1fbeb362a650616d6381100"
+      }
+    ],
+    "required": 57729079328,
+    "rotations": [
+      {
+        "free_after": 15337811968,
+        "free_before": 11416854528,
+        "logical_bytes": 3920955744,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00001-of-00006.gguf",
+        "sha256": "3846a49dd94118a313ab0368f376c9f0866b6fd95e8e893171f546643949165d",
+        "time": "2026-12-22T22:11:20.640772+00:00"
+      },
+      {
+        "free_after": 18923622400,
+        "free_before": 15337811968,
+        "logical_bytes": 3585809856,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00002-of-00006.gguf",
+        "sha256": "d96ae2e9012c030b132c661ff16ea0780705b121cf98f9b365f18dc3ff65f93b",
+        "time": "2026-12-22T22:11:20.649786+00:00"
+      },
+      {
+        "free_after": 22623989760,
+        "free_before": 18923622400,
+        "logical_bytes": 3700365408,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00003-of-00006.gguf",
+        "sha256": "4846470605585a8c720a2e99b47ff3092795f6204dc3ea8fd65bd19456948a8c",
+        "time": "2026-12-22T22:11:20.659301+00:00"
+      },
+      {
+        "free_after": 26509279232,
+        "free_before": 22623985664,
+        "logical_bytes": 3885293184,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00004-of-00006.gguf",
+        "sha256": "38efbe4b63741e744a0862cef39d3d960daaeb692d675f08f6fe4ea268df30e2",
+        "time": "2026-12-22T22:11:20.665302+00:00"
+      },
+      {
+        "free_after": 30376828928,
+        "free_before": 26509279232,
+        "logical_bytes": 3867549056,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00005-of-00006.gguf",
+        "sha256": "34ceb9cb125c7a2523317bd9421ae020980a0e3a6bb3b4d791db1aa9b35b985f",
+        "time": "2026-12-22T22:11:20.670301+00:00"
+      },
+      {
+        "free_after": 30987644928,
+        "free_before": 30376828928,
+        "logical_bytes": 610812416,
+        "path": "sarvam30-official-q4-54e15ed/sarvam-30b-Q4_K_M.gguf-00006-of-00006.gguf",
+        "sha256": "4dfe5bf3ced850378af5a3b879b2bde7c681b8afd2f8af101f56bc7ca3674ad8",
+        "time": "2026-12-22T22:11:20.671801+00:00"
+      },
+      {
+        "free_after": 38660841472,
+        "free_before": 30987644928,
+        "logical_bytes": 7673194848,
+        "path": "bonsai25-stockq2-28a7093/Ternary-Bonsai-2.5-27B-Q2_0.gguf",
+        "sha256": "84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa",
+        "time": "2026-12-22T22:11:20.679801+00:00"
+      },
+      {
+        "free_after": 45914198016,
+        "free_before": 38660841472,
+        "logical_bytes": 7253354848,
+        "path": "bonsai25-pq2-28a7093/Ternary-Bonsai-2.5-27B-PQ2_0.gguf",
+        "sha256": "103a11c94324029d8bae3f8152f30bba414730064cfb77438f8589db72e1aa85",
+        "time": "2026-12-22T22:11:20.690314+00:00"
+      },
+      {
+        "free_after": 51908034560,
+        "free_before": 45914198016,
+        "logical_bytes": 5993834848,
+        "path": "bonsai-2p5-27b-ptq1-prism-28a7093/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf",
+        "sha256": "929560ec9d37cf3cadd4b00cc87b51c570082a628dd830b4692dc0b2ed18dbbe",
+        "time": "2026-12-22T22:11:21.269764+00:00"
+      },
+      {
+        "free_after": 59232198656,
+        "free_before": 51908034560,
+        "logical_bytes": 7324162368,
+        "path": "inkling-mini-8gb-32k-1101a9e6/Inkling-2-Mini-8GB-32K.gguf",
+        "sha256": "b24188e516ddd88913cb3c7c2079cc5a52c1c860037499b15b2741de13e8e699",
+        "time": "2026-12-22T22:11:22.051938+00:00"
+      }
+    ],
+    "total_logical_bytes": 47815332576
+  }
+}
