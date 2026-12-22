@@ -1,5 +1,9 @@
 # Task reports
 
+**23 December · [Qwen4 release comparison](../../reports/2026-12-23-qwen4-nvfp4.md)** ·
+[Changed linked instructions](../../reports/2026-12-23-linked-revision.md) ·
+[Experiment queue](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+
 **18 December · Instruction recovery.** [Eight VS Code sessions](../../reports/2026-12-18-undo-recovery.md) ·
 [Context across 58 identities](../../reports/2026-12-18-undo-context.md) ·
 [Next step](2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)

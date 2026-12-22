@@ -1,5 +1,15 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**23 December · [NVIDIA NVFP4 variant](../../../reports/2026-12-23-qwen4-nvfp4.md).**
+Keep the installed 32.90 GB Q4_K_M as the reference. The 44.31 GB
+community text conversion preserved the sampled expert and table
+values. Its tokenizer matched across 110 request pairs. There is no
+new accuracy result. Next test the same 8K input contract and then
+the [changed instructions](../../../reports/2026-12-23-linked-revision.md)
+in a separately sized slot. The full NVIDIA checkpoint is a distinct
+Blackwell configuration. The [plan](../2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+records storage, runtime and hardware requirements.
+
 **18 December · [SQLite comparison](../../../reports/2026-12-18-sqlite-scale.md)**
 
 | Setting | Task | Original rows | Edge rows | Edge names | Scale joint | Scale result | Original seconds |

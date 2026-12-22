@@ -1,5 +1,12 @@
 # Article ledger: claims, evidence and experiments
 
+## 23 December · NVIDIA Qwen4-35B-A3B-NVFP4
+
+| Source | Claim | Evidence and correction | Tried here | Next |
+|---|---|---|---|---|
+| Owner's newsletter and [NVIDIA release](https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4#evaluation) | Expert W4A4 saves storage and may improve code. A reader questioned long prompts. | 58.75% smaller than BF16. Terminal-Bench rose 1.96 points. [AA-LCR](https://artificialanalysis.ai/articles/announcing-aa-lcr) rose 0.03 on document collections averaging 100K tokens. Our Q4 was absent from the comparison. | Pinned the four source files. Checked seven [conversion samples](reports/2026-12-23-qwen4-nvfp4.md) and 110 paired editor requests. | First eligible A/B on changed rules, saved code and actual long inputs. Keep Blackwell results separate. |
+| [Community GGUF](https://huggingface.co/axiomofmind/Qwen4-35B-A3B-NVIDIA-NVFP4-GGUF) and [Basalt packaging](https://huggingface.co/ezboarderz/Qwen4-35B-A3B-NVFP4-Basalt) | NVFP4 variants can be used in other engines. | The GGUF stores a larger FP8 table. This Basalt pack replaces it with Q8. Similar names do not guarantee identical weights, activations or drafts. | The text GGUF is 34.68% larger than installed Q4_K_M. [Explicit linked reads](reports/2026-12-23-linked-revision.md) preserved old rules in retained conversations on both templates. | Validate the GGUF first, without draft or vision. Keep Q8 and Basalt as independent controls. |
+
 **18 December · Editor follow-up.** The [eleven blog summaries](research/reviews/2026-12-17-december-article-recheck.md)
 now link to [fresh-chat recovery](reports/2026-12-18-undo-recovery.md) and
 [post-Undo token counts](reports/2026-12-18-undo-context.md). A fresh

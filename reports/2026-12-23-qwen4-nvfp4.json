@@ -1,0 +1,3062 @@
+{
+  "conversion": {
+    "context_metadata": 1048576,
+    "expert_bytes": 18119393280,
+    "expert_count": 120,
+    "expert_type": 40,
+    "files": [
+      {
+        "bytes": 44307306528,
+        "filename": "Qwen4-35B-A3B-NVIDIA-NVFP4-W4A4.gguf",
+        "sha256": "055f9ddc209066df043b2d7dad1cece5867956f2a691fe108fa9e88b2166b671"
+      },
+      {
+        "bytes": 902822464,
+        "filename": "mmproj-Qwen4-35B-A3B-BF16.gguf",
+        "sha256": "9d5fd8be180b8fc316a7697bcc8af4138ea3b7eb01b579622987313e8274f14a"
+      },
+      {
+        "bytes": 2006805984,
+        "filename": "mtp-Qwen4-35B-A3B-Q8_0.gguf",
+        "sha256": "09ee7bbed8eb6e8108c4d5eadbfb34f24e899a74ebae65a6675e7b0d660d7cf6"
+      }
+    ],
+    "id": "axiomofmind/Qwen4-35B-A3B-NVIDIA-NVFP4-GGUF",
+    "lookup_bytes": 20480458752,
+    "lookup_type": 43,
+    "prefix_bytes": 16777216,
+    "prefix_sha256": "7a3afcec80906efc1956e9e5f03181c1af127e29a98a6ce21b2fd66f5fe4981e",
+    "revision": "959518c88081e695bde1475c9960e451f9c94263",
+    "tensor_count": 1263,
+    "text_bytes": 44307306528,
+    "type_counts": {
+      "0": 565,
+      "30": 577,
+      "40": 120,
+      "43": 1
+    },
+    "vocabulary": {
+      "architecture": "qwen4exp",
+      "metadata_sha256": "672e14288f1733d762011a582ee4e1b531912c47d225c6b720277f449aea4d53",
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "tokenizer_fields_sha256": "87f9efcac1b7bc98610fe6b6b21d4cf90424d3dcb1301a478b311c252a718fcc",
+      "vocab_file_sha256": "c27716b99e04f7991bb08a11c127f783f26e4187dc7842d7fcdde7ca57af0ff6"
+    }
+  },
+  "disk": {
+    "free_bytes": 11413884928,
+    "reserve_bytes": 13421772800,
+    "shortfall": 46315194400
+  },
+  "inference": null,
+  "installed": {
+    "context_metadata": 1048576,
+    "expert_bytes": 18119393280,
+    "expert_count": 120,
+    "expert_type": 12,
+    "files": [
+      {
+        "bytes": 10948032,
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf",
+        "sha256": "3541f3a49fa532033534566924d059f408365636fb0bb7e43743e3a1868e972c"
+      },
+      {
+        "bytes": 27989660224,
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00002-of-00003.gguf",
+        "sha256": "5adee87dac6970b651dae0221d822f8ffbe99f3dbd49b9f654c750ae091a0634"
+      },
+      {
+        "bytes": 4897230240,
+        "filename": "Qwen4-35B-A3B-Q4_K_M-00003-of-00003.gguf",
+        "sha256": "70d8ede707bb6c36bdd91c3d728b76378e61a991177cdcc7b65bee70dde5f5e7"
+      }
+    ],
+    "id": "ggml-org/Qwen4-35B-A3B-GGUF",
+    "lookup_bytes": 11520258048,
+    "lookup_type": 20,
+    "revision": "d41263c4956a3c8eaec6b6f3b7139b0f82fb7f2e",
+    "tensor_count": 882,
+    "text_bytes": 32897838496,
+    "type_counts": {
+      "0": 324,
+      "8": 304,
+      "12": 120,
+      "20": 1,
+      "30": 133
+    },
+    "vocabulary": {
+      "architecture": "qwen4exp",
+      "metadata_sha256": "dbad0e290b922b1d4ae16c389f6b2d7765a5a7b05a56920e20bf601827d5371a",
+      "template_sha256": "fa5c7fb06ab489f810663114f507c0473460162d89721c3b6b85081a1b65da4f",
+      "tokenizer_fields_sha256": "87f9efcac1b7bc98610fe6b6b21d4cf90424d3dcb1301a478b311c252a718fcc",
+      "vocab_file_sha256": "f146ef94397c50c9a96827cbc5066c5847f0bd290ed27a5bd432f5f70a9241af"
+    }
+  },
+  "promotion": false,
+  "publisher": {
+    "base_bytes": 113646722552,
+    "base_id": "Qwen/Qwen4-35B-A3B",
+    "base_revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+    "card_sha256": "6567f9d072eb43e107e0bcd7eae5e9e960a1627886e688b47f19541e3f4af576",
+    "files": [
+      {
+        "bytes": 20480479940,
+        "filename": "model-00001-of-00004.safetensors",
+        "sha256": "18e032207305f8b8c5f544c29edc2d9d239d0aa043a46d50b7ce3529690307d7"
+      },
+      {
+        "bytes": 10006116632,
+        "filename": "model-00002-of-00004.safetensors",
+        "sha256": "861eff72c0a56f389155d972b44a24337f25bff458db29ab03739c0a418c2d27"
+      },
+      {
+        "bytes": 10007327728,
+        "filename": "model-00003-of-00004.safetensors",
+        "sha256": "b5ae34bb832c9dce29e84f21fff93959dbf67bb6e5c7e595cecbca303c625a7e"
+      },
+      {
+        "bytes": 6384025288,
+        "filename": "model-00004-of-00004.safetensors",
+        "sha256": "0fb81e2c2937cf96bd6a0a45b764cd842b9db8c413aeb9cacd5d773e724a8b33"
+      }
+    ],
+    "id": "nvidia/Qwen4-35B-A3B-NVFP4",
+    "modelopt_sha256": "0748e1791d339962c1654745ac25544bb17528fe63f47b8a0dbd48dc2c3ff87e",
+    "revision": "00b1f612ea8c24739c2fc38d010d92ce54349e22"
+  },
+  "render": [
+    {
+      "final": false,
+      "n": 1,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "sha256": "509ecbed0449b367b25355e64486c6a613157896d797a34e06d1a66f73188205",
+      "turn": 0
+    },
+    {
+      "final": true,
+      "n": 2,
+      "new": 0,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 4119,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 949,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 4119,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 949,
+        "tool_names_found": 2
+      },
+      "sha256": "65501a45fbe5232d1971c95f536fdf01f3d097196a1a0f9f09658e23ee0633d9",
+      "turn": 0
+    },
+    {
+      "final": false,
+      "n": 3,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "c36c3096936ee241d5af3173bc927ce388fea8ab8ba29d1572a3cb8769188bb5",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 4,
+      "new": 0,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4632,
+        "files": 1,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 4632,
+        "files": 1,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "sha256": "5c5070c75c990eb869bb3bff4298122ff4556aefa32b86f8f161b19724a7a848",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 5,
+      "new": 0,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "a7dbb42534d49edabfadc9523683d5814c45e973d1e5c18a6047ee75979dca59",
+      "turn": 1
+    },
+    {
+      "final": true,
+      "n": 6,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5393,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5393,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "sha256": "0dc1f0e266bec78054c21c785c01453397ea9d16c0ab1c374bc4f368f731e18e",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 7,
+      "new": 0,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 5795,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1320,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5795,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1320,
+        "tool_names_found": 2
+      },
+      "sha256": "937f53f100f7bc36fad91bedaa03919f417278bf73670db766dc8c0130265a81",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 8,
+      "new": 1,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 6343,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1435,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 6343,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1435,
+        "tool_names_found": 2
+      },
+      "sha256": "2c089cbcade7fb35d4e12aa1ec0136fafc0abcb2a9d5344a291a021e7cd3eaa2",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 9,
+      "new": 1,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 6833,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1549,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 6833,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1549,
+        "tool_names_found": 2
+      },
+      "sha256": "aff7f712b4b5d6fa4bf30c9a157ff3d3b2d2542a2c074d645a39880479575168",
+      "turn": 2
+    },
+    {
+      "final": true,
+      "n": 10,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7104,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1609,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 7104,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1609,
+        "tool_names_found": 2
+      },
+      "sha256": "3dbf1264543324a7fe24a9eb52708c5eb082f0e1cb15c4f9364ea42163952241",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 11,
+      "new": 1,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 7322,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1654,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 7322,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1654,
+        "tool_names_found": 2
+      },
+      "sha256": "8dd45384ad26761cfa8ae75e54653a17945bced76a70e3e4295a6005e4a445cc",
+      "turn": 3
+    },
+    {
+      "final": true,
+      "n": 12,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7593,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1714,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 7593,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1714,
+        "tool_names_found": 2
+      },
+      "sha256": "9f26d8f0c816e7fb7d9f8337f32eca054907984f042b5f912e76a60ab9af223a",
+      "turn": 3
+    },
+    {
+      "final": false,
+      "n": 13,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "c36c3096936ee241d5af3173bc927ce388fea8ab8ba29d1572a3cb8769188bb5",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 14,
+      "new": 1,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4632,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 4632,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "sha256": "d5e157316ba0447c310a652c39633be784be95c80287383cd2626d90db77ed13",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 15,
+      "new": 1,
+      "old": 0,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "f6d7b3d4b258a987320b9e15cc8a8447fa297dcec934d957e0f9f5bd660f954c",
+      "turn": 4
+    },
+    {
+      "final": true,
+      "n": 16,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5393,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5393,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "sha256": "bd371141b57bd126e7318f4527968dea1948deff1787bd10743a4aa958b27acf",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 17,
+      "new": 1,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 5611,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1277,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5611,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1277,
+        "tool_names_found": 2
+      },
+      "sha256": "c7e6fb35cbf32c75ad380e1aed4ec8eb60650121cd031dce61b22a7a9d073fc3",
+      "turn": 5
+    },
+    {
+      "final": true,
+      "n": 18,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5882,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1337,
+        "tool_names_found": 2
+      },
+      "profile": 0,
+      "q4": {
+        "bytes": 5882,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1337,
+        "tool_names_found": 2
+      },
+      "sha256": "f890324842e456a2228d507e92005f67770480760acdc3339a4bef6ab2b5f470",
+      "turn": 5
+    },
+    {
+      "final": false,
+      "n": 1,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "sha256": "40c8d136c48defcb0e1c6c8b97cdc1b3413afa574df9308f80420988c862b482",
+      "turn": 0
+    },
+    {
+      "final": true,
+      "n": 2,
+      "new": 0,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 4122,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 951,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 4122,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 951,
+        "tool_names_found": 2
+      },
+      "sha256": "d6c28e1359972b02eec8ffcf08d369f0c999d4d017236e22d311e3db969f26b2",
+      "turn": 0
+    },
+    {
+      "final": false,
+      "n": 3,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "27f3ad359be22f18471fc18d1c3282e0e786bc2eac20cb5b0f3bb8bffc000abe",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 4,
+      "new": 0,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "sha256": "630fec3893a174b4439b5ae487c2ac91c56dff621eabe113640f6007fcaf07fe",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 5,
+      "new": 0,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "ef9168f28e1ac76120f920e0228bc9a715eab5cb5c4eddffc25b7e2dd8f3ee6a",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 6,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5396,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5396,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "sha256": "a0cd8654e29e15c27eb90f06f6c00490622969cc248d7eea77f03d462b281afe",
+      "turn": 1
+    },
+    {
+      "final": true,
+      "n": 7,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 5740,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5740,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "sha256": "d734e6309bae45e580bb763b3e189fd08652888fe3aadcf3d23d1e38bcea21a2",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 8,
+      "new": 0,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 6142,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1401,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 6142,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1401,
+        "tool_names_found": 2
+      },
+      "sha256": "58354d5115ddec544b6062f2c70796b1ddf81a1f48dcaa1af75d81b3b9f12eaa",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 9,
+      "new": 0,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 6599,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1492,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 6599,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1492,
+        "tool_names_found": 2
+      },
+      "sha256": "f4061806ab270cddaf0ca4545a946f1d3c0b201ff321cb3728e90b434c592486",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 10,
+      "new": 1,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 7180,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1630,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 7180,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1630,
+        "tool_names_found": 2
+      },
+      "sha256": "19adf287b27373ba4ba3ef2b691814c6e4890f44201f56d02f24559d4b1be339",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 11,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7454,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1692,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 7454,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1692,
+        "tool_names_found": 2
+      },
+      "sha256": "cb8d0a190f64170b8788b5605fea543738eea3288bcf443ab220ecca74d36062",
+      "turn": 2
+    },
+    {
+      "final": true,
+      "n": 12,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 7798,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1771,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 7798,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1771,
+        "tool_names_found": 2
+      },
+      "sha256": "4b3452dab354a0a92f31fcc4c39c739a085775e30232cc4dd811a9b1dc088831",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 13,
+      "new": 1,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 8016,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1816,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 8016,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1816,
+        "tool_names_found": 2
+      },
+      "sha256": "a9bb549d081fcfeb4353560d44f9942dd91f4c72792714813a34c67c5021850f",
+      "turn": 3
+    },
+    {
+      "final": true,
+      "n": 14,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 8290,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1878,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 8290,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1878,
+        "tool_names_found": 2
+      },
+      "sha256": "060613d929cccc88842ca344125dd4ec1212427d87ba182c82473dfc6d7ddc2a",
+      "turn": 3
+    },
+    {
+      "final": false,
+      "n": 15,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "27f3ad359be22f18471fc18d1c3282e0e786bc2eac20cb5b0f3bb8bffc000abe",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 16,
+      "new": 0,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "sha256": "b94ca80590e87f2be0829b34325b8f8f43f2bedff1718420c50dff449dc2fb92",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 17,
+      "new": 1,
+      "old": 0,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "416637a6ed6e00a5b93af15cc39784f97e46f8b911d58cd9e2222d268a30fdc0",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 18,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5396,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5396,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "sha256": "004cead7f94d63ba5bcc33a269d1a7080c26f455cf0e914cfba546ccd7d9b9d3",
+      "turn": 4
+    },
+    {
+      "final": true,
+      "n": 19,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 5740,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5740,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "sha256": "9593b511996cd6b2f2c4afaf96edbbf0983bdf552d73cbb27d270c55ca209b4d",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 20,
+      "new": 1,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 5958,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1358,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 5958,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1358,
+        "tool_names_found": 2
+      },
+      "sha256": "05e853b887ee8f11253510ad266865172b03acbd3d178b10fedd58c56eab16e5",
+      "turn": 5
+    },
+    {
+      "final": true,
+      "n": 21,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 6232,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1420,
+        "tool_names_found": 2
+      },
+      "profile": 1,
+      "q4": {
+        "bytes": 6232,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1420,
+        "tool_names_found": 2
+      },
+      "sha256": "772ac9527dff943ddaab48c438ee86ccff7cc9e32c1c20d752e74f53677c456e",
+      "turn": 5
+    },
+    {
+      "final": false,
+      "n": 1,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "sha256": "fa11337bdb45898aa45170d3bf9991c291de666299ba50b22b81117fb72e4684",
+      "turn": 0
+    },
+    {
+      "final": true,
+      "n": 2,
+      "new": 0,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 4122,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 951,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 4122,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 951,
+        "tool_names_found": 2
+      },
+      "sha256": "0733a23357e46dfd5dedef36c140b64fcb326d0b4b9e009bb7bce1c3a8e7efee",
+      "turn": 0
+    },
+    {
+      "final": false,
+      "n": 3,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "3694862c415785d9581e986ca066a78d6d3c4095f7cbe3f6168b63c95ed995dd",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 4,
+      "new": 0,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4632,
+        "files": 1,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 4632,
+        "files": 1,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "sha256": "fada83cc8fb51c70e991d0a8c431510afafa46cb46d315becc49377986126701",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 5,
+      "new": 0,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "09e1d18d4a04db18f91f7de6bd58f868e9e5c034b6ddeef56f39f7e93b4ac4f1",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 6,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5396,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5396,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "sha256": "647c30c481d0726bacd7eefc27da7a5658474f7d41d9304923634dc187e27911",
+      "turn": 1
+    },
+    {
+      "final": true,
+      "n": 7,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 5740,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5740,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "sha256": "84bafdfe8a097d05415c5d02b202a710b6534b82d3200a27674e4f3a1e583fd2",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 8,
+      "new": 0,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 6142,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1401,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 6142,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1401,
+        "tool_names_found": 2
+      },
+      "sha256": "a68568fbf68a8d8bea62f37b632956d7b83c62f3a769f42d9bd9d4d6e04d22a2",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 9,
+      "new": 1,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 6690,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1516,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 6690,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1516,
+        "tool_names_found": 2
+      },
+      "sha256": "c9a9ce0faabf7472091984aeb00a5ae4715c55e70397824e1315aae13ae1c8b5",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 10,
+      "new": 1,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 7180,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1630,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 7180,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1630,
+        "tool_names_found": 2
+      },
+      "sha256": "b0cdc3f4e24bce665723b98735288c39ca391f6f27175e8d1192b62392096819",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 11,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7454,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1692,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 7454,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1692,
+        "tool_names_found": 2
+      },
+      "sha256": "c10f51217bfe974ee8261d5dfc6064583c58be488006b3a4ede5e3d45744aaeb",
+      "turn": 2
+    },
+    {
+      "final": true,
+      "n": 12,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 7798,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1771,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 7798,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1771,
+        "tool_names_found": 2
+      },
+      "sha256": "afb2f90c89d526e7a5d9a6ee975eb03fd0fd412eb925a1c972514e4c978c7339",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 13,
+      "new": 1,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 8016,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1816,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 8016,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1816,
+        "tool_names_found": 2
+      },
+      "sha256": "ce6a44ef023b2d40f5a841187e8eeef78bec8ad2c876e516c426f369197c4223",
+      "turn": 3
+    },
+    {
+      "final": true,
+      "n": 14,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 8290,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1878,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 8290,
+        "files": 1,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1878,
+        "tool_names_found": 2
+      },
+      "sha256": "d42d6abb601fd3ee1875a2da6c8dbc9f072a6b590323f4cb30176525f35fa83d",
+      "turn": 3
+    },
+    {
+      "final": false,
+      "n": 15,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "3694862c415785d9581e986ca066a78d6d3c4095f7cbe3f6168b63c95ed995dd",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 16,
+      "new": 1,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4632,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 4632,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1058,
+        "tool_names_found": 2
+      },
+      "sha256": "f167e4ab66712ba79e4a068661f6f14148db5e3a0590703bb8a703963f01926c",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 17,
+      "new": 1,
+      "old": 0,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "2df4160768a0b52e3f3a461aa347579baf002c404451794ea99f116164209922",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 18,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5396,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5396,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1234,
+        "tool_names_found": 2
+      },
+      "sha256": "bbd1da00e98de736703be57445431808d60dc7e76da42d0f6b94c84d37ece59c",
+      "turn": 4
+    },
+    {
+      "final": true,
+      "n": 19,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/current.md",
+      "port": {
+        "bytes": 5740,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5740,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1313,
+        "tool_names_found": 2
+      },
+      "sha256": "5208bdaaee829580c769268dfd1fc7effe2fe41bdea4e9fd1b78f31c4972faca",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 20,
+      "new": 1,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 5958,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1358,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 5958,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1358,
+        "tool_names_found": 2
+      },
+      "sha256": "c16844ead7923a9c097e857c221721c3b83afbe6f4d03efa0a627df498f9df0b",
+      "turn": 5
+    },
+    {
+      "final": true,
+      "n": 21,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 6232,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1420,
+        "tool_names_found": 2
+      },
+      "profile": 2,
+      "q4": {
+        "bytes": 6232,
+        "files": 0,
+        "parallel": false,
+        "rules": 7,
+        "schemas": 2,
+        "tokens": 1420,
+        "tool_names_found": 2
+      },
+      "sha256": "9065399b185a132a01e1535ace131f6a3acaeb14c1f9988d033c38e70fdb83d5",
+      "turn": 5
+    },
+    {
+      "final": false,
+      "n": 1,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 3848,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 889,
+        "tool_names_found": 2
+      },
+      "sha256": "795239283515887dccd2f2063937a382ddce1464b673a57cd54598ba15a6fa9e",
+      "turn": 0
+    },
+    {
+      "final": true,
+      "n": 2,
+      "new": 0,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 4119,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 949,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 4119,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 949,
+        "tool_names_found": 2
+      },
+      "sha256": "4afaba32f84e303eb146efc3f0cc4bfe66f417c487a555b8a32ac2e8088cc4b1",
+      "turn": 0
+    },
+    {
+      "final": false,
+      "n": 3,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "6ee758ea36dcb8d00e54a5b70d4da8e01d8176f901a0b2b07e22ae65920a2717",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 4,
+      "new": 0,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "sha256": "f909feb6866072a040eb081e2307259e96bb95882c61e3f63a9311538058851a",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 5,
+      "new": 0,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5122,
+        "files": 1,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "4f86680dabaf6146e6170e85c09dcd502104d6038e7eadc95e9eb80fbddce760",
+      "turn": 1
+    },
+    {
+      "final": true,
+      "n": 6,
+      "new": 0,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5393,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5393,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "sha256": "4b18a0598df4819dd603ba5e372f9c953a537e41b1945e3d8588367bd80a6acc",
+      "turn": 1
+    },
+    {
+      "final": false,
+      "n": 7,
+      "new": 0,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 5795,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1320,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5795,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1320,
+        "tool_names_found": 2
+      },
+      "sha256": "e549cb6ae577b90638a3f5e96aae64f19042408074ab98f0e32fe25e7fc246d2",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 8,
+      "new": 0,
+      "old": 1,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 6252,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1411,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 6252,
+        "files": 1,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1411,
+        "tool_names_found": 2
+      },
+      "sha256": "c58d8cb3f446bf6fc70c2756bb8306b90ee6452779e4afeb6946551b747695d6",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 9,
+      "new": 1,
+      "old": 1,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 6833,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1549,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 6833,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1549,
+        "tool_names_found": 2
+      },
+      "sha256": "387d734f3eda3ccc354c74cde55aa6df857a088d951a380abd851692563bbb20",
+      "turn": 2
+    },
+    {
+      "final": true,
+      "n": 10,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7104,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1609,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 7104,
+        "files": 1,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1609,
+        "tool_names_found": 2
+      },
+      "sha256": "67547c2d65f78d35b137a243f49b12a189fb7c07ab9dc3d4cc071f9f6e4ba937",
+      "turn": 2
+    },
+    {
+      "final": false,
+      "n": 11,
+      "new": 1,
+      "old": 1,
+      "path": null,
+      "port": {
+        "bytes": 7322,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1654,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 7322,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1654,
+        "tool_names_found": 2
+      },
+      "sha256": "eed2704544cb33eb6e8ceb493ad72b9aea61b952677f2b18f9d8e37959cbf9a4",
+      "turn": 3
+    },
+    {
+      "final": true,
+      "n": 12,
+      "new": 1,
+      "old": 1,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 7593,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1714,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 7593,
+        "files": 1,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1714,
+        "tool_names_found": 2
+      },
+      "sha256": "2fb02735e63beb5e471a659a73c4f6f9460329900091954850918fd481f6e6ac",
+      "turn": 3
+    },
+    {
+      "final": false,
+      "n": 13,
+      "new": 0,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 4084,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 943,
+        "tool_names_found": 2
+      },
+      "sha256": "6ee758ea36dcb8d00e54a5b70d4da8e01d8176f901a0b2b07e22ae65920a2717",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 14,
+      "new": 0,
+      "old": 0,
+      "path": ".github/copilot-instructions.md",
+      "port": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 4541,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1034,
+        "tool_names_found": 2
+      },
+      "sha256": "5cf3e2b3df221dc112b045682b22fb6050aa3fdee41343142c1f62f35c41b466",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 15,
+      "new": 1,
+      "old": 0,
+      "path": ".claude/CLAUDE.md",
+      "port": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5122,
+        "files": 0,
+        "parallel": false,
+        "rules": 4,
+        "schemas": 2,
+        "tokens": 1172,
+        "tool_names_found": 2
+      },
+      "sha256": "ed158b03fbd63b291f191b9fa30b76f52b3192021836bc41d0db929ac508e44c",
+      "turn": 4
+    },
+    {
+      "final": true,
+      "n": 16,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5393,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5393,
+        "files": 0,
+        "parallel": false,
+        "rules": 5,
+        "schemas": 2,
+        "tokens": 1232,
+        "tool_names_found": 2
+      },
+      "sha256": "eac9986a31856c603e8ee960294af927a60f00af05c796a17dbf4a989a4d0c14",
+      "turn": 4
+    },
+    {
+      "final": false,
+      "n": 17,
+      "new": 1,
+      "old": 0,
+      "path": null,
+      "port": {
+        "bytes": 5611,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1277,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5611,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1277,
+        "tool_names_found": 2
+      },
+      "sha256": "ebb5e65790ca67c7045b04549e7e5bed28f87536ed9580744608d48d95691a1f",
+      "turn": 5
+    },
+    {
+      "final": true,
+      "n": 18,
+      "new": 1,
+      "old": 0,
+      "path": "docs/rules/index.md",
+      "port": {
+        "bytes": 5882,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1337,
+        "tool_names_found": 2
+      },
+      "profile": 3,
+      "q4": {
+        "bytes": 5882,
+        "files": 0,
+        "parallel": false,
+        "rules": 6,
+        "schemas": 2,
+        "tokens": 1337,
+        "tool_names_found": 2
+      },
+      "sha256": "e7d3bc5836a8ca49a5bc48dc0718be8cc0d93d4a8e56b0e715657f978dce4b94",
+      "turn": 5
+    },
+    {
+      "port": {
+        "bytes": 64691,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16046,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 64691,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16046,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-same-9"
+    },
+    {
+      "port": {
+        "bytes": 65144,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16186,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 65144,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16186,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-same-10"
+    },
+    {
+      "port": {
+        "bytes": 66218,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16464,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 66218,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16464,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-same-11"
+    },
+    {
+      "port": {
+        "bytes": 66671,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16604,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 66671,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 16604,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-same-12"
+    },
+    {
+      "port": {
+        "bytes": 58189,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 4,
+        "tokens": 14241,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 58189,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 4,
+        "tokens": 14241,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-new-9"
+    },
+    {
+      "port": {
+        "bytes": 58643,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14381,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 58643,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14381,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-new-10"
+    },
+    {
+      "port": {
+        "bytes": 59718,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14659,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 59718,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14659,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-new-11"
+    },
+    {
+      "port": {
+        "bytes": 60172,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14799,
+        "tool_names_found": 4
+      },
+      "q4": {
+        "bytes": 60172,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 4,
+        "tokens": 14799,
+        "tool_names_found": 4
+      },
+      "undo": "copilot-new-12"
+    },
+    {
+      "port": {
+        "bytes": 5715,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1287,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 5715,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1287,
+        "tool_names_found": 2
+      },
+      "undo": "continue-same-9"
+    },
+    {
+      "port": {
+        "bytes": 5986,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1347,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 5986,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1347,
+        "tool_names_found": 2
+      },
+      "undo": "continue-same-10"
+    },
+    {
+      "port": {
+        "bytes": 6198,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1389,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 6198,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1389,
+        "tool_names_found": 2
+      },
+      "undo": "continue-same-11"
+    },
+    {
+      "port": {
+        "bytes": 6469,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1449,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 6469,
+        "files": 2,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1449,
+        "tool_names_found": 2
+      },
+      "undo": "continue-same-12"
+    },
+    {
+      "port": {
+        "bytes": 3953,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 911,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 3953,
+        "files": 0,
+        "parallel": false,
+        "rules": 2,
+        "schemas": 2,
+        "tokens": 911,
+        "tool_names_found": 2
+      },
+      "undo": "continue-new-9"
+    },
+    {
+      "port": {
+        "bytes": 4224,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 971,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 4224,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 971,
+        "tool_names_found": 2
+      },
+      "undo": "continue-new-10"
+    },
+    {
+      "port": {
+        "bytes": 4436,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1013,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 4436,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1013,
+        "tool_names_found": 2
+      },
+      "undo": "continue-new-11"
+    },
+    {
+      "port": {
+        "bytes": 4707,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1073,
+        "tool_names_found": 2
+      },
+      "q4": {
+        "bytes": 4707,
+        "files": 0,
+        "parallel": false,
+        "rules": 3,
+        "schemas": 2,
+        "tokens": 1073,
+        "tool_names_found": 2
+      },
+      "undo": "continue-new-12"
+    },
+    {
+      "port": {
+        "bytes": 159970,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38460,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 159970,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38460,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-same-9"
+    },
+    {
+      "port": {
+        "bytes": 160342,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38557,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 160342,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38557,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-same-10"
+    },
+    {
+      "port": {
+        "bytes": 161365,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38801,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 161365,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38801,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-same-11"
+    },
+    {
+      "port": {
+        "bytes": 161737,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38898,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 161737,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 38898,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-same-12"
+    },
+    {
+      "port": {
+        "bytes": 153989,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 52,
+        "tokens": 36960,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 153989,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 52,
+        "tokens": 36960,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-new-9"
+    },
+    {
+      "port": {
+        "bytes": 154361,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37056,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 154361,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37056,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-new-10"
+    },
+    {
+      "port": {
+        "bytes": 155384,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37299,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 155384,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37299,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-new-11"
+    },
+    {
+      "port": {
+        "bytes": 155756,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37395,
+        "tool_names_found": 52
+      },
+      "q4": {
+        "bytes": 155756,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 52,
+        "tokens": 37395,
+        "tool_names_found": 52
+      },
+      "undo": "ssh-a-new-12"
+    },
+    {
+      "port": {
+        "bytes": 121769,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 49,
+        "tokens": 29131,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 121769,
+        "files": 0,
+        "parallel": true,
+        "rules": 4,
+        "schemas": 49,
+        "tokens": 29131,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-new-9"
+    },
+    {
+      "port": {
+        "bytes": 122141,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29229,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 122141,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29229,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-new-10"
+    },
+    {
+      "port": {
+        "bytes": 123164,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29474,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 123164,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29474,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-new-11"
+    },
+    {
+      "port": {
+        "bytes": 123536,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29572,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 123536,
+        "files": 0,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 29572,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-new-12"
+    },
+    {
+      "port": {
+        "bytes": 127750,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30648,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 127750,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30648,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-same-9"
+    },
+    {
+      "port": {
+        "bytes": 128122,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30747,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 128122,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30747,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-same-10"
+    },
+    {
+      "port": {
+        "bytes": 129145,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30993,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 129145,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 30993,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-same-11"
+    },
+    {
+      "port": {
+        "bytes": 129517,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 31092,
+        "tool_names_found": 49
+      },
+      "q4": {
+        "bytes": 129517,
+        "files": 2,
+        "parallel": true,
+        "rules": 5,
+        "schemas": 49,
+        "tokens": 31092,
+        "tool_names_found": 49
+      },
+      "undo": "ssh-b-same-12"
+    }
+  ],
+  "renderer": {
+    "guard": {
+      "port": {
+        "after": {
+          "commit_available_gib": 13.77,
+          "ram_free_gib": 12.12,
+          "vram_free_mib": 6425.0
+        },
+        "before": {
+          "commit_available_gib": 13.731,
+          "ram_free_gib": 12.092,
+          "vram_free_mib": 6426.0
+        }
+      },
+      "q4": {
+        "after": {
+          "commit_available_gib": 13.743,
+          "ram_free_gib": 12.117,
+          "vram_free_mib": 6426.0
+        },
+        "before": {
+          "commit_available_gib": 13.743,
+          "ram_free_gib": 12.123,
+          "vram_free_mib": 6426.0
+        }
+      }
+    },
+    "history_records": 164,
+    "prior_undo_sha256": "a8ce96e98ee0445a73c08c9a7f8c24b9ccc235943a221122ad03ce5707972d65",
+    "sha256": "1137bf356355ae6792ed1771e0723d9a8bf9304b4fbe04e94422a0b4cbb63b01",
+    "source": "fac2b1567e5ad734819fb2d30287d7e64721255d",
+    "stop_records": 28
+  },
+  "samples": [
+    {
+      "bytes": 4096,
+      "converted_sha256": "bd000fc862093db0785b6195f5f19ce5e3426c8ad599d9b51eddb8e879010957",
+      "sample": "lookup_shard_0",
+      "source_sha256": "bd000fc862093db0785b6195f5f19ce5e3426c8ad599d9b51eddb8e879010957"
+    },
+    {
+      "bytes": 4096,
+      "converted_sha256": "3bae97f20683b29da55103df1978a6985d3dcd47fe98d827525b484a42697365",
+      "sample": "lookup_shard_64",
+      "source_sha256": "3bae97f20683b29da55103df1978a6985d3dcd47fe98d827525b484a42697365"
+    },
+    {
+      "bytes": 4096,
+      "converted_sha256": "a0b50b435b358b042ee2b7ae190d15c609d99c18d5be284a129fb991d68be5a0",
+      "sample": "lookup_shard_127",
+      "source_sha256": "a0b50b435b358b042ee2b7ae190d15c609d99c18d5be284a129fb991d68be5a0"
+    },
+    {
+      "bytes": 4,
+      "converted_sha256": "893daf5a598b7f9775769dbf121705c20ba117e177edc026def2807ffa3a9802",
+      "sample": "lookup_scale",
+      "source_sha256": "893daf5a598b7f9775769dbf121705c20ba117e177edc026def2807ffa3a9802"
+    },
+    {
+      "bytes": 4,
+      "converted_sha256": "e80c55414e4f894a228bbde33281d23fbabfe9bcf3c1e28807bb581035a8e5fa",
+      "sample": "down_scale",
+      "source_sha256": "e80c55414e4f894a228bbde33281d23fbabfe9bcf3c1e28807bb581035a8e5fa"
+    },
+    {
+      "bytes": 4,
+      "converted_sha256": "ecd25fa6486b0fb0dca5e02b6d09bfc6d94931e51043421255677a766924e9aa",
+      "sample": "down_input_scale",
+      "source_sha256": "ecd25fa6486b0fb0dca5e02b6d09bfc6d94931e51043421255677a766924e9aa"
+    },
+    {
+      "bytes": 589824,
+      "converted_sha256": "e293bc9be82e1ea02046e521f680ce6688b6694f67effefbcd3c7ad79aa52e89",
+      "sample": "layer0_expert0_down",
+      "source_sha256": "e293bc9be82e1ea02046e521f680ce6688b6694f67effefbcd3c7ad79aa52e89"
+    }
+  ]
+}

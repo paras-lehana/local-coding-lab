@@ -4,6 +4,35 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**23 December · First priority — [NVIDIA Qwen4 comparison](../../../reports/2026-12-23-qwen4-nvfp4.md).**
+The installed Qwen4 35B A3B Q4_K_M is the sourced-edit reference.
+Compare the NVIDIA release before advancing to another model. Keep
+the original Blackwell deployment and its third-party GGUF conversion
+as separate configurations of the same trained identity.
+
+1. [x] Inspect the publisher's baseline, long-context data, artifact
+   sizes, tensor layout, tokenizer and chat template. Check the actual
+   RTX 3080 and disk budget before requesting weights.
+2. [x] Recheck conversion samples and [the explicit linked reads](../../../reports/2026-12-23-linked-revision.md).
+   Seven bounded samples matched. Both templates gave identical counts
+   for 110 requests. All 54 file returns in the four new profiles matched
+   disk. All eight retained final requests after the edit still carried
+   the old rule. No fresh counterpart did. Preserve both for inference.
+3. [ ] Verify the CPU and SM86 runtime for the exact GGUF types, update
+   the storage plan, review hardware recovery independently and pass a
+   fresh bounded qualification. Preserve all stopping records and the
+   interrupted Inkling profile. No unattended restart of old jobs.
+4. [ ] First eligible inference pair — Q4_K_M and NVIDIA-derived GGUF
+   with the same runner, 8K slot, CPU Q8 KV, high/512, one sequence,
+   no draft or projector. Start with a short reply. Repeat the six-file
+   and saved-edit cases, then the changed-rule test below. Score source
+   fidelity, actual saves and tests before timing. Never transfer NVIDIA's
+   Blackwell numbers to a GGUF result.
+5. [ ] Advance both to measured editor lengths. Keep the prior 8K result
+   separate. Retain the remaining effort, KV, precision, Flash-Next,
+   Tandem and compact-model queue. Any unsupported route gets a reason
+   and a reopen condition, never a zero or a completed checklist.
+
 **18 December · [Fresh chat after Undo](../../../reports/2026-12-18-undo-recovery.md) complete.**
 Seven regular profiles returned 42 correct tool bodies in 84 requests.
 An eighth retained SSH B trace added six reads in 12 requests. That
@@ -14,14 +43,14 @@ the root file and named both linked instructions. Copilot delivered
 all three. See [template and slot costs](../../../reports/2026-12-18-undo-context.md)
 and the [local checker](../../../scripts/check_editor_recovery.py).
 
-* **Next independent check** — keep the new conversation, ask
+* **Completed 23 December** — keep the new conversation, ask
   Continue to read both linked instructions explicitly, then read
   the withdrawn index and ask about the saved rule again. Compare
   against a control with a real current link. Alter just one linked
   instruction after the first read. Check that the next response
   includes the revised body and identify any old copies independently.
   Measure prompt cost with the same editor profiles and reserves.
-* **Next model work** — preserve the [hardware stop](../../../reports/2026-12-18-inkling32-whea124-stop.md)
+* **Prior model sequence, now part of the pair above** — preserve the [hardware stop](../../../reports/2026-12-18-inkling32-whea124-stop.md)
   and require independent recovery evidence plus a fresh bounded
   qualification before sustained inference. Then test Qwen4 35B Q4
   high with 512 reasoning tokens, CPU Q8 KV and the 3 GiB target on

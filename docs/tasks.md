@@ -1,5 +1,13 @@
 # Task log — Local Coding Lab
 
+**23 December · [NVIDIA release](../reports/2026-12-23-qwen4-nvfp4.md) and
+[linked revisions](../reports/2026-12-23-linked-revision.md).**
+Completed the first comparison and the explicit-read experiment.
+Seven public samples matched. All 110 editor request pairs matched.
+No inference or rank change. The [top priority](tasks/2026-12-11-december-article-review/2026-12-17-recheck-and-execution.md#current-position)
+is a matched Q4 and NVIDIA-derived GGUF trial after hardware,
+backend and storage checks. Continue the open model checklists.
+
 **18 December · [Undo recovery](../reports/2026-12-18-undo-recovery.md) and
 [context](../reports/2026-12-18-undo-context.md).** Rechecked four clients,
 two conversation states, 96 requests and 60 text profiles. One retained SSH trace is supplemental after a low RAM exit. Published a

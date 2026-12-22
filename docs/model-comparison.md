@@ -1,5 +1,17 @@
 # Current model comparison
 
+**23 December · [NVIDIA Qwen4 versus installed Q4_K_M](../reports/2026-12-23-qwen4-nvfp4.md).**
+Q4_K_M leads source-based editor work. The NVIDIA release and its
+conversion add configurations to the same trained identity. All 110
+editor request pairs have equal token costs. The [linked-revision study](../reports/2026-12-23-linked-revision.md)
+found both versions in the retained chat. Rank actual answers separately.
+
+| Qwen4 35B A3B configuration | Source checks | Saved edit | KV and effort | Status |
+|---|---|---|---|---|
+| ggml-org Q4_K_M | 9/9 facts, 8/8 citations | Continue 6/6 at 3 GiB target | CPU Q8, high/512 reference | Earlier separate trials. CSV CRLF regression remains. |
+| NVIDIA ModelOpt | Local untested | Untested | Publisher BF16 KV, xhigh | Blackwell/Linux path outside this rig |
+| NVIDIA-derived GGUF | Untested | Untested | Planned CPU Q8, high/512 | First eligible comparison. Sample and token checks only. |
+
 **18 December · [Four editor profiles](../reports/2026-12-18-undo-recovery.md).**
 Resetting the conversation after an incorrect policy removed earlier
 versions from all 16 follow-up requests. The [cost by checkpoint](../reports/2026-12-18-undo-context.md)
