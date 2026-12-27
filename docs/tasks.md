@@ -1,5 +1,9 @@
 # Task log — Local Coding Lab
 
+## Session 2026-12-28 · Native continuation
+
+Recovered the active model plan. Verified the full Mellum Instruct GGUF and exercised Muse, both Mellum checkpoints and Bonsai 2 with llama.cpp's native renderer and parser. A repeated remote editor request retained its measured tool-token savings. Built a separate b13735 CPU runtime with the existing Windows mmap patch. Three small-model trials returned exact READY and only the opt-out logged the prefetch change. Muse completed exact READY in 410.11 s and closed with 28 prior stopping records preserved. Mellum returned exact READY in 2.157 s and completed the active/fresh source replay in 85.95 s with a wrong revision and delay. Both processes closed cleanly. All 1,059 offline tests passed. The CUDA 12.4 witness verified four offloaded layers. Started the pinned Thinking download at 04:27 IST. Its fresh one-time controller will run the same CPU greeting and revised-rule request after artifact verification and memory admission. [Native continuation report](../reports/2026-12-28-native-chat-preflight.md)
+
 ## Session 2026-12-28 · Eight readings, hardware and the next model
 
 | Task | Result | Evidence |

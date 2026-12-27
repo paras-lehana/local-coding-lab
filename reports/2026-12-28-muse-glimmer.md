@@ -55,10 +55,14 @@ The 49-tool high end still misses 32,768 by 26 tokens. All 96 fit the 65,536 bud
 
 **Decision for the editors** — keep 64K as the first realistic remote budget. Test the two-tool setting on SSH before reducing local capabilities. The local four-tool list costs only 917 extra tokens on these requests. Test 128K separately for workflows with more files, longer tool results or chat history. A budget check does not show whether the model remembers the correct rules or whether a network stream stays connected.
 
+## Native follow-up
+
+The [llama.cpp chat-library proof](2026-12-28-native-chat-preflight.md) accepted all seven archived histories with serialized arguments. The runtime handled the conversion that the stand-alone Jinja test needed explicitly. The remote Copilot input remained 38,207 tokens with 52 tools and 22,831 with read and replace. The synthetic ATEM parser test passed at all three chunk sizes. Treat live generation and actual editor actions as separate pending checks.
+
 ## Execution checklist
 
 - [x] Verify header, template and native tokenizer. Inspect effort with the default, off, low, medium, high, xhigh and ultra. Low/medium/high/xhigh map to 8/32/256/512. These are strength markers. The template defaults to xhigh and rejects off/ultra.
 - [x] Download all weights, verify full file SHA-256 and check first available RAM and commit.
-- [ ] Run the one-time guarded CPU check after full SHA, launch admission and clean ownership. Verify health, alias, rendered low and high markers, archived read history and an exact short reply. Use 8K, F16 CPU K/V, 4 threads, batch 256/64, one slot, no draft or projector. A startup or template rejection earns no quality score.
+- [x] Run the one-time guarded CPU check after full SHA, launch admission and clean ownership. Verify health, alias, rendered low and high markers, archived read history and an exact short reply. Use 8K, F16 CPU K/V, 4 threads, batch 256/64, one slot, no draft or projector. The controlled b13735 build returned exact READY in 410.11 s after native high and low rendering checks. The original stock start stayed on capacity hold.
 - [ ] Follow the [tuning grid](2026-12-28-tuning-grid.json) and [plan](../docs/tasks/2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md). Start with greedy matched requests, then separate recommended sampling at temperature 1, top-p .95, top-k 64. Compare real source retrieval, correct refusal, predicted tokens, verified saves, tests and time at high and xhigh. Add one native tool at a time. Recheck parser reliability with ATEM. Measure F16 then Q8 cache, GPU placement, then draft depths with identical input. Check [DFlash-2 issue 36051](https://github.com/ggml-org/llama.cpp/issues/36051) before enabling CUDA drafting.
 - [ ] Verify the optional projector with small screenshots and Hindi labels. The model accepts images and outputs text. Leave image generation inapplicable. Test actual local and SSH editor requests before promotion.

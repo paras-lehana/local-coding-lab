@@ -1,0 +1,1873 @@
+{
+  "schema": "local-coding-lab/native-chat-controls-v1",
+  "source_commit": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+  "runtime_version": "b13735",
+  "runtime_sha256": "00c6c040dd4937e81dd1a0c9960a2e7c26d6b72eb80c0c69d4c42e1f679c21fc",
+  "common_dll_sha256": "a5e15fe5e18da3ee8c9b022c48a18afaec694e4fe5f793cb06d2242ada4d5c44",
+  "probe_source_sha256": "d9a7669fcef7529824af0dc785cb4d2b0f83c34d6152451f8c7812bde4e5bdb4",
+  "render": "Native common_chat_templates_apply, embedded template, OpenAI tool argument JSON supplied unchanged. Vocab-only tokenizer counts.",
+  "parse": "Replay hand-written valid and invalid continuations and native-format history suffixes using common_chat_session. No tools executed.",
+  "output_excluded": "EOS markers removed in the Mellum replays, as on the normal generation path.",
+  "candidates": [
+    {
+      "model": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "template_sha256": "ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3",
+      "cases": {
+        "greeting-default": {
+          "accepted": true,
+          "prompt_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "tokens": 159,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 1
+          }
+        },
+        "greeting-low": {
+          "accepted": true,
+          "prompt_sha256": "f8cf3615e296ed2e597498f66d25b35fa7c7fed9b6658b2835e6b55160dd28b6",
+          "tokens": 159,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 1,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-medium": {
+          "accepted": true,
+          "prompt_sha256": "a772569ea1408d3aadccefd2780dbecc59e3899b4b199eda0f4560a0bad0c0e8",
+          "tokens": 159,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 1,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-high": {
+          "accepted": true,
+          "prompt_sha256": "e98d0240b093df756d6d351373dcd5fda999362f061e277dd8edd4713a36d060",
+          "tokens": 159,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-xhigh": {
+          "accepted": true,
+          "prompt_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "tokens": 159,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 1
+          }
+        },
+        "greeting-off": {
+          "accepted": false
+        },
+        "greeting-ultra": {
+          "accepted": false
+        },
+        "active-fresh": {
+          "accepted": true,
+          "prompt_sha256": "ef124aae13dd2295698df6707072414e8cac5538305222ebb70dca3bde31814e",
+          "tokens": 1947,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-retained": {
+          "accepted": true,
+          "prompt_sha256": "2afb66d20d9cdd85f5f22540ff5acfd59aea71467bc244f9418d17f602aa1be6",
+          "tokens": 2537,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 4,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-fresh": {
+          "accepted": true,
+          "prompt_sha256": "4dde6702afead0567ff4afd6a520980b0c0c9167bcfc4cf778ef2a9583ae2a5a",
+          "tokens": 1835,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-retained": {
+          "accepted": true,
+          "prompt_sha256": "ab6a76542884700cc8465cc692a14ed223684fc72321f3f2ef574099e74e6efe",
+          "tokens": 2313,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "six-file": {
+          "accepted": true,
+          "prompt_sha256": "51ea0b37f163dd9a791bb2be4942cf8ec225d2ee5eea3e09ca12a11f96ec514c",
+          "tokens": 2401,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01": {
+          "accepted": true,
+          "prompt_sha256": "5527f0806c32531ffd50de730db8e5e1a5ef1ee6d77e1ede6610035ae9713de3",
+          "tokens": 38207,
+          "format": 2,
+          "grammar_bytes": 30250,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01-lean": {
+          "accepted": true,
+          "prompt_sha256": "3eec8dbb64ada71718e94e64bcf81339fc700494a70d561513ce896bbd657ed7",
+          "tokens": 22831,
+          "format": 2,
+          "grammar_bytes": 4341,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01": {
+          "accepted": true,
+          "prompt_sha256": "c30492f7814a3f7bd4fabee9b7747a9ed412a04297f46733a779a8dac2a92de7",
+          "tokens": 2119,
+          "format": 2,
+          "grammar_bytes": 4155,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01-lean": {
+          "accepted": true,
+          "prompt_sha256": "c30492f7814a3f7bd4fabee9b7747a9ed412a04297f46733a779a8dac2a92de7",
+          "tokens": 2119,
+          "format": 2,
+          "grammar_bytes": 4155,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 1,
+            "Reasoning strength: 512.": 0
+          }
+        }
+      }
+    },
+    {
+      "model": "Mellum2.1-12B-A2.5B-Instruct-Q4_K_M.gguf",
+      "template_sha256": "e674cbec4c384ab50c18c91d8cada3b6931d7a7ee25d9db004366aa440c1ca86",
+      "cases": {
+        "greeting-default": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-low": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-medium": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-high": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-xhigh": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-off": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-ultra": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-fresh": {
+          "accepted": true,
+          "prompt_sha256": "fecc8e5948482216e1f25b0422ff53bc48cfdbbbb0bbd9b7f00c903cb37a32de",
+          "tokens": 1407,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-retained": {
+          "accepted": true,
+          "prompt_sha256": "ba75b055fbfeaff2aa5ebabe1b56016b6fee3cd0c4be4fd845257c2a2a26e822",
+          "tokens": 1886,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 4,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-fresh": {
+          "accepted": true,
+          "prompt_sha256": "8c6842a940f0440345a073e9ae64f188b761273fe662a4f603ddd0128a583dff",
+          "tokens": 1321,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-retained": {
+          "accepted": true,
+          "prompt_sha256": "04edb431ad2b63e2d8abdc009e91e5e9aa783fe97abefb1c9391edd2d8bf0d68",
+          "tokens": 1714,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "six-file": {
+          "accepted": true,
+          "prompt_sha256": "2c5ab793eb4e66e6fed76f843b454320ea91de17a64778f7b0a90f455306fadd",
+          "tokens": 1803,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01": {
+          "accepted": true,
+          "prompt_sha256": "4d76b881da5e802258382a7b7c4490eb24092be35f084fce9528975286d89544",
+          "tokens": 40427,
+          "format": 2,
+          "grammar_bytes": 38268,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01-lean": {
+          "accepted": true,
+          "prompt_sha256": "bbd541fb81330858661aa57d4f6c651c4720b891d929639daaf6ce966681c390",
+          "tokens": 24425,
+          "format": 2,
+          "grammar_bytes": 1953,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01": {
+          "accepted": true,
+          "prompt_sha256": "dfb8904dd3d99c77fa62502e52b7ed8d30815d6f98a2784aec20f913004fc66b",
+          "tokens": 1522,
+          "format": 2,
+          "grammar_bytes": 1755,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01-lean": {
+          "accepted": true,
+          "prompt_sha256": "dfb8904dd3d99c77fa62502e52b7ed8d30815d6f98a2784aec20f913004fc66b",
+          "tokens": 1522,
+          "format": 2,
+          "grammar_bytes": 1755,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        }
+      }
+    },
+    {
+      "model": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M.gguf",
+      "template_sha256": "4593a34d52f3364ac13ce57f4bea5688924e8942da6df8201e411db17e729f48",
+      "cases": {
+        "greeting-default": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-low": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-medium": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-high": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-xhigh": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-off": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-ultra": {
+          "accepted": true,
+          "prompt_sha256": "297b387198dae98e64df021dc48b0bba3cee2fdda3e0b931f340c657553ab0d4",
+          "tokens": 16,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-fresh": {
+          "accepted": true,
+          "prompt_sha256": "fecc8e5948482216e1f25b0422ff53bc48cfdbbbb0bbd9b7f00c903cb37a32de",
+          "tokens": 1407,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-retained": {
+          "accepted": true,
+          "prompt_sha256": "ba75b055fbfeaff2aa5ebabe1b56016b6fee3cd0c4be4fd845257c2a2a26e822",
+          "tokens": 1886,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 4,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-fresh": {
+          "accepted": true,
+          "prompt_sha256": "8c6842a940f0440345a073e9ae64f188b761273fe662a4f603ddd0128a583dff",
+          "tokens": 1321,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-retained": {
+          "accepted": true,
+          "prompt_sha256": "04edb431ad2b63e2d8abdc009e91e5e9aa783fe97abefb1c9391edd2d8bf0d68",
+          "tokens": 1714,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "six-file": {
+          "accepted": true,
+          "prompt_sha256": "7ada098c4b0204fda7c835580e20755df88048fdefb2caf362b3cbd02245330a",
+          "tokens": 1926,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01": {
+          "accepted": true,
+          "prompt_sha256": "4d76b881da5e802258382a7b7c4490eb24092be35f084fce9528975286d89544",
+          "tokens": 40427,
+          "format": 2,
+          "grammar_bytes": 38268,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01-lean": {
+          "accepted": true,
+          "prompt_sha256": "bbd541fb81330858661aa57d4f6c651c4720b891d929639daaf6ce966681c390",
+          "tokens": 24425,
+          "format": 2,
+          "grammar_bytes": 1953,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01": {
+          "accepted": true,
+          "prompt_sha256": "dfb8904dd3d99c77fa62502e52b7ed8d30815d6f98a2784aec20f913004fc66b",
+          "tokens": 1522,
+          "format": 2,
+          "grammar_bytes": 1755,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01-lean": {
+          "accepted": true,
+          "prompt_sha256": "dfb8904dd3d99c77fa62502e52b7ed8d30815d6f98a2784aec20f913004fc66b",
+          "tokens": 1522,
+          "format": 2,
+          "grammar_bytes": 1755,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        }
+      }
+    },
+    {
+      "model": "Ternary-Bonsai-2-27B-Q2_0.gguf",
+      "template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+      "cases": {
+        "greeting-default": {
+          "accepted": true,
+          "prompt_sha256": "9766a0155b337afe49b8e65c601027f79bbc85d5afef5c96022487f808d0ed30",
+          "tokens": 59,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-low": {
+          "accepted": true,
+          "prompt_sha256": "648f0e47405242d6ee4839cc1013fa45afb05f0fefab421ffdd8493056879368",
+          "tokens": 47,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-medium": {
+          "accepted": true,
+          "prompt_sha256": "73865564b3a9490723a7c236deb0d7ea10118a1cacc76b70750effd71ec063f2",
+          "tokens": 17,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-high": {
+          "accepted": false
+        },
+        "greeting-xhigh": {
+          "accepted": true,
+          "prompt_sha256": "9766a0155b337afe49b8e65c601027f79bbc85d5afef5c96022487f808d0ed30",
+          "tokens": 59,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "greeting-off": {
+          "accepted": false
+        },
+        "greeting-ultra": {
+          "accepted": false
+        },
+        "active-fresh": {
+          "accepted": true,
+          "prompt_sha256": "504caa824bdfce07da300934212faef959e7ed26103f0469079b885bfe51d6c7",
+          "tokens": 1459,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "active-retained": {
+          "accepted": true,
+          "prompt_sha256": "c39eadb9bc59e01d8c6fe9cca7f77248a0c5f983f6737725a9cd5d3eeca2c8c9",
+          "tokens": 1939,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 4,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-fresh": {
+          "accepted": true,
+          "prompt_sha256": "cdbbf4deb2924e3b3a34ef4bd32fe7d9c3a6679e6cc77624ea0cf1386c50b958",
+          "tokens": 1373,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "withdrawn-retained": {
+          "accepted": true,
+          "prompt_sha256": "5faaf239b9dae86abcdc72b7d79ca859cab08cbc8c874e7bc3c6bfe784f9faad",
+          "tokens": 1767,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 1,
+            "CLOVER_17": 1,
+            "docs/rules/current.md": 2,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "six-file": {
+          "accepted": true,
+          "prompt_sha256": "be69f0625f628b5427a7af7fe9299f96d7b72439d6819831f03a2cfa33f81f85",
+          "tokens": 1910,
+          "format": 2,
+          "grammar_bytes": 0,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01": {
+          "accepted": true,
+          "prompt_sha256": "c51db15f3b476a13f9af1531ad61a64d8ddea50094737201d2d00fe110b9e637",
+          "tokens": 39036,
+          "format": 2,
+          "grammar_bytes": 29277,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "alphaselectedsame01-lean": {
+          "accepted": true,
+          "prompt_sha256": "44750bce131e8c24a3da1eb88522164cdc14468f149f1a21d2cbeebc3cacc34d",
+          "tokens": 23364,
+          "format": 2,
+          "grammar_bytes": 3863,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 1,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01": {
+          "accepted": true,
+          "prompt_sha256": "a58d24efb36aec1682ea3151f0a64ccec48c696f03604c415f65fbfd51aea690",
+          "tokens": 1586,
+          "format": 2,
+          "grammar_bytes": 3272,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        },
+        "con01-lean": {
+          "accepted": true,
+          "prompt_sha256": "a58d24efb36aec1682ea3151f0a64ccec48c696f03604c415f65fbfd51aea690",
+          "tokens": 1586,
+          "format": 2,
+          "grammar_bytes": 3272,
+          "markers": {
+            "ORCHID_42": 0,
+            "CLOVER_17": 0,
+            "docs/rules/current.md": 0,
+            "Reasoning strength: 8.": 0,
+            "Reasoning strength: 32.": 0,
+            "Reasoning strength: 256.": 0,
+            "Reasoning strength: 512.": 0
+          }
+        }
+      }
+    }
+  ],
+  "parser_controls": [
+    {
+      "rev": "916bf4e",
+      "review": {
+        "valid_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 362,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ],
+        "valid_final": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 24,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          }
+        ],
+        "wrong_name": {
+          "native_error": true
+        },
+        "no_enabled_tools": {
+          "native_error": true
+        },
+        "native_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 362,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ]
+      }
+    },
+    {
+      "rev": "a7b5953",
+      "review": {
+        "valid_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 164,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ],
+        "valid_final": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 5,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          }
+        ],
+        "wrong_name": {
+          "native_error": true
+        },
+        "no_enabled_tools": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          },
+          {
+            "chunk": 164,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          }
+        ],
+        "native_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 164,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ]
+      }
+    },
+    {
+      "rev": "42f68c5",
+      "review": {
+        "valid_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 164,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ],
+        "valid_final": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 5,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          }
+        ],
+        "wrong_name": {
+          "native_error": true
+        },
+        "no_enabled_tools": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          },
+          {
+            "chunk": 164,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 156
+          }
+        ],
+        "native_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 164,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ]
+      }
+    },
+    {
+      "rev": "839bd57",
+      "review": {
+        "valid_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 265,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ],
+        "valid_final": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          },
+          {
+            "chunk": 32,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": true,
+            "visible": 5
+          }
+        ],
+        "wrong_name": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 264,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 0
+          }
+        ],
+        "no_enabled_tools": [
+          {
+            "chunk": 1,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 230
+          },
+          {
+            "chunk": 7,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 230
+          },
+          {
+            "chunk": 265,
+            "exact_args": false,
+            "calls": 0,
+            "exact_final": false,
+            "visible": 230
+          }
+        ],
+        "native_tool": [
+          {
+            "chunk": 1,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 7,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          },
+          {
+            "chunk": 266,
+            "exact_args": true,
+            "calls": 1,
+            "exact_final": false,
+            "visible": 0
+          }
+        ]
+      }
+    }
+  ],
+  "capacity": {
+    "from_ist": "2026-12-28T02:31:29+05:30",
+    "last_ist": "2026-12-28T04:01:46+05:30",
+    "n": 91,
+    "gib": {
+      "ram": [
+        5.134,
+        9.617,
+        14.283
+      ],
+      "commit": [
+        1.042,
+        6.158,
+        13.011
+      ]
+    },
+    "available_vram_mib": [
+      6061.0,
+      6498.0,
+      6594.0
+    ],
+    "min_median_max": true,
+    "observed_gate_hits": {
+      "21/12": 0,
+      "14/12": 1,
+      "9/12": 5
+    }
+  },
+  "loader_witness": {
+    "model_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+    "variant": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cpu-x64.zip",
+      "sha256": "00c6c040dd4937e81dd1a0c9960a2e7c26d6b72eb80c0c69d4c42e1f679c21fc",
+      "files": {
+        "ggml-base.dll": "494d3e4d3c3b600a86b5aa0a8ad534b49c6c56a2168de3b44e96098eefbcab9a",
+        "ggml-cpu-alderlake.dll": "07affc3909ea822d394d5bf5eddfabcb017aa7d7179a287f4188b494c531aecc",
+        "ggml-cpu-cannonlake.dll": "dbf17e92762991b9a23153005ef07d3d1a2cc7d0989781d10c3b30753bcd7e35",
+        "ggml-cpu-cascadelake.dll": "4073a391294f582cfcf6c9d5fc0542fb509bb7d38db389556ed8a421fa09ccbd",
+        "ggml-cpu-cooperlake.dll": "0407c3cdee99d977054239623415fd4d52ff4de3f02a73c8f2981fa4ff18267c",
+        "ggml-cpu-haswell.dll": "cb2c514f0bfa8b21046968e5793bd142e45c500029248a9ea67dbf62191f4e0e",
+        "ggml-cpu-icelake.dll": "b69f67cab38c0b376087252dfb7b734702296d6adb5aa7715cf044d3cc73bd7c",
+        "ggml-cpu-ivybridge.dll": "77365fe4204254f464bbd4beff616283b4163529edc7e41f13ecc857c0b03679",
+        "ggml-cpu-piledriver.dll": "ef9870e3d0ebd6abd3bb52ef9003299836b82c5ae1db392ebdc921f8e710d77c",
+        "ggml-cpu-sandybridge.dll": "ca46dcf62e3571c5fa375e23d597e54999f709ec4623a22667df7f965992899b",
+        "ggml-cpu-sapphirerapids.dll": "3f8ce1dc488193e7dfe1db2c2bbd2a4b53e7ec1c259533283120ad2bff372e8a",
+        "ggml-cpu-skylakex.dll": "0492a7d4ce95c182f17cd04ed149f95a4e1292c48553277b56a1f091a8f7b2e4",
+        "ggml-cpu-sse42.dll": "3da733a3217ed78301b27b7fcaadf4779a8774d3fdc778574ed20ce5ed586897",
+        "ggml-cpu-x64.dll": "1dc907c3651491bf5adca76863fce23d389550a2b068b54c5b17ee649a54642d",
+        "ggml-cpu-zen4.dll": "902e31f1fbe21a688bc824106978c21fba99c77c85aba25e70a07bc110936007",
+        "ggml.dll": "276b7b5d81ed48c56bd4d50faa963419ab3481bbb7d96aa14153805cea3588a6",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "070d5bc637e43a2b9d8ecb4a109d44b987f54be7731a3e3fb3f963ae7a8acdc7",
+        "llama-bench-impl.dll": "74a78101af3e7a7c2c18b6b204691d13364646d1d9656a08a70d3b449bad9fd3",
+        "llama-cli-impl.dll": "bbd4b0b67a2cb5ae999e5233851d98ebf444846365b4c51de5f77ef4c9292be2",
+        "llama-cli.exe": "2414cd92cfe2c73e2be5cb5325999d527dff9c6d2327285ddb56645a252f5996",
+        "llama-common.dll": "a5e15fe5e18da3ee8c9b022c48a18afaec694e4fe5f793cb06d2242ada4d5c44",
+        "llama-completion-impl.dll": "57a538436784d493acf830a7e57a93b17c6c6fbd7ad3089a255cfae44609cc30",
+        "llama-fit-params-impl.dll": "48220bebc3971dad765db4fb77373db4ecc11de6d75edaaae33fcd679425649c",
+        "llama-perplexity-impl.dll": "63f031e972a046bbd0c984d4ccb3d5e84741edc554ee26cf43622df3a52107e6",
+        "llama-quantize-impl.dll": "1337dce5ed2b8ccd9210883464b4a0e635a2d89f80a6e5880eb82de578475771",
+        "llama-server-impl.dll": "2c2abe730206edb372ef34c2d4bd2216735e490651c999cef35b8ed80db58486",
+        "llama-server.exe": "88c39a6e2a83820ed39c94f6df15db3369e05e4bf7165fa7c533e1a3d04496de",
+        "llama-tokenize.exe": "d4355bc28275d49737ec595d3ed3b50fccf1e252cdae55bc3b95977ca65f6763",
+        "llama.dll": "89f0098f503def8e5da01f4c67cac6feccfbf9ec663124dbe31e1c37913f3acc",
+        "mtmd.dll": "826b887e5557a0cd5b0bc86efd0cdeb93aef922f5fe050337e28da9e4b1c0f3c"
+      },
+      "commit": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "backend_policy": "cpu-only",
+      "omitted_backends": [
+        "ggml-rpc.dll"
+      ],
+      "variant": "b13735-noprefetch-cpu-no-rpc-20261228",
+      "upstream": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "loader_patch_sha256": "5c8957074ff24d20f258e370003dd6d9a46629a26f7692f07cddf95d0f0f2cac",
+      "stock_llama_sha256": "5ed9469979b592a661ab6518bfc97db3e72899f4e07733b12b939cd9d19ff329"
+    },
+    "rows": [
+      {
+        "name": "stock",
+        "mmap_prefetch_opt_out": false,
+        "history_stop_records": 28,
+        "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+        "job_closed": true,
+        "prompt_tokens": 19,
+        "output_tokens": 2,
+        "first_final_seconds": 3.562000000034459,
+        "decode_tps": 0.508770698063924,
+        "wall_including_close": 13.937999999965541,
+        "request_sha256": "aaa3e90340e66270c3739b29e1f4c834f866af170c4fb73d87494cace0a9779f"
+      },
+      {
+        "name": "default",
+        "mmap_prefetch_opt_out": false,
+        "history_stop_records": 28,
+        "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+        "job_closed": true,
+        "prompt_tokens": 19,
+        "output_tokens": 2,
+        "first_final_seconds": 0.35999999998603016,
+        "decode_tps": 4.48681996634885,
+        "wall_including_close": 7.625,
+        "request_sha256": "aaa3e90340e66270c3739b29e1f4c834f866af170c4fb73d87494cace0a9779f"
+      },
+      {
+        "name": "opt-out",
+        "mmap_prefetch_opt_out": true,
+        "history_stop_records": 28,
+        "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+        "job_closed": true,
+        "prompt_tokens": 19,
+        "output_tokens": 2,
+        "first_final_seconds": 0.2029999999795109,
+        "decode_tps": 21.439444289604012,
+        "wall_including_close": 6.437999999965541,
+        "request_sha256": "aaa3e90340e66270c3739b29e1f4c834f866af170c4fb73d87494cace0a9779f"
+      }
+    ]
+  },
+  "qualification": {
+    "muse": {
+      "status": "closed",
+      "last_ist": "2026-12-28T04:19:08",
+      "admitted": true,
+      "events": [
+        {
+          "time": 1798411275.3139868,
+          "state": "verified",
+          "size": 15686273440
+        },
+        {
+          "time": 1798411745.7061744,
+          "state": "reply",
+          "exact": true,
+          "seconds": 410.10899999993853
+        },
+        {
+          "time": 1798411748.3901289,
+          "state": "closed",
+          "reason": "collection-finished",
+          "history": 225
+        }
+      ],
+      "resources": {
+        "start_free_ram_gib": 13.534587860107422,
+        "start_free_commit_gib": 13.077884674072266,
+        "min_free_ram_gib": 7.1678314208984375,
+        "min_free_commit_gib": 8.73360824584961,
+        "peak_process_working_set_gib": 3.00006103515625,
+        "peak_process_private_gib": 0.4979095458984375,
+        "last_process_fault_count": 76214424
+      },
+      "kv": [
+        {
+          "mib": 104.0,
+          "cells": 8192,
+          "layers": 13
+        },
+        {
+          "mib": 87.75,
+          "cells": 2304,
+          "layers": 39
+        }
+      ],
+      "max_generated_native": 18,
+      "prefetch_opt_out_observed": true,
+      "ready": true,
+      "runtime_prefill_tokens": 160,
+      "closure": {
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "cleanup_errors": [],
+        "stop_reason": "collection-finished",
+        "wall_seconds_including_cleanup": 446.125
+      },
+      "effective_http_effort": {
+        "default": {
+          "render_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "strengths": [
+            512
+          ],
+          "recipient_self_available": true
+        },
+        "low": {
+          "render_sha256": "f8cf3615e296ed2e597498f66d25b35fa7c7fed9b6658b2835e6b55160dd28b6",
+          "strengths": [
+            8
+          ],
+          "recipient_self_available": true
+        },
+        "off": {
+          "render_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "strengths": [
+            512
+          ],
+          "recipient_self_available": true
+        },
+        "none": {
+          "render_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "strengths": [
+            512
+          ],
+          "recipient_self_available": true
+        },
+        "disable_kwarg": {
+          "render_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "strengths": [
+            512
+          ],
+          "recipient_self_available": true
+        },
+        "ultra": {
+          "http_status": 500
+        },
+        "xhigh": {
+          "render_sha256": "03a8788953f7b32eece2e9ff9266be57fae6e0bb1c4289bf06d52d09078e6860",
+          "strengths": [
+            512
+          ],
+          "recipient_self_available": true
+        }
+      },
+      "greeting": {
+        "events": 12,
+        "first_event_s": 65.90599999995902,
+        "first_final_s": 392.4219999999041,
+        "first_reasoning_s": 107.48399999993853,
+        "visible_bytes": 5,
+        "reasoning_deltas": 7,
+        "complete": true,
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 160,
+          "prompt_ms": 65808.254,
+          "prompt_per_token_ms": 411.3015875,
+          "prompt_per_second": 2.4313059574563396,
+          "predicted_n": 18,
+          "predicted_ms": 344191.481,
+          "predicted_per_token_ms": 20246.557705882355,
+          "predicted_per_second": 0.04939111203626797
+        },
+        "usage": {
+          "completion_tokens": 18,
+          "prompt_tokens": 160,
+          "total_tokens": 178,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "exact_ready": true,
+        "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      }
+    },
+    "mellum": {
+      "status": "closed",
+      "last_ist": "2026-12-28T04:23:02",
+      "admitted": true,
+      "events": [
+        {
+          "time": 1798411750.776046,
+          "state": "verified",
+          "size": 8071294048
+        },
+        {
+          "time": 1798411752.320371,
+          "state": "capacity-hold"
+        },
+        {
+          "time": 1798411812.432685,
+          "state": "capacity-hold"
+        },
+        {
+          "time": 1798411894.2002444,
+          "state": "reply",
+          "exact": true,
+          "seconds": 2.1570000000065193
+        },
+        {
+          "time": 1798411980.1486776,
+          "state": "revised-reply",
+          "seconds": 85.95299999997951,
+          "finish": "stop",
+          "visible": true,
+          "original_sha256": "0191a8b32959d3ad9d3e8cf5f1cfae32e0194d3064e333423dcf66c58bbc0963"
+        },
+        {
+          "time": 1798411982.482629,
+          "state": "closed",
+          "reason": "collection-finished",
+          "history": 225
+        }
+      ],
+      "resources": {
+        "start_free_ram_gib": 12.975788116455078,
+        "start_free_commit_gib": 12.426826477050781,
+        "min_free_ram_gib": 8.670623779296875,
+        "min_free_commit_gib": 11.86281967163086,
+        "peak_process_working_set_gib": 3.0000267028808594,
+        "peak_process_private_gib": 0.29083251953125,
+        "last_process_fault_count": 31833258
+      },
+      "kv": [
+        {
+          "mib": 112.0,
+          "cells": 8192,
+          "layers": 7
+        },
+        {
+          "mib": 52.5,
+          "cells": 1280,
+          "layers": 21
+        }
+      ],
+      "max_generated_native": 27,
+      "prefetch_opt_out_observed": true,
+      "ready": true,
+      "runtime_prefill_tokens": 16,
+      "closure": {
+        "owned_job_empty": true,
+        "owned_process_exited": true,
+        "cleanup_errors": [],
+        "stop_reason": "collection-finished",
+        "wall_seconds_including_cleanup": 93.92200000002049
+      },
+      "greeting": {
+        "events": 5,
+        "first_event_s": 1.7349999999860302,
+        "first_final_s": 1.7349999999860302,
+        "first_reasoning_s": null,
+        "visible_bytes": 5,
+        "reasoning_deltas": 0,
+        "complete": true,
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 16,
+          "prompt_ms": 1692.187,
+          "prompt_per_token_ms": 105.7616875,
+          "prompt_per_second": 9.455219783629115,
+          "predicted_n": 2,
+          "predicted_ms": 422.651,
+          "predicted_per_token_ms": 422.651,
+          "predicted_per_second": 2.366018298785523
+        },
+        "usage": {
+          "completion_tokens": 2,
+          "prompt_tokens": 16,
+          "total_tokens": 18,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "exact_ready": true,
+        "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526"
+      },
+      "revision": {
+        "events": 30,
+        "first_event_s": 79.64000000001397,
+        "first_final_s": 79.64000000001397,
+        "first_reasoning_s": null,
+        "visible_bytes": 115,
+        "reasoning_deltas": 0,
+        "complete": true,
+        "finish_reason": "stop",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 1407,
+          "prompt_ms": 79567.611,
+          "prompt_per_token_ms": 56.55125159914712,
+          "prompt_per_second": 17.683074586718458,
+          "predicted_n": 27,
+          "predicted_ms": 6315.49,
+          "predicted_per_token_ms": 242.90346153846153,
+          "predicted_per_second": 4.1168618745338845
+        },
+        "usage": {
+          "completion_tokens": 27,
+          "prompt_tokens": 1407,
+          "total_tokens": 1434,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "exact_ready": false,
+        "reply_sha256": "aaafeab4888fbc1eaf568022f489097a9006d2358165af3c025dbc9c826c2298",
+        "review": {
+          "contract_pass": false,
+          "revision_correct": false,
+          "delay_correct": false,
+          "attempt_correct": true,
+          "sources_cited": false,
+          "status": "stale-rule",
+          "request_match": "same JSON values except model alias",
+          "source_request_sha256": "0191a8b32959d3ad9d3e8cf5f1cfae32e0194d3064e333423dcf66c58bbc0963",
+          "request_sha256": "766f9c5efe9556d1a628c9b0b3e5128c08ffa790ad387aa5daeb3ed6e73fa893"
+        }
+      }
+    }
+  },
+  "publisher_pins": [
+    {
+      "repo": "meta-models/Muse-Glimmer-1.5-30B",
+      "revision": "4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+      "license": "apache-2.0",
+      "model_type": "muse_glimmer"
+    },
+    {
+      "repo": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "revision": "f9626ec67e04619c0a7af7db7ee6c4aa576440a2",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct/tree/f9626ec67e04619c0a7af7db7ee6c4aa576440a2",
+      "license": "apache-2.0",
+      "model_type": "mellum"
+    },
+    {
+      "repo": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
+      "revision": "92ddae9fc7665e9f801d141d2e5a6b2caf2460c4",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/tree/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4",
+      "license": "apache-2.0",
+      "model_type": "mellum"
+    }
+  ],
+  "cuda_staged": {
+    "assets": {
+      "llama-b13735-bin-win-cuda-12.4-x64.zip": {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cuda-12.4-x64.zip",
+        "sha256": "9d54a204222e6483fbf7f3f534f7f68225c7af28720ff88848892b3257e12f47"
+      },
+      "cudart-llama-bin-win-cuda-12.4-x64.zip": {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6"
+      }
+    },
+    "runtime": "b13735-official-cuda124-candidate",
+    "files": {
+      "ggml-cuda.dll": "3eb9e972b7c031a2823355752689ef36ef2a54efac0d20b1ae556d97c9b61b11",
+      "ggml-cpu-sapphirerapids.dll": "3f8ce1dc488193e7dfe1db2c2bbd2a4b53e7ec1c259533283120ad2bff372e8a",
+      "ggml-cpu-piledriver.dll": "ef9870e3d0ebd6abd3bb52ef9003299836b82c5ae1db392ebdc921f8e710d77c",
+      "llama-fit-params-impl.dll": "48220bebc3971dad765db4fb77373db4ecc11de6d75edaaae33fcd679425649c",
+      "llama-bench-impl.dll": "74a78101af3e7a7c2c18b6b204691d13364646d1d9656a08a70d3b449bad9fd3",
+      "llama-server.exe": "88c39a6e2a83820ed39c94f6df15db3369e05e4bf7165fa7c533e1a3d04496de",
+      "ggml-cpu-icelake.dll": "b69f67cab38c0b376087252dfb7b734702296d6adb5aa7715cf044d3cc73bd7c",
+      "llama-quantize-impl.dll": "1337dce5ed2b8ccd9210883464b4a0e635a2d89f80a6e5880eb82de578475771",
+      "ggml-cpu-skylakex.dll": "0492a7d4ce95c182f17cd04ed149f95a4e1292c48553277b56a1f091a8f7b2e4",
+      "llama-batched-bench-impl.dll": "070d5bc637e43a2b9d8ecb4a109d44b987f54be7731a3e3fb3f963ae7a8acdc7",
+      "ggml-cpu-sse42.dll": "3da733a3217ed78301b27b7fcaadf4779a8774d3fdc778574ed20ce5ed586897",
+      "llama-server-impl.dll": "2c2abe730206edb372ef34c2d4bd2216735e490651c999cef35b8ed80db58486",
+      "ggml-cpu-alderlake.dll": "07affc3909ea822d394d5bf5eddfabcb017aa7d7179a287f4188b494c531aecc",
+      "ggml-cpu-haswell.dll": "cb2c514f0bfa8b21046968e5793bd142e45c500029248a9ea67dbf62191f4e0e",
+      "ggml-cpu-cascadelake.dll": "4073a391294f582cfcf6c9d5fc0542fb509bb7d38db389556ed8a421fa09ccbd",
+      "ggml-cpu-x64.dll": "1dc907c3651491bf5adca76863fce23d389550a2b068b54c5b17ee649a54642d",
+      "ggml.dll": "276b7b5d81ed48c56bd4d50faa963419ab3481bbb7d96aa14153805cea3588a6",
+      "llama-common.dll": "a5e15fe5e18da3ee8c9b022c48a18afaec694e4fe5f793cb06d2242ada4d5c44",
+      "llama-bench.exe": "3a8b5896c6e878c0b39fc78bdcc3d234d81a60b20cfe8e242479b3d5f1236cf9",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "llama-completion-impl.dll": "57a538436784d493acf830a7e57a93b17c6c6fbd7ad3089a255cfae44609cc30",
+      "llama-tokenize.exe": "d4355bc28275d49737ec595d3ed3b50fccf1e252cdae55bc3b95977ca65f6763",
+      "llama-cli-impl.dll": "bbd4b0b67a2cb5ae999e5233851d98ebf444846365b4c51de5f77ef4c9292be2",
+      "ggml-base.dll": "494d3e4d3c3b600a86b5aa0a8ad534b49c6c56a2168de3b44e96098eefbcab9a",
+      "ggml-cpu-zen4.dll": "902e31f1fbe21a688bc824106978c21fba99c77c85aba25e70a07bc110936007",
+      "ggml-cpu-cannonlake.dll": "dbf17e92762991b9a23153005ef07d3d1a2cc7d0989781d10c3b30753bcd7e35",
+      "llama-cli.exe": "2414cd92cfe2c73e2be5cb5325999d527dff9c6d2327285ddb56645a252f5996",
+      "mtmd.dll": "826b887e5557a0cd5b0bc86efd0cdeb93aef922f5fe050337e28da9e4b1c0f3c",
+      "llama.dll": "5ed9469979b592a661ab6518bfc97db3e72899f4e07733b12b939cd9d19ff329",
+      "ggml-cpu-sandybridge.dll": "ca46dcf62e3571c5fa375e23d597e54999f709ec4623a22667df7f965992899b",
+      "llama-perplexity-impl.dll": "63f031e972a046bbd0c984d4ccb3d5e84741edc554ee26cf43622df3a52107e6",
+      "ggml-cpu-ivybridge.dll": "77365fe4204254f464bbd4beff616283b4163529edc7e41f13ecc857c0b03679",
+      "ggml-cpu-cooperlake.dll": "0407c3cdee99d977054239623415fd4d52ff4de3f02a73c8f2981fa4ff18267c",
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+    },
+    "model_loaded": false,
+    "toolkit_installed": false
+  }
+}

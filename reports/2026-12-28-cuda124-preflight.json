@@ -1,0 +1,86 @@
+{
+  "schema": "local-coding-lab/cuda124-b13735-preflight-v1",
+  "release": {
+    "assets": {
+      "llama-b13735-bin-win-cuda-12.4-x64.zip": {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cuda-12.4-x64.zip",
+        "sha256": "9d54a204222e6483fbf7f3f534f7f68225c7af28720ff88848892b3257e12f47"
+      },
+      "cudart-llama-bin-win-cuda-12.4-x64.zip": {
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/cudart-llama-bin-win-cuda-12.4-x64.zip",
+        "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6"
+      }
+    },
+    "runtime": "b13735-official-cuda124-candidate",
+    "files": {
+      "ggml-cuda.dll": "3eb9e972b7c031a2823355752689ef36ef2a54efac0d20b1ae556d97c9b61b11",
+      "ggml-cpu-sapphirerapids.dll": "3f8ce1dc488193e7dfe1db2c2bbd2a4b53e7ec1c259533283120ad2bff372e8a",
+      "ggml-cpu-piledriver.dll": "ef9870e3d0ebd6abd3bb52ef9003299836b82c5ae1db392ebdc921f8e710d77c",
+      "llama-fit-params-impl.dll": "48220bebc3971dad765db4fb77373db4ecc11de6d75edaaae33fcd679425649c",
+      "llama-bench-impl.dll": "74a78101af3e7a7c2c18b6b204691d13364646d1d9656a08a70d3b449bad9fd3",
+      "llama-server.exe": "88c39a6e2a83820ed39c94f6df15db3369e05e4bf7165fa7c533e1a3d04496de",
+      "ggml-cpu-icelake.dll": "b69f67cab38c0b376087252dfb7b734702296d6adb5aa7715cf044d3cc73bd7c",
+      "llama-quantize-impl.dll": "1337dce5ed2b8ccd9210883464b4a0e635a2d89f80a6e5880eb82de578475771",
+      "ggml-cpu-skylakex.dll": "0492a7d4ce95c182f17cd04ed149f95a4e1292c48553277b56a1f091a8f7b2e4",
+      "llama-batched-bench-impl.dll": "070d5bc637e43a2b9d8ecb4a109d44b987f54be7731a3e3fb3f963ae7a8acdc7",
+      "ggml-cpu-sse42.dll": "3da733a3217ed78301b27b7fcaadf4779a8774d3fdc778574ed20ce5ed586897",
+      "llama-server-impl.dll": "2c2abe730206edb372ef34c2d4bd2216735e490651c999cef35b8ed80db58486",
+      "ggml-cpu-alderlake.dll": "07affc3909ea822d394d5bf5eddfabcb017aa7d7179a287f4188b494c531aecc",
+      "ggml-cpu-haswell.dll": "cb2c514f0bfa8b21046968e5793bd142e45c500029248a9ea67dbf62191f4e0e",
+      "ggml-cpu-cascadelake.dll": "4073a391294f582cfcf6c9d5fc0542fb509bb7d38db389556ed8a421fa09ccbd",
+      "ggml-cpu-x64.dll": "1dc907c3651491bf5adca76863fce23d389550a2b068b54c5b17ee649a54642d",
+      "ggml.dll": "276b7b5d81ed48c56bd4d50faa963419ab3481bbb7d96aa14153805cea3588a6",
+      "llama-common.dll": "a5e15fe5e18da3ee8c9b022c48a18afaec694e4fe5f793cb06d2242ada4d5c44",
+      "llama-bench.exe": "3a8b5896c6e878c0b39fc78bdcc3d234d81a60b20cfe8e242479b3d5f1236cf9",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+      "llama-completion-impl.dll": "57a538436784d493acf830a7e57a93b17c6c6fbd7ad3089a255cfae44609cc30",
+      "llama-tokenize.exe": "d4355bc28275d49737ec595d3ed3b50fccf1e252cdae55bc3b95977ca65f6763",
+      "llama-cli-impl.dll": "bbd4b0b67a2cb5ae999e5233851d98ebf444846365b4c51de5f77ef4c9292be2",
+      "ggml-base.dll": "494d3e4d3c3b600a86b5aa0a8ad534b49c6c56a2168de3b44e96098eefbcab9a",
+      "ggml-cpu-zen4.dll": "902e31f1fbe21a688bc824106978c21fba99c77c85aba25e70a07bc110936007",
+      "ggml-cpu-cannonlake.dll": "dbf17e92762991b9a23153005ef07d3d1a2cc7d0989781d10c3b30753bcd7e35",
+      "llama-cli.exe": "2414cd92cfe2c73e2be5cb5325999d527dff9c6d2327285ddb56645a252f5996",
+      "mtmd.dll": "826b887e5557a0cd5b0bc86efd0cdeb93aef922f5fe050337e28da9e4b1c0f3c",
+      "llama.dll": "5ed9469979b592a661ab6518bfc97db3e72899f4e07733b12b939cd9d19ff329",
+      "ggml-cpu-sandybridge.dll": "ca46dcf62e3571c5fa375e23d597e54999f709ec4623a22667df7f965992899b",
+      "llama-perplexity-impl.dll": "63f031e972a046bbd0c984d4ccb3d5e84741edc554ee26cf43622df3a52107e6",
+      "ggml-cpu-ivybridge.dll": "77365fe4204254f464bbd4beff616283b4163529edc7e41f13ecc857c0b03679",
+      "ggml-cpu-cooperlake.dll": "0407c3cdee99d977054239623415fd4d52ff4de3f02a73c8f2981fa4ff18267c",
+      "cublas64_12.dll": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c",
+      "cublasLt64_12.dll": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f",
+      "cudart64_12.dll": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+    },
+    "model_loaded": false,
+    "toolkit_installed": false
+  },
+  "discovery": {
+    "owned_job_closed": true,
+    "device": "CUDA0",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47",
+    "model_loaded": false,
+    "log_sha256": "d83cee743dddf68ea763a9388ad31b1b6dadab2fd0163db62f6f9734b1237b39",
+    "previous_hardware_stops": 28
+  },
+  "witness": {
+    "name": "partial",
+    "mmap_prefetch_opt_out": false,
+    "history_stop_records": 28,
+    "reply_sha256": "c2e3ac47f4a325469c1a2d5f117e463ec943c721986d5d9f09ac4540b7d80526",
+    "job_closed": true,
+    "requested_gpu_layers": 4,
+    "model_sha256": "0ad885ffd4bb022fc4f0d33a3308fa108ef8613159d3b3a67e23abca056b7a6c",
+    "runtime": "b13735-official-cuda124-candidate"
+  },
+  "witness_request_sha256": "aaa3e90340e66270c3739b29e1f4c834f866af170c4fb73d87494cace0a9779f",
+  "offloaded_layers": 4,
+  "total_layers": 25,
+  "gpu_buffers_mib": {
+    "model": 320.1,
+    "compute": 5.45
+  },
+  "prompt_tokens": 19,
+  "output_tokens": 2,
+  "first_visible_seconds": 0.2029999999795109,
+  "decode_tps": 17.588293232024764
+}

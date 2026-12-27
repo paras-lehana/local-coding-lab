@@ -1,5 +1,7 @@
 # Task reports
 
+**28 December · [Native chat and model admission](../../reports/2026-12-28-native-chat-preflight.md)**
+
 **28 December · [New experiments](2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md)** · [Settings](../strata-config.md) · [Qwen4 result](../../reports/2026-12-28-qwen4-paired.md)
 
 **23 December · [Qwen4 release comparison](../../reports/2026-12-23-qwen4-nvfp4.md)** ·

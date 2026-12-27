@@ -1,6 +1,6 @@
 {
   "schema": "local-coding-lab-model-identities-v1",
-  "review_date": "2026-12-12",
+  "review_date": "2026-12-28",
   "scope": "Conservative trained-checkpoint identity audit; configuration counts and full benchmark completion are separate.",
   "policy": [
     "Quantization cache type placement runtime engine and effort variations never add a trained model identity.",
@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 58,
+  "declared_observed_identity_count": 60,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1903,6 +1903,70 @@
       "checklist_complete": false,
       "checklist_reference": "docs/model-research/2026-12-11/nemotron-bolt-74b.md",
       "checklist_status": "incomplete"
+    },
+    {
+      "trained_checkpoint_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "display_name": "Muse Glimmer 1.5 30B INT4 Q4_K",
+      "stage": "response_observed",
+      "artifact_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+      "evidence_reference": "reports/2026-12-28-native-chat-preflight.json",
+      "evidence_sha256": "f3506fec0e742e253d9eb40af79cd44d1ff10c0a230ec66dcbb85cc4b1812d06",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact READY. No generated source answer.",
+      "source": {
+        "repo": "meta-models/Muse-Glimmer-1.5-30B",
+        "revision": "4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B/tree/4bc2b4050e6e7ea0d989131dbe55d7eb5b1a72aa",
+        "license": "apache-2.0",
+        "architecture": "muse-glimmer",
+        "scope": "Publisher card metadata observed on 28 December. The GGUF revision is pinned separately."
+      },
+      "artifact": {
+        "repo": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+        "revision": "916bf4e6737f6e99751310a7d4c569f21da516aa",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/tree/916bf4e6737f6e99751310a7d4c569f21da516aa",
+        "files": [
+          {
+            "filename": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+            "bytes": 15686273440,
+            "expected_sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91"
+          }
+        ],
+        "total_bytes": 15686273440,
+        "scope": "Full exact Meta INT4 GGUF verified."
+      }
+    },
+    {
+      "trained_checkpoint_id": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "display_name": "Mellum2.1 Instruct Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "38bddfb1d61e8a57cb2b8c6a5abd0b5ea01f0402c664f06925cdacbe0e1d6183",
+      "evidence_reference": "reports/2026-12-28-native-chat-preflight.json",
+      "evidence_sha256": "f3506fec0e742e253d9eb40af79cd44d1ff10c0a230ec66dcbb85cc4b1812d06",
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact READY. Revised-rule final reply used stale revision and wrong delay.",
+      "source": {
+        "repo": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+        "revision": "f9626ec67e04619c0a7af7db7ee6c4aa576440a2",
+        "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct/tree/f9626ec67e04619c0a7af7db7ee6c4aa576440a2",
+        "license": "apache-2.0",
+        "architecture": "mellum",
+        "scope": "Publisher card metadata observed on 28 December. The GGUF revision is pinned separately."
+      },
+      "artifact": {
+        "repo": "JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF",
+        "revision": "a7b59537ac5f9405d641b1dbef6ba3a6ba8c0ab1",
+        "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF/tree/a7b59537ac5f9405d641b1dbef6ba3a6ba8c0ab1",
+        "files": [
+          {
+            "filename": "Mellum2.1-12B-A2.5B-Instruct-Q4_K_M.gguf",
+            "bytes": 8071294048,
+            "expected_sha256": "38bddfb1d61e8a57cb2b8c6a5abd0b5ea01f0402c664f06925cdacbe0e1d6183"
+          }
+        ],
+        "total_bytes": 8071294048,
+        "scope": "Full exact JetBrains Instruct GGUF verified."
+      }
     }
   ],
   "public_report_pins_reviewed_utc": "2026-12-11T23:45:10Z"

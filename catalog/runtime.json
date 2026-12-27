@@ -222,6 +222,12 @@
     }
   ],
   "reviewed_runtime_variants": {
+    "b13735-noprefetch-cpu-no-rpc-20261228": {
+      "base_commit": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "llama_sha256": "89f0098f503def8e5da01f4c67cac6feccfbf9ec663124dbe31e1c37913f3acc",
+      "validation": "Isolated CPU branch. Stock, rebuilt default and opt-out give exact READY for pinned Qwen3.5-0.8B Q8_0. Native log confirms the opt-out, RPC omitted equally and all jobs closed. See 28 December native chat report. This entry records the trial build and does not select it for production.",
+      "source_patch": "experiments/llama-mmap-prefetch/loader-b11838.patch"
+    },
     "b11838-noprefetch-cpu-v1": {
       "base_commit": "4231b23dc2c46661d01157aac5245bdcf03ce4b1",
       "llama_sha256": "10331e86ab5bd3f8c08c486f42d900f1dd09dbab218ce54a8684b7ec7b65c35f",
