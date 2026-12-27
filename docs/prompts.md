@@ -1,10 +1,10 @@
 # Prompt log — Local Coding Lab
 
-[23 December 2026 · NVIDIA Qwen4](prompts-2026-12-23.md)
+[28 Dec - Muse and Strata](prompts-2026-12-28.md)
 
-| 2026-12-18 IST | Undo recovery and context | [Record](prompts-2026-12-18.md#undo-recovery-and-context) |
+[23 December 2026 - NVIDIA Qwen4](prompts-2026-12-23.md)
 
-| 2026-12-18 IST | Cache, streaming and twelve assignments | [Record](prompts-2026-12-18.md#cache-streaming-and-twelve-assignments) |
+[18 Dec - Undo recovery, context, cache, streaming and twelve assignments](prompts-2026-12-18.md)
 
 | 2026-12-18 IST | JavaScript and TypeScript comparison | [Record](prompts-2026-12-18.md#javascript-and-typescript-comparison) |
 

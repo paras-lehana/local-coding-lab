@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.16 - 2026-12-28 (campaign in progress)
+
+- Add an offline single-factor tuning planner and paired receipt comparison with closure, matching-input and duplicate checks.
+- Record the Qwen4 comparison, Muse, Mellum and Bonsai editor projections, and a Strata configuration guide. Keep recorded answers and planned conditions separate.
+
 ## 0.13.15 - 2026-12-16 (campaign in progress)
 
 - Verify editor file reads against the model-issued path and all decoded

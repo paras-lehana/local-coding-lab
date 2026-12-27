@@ -1,5 +1,17 @@
 # Current model comparison
 
+**28 December · [Muse and Strata plan](../docs/tasks/2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md)** · [Paired Qwen4 results](../reports/2026-12-28-qwen4-paired.md) · [Strata guide](../docs/strata-config.md)
+
+| Model and configuration | What is known | Remaining decision |
+|---|---|---|
+| Qwen4 Q4_K_M, CPU 8K Q8 high/512 | 3/4 changed-rule contracts, 1,239 s total, literal tool tags on separate six-file replay | Retains earlier saved-edit lead. Test again with a final-only interface. |
+| Qwen4 NVIDIA-derived GGUF, identical runtime | 3/4, 2,274 s total, six-file deadline with zero answer text | No gain over Q4 here. Exact conversion retired. Native Blackwell untested. |
+| [Muse Glimmer 1.5 INT4 Q4_K](../reports/2026-12-28-muse-glimmer.md) | Full 14.61 GiB file verified. 84/84 clean archived inputs plus replies fit 64K in offline accounting. Reducing tools raised 32K coverage from 48 to 60. Waiting for RAM and commit at the first live check. | Tool reliability, context retention, time per accepted change and vision remain unscored. |
+| [Mellum2.1 Instruct and Thinking Q4_K_M](../reports/2026-12-28-mellum.md) | Two templates and separate weights. No new generated answers. | Compare quick fixes against autonomous reads. |
+| [Bonsai 2 27B Q2_0](../reports/2026-12-28-bonsai2.md) | Header and tokenizer follow-up. The 2.5 results stay separate. | Stock transform-aware comparison queued. |
+
+The older table below records the release review **before** the 23 December queue finished.
+
 **23 December · [NVIDIA Qwen4 versus installed Q4_K_M](../reports/2026-12-23-qwen4-nvfp4.md).**
 Q4_K_M leads source-based editor work. The NVIDIA release and its
 conversion add configurations to the same trained identity. All 110

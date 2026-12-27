@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B Q4_K_M on the Windows RTX 3080
 
+**28 December · [Six matched scenarios](../../../reports/2026-12-28-qwen4-paired.md).** The two CPU builds each met three of four changed-rule contracts. Q4 used 20m39s versus 37m54s across the four. The separate six-file high/512 control produced literal tool markup on Q4 and a timeout on the NVIDIA-derived build. Keep Q4 for sourced edits. The latter file was retired with its retrieval record intact.
+
 **23 December · [NVIDIA NVFP4 variant](../../../reports/2026-12-23-qwen4-nvfp4.md).**
 Keep the installed 32.90 GB Q4_K_M as the reference. The 44.31 GB
 community text conversion preserved the sampled expert and table

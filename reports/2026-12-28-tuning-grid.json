@@ -1,0 +1,1740 @@
+{
+  "muse": [
+    {
+      "model": "muse",
+      "id": "baseline",
+      "reference": null,
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "effort-xhigh",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "xhigh",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "effort-medium",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "effort-low",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "low",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "threads-6",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 6
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "threads-8",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 8
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "schemas-absent",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "absent",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "schemas-full",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "full",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "kv-cpu-q8_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "kv-cpu-q4_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-q4_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "context-16384",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 16384,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "context-32768",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 32768,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "context-65536",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 65536,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "context-131072",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 131072,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "gpu",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "qualified GPU placement",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "kv-gpu-f16",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "gpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "VRAM reserve",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "draft-3",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 3,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "draft-7",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 7,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "muse",
+      "id": "draft-15",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 15,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    }
+  ],
+  "qwen4": [
+    {
+      "model": "qwen4",
+      "id": "baseline",
+      "reference": null,
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "effort-xhigh",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "xhigh",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "effort-low",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "low",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "threads-6",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 6
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "threads-8",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 8
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "schemas-absent",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "absent",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "schemas-full",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "full",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "kv-cpu-q8_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "kv-cpu-q4_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-q4_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "context-16384",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 16384,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "context-32768",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 32768,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "context-65536",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 65536,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "context-131072",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 131072,
+        "effort": "high",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "gpu",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "qualified GPU placement",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "kv-gpu-f16",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "gpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "VRAM reserve",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "experts",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "MoE split verified",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "cache-512",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 512,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "cache-1024",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 1024,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "cache-2048",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 2048,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "draft-1",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 1,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "draft-2",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 2,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "qwen4",
+      "id": "draft-4",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "high",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 4,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    }
+  ],
+  "mellum-instruct": [
+    {
+      "model": "mellum-instruct",
+      "id": "baseline",
+      "reference": null,
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "threads-6",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 6
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "threads-8",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 8
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "schemas-absent",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "absent",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "schemas-full",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "full",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "kv-cpu-q8_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "kv-cpu-q4_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-q4_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "context-16384",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 16384,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "context-32768",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 32768,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "context-65536",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 65536,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "context-131072",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 131072,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "gpu",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "qualified GPU placement",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "kv-gpu-f16",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "gpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "VRAM reserve",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "experts",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "MoE split verified",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "cache-512",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 512,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "cache-1024",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 1024,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "cache-2048",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 2048,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "draft-1",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 1,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "draft-2",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 2,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-instruct",
+      "id": "draft-4",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 4,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    }
+  ],
+  "mellum-thinking": [
+    {
+      "model": "mellum-thinking",
+      "id": "baseline",
+      "reference": null,
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "threads-6",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 6
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "threads-8",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 8
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "schemas-absent",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "absent",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "schemas-full",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "full",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "kv-cpu-q8_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "kv-cpu-q4_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-q4_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "context-16384",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 16384,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "context-32768",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 32768,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "context-65536",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 65536,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "context-131072",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 131072,
+        "effort": "native",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "gpu",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "qualified GPU placement",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "kv-gpu-f16",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "gpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "VRAM reserve",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "experts",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "MoE split verified",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "cache-512",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 512,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "cache-1024",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 1024,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "cache-2048",
+      "reference": "experts",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu-experts",
+        "expert_cache_mib": 2048,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "GPU supports cache and measured space remains",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "draft-1",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 1,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "draft-2",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 2,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    },
+    {
+      "model": "mellum-thinking",
+      "id": "draft-4",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "native",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 4,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "verified draft, matching tokens and backend",
+      "status": "not-tried"
+    }
+  ],
+  "bonsai2": [
+    {
+      "model": "bonsai2",
+      "id": "baseline",
+      "reference": null,
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "effort-xhigh",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "xhigh",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "effort-low",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "low",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "threads-6",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 6
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "threads-8",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 8
+      },
+      "requires": null,
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "schemas-absent",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "absent",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "schemas-full",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "full",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "same tool-free task",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "kv-cpu-q8_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "kv-cpu-q4_0",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-q4_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "backend support",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "context-16384",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 16384,
+        "effort": "medium",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "context-32768",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 32768,
+        "effort": "medium",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "context-65536",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 65536,
+        "effort": "medium",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "context-131072",
+      "reference": "kv-cpu-q8_0",
+      "settings": {
+        "context": 131072,
+        "effort": "medium",
+        "kv": "cpu-q8_0",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "cpu",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "occupied input plus reply fits, preceding size passed",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "gpu",
+      "reference": "baseline",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "cpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "qualified GPU placement",
+      "status": "not-tried"
+    },
+    {
+      "model": "bonsai2",
+      "id": "kv-gpu-f16",
+      "reference": "gpu",
+      "settings": {
+        "context": 8192,
+        "effort": "medium",
+        "kv": "gpu-f16",
+        "tools": "minimal",
+        "draft": 0,
+        "placement": "partial-layers",
+        "expert_cache_mib": 0,
+        "parallelism": "single",
+        "threads": 4
+      },
+      "requires": "VRAM reserve",
+      "status": "not-tried"
+    }
+  ]
+}

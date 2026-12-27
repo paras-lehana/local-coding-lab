@@ -1,5 +1,24 @@
 # Task log — Local Coding Lab
 
+## Session 2026-12-28 · Eight readings, hardware and the next model
+
+| Task | Result | Evidence |
+|---|---|---|
+| Recover Qwen4 and check capacity | Six scenarios, 12 Jobs closed. 3/4 linked-rule contracts each. Larger conversion retired after verification. | [Pair](../reports/2026-12-28-qwen4-paired.md) |
+| Compare Halogen and Strata and provide a script | AMD engine ruled out for this NVIDIA host. One-factor planner and offline report reader tested. | [Tool](../scripts/tune_local.py) |
+| Read both Muse articles and start the lead candidate | Selected the official 14.61 GiB INT4 Q4_K, inspected embedded effort and editor inputs, verified full download. First live check held for memory. | [Candidate](../reports/2026-12-28-muse-glimmer.md) |
+| Investigate JetBrains and Bonsai | Separate Instruct, Thinking and stock Q2_0 headers, effort and tool cost. | [Mellum](../reports/2026-12-28-mellum.md) and [Bonsai](../reports/2026-12-28-bonsai2.md) |
+| Assess RAM, Strata charts and Gamechangers | Separate disk, residency, commit, host cache and VRAM. Conditional multi-GPU comparisons for each supported finalist. | [Strata](strata-config.md) and [article ledger](../articles.md) |
+| Reorder and run the plan | 96 proposed single-GPU settings, raw logs private. No new generated-answer rank. | [Plan](tasks/2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md) |
+
+**IST log** — 01:54 recovered queue and available capacity. 02:04 retired only the 44,307,306,528-byte file. Verified the runtime, then screened four templates and measured the Copilot read-and-replace profile. 02:19 the one-time controller began waiting for full file verification. 02:24 isolated the second offline suite's temporary directory on E after the default system temp drive hit storage checks. Kept all owner applications open. [Summary](prompts-2026-12-28.md)
+
+**Completion check** — 02:30 on 28 December, 234/234 ranges and the full SHA-256 passed on E. At 02:31 the Muse controller reported a capacity hold. It can start one greeting before about 08:19 IST. Read the latest private admission log, process and postflight before any new run. The first check found only 9.89 GiB RAM and 7.58 GiB commit free. C briefly reported zero bytes free. No app was closed. No GPU, editor, launcher or operating-system configuration was changed.
+
+**Editor inputs** - Matched 96 of 114 request hashes to eight closed windows, 84 with passed postflight. The clean sample saved 34.37% on total input with read and replace and all 84 fit 64K including replies. The other 12 matched requests are a separate capacity diagnostic. Excluded 18 unmatched captures. See the Muse report.
+
+**Validation** — ran the offline plan and paired report reader, four focused tuning tests, six PowerShell parses, and the model identity coverage check with report hashes and checklists. 58 historical identities have generation evidence and zero complete every requested checklist. Verified 53 response and 252 checklist reports. The first 1,059-test run had three failures and two errors, including four temp-storage rejections. With temporary files on E the unmodified suite ran in 350.586 s with 1,057 passing. The silent-stream and Flint deadline tests failed on that run. The Flint module passed 4/4 separately. The sync collector initially missed the mock request even in isolation. The same check subsequently saw one request and stopped at 2.046 s. Its unchanged unittest then passed. No timeout was raised or assertion relaxed. The full public scan covered 15,937 files with zero findings. The staged check separately verifies sealed bytes and local links. No deployment or live UI test.
+
 **23 December · [NVFP4 admission and baseline](../reports/2026-12-23-qwen4-nvfp4-local-qualification.md).**
 Closed CPU and CUDA operation checks. Reclaimed 44.53 GiB from ten
 exact pinned weights. Began the NVIDIA-derived download and qualified
@@ -10281,6 +10300,15 @@ No new model hash/build/grading/offline tests overlap these timed requests.
 
 ## Agent Deferred
 
+### 28 December · new trials
+
+| Item | Date | Status | Remaining evidence |
+|---|---|---|---|
+| Muse startup, tool parser and saved edit | 2026-12-28 | Waiting on resources | Verify a real full-weight reply and an edit after hardware and admission checks. |
+| Mellum, Bonsai, Strata and large-context sweeps | 2026-12-28 | Planned | Separate each weight, precision, effort and runtime. No numerical score for unrun tasks. |
+| Two-GPU top candidates | 2026-12-28 | Hardware unavailable | Compare internal reductions and NCCL only on a supported machine with two devices. |
+| System disk | 2026-12-28 | Owner environment | Critical C drive space was observed. Do not delete unrelated data. |
+
 ### 18 December editor and coding comparisons
 
 | Item | Date | Status | Remaining evidence |
@@ -10358,6 +10386,14 @@ their dated availability, queue and completion statements are not live state.
 | Chrome DevTools browser_url substitution | 2026-10-17 | Separate editor tooling issue | Deferred outside current campaign |
 
 ## Agent Suggestions
+
+### 28 December · next experiments
+
+| Suggestion | Raised on | Priority | Status |
+|---|---|---|---|
+| Restore system disk headroom before long trials. Monitor commit separately. | 2026-12-28 | High | Preserve the apps and pagefile settings. |
+| Validate a restricted tool set with a saved edit and compare it with the full set. | 2026-12-28 | High | Offline evidence complete. |
+| Retain Qwen4 Q4 as control and decide on Muse by correct saved changes. | 2026-12-28 | High | Native answer and save pending. |
 
 ### 18 December coding and editor controls
 

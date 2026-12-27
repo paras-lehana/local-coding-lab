@@ -1,5 +1,8 @@
 # 2 December 2026 expanded model campaign
 
+**28 December · [Active plan](../2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md).**
+The 58 historical trained identities have inference evidence and zero complete full checklists. Treat the new [96 proposed settings](../../../reports/2026-12-28-tuning-grid.json) separately from measured rows. Keep the original roster intact.
+
 **14 December · align the article reviews with current admissions.**
 All eleven articles have test decisions. Use a single 16K slot for the
 two-turn sync task based on the Qwen4 template and 2,048-token reserve.

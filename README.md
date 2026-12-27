@@ -1,5 +1,9 @@
 # Local Coding Lab
 
+[28 December plan](docs/tasks/2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md) · [Qwen4 results](reports/2026-12-28-qwen4-paired.md) · [Muse Glimmer](reports/2026-12-28-muse-glimmer.md) · [Strata guide](docs/strata-config.md) · [Article summaries](articles.md)
+
+**New in 0.13.16** — plan a model-specific comparison with `python scripts/tune_local.py --plan muse`. Use `--compare reports/2026-12-28-qwen4-paired.json` instead to inspect the seven recorded request pairs. Both commands work offline. The plan describes experiments and the comparison reports observed timings and review outcomes. Neither starts a server or modifies editor settings.
+
 [Latest comparison table](reports/2026-12-18-experiment-tables-builds-v1/index.md) ·
 [Five tasks on six settings](reports/2026-12-18-five-coding-tasks.md) ·
 [Which answers can order a build?](reports/2026-12-18-builds-and-schedules.md)

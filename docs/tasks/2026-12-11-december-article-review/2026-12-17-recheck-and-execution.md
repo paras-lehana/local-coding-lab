@@ -4,6 +4,8 @@ The [December 2 campaign](../2026-12-02-expanded-campaign/2026-12-02-expanded-ca
 
 ## Current position
 
+**28 December · [Resume here](../2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md).** The [Qwen4 qualification queue](../../../reports/2026-12-28-qwen4-paired.md) closed all 12 owned Jobs. The saved-edit and real long-context A/B remain open. Keep Q4_K_M as the reference and proceed to Meta Muse 1.5, then Mellum. See the [Strata configuration](../../strata-config.md) before Flash-Next. The dated priorities below are historical.
+
 **23 December · First priority — [NVIDIA Qwen4 comparison](../../../reports/2026-12-23-qwen4-nvfp4.md).**
 The installed Qwen4 35B A3B Q4_K_M is the sourced-edit reference.
 Compare the NVIDIA release before advancing to another model. Keep
