@@ -3,7 +3,7 @@
   "review_date": "2026-12-28",
   "target_distinct_models": 50,
   "observed_identity_catalog": "catalog/model-identities.json",
-  "counting_note": "60 distinct response-observed identities across 61 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
+  "counting_note": "61 distinct response-observed identities across 61 source-pinned targets. Zero expanded checklists are complete. Quant and configuration rows share their checkpoint identity.",
   "source_scope": "All publisher and artifact pins come from primary model or quantizer metadata; remote LFS hashes are not new local hash verification.",
   "models": [
     {
@@ -4700,8 +4700,8 @@
       "roster_id": "M61",
       "trained_checkpoint_id": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
       "name": "Mellum2.1 Thinking Q4_K_M",
-      "status": "header-verified",
-      "stage": "announced",
+      "status": "observed-inference",
+      "stage": "response_observed",
       "source": {
         "repo": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
         "revision": "92ddae9fc7665e9f801d141d2e5a6b2caf2460c4",
@@ -4722,18 +4722,18 @@
           }
         ],
         "total_bytes": 8071295264,
-        "scope": "Header and template verified. Full-file digest pending."
+        "scope": "Full exact Thinking GGUF verified."
       },
-      "fit_tier": "header-verified",
-      "runtime_gate": "Separate pinned Q4_K_M file. Recorded template and native-parser checks from the header.",
+      "fit_tier": "cpu-output-limit-observed",
+      "runtime_gate": "Same 8K F16 CPU profile as Instruct. Exact greeting. Revised-rule replay used the full 1,024-token reply allowance.",
       "test_question": "Can Thinking correct the stale-rule mistake made by Instruct?",
       "checklist": {
         "status": "incomplete",
-        "artifact_identity": "Header and template verified. Full-file digest pending.",
-        "native_response": "not-tried",
-        "actual_file_grounding": "not-tried",
+        "artifact_identity": "Full exact Thinking GGUF verified.",
+        "native_response": "Exact READY. Linked rule case reached the output limit and received no completion score.",
+        "actual_file_grounding": "Correct facts appeared in the archived-rule replay before output cutoff. No completed contract or actual file action.",
         "common_coding": "not-tried",
-        "long_context": "not-tried",
+        "long_context": "8K native reservation and 1,407-token replay observed. Longer occupied contexts pending.",
         "useful_precision_and_settings": "Generic effort settings all gave the same greeting render. No generation yet.",
         "model_specific_usp": "Native synthetic tool-parser controls completed. Generated answers pending.",
         "live_vscode_latest": "not-tried",
@@ -4742,11 +4742,15 @@
         "full_checklist_complete": false
       },
       "model_report": "reports/2026-12-28-mellum.md",
-      "evidence_reference": "reports/2026-12-28-native-chat-preflight.json",
+      "evidence_reference": "reports/2026-12-28-mellum-thinking-first.json",
       "checklist_evidence": {
         "useful_precision_and_settings": {
           "evidence_reference": "reports/2026-12-28-native-chat-preflight.json",
           "evidence_sha256": "f3506fec0e742e253d9eb40af79cd44d1ff10c0a230ec66dcbb85cc4b1812d06"
+        },
+        "native_response": {
+          "evidence_reference": "reports/2026-12-28-mellum-thinking-first.json",
+          "evidence_sha256": "d1da7540684836756bfc4f44908a0e187fbbc088baeaff0c0cc4a295bc81597c"
         }
       }
     }

@@ -1,0 +1,77 @@
+{
+  "snapshot": {
+    "time": 1798413337.1470866,
+    "platform": "win32",
+    "ram_total_gib": 63.909725189208984,
+    "ram_free_gib": 12.071659088134766,
+    "commit_limit_gib": 95.17469787597656,
+    "commit_available_gib": 12.733600616455078,
+    "vram_total_mib": 10240.0,
+    "vram_free_mib": 6313.0,
+    "gpu_c": 36.75,
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "driver": "621.47"
+  },
+  "scopes": [
+    {
+      "qualified": true,
+      "ram_floor_gib": 5,
+      "resident_limit_gib": 3,
+      "startup_margin_gib": 1,
+      "commit_floor_gib": 8,
+      "job_commit_limit_gib": 4,
+      "commit_margin_gib": 0.5,
+      "vram_floor_mib": 3072,
+      "gpu_allocation_mib": 2628,
+      "id": "muse-cuda-8"
+    },
+    {
+      "qualified": true,
+      "ram_floor_gib": 5,
+      "resident_limit_gib": 3,
+      "startup_margin_gib": 1,
+      "commit_floor_gib": 8,
+      "job_commit_limit_gib": 3.25,
+      "commit_margin_gib": 0.5,
+      "vram_floor_mib": 3072,
+      "gpu_allocation_mib": 1678,
+      "id": "muse-4gpu-64k-q8"
+    },
+    {
+      "qualified": true,
+      "ram_floor_gib": 5,
+      "resident_limit_gib": 3,
+      "startup_margin_gib": 1,
+      "commit_floor_gib": 8,
+      "job_commit_limit_gib": 3.75,
+      "commit_margin_gib": 0.5,
+      "vram_floor_mib": 3072,
+      "gpu_allocation_mib": 1678,
+      "id": "muse-4gpu-128k-q8"
+    },
+    {
+      "qualified": true,
+      "ram_floor_gib": 5,
+      "resident_limit_gib": 5,
+      "startup_margin_gib": 1.5,
+      "commit_floor_gib": 8,
+      "job_commit_limit_gib": 1.5,
+      "commit_margin_gib": 1,
+      "vram_floor_mib": 0,
+      "gpu_allocation_mib": 0,
+      "id": "muse-cpu-5gib"
+    },
+    {
+      "qualified": false,
+      "ram_floor_gib": 5,
+      "resident_limit_gib": 2.5,
+      "startup_margin_gib": 1,
+      "commit_floor_gib": 8,
+      "job_commit_limit_gib": 1,
+      "commit_margin_gib": 0.75,
+      "vram_floor_mib": 0,
+      "gpu_allocation_mib": 0,
+      "id": "mellum-compact"
+    }
+  ]
+}

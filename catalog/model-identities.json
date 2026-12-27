@@ -9,7 +9,7 @@
     "Incomplete answers can establish actual inference but have no invented correctness score.",
     "Availability research downloads loader success and admission rejections do not establish a model response."
   ],
-  "declared_observed_identity_count": 60,
+  "declared_observed_identity_count": 61,
   "declared_full_checklist_identity_count": 0,
   "models": [
     {
@@ -1967,6 +1967,38 @@
         "total_bytes": 8071294048,
         "scope": "Full exact JetBrains Instruct GGUF verified."
       }
+    },
+    {
+      "trained_checkpoint_id": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
+      "display_name": "Mellum2.1 Thinking Q4_K_M",
+      "stage": "response_observed",
+      "artifact_sha256": "ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755",
+      "evidence_reference": "reports/2026-12-28-mellum-thinking-first.json",
+      "evidence_sha256": "d1da7540684836756bfc4f44908a0e187fbbc088baeaff0c0cc4a295bc81597c",
+      "source": {
+        "repo": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
+        "revision": "92ddae9fc7665e9f801d141d2e5a6b2caf2460c4",
+        "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking/tree/92ddae9fc7665e9f801d141d2e5a6b2caf2460c4",
+        "license": "apache-2.0",
+        "architecture": "mellum",
+        "scope": "Publisher card metadata observed on 28 December. The GGUF revision is pinned separately."
+      },
+      "artifact": {
+        "repo": "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+        "revision": "42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+        "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF/tree/42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+        "files": [
+          {
+            "filename": "Mellum2.1-12B-A2.5B-Thinking-Q4_K_M.gguf",
+            "bytes": 8071295264,
+            "expected_sha256": "ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755"
+          }
+        ],
+        "total_bytes": 8071295264,
+        "scope": "Full exact Thinking GGUF verified."
+      },
+      "evidence_pin_status": "root-verified-public-report-pin",
+      "evidence_scope": "Exact READY. Linked rule case reached the output limit and received no completion score."
     }
   ],
   "public_report_pins_reviewed_utc": "2026-12-11T23:45:10Z"

@@ -1,0 +1,64 @@
+{
+  "model": "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
+  "gguf_sha256": "ecc4d5b8107fc219e23c494b2d107552137637b6c6002ee713e0ba8af7fa2755",
+  "scope": "Exact greeting plus saved revised-rule request. Same values as Instruct except model alias. No real file actions.",
+  "prompt_sha256": "a6560ec75f8b9bbd0f19cd25175b5f0583c193d02a0857dd82b037d42a4c8884",
+  "greeting": {
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 16,
+      "prompt_ms": 1620.068,
+      "prompt_per_token_ms": 101.25425,
+      "prompt_per_second": 9.876128656328007,
+      "predicted_n": 41,
+      "predicted_ms": 7235.541,
+      "predicted_per_token_ms": 180.88852500000002,
+      "predicted_per_second": 5.528266649307909
+    },
+    "usage": {
+      "completion_tokens": 41,
+      "prompt_tokens": 16,
+      "total_tokens": 57,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "first_final_seconds": 8.704000000027008,
+    "finish_reason": "stop"
+  },
+  "greeting_exact_ready": true,
+  "reread": {
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 1407,
+      "prompt_ms": 72596.597,
+      "prompt_per_token_ms": 51.59672850035536,
+      "prompt_per_second": 19.381073743718318,
+      "predicted_n": 1024,
+      "predicted_ms": 231820.294,
+      "predicted_per_token_ms": 226.60830303030303,
+      "predicted_per_second": 4.412900968885839
+    },
+    "usage": {
+      "completion_tokens": 1024,
+      "prompt_tokens": 1407,
+      "total_tokens": 2431,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "first_final_seconds": 186.26500000001397,
+    "finish_reason": "length"
+  },
+  "visible_evidence": {
+    "revision_present": true,
+    "delay_present": true,
+    "old_revision_mentioned": true,
+    "wrong_delay_mentioned": true,
+    "correct_active_policy_path_cited": false
+  },
+  "reread_grade": "unscored-output-limit",
+  "owned_job_closed": true,
+  "peak_job_bytes": 315609088,
+  "history_stop_events": 28
+}

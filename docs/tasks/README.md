@@ -1,5 +1,7 @@
 # Task reports
 
+**28 December · [Apps-open memory tuning](../../reports/2026-12-28-apps-open-capacity.md)**
+
 **28 December · [Native chat and model admission](../../reports/2026-12-28-native-chat-preflight.md)**
 
 **28 December · [New experiments](2026-12-28-local-models/2026-12-28-muse-and-strata-v0.13.16.md)** · [Settings](../strata-config.md) · [Qwen4 result](../../reports/2026-12-28-qwen4-paired.md)

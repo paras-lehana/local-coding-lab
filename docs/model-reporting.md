@@ -1,6 +1,6 @@
 # Evidence records for every model
 
-**28 December. Observe two more trained models.** Muse and Mellum Instruct both emitted exact greetings in separate CPU runs. Mellum failed the linked fresh-policy case. Mellum Thinking has native template and parser evidence, with generation pending. The roster now records 60 observed identities across 61 pinned targets. The expanded checklist count remains zero. [Native report](../reports/2026-12-28-native-chat-preflight.md) · [Roster](../catalog/candidate-roster-50.json)
+**28 December. Observe two more trained models.** Muse and Mellum Instruct both emitted exact greetings in separate CPU runs. Mellum failed the linked fresh-policy case. Mellum Thinking completed a greeting on the apps-open profile. The roster now has native replies from all 61 pinned identities. Its linked source reply hit the output limit at two reasoning budgets. The expanded checklist count remains zero. [Native report](../reports/2026-12-28-native-chat-preflight.md) · [Roster](../catalog/candidate-roster-50.json)
 
 **17 December. Compare protected filename responses in 26 model records.**
 The new `protected_path_replay` entries record exact, other completed and

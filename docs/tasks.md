@@ -1,5 +1,12 @@
 # Task log — Local Coding Lab
 
+## Session 2026-12-28 · Applications-open tuning
+
+- [Apps-open capacity report](../reports/2026-12-28-apps-open-capacity.md). Measured the editor and application memory groups, then narrowed Pylance scanning only in the Local LLM workspace. File enumeration dropped from 22,186 to 639. The sampled private resident reduction was 49.11 MiB. No app or tab was closed.
+- Verified Mellum Thinking's exact greeting and archived rule replay. The 512-token reasoning arm reached the total reply ceiling. Correct and distracting source values appeared in the incomplete text. Keep the completion grade open.
+- On Muse, the initial 1.5 GiB process cap caused a CUDA allocation rejection. The retry with the same eight layers and a 4 GiB cap returned exact READY. Time to visible text fell from 392.42 s to 117.58 s across the CPU and GPU placements. Proven 64K and 128K Q8 host-KV allocation uses four GPU layers.
+- Added a priority-ordered budget planner. It reports shortfalls from one current snapshot and can advance to a smaller qualified scope. Mellum Thinking at 192 reasoning tokens reached visible text 61.06 seconds earlier than at 512. Both used the full 1,024 reply tokens. The 1 GiB outer cap admitted the rerun and Job commit peaked at 0.294 GiB. All 1,060 offline tests passed.
+
 ## Session 2026-12-28 · Native continuation
 
 Recovered the active model plan. Verified the full Mellum Instruct GGUF and exercised Muse, both Mellum checkpoints and Bonsai 2 with llama.cpp's native renderer and parser. A repeated remote editor request retained its measured tool-token savings. Built a separate b13735 CPU runtime with the existing Windows mmap patch. Three small-model trials returned exact READY and only the opt-out logged the prefetch change. Muse completed exact READY in 410.11 s and closed with 28 prior stopping records preserved. Mellum returned exact READY in 2.157 s and completed the active/fresh source replay in 85.95 s with a wrong revision and delay. Both processes closed cleanly. All 1,059 offline tests passed. The CUDA 12.4 witness verified four offloaded layers. Started the pinned Thinking download at 04:27 IST. Its fresh one-time controller will run the same CPU greeting and revised-rule request after artifact verification and memory admission. [Native continuation report](../reports/2026-12-28-native-chat-preflight.md)

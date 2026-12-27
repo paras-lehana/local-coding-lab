@@ -4,6 +4,8 @@
 
 **New in 0.13.16** — plan a model-specific comparison with `python scripts/tune_local.py --plan muse`. Use `--compare reports/2026-12-28-qwen4-paired.json` instead to inspect the seven recorded request pairs. Both commands work offline. The plan describes experiments and the comparison reports observed timings and review outcomes. Neither starts a server or modifies editor settings.
 
+For an apps-open machine, `python scripts/tune_local.py --memory-plan reports/2026-12-28-apps-open-capacity.json` shows which ordered scope fits the saved snapshot. Replace the snapshot with fresh measurements before selecting a profile. The [apps-open experiment](reports/2026-12-28-apps-open-capacity.md) includes measured CPU and GPU limits, four host KV sizes and the least disruptive editor changes.
+
 [Latest comparison table](reports/2026-12-18-experiment-tables-builds-v1/index.md) ·
 [Five tasks on six settings](reports/2026-12-18-five-coding-tasks.md) ·
 [Which answers can order a build?](reports/2026-12-18-builds-and-schedules.md)

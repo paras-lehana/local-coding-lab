@@ -222,6 +222,12 @@
     }
   ],
   "reviewed_runtime_variants": {
+    "b13735-noprefetch-cuda124-lab-20261228": {
+      "base_commit": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
+      "llama_sha256": "89f0098f503def8e5da01f4c67cac6feccfbf9ec663124dbe31e1c37913f3acc",
+      "source_patch": "experiments/llama-mmap-prefetch/loader-b11838.patch",
+      "validation": "Isolated CUDA 12.4 build. Four GPU layers, exact Qwen3.5 0.8B Q8_0 READY, logged opt-out, clean closure. The stock CUDA release remains separate."
+    },
     "b13735-noprefetch-cpu-no-rpc-20261228": {
       "base_commit": "fd36a77cf9f29abaabf0ab43dbd0667110077e15",
       "llama_sha256": "89f0098f503def8e5da01f4c67cac6feccfbf9ec663124dbe31e1c37913f3acc",

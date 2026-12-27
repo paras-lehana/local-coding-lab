@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
-from scripts.tune_local import EFFORTS, plan, summarize
+from scripts.tune_local import EFFORTS, memory_plan, plan, summarize
 
 
 class TuningTests(unittest.TestCase):
@@ -28,6 +28,29 @@ class TuningTests(unittest.TestCase):
         self.assertEqual({r["settings"]["effort"] for r in plan("mellum-instruct")}, {"native"})
         with self.assertRaises(ValueError):
             plan("muse", -1)
+
+    def test_memory_plan_advances_to_fitting_scope(self):
+        shared = dict(qualified=True, ram_floor_gib=5, resident_limit_gib=3,
+                      startup_margin_gib=1, commit_floor_gib=8,
+                      job_commit_limit_gib=1.5, commit_margin_gib=1,
+                      vram_floor_mib=0, gpu_allocation_mib=0)
+        document = {
+            "snapshot": dict(ram_free_gib=9.8, commit_available_gib=10.8, vram_free_mib=5700),
+            "scopes": [
+                dict(shared, id="needs-more-ram", resident_limit_gib=5),
+                dict(shared, id="unchecked-gpu", qualified=False),
+                dict(shared, id="bounded-cpu"),
+            ],
+        }
+        result = memory_plan(document)
+        self.assertEqual(result["next_scope"], "bounded-cpu")
+        self.assertEqual(result["scopes"][0]["shortfall"], {"ram_free_gib": 1.2})
+        self.assertEqual(result["scopes"][1]["status"], "unqualified")
+        document["snapshot"]["commit_available_gib"] = 10.49
+        self.assertIsNone(memory_plan(document)["next_scope"])
+        document["snapshot"]["commit_available_gib"] = float("nan")
+        with self.assertRaises(ValueError):
+            memory_plan(document)
 
     def setUp(self):
         report = Path(__file__).resolve().parents[1] / "reports/2026-12-28-qwen4-paired.json"

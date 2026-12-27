@@ -59,6 +59,8 @@ The 49-tool high end still misses 32,768 by 26 tokens. All 96 fit the 65,536 bud
 
 The [llama.cpp chat-library proof](2026-12-28-native-chat-preflight.md) accepted all seven archived histories with serialized arguments. The runtime handled the conversion that the stand-alone Jinja test needed explicitly. The remote Copilot input remained 38,207 tokens with 52 tools and 22,831 with read and replace. The synthetic ATEM parser test passed at all three chunk sizes. Treat live generation and actual editor actions as separate pending checks.
 
+The [apps-open experiments](2026-12-28-apps-open-capacity.md) then measured an exact GPU greeting with eight placed layers and Q8 host KV up to 128K with four GPU layers. Large-context readiness still needs a real retained-history run.
+
 ## Execution checklist
 
 - [x] Verify header, template and native tokenizer. Inspect effort with the default, off, low, medium, high, xhigh and ultra. Low/medium/high/xhigh map to 8/32/256/512. These are strength markers. The template defaults to xhigh and rejects off/ultra.

@@ -137,6 +137,15 @@ instructions to the maintainer. CLAUDE.md and the Copilot adapter point here.
 
 ## Current campaign and reporting
 
+28 December. Tune against the live desktop with VS Code and the browser open.
+On capacity rejection, inspect RAM, commit, VRAM and the owned Job cap before
+waiting. Use the [measured apps-open profiles](reports/2026-12-28-apps-open-capacity.md)
+and advance to a smaller qualified scope using `scripts/tune_local.py --memory-plan`.
+A CUDA allocation can exhaust the Windows Job commit cap even when free VRAM
+looks sufficient. Check the peak and the allocation error independently.
+Preserve runtime stop floors and hardware history. Check actual file recall and
+saves before promoting a profile that only passed KV allocation and prompt fit.
+
 9November08:25IST: native Flint Q3XL72K/u128 completes31/36 in6386.703s,
 6/6isolated behavior groups, normal stop/no new WHEA event. Earlier
 cap1024 profile25/36 is retained separately; multiple settings changed.

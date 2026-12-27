@@ -104,16 +104,65 @@ def summarize(data: dict) -> dict:
     return {"paired_trials": comparison}
 
 
+def memory_plan(document: dict) -> dict:
+    """Check ordered tuning scopes against one live snapshot.
+
+    Budget estimates and backend qualification come from the experiment
+    receipts. The planner never changes machine settings or starts a model.
+    """
+    scopes = document["scopes"]
+    if not isinstance(scopes, list) or not scopes:
+        raise ValueError("Need an ordered list of scopes")
+
+    def quantity(record, key):
+        value = record.get(key)
+        if type(value) not in (int, float) or not math.isfinite(value) or value < 0:
+            raise ValueError(f"Invalid {key}")
+        return value
+
+    dimensions = {
+        "ram_free_gib": ("ram_floor_gib", "resident_limit_gib", "startup_margin_gib"),
+        "commit_available_gib": ("commit_floor_gib", "job_commit_limit_gib", "commit_margin_gib"),
+        "vram_free_mib": ("vram_floor_mib", "gpu_allocation_mib"),
+    }
+    available = {key: quantity(document["snapshot"], key) for key in dimensions}
+    rows = []
+    seen = set()
+    for scope in scopes:
+        name = scope["id"]
+        qualified = scope["qualified"]
+        if not isinstance(name, str) or not name.strip() or name in seen:
+            raise ValueError("Scope IDs must be nonempty and unique")
+        if type(qualified) is not bool:
+            raise ValueError("Scope must have explicit qualification status")
+        seen.add(name)
+        required = {key: sum(quantity(scope, term) for term in terms)
+                    for key, terms in dimensions.items()}
+        shortfall = {key: round(limit - available[key], 6)
+                     for key, limit in required.items() if available[key] < limit}
+        status = "eligible" if not shortfall else "capacity-hold"
+        if not qualified:
+            status = "unqualified"
+        rows.append(dict(id=name, status=status, required=required, shortfall=shortfall))
+    return {"scopes": rows, "next_scope": next(
+        (row["id"] for row in rows if row["status"] == "eligible"), None)}
+
+
 def main() -> None:
     """Emit JSON to standard output without changing a running server."""
     cli = argparse.ArgumentParser(description=__doc__)
     action = cli.add_mutually_exclusive_group(required=True)
     action.add_argument("--plan", choices=EFFORTS)
     action.add_argument("--compare", type=Path)
+    action.add_argument("--memory-plan", type=Path)
     cli.add_argument("--gpus", type=int, default=1)
     args = cli.parse_args()
-    result = (plan(args.plan, args.gpus) if args.plan else
-              summarize(json.loads(args.compare.read_bytes())))
+    if args.plan:
+        result = plan(args.plan, args.gpus)
+    elif args.compare:
+        result = summarize(json.loads(args.compare.read_bytes()))
+    else:
+        result = memory_plan(json.loads(args.memory_plan.read_bytes()))
     print(json.dumps(result, indent=2, allow_nan=False))
 
 
